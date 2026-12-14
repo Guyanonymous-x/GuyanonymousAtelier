@@ -1,0 +1,654 @@
+<body class="h-screen w-screen flex flex-col overflow-hidden">
+
+  <!-- TOP BRASS HEADER BAR -->
+  <header class="wood-panel border-b px-4 py-2 flex flex-wrap items-center justify-between gap-2 relative z-30 shrink-0 pointer-events-auto">
+    <div class="flex items-center gap-3">
+      <button id="toggle-catalog-btn" class="lg:hidden brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech" title="Toggle Pattern Catalog">
+        ☰ Patterns
+      </button>
+      <div class="w-8 h-8 rounded-full border border-amber-400/60 flex items-center justify-center bg-amber-950/60 shadow-inner">
+        <svg class="w-5 h-5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="12,3 19.8,16.5 4.2,16.5"/>
+          <polygon points="12,21 19.8,7.5 4.2,7.5"/>
+          <circle cx="12" cy="12" r="2.2"/>
+        </svg>
+      </div>
+      <div>
+        <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
+          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v4.0</span>
+        </h1>
+        <p class="text-xs text-amber-100/70 hidden sm:block">
+          Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing, handwriting, maths, music, crafts and braille
+        </p>
+      </div>
+    </div>
+
+    <!-- FOUR TOP-LEVEL STUDIO MODES -->
+    <div class="flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
+      <button id="mode-guided-btn" class="brass-btn active px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
+        <span>🧭</span> Plates &amp; Drafting
+      </button>
+      <button id="mode-perspective-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
+        <span>🏛️</span> Perspective Lessons
+      </button>
+      <button id="mode-generators-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
+        <span>⚙️</span> Pattern Generators
+      </button>
+      <button id="mode-paper-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph paper, writing paper, music, craft and planning templates">
+        <span>📐</span> Paper &amp; Templates
+      </button>
+    </div>
+
+    <!-- SVG & PDF EXPORT ACTIONS -->
+    <div class="flex flex-wrap items-center gap-1.5">
+      <button id="btn-export-svg" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Vector SVG">
+        Save SVG
+      </button>
+      <button id="btn-export-pattern-pdf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Pattern Sheet PDF">
+        Pattern PDF
+      </button>
+      <button id="btn-export-lesson-pdf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Step-by-Step Lesson PDF">
+        Lesson PDF
+      </button>
+      <button id="btn-export-ai" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Adobe Illustrator (.ai, PDF-compatible) vector file">
+        Save AI
+      </button>
+      <button id="btn-export-dxf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download a DXF drawing (millimetres, with layers) for CAD, laser cutters and cutting machines">
+        DXF
+      </button>
+      <button id="btn-export-png" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download a 300 dpi PNG image">
+        PNG
+      </button>
+      <button id="btn-worksheet" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech hidden xl:flex items-center gap-1 border-amber-300/60" title="Download a practice sheet PDF: the construction in light grey to trace over">
+        <span>📄</span> Print Sheet
+      </button>
+      <button id="btn-braille" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech hidden" title="Save braille files: print PDF, BRF and PEF for embossers, or tactile graphics for swell paper">Braille files</button>
+      <span class="text-amber-500/40">|</span>
+      <button id="btn-save-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Save every setting to an .atelier.json file (Ctrl+S)">Save settings</button>
+      <button id="btn-open-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Open an .atelier.json settings file (Ctrl+O)">Open</button>
+      <button id="btn-access" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Keyboard shortcuts, high contrast and larger text">Aa</button>
+      <input id="open-settings-file" type="file" accept=".json,application/json" class="hidden" />
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="flex-1 flex overflow-hidden relative z-10 pointer-events-auto">
+
+    <!-- LEFT SIDEBAR: 60 PLATE CATALOG / PERSPECTIVE LESSONS / 8 GENERATORS -->
+    <aside id="catalog-sidebar" class="wood-panel border-r w-72 shrink-0 flex flex-col z-20 absolute lg:static inset-y-0 left-0 transform -translate-x-full lg:translate-x-0 transition-transform duration-200 pointer-events-auto">
+      <div class="p-3 border-b border-amber-500/25 flex items-center justify-between">
+        <span id="sidebar-left-title" class="font-display text-xs tracking-widest uppercase text-amber-300">48 Plates</span>
+        <span id="catalog-count-badge" class="font-mono-tech text-[11px] text-amber-200/60">PLATE I–XLVIII</span>
+      </div>
+
+      <!-- Search Input -->
+      <div id="plate-search-wrap" class="px-2.5 pt-2">
+        <input id="pattern-search" type="text" placeholder="Search plates (e.g. rosette, 4.8.8, Yantra)..." class="w-full bg-stone-950/80 border border-amber-500/30 rounded px-2.5 py-1 text-xs text-amber-100 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 font-mono-tech" />
+      </div>
+
+      <!-- Filter Pills -->
+      <div id="plate-filter-wrap" class="px-2.5 py-2 grid grid-cols-3 gap-1 border-b border-amber-500/20 text-[10px] font-mono-tech">
+        <button data-filter="all" class="filter-pill brass-btn active py-1 rounded">All</button>
+        <button data-filter="sacred" class="filter-pill brass-btn py-1 rounded">Sacred</button>
+        <button data-filter="classical" class="filter-pill brass-btn py-1 rounded">Classical</button>
+        <button data-filter="islamic6" class="filter-pill brass-btn py-1 rounded">6/12×</button>
+        <button data-filter="islamic8" class="filter-pill brass-btn py-1 rounded">8/16×</button>
+        <button data-filter="complex" class="filter-pill brass-btn py-1 rounded">Girih+</button>
+      </div>
+
+      <!-- Paper template search and categories (Paper mode) -->
+      <div id="paper-filter-wrap" class="hidden px-2.5 py-2 space-y-1.5 border-b border-amber-500/20">
+        <input id="paper-search" type="text" placeholder="Search templates (e.g. hex, music, calendar)..." class="w-full bg-stone-950/80 border border-amber-500/30 rounded px-2.5 py-1 text-xs text-amber-100 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 font-mono-tech" aria-label="Search templates" />
+        <select id="paper-cat" class="w-full bg-stone-950 border border-amber-500/40 rounded px-2 py-1 text-xs font-mono-tech text-amber-100" aria-label="Template category"></select>
+      </div>
+
+      <!-- Pattern / Lesson List -->
+      <div id="pattern-list" class="flex-1 overflow-y-auto p-2 space-y-1.5">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </aside>
+
+    <!-- CENTER DRAFTING TABLE STAGE -->
+    <main class="flex-1 flex flex-col p-2 sm:p-4 overflow-hidden relative">
+
+      <!-- TOP FLOATING HUD: BRASS CALIPER RATIO, METRIC SCALE & SUB-MODE TOOLBAR -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2 px-1 z-10">
+        <div class="wood-panel border rounded-lg px-3 py-1.5 flex flex-wrap items-center gap-3 text-xs font-mono-tech">
+          <div class="flex items-center gap-1.5">
+            <span id="hud-l1" class="text-amber-400">Scale:</span>
+            <span id="hud-radius" class="text-amber-100 font-semibold">45.0 mm (4.5 cm)</span>
+          </div>
+          <span class="text-amber-500/40">|</span>
+          <div class="flex items-center gap-1.5">
+            <span id="hud-l2" class="text-amber-400">Angle/δ:</span>
+            <span id="hud-angle" class="text-amber-100 font-semibold">60.0°</span>
+          </div>
+          <span class="text-amber-500/40">|</span>
+          <div class="flex items-center gap-1.5">
+            <span id="hud-l3" class="text-amber-400">Metric/Ratio:</span>
+            <span id="hud-ratio" class="text-emerald-300 font-semibold">√3 ≈ 1.732</span>
+          </div>
+          <span class="text-amber-500/40 hidden md:inline">|</span>
+          <div class="hidden md:flex items-center gap-1.5">
+            <span id="hud-l4" class="text-amber-400">Mode Info:</span>
+            <span id="hud-symmetry" class="text-amber-100">6-Fold</span>
+          </div>
+        </div>
+
+        <!-- PLATE GUIDED VS COMPASS SANDBOX SUB-TOGGLE (VISIBLE IN 60 PLATES MODE) -->
+        <div id="plate-submode-bar" class="wood-panel border rounded-lg px-2 py-1 flex items-center gap-1 text-xs font-mono-tech">
+          <button id="submode-guided" class="brass-btn active px-2 py-0.5 rounded">Guided Steps</button>
+          <button id="submode-practice" class="brass-btn px-2 py-0.5 rounded">Compass &amp; Sandbox</button>
+        </div>
+
+        <!-- INTERACTIVE PRACTICE TOOLBAR (VISIBLE WHEN COMPASS & SANDBOX ACTIVE) -->
+        <div id="practice-toolbar" class="hidden wood-panel border rounded-lg px-2.5 py-1 flex items-center gap-1.5 text-xs font-mono-tech">
+          <button id="tool-compass" class="brass-btn active px-2.5 py-1 rounded flex items-center gap-1" title="Place needle & drag radius to swing arc">
+            <span>🧭</span> Compass
+          </button>
+          <button id="tool-line" class="brass-btn px-2.5 py-1 rounded flex items-center gap-1" title="Connect two snapped intersections">
+            <span>📏</span> Straightedge
+          </button>
+          <button id="tool-undo" class="brass-btn px-2.5 py-1 rounded" title="Undo last stroke (Ctrl+Z)">↩</button>
+          <button id="tool-redo" class="brass-btn px-2.5 py-1 rounded" title="Redo stroke (Ctrl+Y)">↪</button>
+          <button id="tool-clear-user" class="brass-btn px-2.5 py-1 rounded text-rose-300" title="Clear user strokes">Clear</button>
+          <label class="flex items-center gap-1 ml-1 cursor-pointer text-[11px] text-amber-200">
+            <input type="checkbox" id="toggle-loupe" checked class="accent-amber-500">
+            Loupe
+          </label>
+          <label class="flex items-center gap-1 ml-1 cursor-pointer text-[11px] text-emerald-300">
+            <input type="checkbox" id="toggle-sandbox" class="accent-emerald-500">
+            Free Sandbox
+          </label>
+        </div>
+      </div>
+
+      <!-- PARCHMENT CANVAS CONTAINER -->
+      <div id="canvas-wrapper" class="flex-1 parchment-stage rounded-xl relative overflow-hidden flex items-center justify-center pointer-events-auto">
+        <canvas id="drafting-canvas" class="w-full h-full block cursor-crosshair relative z-0 pointer-events-auto"></canvas>
+
+        <!-- GUIDED STEP OVERLAY CARD (BOTTOM OF PARCHMENT) -->
+        <div id="step-guide-card" class="absolute bottom-3 left-3 right-3 sm:left-5 sm:right-5 bg-[#261910]/95 border border-amber-400/50 rounded-xl p-3 sm:px-4 sm:py-3 shadow-2xl backdrop-blur-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 z-20 pointer-events-auto">
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 mb-0.5">
+              <span id="step-badge" class="font-mono-tech text-[11px] px-2 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-amber-300">
+                STEP 1 OF 5
+              </span>
+              <h3 id="step-title" class="font-display text-sm sm:text-base text-amber-100 truncate">
+                The Central Monad
+              </h3>
+            </div>
+            <p id="step-desc" class="text-xs sm:text-sm text-amber-100/85 leading-snug">
+              Set compass to R = 45.0 mm (4.5 cm). Place needle at center origin and scribe the primary circle.
+            </p>
+            <p id="practice-feedback" class="hidden font-mono-tech text-[11px] text-emerald-300 mt-1">
+              Interactive Practice: Snap to vertices and drag compass or straightedge.
+            </p>
+          </div>
+
+          <!-- PLAYBACK & STEP CONTROLS -->
+          <div class="flex items-center gap-1.5 shrink-0 self-end sm:self-center">
+            <button id="btn-prev-step" class="brass-btn px-2.5 py-1.5 rounded font-mono-tech text-xs" title="Previous Step">◀</button>
+            <button id="btn-play-pause" class="brass-btn px-3 py-1.5 rounded font-mono-tech text-xs flex items-center gap-1" title="Auto-Animate Steps">
+              <span id="play-icon">▶</span> <span id="play-label">Animate</span>
+            </button>
+            <button id="btn-next-step" class="brass-btn px-2.5 py-1.5 rounded font-mono-tech text-xs" title="Next Step">▶</button>
+            <button id="btn-complete-all" class="brass-btn px-2.5 py-1.5 rounded font-mono-tech text-xs" title="Jump to Completed View">Final</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR: MODE CONTROLS, GENERATORS, PERSPECTIVE, STRAPWORK & ILLUMINATION -->
+    <aside class="wood-panel border-l w-80 shrink-0 flex flex-col overflow-y-auto p-3 space-y-4 z-20 hidden md:flex pointer-events-auto">
+
+      <!-- PAPER & TEMPLATES CONTROLS (VISIBLE IN PAPER MODE) -->
+      <section id="paper-controls-panel" class="hidden space-y-2.5 border-b border-amber-500/30 pb-3 bg-amber-950/20 p-2.5 rounded-lg border">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">📐 Paper &amp; Templates</h2>
+          <span id="paper-no-badge" class="font-mono-tech text-xs text-emerald-300">No. 1</span>
+        </div>
+        <div id="paper-info" class="paper-info"></div>
+        <div class="paper-row">
+          <button id="paper-zoom-out" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom out (-)">−</button>
+          <button id="paper-zoom-fit" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Fit the page (0)">Fit</button>
+          <button id="paper-zoom-in" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom in (+)">+</button>
+          <span id="paper-zoom-val" class="font-mono-tech text-[11px] text-amber-200/80">100%</span>
+          <span class="flex-1"></span>
+          <button id="paper-page-prev" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Previous page (Page Up)">◀</button>
+          <span id="paper-page-val" class="font-mono-tech text-[11px] text-amber-200/80">1 / 1</span>
+          <button id="paper-page-next" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Next page (Page Down)">▶</button>
+        </div>
+        <div class="paper-row">
+          <button id="paper-reset" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Put this template's settings back to their defaults">Reset template</button>
+          <button id="paper-undo" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Undo the last change (Ctrl+Z)">↩ Undo</button>
+          <button id="paper-redo" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Redo (Ctrl+Y)">↪ Redo</button>
+        </div>
+        <p class="text-[11px] text-amber-100/65 italic leading-tight">Drag the page to move it; use the mouse wheel to zoom. Every slider has a box beside it for typing an exact value.</p>
+        <div id="paper-params" class="space-y-1.5"></div>
+      </section>
+
+      <!-- PERSPECTIVE ATELIER CONTROLS (VISIBLE IN PERSPECTIVE MODE) -->
+      <section id="perspective-controls-panel" class="hidden space-y-2.5 border-b border-amber-500/30 pb-3 bg-amber-950/20 p-2.5 rounded-lg border">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">🏛️ Perspective Sightlines</h2>
+          <span id="persp-horizon-readout" class="font-mono-tech text-[11px] text-emerald-300">HL: 0.0 cm</span>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-0.5">
+            <span>Horizon Line Height (HL):</span>
+            <span id="persp-hl-val" class="font-mono-tech text-amber-300">0 mm (0.0 cm)</span>
+          </div>
+          <input type="range" id="persp-hl-slider" min="-55" max="55" step="1" value="0" class="w-full">
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-0.5">
+            <span>Vanishing Point Spread (VP):</span>
+            <span id="persp-vp-val" class="font-mono-tech text-amber-300">68.0 mm</span>
+          </div>
+          <input type="range" id="persp-vp-slider" min="30" max="95" step="1" value="68" class="w-full">
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-0.5">
+            <span>Tilt / Zenith-Nadir Angle:</span>
+            <span id="persp-tilt-val" class="font-mono-tech text-amber-300">24.0°</span>
+          </div>
+          <input type="range" id="persp-tilt-slider" min="-55" max="55" step="1" value="24" class="w-full">
+        </div>
+
+        <div class="space-y-1 pt-1 text-xs">
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Show Horizon, VPs &amp; Diagonals</span>
+            <input type="checkbox" id="toggle-persp-guides" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Drag VPs &amp; Horizon on Canvas</span>
+            <input type="checkbox" id="toggle-persp-drag" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+        <p class="text-[11px] text-amber-100/65 italic">
+          Tip: Drag the gold VP handles or Horizon line directly on the parchment to test spatial foreshortening.
+        </p>
+      </section>
+
+      <!-- 8 PATTERN GENERATORS LAB CONTROLS (VISIBLE IN GENERATORS MODE) -->
+      <section id="generators-controls-panel" class="hidden space-y-2.5 border-b border-amber-500/30 pb-3 bg-amber-950/20 p-2.5 rounded-lg border">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">⚙️ Generator Parameters</h2>
+          <span id="gen-active-badge" class="font-mono-tech text-[11px] text-emerald-300">ROSE / TROCHOID</span>
+        </div>
+
+        <!-- 1. Rose & Epitrochoid / Hypotrochoid Controls -->
+        <div id="gen-params-rose" class="gen-param-group space-y-2 text-xs">
+          <div class="grid grid-cols-2 gap-1">
+            <button data-rose-kind="rose" class="rose-kind-btn brass-btn active py-1 rounded font-mono-tech text-[11px]">Rose r=a·cos(kθ)</button>
+            <button data-rose-kind="hypotrochoid" class="rose-kind-btn brass-btn py-1 rounded font-mono-tech text-[11px]">Hypotrochoid</button>
+            <button data-rose-kind="epitrochoid" class="rose-kind-btn brass-btn py-1 rounded font-mono-tech text-[11px]">Epitrochoid</button>
+            <button data-rose-kind="maurer" class="rose-kind-btn brass-btn py-1 rounded font-mono-tech text-[11px]">Maurer + Star</button>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Rose k / Maurer n / trochoid R &divide; r:</span><span id="rose-k-val" class="font-mono-tech text-amber-300">5</span></div>
+            <input type="range" id="rose-k-slider" min="1" max="16" step="0.5" value="5" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Maurer step d (&deg;) / trochoid pen distance (% of r):</span><span id="rose-d-val" class="font-mono-tech text-amber-300">71.0°</span></div>
+            <input type="range" id="rose-d-slider" min="5" max="175" step="1" value="71" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Rotated copies (final stage):</span><span id="rose-phase-val" class="font-mono-tech text-amber-300">1 copy</span></div>
+            <input type="range" id="rose-phase-slider" min="1" max="12" step="1" value="1" class="w-full">
+          </div>
+        </div>
+
+        <!-- 2. Celtic Knots & Plaitwork Controls -->
+        <div id="gen-params-celtic" class="gen-param-group hidden space-y-2 text-xs">
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <div class="flex justify-between mb-0.5"><span>Rows:</span><span id="celtic-rows-val" class="font-mono-tech text-amber-300">4</span></div>
+              <input type="range" id="celtic-rows-slider" min="2" max="8" step="1" value="4" class="w-full">
+            </div>
+            <div>
+              <div class="flex justify-between mb-0.5"><span>Cols:</span><span id="celtic-cols-val" class="font-mono-tech text-amber-300">4</span></div>
+              <input type="range" id="celtic-cols-slider" min="2" max="8" step="1" value="4" class="w-full">
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Break-line pattern:</span><span id="celtic-strands-val" class="font-mono-tech text-amber-300">Frame</span></div>
+            <input type="range" id="celtic-strands-slider" min="1" max="4" step="1" value="2" class="w-full">
+          </div>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Over-Under Ribbon Breaks</span>
+            <input type="checkbox" id="celtic-weave-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+
+        <!-- 3. Truchet Tiles & Quarter-Circle Mazes Controls -->
+        <div id="gen-params-truchet" class="gen-param-group hidden space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Grid Matrix (N×N):</span><span id="truchet-grid-val" class="font-mono-tech text-amber-300">6×6</span></div>
+            <input type="range" id="truchet-grid-slider" min="3" max="14" step="1" value="6" class="w-full">
+          </div>
+          <div class="grid grid-cols-2 gap-1 font-mono-tech text-[11px]">
+            <button data-truchet-mode="arcs" class="truchet-mode-btn brass-btn active py-1 rounded">Quarter-Arcs</button>
+            <button data-truchet-mode="smith" class="truchet-mode-btn brass-btn py-1 rounded">Smith Weave</button>
+            <button data-truchet-mode="diagonals" class="truchet-mode-btn brass-btn py-1 rounded">Diagonals</button>
+            <button data-truchet-mode="multiscale" class="truchet-mode-btn brass-btn py-1 rounded">Multi-Scale</button>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Lattice Seed:</span><span id="truchet-seed-val" class="font-mono-tech text-amber-300">108</span></div>
+            <input type="range" id="truchet-seed-slider" min="1" max="999" step="1" value="108" class="w-full">
+          </div>
+        </div>
+
+        <!-- 4. Aperiodic & Quasi-Crystalline Tilings (Penrose / Girih) Controls -->
+        <div id="gen-params-penrose" class="gen-param-group hidden space-y-2 text-xs">
+          <div class="grid grid-cols-2 gap-1 font-mono-tech text-[11px]">
+            <button data-penrose-kind="rhombus" class="penrose-kind-btn brass-btn active py-1 rounded">Thick/Thin Rhombi</button>
+            <button data-penrose-kind="kitedart" class="penrose-kind-btn brass-btn py-1 rounded">Kite &amp; Dart</button>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Inflation Depth:</span><span id="penrose-iter-val" class="font-mono-tech text-amber-300">3</span></div>
+            <input type="range" id="penrose-iter-slider" min="1" max="5" step="1" value="3" class="w-full">
+          </div>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Girih Matching Strapwork</span>
+            <input type="checkbox" id="penrose-girih-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+
+        <!-- 5. Chladni & Cymatic Nodal Figures Controls -->
+        <div id="gen-params-chladni" class="gen-param-group hidden space-y-2 text-xs">
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <div class="flex justify-between mb-0.5"><span>Mode m:</span><span id="chladni-m-val" class="font-mono-tech text-amber-300">3</span></div>
+              <input type="range" id="chladni-m-slider" min="1" max="9" step="1" value="3" class="w-full">
+            </div>
+            <div>
+              <div class="flex justify-between mb-0.5"><span>Mode n:</span><span id="chladni-n-val" class="font-mono-tech text-amber-300">5</span></div>
+              <input type="range" id="chladni-n-slider" min="1" max="9" step="1" value="5" class="w-full">
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-1 font-mono-tech text-[11px]">
+            <button data-chladni-shape="square" class="chladni-shape-btn brass-btn active py-1 rounded">Square</button>
+            <button data-chladni-shape="circle" class="chladni-shape-btn brass-btn py-1 rounded">Circular</button>
+            <button data-chladni-shape="octagon" class="chladni-shape-btn brass-btn py-1 rounded">Octagon</button>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Nodal Line Sharpness:</span><span id="chladni-sharp-val" class="font-mono-tech text-amber-300">0.08</span></div>
+            <input type="range" id="chladni-sharp-slider" min="0.02" max="0.22" step="0.01" value="0.08" class="w-full">
+          </div>
+        </div>
+
+        <!-- 6. Phyllotaxis & Fibonacci Spirals Controls -->
+        <div id="gen-params-phyllo" class="gen-param-group hidden space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Florets / Nodes:</span><span id="phyllo-count-val" class="font-mono-tech text-amber-300">180</span></div>
+            <input type="range" id="phyllo-count-slider" min="36" max="420" step="6" value="180" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Divergence Angle (°):</span><span id="phyllo-angle-val" class="font-mono-tech text-amber-300">137.508°</span></div>
+            <input type="range" id="phyllo-angle-slider" min="90" max="180" step="0.008" value="137.508" class="w-full">
+          </div>
+          <div class="flex gap-1">
+            <button id="phyllo-golden-btn" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-[10px]">Golden 137.508°</button>
+            <button id="phyllo-144-btn" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-[10px]">144.0° Star</button>
+          </div>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Parastichy Spiral Arms</span>
+            <input type="checkbox" id="phyllo-spirals-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+
+        <!-- 7. Kaleidoscopic & Dihedral Symmetry (Dn & Wallpaper) Controls -->
+        <div id="gen-params-kaleido" class="gen-param-group hidden space-y-2 text-xs">
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Symmetry Order (n):</span><span id="kaleido-n-val" class="font-mono-tech text-amber-300">8</span></div>
+            <input type="range" id="kaleido-n-slider" min="3" max="24" step="1" value="8" class="w-full">
+          </div>
+          <div class="grid grid-cols-2 gap-1 font-mono-tech text-[11px]">
+            <button data-kaleido-mode="dihedral" class="kaleido-mode-btn brass-btn active py-1 rounded">Dihedral Dₙ Mirror</button>
+            <button data-kaleido-mode="wallpaper" class="kaleido-mode-btn brass-btn py-1 rounded">Wallpaper p4m</button>
+          </div>
+          <div>
+            <div class="flex justify-between mb-0.5"><span>Wedge Complexity:</span><span id="kaleido-comp-val" class="font-mono-tech text-amber-300">5</span></div>
+            <input type="range" id="kaleido-comp-slider" min="2" max="10" step="1" value="5" class="w-full">
+          </div>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Show Mirror / Sector Lines</span>
+            <input type="checkbox" id="kaleido-lines-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+        <div id="gen-params-ext" class="gen-param-group hidden space-y-2 text-xs"></div>
+      </section>
+
+      <!-- LISSAJOUS & HARMONIC LAB PANEL (VISIBLE IN LISSAJOUS MODE) -->
+      <section id="lissajous-controls-panel" class="hidden space-y-2.5 border-b border-amber-500/30 pb-3 bg-amber-950/20 p-2.5 rounded-lg border">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">〰️ Lissajous &amp; Harmonic Lab</h2>
+          <span id="liss-ratio-badge" class="font-mono-tech text-xs text-emerald-300">3 : 4</span>
+        </div>
+
+        <div>
+          <label class="text-[11px] text-amber-100/75 block mb-1">Harmonic Interval Preset:</label>
+          <select id="liss-preset-select" class="w-full bg-stone-950 border border-amber-500/40 rounded px-2 py-1 text-xs font-mono-tech text-amber-100">
+            <option value="1,1,90">1:1 — Unison Circle (90°)</option>
+            <option value="1,2,0">1:2 — Octave Figure-8 (0°)</option>
+            <option value="2,3,45">2:3 — Perfect Fifth (45°)</option>
+            <option value="3,4,45" selected>3:4 — Perfect Fourth (45°)</option>
+            <option value="3,5,30">3:5 — Major Sixth (30°)</option>
+            <option value="4,5,60">4:5 — Major Third (60°)</option>
+            <option value="5,6,45">5:6 — Minor Third (45°)</option>
+            <option value="5,8,45">5:8 — Golden Ratio φ Approx (45°)</option>
+            <option value="7,8,22.5">7:8 — Septimal Whole Tone (22.5°)</option>
+            <option value="8,9,45">8:9 — Pythagorean Tone (45°)</option>
+            <option value="12,13,30">12:13 — Complex Woven Crown (30°)</option>
+            <option value="16,15,45">16:15 — Hyper-Dense Rosette (45°)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <div class="flex justify-between text-[11px] mb-0.5">
+              <span>X-Freq (a):</span>
+              <span id="liss-a-val" class="font-mono-tech text-amber-300">3</span>
+            </div>
+            <input type="range" id="liss-a-slider" min="1" max="24" step="1" value="3" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] mb-0.5">
+              <span>Y-Freq (b):</span>
+              <span id="liss-b-val" class="font-mono-tech text-amber-300">4</span>
+            </div>
+            <input type="range" id="liss-b-slider" min="1" max="24" step="1" value="4" class="w-full">
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-[11px] mb-0.5">
+            <span>Phase Shift (δ):</span>
+            <span id="liss-phase-val" class="font-mono-tech text-amber-300">45°</span>
+          </div>
+          <input type="range" id="liss-phase-slider" min="0" max="360" step="1" value="45" class="w-full">
+        </div>
+
+        <div>
+          <div class="flex justify-between text-[11px] mb-0.5">
+            <span>Pendulum Damping (γ):</span>
+            <span id="liss-damp-val" class="font-mono-tech text-amber-300">0.000</span>
+          </div>
+          <input type="range" id="liss-damp-slider" min="0" max="0.035" step="0.001" value="0" class="w-full">
+        </div>
+
+        <div>
+          <div class="flex justify-between text-[11px] mb-0.5">
+            <span>Guilloché Rotary Overtone:</span>
+            <span id="liss-overtone-val" class="font-mono-tech text-amber-300">0%</span>
+          </div>
+          <input type="range" id="liss-overtone-slider" min="0" max="0.45" step="0.01" value="0" class="w-full">
+        </div>
+
+        <div class="space-y-1 pt-1 text-xs">
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Continuous Phase Drift</span>
+            <input type="checkbox" id="toggle-liss-drift" class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
+            <span>Margin Phase Wheels &amp; Beams</span>
+            <input type="checkbox" id="toggle-liss-wheels" checked class="accent-amber-500 w-3.5 h-3.5">
+          </label>
+        </div>
+      </section>
+
+      <!-- 1. FAMILY TREE VARIATIONS & N-FOLD SYMMETRY (60 PLATES) -->
+      <section id="geometry-variations-panel" class="space-y-2 border-b border-amber-500/20 pb-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">1. Variations &amp; Symmetry</h2>
+          <span id="fold-readout" class="font-mono-tech text-xs text-amber-200">6-Fold</span>
+        </div>
+
+        <div class="space-y-1">
+          <label class="text-xs text-amber-100/75 block">Historical Family Preset:</label>
+          <div id="variation-buttons" class="grid grid-cols-1 gap-1">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div id="nfold-control-group" class="pt-1"><div id="nfold-wrap">
+          <div class="flex justify-between text-xs mb-1">
+            <span class="text-amber-100/80">Symmetry Divisions (N-Fold):</span>
+            <span class="font-mono-tech text-amber-300" id="nfold-val">6</span>
+          </div>
+          <input type="range" id="nfold-slider" min="3" max="36" step="1" value="6" class="w-full">
+          <div class="flex justify-between font-mono-tech text-[10px] text-amber-200/60 mt-0.5">
+            <span>3</span><span>6</span><span>10</span><span>12</span><span>16</span><span>24</span><span>36</span>
+          </div>
+        </div></div>
+
+        <div id="hankin-panel" class="hidden pt-2 space-y-1.5">
+          <div class="text-[11px] text-amber-100/70 leading-snug">Hankin construction: rays leave each edge midpoint at the contact angle &theta; and cross inside the tile. &delta; opens the rays into a double line.</div>
+          <div>
+            <div class="flex justify-between text-xs mb-0.5"><span class="text-amber-100/80">Contact angle &theta;:</span><span id="theta-val" class="font-mono-tech text-amber-300">60.0&deg;</span></div>
+            <input type="range" id="theta-slider" min="10" max="85" step="0.5" value="60" class="w-full">
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-0.5"><span class="text-amber-100/80">Ray offset &delta; (edge lengths):</span><span id="delta-val" class="font-mono-tech text-amber-300">0.00</span></div>
+            <input type="range" id="delta-slider" min="0" max="0.3" step="0.01" value="0" class="w-full">
+          </div>
+          <button id="hankin-reset" class="brass-btn w-full py-1 rounded text-[11px] font-mono-tech">Reset to the variation's &theta; and &delta;</button>
+        </div>
+      </section>
+
+      <!-- 2. STRAPWORK INTERLACE & CONSTRUCTION LAYERS -->
+      <section id="drafting-panel" class="space-y-2.5 border-b border-amber-500/20 pb-3">
+        <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">2. Drafting &amp; Strapwork</h2>
+
+        <div>
+          <div class="flex justify-between text-xs mb-1">
+            <span class="text-amber-100/80">Construction Guide Opacity:</span>
+            <span id="guide-opacity-val" class="font-mono-tech text-amber-300">75%</span>
+          </div>
+          <input type="range" id="guide-opacity-slider" min="0" max="100" value="75" class="w-full">
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-1">
+            <span class="text-amber-100/80">Compass / Step Swing Speed:</span>
+            <span id="speed-val" class="font-mono-tech text-amber-300">1.0x</span>
+          </div>
+          <input type="range" id="speed-slider" min="0.4" max="2.5" step="0.1" value="1.0" class="w-full">
+        </div>
+
+        <div class="space-y-1.5 pt-1 text-xs">
+          <label class="flex items-center justify-between bg-stone-950/50 px-2.5 py-1.5 rounded border border-amber-500/20 cursor-pointer hover:border-amber-400/50">
+            <span>Woven Strapwork ("Over-Under")</span>
+            <input type="checkbox" id="toggle-strapwork" class="accent-amber-500 w-4 h-4">
+          </label>
+
+          <label class="flex items-center justify-between bg-stone-950/50 px-2.5 py-1.5 rounded border border-amber-500/20 cursor-pointer hover:border-amber-400/50">
+            <span>Dual Tessellation Sub-Grid</span>
+            <input type="checkbox" id="toggle-dual" class="accent-amber-500 w-4 h-4">
+          </label>
+
+          <label class="flex items-center justify-between bg-stone-950/50 px-2.5 py-1.5 rounded border border-amber-500/20 cursor-pointer hover:border-amber-400/50">
+            <span>Brass Compass &amp; Ruler Overlay</span>
+            <input type="checkbox" id="toggle-instruments" checked class="accent-amber-500 w-4 h-4">
+          </label>
+        </div>
+      </section>
+
+      <!-- 3. INK & MANUSCRIPT ILLUMINATION PALETTE -->
+      <section id="ink-panel" class="space-y-2.5 border-b border-amber-500/20 pb-3">
+        <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">3. Ink &amp; Illumination</h2>
+
+        <div>
+          <span class="text-xs text-amber-100/75 block mb-1">Drafting Ink Pigment:</span>
+          <div class="grid grid-cols-4 gap-1.5 font-mono-tech text-[11px]">
+            <button data-ink="#241f1c" class="ink-btn brass-btn active py-1 rounded flex flex-col items-center gap-0.5">
+              <span class="w-3 h-3 rounded-full bg-[#241f1c] border border-amber-200/50"></span>Iron
+            </button>
+            <button data-ink="#5c3818" class="ink-btn brass-btn py-1 rounded flex flex-col items-center gap-0.5">
+              <span class="w-3 h-3 rounded-full bg-[#5c3818] border border-amber-200/50"></span>Sepia
+            </button>
+            <button data-ink="#16355c" class="ink-btn brass-btn py-1 rounded flex flex-col items-center gap-0.5">
+              <span class="w-3 h-3 rounded-full bg-[#16355c] border border-amber-200/50"></span>Prussian
+            </button>
+            <button data-ink="#731d22" class="ink-btn brass-btn py-1 rounded flex flex-col items-center gap-0.5">
+              <span class="w-3 h-3 rounded-full bg-[#731d22] border border-amber-200/50"></span>Carmine
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <span class="text-xs text-amber-100/75 block mb-1">Manuscript Illumination Fill:</span>
+          <div class="grid grid-cols-3 gap-1.5 font-mono-tech text-[11px]">
+            <button data-illum="none" class="illum-btn brass-btn active py-1 rounded">Parchment</button>
+            <button data-illum="lapis" class="illum-btn brass-btn py-1 rounded text-sky-300">Lapis &amp; Gold</button>
+            <button data-illum="emerald" class="illum-btn brass-btn py-1 rounded text-emerald-300">Malachite</button>
+            <button data-illum="vermilion" class="illum-btn brass-btn py-1 rounded text-rose-300">Vermilion</button>
+            <button data-illum="turquoise" class="illum-btn brass-btn py-1 rounded text-teal-300">Turquoise</button>
+            <button data-illum="royal" class="illum-btn brass-btn py-1 rounded text-amber-300">Alhambra</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ARCHITECTURAL TESSELLATION TILING -->
+      <section id="tessellation-panel" class="space-y-2">
+        <div class="flex items-center justify-between">
+          <h2 class="font-display text-xs tracking-wider uppercase text-amber-300">4. Wall Tessellation</h2>
+          <span class="font-mono-tech text-[11px] text-amber-200/70">Repeat Grid</span>
+        </div>
+        <div class="grid grid-cols-3 gap-1.5 font-mono-tech text-xs">
+          <button data-tile="1" class="tile-btn brass-btn active py-1.5 rounded">1×1 Single</button>
+          <button data-tile="3" class="tile-btn brass-btn py-1.5 rounded">3×3 Panel</button>
+          <button data-tile="5" class="tile-btn brass-btn py-1.5 rounded">5×5 Wall</button>
+        </div>
+        <p class="text-[11px] text-amber-100/65 italic leading-tight">
+          Tiles the active motif seamlessly across the drafting parchment.
+        </p>
+      </section>
+
+    </aside>
+  </div>
+
+  <!-- MOBILE DRAWER FOR RIGHT CONTROLS -->
+  <div class="md:hidden wood-panel border-t px-3 py-2 flex items-center justify-between gap-2 text-xs font-mono-tech shrink-0">
+    <div class="flex items-center gap-2">
+      <span>Guides:</span>
+      <input type="range" id="mobile-guide-slider" min="0" max="100" value="75" class="w-20">
+    </div>
+    <button id="mobile-strap-btn" class="brass-btn px-2 py-1 rounded">Weave</button>
+    <button id="mobile-illum-btn" class="brass-btn px-2 py-1 rounded">Illuminate</button>
+    <button id="mobile-tile-btn" class="brass-btn px-2 py-1 rounded">Tile 3×3</button>
+  </div>
+
+  <!-- HIDDEN PRINT WORKSHEET CONTAINER -->
+  <div id="print-area" class="hidden pointer-events-none"></div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toast-box" class="fixed top-16 left-1/2 -translate-x-1/2 bg-stone-950/95 border border-amber-400 text-amber-200 px-4 py-2 rounded-lg shadow-2xl font-mono-tech text-xs z-50 opacity-0 pointer-events-none transition-opacity duration-200">
+  </div>
+

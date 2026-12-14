@@ -1,0 +1,860 @@
+    /**
+     * ============================================================================
+     * V4 PATTERN GENERATORS (wave 3, built on gen-ext.js)
+     * Wallpaper groups, L-systems, mazes and labyrinths, Apollonian gasket,
+     * aperiodic tilings, Hankin playground, kolam, Escher tiles, borders,
+     * op-art, kaleidoscope studio and quilt blocks.
+     * ============================================================================
+     */
+    {
+      const PAT = 'Pattern generators';
+      const SQ3 = Math.sqrt(3);
+      const PAPER = '#fdfaf2';
+      const rotP = (p, a, c) => { const cx = c ? c[0] : 0, cy = c ? c[1] : 0, x = p[0] - cx, y = p[1] - cy, ca = Math.cos(a), sa = Math.sin(a); return [cx + x * ca - y * sa, cy + x * sa + y * ca]; };
+      const reflP = (p, th) => { const c2 = Math.cos(2 * th), s2 = Math.sin(2 * th); return [p[0] * c2 + p[1] * s2, p[0] * s2 - p[1] * c2]; };
+      const addP = (p, q) => [p[0] + q[0], p[1] + q[1]];
+      const subP = (p, q) => [p[0] - q[0], p[1] - q[1]];
+      const mulP = (p, k) => [p[0] * k, p[1] * k];
+      const lerpP = (p, q, t) => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
+      const cen = pts => { let x = 0, y = 0; pts.forEach(p => { x += p[0]; y += p[1]; }); return [x / pts.length, y / pts.length]; };
+      const fmtIn = v => { const w = Math.floor(v + 1e-9), e = Math.round((v - w) * 8); const fr = ['', '⅛', '¼', '⅜', '½', '⅝', '¾', '⅞'][e % 8] || ''; return (e === 8 ? w + 1 : (w || !fr ? w : '')) + (e === 8 ? '' : fr) + ' in'; };
+      // a line family: direction deg, spacing and offset (measured along the normal), clipped to a square of half-size H
+      function lineFamily(deg, sp, off, H) {
+        const a = deg * DEG, d = [Math.cos(a), Math.sin(a)], n = [-d[1], d[0]], out = [], K = Math.ceil(1.5 * H / sp) + 1;
+        for (let k = -K; k <= K; k++) { const o = off + k * sp, p = mulP(n, o); if (Math.abs(o) > 1.5 * H) continue; out.push([p[0] - d[0] * 2 * H, p[1] - d[1] * 2 * H, p[0] + d[0] * 2 * H, p[1] + d[1] * 2 * H]); }
+        return out;
+      }
+      // rotation-centre symbol: 2 = lens, 3 = triangle, 4 = square, 6 = hexagon
+      function rotSymbol(h, p, order, size) {
+        const col = '#9c2f1e';
+        if (order === 2) { h.fillPoly([[p[0] - size * 1.1, p[1]], [p[0], p[1] - size * 0.55], [p[0] + size * 1.1, p[1]], [p[0], p[1] + size * 0.55]], col); return; }
+        const pts = []; for (let i = 0; i < order; i++) { const a = i * TAU / order - Math.PI / 2; pts.push([p[0] + size * Math.cos(a), p[1] + size * Math.sin(a)]); }
+        h.fillPoly(pts, col);
+      }
+
+      /* =========================== WALLPAPER GROUPS =========================== */
+      const I = (u, v) => [u, v];
+      const hexRot = k => p => rotP(p, k * Math.PI / 3);
+      const hexRot3 = k => p => rotP(p, k * 2 * Math.PI / 3);
+      const hexMir = deg => p => reflP(p, deg * DEG);
+      const R2 = [[0, 0, 2], [0.5, 0, 2], [0, 0.5, 2], [0.5, 0.5, 2]];
+      const R4 = [[0, 0, 4], [0.5, 0.5, 4], [0.5, 0, 2], [0, 0.5, 2]];
+      const R3 = [[0, 0, 3], [1 / 3, 1 / 3, 3], [2 / 3, 2 / 3, 3]];
+      const R6 = [[0, 0, 6], [1 / 3, 1 / 3, 3], [2 / 3, 2 / 3, 3], [0.5, 0, 2], [0, 0.5, 2], [0.5, 0.5, 2]];
+      const WG = {
+        p1: { lat: 'obl', orb: 'o', ops: [I], rots: [] },
+        p2: { lat: 'obl', orb: '2222', ops: [I, (u, v) => [-u, -v]], rots: R2 },
+        pm: { lat: 'rect', orb: '**', ops: [I, (u, v) => [-u, v]], mir: (W, H) => [[90, W / 2, 0]], rots: [] },
+        pg: { lat: 'rect', orb: '××', ops: [I, (u, v) => [-u, v + 0.5]], gl: (W, H) => [[90, W / 2, 0]], rots: [] },
+        cm: { lat: 'crect', orb: '*×', centred: true, ops: [I, (u, v) => [-u, v]], mir: (W, H) => [[90, W / 2, 0]], gl: (W, H) => [[90, W / 2, W / 4]], rots: [] },
+        pmm: { lat: 'rect', orb: '*2222', ops: [I, (u, v) => [-u, v], (u, v) => [u, -v], (u, v) => [-u, -v]], mir: (W, H) => [[90, W / 2, 0], [0, H / 2, 0]], rots: R2 },
+        pmg: { lat: 'rect', orb: '22*', ops: [I, (u, v) => [-u, -v], (u, v) => [0.5 - u, v], (u, v) => [0.5 + u, -v]], mir: (W, H) => [[90, W / 2, W / 4]], gl: (W, H) => [[0, H / 2, 0]], rots: R2 },
+        pgg: { lat: 'rect', orb: '22×', ops: [I, (u, v) => [-u, -v], (u, v) => [0.5 - u, 0.5 + v], (u, v) => [0.5 + u, 0.5 - v]], gl: (W, H) => [[90, W / 2, W / 4], [0, H / 2, H / 4]], rots: R2 },
+        cmm: { lat: 'crect', orb: '2*22', centred: true, ops: [I, (u, v) => [-u, v], (u, v) => [u, -v], (u, v) => [-u, -v]], mir: (W, H) => [[90, W / 2, 0], [0, H / 2, 0]], gl: (W, H) => [[90, W / 2, W / 4], [0, H / 2, H / 4]], rots: R2.concat([[0.25, 0.25, 2], [0.75, 0.25, 2], [0.25, 0.75, 2], [0.75, 0.75, 2]]) },
+        p4: { lat: 'sq', orb: '442', ops: [I, (u, v) => [-v, u], (u, v) => [-u, -v], (u, v) => [v, -u]], rots: R4 },
+        p4m: { lat: 'sq', orb: '*442', ops: [I, (u, v) => [-v, u], (u, v) => [-u, -v], (u, v) => [v, -u], (u, v) => [-u, v], (u, v) => [u, -v], (u, v) => [v, u], (u, v) => [-v, -u]], mir: (S) => [[0, S / 2, 0], [90, S / 2, 0], [45, S / Math.SQRT2, 0], [135, S / Math.SQRT2, 0]], gl: (S) => [[45, S / Math.SQRT2, S / (2 * Math.SQRT2)], [135, S / Math.SQRT2, S / (2 * Math.SQRT2)]], rots: R4 },
+        p4g: { lat: 'sq', orb: '4*2', ops: [I, (u, v) => [-v, u], (u, v) => [-u, -v], (u, v) => [v, -u], (u, v) => [0.5 - u, 0.5 + v], (u, v) => [0.5 + u, 0.5 - v], (u, v) => [0.5 + v, 0.5 + u], (u, v) => [0.5 - v, 0.5 - u]], mir: (S) => [[45, S / Math.SQRT2, S / (2 * Math.SQRT2)], [135, S / Math.SQRT2, S / (2 * Math.SQRT2)]], gl: (S) => [[0, S / 2, S / 4], [90, S / 2, S / 4]], rots: R4 },
+        p3: { lat: 'hex', orb: '333', cops: [0, 1, 2].map(hexRot3), rots: R3 },
+        p3m1: { lat: 'hex', orb: '*333', cops: [0, 1, 2].map(hexRot3).concat([30, 90, 150].map(hexMir)), mir: (S) => [[30, S / 2, 0], [90, S / 2, 0], [150, S / 2, 0]], rots: R3 },
+        p31m: { lat: 'hex', orb: '3*3', cops: [0, 1, 2].map(hexRot3).concat([0, 60, 120].map(hexMir)), mir: (S) => [[0, S * SQ3 / 2, 0], [60, S * SQ3 / 2, 0], [120, S * SQ3 / 2, 0]], gl: (S) => [[0, S * SQ3 / 2, S * SQ3 / 4], [60, S * SQ3 / 2, S * SQ3 / 4], [120, S * SQ3 / 2, S * SQ3 / 4]], rots: R3 },
+        p6: { lat: 'hex', orb: '632', cops: [0, 1, 2, 3, 4, 5].map(hexRot), rots: R6 },
+        p6m: { lat: 'hex', orb: '*632', cops: [0, 1, 2, 3, 4, 5].map(hexRot).concat([0, 30, 60, 90, 120, 150].map(hexMir)), mir: (S) => [[0, S * SQ3 / 2, 0], [60, S * SQ3 / 2, 0], [120, S * SQ3 / 2, 0], [30, S / 2, 0], [90, S / 2, 0], [150, S / 2, 0]], rots: R6 }
+      };
+      const WG_LAT = { obl: 'oblique', rect: 'rectangular', crect: 'centred rectangular (rhombic)', sq: 'square', hex: 'hexagonal' };
+      const MOTIFS = {
+        F: () => [[[0, 0], [0, 1], [0.62, 1]], [[0, 0.52], [0.45, 0.52]]],
+        flag: () => [[[0, 0], [0, 1]], [[0, 1], [0.65, 0.82], [0, 0.62]]],
+        comma: () => { const a = []; for (let i = 0; i <= 30; i++) { const t = i / 30, r = 0.42 * (1 - 0.7 * t), th = 5 * t; a.push([0.45 + r * Math.cos(th), 0.5 + r * Math.sin(th)]); } a.push([0.75, 0.05]); return [a]; },
+        leaf: () => { const a = [], b = []; for (let i = 0; i <= 20; i++) { const t = i / 20; a.push([t, 0.32 * Math.sin(Math.PI * t) * (1 - 0.4 * t)]); b.push([t, -0.12 * Math.sin(Math.PI * t)]); } return [a, b.reverse(), [[0.1, 0], [0.55, 0.12]]]; }
+      };
+      defGen({
+        id: 'wallpaper', group: PAT, name: 'Wallpaper Groups (all 17)', subtitle: 'One motif, every way a flat pattern can repeat',
+        blurb: 'Every repeating flat pattern belongs to one of exactly 17 symmetry groups. Pick a group: the motif is copied by its rotations, mirrors (solid red) and glide reflections (dashed red), then repeated across the lattice. Rotation centres: lens 2-fold, triangle 3-fold, square 4-fold, hexagon 6-fold.',
+        params: [
+          gS('group', 'Group (crystallographic name and orbifold)', 'p4m', Object.keys(WG).map(k => [k, `${k} (${WG[k].orb}), ${WG_LAT[WG[k].lat]}`])),
+          gS('motif', 'Motif', 'F', [['F', 'Letter F'], ['flag', 'Flag'], ['comma', 'Comma curl'], ['leaf', 'Leaf']]),
+          gR('cell', 'Cell size (mm)', 22, 10, 45, 1), gR('msize', 'Motif size (% of cell)', 15, 5, 45, 1),
+          gB('elements', 'Show mirrors, glides and rotation centres', true), gB('colour', 'Colour each copy in the cell', true)
+        ],
+        steps: stagesStd(['Lattice', 'Mark the lattice points and one repeat cell.'], ['Motif', 'Place one motif in the cell.'], ['Copies', 'Copy it by every rotation, mirror and glide of the group, inside one cell.'], ['Symmetry', 'Draw the mirrors, glide lines and rotation centres; repeat the cell.'], ['Ink', 'Ink the whole pattern.']),
+        summary: P => `${P.group} (${WG[P.group].orb})`,
+        draw(h, P, st) {
+          const G = WG[P.group], H = h.R, S = P.cell, c = h.c;
+          let A, B;
+          if (G.lat === 'obl') { A = [S, 0]; B = [0.32 * S, 0.86 * S]; }
+          else if (G.lat === 'rect') { A = [S, 0]; B = [0, 0.72 * S]; }
+          else if (G.lat === 'crect') { A = [S, 0]; B = [0, 1.25 * S]; }
+          else if (G.lat === 'sq') { A = [S, 0]; B = [0, S]; }
+          else { A = [S, 0]; B = [S / 2, S * SQ3 / 2]; }
+          const W = A[0], Hc = G.lat === 'hex' ? S * SQ3 / 2 : B[1];
+          const det = A[0] * B[1] - A[1] * B[0];
+          const toC = (u, v) => [u * A[0] + v * B[0], u * A[1] + v * B[1]];
+          const toF = p => [(p[0] * B[1] - p[1] * B[0]) / det, (A[0] * p[1] - A[1] * p[0]) / det];
+          // motif in cartesian, placed at a general position of the cell
+          const base = G.lat === 'hex' ? [0.2 * S, 0.035 * S] : toC(0.24, 0.05), sz = P.msize / 100 * S;
+          const motif = MOTIFS[P.motif]().map(l => l.map(p => [base[0] + p[0] * sz, base[1] + p[1] * sz]));
+          const imgs = [];
+          if (G.cops) G.cops.forEach(f => imgs.push(motif.map(l => l.map(f))));
+          else G.ops.forEach(f => { imgs.push(motif.map(l => l.map(p => { const q = toF(p), r = f(q[0], q[1]); return toC(r[0], r[1]); }))); if (G.centred) imgs.push(motif.map(l => l.map(p => { const q = toF(p), r = f(q[0], q[1]); return toC(r[0] + 0.5, r[1] + 0.5); }))); });
+          // the copies were made about the cell origin; shift so the picture is centred on a cell
+          const shift = toC(-0.5, -0.5);
+          const N = Math.ceil(1.6 * H / Math.min(Math.abs(W), Math.abs(Hc))) + 2;
+          c.save(); h.clipRect(H, H);
+          const cellPoly = [toC(0, 0), toC(1, 0), toC(1, 1), toC(0, 1)].map(p => addP(p, shift));
+          // stage 1: lattice
+          const latPts = []; for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) { const p = addP(toC(m, n), shift); if (Math.abs(p[0]) <= H + 1 && Math.abs(p[1]) <= H + 1) latPts.push(p); }
+          if (st <= 3) { h.guide(0.45, [3, 3]); for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) { const o = toC(m, n); h.poly(cellPoly.map(p => addP(p, o)), true); } h.dots(latPts, 0.45, GUIDE_COLOR); }
+          h.ink(1.1).poly(cellPoly, true);
+          const drawImg = (img, off, i, w) => { if (P.colour && st >= 2) h.colour(['#1f4e8c', '#9c2f1e', '#2f6b3a', '#7a4fa0', '#b5651d', '#1d7a7a', '#8a6d1d', '#5a5a5a'][i % 8], w); else h.ink(w); img.forEach(l => h.poly(l.map(p => addP(addP(p, off), shift)))); };
+          if (st === 1) drawImg(imgs[0], [0, 0], 0, 1.2);
+          if (st === 2) imgs.forEach((img, i) => drawImg(img, [0, 0], i, 1.1));
+          if (st >= 3) for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) { const o = toC(m, n); imgs.forEach((img, i) => drawImg(img, o, i, st >= 4 ? 1 : 0.8)); }
+          if (st >= 3 && P.elements) {
+            const famArgs = G.lat === 'sq' || G.lat === 'hex' ? [S] : [W, Hc];
+            const sh = shift;
+            const famShift = (fam) => fam.map(([deg, sp, off]) => { const a = deg * DEG, n = [-Math.sin(a), Math.cos(a)]; return [deg, sp, off + sh[0] * n[0] + sh[1] * n[1]]; });
+            if (G.mir) { h.colour('#c0392b', 0.9, 0.85); famShift(G.mir(...famArgs)).forEach(f => h.lines(lineFamily(f[0], f[1], f[2], H))); }
+            if (G.gl) { h.colour('#c0392b', 0.8, 0.85); c.setLineDash([2.2 * h.s, 1.6 * h.s]); famShift(G.gl(...famArgs)).forEach(f => h.lines(lineFamily(f[0], f[1], f[2], H))); c.setLineDash([]); }
+            for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) G.rots.forEach(([u, v, o]) => { const p = addP(toC(m + u, n + v), shift); if (Math.abs(p[0]) <= H && Math.abs(p[1]) <= H) rotSymbol(h, p, o, Math.min(1.5, S * 0.06)); });
+          }
+          c.restore();
+          if (st >= 3) h.square(H);
+          const nCopies = imgs.length;
+          return `${P.group}: ${nCopies} cop${nCopies === 1 ? 'y' : 'ies'} of the motif in each cell, ${WG_LAT[G.lat]} lattice${G.mir ? ', mirrors' : ''}${G.gl ? ', glide reflections' : ''}${G.rots.length ? ', rotation centres of order ' + [...new Set(G.rots.map(r => r[2]))].sort().join(' and ') : ''}.`;
+        }
+      });
+
+      /* =========================== L-SYSTEMS =========================== */
+      const LSYS = {
+        snowflake: { name: 'Koch snowflake', axiom: 'F--F--F', rules: 'F=F+F--F+F', angle: 60, depth: 4, draw: 'F' },
+        quadkoch: { name: 'Quadratic Koch island', axiom: 'F+F+F+F', rules: 'F=F+F-F-FF+F+F-F', angle: 90, depth: 3, draw: 'F' },
+        arrowhead: { name: 'Sierpiński arrowhead', axiom: 'A', rules: 'A=B-A-B; B=A+B+A', angle: 60, depth: 6, draw: 'AB' },
+        sierpinski: { name: 'Sierpiński triangle', axiom: 'F-G-G', rules: 'F=F-G+F+G-F; G=GG', angle: 120, depth: 5, draw: 'FG' },
+        hilbert: { name: 'Hilbert curve', axiom: 'A', rules: 'A=+BF-AFA-FB+; B=-AF+BFB+FA-', angle: 90, depth: 5, draw: 'F' },
+        peano: { name: 'Peano curve', axiom: 'X', rules: 'X=XFYFX+F+YFXFY-F-XFYFX; Y=YFXFY-F-XFYFX+F+YFXFY', angle: 90, depth: 3, draw: 'F' },
+        gosper: { name: 'Gosper flowsnake', axiom: 'A', rules: 'A=A-B--B+A++AA+B-; B=+A-BB--B-A++A+B', angle: 60, depth: 4, draw: 'AB' },
+        dragon: { name: 'Dragon curve', axiom: 'FX', rules: 'X=X+YF+; Y=-FX-Y', angle: 90, depth: 11, draw: 'F' },
+        levy: { name: 'Lévy C curve', axiom: 'F', rules: 'F=+F--F+', angle: 45, depth: 10, draw: 'F' },
+        plant: { name: 'Fractal plant', axiom: 'X', rules: 'X=F+[[X]-X]-F[-FX]+X; F=FF', angle: 25, depth: 5, draw: 'F', up: true },
+        bush: { name: 'Bush', axiom: 'F', rules: 'F=FF+[+F-F-F]-[-F+F+F]', angle: 22.5, depth: 4, draw: 'F', up: true },
+        custom: { name: 'Your own rules (below)', depth: 4, draw: 'FG' }
+      };
+      const parseRules = txt => { const R = {}; String(txt || '').split(/[;\n,]+/).forEach(r => { const m = r.match(/^\s*(\S)\s*(?:=|->|→)\s*(.*?)\s*$/); if (m) R[m[1]] = m[2].replace(/\s+/g, ''); }); return R; };
+      function lsExpand(axiom, rules, depth, cap) {
+        let s = axiom, d = 0;
+        for (; d < depth; d++) { let t = ''; for (const ch of s) { t += rules[ch] !== undefined ? rules[ch] : ch; if (t.length > cap) return { s, d, capped: true }; } s = t; }
+        return { s, d, capped: false };
+      }
+      function lsTurtle(s, angle, draw, up) {
+        const lines = []; let x = 0, y = 0, a = up ? -Math.PI / 2 : 0, cur = [[0, 0]]; const stack = [], da = angle * DEG;
+        for (const ch of s) {
+          if (draw.includes(ch)) { x += Math.cos(a); y += Math.sin(a); cur.push([x, y]); }
+          else if (ch === 'f') { x += Math.cos(a); y += Math.sin(a); if (cur.length > 1) lines.push(cur); cur = [[x, y]]; }
+          else if (ch === '+') a += da; else if (ch === '-') a -= da; else if (ch === '|') a += Math.PI;
+          else if (ch === '[') stack.push([x, y, a]);
+          else if (ch === ']') { const t = stack.pop(); if (t) { if (cur.length > 1) lines.push(cur); [x, y, a] = t; cur = [[x, y]]; } }
+        }
+        if (cur.length > 1) lines.push(cur);
+        return lines;
+      }
+      defGen({
+        id: 'lsystems', group: PAT, name: 'Fractals & L-systems', subtitle: 'Koch, Sierpiński, Hilbert, Peano, Gosper, dragon, plants, your own rules',
+        blurb: 'A Lindenmayer system rewrites every letter by its rule, again and again; then a turtle reads the string: F (and the drawing letters) step forward, + and − turn, [ and ] save and return to a branch point, f moves without drawing.',
+        params: [
+          gS('preset', 'Curve', 'snowflake', Object.keys(LSYS).map(k => [k, LSYS[k].name])),
+          gR('depth', 'Generations', 4, 0, 14, 1),
+          gT('axiom', 'Your axiom (start string)', 'F', { on: P => P.preset === 'custom' }),
+          gT('rules', 'Your rules (e.g. F=F+F-F-F+F; separate with ;)', 'F=F+F-F-F+F', { on: P => P.preset === 'custom' }),
+          gR('angle', 'Your turning angle (°)', 90, 1, 180, 0.5, { on: P => P.preset === 'custom' }),
+          gB('colour', 'Colour along the curve', false)
+        ],
+        steps: stagesStd(['Rule', 'Read the start string and the rule.'], ['First generation', 'Draw generation 1.'], ['Second generation', 'Draw generation 2: every step becomes the whole first shape.'], ['Full depth', 'Draw the chosen generation lightly.'], ['Ink', 'Ink the finished fractal.']),
+        summary: P => `${LSYS[P.preset].name}, generation ${P.depth}`,
+        draw(h, P, st) {
+          const L = LSYS[P.preset], custom = P.preset === 'custom';
+          const axiom = custom ? String(P.axiom || 'F').replace(/\s+/g, '') : L.axiom, rules = parseRules(custom ? P.rules : L.rules), angle = custom ? P.angle : L.angle;
+          const depth = st === 0 ? 0 : st === 1 ? Math.min(1, P.depth) : st === 2 ? Math.min(2, P.depth) : P.depth;
+          const ex = lsExpand(axiom, rules, depth, 600000);
+          let lines = lsTurtle(ex.s, angle, custom ? 'FG' : L.draw, L.up);
+          if (!lines.length) return 'Nothing to draw: the string has no drawing letters (F or G).';
+          lines = h.fitAll(lines, h.R * 0.92);
+          h.frame(h.R);
+          if (st === 0) { h.text(`axiom ${axiom}`, 0, -h.R * 0.85, 3.2, null); Object.keys(rules).slice(0, 3).forEach((k, i) => h.text(`${k} → ${rules[k]}`.slice(0, 60), 0, -h.R * 0.75 + i * 4.5, 2.8, null)); }
+          if (st >= 4 && P.colour) { let k = 0; const tot = lines.reduce((s, l) => s + l.length, 0); lines.forEach(l => { for (let i = 1; i < l.length; i++, k++) { h.colour(`hsl(${Math.round(360 * k / tot)}, 55%, 38%)`, 1); h.line(l[i - 1][0], l[i - 1][1], l[i][0], l[i][1]); } }); }
+          else { if (st >= 4) h.ink(ex.s.length > 50000 ? 0.6 : 1.1); else h.thin(0.75); h.polys(lines); }
+          const segs = lines.reduce((s, l) => s + l.length - 1, 0);
+          return `${segs} segments${ex.capped ? `; stopped at generation ${ex.d} (the next is too long to draw)` : ''}.`;
+        }
+      });
+
+      /* =========================== MAZES AND LABYRINTHS =========================== */
+      function mazeCellsGrid(kind, n) {
+        const cells = [];
+        if (kind === 'square') {
+          for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) cells.push({ c: [i + 0.5, j + 0.5], poly: [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]] });
+        } else if (kind === 'hex') {
+          const r = Math.max(1, Math.round(n / 2));
+          for (let q = -r; q <= r; q++) for (let s = -r; s <= r; s++) { if (Math.abs(q + s) > r) continue; const cx = SQ3 * (q + s / 2), cy = 1.5 * s, poly = []; for (let k = 0; k < 6; k++) { const a = (60 * k - 30) * DEG; poly.push([cx + Math.cos(a), cy + Math.sin(a)]); } cells.push({ c: [cx, cy], poly }); }
+        } else {
+          // triangle of side n made of small triangles
+          const V = (i, j) => [i - j / 2, j * SQ3 / 2];
+          for (let j = 0; j < n; j++) for (let i = 0; i <= j; i++) {
+            const a = V(i, j), b = V(i, j + 1), cc = V(i + 1, j + 1); cells.push({ c: cen([a, b, cc]), poly: [a, cc, b] });
+            if (i < j) { const d = V(i + 1, j); cells.push({ c: cen([a, d, cc]), poly: [a, d, cc] }); }
+          }
+        }
+        // edges and neighbours by matching edge midpoints
+        const key = p => `${Math.round(p[0] * 1000)},${Math.round(p[1] * 1000)}`, map = new Map();
+        cells.forEach((cl, i) => { cl.edges = []; cl.poly.forEach((p, k) => { const q = cl.poly[(k + 1) % cl.poly.length], kk = key(lerpP(p, q, 0.5)); const e = { pts: [p, q], n: -1, k: kk }; cl.edges.push(e); if (!map.has(kk)) map.set(kk, []); map.get(kk).push(i); }); });
+        cells.forEach((cl, i) => cl.edges.forEach(e => { const l = map.get(e.k); e.n = l.length === 2 ? (l[0] === i ? l[1] : l[0]) : -1; }));
+        return cells;
+      }
+      function mazeCellsCircle(n) {
+        const rings = [[{ a0: 0, a1: TAU }]], cells = [{ c: [0, 0], ring: 0, idx: 0, edges: [] }];
+        for (let k = 1; k <= n; k++) { const cnt = 6 * Math.pow(2, Math.floor(Math.log2(k))), row = []; for (let i = 0; i < cnt; i++) { const a0 = i * TAU / cnt, a1 = (i + 1) * TAU / cnt, am = (a0 + a1) / 2, rm = k + 0.5; row.push({ a0, a1 }); cells.push({ c: [rm * Math.cos(am), rm * Math.sin(am)], ring: k, idx: i, edges: [], a0, a1 }); } rings.push(row); }
+        const id = (k, i) => { let s = 0; for (let r = 0; r < k; r++) s += rings[r].length; return s + ((i % rings[k].length) + rings[k].length) % rings[k].length; };
+        const arc = (r, a0, a1) => { const m = Math.max(2, Math.ceil((a1 - a0) * r * 2)), out = []; for (let t = 0; t <= m; t++) { const a = a0 + (a1 - a0) * t / m; out.push([r * Math.cos(a), r * Math.sin(a)]); } return out; };
+        for (let k = 1; k <= n; k++) {
+          const row = rings[k], cnt = row.length;
+          row.forEach((cl, i) => {
+            const me = id(k, i), C = cells[me];
+            // radial wall on the a1 side, shared with the next cell of the ring
+            const nx = id(k, i + 1), rad = { pts: [[k * Math.cos(cl.a1), k * Math.sin(cl.a1)], [(k + 1) * Math.cos(cl.a1), (k + 1) * Math.sin(cl.a1)]], n: nx };
+            C.edges.push(rad); cells[nx].edges.push({ pts: rad.pts, n: me });
+            // inner arc, shared with the overlapping cells of ring k - 1
+            if (k === 1) { const e = { pts: arc(1, cl.a0, cl.a1), n: 0 }; C.edges.push(e); cells[0].edges.push({ pts: e.pts, n: me }); }
+            else { const inner = rings[k - 1], ic = inner.length; inner.forEach((jc, j) => { const lo = Math.max(cl.a0, jc.a0), hi = Math.min(cl.a1, jc.a1); if (hi - lo > 1e-9) { const other = id(k - 1, j), e = { pts: arc(k, lo, hi), n: other }; C.edges.push(e); cells[other].edges.push({ pts: e.pts, n: me }); } }); void ic; }
+            if (k === n) C.edges.push({ pts: arc(n + 1, cl.a0, cl.a1), n: -1, outer: true });
+            void cnt;
+          });
+        }
+        return cells;
+      }
+      function carve(cells, rng) {
+        const open = new Set(), seen = new Uint8Array(cells.length), stack = [0]; seen[0] = 1;
+        while (stack.length) {
+          const i = stack[stack.length - 1], nb = cells[i].edges.filter(e => e.n >= 0 && !seen[e.n]);
+          if (!nb.length) { stack.pop(); continue; }
+          const e = nb[Math.floor(rng() * nb.length)]; open.add(Math.min(i, e.n) + ',' + Math.max(i, e.n)); seen[e.n] = 1; stack.push(e.n);
+        }
+        return open;
+      }
+      function mazePath(cells, open, a, b) {
+        const prev = new Int32Array(cells.length).fill(-1), q = [a]; prev[a] = a;
+        while (q.length) { const i = q.shift(); if (i === b) break; cells[i].edges.forEach(e => { if (e.n >= 0 && prev[e.n] < 0 && open.has(Math.min(i, e.n) + ',' + Math.max(i, e.n))) { prev[e.n] = i; q.push(e.n); } }); }
+        const path = []; let i = b; if (prev[b] < 0) return path; while (i !== a) { path.push(cells[i].c); i = prev[i]; } path.push(cells[a].c); return path.reverse();
+      }
+      // classical (Cretan-type) labyrinth from its seed; g = 1, 2, 3, 4 gives 3, 7, 11, 15 circuits
+      function classicalLabyrinth(g, upTo) {
+        const seed = [[[0, -g], [0, g]], [[-g, 0], [g, 0]]], dots = [];
+        for (let j = 1; j < g; j++) [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([sx, sy]) => seed.push([[sx * g, sy * j], [sx * j, sy * j], [sx * j, sy * g]]));
+        [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([sx, sy]) => dots.push([sx * g, sy * g]));
+        const left = [], right = [];
+        for (let x = 0; x >= -g; x--) left.push([x, g]); for (let y = g - 1; y >= -g; y--) left.push([-g, y]); for (let x = -g + 1; x <= -1; x++) left.push([x, -g]);
+        for (let x = 1; x <= g; x++) right.push([x, g]); for (let y = g - 1; y >= -g; y--) right.push([g, y]); for (let x = g - 1; x >= 0; x--) right.push([x, -g]);
+        const walls = [];
+        for (let k = 1; k <= Math.min(upTo, 4 * g); k++) {
+          const r = k - 0.5;
+          // the semicircle goes over the top (y grows upward here; flipped when drawn)
+          const semi = []; for (let i = 0; i <= 24; i++) { const a = Math.PI - Math.PI * i / 24; semi.push([0.5 + r * Math.cos(a), g + r * Math.sin(a)]); }
+          const L = left[k - 1], R = right[k - 1], xl = 0.5 - r, xr = 0.5 + r;
+          const legL = [], legR = [];
+          if (L[1] === g && Math.abs(L[0] - xl) < 1e-9) legL.push(L);
+          else if (L[1] > -g || L[0] === -g) legL.push(L, [xl, L[1]]);
+          else { const lev = -g - (k - (3 * g + 1)); legL.push(L, [L[0], lev], [xl, lev]); }
+          if (R[1] === g && Math.abs(R[0] - xr) < 1e-9) legR.push(R);
+          else if (R[1] > -g || R[0] === g) legR.push(R, [xr, R[1]]);
+          else { const lev = -g - (k - 3 * g); legR.push(R, [R[0], lev], [xr, lev]); }
+          walls.push(legL.concat(semi).concat(legR.reverse()));
+        }
+        return { seed, dots, walls };
+      }
+      defGen({
+        id: 'mazes', group: PAT, name: 'Mazes & Labyrinths', subtitle: 'Square, circular, hexagonal and triangular mazes; the classical labyrinth from its seed',
+        blurb: 'A maze has choices and dead ends: it is carved here as a random spanning tree, so there is exactly one route between any two cells. A labyrinth has one path and no choices: the classical one is drawn from a seed (a cross, nested corners and four dots) by joining the ends in arcs over the top.',
+        params: [
+          gS('kind', 'Kind', 'square', [['square', 'Square maze'], ['circle', 'Circular maze'], ['hex', 'Hexagonal maze'], ['triangle', 'Triangular maze'], ['classical', 'Classical labyrinth (from the seed)']]),
+          gR('size', 'Size (cells across)', 14, 3, 40, 1, { on: P => P.kind !== 'classical' }),
+          gR('seed', 'Random seed', 7, 1, 999, 1, { on: P => P.kind !== 'classical' }),
+          gB('solution', 'Show the solution', false, { on: P => P.kind !== 'classical' }),
+          gS('circuits', 'Circuits (classical)', '2', [['1', '3 circuits'], ['2', '7 circuits (Cretan)'], ['3', '11 circuits'], ['4', '15 circuits']], { on: P => P.kind === 'classical' })
+        ],
+        steps: stagesStd(['Grid', 'Lay out the cells (or, for the labyrinth, the seed grid).'], ['Boundary', 'Draw the outside and mark the way in and the goal (the labyrinth seed).'], ['Carve', 'Carve the passages: walk at random, never into a visited cell, back up at dead ends (first arcs of the labyrinth).'], ['Walls', 'Draw every remaining wall (and the solution).'], ['Ink', 'Ink the maze.']),
+        summary: P => P.kind === 'classical' ? `Classical labyrinth, ${4 * +P.circuits - 1} circuits` : `${P.kind} maze, ${P.size} across, seed ${P.seed}`,
+        draw(h, P, st) {
+          if (P.kind === 'classical') {
+            const g = +P.circuits, all = classicalLabyrinth(g, 99), lab = classicalLabyrinth(g, st <= 1 ? 0 : st === 2 ? 3 : 99);
+            const flip = l => l.map(p => [p[0], -p[1]]);
+            const fitted = h.fitAll(all.walls.map(flip).concat(all.seed.map(flip)), h.R * 0.95);
+            const allFlat = all.walls.map(flip).concat(all.seed.map(flip)).flat(); let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; allFlat.forEach(p => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+            const k = 2 * h.R * 0.95 / Math.max(x1 - x0, y1 - y0), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, T = p => [(p[0] - cx) * k, (-p[1] - cy) * k];
+            void fitted;
+            if (st === 0) { const pts = []; for (let x = -g; x <= g; x++) for (let y = -g; y <= g; y++) pts.push(T([x, y])); h.dots(pts, 0.5, GUIDE_COLOR); }
+            if (st >= 1) { h.ink(st >= 4 ? 1.6 : 1.2); lab.seed.forEach(l => h.poly(l.map(T))); h.dots(lab.dots.map(T), 0.6 * (st >= 4 ? 1.4 : 1), state.inkColor); }
+            if (st >= 2) { if (st >= 4) h.ink(1.6); else h.thin(0.8); lab.walls.forEach(l => h.poly(l.map(T))); }
+            return `${4 * g - 1} circuits, ${4 * g} walls drawn from ${4 * g * 2} seed ends; one path, no choices, from the gap at the bottom to the centre.`;
+          }
+          const rng = h.rng(P.seed * 7919 + P.size);
+          const cells = P.kind === 'circle' ? mazeCellsCircle(Math.max(2, Math.round(P.size / 2))) : mazeCellsGrid(P.kind, P.size);
+          const open = carve(cells, rng);
+          // fit to the frame
+          const all = []; cells.forEach(cl => cl.edges.forEach(e => all.push(...e.pts)));
+          let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; all.forEach(p => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+          const k = 2 * h.R * 0.93 / Math.max(x1 - x0, y1 - y0), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, T = p => [(p[0] - cx) * k, (p[1] - cy) * k];
+          // way in: a boundary edge of the first cell (outer ring for circles); goal: the farthest cell
+          let start = 0, goal;
+          if (P.kind === 'circle') { start = cells.length - 1; goal = 0; }
+          const dist = new Int32Array(cells.length).fill(-1), q = [start]; dist[start] = 0;
+          while (q.length) { const i = q.shift(); cells[i].edges.forEach(e => { if (e.n >= 0 && dist[e.n] < 0 && open.has(Math.min(i, e.n) + ',' + Math.max(i, e.n))) { dist[e.n] = dist[i] + 1; q.push(e.n); } }); }
+          if (goal === undefined) { goal = 0; cells.forEach((cl, i) => { if (cl.edges.some(e => e.n < 0) && dist[i] > dist[goal]) goal = i; }); }
+          const doorIn = cells[start].edges.find(e => e.n < 0), doorOut = P.kind === 'circle' ? null : cells[goal].edges.find(e => e.n < 0);
+          if (st <= 2) { h.guide(0.4, [2, 2]); cells.forEach(cl => cl.edges.forEach(e => h.poly(e.pts.map(T)))); }
+          if (st >= 1) { h.ink(st >= 4 ? 1.3 : 1); cells.forEach(cl => cl.edges.forEach(e => { if (e.n < 0 && e !== doorIn && e !== doorOut) h.poly(e.pts.map(T)); })); h.fillCircle(...T(cells[goal].c), 0.9, '#9c2f1e'); h.fillCircle(...T(cells[start].c), 0.9, '#2f6b3a'); }
+          if (st >= 2) {
+            if (st >= 4) h.ink(1.3); else h.thin(st === 2 ? 0.5 : 0.85);
+            const ls = []; cells.forEach((cl, i) => cl.edges.forEach(e => { if (e.n > i && !open.has(i + ',' + e.n)) ls.push(e.pts.map(T)); }));
+            h.polys(ls);
+          }
+          if (st >= 3 && P.solution) { const path = mazePath(cells, open, start, goal); h.colour('#c0392b', 1.1, 0.85).poly(path.map(T)); }
+          return `${cells.length} cells, one route between any two; the goal is ${dist[goal]} cells from the way in.`;
+        }
+      });
+
+      /* =========================== APOLLONIAN GASKET =========================== */
+      const C_ = { add: (a, b) => [a[0] + b[0], a[1] + b[1]], sub: (a, b) => [a[0] - b[0], a[1] - b[1]], mul: (a, b) => [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]], sc: (a, k) => [a[0] * k, a[1] * k], sqrt: a => { const r = Math.hypot(a[0], a[1]), x = Math.sqrt(Math.max(0, (r + a[0]) / 2)), y = Math.sqrt(Math.max(0, (r - a[0]) / 2)); return [x, a[1] < 0 ? -y : y]; } };
+      const GASKETS = { '1': [-1, 2, 2, 3], '2': [-2, 3, 6, 7], '3': [-3, 4, 12, 13], '4': [-6, 11, 14, 15], '5': [-4, 5, 20, 21], '6': [-10, 18, 23, 27] };
+      defGen({
+        id: 'apollonian', group: PAT, name: 'Apollonian Gasket', subtitle: 'Circles in the gaps between circles, by Descartes’ theorem',
+        blurb: 'Three circles that touch each other leave two gaps; in each gap fits exactly one circle touching all three. Fill every gap forever and you get the gasket. With curvatures (1 ÷ radius) of −1, 2, 2 and 3 every circle in it has a whole-number curvature.',
+        params: [
+          gS('start', 'Start', '1', [['1', '(−1, 2, 2, 3): the integer gasket'], ['2', '(−2, 3, 6, 7)'], ['3', '(−3, 4, 12, 13)'], ['4', '(−6, 11, 14, 15)'], ['5', '(−4, 5, 20, 21)'], ['6', '(−10, 18, 23, 27)'], ['free', 'Free: choose the first circle']]),
+          gR('first', 'First circle (% of the outer)', 62, 10, 90, 1, { on: P => P.start === 'free' }),
+          gR('minR', 'Smallest circle drawn (mm)', 0.6, 0.15, 6, 0.05),
+          gB('labels', 'Write the curvatures', true), gB('fill', 'Colour by generation', true)
+        ],
+        steps: stagesStd(['Outer circle', 'Draw the outer circle.'], ['Two circles', 'Place two circles inside, touching it and each other.'], ['Third circles', 'Fit the circle in each of the two gaps (Descartes).'], ['Every gap', 'Keep filling every new gap.'], ['Ink', 'Ink and label the curvatures.']),
+        summary: P => P.start === 'free' ? `Free gasket, first circle ${P.first}%` : `Gasket (${GASKETS[P.start].join(', ')})`,
+        draw(h, P, st) {
+          let k0, k1, k2;
+          if (P.start === 'free') { const f = P.first / 100; k0 = -1; k1 = 1 / f; k2 = 1 / (1 - f); }
+          else[k0, k1, k2] = GASKETS[P.start];
+          const r0 = -1 / k0, r1 = 1 / k1, r2 = 1 / k2;
+          const z0 = [0, 0], z1 = [r0 - r1, 0], d0 = r0 - r2, d1 = r1 + r2, X = (d0 * d0 - d1 * d1 + z1[0] * z1[0]) / (2 * z1[0]), z2 = [X, Math.sqrt(Math.max(0, d0 * d0 - X * X))];
+          const k3s = [k0 + k1 + k2 + 2 * Math.sqrt(Math.max(0, k0 * k1 + k1 * k2 + k2 * k0)), k0 + k1 + k2 - 2 * Math.sqrt(Math.max(0, k0 * k1 + k1 * k2 + k2 * k0))];
+          const S = C_.add(C_.add(C_.sc(z0, k0), C_.sc(z1, k1)), C_.sc(z2, k2)), Q = C_.sqrt(C_.add(C_.add(C_.sc(C_.mul(z0, z1), k0 * k1), C_.sc(C_.mul(z1, z2), k1 * k2)), C_.sc(C_.mul(z2, z0), k2 * k0)));
+          const circ = [{ k: k0, z: z0, g: 0 }, { k: k1, z: z1, g: 0 }, { k: k2, z: z2, g: 0 }];
+          const tangent = c => [circ[0], circ[1], circ[2]].every(o => Math.abs(Math.hypot(c.z[0] - o.z[0], c.z[1] - o.z[1]) - Math.abs(1 / c.k + 1 / o.k)) < 1e-6 * (1 + Math.abs(1 / o.k)));
+          let c3 = null;
+          for (const k3 of k3s) { if (k3 <= 0) continue; for (const sg of [1, -1]) { const c = { k: k3, z: C_.sc(C_.add(S, C_.sc(Q, 2 * sg)), 1 / k3), g: 1 }; if (tangent(c)) { c3 = c; break; } } if (c3) break; }
+          if (!c3) return 'These circles cannot start a gasket.';
+          circ.push(c3);
+          const scale = h.R / r0, minR = P.minR / scale, out = circ.slice(), queue = [[0, 1, 2, 3], [0, 1, 3, 2], [0, 2, 3, 1], [1, 2, 3, 0]];
+          const maxGen = st <= 1 ? 0 : st === 2 ? 1 : 99;
+          while (queue.length && out.length < 20000) {
+            const [a, b, c, d] = queue.shift(), A = out[a], B = out[b], Cc = out[c], D = out[d];
+            const kn = 2 * (A.k + B.k + Cc.k) - D.k; if (kn <= 0 || 1 / kn < minR) continue;
+            const g = Math.max(A.g, B.g, Cc.g) + 1; if (g > maxGen + 1) continue;
+            const zn = C_.sc(C_.sub(C_.sc(C_.add(C_.add(C_.sc(A.z, A.k), C_.sc(B.z, B.k)), C_.sc(Cc.z, Cc.k)), 2), C_.sc(D.z, D.k)), 1 / kn);
+            out.push({ k: kn, z: zn, g }); const n = out.length - 1;
+            queue.push([a, b, n, c], [a, c, n, b], [b, c, n, a]);
+          }
+          const shown = out.filter((c, i) => (st === 0 ? i === 0 : st === 1 ? i <= 2 : true));
+          if (st >= 4 && P.fill) shown.forEach(c => { if (c.k > 0) h.fillCircle(c.z[0] * scale, c.z[1] * scale, scale / c.k, h.fill(c.g), 0.35); });
+          if (st >= 4) h.ink(0.9); else h.thin(0.8);
+          shown.forEach(c => h.circle(c.z[0] * scale, c.z[1] * scale, scale / Math.abs(c.k)));
+          const integer = P.start !== 'free';
+          if (st >= 4 && P.labels && integer) shown.forEach(c => { const r = scale / Math.abs(c.k); if (c.k > 0 && r > 3.2) h.text(Math.round(c.k), c.z[0] * scale, c.z[1] * scale, Math.min(5, r * 0.55), null); });
+          return `${shown.length} circles${integer ? '; every curvature is a whole number' : ''}.`;
+        }
+      });
+
+      /* =========================== APERIODIC TILINGS =========================== */
+      // de Bruijn multigrid: n families of parallel lines; every crossing becomes a rhombus
+      function multigrid(n, gam, reach) {
+        const ang = k => (n % 2 ? 2 * Math.PI * k / n : Math.PI * k / n), E = []; for (let k = 0; k < n; k++) E.push([Math.cos(ang(k)), Math.sin(ang(k))]);
+        const tiles = [], N = Math.ceil(reach) + 1;
+        for (let j = 0; j < n; j++) for (let k = j + 1; k < n; k++) {
+          const det = E[j][0] * E[k][1] - E[j][1] * E[k][0];
+          for (let a = -N; a <= N; a++) for (let b = -N; b <= N; b++) {
+            const c1 = a + gam[j], c2 = b + gam[k], x = [(c1 * E[k][1] - c2 * E[j][1]) / det, (E[j][0] * c2 - E[k][0] * c1) / det];
+            if (Math.hypot(x[0], x[1]) > reach) continue;
+            const K = E.map((e, m) => Math.ceil(x[0] * e[0] + x[1] * e[1] - gam[m]));
+            const vert = (dj, dk) => { let px = 0, py = 0; for (let m = 0; m < n; m++) { const km = m === j ? a + dj : m === k ? b + dk : K[m]; px += km * E[m][0]; py += km * E[m][1]; } return [px, py]; };
+            const cls = Math.min(k - j, n - (k - j));
+            tiles.push({ pts: [vert(0, 0), vert(1, 0), vert(1, 1), vert(0, 1)], cls, x });
+          }
+        }
+        return { tiles, E };
+      }
+      // Spectre family by exact arithmetic in Z[ζ], ζ = e^(iπ/6): a point is (c0, c1, c2, c3) = c0 + c1ζ + c2ζ² + c3ζ³, ζ⁴ = ζ² − 1
+      const Z = {
+        add: (p, q) => [p[0] + q[0], p[1] + q[1], p[2] + q[2], p[3] + q[3]],
+        neg: p => [-p[0], -p[1], -p[2], -p[3]],
+        rot1: p => [-p[3], p[0], p[1] + p[3], p[2]],
+        rot: (p, k) => { k = ((k % 12) + 12) % 12; for (let i = 0; i < k; i++) p = Z.rot1(p); return p; },
+        sig: p => [-(p[0] + p[2]), -p[1], p[2], p[1] + p[3]],        // x → −x (minus the complex conjugate)
+        unit: k => Z.rot([1, 0, 0, 0], k)
+      };
+      const SPEC_DIRS = [0, 10, 1, 3, 0, 2, 5, 7, 4, 6, 6, 8, 11, 9];
+      const SPEC_PTS = (() => { const out = [[0, 0, 0, 0]]; for (let i = 0; i < 13; i++) out.push(Z.add(out[i], Z.unit(SPEC_DIRS[i]))); return out; })();
+      // a transform: p → t + ρ^k σ^f (p)
+      const TF = {
+        id: { k: 0, f: 0, t: [0, 0, 0, 0] },
+        ap: (T, p) => Z.add(T.t, Z.rot(T.f ? Z.sig(p) : p, T.k)),
+        mul: (A, B) => ({ t: TF.ap(A, B.t), k: A.f ? A.k - B.k : A.k + B.k, f: A.f ^ B.f }),
+        rot: deg => ({ k: Math.round(deg / 30), f: 0, t: [0, 0, 0, 0] }),
+        tr: p => ({ k: 0, f: 0, t: p })
+      };
+      function spectreTiles(depth) {
+        const quad0 = [SPEC_PTS[3], SPEC_PTS[5], SPEC_PTS[7], SPEC_PTS[11]];
+        const labels = ['Gamma', 'Delta', 'Theta', 'Lambda', 'Xi', 'Pi', 'Sigma', 'Phi', 'Psi'];
+        let tiles = {};
+        labels.forEach(l => { if (l !== 'Gamma') tiles[l] = { leaf: l, quad: quad0 }; });
+        tiles.Gamma = { kids: [{ leaf: 'Gamma1', quad: quad0 }, { leaf: 'Gamma2', quad: quad0 }], tfs: [TF.id, TF.mul(TF.tr(SPEC_PTS[8]), TF.rot(30))], quad: quad0 };
+        const RULES = [[60, 3, 1], [0, 2, 0], [60, 3, 1], [60, 3, 1], [0, 2, 0], [60, 3, 1], [-120, 3, 3]];
+        const SUPER = {
+          Gamma: ['Pi', 'Delta', null, 'Theta', 'Sigma', 'Xi', 'Phi', 'Gamma'], Delta: ['Xi', 'Delta', 'Xi', 'Phi', 'Sigma', 'Pi', 'Phi', 'Gamma'],
+          Theta: ['Psi', 'Delta', 'Pi', 'Phi', 'Sigma', 'Pi', 'Phi', 'Gamma'], Lambda: ['Psi', 'Delta', 'Xi', 'Phi', 'Sigma', 'Pi', 'Phi', 'Gamma'],
+          Xi: ['Psi', 'Delta', 'Pi', 'Phi', 'Sigma', 'Psi', 'Phi', 'Gamma'], Pi: ['Psi', 'Delta', 'Xi', 'Phi', 'Sigma', 'Psi', 'Phi', 'Gamma'],
+          Sigma: ['Xi', 'Delta', 'Xi', 'Phi', 'Sigma', 'Pi', 'Lambda', 'Gamma'], Phi: ['Psi', 'Delta', 'Psi', 'Phi', 'Sigma', 'Pi', 'Phi', 'Gamma'],
+          Psi: ['Psi', 'Delta', 'Psi', 'Phi', 'Sigma', 'Psi', 'Phi', 'Gamma']
+        };
+        for (let d = 0; d < depth; d++) {
+          const quad = tiles.Delta.quad, tfs = [TF.id]; let total = 0, rotation = TF.id, tq = quad.slice();
+          RULES.forEach(([ang, from, to]) => {
+            if (ang !== 0) { total += ang; rotation = TF.rot(total); tq = quad.map(p => TF.ap(rotation, p)); }
+            const target = TF.ap(tfs[tfs.length - 1], quad[from]), shift = Z.add(target, Z.neg(tq[to]));
+            tfs.push(TF.mul(TF.tr(shift), rotation));
+          });
+          const R = { k: 0, f: 1, t: [0, 0, 0, 0] }, tR = tfs.map(t => TF.mul(R, t));
+          const squad = [TF.ap(tR[6], quad[2]), TF.ap(tR[5], quad[1]), TF.ap(tR[3], quad[2]), TF.ap(tR[0], quad[1])];
+          const next = {};
+          Object.keys(SUPER).forEach(l => { const kids = [], ts = []; SUPER[l].forEach((s, i) => { if (s) { kids.push(tiles[s]); ts.push(tR[i]); } }); next[l] = { kids, tfs: ts, quad: squad }; });
+          tiles = next;
+        }
+        const out = [];
+        const walk = (node, T) => { if (node.leaf) { out.push({ label: node.leaf, T, pts: SPEC_PTS.map(p => TF.ap(T, p)) }); return; } node.kids.forEach((kid, i) => walk(kid, TF.mul(T, node.tfs[i]))); };
+        walk(tiles.Delta, TF.id);
+        return out;
+      }
+      // Z[ζ] → plane, with edges in even directions scaled by a and odd ones by b: Tile(a, b)
+      const zToXY = (p, a, b) => { const z2 = [0.5, SQ3 / 2], z1 = [SQ3 / 2, 0.5], z3 = [0, 1]; return [a * (p[0] + p[2] * z2[0]) + b * (p[1] * z1[0] + p[3] * z3[0]), a * (p[2] * z2[1]) + b * (p[1] * z1[1] + p[3] * z3[1])]; };
+      // shared with the plates (plates-ext.js)
+      globalThis.GP_TILES = { multigrid, spectreTiles, zToXY, classicalLabyrinth };
+      defGen({
+        id: 'aperiodic', group: PAT, name: 'Aperiodic Tilings', subtitle: 'Ammann–Beenker, Penrose and n-fold rhombs (de Bruijn); the Hat and the Spectre',
+        blurb: 'These tilings never repeat. The rhomb tilings come from de Bruijn’s multigrid: n families of parallel lines, each crossing becoming one rhombus (n = 4 is Ammann–Beenker, n = 5 Penrose). The Spectre (2023) tiles the plane only aperiodically by itself; the Hat is the same tiling with edges of two lengths, 1 and √3, so some hats come out mirrored.',
+        params: [
+          gS('kind', 'Tiling', 'ab', [['ab', 'Ammann–Beenker (8-fold, squares and 45° rhombs)'], ['penrose', 'Penrose rhombs (5-fold)'], ['multi', 'n-fold rhombs (choose n)'], ['spectre', 'Spectre'], ['hat', 'Hat (Tile(1, √3))'], ['turtle', 'Turtle (Tile(√3, 1))'], ['tileab', 'Tile(a, b): choose the edge ratio']]),
+          gR('n', 'n (directions)', 7, 4, 15, 1, { on: P => P.kind === 'multi' }),
+          gR('ratio', 'b ÷ a', 1, 0.15, 4, 0.01, { on: P => P.kind === 'tileab' }),
+          gR('size', 'Size (rhomb rings; spectre levels)', 7, 2, 14, 1),
+          gR('seed', 'Grid shift (rhombs)', 3, 1, 99, 1, { on: P => ['ab', 'penrose', 'multi'].includes(P.kind) }),
+          gB('fill', 'Colour the tiles', true)
+        ],
+        steps: stagesStd(['Directions', 'Draw the star of directions (or one tile with its edges).'], ['Grid', 'Draw the grid of lines (or the first cluster).'], ['Centre', 'Tile the centre.'], ['All tiles', 'Tile the whole disc.'], ['Ink', 'Colour and ink.']),
+        summary: P => ({ ab: 'Ammann–Beenker', penrose: 'Penrose rhombs', multi: `${P.n}-fold rhombs`, spectre: 'Spectre tiling', hat: 'Hat tiling', turtle: 'Turtle tiling', tileab: `Tile(1, ${P.ratio})` })[P.kind],
+        draw(h, P, st) {
+          const R = h.R;
+          h.frame(R);
+          if (['ab', 'penrose', 'multi'].includes(P.kind)) {
+            const n = P.kind === 'ab' ? 4 : P.kind === 'penrose' ? 5 : P.n, rng = h.rng(P.seed * 31 + n);
+            let gam = []; for (let k = 0; k < n; k++) gam.push(0.05 + 0.9 * rng()); if (P.kind === 'penrose') { const s = gam.reduce((a, b) => a + b, 0); gam[n - 1] += Math.round(s) - s; }
+            const rings = P.size, edge = R / (rings * (n / 2) * 0.62 + 1);
+            const MG = multigrid(n, gam, rings + 1.5);
+            if (st === 0) { h.ink(1.1); MG.E.forEach((e, i) => { h.line(0, 0, e[0] * R * 0.7, e[1] * R * 0.7); h.text(i + 1, e[0] * R * 0.78, e[1] * R * 0.78, 3, null); }); return `${n} directions, ${360 / (n % 2 ? n : 2 * n)}° apart.`; }
+            if (st === 1) { h.thin(0.5); MG.E.forEach((e, m) => { for (let a = -4; a <= 4; a++) { const o = (a + gam[m]) * R / 5, p = [e[0] * o, e[1] * o], d = [-e[1], e[0]]; h.line(p[0] - d[0] * R, p[1] - d[1] * R, p[0] + d[0] * R, p[1] + d[1] * R); } }); return `The ${n}-grid: every crossing of two lines becomes one rhombus.`; }
+            const c = h.c; c.save(); h.clipCircle(R);
+            const tiles = MG.tiles.map(t => ({ cls: t.cls, pts: t.pts.map(p => mulP(p, edge)) })).filter(t => { const m = cen(t.pts); return Math.hypot(m[0], m[1]) < (st === 2 ? R * 0.4 : R + 2 * edge); });
+            if (st >= 4 && P.fill) tiles.forEach(t => h.fillPoly(t.pts, h.fill(t.cls - 1), 0.55));
+            if (st >= 4) h.ink(0.8); else h.thin(0.8);
+            tiles.forEach(t => h.poly(t.pts, true));
+            c.restore();
+            const kinds = [...new Set(tiles.map(t => t.cls))].length;
+            return `${tiles.length} rhombs of ${kinds} shapes.`;
+          }
+          const ab = { spectre: [1, 1], hat: [1, SQ3], turtle: [SQ3, 1], tileab: [1, P.ratio] }[P.kind];
+          if (st === 0) {
+            const pts = SPEC_PTS.map(p => zToXY(p, ab[0], ab[1])), F = h.fit(pts, R * 0.75);
+            h.ink(1.4).poly(F, true);
+            for (let i = 0; i < 14; i++) { const m = lerpP(F[i], F[(i + 1) % 14], 0.5); h.text(SPEC_DIRS[i] % 2 ? 'b' : 'a', m[0] * 1.08, m[1] * 1.08, 3, SPEC_DIRS[i] % 2 ? '#9c2f1e' : '#1f4e8c'); }
+            return 'Fourteen edges: a on the even directions, b on the odd ones.';
+          }
+          const depth = Math.min(st === 1 ? 1 : st === 2 ? 2 : 1 + Math.ceil(P.size / 4), 4);
+          const tiles = spectreTiles(depth).map(t => ({ ...t, xy: t.pts.map(p => zToXY(p, ab[0], ab[1])) }));
+          const all = tiles.flatMap(t => t.xy); const m0 = cen(all);
+          let ext = 0; all.forEach(p => { ext = Math.max(ext, Math.hypot(p[0] - m0[0], p[1] - m0[1])); });
+          const k = R / (ext * (st >= 3 ? 0.5 : 1)), T = p => [(p[0] - m0[0]) * k, (p[1] - m0[1]) * k];
+          const c = h.c; c.save(); h.clipCircle(R);
+          const ref = t => (((t.T.k % 2) + 2) % 2) ^ t.T.f;
+          if (st >= 4 && P.fill) tiles.forEach(t => h.fillPoly(t.xy.map(T), t.label.startsWith('Gamma') ? '#e6b8a2' : ref(t) ? '#a9c4cf' : '#d9c79a', 0.7));
+          if (st >= 4) h.ink(0.8); else h.thin(0.8);
+          tiles.forEach(t => h.poly(t.xy.map(T), true));
+          c.restore();
+          const nr = tiles.filter(ref).length;
+          return `${tiles.length} tiles (level ${depth}); ${nr} lie the other way round${ab[0] === ab[1] ? ' (for the Spectre that is only a turn, not a mirror image)' : ' (mirror images)'}.`;
+        }
+      });
+
+      /* =========================== HANKIN PLAYGROUND =========================== */
+      defGen({
+        id: 'hankin', group: PAT, name: 'Hankin Playground', subtitle: 'Any tiling, any contact angle: Islamic star patterns from polygons',
+        blurb: 'E. H. Hankin’s method (1925): from the middle of every tile edge send two rays into the tile at the contact angle; stop each ray where it meets its neighbour. The rays make the star pattern; the tiling underneath can then be rubbed out.',
+        params: [
+          gS('tiling', 'Tiling', '4.8.8', Object.keys(ISLAMIC.TILINGS).map(k => [k, ISLAMIC.TILINGS[k].name || k])),
+          gB('dual', 'Use the dual tiling', false),
+          gR('angle', 'Contact angle θ (°)', 60, 10, 85, 0.5), gR('delta', 'Offset δ (split the rays apart)', 0, 0, 0.45, 0.01),
+          gR('edge', 'Tile edge (mm)', 14, 5, 40, 0.5), gR('band', 'Band width (mm, 0 for a line)', 0, 0, 3, 0.1),
+          gB('tiles', 'Keep the tiling faintly', true)
+        ],
+        steps: stagesStd(['Tiling', 'Draw the tiling.'], ['Midpoints', 'Mark the middle of every edge.'], ['One tile', 'Send the rays in one tile and stop them where they meet.'], ['Every tile', 'Do the same in every tile.'], ['Ink', 'Ink the pattern (as a band if chosen).']),
+        summary: P => `${P.tiling}${P.dual ? ' dual' : ''}, θ ${P.angle}°, δ ${P.delta}`,
+        draw(h, P, st) {
+          const def = ISLAMIC.TILINGS[P.tiling]; if (!def) return 'Unknown tiling.';
+          const R = h.R, e = P.edge, cover = R / e + 3;
+          let polys = ISLAMIC.latticeTiles(def, cover + (P.dual ? 3 : 0)); if (P.dual) polys = ISLAMIC.dualTiles(polys, cover);
+          const tiles = polys.map(p => ({ pts: p, cls: 0 }));
+          const hk = ISLAMIC.hankin(tiles, P.angle, P.delta);
+          const XY = p => [p.x * e, p.y * e];
+          const c = h.c; c.save(); h.clipCircle(R);
+          if (st <= 3 || P.tiles) { h.guide(st <= 3 ? 0.6 : 0.3, st <= 3 ? null : [2, 2]); tiles.forEach(t => h.poly(t.pts.map(XY), true)); }
+          if (st === 1 || st === 2) { const mids = []; tiles.forEach(t => t.pts.forEach((p, i) => { const q = t.pts[(i + 1) % t.pts.length]; mids.push([(p.x + q.x) / 2 * e, (p.y + q.y) / 2 * e]); })); h.dots(mids, 0.45, '#9c2f1e'); }
+          let rays = hk.rays.map(r => [r.s.x * e, r.s.y * e, r.e.x * e, r.e.y * e]);
+          if (st === 2) { let best = null, bd = Infinity; tiles.forEach(t => { const m = cen(t.pts.map(XY)), d = Math.hypot(m[0], m[1]); if (d < bd) { bd = d; best = t; } }); const one = ISLAMIC.hankin([best], P.angle, P.delta); rays = one.rays.map(r => [r.s.x * e, r.s.y * e, r.e.x * e, r.e.y * e]); }
+          if (st >= 2) {
+            if (st >= 4 && P.band > 0) { h.ink(P.band * h.s > 0 ? P.band + 0.6 : 1); h.c.lineWidth = (P.band + 0.5) * h.s; h.lines(rays); h.colour(PAPER, P.band * h.s); h.c.lineWidth = Math.max(0.5, (P.band - 0.5) * h.s); h.lines(rays); }
+            else { if (st >= 4) h.ink(1.2); else h.colour('#1f4e8c', 1.1); h.lines(rays); }
+          }
+          c.restore(); h.frame(R);
+          return `${tiles.length} tiles, ${hk.rays.length} rays${hk.failed ? `; ${hk.failed} rays found no partner at this angle` : ''}.`;
+        }
+      });
+
+      /* =========================== KOLAM AND SONA =========================== */
+      function mirrorCurves(nx, ny, active, mirror) {
+        // doubled coordinates: dot (i, j) at (2i + 1, 2j + 1); edge midpoints have one even coordinate
+        const act = (i, j) => i >= 0 && j >= 0 && i < nx && j < ny && active(i, j);
+        const cellsOf = (x, y) => x % 2 === 0 ? [[x / 2 - 1, (y - 1) / 2], [x / 2, (y - 1) / 2]] : [[(x - 1) / 2, y / 2 - 1], [(x - 1) / 2, y / 2]];
+        const isMirror = (x, y) => { const [a, b] = cellsOf(x, y); if (!act(...a) || !act(...b)) return true; return mirror(x, y); };
+        const used = new Set(), loops = [];
+        const segKey = (x, y, dx, dy) => { const x2 = x + dx, y2 = y + dy; return x < x2 || (x === x2 && y < y2) ? `${x},${y},${x2},${y2}` : `${x2},${y2},${x},${y}`; };
+        for (let x = 0; x <= 2 * nx; x++) for (let y = 0; y <= 2 * ny; y++) {
+          if ((x + y) % 2 === 0) continue;
+          for (const [dx, dy] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) {
+            const ci = Math.floor((x + dx / 2) / 2), cj = Math.floor((y + dy / 2) / 2);
+            if (!act(ci, cj) || used.has(segKey(x, y, dx, dy))) continue;
+            const pts = [[x, y]]; let px = x, py = y, ddx = dx, ddy = dy, guard = 0;
+            do {
+              used.add(segKey(px, py, ddx, ddy)); px += ddx; py += ddy; pts.push([px, py]);
+              if (isMirror(px, py)) { if (px % 2 === 0) ddx = -ddx; else ddy = -ddy; }
+            } while (!(px === x && py === y && ddx === dx && ddy === dy) && ++guard < 100000);
+            pts.pop(); loops.push(pts);
+          }
+        }
+        return loops;
+      }
+      const smoothLoop = (pts, k) => { const out = [], n = pts.length; for (let i = 0; i < n; i++) { const a = lerpP(pts[i], pts[(i + 1) % n], 0.5), c = pts[(i + 1) % n], b = lerpP(c, pts[(i + 2) % n], 0.5); for (let t = 0; t < k; t++) { const u = t / k; out.push([(1 - u) * (1 - u) * a[0] + 2 * u * (1 - u) * c[0] + u * u * b[0], (1 - u) * (1 - u) * a[1] + 2 * u * (1 - u) * c[1] + u * u * b[1]]); } } return out; };
+      defGen({
+        id: 'kolam', group: PAT, name: 'Kolam & Sona', subtitle: 'Line drawings round a grid of dots, from South India and Angola',
+        blurb: 'A kolam (Tamil Nadu) or sona (the Chokwe of Angola) is drawn round a grid of dots. Paulus Gerdes showed both are “mirror curves”: a line runs at 45° between the dots and bounces off small mirrors placed between them. The art is to choose mirrors so that one single line goes round every dot.',
+        params: [
+          gS('shape', 'Dot grid', 'square', [['square', 'Square'], ['rect', 'Rectangle (wider)'], ['diamond', 'Diamond (1-3-5-3-1)']]),
+          gR('n', 'Dots across', 5, 2, 15, 1), gR('density', 'Mirrors (%)', 30, 0, 100, 1), gR('seed', 'Random seed', 4, 1, 999, 1),
+          gB('oneLine', 'Search for a one-line drawing', true), gS('style', 'Style', 'kolam', [['kolam', 'Kolam (smooth)'], ['sona', 'Sona (straight, in the sand)']]),
+          gB('mirrors', 'Show the mirrors', false)
+        ],
+        steps: stagesStd(['Dots', 'Lay out the dots (pulli).'], ['Mirrors', 'Place the mirrors between dots.'], ['First line', 'Draw one line, bouncing off every mirror and the border.'], ['All lines', 'Draw the remaining lines.'], ['Ink', 'Ink the finished drawing.']),
+        summary: P => `${P.shape} ${P.n} dots, ${P.density}% mirrors, seed ${P.seed}`,
+        draw(h, P, st) {
+          const nx = P.shape === 'rect' ? P.n + 2 : P.n, ny = P.n, c0 = (P.n - 1) / 2;
+          const active = P.shape === 'diamond' ? (i, j) => Math.abs(i - c0) + Math.abs(j - c0) <= c0 + 0.01 : () => true;
+          let seed = P.seed, loops, mirrorSet, tries = 0;
+          do {
+            const rng = h.rng(seed * 104729 + nx * 31 + ny); mirrorSet = new Set();
+            for (let x = 0; x <= 2 * nx; x++) for (let y = 0; y <= 2 * ny; y++) if ((x + y) % 2 === 1 && rng() * 100 < P.density) mirrorSet.add(x + ',' + y);
+            loops = mirrorCurves(nx, ny, active, (x, y) => mirrorSet.has(x + ',' + y));
+            seed++; tries++;
+          } while (P.oneLine && loops.length > 1 && tries < 400);
+          const u = 2 * h.R * 0.9 / (2 * Math.max(nx, ny)), ox = nx, oy = ny, T = p => [(p[0] - ox) * u, (p[1] - oy) * u];
+          const dots = []; for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) if (active(i, j)) dots.push(T([2 * i + 1, 2 * j + 1]));
+          h.dots(dots, Math.max(0.5, u * 0.22), st >= 4 ? state.inkColor : '#6b5a3c');
+          if (st >= 1 && (st <= 3 || P.mirrors)) {
+            h.colour('#c0392b', 1.1, 0.85);
+            const act = (i, j) => i >= 0 && j >= 0 && i < nx && j < ny && active(i, j);
+            mirrorSet.forEach(k => { const [x, y] = k.split(',').map(Number); const cells = x % 2 === 0 ? [[x / 2 - 1, (y - 1) / 2], [x / 2, (y - 1) / 2]] : [[(x - 1) / 2, y / 2 - 1], [(x - 1) / 2, y / 2]]; if (!act(...cells[0]) || !act(...cells[1])) return; const p = T([x, y]); if (x % 2 === 0) h.line(p[0], p[1] - u * 0.9, p[0], p[1] + u * 0.9); else h.line(p[0] - u * 0.9, p[1], p[0] + u * 0.9, p[1]); });
+          }
+          const shown = st <= 1 ? [] : st === 2 ? loops.slice(0, 1) : loops;
+          const cols = ['#1f4e8c', '#9c2f1e', '#2f6b3a', '#7a4fa0', '#b5651d', '#1d7a7a'];
+          shown.forEach((l, i) => {
+            const pts = (P.style === 'kolam' ? smoothLoop(l, 6) : l).map(T);
+            if (st >= 4) h.ink(P.style === 'kolam' ? 1.5 : 1.1); else h.colour(cols[i % cols.length], 1.1, 0.9);
+            h.poly(pts, true);
+          });
+          const one = loops.length === 1;
+          return `${dots.length} dots; ${loops.length} line${one ? '' : 's'}${one ? ': the whole drawing is one closed line' : ''}${P.oneLine && !one ? ' (no one-line version found near this seed; try another or change the mirrors)' : ''}${P.oneLine && tries > 1 ? ` (seed ${seed - 1})` : ''}.`;
+        }
+      });
+
+      /* =========================== ESCHER-STYLE TESSELLATION =========================== */
+      const ESC = { square: 'Square, sides slid across (translation)', hex: 'Hexagon, sides slid across (translation)', rot4: 'Square, sides turned about corners (4-fold rotation)', glide: 'Square, top flipped and slid (glide reflection)' };
+      defGen({
+        id: 'escher', group: PAT, name: 'Escher-style Tessellation', subtitle: 'Change one edge, copy the change to its partner: a tile that still tiles',
+        blurb: 'M. C. Escher started from a square or a hexagon. Whatever is cut from one edge is added to its partner edge: slid across (translation), turned about a corner (rotation) or flipped and slid (glide). The new shape still fills the plane with no gaps.',
+        params: [
+          gS('type', 'Method', 'square', Object.keys(ESC).map(k => [k, ESC[k]])),
+          gR('amp', 'Bend (%)', 22, 0, 40, 1), gR('seed', 'Random shape', 11, 1, 999, 1), gR('size', 'Tile size (mm)', 26, 12, 50, 1),
+          gB('eyes', 'Give them eyes', true), gB('colour', 'Colour the tiles', true)
+        ],
+        steps: stagesStd(['Grid', 'Draw the plain tiling of squares or hexagons.'], ['Pairs', 'Mark the edges in partner pairs.'], ['Bend', 'Bend one edge of each pair; copy the bend to its partner.'], ['Tile', 'Fill the plane with the new tile.'], ['Ink', 'Colour and ink.']),
+        summary: P => `${ESC[P.type].split(',')[0]} tile, seed ${P.seed}`,
+        draw(h, P, st) {
+          const S = P.size, rng = h.rng(P.seed * 7 + 3), amp = st >= 2 ? P.amp / 100 : 0;
+          const coef = [0, 1, 2, 3, 4, 5].map(() => [0, 1, 2].map(k => (rng() * 2 - 1) / (k + 1)));
+          const bend = (Pp, Q, idx) => { const out = [], d = subP(Q, Pp), L = Math.hypot(d[0], d[1]), n = [-d[1] / L, d[0] / L]; for (let i = 0; i <= 24; i++) { const t = i / 24; let off = 0; coef[idx].forEach((cf, k) => { off += cf * Math.sin((k + 1) * Math.PI * t); }); out.push(addP(lerpP(Pp, Q, t), mulP(n, off * amp * L))); } return out; };
+          const shiftL = (l, v) => l.map(p => addP(p, v)), rev = l => l.slice().reverse();
+          let tile, tfs = [], plain, pairCols;
+          const N = Math.ceil(h.R / S) + 2;
+          if (P.type === 'square' || P.type === 'glide') {
+            const A = [-S / 2, -S / 2], B = [S / 2, -S / 2], C = [S / 2, S / 2], D = [-S / 2, S / 2];
+            const c1 = bend(A, B, 0), c2 = bend(B, C, 1);
+            const top = P.type === 'square' ? rev(shiftL(c1, [0, S])) : shiftL(c1.map(p => [-p[0], p[1]]), [0, S]);
+            tile = c1.concat(c2.slice(1), top.slice(1), rev(shiftL(c2, [-S, 0])).slice(1));
+            plain = [A, B, C, D]; pairCols = ['#1f4e8c', '#9c2f1e', '#1f4e8c', '#9c2f1e'];
+            for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) { const flip = P.type === 'glide' && (n % 2 !== 0); tfs.push({ f: p => [(flip ? -p[0] : p[0]) + m * S, p[1] + n * S], c: P.type === 'glide' ? (n % 2 ? 1 : 0) + 2 * ((m % 2 + 2) % 2) : ((m + n) % 2 + 2) % 2 + 2 * ((n % 2 + 2) % 2 === 0 ? 0 : 1) }); }
+          } else if (P.type === 'hex') {
+            const r = S / SQ3, v = []; for (let i = 0; i < 6; i++) { const a = (60 * i + 30) * DEG; v.push([r * Math.cos(a), r * Math.sin(a)]); }
+            const cs = [0, 1, 2].map(i => bend(v[i], v[i + 1], i)), edges = [];
+            for (let i = 0; i < 6; i++) edges.push(i < 3 ? cs[i] : rev(shiftL(cs[i - 3], subP(v[(i + 1) % 6], v[i - 3]))));
+            tile = edges.reduce((acc, e, i) => acc.concat(i ? e.slice(1) : e), []);
+            plain = v; pairCols = ['#1f4e8c', '#9c2f1e', '#2f6b3a', '#1f4e8c', '#9c2f1e', '#2f6b3a'];
+            const T1 = subP(v[4], v[0]), T2 = subP(v[5], v[1]);
+            for (let m = -N; m <= N; m++) for (let n = -N; n <= N; n++) tfs.push({ f: p => addP(p, addP(mulP(T1, m), mulP(T2, n))), c: (((m - n) % 3) + 3) % 3 });
+          } else {
+            const A = [0, 0], B = [S, 0], C = [S, S], D = [0, S];
+            const c1 = bend(A, B, 0), c2 = bend(C, D, 1), AD = c1.map(p => [-p[1], p[0]]), CB = c2.map(p => { const x = p[0] - S, y = p[1] - S; return [S - y, S + x]; });
+            tile = c1.concat(rev(CB).slice(1), c2.slice(1), rev(AD).slice(1)).map(p => subP(p, [0, 0]));
+            plain = [A, B, C, D]; pairCols = ['#1f4e8c', '#9c2f1e', '#9c2f1e', '#1f4e8c'];
+            const NN = Math.ceil(N / 2) + 1;
+            for (let m = -NN; m <= NN; m++) for (let n = -NN; n <= NN; n++) for (let k = 0; k < 4; k++) tfs.push({ f: p => addP(rotP(p, k * Math.PI / 2), [2 * m * S, 2 * n * S]), c: k });
+          }
+          const tc = cen(tile), eyes = [addP(tc, [-S * 0.12, -S * 0.1]), addP(tc, [S * 0.12, -S * 0.1])];
+          const c = h.c; c.save(); h.clipRect(h.R, h.R);
+          if (st === 0) { h.guide(0.6); tfs.forEach(t => h.poly(plain.map(t.f), true)); }
+          if (st === 1 || st === 2) {
+            h.guide(0.35, [2, 2]); tfs.forEach(t => h.poly(plain.map(t.f), true));
+            const n = plain.length; for (let i = 0; i < n; i++) h.colour(pairCols[i], 2, 0.8).line(plain[i][0], plain[i][1], plain[(i + 1) % n][0], plain[(i + 1) % n][1]);
+            if (st === 2) h.ink(1.4).poly(tile, true);
+          }
+          if (st >= 3) {
+            if (st >= 4 && P.colour) tfs.forEach(t => h.fillPoly(tile.map(t.f), h.fill(t.c), 0.75));
+            if (st >= 4) h.ink(1.1); else h.thin(0.8);
+            tfs.forEach(t => h.poly(tile.map(t.f), true));
+            if (st >= 4 && P.eyes) tfs.forEach(t => { eyes.forEach(e => { const p = t.f(e); h.fillCircle(p[0], p[1], S * 0.05, '#fff'); h.fillCircle(p[0], p[1], S * 0.025, state.inkColor); }); });
+          }
+          c.restore(); if (st >= 3) h.square(h.R);
+          return `One tile shape fills the plane: ${ESC[P.type].toLowerCase()}.`;
+        }
+      });
+
+      /* =========================== BORDERS =========================== */
+      const BORDERS = {
+        key: { name: 'Greek key (meander)', w: 4, h: 3, unit: () => [[[0, 0], [0, 3], [3, 3], [3, 1], [1, 1], [1, 0], [4, 0]]] },
+        key2: { name: 'Double Greek key', w: 6, h: 5, unit: () => [[[0, 0], [0, 5], [5, 5], [5, 1], [2, 1], [2, 3], [3, 3], [3, 2], [4, 2], [4, 4], [1, 4], [1, 0], [6, 0]]] },
+        battlement: { name: 'Battlement (square wave)', w: 2, h: 1, unit: () => [[[0, 0], [0, 1], [1, 1], [1, 0], [2, 0]]] },
+        zigzag: { name: 'Zigzag', w: 2, h: 1, unit: () => [[[0, 0], [1, 1], [2, 0]]] },
+        chevron: { name: 'Chevrons (three rows)', w: 2, h: 2, unit: () => [0, 0.66, 1.33].map(y => [[0, y], [1, y + 0.66], [2, y]]) },
+        // wave scroll: along the base, up and round into a curl, one per unit
+        scroll: { name: 'Wave scroll (Vitruvian)', w: 2, h: 1.4, unit: () => { const curl = []; for (let i = 0; i <= 50; i++) { const t = i / 50, ang = Math.PI / 2 - t * 2.6 * Math.PI, rr = 0.6 * (1 - 0.75 * t); curl.push([1.1 + rr * Math.cos(ang), 0.7 + rr * Math.sin(ang) * -1 + 0]); } return [[[0, 0.1], [1.1, 0.1]].concat(curl.map(p => [p[0], p[1]])), [[1.1, 0.1], [2, 0.1]]]; } },
+        loops: { name: 'Running loops (trochoid)', w: 1, h: 1, unit: () => { const a = []; for (let i = 0; i <= 40; i++) { const t = i / 40; a.push([t - 0.32 * Math.sin(2 * Math.PI * t), 0.5 - 0.5 * Math.cos(2 * Math.PI * t)]); } return [a]; } },
+        interlace: { name: 'Interlace (two ropes)', w: 2, h: 1, unit: () => { const a = [], b = []; for (let i = 0; i <= 40; i++) { const t = i / 40; a.push([2 * t, 0.5 + 0.45 * Math.sin(Math.PI * 2 * t)]); b.push([2 * t, 0.5 - 0.45 * Math.sin(Math.PI * 2 * t)]); } return [a, b]; } },
+        beads: { name: 'Bead and reel', w: 2, h: 1, unit: () => { const o = []; for (let i = 0; i <= 24; i++) { const a = i / 24 * TAU; o.push([0.6 + 0.5 * Math.cos(a), 0.5 + 0.38 * Math.sin(a)]); } const r1 = [], r2 = []; for (let i = 0; i <= 12; i++) { const a = i / 12 * TAU; r1.push([1.4 + 0.1 * Math.cos(a), 0.5 + 0.2 * Math.sin(a)]); r2.push([1.7 + 0.1 * Math.cos(a), 0.5 + 0.2 * Math.sin(a)]); } return [o, r1, r2]; } }
+      };
+      defGen({
+        id: 'borders', group: PAT, name: 'Greek Key & Border Generator', subtitle: 'Meanders, keys, scrolls, interlace and beads along a band, a ring or a frame',
+        blurb: 'A border is one small unit repeated along a line. Bands round pots, temples and manuscripts use a few classic units: the Greek key, the wave scroll, interlace and bead-and-reel. Choose the unit, how many repeats, and whether it runs straight, round a ring or round a frame.',
+        params: [
+          gS('unit', 'Unit', 'key', Object.keys(BORDERS).map(k => [k, BORDERS[k].name])),
+          gS('layout', 'Layout', 'frame', [['band', 'Straight bands'], ['ring', 'Ring'], ['frame', 'Square frame']]),
+          gR('repeats', 'Repeats (per side or round the ring)', 8, 3, 40, 1), gR('width', 'Band width (mm)', 9, 3, 25, 0.5), gR('rows', 'Bands (straight layout)', 3, 1, 6, 1, { on: P => P.layout === 'band' }),
+          gB('rules', 'Rules above and below', true)
+        ],
+        steps: stagesStd(['Band', 'Rule the band.'], ['Grid', 'Divide it into equal units.'], ['One unit', 'Draw one unit.'], ['Repeat', 'Repeat it all along.'], ['Ink', 'Ink the border.']),
+        summary: P => `${BORDERS[P.unit].name}, ${P.layout}, ${P.repeats} repeats`,
+        draw(h, P, st) {
+          const U = BORDERS[P.unit], unit = U.unit(), R = h.R, bw = P.width, pad = bw * 0.12;
+          // map (s along, t across 0..1) for each layout; returns list of bands [{map, len, n}]
+          const bands = [];
+          if (P.layout === 'band') { const gap = Math.min(bw * 0.8, (2 * R - P.rows * bw) / Math.max(1, P.rows)); const tot = P.rows * bw + (P.rows - 1) * gap; for (let r = 0; r < P.rows; r++) { const y0 = -tot / 2 + r * (bw + gap); bands.push({ L: 2 * R * 0.92, n: P.repeats, map: (s, t) => [-R * 0.92 + s, y0 + bw - t * bw] }); } }
+          else if (P.layout === 'ring') { const r0 = R * 0.92 - bw; const Lr = TAU * (r0 + bw / 2); bands.push({ L: Lr, n: Math.max(P.repeats, Math.round(Lr / (bw * 1.25))), map: (s, t) => { const a = -Math.PI / 2 + s / Lr * TAU, rr = r0 + t * bw; return [rr * Math.cos(a), rr * Math.sin(a)]; } }); }
+          else { const a = R * 0.92, inner = a - bw, L = 2 * inner; [[1, 0], [0, 1], [-1, 0], [0, -1]].forEach((d, i) => { const ang = i * Math.PI / 2; bands.push({ L, n: P.repeats, corner: true, map: (s, t) => { const p = [-inner + s, -a + bw - t * bw]; return rotP(p, ang); } }); void d; }); }
+          const sh = 1 - 2 * pad / bw;
+          bands.forEach((b, bi) => {
+            const per = b.L / b.n, kx = per / U.w, ky = sh / U.h;
+            const M = (p, i) => b.map(i * per + p[0] * kx, pad / bw + p[1] * ky);
+            if (st <= 3) { h.guide(0.5, [3, 3]); const e0 = [], e1 = []; for (let i = 0; i <= 60; i++) { e0.push(b.map(b.L * i / 60, 0)); e1.push(b.map(b.L * i / 60, 1)); } h.poly(e0); h.poly(e1); }
+            if (st >= 1 && st <= 3) { h.guide(0.35, [1, 2]); for (let i = 0; i <= b.n; i++) h.poly([b.map(i * per, 0), b.map(i * per, 1)]); }
+            const upto = st === 2 ? 1 : st >= 3 ? b.n : 0;
+            if (upto) {
+              if (st >= 4) h.ink(1.25); else h.colour('#1f4e8c', 1.1);
+              // join units into continuous lines where they meet
+              unit.forEach(line => { const all = []; for (let i = 0; i < upto; i++) { const seg = []; line.forEach((p, k) => { if (U.w * 0 === 0) { const pts = k === 0 ? [p] : (() => { const q = line[k - 1], m = Math.max(1, Math.ceil(Math.hypot(p[0] - q[0], p[1] - q[1]) * 4)), o = []; for (let j = 1; j <= m; j++) o.push(lerpP(q, p, j / m)); return o; })(); pts.forEach(pp => seg.push(M(pp, i))); } }); all.push(seg); } all.forEach(s => h.poly(s)); });
+            }
+            if (st >= 4 && P.rules) { h.ink(1.25); const e0 = [], e1 = []; for (let i = 0; i <= 120; i++) { e0.push(b.map(b.L * i / 120, 0)); e1.push(b.map(b.L * i / 120, 1)); } h.poly(e0); h.poly(e1); }
+            if (b.corner && st >= 3) { const p0 = b.map(0, 0), p1 = b.map(0, 1); const q = rotP(subP(p1, p0), -Math.PI / 2); const sq = [p0, p1, addP(p1, q), addP(p0, q)]; if (st >= 4) h.ink(1.25); else h.thin(0.7); h.poly(sq, true); h.poly([lerpP(p0, addP(p1, q), 0.2), lerpP(p0, addP(p1, q), 0.8)]); h.poly([lerpP(p1, addP(p0, q), 0.2), lerpP(p1, addP(p0, q), 0.8)]); void bi; }
+          });
+          return `${bands.length} band${bands.length > 1 ? 's' : ''} of ${bands[0].n} units; each unit ${(bands[0].L / bands[0].n).toFixed(1)} mm long and ${bw} mm wide.`;
+        }
+      });
+
+      /* =========================== OP-ART AND MOIRÉ =========================== */
+      defGen({
+        id: 'opart', group: PAT, name: 'Op-art & Moiré', subtitle: 'Overlapping gratings, a bulging chequerboard, waves that seem to move',
+        blurb: 'Two regular line patterns laid over each other at a small shift or angle make large ghost patterns, the moiré. Op-artists such as Bridget Riley and Victor Vasarely used gratings, bulges and waves so the eye sees movement in a still picture.',
+        params: [
+          gS('kind', 'Kind', 'circles', [['circles', 'Moiré: two sets of circles'], ['lines', 'Moiré: two line gratings'], ['rays', 'Moiré: two sets of rays'], ['bulge', 'Bulging chequerboard (Vasarely)'], ['waves', 'Waves (Riley)']]),
+          gR('spacing', 'Spacing (mm)', 2.2, 0.8, 8, 0.1), gR('shift', 'Shift between the sets (mm)', 6, 0, 40, 0.5, { on: P => ['circles', 'rays'].includes(P.kind) }),
+          gR('angle', 'Angle between the gratings (°)', 6, 0, 90, 0.5, { on: P => P.kind === 'lines' }),
+          gR('rays', 'Rays', 120, 24, 360, 2, { on: P => P.kind === 'rays' }),
+          gR('squares', 'Squares across', 14, 6, 30, 1, { on: P => P.kind === 'bulge' }), gR('bulge', 'Bulge (%)', 55, 0, 100, 1, { on: P => P.kind === 'bulge' }),
+          gR('amp', 'Wave height (mm)', 4, 0, 12, 0.1, { on: P => P.kind === 'waves' }), gR('turns', 'Waves across', 4, 1, 12, 0.5, { on: P => P.kind === 'waves' })
+        ],
+        steps: stagesStd(['Frame', 'Draw the frame.'], ['First set', 'Draw the first set of lines.'], ['Second set', 'Lay the second set over it.'], ['Whole', 'Finish both sets.'], ['Ink', 'Ink (fill the black squares).']),
+        summary: P => ({ circles: 'Moiré circles', lines: 'Moiré gratings', rays: 'Moiré rays', bulge: 'Bulging chequerboard', waves: 'Riley waves' })[P.kind],
+        draw(h, P, st) {
+          const R = h.R, c = h.c, sp = P.spacing;
+          if (st >= 3) { if (P.kind === 'bulge' || P.kind === 'waves') h.square(R); else h.frame(R); } else { if (P.kind === 'bulge' || P.kind === 'waves') h.square(R); else h.frame(R); }
+          if (st === 0) return '';
+          c.save(); if (P.kind === 'bulge' || P.kind === 'waves') h.clipRect(R, R); else h.clipCircle(R);
+          const setA = st >= 1, setB = st >= 2, full = st >= 3;
+          const inkW = st >= 4 ? Math.max(0.5, sp * 0.45) : 0.8;
+          const pen = () => { if (st >= 4) { h.ink(1); c.lineWidth = inkW * h.s; } else h.thin(0.8); };
+          if (P.kind === 'circles') {
+            const d = P.shift / 2, n = Math.ceil((R + d) / sp);
+            if (setA) { pen(); for (let i = 1; i <= (full ? n : n / 2); i++) h.circle(-d, 0, i * sp); }
+            if (setB) { pen(); if (st < 4) h.colour('#9c2f1e', 0.8); for (let i = 1; i <= (full ? n : n / 2); i++) h.circle(d, 0, i * sp); }
+          } else if (P.kind === 'lines') {
+            const grating = deg => lineFamily(deg, sp, 0, R);
+            if (setA) { pen(); h.lines(grating(90)); }
+            if (setB) { pen(); if (st < 4) h.colour('#9c2f1e', 0.8); h.lines(grating(90 + P.angle)); }
+          } else if (P.kind === 'rays') {
+            const fan = (cx) => { const out = []; for (let i = 0; i < P.rays; i++) { const a = i * TAU / P.rays; out.push([cx, 0, cx + 2.2 * R * Math.cos(a), 2.2 * R * Math.sin(a)]); } return out; };
+            if (setA) { pen(); h.lines(fan(-P.shift / 2)); }
+            if (setB) { pen(); if (st < 4) h.colour('#9c2f1e', 0.8); h.lines(fan(P.shift / 2)); }
+          } else if (P.kind === 'bulge') {
+            const n = P.squares, s = 2 * R / n, k = P.bulge / 100;
+            const warp = p => { const r = Math.hypot(p[0], p[1]) / R; const f = r < 1 ? 1 + k * 0.6 * (1 - r * r) : 1; return [p[0] * f, p[1] * f]; };
+            const sq = (i, j) => { const x0 = -R + i * s, y0 = -R + j * s, pts = []; for (let t = 0; t < 6; t++) pts.push([x0 + s * t / 6, y0]); for (let t = 0; t < 6; t++) pts.push([x0 + s, y0 + s * t / 6]); for (let t = 0; t < 6; t++) pts.push([x0 + s - s * t / 6, y0 + s]); for (let t = 0; t < 6; t++) pts.push([x0, y0 + s - s * t / 6]); return pts.map(warp); };
+            for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { if ((i + j) % 2) continue; if (!full && st >= 1 && (Math.abs(i - n / 2) > n / 4 || Math.abs(j - n / 2) > n / 4) && st < 3) continue; const pts = sq(i, j); if (st >= 4) h.fillPoly(pts, state.inkColor); else { h.thin(0.8); h.poly(pts, true); } }
+          } else {
+            const rows = Math.ceil(2 * R / sp);
+            for (let r = 0; r <= rows; r++) {
+              if (!full && r % 2 && st < 3) continue; if (st === 1 && r > rows / 2) continue;
+              const y0 = -R + r * sp, pts = []; for (let i = 0; i <= 160; i++) { const x = -R + 2 * R * i / 160, ph = r / rows * Math.PI * 1.2; pts.push([x, y0 + P.amp * Math.sin(P.turns * Math.PI * (x + R) / R + ph) * Math.sin(Math.PI * (r + 0.5) / (rows + 1))]); }
+              pen(); h.poly(pts);
+            }
+          }
+          c.restore();
+          if (P.kind === 'circles') return `Two sets of circles ${sp.toFixed(1)} mm apart, centres ${P.shift} mm apart: the fringes are straight-ish lines and hyperbolas between the centres.`;
+          if (P.kind === 'rays') return `Two fans of ${P.rays} rays, ${P.shift} mm apart: the fringes are circles through both centres.`;
+          if (P.kind === 'bulge') return `${P.squares} × ${P.squares} chequerboard, squares swelled by up to ${Math.round(P.bulge * 0.6)}% towards the middle.`;
+          if (P.kind === 'waves') return `Lines ${sp.toFixed(1)} mm apart, waves up to ${P.amp} mm high, each line a little out of step with the last.`;
+          return P.kind === 'lines' ? `Moiré fringes ${(sp / (2 * Math.sin(Math.max(0.001, P.angle * DEG) / 2))).toFixed(1)} mm apart (spacing ÷ (2 sin(angle ÷ 2))).` : '';
+        }
+      });
+
+      /* =========================== KALEIDOSCOPE STUDIO =========================== */
+      defGen({
+        id: 'kaleido-studio', group: PAT, name: 'Kaleidoscope Studio', subtitle: 'Mirror or turn-only symmetry, random or your own motif',
+        blurb: 'A kaleidoscope copies one wedge round the centre. With mirrors (dihedral symmetry) every other wedge is reflected; with turns only (cyclic symmetry) the pattern swirls one way. Type your own motif as points: “across, round” from 0 to 1 inside the wedge, strokes separated by ;.',
+        params: [
+          gS('mode', 'Symmetry', 'dihedral', [['dihedral', 'Mirrors (dihedral)'], ['cyclic', 'Turns only (cyclic)']]),
+          gR('n', 'Wedges', 8, 2, 36, 1),
+          gS('motif', 'Motif', 'curves', [['curves', 'Random curves'], ['petals', 'Petals'], ['dots', 'Dots and rings'], ['custom', 'My own (typed below)']]),
+          gR('seed', 'Random seed', 5, 1, 999, 1, { on: P => P.motif !== 'custom' }), gR('strokes', 'Strokes', 6, 1, 20, 1, { on: P => P.motif !== 'custom' }),
+          gT('points', 'My motif (across,round pairs; ; between strokes)', '0.15,0.2 0.5,0.9 0.95,0.4; 0.55,0.1 0.7,0.6 0.9,0.95', { on: P => P.motif === 'custom' }),
+          gB('colour', 'Colour', true)
+        ],
+        steps: stagesStd(['Wedges', 'Divide the circle into wedges.'], ['Motif', 'Draw the motif in one wedge.'], ['Second wedge', 'Mirror it (or turn it) into the next wedge.'], ['All wedges', 'Copy it round the circle.'], ['Ink', 'Ink and colour.']),
+        summary: P => `${P.mode === 'dihedral' ? 'D' : 'C'}${P.n}, ${P.motif} motif`,
+        draw(h, P, st) {
+          const R = h.R, n = P.n, wedge = TAU / n, half = P.mode === 'dihedral' ? wedge / 2 : wedge, rng = h.rng(P.seed * 97 + n);
+          // strokes in (r, θ-fraction) inside the motif wedge
+          let strokes = [];
+          if (P.motif === 'custom') strokes = String(P.points || '').split(';').map(s => s.trim().split(/\s+/).map(q => q.split(',').map(Number)).filter(q => q.length === 2 && q.every(Number.isFinite)).map(([a, b]) => [Math.min(1, Math.max(0, a)), Math.min(1, Math.max(0, b))])).filter(s => s.length >= 1);
+          else for (let k = 0; k < P.strokes; k++) {
+            if (P.motif === 'curves') { const p0 = [0.1 + 0.85 * rng(), rng()], p1 = [0.1 + 0.85 * rng(), rng()], p2 = [0.1 + 0.85 * rng(), rng()], s = []; for (let i = 0; i <= 16; i++) { const t = i / 16; s.push([(1 - t) * (1 - t) * p0[0] + 2 * t * (1 - t) * p1[0] + t * t * p2[0], (1 - t) * (1 - t) * p0[1] + 2 * t * (1 - t) * p1[1] + t * t * p2[1]]); } strokes.push(s); }
+            else if (P.motif === 'petals') { const r0 = 0.15 + 0.7 * rng(), th = rng(), L = 0.1 + 0.25 * rng(), w = 0.15 + 0.3 * rng(), s = []; for (let i = 0; i <= 20; i++) { const t = i / 20 * TAU; s.push([r0 + L * Math.sin(t / 2) * Math.sin(t / 2), Math.min(1, Math.max(0, th + w * 0.5 * Math.sin(t)))]); } strokes.push(s); }
+            else { const r0 = 0.15 + 0.8 * rng(), th = rng(), rr = 0.01 + 0.04 * rng(), s = []; for (let i = 0; i <= 16; i++) { const t = i / 16 * TAU; s.push([r0 + rr * Math.cos(t), Math.min(1, Math.max(0, th + rr * 3 * Math.sin(t)))]); } strokes.push(s); }
+          }
+          // densify in polar so lines stay inside the wedge
+          const dens = s => { const out = []; s.forEach((p, i) => { if (!i) { out.push(p); return; } const q = s[i - 1]; for (let j = 1; j <= 6; j++) out.push(lerpP(q, p, j / 6)); }); return out; };
+          const toXY = (p, k, mir) => { const th = mir ? (k + 1) * wedge - p[1] * half : k * wedge + p[1] * half; const r = p[0] * R * 0.95; return [r * Math.cos(th - Math.PI / 2), r * Math.sin(th - Math.PI / 2)]; };
+          h.frame(R);
+          if (st <= 3) { h.guide(0.45, [3, 3]); for (let k = 0; k < n; k++) { const a = k * wedge - Math.PI / 2; h.line(0, 0, R * Math.cos(a), R * Math.sin(a)); if (P.mode === 'dihedral') { const b = a + half; h.guide(0.25, [1, 3]).line(0, 0, R * Math.cos(b), R * Math.sin(b)); h.guide(0.45, [3, 3]); } } }
+          const cols = ['#1f4e8c', '#9c2f1e', '#2f6b3a', '#7a4fa0', '#b5651d', '#1d7a7a'];
+          const copies = st === 1 ? [[0, false]] : st === 2 ? (P.mode === 'dihedral' ? [[0, false], [0, true]] : [[0, false], [1, false]]) : st >= 3 ? [].concat(...[...Array(n).keys()].map(k => P.mode === 'dihedral' ? [[k, false], [k, true]] : [[k, false]])) : [];
+          strokes.forEach((s, si) => { const d = dens(s); if (st >= 4 && P.colour) h.colour(cols[si % cols.length], 1.2); else if (st >= 4) h.ink(1.2); else h.thin(0.85); copies.forEach(([k, m]) => { if (d.length === 1) h.fillCircle(...toXY(d[0], k, m), 0.6, state.inkColor); else h.poly(d.map(p => toXY(p, k, m))); }); });
+          return `${P.mode === 'dihedral' ? `Dihedral symmetry D${n}: ${n} turns and ${n} mirrors` : `Cyclic symmetry C${n}: ${n} turns, no mirrors`}.`;
+        }
+      });
+
+      /* =========================== QUILT BLOCKS =========================== */
+      const QUILT_SCHEMES = { classic: ['#f3ead7', '#9c2f1e', '#1f3a5f', '#c9a227'], blues: ['#f1f4f8', '#1f4e8c', '#7fa7d1', '#0f2a4a'], autumn: ['#f5ebd8', '#b5651d', '#6b3a1f', '#d9a441'], garden: ['#f6f1e4', '#2f6b3a', '#c0567a', '#e2c044'], mono: ['#f5f5f5', '#333333', '#888888', '#bbbbbb'] };
+      function quiltBlock(id) {
+        const pc = [], sq = (x, y, w, hh, c, t) => pc.push({ pts: [[x, y], [x + w, y], [x + w, y + hh], [x, y + hh]], c, t: t || (w === hh ? 'sq' : 'rect'), w, h: hh });
+        const hst = (x, y, d, cA, cB) => { const TL = [x, y], TR = [x + 1, y], BR = [x + 1, y + 1], BL = [x, y + 1]; if (d === 0) { pc.push({ pts: [TL, TR, BR], c: cA, t: 'hst' }, { pts: [TL, BR, BL], c: cB, t: 'hst' }); } else { pc.push({ pts: [TL, TR, BL], c: cA, t: 'hst' }, { pts: [TR, BR, BL], c: cB, t: 'hst' }); } };
+        const qst = (x, y, cT, cR, cB, cL) => { const TL = [x, y], TR = [x + 1, y], BR = [x + 1, y + 1], BL = [x, y + 1], C = [x + 0.5, y + 0.5]; pc.push({ pts: [TL, TR, C], c: cT, t: 'qst' }, { pts: [TR, BR, C], c: cR, t: 'qst' }, { pts: [BR, BL, C], c: cB, t: 'qst' }, { pts: [BL, TL, C], c: cL, t: 'qst' }); };
+        const goose = (x, y, w, hh, dir, cG, cS) => { const TL = [x, y], TR = [x + w, y], BR = [x + w, y + hh], BL = [x, y + hh]; if (dir === 'up') { const M = [x + w / 2, y]; pc.push({ pts: [BL, BR, M], c: cG, t: 'goose' }, { pts: [TL, M, BL], c: cS, t: 'sky' }, { pts: [M, TR, BR], c: cS, t: 'sky' }); } else if (dir === 'down') { const M = [x + w / 2, y + hh]; pc.push({ pts: [TL, TR, M], c: cG, t: 'goose' }, { pts: [BL, TL, M], c: cS, t: 'sky' }, { pts: [TR, BR, M], c: cS, t: 'sky' }); } else if (dir === 'left') { const M = [x, y + hh / 2]; pc.push({ pts: [TR, BR, M], c: cG, t: 'goose' }, { pts: [TL, TR, M], c: cS, t: 'sky' }, { pts: [BR, BL, M], c: cS, t: 'sky' }); } else { const M = [x + w, y + hh / 2]; pc.push({ pts: [TL, BL, M], c: cG, t: 'goose' }, { pts: [TL, TR, M], c: cS, t: 'sky' }, { pts: [BL, BR, M], c: cS, t: 'sky' }); } };
+        let n = 3;
+        if (id === 'ninepatch') { for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) sq(i, j, 1, 1, (i + j) % 2 ? 0 : 1); }
+        else if (id === 'ohio') { [[0, 0], [2, 0], [0, 2], [2, 2]].forEach(([x, y]) => sq(x, y, 1, 1, 0)); sq(1, 1, 1, 1, 2); qst(1, 0, 0, 1, 0, 1); qst(2, 1, 1, 0, 1, 0); qst(1, 2, 0, 1, 0, 1); qst(0, 1, 1, 0, 1, 0); }
+        else if (id === 'sawtooth') { n = 4; [[0, 0], [3, 0], [0, 3], [3, 3]].forEach(([x, y]) => sq(x, y, 1, 1, 0)); sq(1, 1, 2, 2, 2); goose(1, 0, 2, 1, 'down', 0, 1); goose(1, 3, 2, 1, 'up', 0, 1); goose(0, 1, 1, 2, 'right', 0, 1); goose(3, 1, 1, 2, 'left', 0, 1); }
+        else if (id === 'churn') { hst(0, 0, 1, 0, 1); hst(2, 0, 0, 0, 1); hst(0, 2, 0, 1, 0); hst(2, 2, 1, 1, 0); sq(1, 0, 1, 0.5, 0); sq(1, 0.5, 1, 0.5, 1); sq(1, 2, 1, 0.5, 1); sq(1, 2.5, 1, 0.5, 0); sq(0, 1, 0.5, 1, 0); sq(0.5, 1, 0.5, 1, 1); sq(2, 1, 0.5, 1, 1); sq(2.5, 1, 0.5, 1, 0); sq(1, 1, 1, 1, 0); }
+        else if (id === 'pinwheel') { n = 2; hst(0, 0, 1, 1, 0); hst(1, 0, 0, 1, 0); hst(1, 1, 1, 0, 1); hst(0, 1, 0, 0, 1); }
+        else if (id === 'friendship') { [[0, 0], [2, 0], [0, 2], [2, 2]].forEach(([x, y]) => sq(x, y, 1, 1, 0)); sq(1, 1, 1, 1, 1); hst(1, 0, 0, 0, 1); hst(2, 1, 1, 1, 0); hst(1, 2, 0, 1, 0); hst(0, 1, 1, 0, 1); }
+        else if (id === 'geese') { n = 4; for (let r = 0; r < 4; r++) { goose(0, r, 2, 1, 'up', r % 2 ? 2 : 1, 0); goose(2, r, 2, 1, 'up', r % 2 ? 1 : 2, 0); } }
+        else if (id === 'logcabin') { n = 7; sq(3, 3, 1, 1, 1); let x0 = 3, x1 = 4, y0 = 3, y1 = 4; for (let k = 0; k < 3; k++) { sq(x1, y0, 1, y1 - y0, 0, 'rect'); x1++; sq(x0, y1, x1 - x0, 1, 0, 'rect'); y1++; sq(x0 - 1, y0, 1, y1 - y0, k % 2 ? 2 : 3, 'rect'); x0--; sq(x0, y0 - 1, x1 - x0, 1, k % 2 ? 2 : 3, 'rect'); y0--; } }
+        else if (id === 'hourglass') { n = 2; qst(0, 0, 1, 0, 1, 0); qst(1, 0, 0, 1, 0, 1); qst(0, 1, 0, 1, 0, 1); qst(1, 1, 1, 0, 1, 0); }
+        return { n, pc };
+      }
+      const QUILTS = { ninepatch: 'Nine-patch', ohio: 'Ohio star', sawtooth: 'Sawtooth star', churn: 'Churn dash', pinwheel: 'Pinwheel', friendship: 'Friendship star', geese: 'Flying geese', logcabin: 'Log cabin', hourglass: 'Hourglass' };
+      defGen({
+        id: 'quilt', group: PAT, name: 'Quilt Block Generator', subtitle: 'Classic patchwork blocks, repeated, with a cutting list',
+        blurb: 'Most traditional blocks are a grid of squares, some cut into half-square triangles (HST), quarter-square triangles (QST) or flying geese. The cutting list adds the usual seam allowance: ½ in to squares and strips, ⅞ in to HST squares (cut once on the diagonal) and 1¼ in to QST squares (cut twice).',
+        params: [
+          gS('block', 'Block', 'ohio', Object.keys(QUILTS).map(k => [k, QUILTS[k]])),
+          gS('repeat', 'Blocks', '2', [['1', '1 block'], ['2', '2 × 2'], ['3', '3 × 3'], ['4', '4 × 4']]),
+          gS('turn', 'Turn alternate blocks', 'none', [['none', 'No'], ['quarter', 'A quarter turn']]),
+          gS('scheme', 'Fabrics', 'classic', Object.keys(QUILT_SCHEMES).map(k => [k, k[0].toUpperCase() + k.slice(1)])),
+          gR('inches', 'Finished block (inches)', 9, 3, 18, 0.5), gB('seams', 'Show the piece outlines', true)
+        ],
+        steps: stagesStd(['Grid', 'Rule the block grid.'], ['Units', 'Mark the squares and units.'], ['Pieces', 'Divide the units into pieces.'], ['Fabric', 'Colour the fabrics.'], ['Ink', 'Repeat the blocks and ink.']),
+        summary: P => `${QUILTS[P.block]}, ${P.repeat} × ${P.repeat}, ${P.inches} in`,
+        draw(h, P, st) {
+          const B = quiltBlock(P.block), rep = st >= 4 ? +P.repeat : 1, cols = QUILT_SCHEMES[P.scheme], R = h.R;
+          const size = 2 * R * 0.94 / rep, u = size / B.n, o = -R * 0.94;
+          for (let bi = 0; bi < rep; bi++) for (let bj = 0; bj < rep; bj++) {
+            const turn = P.turn === 'quarter' && (bi + bj) % 2 ? 1 : 0;
+            const T = p => { let q = p; if (turn) q = [B.n - p[1], p[0]]; return [o + bi * size + q[0] * u, o + bj * size + q[1] * u]; };
+            if (st === 0) { h.guide(0.6); for (let i = 0; i <= B.n; i++) { h.line(o + i * u, o, o + i * u, o + B.n * u); h.line(o, o + i * u, o + B.n * u, o + i * u); } }
+            if (st >= 3) B.pc.forEach(p => h.fillPoly(p.pts.map(T), cols[p.c]));
+            if (st >= 1 && (st <= 3 || P.seams)) { if (st >= 4) h.ink(0.7); else h.thin(st === 1 ? 0.5 : 0.85); B.pc.forEach(p => { if (st === 1 && (p.t === 'hst' || p.t === 'qst' || p.t === 'goose' || p.t === 'sky')) return; h.poly(p.pts.map(T), true); }); }
+            if (st === 1) { h.thin(0.6); for (let i = 0; i <= B.n; i++) { h.line(o + i * u, o, o + i * u, o + B.n * u); h.line(o, o + i * u, o + B.n * u, o + i * u); } }
+          }
+          if (st >= 4) { h.ink(1.2).poly([[o, o], [o + rep * size, o], [o + rep * size, o + rep * size], [o, o + rep * size]], true); }
+          // cutting list for one block
+          const un = P.inches / B.n, cnt = {};
+          const add = (k, m) => { cnt[k] = (cnt[k] || 0) + m; };
+          const names = ['background', 'fabric 2', 'fabric 3', 'fabric 4'];
+          B.pc.forEach(p => {
+            if (p.t === 'sq' || p.t === 'rect') add(`${names[p.c]}: ${fmtIn(p.w * un + 0.5)} × ${fmtIn(p.h * un + 0.5)}`, 1);
+            else if (p.t === 'hst') add(`${names[p.c]}: ${fmtIn(un + 0.875)} square, cut once on the diagonal (gives 2)`, 0.5);
+            else if (p.t === 'qst') add(`${names[p.c]}: ${fmtIn(un + 1.25)} square, cut twice on the diagonals (gives 4)`, 0.25);
+            else if (p.t === 'goose') add(`${names[p.c]}: ${fmtIn(2 * un + 1.25)} square, quartered on the diagonals (gives 4 geese)`, 0.25);
+            else if (p.t === 'sky') add(`${names[p.c]}: ${fmtIn(un + 0.875)} square, halved on the diagonal (gives 2 sky triangles)`, 0.5);
+          });
+          const list = Object.keys(cnt).map(k => `${Math.ceil(cnt[k] - 1e-9)} × ${k}`).join('; ');
+          return `Cut for one ${fmtIn(P.inches)} block: ${list}.`;
+        }
+      });
+    }

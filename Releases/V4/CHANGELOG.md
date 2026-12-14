@@ -1,0 +1,113 @@
+# Guy's Atelier v4.0: changes
+
+Release file: `Guyanonymous_Atelier_v4.html`. It is one file and works offline.
+Built 14 December 2026. It has 68 plates, 29 new generators and labs, and 279 paper templates (numbered 1–281; 248 and 266 are not used). Self-test: ALL PASS.
+
+V4 builds every idea in `Releases/V3/IDEAS-REPORT.md`, apart from the Islamic plates listed under "Deferred" below. The work plan is in `V4-PLAN.md`.
+
+## Plates and drafting
+- **Compass Constructions of Polygons (L):** the construction lines TN (pentagon) and BM (heptagon) are now dashed guides, not solid lines in the finished figure.
+- **Plates open on the final step.** A plate now opens showing the finished pattern. You can still step back through the construction.
+- **20 new plates (68 in all), plus a new "Classical" filter button:**
+  - **Classical (XLIX–LX):**
+    - star polygons; polygon constructions; Gothic arches;
+    - the classical labyrinth (3, 7 and 11 circuits); triquetra, triskele and Borromean rings;
+    - root rectangles; the monochord; Archimedean solids; Kepler solids;
+    - a compass rose; yin-yang and the bagua; the Vitruvian figure and the Modulor.
+  - **Islamic (LXI–LXVIII):** Khatam; sixteen divisions (Hasba net); Ammann–Beenker; 12-fold; 7-fold; girih tiles; Spectre; Hat.
+- **Deferred to a later version:**
+  - zellij 16-fold periodic, and zellij piece shapes as a plate (they are a template, 244);
+  - 5-fold periodic 10-point stars; Socolar 12-fold; 12-and-6; 9-and-12;
+  - muqarnas plans; the Chartres labyrinth.
+
+## Harmonic and parametric labs (Generators tab)
+- **The Lissajous Lab is now part of Pattern Generators.** It no longer has its own button on the top bar. It is listed first under "Harmonic & parametric labs", and its ratio presets show under it while it is open. Keyboard shortcuts are now 1–4: Plates, Perspective, Generators, Paper.
+Every one of them has its own controls, a summary, steps, and SVG, PDF and DXF export.
+- **Pendulum and gear curves:**
+  - Harmonograph (2 to 4 pendulums, lateral and rotary, with damping, detune and interval presets);
+  - Guilloché and spirograph studio;
+  - Pintograph.
+- **Curves and spirals:**
+  - Superformula (Gielis);
+  - Planetary dance and epicycles;
+  - Times-table circle;
+  - String art and envelope curves;
+  - Farris wheels (mystery curves);
+  - Spiral family (Archimedean, logarithmic, Fermat, hyperbolic, lituus, Euler).
+- **Knots, waves and sound:**
+  - Torus knots and Turk's head;
+  - Wave interference (ripple tank);
+  - Harmonic series and monochord.
+- **Strange attractors.**
+- **Upgrades to existing labs:**
+  - Chladni: a rectangular plate, and mixing modes with + or −.
+  - Phyllotaxis: angle presets, and cone and sphere views.
+  - Lissajous Lab: interval presets, an a:b table, 3D Lissajous with rotation, and Lissajous knots.
+
+## Pattern generators
+- **Symmetry and tiling:**
+  - Wallpaper-group explorer (all 17 groups);
+  - Aperiodic tilings (Ammann–Beenker, Penrose, multigrid, Hat, Spectre, Turtle). This is a new generator; the existing Penrose generator, G5, is unchanged.
+  - Hankin playground;
+  - Escher-style tessellation;
+  - Kaleidoscope Studio (cyclic mode, free motif). This is a new generator; G8 is unchanged.
+- **Fractals:** Fractals and L-systems (with a rule editor); Apollonian gasket.
+- **Mazes:** Maze and labyrinth generator (square, circular, hex, triangle; classical labyrinths).
+- **Traditional patterns:** Kolam and Sona; Greek key and borders; Quilt blocks.
+- **Op-art and moiré.**
+
+## Paper templates: 100 new (152 and 181–281)
+- **General grids:** split page; primary story paper; lettered and numbered coordinate grid.
+- **Geometric and drawing:**
+  - Archimedean tiling paper (all 11 tilings, plus Cairo);
+  - Penrose and other aperiodic papers;
+  - composition grids;
+  - curvilinear (fisheye) perspective; equirectangular 360° grid;
+  - isometric and hexagon dot paper.
+- **Art and design:**
+  - value scale and notan; colour-mixing chart;
+  - Loomis heads;
+  - artist trading cards and card sheets;
+  - phone, tablet and browser wireframes.
+- **Maths, science and technical:**
+  - ten frames; place value; times-table grid;
+  - fraction strips and circles; clock faces and protractors;
+  - four-quadrant grids; percent circle; tally and bar charts;
+  - unit circle;
+  - Punnett squares; microscope fields;
+  - a sundial and an astrolabe plate for your latitude;
+  - a planisphere; a moon-phase log.
+- **Lined writing:** primary journal; bordered letter paper; index cards and postcards.
+- **Calligraphy:** square Kufic; Arabic proportion lines; Devanagari; wongoji; pointed pen; illuminated initials.
+- **Writing and stories:** story wheel; word-count tracker; worldbuilding sheet; submission tracker.
+- **Music:** fretboards; piano keys; staff with tab; circle of fifths; chant staff; practice log.
+- **Crafts and textiles:** sashiko; English paper piecing; crochet charts; plastic canvas; Fair Isle; paper snowflakes.
+- **Bracelets and beading:** brick-stitch earrings (152); bead crochet rope; peyote ring and tube.
+- **Weaving:** rigid-heddle pick-up draft; warp planning card (with the sums done); WPI gauge; profile draft.
+- **Mosaic:** classical borders; opus sectile; zellij piece shapes.
+- **Mandala:** dot mandala; Tibetan mandala layout; labyrinth seed pattern; spirograph guide rings.
+- **Building and home:** facade and elevation sheet; square-foot garden and planting calendar; room measurement; home maintenance log.
+- **Maps and worldbuilding:**
+  - fan family tree;
+  - world graticules (equirectangular, Mercator, icosahedral net); globe gores;
+  - compass roses;
+  - a one-inch battle map.
+- **Planning:** weekly meal planner with shopping list; year in pixels; school timetable; goal tracker.
+- **Games and puzzles:**
+  - pencil-and-paper games pack;
+  - traditional boards (Nine Men's Morris, Alquerque, Mancala, Hnefatafl, Hex, Fox and Geese);
+  - tangram and pentominoes;
+  - bingo cards (different numbers on every card).
+- **Handwriting:**
+  - pre-writing patterns; shape tracing;
+  - number tracing 0–20 with counting dots;
+  - name tracing (printing or cursive);
+  - copywork from your own passage.
+  - Number tracing and copywork run over as many pages as they need.
+- **Braille:** Nemeth maths chart; tactile drawing grid for swell paper; braille label sheets.
+- **New category, Paper models and nets:**
+  - Platonic and Archimedean solid nets with glue tabs. They are unfolded automatically so no faces overlap.
+  - Kepler–Poinsot star solids (core and spikes);
+  - dice d4 to d20 (opposite faces add up as on real dice);
+  - tuck-end boxes and trays;
+  - envelopes and gift tags.

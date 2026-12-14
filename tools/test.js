@@ -1,0 +1,235 @@
+// Atelier self-test (recommendation R10).
+// Usage: node tools/test.js <built.html> [--only=paper]
+// Loads the app's script into a sandbox with a stub DOM, then draws every
+// template (with every value of each choice control) and every plate through
+// the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
+'use strict';
+const fs = require('fs');
+const vm = require('vm');
+const zlib = require('zlib');
+
+const file = process.argv[2];
+if (!file) { console.error('usage: node tools/test.js <built.html>'); process.exit(2); }
+const only = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
+const html = fs.readFileSync(file, 'utf8');
+const m = /<script>\n([\s\S]*)\n  <\/script>\n<\/body>/.exec(html);
+if (!m) { console.error('no inline script found'); process.exit(2); }
+
+// ---- a permissive stub DOM ----
+function stubCtx() {
+  const target = { canvas: { width: 800, height: 600 }, measureText: s => ({ width: String(s).length * 6 }), getLineDash: () => [], createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), getImageData: () => ({ data: new Uint8ClampedArray(4) }), getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }) };
+  return new Proxy(target, { get: (t, k) => (k in t ? t[k] : () => {}), set: (t, k, v) => { t[k] = v; return true; } });
+}
+function stubEl(tag) {
+  const store = { tagName: (tag || 'div').toUpperCase(), style: {}, dataset: {}, children: [], childNodes: [], classList: { add() {}, remove() {}, toggle() {}, contains: () => false }, value: '', checked: false, textContent: '', innerHTML: '', options: [], width: 800, height: 600, clientWidth: 800, clientHeight: 600, offsetWidth: 800, offsetHeight: 600 };
+  let proxy;
+  const fns = {
+    getContext: () => stubCtx(), getBoundingClientRect: () => ({ left: 0, top: 0, width: 800, height: 600, right: 800, bottom: 600 }),
+    appendChild: c => { store.children.push(c); return c; }, append() {}, prepend() {}, insertBefore: c => c, removeChild: c => c, remove() {}, replaceChildren() {},
+    querySelector: () => stubEl(), querySelectorAll: () => [], closest: () => null, setAttribute() {}, getAttribute: () => null, removeAttribute() {}, hasAttribute: () => false,
+    addEventListener() {}, removeEventListener() {}, dispatchEvent() {}, focus() {}, blur() {}, click() {}, setPointerCapture() {}, releasePointerCapture() {}, toDataURL: () => 'data:,', toBlob: f => f && f(null), scrollIntoView() {}, contains: () => false, cloneNode: () => stubEl(tag)
+  };
+  proxy = new Proxy(store, {
+    get: (t, k) => (k in fns ? fns[k] : (k in t ? t[k] : (typeof k === 'string' && k.startsWith('on') ? null : undefined))),
+    set: (t, k, v) => { t[k] = v; return true; }
+  });
+  return proxy;
+}
+const els = {};
+const document = {
+  getElementById: id => els[id] || (els[id] = stubEl()), querySelector: () => stubEl(), querySelectorAll: () => [], createElement: t => stubEl(t), createElementNS: (_, t) => stubEl(t), createTextNode: () => stubEl(),
+  addEventListener() {}, removeEventListener() {}, body: stubEl('body'), documentElement: stubEl('html'), head: stubEl('head'), fonts: { ready: Promise.resolve() }, activeElement: null
+};
+const errors = [];
+const sandbox = {
+  document, console: { log() {}, warn() {}, info() {}, error: (...a) => errors.push(a.map(String).join(' ')) },
+  window: null, navigator: { userAgent: 'node' }, localStorage: { getItem: () => null, setItem() {}, removeItem() {} },
+  requestAnimationFrame: () => 0, cancelAnimationFrame() {}, setTimeout: () => 0, clearTimeout() {}, setInterval: () => 0, clearInterval() {},
+  devicePixelRatio: 1, innerWidth: 1400, innerHeight: 900, matchMedia: () => ({ matches: false, addEventListener() {} }),
+  ResizeObserver: class { observe() {} disconnect() {} }, Blob: class { constructor(p) { this.parts = p; } }, URL: { createObjectURL: () => 'blob:', revokeObjectURL() {} },
+  CompressionStream: undefined, TextEncoder, TextDecoder, Uint8Array, Uint8ClampedArray, Float32Array, Float64Array, Math, Date, JSON, Promise, Map, Set, Object, Array, String, Number, Boolean, Error, RegExp, Symbol, Proxy, Reflect, parseFloat, parseInt, isNaN, isFinite,
+  alert() {}, confirm: () => true, prompt: () => null, location: { href: 'file:///test', search: '' }, history: { replaceState() {} }, performance: { now: () => Date.now() }, fetch: () => Promise.reject(new Error('offline'))
+};
+sandbox.window = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
+const ctx = vm.createContext(sandbox);
+try { vm.runInContext(m[1], ctx, { filename: 'app.js' }); }
+catch (e) { console.error('script failed to load:', e.stack); process.exit(1); }
+const run = src => vm.runInContext(src, ctx);
+
+// ---- checks ----
+let fails = 0, checks = 0;
+function fail(what, why) { fails++; if (fails <= 60) console.log(`FAIL ${what}: ${why}`); }
+function badNumber(v) { return typeof v === 'number' && !Number.isFinite(v); }
+function checkOps(ops, what) {
+  checks++;
+  let drawn = 0, depth = 0, layers = 0;
+  for (const op of ops) {
+    if (op.t === 'save') depth++; else if (op.t === 'restore') depth--;
+    else if (op.t === 'layer') layers++; else if (op.t === 'endlayer') layers--;
+    else if (op.t === 'fill' || op.t === 'stroke' || op.t === 'text') drawn++;
+    if (depth < 0 || layers < 0) return fail(what, 'save/restore or layer nesting goes negative');
+    const pts = op.path ? op.path.flat(3) : [];
+    if (pts.some(badNumber) || badNumber(op.x) || badNumber(op.y) || badNumber(op.size) || badNumber(op.w)) return fail(what, `NaN or Infinity in a ${op.t} op`);
+  }
+  if (depth !== 0) return fail(what, `unbalanced save/restore (${depth})`);
+  if (layers !== 0) return fail(what, `unbalanced layers (${layers})`);
+  if (!drawn) return fail(what, 'nothing drawn');
+  return true;
+}
+
+// Templates: defaults, then each choice option and each true/false, then min and max of numbers
+if (!only || only === 'paper') {
+  const ids = run('TEMPLATES.map(t => t.id)');
+  const numbers = run('TEMPLATES.map(t => t.n)');
+  const dupes = numbers.filter((n, i) => numbers.indexOf(n) !== i);
+  if (dupes.length) fail('templates', 'duplicate numbers ' + dupes.join(', '));
+  if (new Set(ids).size !== ids.length) fail('templates', 'duplicate ids');
+  const clashes = run(`TEMPLATES.flatMap(t => t.params.filter(p => COMMON_PARAMS.some(c => c.k === p.k)).map(p => t.n + ':' + p.k))`);
+  if (clashes.length) fail('templates', 'settings that overwrite a page setting: ' + clashes.join(', '));
+  const dups = run(`TEMPLATES.flatMap(t => t.params.map(p => p.k).filter((k, i, a) => a.indexOf(k) !== i).map(k => t.n + ':' + k))`);
+  if (dups.length) fail('templates', 'a setting name used twice in one template: ' + dups.join(', '));
+  ctx.__ids = ids;
+  run(`globalThis.__drawTpl = function (id, over, pageIdx) {
+    const tpl = TEMPLATES.find(t => t.id === id);
+    const P = Object.assign(templateDefaults(tpl), over || {});
+    const rec = new VectorRecorder();
+    const info = drawPaperPage(rec, tpl, P, pageIdx || 0, {});
+    return { ops: rec.ops, info, pages: pageCount(tpl, P), dims: pageDims(P) };
+  };`);
+  let variants = 0;
+  for (const id of ids) {
+    const params = run(`TEMPLATES.find(t => t.id === ${JSON.stringify(id)}).params`);
+    const tries = [{}];
+    for (const p of params) {
+      if (p.type === 'sel') p.options.forEach(o => tries.push({ [p.k]: o[0] }));
+      else if (p.type === 'bool') tries.push({ [p.k]: !p.def });
+      else if (p.type === 'num' || p.type === 'len') tries.push({ [p.k]: p.min }, { [p.k]: p.max });
+    }
+    tries.push({ orient: 'landscape' }, { page: 'A6' }, { header: 'full', ruler: true, footer: true }, { units: 'in' });
+    for (const over of tries) {
+      variants++;
+      const what = `#${id} ${JSON.stringify(over)}`;
+      errors.length = 0;
+      let r;
+      try { r = ctx.__drawTpl(id, over, 0); } catch (e) { fail(what, e.message); continue; }
+      if (errors.length) { fail(what, errors[0].slice(0, 200)); continue; }
+      if (/could not be drawn/.test(r.info)) { fail(what, r.info); continue; }
+      const big = r.ops.length > 600000;
+      if (big) fail(what, `${r.ops.length} ops: far too many for a page`);
+      checkOps(r.ops, what);
+      if (r.pages > 1) { try { const r2 = ctx.__drawTpl(id, over, r.pages - 1); checkOps(r2.ops, what + ' last page'); } catch (e) { fail(what + ' last page', e.message); } }
+    }
+  }
+  console.log(`templates: ${ids.length} templates, ${variants} settings drawn`);
+
+  // writers, on one rich template
+  run(`globalThis.__writers = async function () {
+    const tpl = TEMPLATES.find(t => t.id === 'polar');
+    const P = Object.assign(templateDefaults(tpl), { header: 'full', ruler: true });
+    const rec = new VectorRecorder();
+    drawPaperPage(rec, tpl, P, 0, {});
+    const svg = opsToSVGBody(rec.ops, 't');
+    const gs = new Map(), lt = new Map();
+    const content = opsToPDFContent(rec.ops, MM_TO_PT, pageDims(P)[1], gs, lt);
+    const dxf = opsToDXF(rec.ops, 1, pageDims(P)[1]);
+    const tiles = paperTiles(TEMPLATES.find(t => t.id === 'square-grid'), Object.assign(templateDefaults(TEMPLATES.find(t => t.id === 'square-grid')), { page: 'A2', tile: 'A4', overlap: 10 }), 0);
+    const tileOps = tiles.map(t => t.rec.ops);
+    const pdf = await pagesToPDFBlob(tiles, { title: 'test' });
+    return { svg, content, layers: [...lt.keys()], dxf: dxf.text, dxfEnt: dxf.entities, tiles: tiles.length, tileOps, pdfCount: pdf.count };
+  };`);
+}
+
+// V4 generators: every stage with defaults, then every choice, true/false, slider end and preset at the last stage
+if (!only || only === 'gen') {
+  run(`globalThis.__drawGen = function (id, over, st) {
+    state.mode = 'generators'; state.generators.activeId = id; state.generators.stepIndex = st;
+    const keep = Object.assign({}, state.generators.ext[id]);
+    Object.assign(state.generators.ext[id], over || {});
+    const rec = new VectorRecorder();
+    try { renderGeneratorsLab(rec, 400, 300, 3); } finally { state.generators.ext[id] = keep; }
+    return { ops: rec.ops, note: GEN_CACHE.gxNote || '' };
+  };`);
+  const gens = run('Object.keys(GX)');
+  let gv = 0;
+  for (const id of gens) {
+    const params = run(`GX[${JSON.stringify(id)}].params`);
+    const tries = [0, 1, 2, 3].map(st => [{}, st]);
+    tries.push([{}, 4]);
+    for (const p of params) {
+      if (p.t === 'sel') p.opts.forEach(o => tries.push([{ [p.k]: o[0] }, 4]));
+      else if (p.t === 'bool') tries.push([{ [p.k]: !p.def }, 4]);
+      else if (p.t === 'range') tries.push([{ [p.k]: p.min }, 4], [{ [p.k]: p.max }, 4]);
+      else if (p.t === 'presets') p.presets.forEach(pr => tries.push([pr.set, 4]));
+    }
+    for (const [over, st] of tries) {
+      gv++;
+      const what = `generator ${id} stage ${st + 1} ${JSON.stringify(over)}`;
+      errors.length = 0;
+      let r;
+      try { r = ctx.__drawGen(id, over, st); } catch (e) { fail(what, e.message); continue; }
+      if (errors.length) { fail(what, errors[0].slice(0, 200)); continue; }
+      if (/could not be drawn/.test(r.note)) { fail(what, r.note); continue; }
+      if (r.ops.length > 400000) fail(what, `${r.ops.length} ops: far too many`);
+      checkOps(r.ops, what);
+    }
+  }
+  console.log(`generators: ${gens.length} V4 generators, ${gv} settings drawn`);
+}
+
+// Plates: every plate and every variation is built and drawn
+if (!only || only === 'plates') {
+  run(`globalThis.__drawPlate = function (i, v) {
+    state.mode = 'guided'; selectPattern(i); state.variationIndex = v; state.currentStep = PATTERNS[i].steps.length - 1; state.stepProgress = 1; rebuildGeometry();
+    const rec = new VectorRecorder();
+    drawScene(rec, 800, 600, { forExport: true });
+    return { ops: rec.ops, vars: (PATTERNS[i].variations || []).length };
+  };`);
+  const nPlates = run('PATTERNS.length');
+  let pv = 0;
+  for (let i = 0; i < nPlates; i++) {
+    const nv = Math.max(1, run(`(PATTERNS[${i}].variations || []).length`));
+    for (let v = 0; v < nv; v++) {
+      pv++;
+      const what = `plate ${i + 1} (${run(`PATTERNS[${i}].name`)}) variation ${v + 1}`;
+      errors.length = 0;
+      let r;
+      try { r = ctx.__drawPlate(i, v); } catch (e) { fail(what, e.message); continue; }
+      if (errors.length) { fail(what, errors[0].slice(0, 200)); continue; }
+      checkOps(r.ops, what);
+    }
+  }
+  console.log(`plates: ${nPlates} plates, ${pv} variations drawn`);
+}
+
+(async () => {
+  if (!only || only === 'paper') {
+    const w = await ctx.__writers();
+    checks++;
+    const open = (w.svg.match(/<g\b/g) || []).length, close = (w.svg.match(/<\/g>/g) || []).length;
+    if (open !== close) fail('svg', `${open} <g> but ${close} </g>`);
+    if (/NaN|undefined/.test(w.svg)) fail('svg', 'NaN or undefined in the SVG');
+    if (!/inkscape:groupmode="layer"/.test(w.svg)) fail('svg', 'no layers');
+    const c = Array.isArray(w.content) ? w.content.join('\n') : String(w.content);
+    const bdc = (c.match(/ BDC/g) || []).length, emc = (c.match(/\bEMC\b/g) || []).length;
+    if (bdc !== emc) fail('pdf', `${bdc} BDC but ${emc} EMC`);
+    if (/NaN|undefined/.test(c)) fail('pdf', 'NaN or undefined in the content stream');
+    const q = (c.match(/(^|\s)q(\s|$)/g) || []).length, Q = (c.match(/(^|\s)Q(\s|$)/g) || []).length;
+    if (q !== Q) fail('pdf', `${q} q but ${Q} Q`);
+    if (!w.layers.length) fail('pdf', 'no optional content layers');
+    checks++;
+    const d = w.dxf.split('\r\n');
+    if (d[d.length - 2] !== 'EOF') fail('dxf', 'does not end with EOF');
+    if (d.length % 2 !== 1) fail('dxf', 'odd number of code/value lines');
+    for (let i = 0; i < d.length - 1; i += 2) if (!/^\s*-?\d+$/.test(d[i])) { fail('dxf', `bad group code at line ${i + 1}: ${d[i]}`); break; }
+    if (/NaN|undefined/.test(w.dxf)) fail('dxf', 'NaN or undefined');
+    const polys = (w.dxf.match(/\r\nPOLYLINE\r\n/g) || []).length, seqs = (w.dxf.match(/\r\nSEQEND\r\n/g) || []).length;
+    if (polys !== seqs) fail('dxf', `${polys} POLYLINE but ${seqs} SEQEND`);
+    if (w.tiles !== 8) fail('tiles', `A2 on A4 (10 mm overlap) should make 8 tiles, made ${w.tiles}`);
+    w.tileOps.forEach((o, i) => checkOps(o, `tile ${i + 1}`));
+    if (w.pdfCount !== w.tiles) fail('tiles', 'PDF page count differs from tile count');
+    console.log(`dxf: ${w.dxfEnt} entities; tiling: A2 onto A4 = ${w.tiles} sheets`);
+    console.log(`writers: SVG ${w.svg.length} chars, PDF content ${c.length} chars, ${w.layers.length} layers`);
+  }
+  console.log(fails ? `\n${fails} FAILED (${checks} checks)` : `\nALL PASS (${checks} checks)`);
+  process.exit(fails ? 1 : 0);
+})().catch(e => { console.error(e.stack); process.exit(1); });

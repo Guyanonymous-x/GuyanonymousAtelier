@@ -1,0 +1,480 @@
+    /**
+     * ============================================================================
+     * CANVAS RENDERING & HUD
+     * Every drawing function takes a 2D context `c`. The same functions draw to
+     * the screen and to the vector recorder used for SVG / PDF / AI export.
+     * ============================================================================
+     */
+    const canvas = document.getElementById('drafting-canvas');
+    const ctx = canvas ? canvas.getContext('2d') : null;
+    const wrapper = document.getElementById('canvas-wrapper');
+
+    let currentGeom = null;
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      if (!box) return;
+      box.textContent = msg;
+      box.style.opacity = '1';
+      clearTimeout(box._timer);
+      box._timer = setTimeout(() => { box.style.opacity = '0'; }, 2800);
+    }
+
+    function currentPattern() {
+      return PATTERNS[state.patternIndex] || PATTERNS[0];
+    }
+
+    function activeFoldFor(pat) {
+      let f = (pat.supportsFoldMorph && state.customFold) ? state.customFold : pat.defaultFold;
+      if (pat.minFold) f = Math.max(pat.minFold, f);
+      return f;
+    }
+
+    // Centre and scale (px per mm) of the plate drawing on screen
+    function plateView() {
+      const pat = currentPattern();
+      let f = 1;
+      if (pat && pat.islamic && !pat.single) f = state.tileCount === 3 ? 0.5 : (state.tileCount === 5 ? 0.3 : 1);
+      return { cx: state.viewW / 2, cy: Math.max(70, (state.viewH - 54) / 2), scale: state.pxPerMM * f };
+    }
+
+    function resizeCanvas() {
+      if (!canvas || !ctx || !wrapper) return;
+      const rect = wrapper.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.max(1, Math.round(rect.width * dpr));
+      canvas.height = Math.max(1, Math.round(rect.height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      state.viewW = rect.width;
+      state.viewH = rect.height;
+      const usableHeight = Math.max(220, rect.height - 115);
+      const minDim = Math.min(rect.width, usableHeight);
+      state.pxPerMM = Math.max(1.8, minDim / 155);
+      rebuildGeometry();
+    }
+
+    function rebuildGeometry() {
+      const pat = currentPattern();
+      try {
+        currentGeom = pat.build(state.baseRadiusMM, state.variationIndex, activeFoldFor(pat));
+      } catch (err) {
+        console.error('Plate build failed', err);
+        currentGeom = { guides: [], primary: [], polygons: [], dualLines: [], vertices: [] };
+      }
+      if (typeof requestRedraw === 'function') requestRedraw();
+      updateHUD();
+    }
+
+    function getActiveGeneratorSummary() {
+      const g = state.generators;
+      if (GX[g.activeId]) return gxSummary(g.activeId);
+      if (g.activeId === 'rose-trochoid') {
+        const r = g.rose;
+        if (r.kind === 'rose') return `Rose k = ${r.k}`;
+        if (r.kind === 'maurer') return `Maurer n = ${r.k}, d = ${r.dDeg}°`;
+        return `${r.kind} R:r = ${r.k}, pen ${r.dDeg}%`;
+      }
+      if (g.activeId === 'maurer-star') return `Maurer n = ${g.rose.k}, d = ${g.rose.dDeg}°`;
+      if (g.activeId === 'celtic-knots') return `${g.celtic.rows}×${g.celtic.cols} grid, ${g.celtic.strands === 1 ? 'no' : g.celtic.strands} break${g.celtic.strands === 2 ? '' : 's'} pattern`;
+      if (g.activeId === 'truchet-tiles') return `${g.truchet.grid}×${g.truchet.grid} ${g.truchet.mode}, seed ${g.truchet.seed}`;
+      if (g.activeId === 'penrose-girih') return `${g.penrose.kind === 'rhombus' ? 'P3 rhombs' : 'P2 kite & dart'}, depth ${g.penrose.iterations}`;
+      if (g.activeId === 'chladni-nodal') return `Mode (${g.chladni.m}, ${g.chladni.n}) ${g.chladni.shape}`;
+      if (g.activeId === 'phyllotaxis') return `N = ${g.phyllo.count}, α = ${g.phyllo.angleDeg.toFixed(3)}°`;
+      return g.kaleido.mode === 'wallpaper' ? 'p4m wallpaper' : `D${g.kaleido.n} mirrors`;
+    }
+
+    function setText(id, txt) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = txt;
+    }
+
+    function updateHUD() {
+      const fbEl = document.getElementById('practice-feedback');
+      if (typeof requestRedraw === 'function') requestRedraw();
+      if (state.mode === 'paper') { paperHUD(); return; }
+
+      if (state.mode === 'perspective') {
+        const lesson = PERSPECTIVE_LESSONS[state.perspective.lessonIndex] || PERSPECTIVE_LESSONS[0];
+        const step = lesson.steps[state.perspective.stepIndex] || lesson.steps[0];
+        setText('hud-radius', `D ${formatMMCM(state.perspective.vpSpreadMM)}`);
+        setText('hud-angle', `${state.perspective.tiltDeg.toFixed(1)}°`);
+        setText('hud-ratio', lesson.ratioText);
+        setText('hud-symmetry', lesson.tag);
+        setText('step-badge', `${lesson.tag} • STEP ${state.perspective.stepIndex + 1} OF ${lesson.steps.length}`);
+        setText('step-title', step.title);
+        setText('step-desc', step.desc);
+        if (fbEl) fbEl.classList.add('hidden');
+        return;
+      }
+
+      if (state.mode === 'generators') {
+        const gen = GENERATORS_LIST.find(g => g.id === state.generators.activeId) || GENERATORS_LIST[0];
+        const stepIdx = state.generators.stepIndex;
+        const st = (GENERATOR_STEPS[gen.id] || [])[stepIdx] || ['', ''];
+        setText('hud-radius', formatMMCM(state.baseRadiusMM));
+        setText('hud-angle', gen.id === 'kaleidoscope' ? `${(360 / Math.max(3, state.generators.kaleido.n)).toFixed(1)}°` : '—');
+        setText('hud-ratio', getActiveGeneratorSummary());
+        setText('hud-symmetry', gen.code);
+        setText('step-badge', `${gen.code} • STAGE ${stepIdx + 1} OF 5`);
+        setText('step-title', `${stepIdx + 1}. ${st[0]}`);
+        setText('step-desc', `${st[1]} (${getActiveGeneratorSummary()})`);
+        if (fbEl) fbEl.classList.add('hidden');
+        return;
+      }
+
+      if (state.mode === 'lissajous') {
+        const L = state.lissajous;
+        const step = LISSAJOUS_STEPS[L.stepIndex] || LISSAJOUS_STEPS[4];
+        setText('hud-radius', formatMMCM(state.baseRadiusMM));
+        setText('hud-angle', `δ ${Math.round(L.phaseDeg)}°`);
+        setText('hud-ratio', `a:b = ${L.a}:${L.b}`);
+        setText('hud-symmetry', 'HARMONIC');
+        setText('step-badge', `HARMONIC • STEP ${L.stepIndex + 1} OF ${LISSAJOUS_STEPS.length}`);
+        setText('step-title', step.title);
+        setText('step-desc', step.desc);
+        if (fbEl) fbEl.classList.add('hidden');
+        return;
+      }
+
+      const pat = currentPattern();
+      const activeFold = activeFoldFor(pat);
+      const steps = pat.steps;
+      if (state.currentStep > steps.length - 1) state.currentStep = steps.length - 1;
+      const step = steps[state.currentStep] || steps[0];
+      setText('hud-radius', formatMMCM(state.baseRadiusMM));
+      setText('hud-angle', `${(360 / activeFold).toFixed(1)}°`);
+      if (pat.islamic && currentGeom && currentGeom.info) {
+        setText('hud-ratio', `θ ${(+currentGeom.theta).toFixed(1)}° • e ${currentGeom.info.edgeMM.toFixed(1)} mm`);
+      } else {
+        setText('hud-ratio', pat.ratioText);
+      }
+      setText('hud-symmetry', `${activeFold}-Fold`);
+      setText('step-badge', `PLATE ${pat.plate} • STEP ${state.currentStep + 1} OF ${steps.length}`);
+      setText('step-title', step.title);
+      setText('step-desc', step.desc);
+      setText('nfold-val', String(activeFold));
+      setText('fold-readout', `${activeFold}-Fold`);
+      const nfoldSlider = document.getElementById('nfold-slider');
+      if (nfoldSlider) {
+        nfoldSlider.value = String(activeFold);
+        nfoldSlider.disabled = !pat.supportsFoldMorph;
+        nfoldSlider.min = String(pat.minFold || 3);
+      }
+      const nfoldWrap = document.getElementById('nfold-wrap');
+      if (nfoldWrap) nfoldWrap.classList.toggle('opacity-40', !pat.supportsFoldMorph);
+      // Hankin controls
+      const hk = document.getElementById('hankin-panel');
+      if (hk) hk.classList.toggle('hidden', !pat.islamic);
+      if (pat.islamic && currentGeom) {
+        const th = document.getElementById('theta-slider');
+        const dl = document.getElementById('delta-slider');
+        if (th) th.value = String(currentGeom.theta);
+        if (dl) dl.value = String(currentGeom.delta);
+        setText('theta-val', `${(+currentGeom.theta).toFixed(1)}°`);
+        setText('delta-val', `${(+currentGeom.delta).toFixed(2)}`);
+      }
+
+      if (fbEl) {
+        if (state.mode === 'practice') {
+          fbEl.classList.remove('hidden');
+          fbEl.textContent = `Practice (${state.practiceTool === 'compass' ? 'compass: drag from centre to radius' : 'straightedge: drag from point to point'}). ${state.sandboxMode ? 'Sandbox: blank parchment, snapping only to your own marks.' : 'Points snap to the plate’s construction points.'}${practiceFeedbackText()}`;
+        } else {
+          fbEl.classList.add('hidden');
+        }
+      }
+    }
+
+    function drawDraftingBorder(c, w, h) {
+      c.save();
+      c.strokeStyle = 'rgba(122, 88, 28, 0.35)';
+      c.lineWidth = 1;
+      const pad = 12;
+      c.strokeRect(pad, pad, Math.max(20, w - pad * 2), Math.max(20, h - pad * 2));
+      c.restore();
+    }
+
+    function drawBrassInstruments(c, stepObj, progress, cx, cy, scale) {
+      if (!state.showInstruments || !stepObj || !stepObj.compass) return;
+      const comp = stepObj.compass;
+      const px = cx + comp.cx * state.baseRadiusMM * scale;
+      const py = cy + comp.cy * state.baseRadiusMM * scale;
+      const rad = Math.max(8, comp.r * state.baseRadiusMM * scale);
+      const angle = (progress || 1) * TAU * 0.75 - Math.PI / 2;
+      const tipX = px + rad * Math.cos(angle);
+      const tipY = py + rad * Math.sin(angle);
+      c.save();
+      c.strokeStyle = 'rgba(218, 173, 68, 0.72)';
+      c.fillStyle = 'rgba(231, 201, 124, 0.85)';
+      c.lineWidth = 1.5;
+      c.beginPath(); c.arc(px, py, 3.5, 0, TAU); c.fill();
+      c.beginPath(); c.moveTo(px, py); c.lineTo(tipX, tipY); c.stroke();
+      c.beginPath(); c.arc(tipX, tipY, 3, 0, TAU); c.fill();
+      c.restore();
+    }
+
+    function tracePrim(c, seg, scale) {
+      if (seg.type === 'circle') {
+        c.moveTo((seg.cx + seg.r) * scale, seg.cy * scale);
+        c.arc(seg.cx * scale, seg.cy * scale, seg.r * scale, 0, TAU);
+      } else if (seg.type === 'arc') {
+        c.moveTo((seg.cx + seg.r * Math.cos(seg.start)) * scale, (seg.cy + seg.r * Math.sin(seg.start)) * scale);
+        c.arc(seg.cx * scale, seg.cy * scale, seg.r * scale, seg.start, seg.end);
+      } else if (seg.type === 'line') {
+        c.moveTo(seg.x1 * scale, seg.y1 * scale);
+        c.lineTo(seg.x2 * scale, seg.y2 * scale);
+      }
+    }
+
+    // Interlaced strapwork: every band, then the "over" pieces redrawn on top at each crossing
+    function drawInterlace(c, g, scale) {
+      const wpx = Math.max(2.2, g.bandMM * scale);
+      const out = Math.max(0.8, wpx * 0.2);
+      const core = '#f8efd8';
+      c.save();
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+      c.beginPath();
+      g.rays.forEach(r => { c.moveTo(r.s.x * scale, r.s.y * scale); c.lineTo(r.e.x * scale, r.e.y * scale); });
+      c.strokeStyle = state.inkColor;
+      c.lineWidth = wpx + out * 2;
+      c.stroke();
+      c.strokeStyle = core;
+      c.lineWidth = wpx;
+      c.stroke();
+      // over pieces
+      const Lmm = (wpx * 1.7) / scale;
+      const coreP = [], sides = [];
+      g.rays.forEach(r => {
+        if (!r.over) return;
+        const dx = r.e.x - r.s.x, dy = r.e.y - r.s.y, L = Math.hypot(dx, dy);
+        if (L < 1e-9) return;
+        const ux = dx / L, uy = dy / L;
+        const tx = (r.x.x - r.s.x) * ux + (r.x.y - r.s.y) * uy;
+        const t0 = Math.max(0, tx - Lmm), t1 = Math.min(L, tx + Lmm);
+        if (t1 - t0 < 1e-6) return;
+        const a = { x: (r.s.x + ux * t0) * scale, y: (r.s.y + uy * t0) * scale };
+        const b = { x: (r.s.x + ux * t1) * scale, y: (r.s.y + uy * t1) * scale };
+        coreP.push([a, b]);
+        const h = wpx / 2 + out / 2, nx = -uy * h, ny = ux * h;
+        sides.push([{ x: a.x + nx, y: a.y + ny }, { x: b.x + nx, y: b.y + ny }]);
+        sides.push([{ x: a.x - nx, y: a.y - ny }, { x: b.x - nx, y: b.y - ny }]);
+      });
+      c.lineCap = 'butt';
+      c.beginPath();
+      coreP.forEach(([a, b]) => { c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); });
+      c.strokeStyle = core;
+      c.lineWidth = wpx + 0.6;
+      c.stroke();
+      c.beginPath();
+      sides.forEach(([a, b]) => { c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); });
+      c.strokeStyle = state.inkColor;
+      c.lineWidth = out;
+      c.stroke();
+      c.restore();
+    }
+
+    // Draws the current plate centred at (cx, cy) with `scale` px per mm
+    function renderPlate(c, cx, cy, scale, opts) {
+      opts = opts || {};
+      const g = currentGeom;
+      if (!g) return;
+      const pat = currentPattern();
+      const practice = state.mode === 'practice';
+      const maxStep = practice ? 99 : state.currentStep;
+      const palette = PALETTES[state.illumination] || null;
+      const sandbox = practice && state.sandboxMode;
+      c.save();
+      c.translate(cx, cy);
+      const clip = g.clip;
+      if (clip) {
+        c.save();
+        c.beginPath();
+        if (clip.type === 'circle') c.arc(0, 0, clip.r * scale, 0, TAU);
+        else c.rect(-clip.hw * scale, -clip.hh * scale, clip.hw * 2 * scale, clip.hh * 2 * scale);
+        c.clip();
+      }
+      if (!sandbox) {
+        const fillStep = g.fillStep != null ? g.fillStep : 3;
+        if (palette && maxStep >= fillStep) {
+          ['accent', 'secondary', 'primary'].forEach(role => {
+            c.beginPath();
+            g.polygons.forEach(poly => {
+              if (poly.role !== role || !poly.points || poly.points.length < 3) return;
+              poly.points.forEach((pt, idx) => {
+                if (idx === 0) c.moveTo(pt.x * scale, pt.y * scale);
+                else c.lineTo(pt.x * scale, pt.y * scale);
+              });
+              c.closePath();
+            });
+            c.fillStyle = palette[role];
+            c.fill();
+          });
+        }
+
+        if (state.guideOpacity > 0.01) {
+          c.save();
+          c.strokeStyle = GUIDE_COLOR;
+          c.fillStyle = GUIDE_COLOR;
+          c.lineWidth = 1;
+          const groups = [
+            { alpha: 0.65, dash: [4, 3], test: x => !x.faint && x.type !== 'point' },
+            { alpha: 0.38, dash: [2, 4], test: x => x.faint && x.type !== 'point' }
+          ];
+          groups.forEach(grp => {
+            c.globalAlpha = state.guideOpacity * grp.alpha;
+            c.setLineDash(grp.dash);
+            c.beginPath();
+            g.guides.forEach(gd => {
+              if (gd.step > maxStep || !grp.test(gd)) return;
+              if (gd.hideAfter != null && !practice && maxStep > gd.hideAfter) return;
+              tracePrim(c, gd, scale);
+            });
+            c.stroke();
+          });
+          c.setLineDash([]);
+          c.globalAlpha = state.guideOpacity * 0.85;
+          c.beginPath();
+          const pr = Math.max(1.1, Math.min(2.2, scale * 0.45));
+          g.guides.forEach(gd => {
+            if (gd.type !== 'point' || gd.step > maxStep) return;
+            if (gd.hideAfter != null && !practice && maxStep > gd.hideAfter) return;
+            c.moveTo(gd.x * scale + pr, gd.y * scale);
+            c.arc(gd.x * scale, gd.y * scale, pr, 0, TAU);
+          });
+          c.fill();
+          c.restore();
+        }
+
+        if (state.showDual && g.dualLines && g.dualLines.length) {
+          c.save();
+          c.strokeStyle = 'rgba(24, 118, 128, 0.55)';
+          c.lineWidth = 1;
+          c.setLineDash([2, 3]);
+          c.beginPath();
+          g.dualLines.forEach(dl => { c.moveTo(dl.x1 * scale, dl.y1 * scale); c.lineTo(dl.x2 * scale, dl.y2 * scale); });
+          c.stroke();
+          c.restore();
+        }
+
+        const lastStep = pat.steps.length - 1;
+        if (g.rays && state.strapwork && maxStep >= lastStep) {
+          drawInterlace(c, g, scale);
+        } else {
+          // group by step so each step fades in during animation
+          const byStep = {};
+          g.primary.forEach(seg => {
+            if (seg.step > maxStep) return;
+            (byStep[seg.step] = byStep[seg.step] || []).push(seg);
+          });
+          Object.keys(byStep).forEach(k => {
+            const stp = +k;
+            const segs = byStep[k];
+            const pRatio = (stp === maxStep && !practice) ? Math.max(0.05, state.stepProgress) : 1;
+            c.save();
+            c.globalAlpha = pRatio;
+            c.lineCap = 'round';
+            if (state.strapwork && !g.rays) {
+              const wpx = Math.max(2, 1.3 * scale);
+              c.beginPath(); segs.forEach(s => tracePrim(c, s, scale));
+              c.strokeStyle = state.inkColor; c.lineWidth = wpx + 1.8; c.stroke();
+              c.strokeStyle = '#f8efd8'; c.lineWidth = wpx; c.stroke();
+            } else {
+              const thin = segs.filter(s => !s.thick), thick = segs.filter(s => s.thick);
+              c.strokeStyle = state.inkColor;
+              c.lineWidth = g.rays ? Math.max(1, Math.min(1.6, scale * 0.42)) : 1.5;
+              c.beginPath(); thin.forEach(s => tracePrim(c, s, scale)); c.stroke();
+              c.lineWidth = 2.1;
+              c.beginPath(); thick.forEach(s => tracePrim(c, s, scale)); c.stroke();
+            }
+            c.restore();
+          });
+        }
+      }
+      if (clip) {
+        c.restore();
+        // frame
+        if (pat.islamic) {
+          c.save();
+          c.strokeStyle = state.inkColor;
+          c.globalAlpha = 0.75;
+          c.lineWidth = 1.2;
+          c.beginPath();
+          if (clip.type === 'circle') c.arc(0, 0, clip.r * scale, 0, TAU);
+          else c.rect(-clip.hw * scale, -clip.hh * scale, clip.hw * 2 * scale, clip.hh * 2 * scale);
+          c.stroke();
+          c.restore();
+        }
+      }
+
+      if (state.userStrokes.length > 0) {
+        c.save();
+        c.strokeStyle = '#146c54';
+        c.lineWidth = 1.8;
+        c.beginPath();
+        state.userStrokes.forEach(st => tracePrim(c, st, scale));
+        c.stroke();
+        c.restore();
+      }
+
+      if (practice && !opts.forExport) {
+        c.save();
+        if (state.snappedVertex) {
+          c.strokeStyle = '#b8862b';
+          c.lineWidth = 1.5;
+          c.beginPath();
+          c.arc(state.snappedVertex.x * scale, state.snappedVertex.y * scale, 5, 0, TAU);
+          c.stroke();
+        }
+        if (state.dragStart && state.pointerPos) {
+          const end = state.snappedVertex || state.pointerPos;
+          c.strokeStyle = 'rgba(20, 108, 84, 0.75)';
+          c.setLineDash([5, 4]);
+          c.lineWidth = 1.4;
+          c.beginPath();
+          if (state.practiceTool === 'compass') {
+            const r = dist(state.dragStart, end) * scale;
+            c.arc(state.dragStart.x * scale, state.dragStart.y * scale, r, 0, TAU);
+            c.moveTo(state.dragStart.x * scale, state.dragStart.y * scale);
+          } else {
+            c.moveTo(state.dragStart.x * scale, state.dragStart.y * scale);
+          }
+          c.lineTo(end.x * scale, end.y * scale);
+          c.stroke();
+        }
+        c.restore();
+      }
+      c.restore();
+    }
+
+    // Magnifier that follows the pointer in practice mode (screen only)
+    function drawLoupe() {
+      if (state.mode !== 'practice' || !state.showLoupe || !state.pointerPx || !canvas) return;
+      const dpr = window.devicePixelRatio || 1;
+      const mag = 2.5, rad = 58;
+      const px = state.pointerPx.x, py = state.pointerPx.y;
+      let lx = px + 80, ly = py - 80;
+      if (lx + rad > state.viewW - 14) lx = px - 80;
+      if (ly - rad < 14) ly = py + 80;
+      const src = rad / mag;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(lx, ly, rad, 0, TAU);
+      ctx.fillStyle = PARCHMENT;
+      ctx.fill();
+      ctx.clip();
+      ctx.drawImage(canvas, (px - src) * dpr, (py - src) * dpr, src * 2 * dpr, src * 2 * dpr, lx - rad, ly - rad, rad * 2, rad * 2);
+      ctx.restore();
+      ctx.save();
+      ctx.strokeStyle = '#8b6c42';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(lx, ly, rad, 0, TAU);
+      ctx.stroke();
+      ctx.strokeStyle = 'rgba(139,108,66,0.6)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(lx - 8, ly); ctx.lineTo(lx + 8, ly);
+      ctx.moveTo(lx, ly - 8); ctx.lineTo(lx, ly + 8);
+      ctx.stroke();
+      ctx.restore();
+    }
