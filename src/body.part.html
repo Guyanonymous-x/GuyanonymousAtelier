@@ -168,6 +168,14 @@
       <div id="canvas-wrapper" class="flex-1 parchment-stage rounded-xl relative overflow-hidden flex items-center justify-center pointer-events-auto">
         <canvas id="drafting-canvas" class="w-full h-full block cursor-crosshair relative z-0 pointer-events-auto"></canvas>
 
+        <!-- PLATE ZOOM (Plates & Drafting) -->
+        <div id="plate-zoom-bar" class="pointer-events-auto" style="position:absolute;top:10px;right:10px;z-index:20;display:flex;gap:4px;align-items:center;background:rgba(38,25,16,0.85);border:1px solid rgba(251,191,36,0.4);border-radius:8px;padding:3px 5px">
+          <button id="plate-zoom-out" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom out (-)" aria-label="Zoom out">−</button>
+          <span id="plate-zoom-val" class="font-mono-tech text-[11px] text-amber-200/80" style="min-width:3.2em;text-align:center">100%</span>
+          <button id="plate-zoom-in" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom in (+)" aria-label="Zoom in">+</button>
+          <button id="plate-zoom-fit" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Fit the whole plate (0). Scroll the wheel to zoom; drag to move (in Practice: drag with the right or middle button)">Fit</button>
+        </div>
+
         <!-- GUIDED STEP OVERLAY CARD (BOTTOM OF PARCHMENT) -->
         <div id="step-guide-card" class="absolute bottom-3 left-3 right-3 sm:left-5 sm:right-5 bg-[#261910]/95 border border-amber-400/50 rounded-xl p-3 sm:px-4 sm:py-3 shadow-2xl backdrop-blur-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 z-20 pointer-events-auto">
           <div class="flex-1 min-w-0">

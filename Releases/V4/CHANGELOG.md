@@ -6,6 +6,7 @@ Built 14 December 2026. It has 68 plates, 29 new generators and labs, and 279 pa
 V4 builds every idea in `Releases/V3/IDEAS-REPORT.md`, apart from the Islamic plates listed under "Deferred" below. The work plan is in `V4-PLAN.md`.
 
 ## Plates and drafting
+- **Zoom and move the plates.** Each plate now opens scaled so the whole figure shows (it was cut off on smaller screens, e.g. Vesica Piscis & Seed of Life). Zoom with the mouse wheel, the − / + / Fit buttons at the top right of the drawing, or the + / − / 0 keys. Drag to move the plate (in Compass & Sandbox, drag with the right or middle button). Exports stay at true scale.
 - **Compass Constructions of Polygons (L):** the construction lines TN (pentagon) and BM (heptagon) are now dashed guides, not solid lines in the finished figure.
 - **Plates open on the final step.** A plate now opens showing the finished pattern. You can still step back through the construction.
 - **20 new plates (68 in all), plus a new "Classical" filter button:**

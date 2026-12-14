@@ -162,6 +162,7 @@
       state.stepProgress = 1;
       state.userStrokes = [];
       rebuildGeometry();
+      fitPlate(true);
       renderVariationButtons();
       renderCatalogList();
     }
@@ -181,6 +182,7 @@
           state.thetaOverride = null;
           state.deltaOverride = null;
           rebuildGeometry();
+          fitPlate(true);
           renderVariationButtons();
         });
         container.appendChild(btn);
@@ -196,6 +198,8 @@
       if (playLabel) playLabel.textContent = 'Animate';
 
       document.getElementById('mode-guided-btn')?.classList.toggle('active', newMode === 'guided' || newMode === 'practice');
+      const zoomBar = document.getElementById('plate-zoom-bar');
+      if (zoomBar) zoomBar.style.display = (newMode === 'guided' || newMode === 'practice') ? 'flex' : 'none';
       document.getElementById('mode-perspective-btn')?.classList.toggle('active', newMode === 'perspective');
       document.getElementById('mode-generators-btn')?.classList.toggle('active', newMode === 'generators' || newMode === 'lissajous');
 
@@ -763,6 +767,44 @@
       }
     });
 
+    // Plate zoom: wheel zooms at the pointer; drag moves the plate
+    // (Guided: left button; Practice: right or middle button, since the left button draws)
+    const plateMode = () => state.mode === 'guided' || state.mode === 'practice';
+    let plateDrag = null;
+    canvas?.addEventListener('wheel', e => {
+      if (!plateMode()) return;
+      e.preventDefault();
+      const p = pointerPx(e);
+      plateZoomAt(Math.exp(-e.deltaY * 0.0015), p.x, p.y);
+    }, { passive: false });
+    canvas?.addEventListener('pointerdown', e => {
+      if (!plateMode()) return;
+      const panButton = state.mode === 'guided' ? e.button === 0 : (e.button === 1 || e.button === 2);
+      if (!panButton) return;
+      e.preventDefault();
+      plateDrag = { x: e.clientX, y: e.clientY, px: state.platePanX, py: state.platePanY };
+      canvas.setPointerCapture?.(e.pointerId);
+      canvas.style.cursor = 'grabbing';
+    });
+    canvas?.addEventListener('pointermove', e => {
+      if (!plateDrag) return;
+      state.platePanX = plateDrag.px + e.clientX - plateDrag.x;
+      state.platePanY = plateDrag.py + e.clientY - plateDrag.y;
+      requestRedraw();
+    });
+    const endPlateDrag = () => {
+      if (!plateDrag) return;
+      plateUserZoomed = true;
+      plateDrag = null;
+      canvas.style.cursor = '';
+    };
+    canvas?.addEventListener('pointerup', endPlateDrag);
+    canvas?.addEventListener('pointercancel', endPlateDrag);
+    canvas?.addEventListener('contextmenu', e => { if (state.mode === 'practice') e.preventDefault(); });
+    document.getElementById('plate-zoom-in')?.addEventListener('click', () => plateZoomAt(1.25));
+    document.getElementById('plate-zoom-out')?.addEventListener('click', () => plateZoomAt(0.8));
+    document.getElementById('plate-zoom-fit')?.addEventListener('click', () => fitPlate(false));
+
     canvas?.addEventListener('pointerleave', () => {
       state.pointerPx = null;
       state.snappedVertex = null;
@@ -781,7 +823,7 @@
           return;
         }
       }
-      if (state.mode !== 'practice') return;
+      if (state.mode !== 'practice' || e.button !== 0) return;
       state.dragStart = findNearestVertex(pt) || pt;
       canvas.setPointerCapture?.(e.pointerId);
     });
@@ -879,6 +921,7 @@
         document.querySelectorAll('.tile-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         state.tileCount = parseInt(btn.dataset.tile, 10) || 1;
+        resetPlateZoom();
         const pat = PATTERNS[state.patternIndex];
         if ((state.mode === 'guided' || state.mode === 'practice') && pat && (!pat.islamic || pat.single) && state.tileCount > 1) {
           showToast('This plate is a single figure. The repeat view applies to the lattice plates (XVI onward), the generators and the harmonic figures.');
@@ -917,6 +960,7 @@
 
     document.getElementById('mobile-tile-btn')?.addEventListener('click', () => {
       state.tileCount = state.tileCount === 1 ? 3 : 1;
+      resetPlateZoom();
       document.querySelectorAll('.tile-btn').forEach(b => b.classList.toggle('active', parseInt(b.dataset.tile, 10) === state.tileCount));
       state.currentStep = (PATTERNS[state.patternIndex]?.steps?.length || 5) - 1;
       state.stepProgress = 1;

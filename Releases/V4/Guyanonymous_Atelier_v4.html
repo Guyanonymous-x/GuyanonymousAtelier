@@ -344,6 +344,14 @@
       <div id="canvas-wrapper" class="flex-1 parchment-stage rounded-xl relative overflow-hidden flex items-center justify-center pointer-events-auto">
         <canvas id="drafting-canvas" class="w-full h-full block cursor-crosshair relative z-0 pointer-events-auto"></canvas>
 
+        <!-- PLATE ZOOM (Plates & Drafting) -->
+        <div id="plate-zoom-bar" class="pointer-events-auto" style="position:absolute;top:10px;right:10px;z-index:20;display:flex;gap:4px;align-items:center;background:rgba(38,25,16,0.85);border:1px solid rgba(251,191,36,0.4);border-radius:8px;padding:3px 5px">
+          <button id="plate-zoom-out" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom out (-)" aria-label="Zoom out">−</button>
+          <span id="plate-zoom-val" class="font-mono-tech text-[11px] text-amber-200/80" style="min-width:3.2em;text-align:center">100%</span>
+          <button id="plate-zoom-in" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Zoom in (+)" aria-label="Zoom in">+</button>
+          <button id="plate-zoom-fit" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-xs" title="Fit the whole plate (0). Scroll the wheel to zoom; drag to move (in Practice: drag with the right or middle button)">Fit</button>
+        </div>
+
         <!-- GUIDED STEP OVERLAY CARD (BOTTOM OF PARCHMENT) -->
         <div id="step-guide-card" class="absolute bottom-3 left-3 right-3 sm:left-5 sm:right-5 bg-[#261910]/95 border border-amber-400/50 rounded-xl p-3 sm:px-4 sm:py-3 shadow-2xl backdrop-blur-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 z-20 pointer-events-auto">
           <div class="flex-1 min-w-0">
@@ -863,6 +871,9 @@
       tileCount: 1,
       baseRadiusMM: 45,
       pxPerMM: 3.4,
+      plateZoom: 1,           // plate view zoom and pan (screen only; exports stay at true scale)
+      platePanX: 0,
+      platePanY: 0,
       viewW: 900,             // canvas size in CSS px, kept by resizeCanvas
       viewH: 600,
       // Practice
@@ -2827,11 +2838,102 @@ const PATTERNS = [
     }
 
     // Centre and scale (px per mm) of the plate drawing on screen
-    function plateView() {
+    function plateView(forExport) {
       const pat = currentPattern();
       let f = 1;
       if (pat && pat.islamic && !pat.single) f = state.tileCount === 3 ? 0.5 : (state.tileCount === 5 ? 0.3 : 1);
-      return { cx: state.viewW / 2, cy: Math.max(70, (state.viewH - 54) / 2), scale: state.pxPerMM * f };
+      const z = forExport ? 1 : (state.plateZoom || 1);
+      return {
+        cx: state.viewW / 2 + (forExport ? 0 : state.platePanX),
+        cy: Math.max(70, (state.viewH - 54) / 2) + (forExport ? 0 : state.platePanY),
+        scale: state.pxPerMM * f * z
+      };
+    }
+
+    // Plate zoom and pan --------------------------------------------------
+    let plateUserZoomed = false;
+
+    // Bounding box (mm) of everything the plate can draw, all steps included
+    function plateExtent() {
+      const g = currentGeom;
+      if (!g) return null;
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      const add = (x, y) => { if (!Number.isFinite(x) || !Number.isFinite(y)) return; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; };
+      const prim = s => {
+        if (!s) return;
+        if (s.type === 'circle') { add(s.cx - s.r, s.cy - s.r); add(s.cx + s.r, s.cy + s.r); }
+        else if (s.type === 'arc') { let a = s.start, b = s.end; if (b < a) b += TAU; for (let i = 0; i <= 24; i++) { const t = a + (b - a) * i / 24; add(s.cx + s.r * Math.cos(t), s.cy + s.r * Math.sin(t)); } }
+        else if (s.type === 'line') { add(s.x1, s.y1); add(s.x2, s.y2); }
+        else if (s.type === 'point') add(s.x, s.y);
+      };
+      (g.guides || []).forEach(prim);
+      (g.primary || []).forEach(prim);
+      (g.dualLines || []).forEach(d => { add(d.x1, d.y1); add(d.x2, d.y2); });
+      (g.polygons || []).forEach(p => (p.points || []).forEach(pt => add(pt.x, pt.y)));
+      if (!(x1 > x0) || !(y1 > y0)) return null;
+      if (g.clip) {
+        const hw = g.clip.type === 'circle' ? g.clip.r : g.clip.hw, hh = g.clip.type === 'circle' ? g.clip.r : g.clip.hh;
+        x0 = Math.max(x0, -hw); x1 = Math.min(x1, hw); y0 = Math.max(y0, -hh); y1 = Math.min(y1, hh);
+      }
+      return { x0, y0, x1, y1 };
+    }
+
+    // The part of the canvas that is free to show the plate (above the step card)
+    function plateRegion() {
+      const card = document.getElementById('step-guide-card');
+      const cardH = card && card.offsetParent ? card.offsetHeight + 12 : 0;
+      const top = 14, bottom = Math.max(top + 120, state.viewH - cardH - 10);
+      return { left: 14, right: state.viewW - 14, top, bottom };
+    }
+
+    // Zoom so the whole plate shows. onlyIfNeeded: never enlarge past 100 %.
+    function fitPlate(onlyIfNeeded) {
+      plateUserZoomed = false;
+      state.plateZoom = 1; state.platePanX = 0; state.platePanY = 0;
+      const e = plateExtent();
+      if (!e) { updatePlateZoomLabel(); return; }
+      const R = plateRegion(), base = plateView().scale, c0x = state.viewW / 2, c0y = Math.max(70, (state.viewH - 54) / 2);
+      const pad = 1.04;
+      const fits = c0x + e.x0 * base >= R.left && c0x + e.x1 * base <= R.right && c0y + e.y0 * base >= R.top && c0y + e.y1 * base <= R.bottom;
+      if (!(onlyIfNeeded && fits)) {
+        let z = Math.min((R.right - R.left) / ((e.x1 - e.x0) * pad * base), (R.bottom - R.top) / ((e.y1 - e.y0) * pad * base));
+        if (onlyIfNeeded) z = Math.min(1, z);
+        z = Math.max(0.1, Math.min(10, z));
+        state.plateZoom = z;
+        const s = base * z;
+        state.platePanX = (R.left + R.right) / 2 - c0x - (e.x0 + e.x1) / 2 * s;
+        state.platePanY = (R.top + R.bottom) / 2 - c0y - (e.y0 + e.y1) / 2 * s;
+      }
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    // Zoom by factor k, keeping the screen point (px, py) still (default: the region centre)
+    function plateZoomAt(k, px, py) {
+      const R = plateRegion();
+      if (px == null) { px = (R.left + R.right) / 2; py = (R.top + R.bottom) / 2; }
+      const v = plateView();
+      const z = Math.max(0.1, Math.min(10, (state.plateZoom || 1) * k));
+      const mx = (px - v.cx) / v.scale, my = (py - v.cy) / v.scale;
+      state.plateZoom = z;
+      const s = plateView().scale;
+      state.platePanX = px - state.viewW / 2 - mx * s;
+      state.platePanY = py - Math.max(70, (state.viewH - 54) / 2) - my * s;
+      plateUserZoomed = true;
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    function resetPlateZoom() {
+      plateUserZoomed = false;
+      state.plateZoom = 1; state.platePanX = 0; state.platePanY = 0;
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    function updatePlateZoomLabel() {
+      const el = document.getElementById('plate-zoom-val');
+      if (el) el.textContent = Math.round((state.plateZoom || 1) * 100) + '%';
     }
 
     function resizeCanvas() {
@@ -2847,6 +2949,7 @@ const PATTERNS = [
       const minDim = Math.min(rect.width, usableHeight);
       state.pxPerMM = Math.max(1.8, minDim / 155);
       rebuildGeometry();
+      if (!plateUserZoomed) fitPlate(true);
     }
 
     function rebuildGeometry() {
@@ -15280,7 +15383,7 @@ const PATTERNS = [
     }
 
     /* ---------------- settings files and autosave (R1) ---------------- */
-    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM']);
+    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM', 'plateZoom', 'platePanX', 'platePanY']);
     function settingsSnapshot() {
       const st = JSON.parse(JSON.stringify(state, (k, v) => (TRANSIENT_KEYS.has(k) ? undefined : v)));
       const controls = {};
@@ -15397,7 +15500,7 @@ const PATTERNS = [
       ['← / →', 'Previous / next step (in Paper mode: previous / next template)'],
       ['Space', 'Animate or pause the steps'],
       ['Page Up / Page Down', 'Previous / next page (Paper mode)'],
-      ['+ / − / 0', 'Zoom in, zoom out, fit the page (Paper mode)'],
+      ['+ / − / 0', 'Zoom in, zoom out, fit (plates and Paper mode); the mouse wheel zooms too'],
       ['1 – 4', 'Plates, Perspective, Generators (with the Lissajous Lab), Paper'],
       ['Ctrl+Z / Ctrl+Y', 'Undo / redo (template settings or practice strokes)'],
       ['Ctrl+S / Ctrl+O', 'Save settings / open settings'],
@@ -15467,9 +15570,9 @@ const PATTERNS = [
         case ' ': if (tag === 'BUTTON') return; e.preventDefault(); if (state.mode !== 'paper') click('btn-play-pause'); break;
         case 'PageUp': if (state.mode === 'paper') { e.preventDefault(); paperPage(-1); } break;
         case 'PageDown': if (state.mode === 'paper') { e.preventDefault(); paperPage(1); } break;
-        case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); break;
-        case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); break;
-        case '0': if (state.mode === 'paper') paperFit(); break;
+        case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(1.25); break;
+        case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(0.8); break;
+        case '0': if (state.mode === 'paper') paperFit(); else if (state.mode === 'guided' || state.mode === 'practice') fitPlate(false); break;
         case '1': click('mode-guided-btn'); break;
         case '2': click('mode-perspective-btn'); break;
         case '3': click('mode-generators-btn'); break;
@@ -15531,7 +15634,7 @@ const PATTERNS = [
           }
         }
       } else {
-        const v = plateView();
+        const v = plateView(opts.forExport);
         renderPlate(c, v.cx, v.cy, v.scale, opts);
         if (state.mode === 'guided' && !opts.forExport) {
           const pat = currentPattern();
@@ -15751,6 +15854,7 @@ const PATTERNS = [
       state.stepProgress = 1;
       state.userStrokes = [];
       rebuildGeometry();
+      fitPlate(true);
       renderVariationButtons();
       renderCatalogList();
     }
@@ -15770,6 +15874,7 @@ const PATTERNS = [
           state.thetaOverride = null;
           state.deltaOverride = null;
           rebuildGeometry();
+          fitPlate(true);
           renderVariationButtons();
         });
         container.appendChild(btn);
@@ -15785,6 +15890,8 @@ const PATTERNS = [
       if (playLabel) playLabel.textContent = 'Animate';
 
       document.getElementById('mode-guided-btn')?.classList.toggle('active', newMode === 'guided' || newMode === 'practice');
+      const zoomBar = document.getElementById('plate-zoom-bar');
+      if (zoomBar) zoomBar.style.display = (newMode === 'guided' || newMode === 'practice') ? 'flex' : 'none';
       document.getElementById('mode-perspective-btn')?.classList.toggle('active', newMode === 'perspective');
       document.getElementById('mode-generators-btn')?.classList.toggle('active', newMode === 'generators' || newMode === 'lissajous');
 
@@ -16352,6 +16459,44 @@ const PATTERNS = [
       }
     });
 
+    // Plate zoom: wheel zooms at the pointer; drag moves the plate
+    // (Guided: left button; Practice: right or middle button, since the left button draws)
+    const plateMode = () => state.mode === 'guided' || state.mode === 'practice';
+    let plateDrag = null;
+    canvas?.addEventListener('wheel', e => {
+      if (!plateMode()) return;
+      e.preventDefault();
+      const p = pointerPx(e);
+      plateZoomAt(Math.exp(-e.deltaY * 0.0015), p.x, p.y);
+    }, { passive: false });
+    canvas?.addEventListener('pointerdown', e => {
+      if (!plateMode()) return;
+      const panButton = state.mode === 'guided' ? e.button === 0 : (e.button === 1 || e.button === 2);
+      if (!panButton) return;
+      e.preventDefault();
+      plateDrag = { x: e.clientX, y: e.clientY, px: state.platePanX, py: state.platePanY };
+      canvas.setPointerCapture?.(e.pointerId);
+      canvas.style.cursor = 'grabbing';
+    });
+    canvas?.addEventListener('pointermove', e => {
+      if (!plateDrag) return;
+      state.platePanX = plateDrag.px + e.clientX - plateDrag.x;
+      state.platePanY = plateDrag.py + e.clientY - plateDrag.y;
+      requestRedraw();
+    });
+    const endPlateDrag = () => {
+      if (!plateDrag) return;
+      plateUserZoomed = true;
+      plateDrag = null;
+      canvas.style.cursor = '';
+    };
+    canvas?.addEventListener('pointerup', endPlateDrag);
+    canvas?.addEventListener('pointercancel', endPlateDrag);
+    canvas?.addEventListener('contextmenu', e => { if (state.mode === 'practice') e.preventDefault(); });
+    document.getElementById('plate-zoom-in')?.addEventListener('click', () => plateZoomAt(1.25));
+    document.getElementById('plate-zoom-out')?.addEventListener('click', () => plateZoomAt(0.8));
+    document.getElementById('plate-zoom-fit')?.addEventListener('click', () => fitPlate(false));
+
     canvas?.addEventListener('pointerleave', () => {
       state.pointerPx = null;
       state.snappedVertex = null;
@@ -16370,7 +16515,7 @@ const PATTERNS = [
           return;
         }
       }
-      if (state.mode !== 'practice') return;
+      if (state.mode !== 'practice' || e.button !== 0) return;
       state.dragStart = findNearestVertex(pt) || pt;
       canvas.setPointerCapture?.(e.pointerId);
     });
@@ -16468,6 +16613,7 @@ const PATTERNS = [
         document.querySelectorAll('.tile-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         state.tileCount = parseInt(btn.dataset.tile, 10) || 1;
+        resetPlateZoom();
         const pat = PATTERNS[state.patternIndex];
         if ((state.mode === 'guided' || state.mode === 'practice') && pat && (!pat.islamic || pat.single) && state.tileCount > 1) {
           showToast('This plate is a single figure. The repeat view applies to the lattice plates (XVI onward), the generators and the harmonic figures.');
@@ -16506,6 +16652,7 @@ const PATTERNS = [
 
     document.getElementById('mobile-tile-btn')?.addEventListener('click', () => {
       state.tileCount = state.tileCount === 1 ? 3 : 1;
+      resetPlateZoom();
       document.querySelectorAll('.tile-btn').forEach(b => b.classList.toggle('active', parseInt(b.dataset.tile, 10) === state.tileCount));
       state.currentStep = (PATTERNS[state.patternIndex]?.steps?.length || 5) - 1;
       state.stepProgress = 1;

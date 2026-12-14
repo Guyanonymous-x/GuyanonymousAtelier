@@ -303,7 +303,7 @@
     }
 
     /* ---------------- settings files and autosave (R1) ---------------- */
-    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM']);
+    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM', 'plateZoom', 'platePanX', 'platePanY']);
     function settingsSnapshot() {
       const st = JSON.parse(JSON.stringify(state, (k, v) => (TRANSIENT_KEYS.has(k) ? undefined : v)));
       const controls = {};
@@ -420,7 +420,7 @@
       ['← / →', 'Previous / next step (in Paper mode: previous / next template)'],
       ['Space', 'Animate or pause the steps'],
       ['Page Up / Page Down', 'Previous / next page (Paper mode)'],
-      ['+ / − / 0', 'Zoom in, zoom out, fit the page (Paper mode)'],
+      ['+ / − / 0', 'Zoom in, zoom out, fit (plates and Paper mode); the mouse wheel zooms too'],
       ['1 – 4', 'Plates, Perspective, Generators (with the Lissajous Lab), Paper'],
       ['Ctrl+Z / Ctrl+Y', 'Undo / redo (template settings or practice strokes)'],
       ['Ctrl+S / Ctrl+O', 'Save settings / open settings'],
@@ -490,9 +490,9 @@
         case ' ': if (tag === 'BUTTON') return; e.preventDefault(); if (state.mode !== 'paper') click('btn-play-pause'); break;
         case 'PageUp': if (state.mode === 'paper') { e.preventDefault(); paperPage(-1); } break;
         case 'PageDown': if (state.mode === 'paper') { e.preventDefault(); paperPage(1); } break;
-        case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); break;
-        case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); break;
-        case '0': if (state.mode === 'paper') paperFit(); break;
+        case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(1.25); break;
+        case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(0.8); break;
+        case '0': if (state.mode === 'paper') paperFit(); else if (state.mode === 'guided' || state.mode === 'practice') fitPlate(false); break;
         case '1': click('mode-guided-btn'); break;
         case '2': click('mode-perspective-btn'); break;
         case '3': click('mode-generators-btn'); break;

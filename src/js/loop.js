@@ -42,7 +42,7 @@
           }
         }
       } else {
-        const v = plateView();
+        const v = plateView(opts.forExport);
         renderPlate(c, v.cx, v.cy, v.scale, opts);
         if (state.mode === 'guided' && !opts.forExport) {
           const pat = currentPattern();

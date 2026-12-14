@@ -31,11 +31,102 @@
     }
 
     // Centre and scale (px per mm) of the plate drawing on screen
-    function plateView() {
+    function plateView(forExport) {
       const pat = currentPattern();
       let f = 1;
       if (pat && pat.islamic && !pat.single) f = state.tileCount === 3 ? 0.5 : (state.tileCount === 5 ? 0.3 : 1);
-      return { cx: state.viewW / 2, cy: Math.max(70, (state.viewH - 54) / 2), scale: state.pxPerMM * f };
+      const z = forExport ? 1 : (state.plateZoom || 1);
+      return {
+        cx: state.viewW / 2 + (forExport ? 0 : state.platePanX),
+        cy: Math.max(70, (state.viewH - 54) / 2) + (forExport ? 0 : state.platePanY),
+        scale: state.pxPerMM * f * z
+      };
+    }
+
+    // Plate zoom and pan --------------------------------------------------
+    let plateUserZoomed = false;
+
+    // Bounding box (mm) of everything the plate can draw, all steps included
+    function plateExtent() {
+      const g = currentGeom;
+      if (!g) return null;
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      const add = (x, y) => { if (!Number.isFinite(x) || !Number.isFinite(y)) return; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; };
+      const prim = s => {
+        if (!s) return;
+        if (s.type === 'circle') { add(s.cx - s.r, s.cy - s.r); add(s.cx + s.r, s.cy + s.r); }
+        else if (s.type === 'arc') { let a = s.start, b = s.end; if (b < a) b += TAU; for (let i = 0; i <= 24; i++) { const t = a + (b - a) * i / 24; add(s.cx + s.r * Math.cos(t), s.cy + s.r * Math.sin(t)); } }
+        else if (s.type === 'line') { add(s.x1, s.y1); add(s.x2, s.y2); }
+        else if (s.type === 'point') add(s.x, s.y);
+      };
+      (g.guides || []).forEach(prim);
+      (g.primary || []).forEach(prim);
+      (g.dualLines || []).forEach(d => { add(d.x1, d.y1); add(d.x2, d.y2); });
+      (g.polygons || []).forEach(p => (p.points || []).forEach(pt => add(pt.x, pt.y)));
+      if (!(x1 > x0) || !(y1 > y0)) return null;
+      if (g.clip) {
+        const hw = g.clip.type === 'circle' ? g.clip.r : g.clip.hw, hh = g.clip.type === 'circle' ? g.clip.r : g.clip.hh;
+        x0 = Math.max(x0, -hw); x1 = Math.min(x1, hw); y0 = Math.max(y0, -hh); y1 = Math.min(y1, hh);
+      }
+      return { x0, y0, x1, y1 };
+    }
+
+    // The part of the canvas that is free to show the plate (above the step card)
+    function plateRegion() {
+      const card = document.getElementById('step-guide-card');
+      const cardH = card && card.offsetParent ? card.offsetHeight + 12 : 0;
+      const top = 14, bottom = Math.max(top + 120, state.viewH - cardH - 10);
+      return { left: 14, right: state.viewW - 14, top, bottom };
+    }
+
+    // Zoom so the whole plate shows. onlyIfNeeded: never enlarge past 100 %.
+    function fitPlate(onlyIfNeeded) {
+      plateUserZoomed = false;
+      state.plateZoom = 1; state.platePanX = 0; state.platePanY = 0;
+      const e = plateExtent();
+      if (!e) { updatePlateZoomLabel(); return; }
+      const R = plateRegion(), base = plateView().scale, c0x = state.viewW / 2, c0y = Math.max(70, (state.viewH - 54) / 2);
+      const pad = 1.04;
+      const fits = c0x + e.x0 * base >= R.left && c0x + e.x1 * base <= R.right && c0y + e.y0 * base >= R.top && c0y + e.y1 * base <= R.bottom;
+      if (!(onlyIfNeeded && fits)) {
+        let z = Math.min((R.right - R.left) / ((e.x1 - e.x0) * pad * base), (R.bottom - R.top) / ((e.y1 - e.y0) * pad * base));
+        if (onlyIfNeeded) z = Math.min(1, z);
+        z = Math.max(0.1, Math.min(10, z));
+        state.plateZoom = z;
+        const s = base * z;
+        state.platePanX = (R.left + R.right) / 2 - c0x - (e.x0 + e.x1) / 2 * s;
+        state.platePanY = (R.top + R.bottom) / 2 - c0y - (e.y0 + e.y1) / 2 * s;
+      }
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    // Zoom by factor k, keeping the screen point (px, py) still (default: the region centre)
+    function plateZoomAt(k, px, py) {
+      const R = plateRegion();
+      if (px == null) { px = (R.left + R.right) / 2; py = (R.top + R.bottom) / 2; }
+      const v = plateView();
+      const z = Math.max(0.1, Math.min(10, (state.plateZoom || 1) * k));
+      const mx = (px - v.cx) / v.scale, my = (py - v.cy) / v.scale;
+      state.plateZoom = z;
+      const s = plateView().scale;
+      state.platePanX = px - state.viewW / 2 - mx * s;
+      state.platePanY = py - Math.max(70, (state.viewH - 54) / 2) - my * s;
+      plateUserZoomed = true;
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    function resetPlateZoom() {
+      plateUserZoomed = false;
+      state.plateZoom = 1; state.platePanX = 0; state.platePanY = 0;
+      updatePlateZoomLabel();
+      if (typeof requestRedraw === 'function') requestRedraw();
+    }
+
+    function updatePlateZoomLabel() {
+      const el = document.getElementById('plate-zoom-val');
+      if (el) el.textContent = Math.round((state.plateZoom || 1) * 100) + '%';
     }
 
     function resizeCanvas() {
@@ -51,6 +142,7 @@
       const minDim = Math.min(rect.width, usableHeight);
       state.pxPerMM = Math.max(1.8, minDim / 155);
       rebuildGeometry();
+      if (!plateUserZoomed) fitPlate(true);
     }
 
     function rebuildGeometry() {

@@ -33,6 +33,9 @@
       tileCount: 1,
       baseRadiusMM: 45,
       pxPerMM: 3.4,
+      plateZoom: 1,           // plate view zoom and pan (screen only; exports stay at true scale)
+      platePanX: 0,
+      platePanY: 0,
       viewW: 900,             // canvas size in CSS px, kept by resizeCanvas
       viewH: 600,
       // Practice
