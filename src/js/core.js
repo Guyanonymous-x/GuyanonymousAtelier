@@ -5,7 +5,7 @@
      * to pixels (or SVG units) by the caller.
      * ============================================================================
      */
-    const APP_VERSION = '4.0';
+    const APP_VERSION = '4.1';
     const TAU = Math.PI * 2;
     const DEG = Math.PI / 180;
     const PHI = (1 + Math.sqrt(5)) / 2;
@@ -27,6 +27,7 @@
       guideOpacity: 0.75,
       strapwork: false,
       showDual: false,
+      compare: { on: false, patternIndex: 0, variationIndex: 0, theta: null }, // v4.1 side-by-side view
       showInstruments: true,
       inkColor: '#241f1c',
       illumination: 'none',

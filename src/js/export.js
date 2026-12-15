@@ -414,7 +414,10 @@
         rec.font = `${small}px Georgia`;
         wrapText(st.desc, w * 0.68 - 6 * ppm, small).slice(0, 3).forEach((ln, i) => rec.fillText(ln, x0 + 3 * ppm, y0 + (17.6 + i * 3.2) * ppm));
       }
-      const rx = x0 + w * 0.68 + 3 * ppm, rw = w * 0.32 - 6 * ppm;
+      // v4.1: a QR code that opens these settings in the Atelier
+      let qrW = 0;
+      if (typeof drawQR === 'function' && state.mode !== 'paper') { try { const qs = block - 3 * ppm; if (drawQR(rec, x0 + w - qs - 1.5 * ppm, y0 + 1.5 * ppm, qs, shareLink())) qrW = qs + 2 * ppm; } catch (e) { qrW = 0; } rec.fillStyle = '#241f1c'; }
+      const rx = x0 + w * 0.68 + 3 * ppm, rw = w * 0.32 - 6 * ppm - qrW;
       wrapText(meta.params, rw, small).slice(0, 4).forEach((ln, i) => rec.fillText(ln, rx, y0 + (5.5 + i * 3.4) * ppm));
       rec.fillText('Drawn at true scale (1:1, millimetres)', rx, y0 + 19.5 * ppm);
       rec.fillText(`Atelier V${APP_VERSION} • ${meta.stamp}`, rx, y0 + 23 * ppm);

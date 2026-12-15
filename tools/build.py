@@ -13,6 +13,33 @@ import sys
 VERSION = '4'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
+
+# The full licence notice of the bundled third-party code (MIT asks for it in every copy)
+TAILWIND_NOTICE = '''  <!--
+  Third-party code in this file: Tailwind CSS v3.4.17 (generated stylesheet), https://tailwindcss.com
+
+  MIT License
+
+  Copyright (c) Tailwind Labs, Inc.
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+  -->'''
 JS_ORDER = [
     'core.js',
     'platonic.part.js',
@@ -44,6 +71,7 @@ JS_ORDER = [
     'paper-ui.js',
     'loop.js',
     'ui.js',
+    'v41.js',
 ]
 
 
@@ -63,7 +91,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v4.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v4.1: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     if dev:
         head.append('  <script src="https://cdn.tailwindcss.com"></script>')
@@ -71,6 +99,7 @@ def main():
         tw = os.path.join(SRC, 'css', 'tailwind.css')
         if not os.path.exists(tw):
             sys.exit('src/css/tailwind.css is missing: run a --dev build and extract the CSS first.')
+        head.append(TAILWIND_NOTICE)
         head.append('  <style id="tailwind-css">\n' + read('css', 'tailwind.css') + '\n  </style>')
     head.append('  <style>\n' + read('css', 'atelier.css') + '\n  </style>')
     head.append('</head>')

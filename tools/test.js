@@ -48,7 +48,7 @@ const sandbox = {
   devicePixelRatio: 1, innerWidth: 1400, innerHeight: 900, matchMedia: () => ({ matches: false, addEventListener() {} }),
   ResizeObserver: class { observe() {} disconnect() {} }, Blob: class { constructor(p) { this.parts = p; } }, URL: { createObjectURL: () => 'blob:', revokeObjectURL() {} },
   CompressionStream: undefined, TextEncoder, TextDecoder, Uint8Array, Uint8ClampedArray, Float32Array, Float64Array, Math, Date, JSON, Promise, Map, Set, Object, Array, String, Number, Boolean, Error, RegExp, Symbol, Proxy, Reflect, parseFloat, parseInt, isNaN, isFinite,
-  alert() {}, confirm: () => true, prompt: () => null, location: { href: 'file:///test', search: '' }, history: { replaceState() {} }, performance: { now: () => Date.now() }, fetch: () => Promise.reject(new Error('offline'))
+  btoa, atob, addEventListener() {}, removeEventListener() {}, alert() {}, confirm: () => true, prompt: () => null, location: { href: 'file:///test', search: '' }, history: { replaceState() {} }, performance: { now: () => Date.now() }, fetch: () => Promise.reject(new Error('offline'))
 };
 sandbox.window = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
 const ctx = vm.createContext(sandbox);
@@ -75,6 +75,44 @@ function checkOps(ops, what) {
   if (layers !== 0) return fail(what, `unbalanced layers (${layers})`);
   if (!drawn) return fail(what, 'nothing drawn');
   return true;
+}
+
+// v4.1: QR codes, share links, colouring pages, step sheets and the side-by-side view
+if (!only || only === 'v41') {
+  const vers = run(`[5, 100, 300, 600, 660].map(n => { const q = QR.encode('x'.repeat(n)); return q ? q.version : 0; })`);
+  checks++;
+  if (vers.some((v, i) => !v || (i && v < vers[i - 1]))) fail('qr', 'versions ' + vers.join(','));
+  if (run(`QR.encode('x'.repeat(2000))`) !== null) fail('qr', 'a text too long for version 20 should give null');
+  const n = run('PATTERNS.length');
+  let pages = 0;
+  for (let i = 0; i < n; i++) {
+    const id = run(`PATTERNS[${i}].id`), nv = run(`PATTERNS[${i}].variations.length`);
+    // share link round trip
+    checks++;
+    const back = run(`(() => {
+      selectPattern(${i}); state.mode = 'guided'; state.variationIndex = ${nv - 1}; rebuildGeometry();
+      const link = shareLink();
+      selectPattern(0); rebuildGeometry();
+      openLinkSettings('#' + link.split('#')[1]);
+      return { link, p: currentPattern().id, v: state.variationIndex };
+    })()`);
+    if (back.p !== id || back.v !== nv - 1) fail('share ' + id, `came back as ${back.p} variation ${back.v}`);
+    if (run(`QR.encode(${JSON.stringify(back.link)})`) === null) fail('share ' + id, `link too long for a QR code (${back.link.length})`);
+    for (let v = 0; v < nv; v++) {
+      const ops = run(`withPlateState({ patternIndex: ${i}, variationIndex: ${v}, mode: 'guided', currentStep: 999, stepProgress: 1, thetaOverride: null, deltaOverride: null, customFold: null }, (pat, g) => colouringPage(PAPERS.a4, pat, ${v}, g, 'x').rec.ops)`);
+      if (checkOps(ops, `colouring ${id} v${v}`)) pages++;
+    }
+    // compare beside the next plate, and every step cell of the step sheet
+    run(`selectPattern(${i}); rebuildGeometry(); state.mode = 'guided'; Object.assign(state.compare, { on: true, patternIndex: ${(i + 1) % n}, variationIndex: 0, theta: null });`);
+    checkOps(run(`(() => { const r = new VectorRecorder(); drawScene(r, 1000, 700, { forExport: true }); return r.ops; })()`), `compare ${id}`);
+    run(`state.compare.on = false`);
+    const steps = run(`(currentPattern().steps || []).length`);
+    for (let s = 0; s < steps; s++) {
+      checkOps(run(`(() => { const r = new VectorRecorder(); withPlateState({ mode: 'guided', currentStep: ${s}, stepProgress: 1, geom: currentGeom, userStrokes: [] }, () => renderPlate(r, 100, 100, 1, { forExport: true })); return r.ops; })()`), `step sheet ${id} step ${s + 1}`);
+    }
+  }
+  run('selectPattern(0); rebuildGeometry();');
+  console.log(`v4.1: ${n} share links, ${pages} colouring pages, compare and step-sheet cells`);
 }
 
 // Templates: defaults, then each choice option and each true/false, then min and max of numbers

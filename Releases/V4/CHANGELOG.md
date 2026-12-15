@@ -1,3 +1,23 @@
+# Guy's Atelier v4.1: changes
+
+Release file: `Guyanonymous_Atelier_v4.html` (same name as v4.0). It is one file and works offline. Built 15 December 2026. Self-test: ALL PASS.
+
+- **Full lessons for the Classical plates (XLIX–LX).** Every Classical plate now has a complete compass-and-ruler lesson, like the Sacred and Islamic plates. It shows where to put the needle, how wide to open the compass, which points to rule through and what each step adds. There are 6 to 25 steps per variation.
+  - Gothic arches: the equilateral arch, the arch family and the rose window.
+  - The labyrinth: drawn wall by wall from the seed.
+  - Knots and trinities.
+  - Root rectangles: the √2 to √5 rectangles and the armature.
+  - The monochord.
+  - The Archimedean and Kepler solids.
+  - The 8-, 16- and 32-point compass roses.
+  - Yin-yang and the bagua.
+  - The Vitruvian figure and the Modulor.
+- **Colouring book** (button "Colouring"). Saves the pattern lines only, in black on white, scaled to fill an A4 or US Letter page. You can save this plate, every variation of it, or every plate in its section, with a cover page listing the plates. Each page can carry a QR code that opens the plate in the Atelier.
+- **Step sheets** (button "Step sheets"). Saves the lesson as a workbook: every step as a small numbered diagram with its title and instructions, six to a page, on A4 or US Letter. What each step adds is shown in red.
+- **Share link and QR code** (button "Share link"). Makes a link that carries the current settings in the address itself (plate, variation, fold, θ, δ, step, size, colours, or the lab's settings). Nothing is uploaded, and the app stays offline. Opening the link opens the same view. The QR code of the link is also printed in the title block of Pattern, Lesson and Print Sheet PDFs.
+- **Compare side by side** (button "Compare", beside Final). Shows two plates, or the same plate at two θ values, next to each other at the same scale. Choose the plate, variation and θ for the right-hand side in the bar above the drawing.
+- **Credits and licences.** The app file now carries Tailwind CSS's full MIT licence notice, and the README has a "Credits and third-party licences" section. No third-party models, fonts or images are included.
+
 # Guy's Atelier v4.0: changes
 
 Release file: `Guyanonymous_Atelier_v4.html`. It is one file and works offline.

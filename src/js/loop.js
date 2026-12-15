@@ -42,6 +42,7 @@
           }
         }
       } else {
+        if (state.compare && state.compare.on && typeof drawCompare === 'function') { try { drawCompare(c, w, h, opts); if (!opts.forExport) drawDraftingBorder(c, w, h); return; } catch (err) { console.error(err); state.compare.on = false; if (typeof syncComparePanel === 'function') syncComparePanel(true); } }
         const v = plateView(opts.forExport);
         renderPlate(c, v.cx, v.cy, v.scale, opts);
         if (state.mode === 'guided' && !opts.forExport) {
