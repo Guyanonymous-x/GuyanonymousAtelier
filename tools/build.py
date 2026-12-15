@@ -27,6 +27,7 @@ JS_ORDER = [
     'gen-labs.js',
     'gen-patterns.js',
     'plates-ext.js',
+    'lessons.js',
     'paper.js',
     'tpl-grids.js',
     'tpl-science.js',

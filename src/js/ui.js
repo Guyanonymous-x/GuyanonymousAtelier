@@ -182,6 +182,9 @@
           state.thetaOverride = null;
           state.deltaOverride = null;
           rebuildGeometry();
+          state.currentStep = Math.max(0, (pat.steps || []).length - 1);
+          state.stepProgress = 1;
+          updateHUD();
           fitPlate(true);
           renderVariationButtons();
         });

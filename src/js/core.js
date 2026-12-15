@@ -277,6 +277,7 @@
 
     const PARCHMENT = '#f4e8cc';
     const GUIDE_COLOR = '#8b6c42';
+    const HILITE_COLOR = '#b03a24'; // what the current lesson step adds
 
     function formatMMCM(mm) {
       return `${mm.toFixed(1)} mm (${(mm / 10).toFixed(1)} cm)`;

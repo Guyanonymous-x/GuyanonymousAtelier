@@ -63,6 +63,7 @@
       };
     }
 
+    var islamicLessonHook = null;
     function makeIslamicPlate(def, index) {
       const isRosette = def.spec.kind === 'rosette';
       const thetaPresets = def.th || [Math.round((90 - 180 / def.spec.N) * 10) / 10, 60, 45];
@@ -100,6 +101,15 @@
           const th = this.currentTheta(varIdx), dl = this.currentDelta(varIdx);
           const g = ISLAMIC.build(spec, R, th, dl, islamicView(R, isRosette || !!def.single));
           g.theta = th; g.delta = dl;
+          if (islamicLessonHook) {
+            try {
+              const out = islamicLessonHook(spec, g, R, th, dl);
+              out.g.theta = th; out.g.delta = dl;
+              this._steps = out.steps;
+              if (isRosette) { this.subtitle = `${spec.N}-gon ringed by ${spec.N} pentagons`; this.ratioText = `${spec.N}-gon + pentagons`; }
+              return out.g;
+            } catch (err) { console.error(err); }
+          }
           this._steps = islamicSteps(spec, g, R, th, dl);
           if (isRosette) {
             this.subtitle = `${spec.N}-gon ringed by ${spec.N} pentagons`;

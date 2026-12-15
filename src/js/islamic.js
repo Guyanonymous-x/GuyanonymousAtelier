@@ -316,7 +316,7 @@
         const rays = [];
         const regions = [];
         let failed = 0;
-        tiles.forEach(tile => {
+        tiles.forEach((tile, ti) => {
           const P = tile.pts, n = P.length;
           const edges = [];
           for (let i = 0; i < n; i++) {
@@ -358,8 +358,8 @@
             tips.push(tip);
             clampedAt.push(clamped);
             // next-ray of edge i (over at its crossing), prev-ray of edge i+1 (under at its crossing)
-            if (len(sub(tip, E1.sN)) > 1e-9) rays.push({ s: E1.sN, e: tip, x: E1.X, over: true });
-            if (len(sub(tip, E2.sP)) > 1e-9) rays.push({ s: E2.sP, e: tip, x: E2.X, over: false });
+            if (len(sub(tip, E1.sN)) > 1e-9) rays.push({ s: E1.sN, e: tip, x: E1.X, over: true, tile: ti, edge: i, toB: true });
+            if (len(sub(tip, E2.sP)) > 1e-9) rays.push({ s: E2.sP, e: tip, x: E2.X, over: false, tile: ti, edge: (i + 1) % n, toB: false });
           }
           const star = [];
           for (let i = 0; i < n; i++) { star.push(edges[i].X, tips[i]); }
@@ -426,7 +426,7 @@
           edgeMM = Math.min(R / 2.6, 0.45 * R / maxR);
           const coverU = coverMM / edgeMM + 2.5 * maxR;
           let polys = latticeTiles(def, coverU + (spec.dual ? 3 : 0));
-          if (spec.dual) polys = dualTiles(polys, coverU);
+          if (spec.dual) { g._parent = polys; polys = dualTiles(polys, coverU); }
           const counts = {};
           polys.forEach(p => { counts[p.length] = (counts[p.length] || 0) + 1; });
           const top = Math.max(...Object.keys(counts).map(Number));
@@ -491,6 +491,9 @@
         const inView = p => view.type === 'circle' ? len(p) <= view.r + 1e-6 : (Math.abs(p.x) <= view.hw && Math.abs(p.y) <= view.hh);
         info.edgeMM = edgeMM;
         info.tileCount = 0;
+        // the tiles in mm, for the step-by-step lesson
+        g.tilesMM = tiles.map(t => ({ pts: t.pts.map(S), cls: t.cls }));
+        if (g._parent) { g.parentMM = g._parent.map(p => p.map(S)); delete g._parent; }
 
         // Step 1: the tiling itself (hidden at the final inking step)
         uniqueEdges(tiles).forEach(([p, q]) => {
@@ -520,7 +523,7 @@
         const hk = hankin(tiles, thetaDeg, delta);
         hk.rays.forEach(r => {
           const s = S(r.s), e = S(r.e), x = S(r.x);
-          g.rays.push({ s, e, x, over: r.over });
+          g.rays.push({ s, e, x, over: r.over, tile: r.tile, edge: r.edge, toB: r.toB });
           g.primary.push({ step: 3, type: 'line', x1: s.x, y1: s.y, x2: e.x, y2: e.y });
         });
         const roleOf = reg => reg.role === 'star' ? (reg.cls === 0 ? 'primary' : (reg.cls === 1 ? 'secondary' : 'accent')) : (reg.role === 'corner' ? 'accent' : 'secondary');

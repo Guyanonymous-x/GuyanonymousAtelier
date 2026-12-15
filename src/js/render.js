@@ -149,6 +149,8 @@
       const pat = currentPattern();
       try {
         currentGeom = pat.build(state.baseRadiusMM, state.variationIndex, activeFoldFor(pat));
+        const n = (pat.steps || []).length;
+        if (n && state.currentStep > n - 1) { state.currentStep = n - 1; state.stepProgress = 1; }
       } catch (err) {
         console.error('Plate build failed', err);
         currentGeom = { guides: [], primary: [], polygons: [], dualLines: [], vertices: [] };
@@ -286,21 +288,108 @@
     }
 
     function drawBrassInstruments(c, stepObj, progress, cx, cy, scale) {
-      if (!state.showInstruments || !stepObj || !stepObj.compass) return;
-      const comp = stepObj.compass;
-      const px = cx + comp.cx * state.baseRadiusMM * scale;
-      const py = cy + comp.cy * state.baseRadiusMM * scale;
-      const rad = Math.max(8, comp.r * state.baseRadiusMM * scale);
-      const angle = (progress || 1) * TAU * 0.75 - Math.PI / 2;
-      const tipX = px + rad * Math.cos(angle);
-      const tipY = py + rad * Math.sin(angle);
+      if (!state.showInstruments || !stepObj || (!stepObj.compass && !stepObj.ruler)) return;
+      const k = state.baseRadiusMM * scale;
+      const prog = progress == null ? 1 : progress;
+      if (stepObj.ruler) {
+        // a straightedge laid through two points; its edge runs along the line to draw
+        const r = stepObj.ruler;
+        const ax = cx + r.x1 * k, ay = cy + r.y1 * k, bx = cx + r.x2 * k, by = cy + r.y2 * k;
+        const L = Math.hypot(bx - ax, by - ay);
+        if (L > 1) {
+          const ux = (bx - ax) / L, uy = (by - ay) / L;
+          let nx = -uy, ny = ux;
+          // put the body of the ruler on the side away from the centre of the drawing
+          const mx = (ax + bx) / 2 - cx, my = (ay + by) / 2 - cy;
+          if (nx * mx + ny * my < 0) { nx = -nx; ny = -ny; }
+          const ext = Math.max(18, L * 0.12), w = 13;
+          const p0x = ax - ux * ext, p0y = ay - uy * ext, p1x = bx + ux * ext, p1y = by + uy * ext;
+          c.save();
+          c.globalAlpha = 0.5 + 0.35 * Math.min(1, prog * 2);
+          c.fillStyle = 'rgba(214, 178, 98, 0.55)';
+          c.strokeStyle = 'rgba(140, 100, 36, 0.9)';
+          c.lineWidth = 1;
+          c.beginPath();
+          c.moveTo(p0x, p0y); c.lineTo(p1x, p1y); c.lineTo(p1x + nx * w, p1y + ny * w); c.lineTo(p0x + nx * w, p0y + ny * w); c.closePath();
+          c.fill(); c.stroke();
+          // millimetre ticks along the edge
+          c.beginPath();
+          const total = L + 2 * ext, stepPx = Math.max(4, scale * 5);
+          for (let t = 0, i = 0; t <= total; t += stepPx, i++) {
+            const tl = i % 2 ? 3 : 5.5;
+            c.moveTo(p0x + ux * t, p0y + uy * t); c.lineTo(p0x + ux * t + nx * tl, p0y + uy * t + ny * tl);
+          }
+          c.globalAlpha *= 0.7; c.stroke();
+          c.restore();
+          // the two points it is laid on
+          c.save();
+          c.strokeStyle = HILITE_COLOR; c.lineWidth = 1.6;
+          [[ax, ay], [bx, by]].forEach(([x, y]) => { c.beginPath(); c.arc(x, y, 6.5, 0, TAU); c.stroke(); });
+          // the pencil running along the edge
+          const t = Math.min(1, prog);
+          c.fillStyle = 'rgba(176, 58, 36, 0.9)';
+          c.beginPath(); c.arc(ax + (bx - ax) * t, ay + (by - ay) * t, 3, 0, TAU); c.fill();
+          c.restore();
+        }
+      }
+      if (stepObj.compass) {
+        const comp = stepObj.compass;
+        const px = cx + comp.cx * k, py = cy + comp.cy * k;
+        const rad = Math.max(8, comp.r * k);
+        const a0 = comp.from != null ? comp.from : -Math.PI / 2;
+        const sweep = comp.sweep != null ? comp.sweep : TAU;
+        const angle = a0 + Math.min(1, prog) * sweep;
+        const tipX = px + rad * Math.cos(angle), tipY = py + rad * Math.sin(angle);
+        // hinge above the midpoint of the two legs
+        const mx = (px + tipX) / 2, my = (py + tipY) / 2;
+        const hx = mx, hy = my - Math.min(60, rad * 0.55);
+        c.save();
+        c.lineCap = 'round';
+        c.strokeStyle = 'rgba(150, 108, 34, 0.85)';
+        c.lineWidth = 2.2;
+        c.beginPath(); c.moveTo(px, py); c.lineTo(hx, hy); c.lineTo(tipX, tipY); c.stroke();
+        c.fillStyle = 'rgba(214, 178, 98, 0.95)';
+        c.beginPath(); c.arc(hx, hy, 4, 0, TAU); c.fill();
+        // radius being held, dashed
+        c.setLineDash([3, 3]); c.lineWidth = 1; c.strokeStyle = 'rgba(176, 58, 36, 0.7)';
+        c.beginPath(); c.moveTo(px, py); c.lineTo(tipX, tipY); c.stroke();
+        c.setLineDash([]);
+        // needle point: ring and cross
+        c.strokeStyle = HILITE_COLOR; c.lineWidth = 1.6;
+        c.beginPath(); c.arc(px, py, 6.5, 0, TAU); c.stroke();
+        c.beginPath(); c.moveTo(px - 3, py); c.lineTo(px + 3, py); c.moveTo(px, py - 3); c.lineTo(px, py + 3); c.stroke();
+        // pencil lead
+        c.fillStyle = 'rgba(176, 58, 36, 0.95)';
+        c.beginPath(); c.arc(tipX, tipY, 3, 0, TAU); c.fill();
+        c.restore();
+      }
+    }
+
+    // Letters beside marked points, pushed away from the label origin (default: the centre)
+    function drawPointLabels(c, pts, scale, isNew, origin) {
+      const o = origin || { x: 0, y: 0 };
       c.save();
-      c.strokeStyle = 'rgba(218, 173, 68, 0.72)';
-      c.fillStyle = 'rgba(231, 201, 124, 0.85)';
-      c.lineWidth = 1.5;
-      c.beginPath(); c.arc(px, py, 3.5, 0, TAU); c.fill();
-      c.beginPath(); c.moveTo(px, py); c.lineTo(tipX, tipY); c.stroke();
-      c.beginPath(); c.arc(tipX, tipY, 3, 0, TAU); c.fill();
+      c.font = 'bold 12px Georgia, serif';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      pts.forEach(p => {
+        const fresh = isNew(p);
+        if (fresh) {
+          c.strokeStyle = HILITE_COLOR; c.lineWidth = 1.5; c.globalAlpha = 0.9;
+          c.beginPath(); c.arc(p.x * scale, p.y * scale, 5.5, 0, TAU); c.stroke();
+        }
+        if (!p.label) return;
+        let dx = p.x - o.x, dy = p.y - o.y;
+        if (p.dir != null) { dx = Math.cos(p.dir); dy = Math.sin(p.dir); }
+        const L = Math.hypot(dx, dy) || 1;
+        if (L < 1e-6 && p.dir == null) { dx = 0.7; dy = -0.7; }
+        const tx = p.x * scale + (dx / (Math.hypot(dx, dy) || 1)) * 12, ty = p.y * scale + (dy / (Math.hypot(dx, dy) || 1)) * 12;
+        c.globalAlpha = 1;
+        c.lineWidth = 3; c.strokeStyle = 'rgba(246, 236, 210, 0.9)';
+        c.strokeText(p.label, tx, ty);
+        c.fillStyle = fresh ? HILITE_COLOR : '#3b2a18';
+        c.fillText(p.label, tx, ty);
+      });
       c.restore();
     }
 
@@ -375,6 +464,8 @@
       const maxStep = practice ? 99 : state.currentStep;
       const palette = PALETTES[state.illumination] || null;
       const sandbox = practice && state.sandboxMode;
+      // Guided lessons: what this step adds is drawn in the highlight colour (not on the finished last step)
+      const hilite = state.mode === 'guided' && !sandbox && maxStep < pat.steps.length - 1;
       c.save();
       c.translate(cx, cy);
       const clip = g.clip;
@@ -412,29 +503,46 @@
             { alpha: 0.65, dash: [4, 3], test: x => !x.faint && x.type !== 'point' },
             { alpha: 0.38, dash: [2, 4], test: x => x.faint && x.type !== 'point' }
           ];
+          const isNew = gd => hilite && gd.step === maxStep;
           groups.forEach(grp => {
             c.globalAlpha = state.guideOpacity * grp.alpha;
             c.setLineDash(grp.dash);
             c.beginPath();
             g.guides.forEach(gd => {
-              if (gd.step > maxStep || !grp.test(gd)) return;
+              if (gd.step > maxStep || !grp.test(gd) || isNew(gd)) return;
               if (gd.hideAfter != null && !practice && maxStep > gd.hideAfter) return;
               tracePrim(c, gd, scale);
             });
             c.stroke();
           });
+          if (hilite) {
+            // this step's construction lines, in the highlight colour
+            c.save();
+            c.strokeStyle = HILITE_COLOR;
+            c.globalAlpha = Math.max(0.35, state.guideOpacity) * Math.max(0.15, state.stepProgress);
+            c.lineWidth = 1.4;
+            c.setLineDash([5, 3]);
+            c.beginPath();
+            g.guides.forEach(gd => { if (isNew(gd) && gd.type !== 'point') tracePrim(c, gd, scale); });
+            c.stroke();
+            c.restore();
+          }
           c.setLineDash([]);
           c.globalAlpha = state.guideOpacity * 0.85;
           c.beginPath();
           const pr = Math.max(1.1, Math.min(2.2, scale * 0.45));
+          const shownPts = [];
           g.guides.forEach(gd => {
             if (gd.type !== 'point' || gd.step > maxStep) return;
             if (gd.hideAfter != null && !practice && maxStep > gd.hideAfter) return;
+            shownPts.push(gd);
             c.moveTo(gd.x * scale + pr, gd.y * scale);
             c.arc(gd.x * scale, gd.y * scale, pr, 0, TAU);
           });
           c.fill();
           c.restore();
+          // point letters (A, B, …), and a ring round the points this step marks
+          if (state.showLabels !== false) drawPointLabels(c, shownPts, scale, isNew, g.labelOrigin);
         }
 
         if (state.showDual && g.dualLines && g.dualLines.length) {
@@ -465,6 +573,7 @@
             c.save();
             c.globalAlpha = pRatio;
             c.lineCap = 'round';
+            const inkNow = hilite && stp === maxStep ? HILITE_COLOR : state.inkColor;
             if (state.strapwork && !g.rays) {
               const wpx = Math.max(2, 1.3 * scale);
               c.beginPath(); segs.forEach(s => tracePrim(c, s, scale));
@@ -472,7 +581,7 @@
               c.strokeStyle = '#f8efd8'; c.lineWidth = wpx; c.stroke();
             } else {
               const thin = segs.filter(s => !s.thick), thick = segs.filter(s => s.thick);
-              c.strokeStyle = state.inkColor;
+              c.strokeStyle = inkNow;
               c.lineWidth = g.rays ? Math.max(1, Math.min(1.6, scale * 0.42)) : 1.5;
               c.beginPath(); thin.forEach(s => tracePrim(c, s, scale)); c.stroke();
               c.lineWidth = 2.1;
