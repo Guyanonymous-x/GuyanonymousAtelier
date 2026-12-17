@@ -48,6 +48,9 @@
       '#': [1.2, 'M .45 2 L .3 0', 'M .95 2 L .8 0', 'M 0 1.35 L 1.2 1.35', 'M 0 .65 L 1.2 .65'],
     };
     // Zaner-Bloser and HWT teach a b d g h m n p q r u without lifting the pencil ("pull down straight, push up, circle forward")
+    // Spanish opening marks: ? and ! turned upside down, hanging from the midline below the baseline
+    HW_PRINT['¿'] = [1, 'D .5 1', 'M .5 .45 C .5 -.1 0 -.1 0 -.55 C 0 -1.1 .95 -1.1 .95 -.55'];
+    HW_PRINT['¡'] = [.2, 'D .1 1', 'M .1 .5 L .1 -1'];
     const HW_CONT = (() => {
       const out = Object.assign({}, HW_PRINT);
       'abdghmnpqru'.split('').forEach(ch => { const g = HW_PRINT[ch]; out[ch] = [g[0], g.slice(1).filter(s => !/^D/.test(s)).join(' ')].concat(g.slice(1).filter(s => /^D/.test(s))); });
@@ -204,8 +207,8 @@
       });
       // Published convention (Zaner-Bloser, D'Nealian, HWT charts): a thin arrow drawn BESIDE each stroke,
       // following it and ending in an arrowhead, and a tiny stroke-order number beside the starting point.
-      if (o.arrows || o.starts) {
-        const ARC = P.arrowCol || '#8a8a8a', full = P.arrowLen !== 'short', d = Math.max(0.7, u * 0.2), num = Math.max(1.5, u * 0.3), dotR = Math.max(0.45, w * 0.75);
+      if (o.arrows || o.starts || o.stops || o.numbers === true) {
+        const ARC = P.arrowCol || '#8a8a8a', full = P.arrowLen !== 'short', d = Math.max(0.7, u * 0.2), num = Math.max(1.5, u * 0.3) * (o.markScale || 1), dotR = Math.max(0.45, w * 0.75);
         const lineW = Math.max(0.12, num * 0.07); // one thickness for arrows, number circles and their joining lines
         const segDist = (p, poly) => { if (poly.length === 1) return Math.hypot(poly[0][0] - p[0], poly[0][1] - p[1]); let m = Infinity; for (let i = 1; i < poly.length; i++) { const a = poly[i - 1], b = poly[i], vx = b[0] - a[0], vy = b[1] - a[1], L2 = vx * vx + vy * vy || 1, t = clamp(((p[0] - a[0]) * vx + (p[1] - a[1]) * vy) / L2, 0, 1); m = Math.min(m, Math.hypot(a[0] + t * vx - p[0], a[1] + t * vy - p[1])); } return m; };
         const polysOf = glyph.strokes.map(s => s.dot ? [map(s.dot[0], s.dot[1])] : s.pts.map(p => map(p[0], p[1])));
@@ -297,6 +300,7 @@
           });
           const st = pts[0], dl = Math.hypot(pts[1][0] - st[0], pts[1][1] - st[1]) || 1, tg = [(pts[1][0] - st[0]) / dl, (pts[1][1] - st[1]) / dl];
           if (o.starts) g.circle(st[0], st[1], dotR, null, P.mono ? '#000000' : '#2e9e4f');
+          if (o.stops) { const en = pts[pts.length - 1]; if (P.mono) g.circle(en[0], en[1], dotR, { c: '#000000', w: Math.max(0.12, dotR * 0.35), abs: true }, '#ffffff'); else g.circle(en[0], en[1], dotR, null, '#d0312d'); }
           if (!o.arrows || !numbered) { seq++; numReq.push({ t: seq, a: st, tg, n: [-tg[1], tg[0]] }); }
         });
         // Numbers go in last, each at the tail of its arrow, in the first nearby spot that is clear of
@@ -336,11 +340,32 @@
       return glyph.w * u;
     }
     // Lay out a word; returns [{glyph, x}] and total width (letter units)
+    // Accented letters (é, ü, ñ, ç ...): the plain letter with its mark drawn above (or the cedilla below)
+    function hwAccented(ch, fam, style, enterHigh) {
+      const d = ch.normalize('NFD'); if (d.length < 2) return null;
+      const gl = hwGlyph(d[0], fam, style, enterHigh); if (!gl) return null;
+      const up = d[0] !== d[0].toLowerCase(), y0 = up ? 2.12 : (d[0] === 'i' || d[0] === 'j' ? 1.25 : 1.22), h = 0.3;
+      const cx = fam === 'cursive' && gl.lower ? gl.w * 0.62 : (gl.x0 || 0) + (gl.w - (gl.x0 ? 0.5 : 0)) / 2;
+      const f = n => (+n).toFixed(3), marks = [];
+      for (const m of d.slice(1)) {
+        if (m === '\u0301') marks.push(`M ${f(cx - 0.08)} ${f(y0)} L ${f(cx + 0.14)} ${f(y0 + h)}`);
+        else if (m === '\u0300') marks.push(`M ${f(cx + 0.08)} ${f(y0)} L ${f(cx - 0.14)} ${f(y0 + h)}`);
+        else if (m === '\u0302') marks.push(`M ${f(cx - 0.17)} ${f(y0)} L ${f(cx)} ${f(y0 + h)} L ${f(cx + 0.17)} ${f(y0)}`);
+        else if (m === '\u030C') marks.push(`M ${f(cx - 0.17)} ${f(y0 + h)} L ${f(cx)} ${f(y0)} L ${f(cx + 0.17)} ${f(y0 + h)}`);
+        else if (m === '\u0308') marks.push(`D ${f(cx - 0.18)} ${f(y0 + 0.12)}`, `D ${f(cx + 0.18)} ${f(y0 + 0.12)}`);
+        else if (m === '\u0303') marks.push(`M ${f(cx - 0.22)} ${f(y0 + 0.05)} C ${f(cx - 0.12)} ${f(y0 + 0.3)} ${f(cx + 0.02)} ${f(y0 + 0.02)} ${f(cx + 0.1)} ${f(y0 + 0.15)} C ${f(cx + 0.14)} ${f(y0 + 0.22)} ${f(cx + 0.2)} ${f(y0 + 0.25)} ${f(cx + 0.24)} ${f(y0 + 0.22)}`);
+        else if (m === '\u030A') marks.push(`A ${f(cx)} ${f(y0 + 0.14)} 0.11 0 360`);
+        else if (m === '\u0327') marks.push(`M ${f(cx)} 0 L ${f(cx)} -0.12 C ${f(cx + 0.18)} -0.14 ${f(cx + 0.18)} -0.34 ${f(cx - 0.08)} -0.32`);
+      }
+      if (!marks.length) return gl;
+      const own = d[0] === 'i' || d[0] === 'j' ? gl.strokes.filter(st => !st.dot) : gl.strokes; // the mark replaces the dot of i and j
+      return Object.assign({}, gl, { strokes: own.concat(marks.map(hwParse)) });
+    }
     function hwWord(word, fam, style) {
       const out = []; let x = 0, prev = null;
       for (const ch of String(word)) {
         if (ch === ' ') { x += fam === 'cursive' ? 0.9 : 1; prev = null; continue; }
-        const gl = hwGlyph(ch, fam, style, prev && prev.hi);
+        const gl = hwGlyph(ch, fam, style, prev && prev.hi) || hwAccented(ch, fam, style, prev && prev.hi);
         if (!gl) { x += 0.6; prev = null; continue; }
         if (fam !== 'cursive' && out.length && prev) x += 0.35;
         if (fam === 'cursive' && prev && !prev.join && gl.lower) x += 0.15;
@@ -396,7 +421,13 @@
       g.field(A.x, A.y + 6, A.w * 0.62, 'Name', { size: 3.6 }); g.field(A.x + A.w * 0.67, A.y + 6, A.w * 0.33, 'Date', { size: 3.6 });
       return { x: A.x, y: A.y + 11, w: A.w, h: A.h - 11 };
     }
-    const HW_SETS = { lower: 'abcdefghijklmnopqrstuvwxyz', upper: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', digits: '0123456789', symbols: ".,?!'\"-+=:;()/$%#", pairs: 'AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz' };
+    // The letters of the language the sheet is in (Spanish adds ñ; the French and Spanish sheets can practise accented letters)
+    const HW_SETS = {
+      get lower() { return abcLower(); }, get upper() { return abcUpper(); }, digits: '0123456789',
+      get symbols() { return ".,?!'\"-+=:;()/$%#" + (langNow() === 'es' ? '¿¡' : ''); },
+      get pairs() { const lo = Array.from(abcLower()); return Array.from(abcUpper()).map((c, i) => c + lo[i]).join(''); },
+      get accents() { const a = LANG_ACCENTS[langNow()] || ''; return a + a.toLocaleUpperCase(); },
+    };
     const hwStyleOf = (P, fam) => fam === 'cursive' ? (CURSIVE_STYLES[P.cstyle] || CURSIVE_STYLES.zbc) : (PRINT_STYLES[P.pstyle] || PRINT_STYLES.zb);
     const P_STYLE = pSel('pstyle', 'Printing method', 'zb', Object.keys(PRINT_STYLES).map(k => [k, PRINT_STYLES[k].name]));
     const C_STYLE = pSel('cstyle', 'Cursive method', 'zbc', Object.keys(CURSIVE_STYLES).map(k => [k, CURSIVE_STYLES[k].name]));
@@ -483,7 +514,7 @@
 
     // ---------- word lists ----------
     hwDef(160, 'word-list', 'Sight-word / spelling list', 'Handwriting',
-      'Prints a word list (Dolch, Fry or your own) in columns with tick boxes, or as cut-apart flash cards, in a classroom printing style.',
+      'Prints a word list (Dolch, common words or your own) in columns with tick boxes, or as cut-apart flash cards, in a classroom printing style.',
       WORD_PARAMS.concat([pSel('wlLayout', 'Layout', 'list', [['list', 'Columns with tick boxes'], ['cards', 'Flash cards to cut out']]), pInt('wlCols', 'Columns', 3, 1, 6), P_STYLE,
         pSel('wlFont', 'Letters', 'hand', [['hand', 'Printing (as taught)'], ['type', 'Typeface']]), pLen('wlSize', 'Letter size (baseline to midline)', 4, 2, 30), pBool('wlNum', 'Number the words', true), pBool('nameLine', 'Name and date line', false)]),
       (g, P, A0, lp, { pageIdx }) => {

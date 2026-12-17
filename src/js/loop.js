@@ -93,7 +93,7 @@
           const gen = GENERATORS_LIST.find(g => g.id === state.generators.activeId) || GENERATORS_LIST[0];
           const st = (GENERATOR_STEPS[gen.id] || [])[state.generators.stepIndex] || ['', ''];
           const note = generatorNote();
-          setText('step-desc', `${st[1]} (${note || getActiveGeneratorSummary()})`);
+          setText('step-desc', I18N.mark(`${TX(st[1])} (${TX(note || getActiveGeneratorSummary())})`)); // each part translated on its own
         }
       }
       requestAnimationFrame(render);

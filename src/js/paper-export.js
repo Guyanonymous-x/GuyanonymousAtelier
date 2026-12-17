@@ -16,7 +16,8 @@
       return {
         title: (P.title && P.title.trim()) || `${tpl.n}. ${tpl.name}`,
         slug: `paper-${String(tpl.n).padStart(3, '0')}-${tpl.id}-${slugTime}`,
-        params: `${tpl.name} • ${P.page === 'Custom' ? 'custom' : P.page} ${+W.toFixed(1)} × ${+H.toFixed(1)} mm`
+        params: `${tpl.name} • ${P.page === 'Custom' ? 'custom' : P.page} ${+W.toFixed(1)} × ${+H.toFixed(1)} mm`,
+        setup: setupPayload(tpl, P)
       };
     }
 
@@ -86,7 +87,7 @@
     }
 
     function svgDocument(ops, W, H, unitPerMM, meta) {
-      return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(W).toFixed(2)}mm" height="${(H).toFixed(2)}mm" viewBox="0 0 ${(W * unitPerMM).toFixed(2)} ${(H * unitPerMM).toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}</desc>\n${opsToSVGBody(ops, 'a')}</svg>\n`;
+      return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(W).toFixed(2)}mm" height="${(H).toFixed(2)}mm" viewBox="0 0 ${(W * unitPerMM).toFixed(2)} ${(H * unitPerMM).toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}</desc>\n${meta.setup ? `<metadata id="atelier-setup">${SETUP_MARK} ${meta.setup}</metadata>\n` : ''}${opsToSVGBody(ops, 'a')}</svg>\n`;
     }
 
     function paperExportSVG() {

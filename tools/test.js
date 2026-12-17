@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=paper]
+// Usage: node tools/test.js <built.html> [--only=paper|i18n|v41]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -113,6 +113,100 @@ if (!only || only === 'v41') {
   }
   run('selectPattern(0); rebuildGeometry();');
   console.log(`v4.1: ${n} share links, ${pages} colouring pages, compare and step-sheet cells`);
+}
+
+// Languages: every string the app shows has its French and Spanish; every template and plate drawn
+// with the app in French and in Spanish leaves nothing in English; no translation is too long for its place.
+if (!only || only === 'i18n') {
+  let list = null;
+  try { list = require('./i18n/extract.js').collect().map(x => x.s); }
+  catch (e) { fail('i18n', 'could not read the source strings: ' + e.message); }
+  if (list) {
+    ctx.__strings = list;
+    for (const l of ['fr', 'es']) {
+      checks++;
+      const missing = run(`(() => { const t = I18N.table('${l}'); return __strings.filter(s => t[s] == null); })()`);
+      if (missing.length) fail(`i18n ${l}`, `${missing.length} strings have no translation, e.g. ${missing.slice(0, 8).map(s => JSON.stringify(s.slice(0, 60))).join(', ')}`);
+    }
+  }
+  run(`globalThis.__i18nDraw = function (id) {
+    const tpl = TEMPLATES.find(t => t.id === id);
+    [tpl.name, tpl.desc].concat(tpl.params.flatMap(p => [p.label].concat((p.options || []).map(o => o[1])))).forEach(s => s && TX(s));
+    const P = Object.assign(templateDefaults(tpl), { header: 'full', footer: true });
+    drawPaperPage(new VectorRecorder(), tpl, P, 0, {});
+    const n = pageCount(tpl, P);
+    if (n > 1) drawPaperPage(new VectorRecorder(), tpl, P, n - 1, {});
+  };
+  globalThis.__i18nPlates = function () {
+    const out = [];
+    PATTERNS.forEach((pat, i) => {
+      for (let v = 0; v < pat.variations.length; v++) {
+        try {
+          selectPattern(i); state.mode = 'guided'; state.variationIndex = v; rebuildGeometry();
+          const p = currentPattern();
+          [p.name, p.subtitle, p.ratioText].forEach(s => s && TX(s));
+          (p.steps || []).forEach(s => { TX(s.title); TX(s.desc); });
+          const r = new VectorRecorder();
+          withPlateState({ mode: 'guided', currentStep: 999, stepProgress: 1, geom: currentGeom, userStrokes: [] }, () => renderPlate(r, 1000, 700, 1, { forExport: true }));
+        } catch (e) { out.push(pat.id + ' v' + v + ': ' + e.message); }
+      }
+    });
+    (typeof PERSPECTIVE_LESSONS !== 'undefined' ? PERSPECTIVE_LESSONS : []).forEach(L => { TX(L.name || ''); (L.steps || []).forEach(s => { TX(s.title || ''); TX(s.desc || ''); }); });
+    selectPattern(0); rebuildGeometry();
+    return out;
+  };`);
+  const ids = run('TEMPLATES.map(t => t.id)');
+  for (const l of ['fr', 'es']) {
+    run(`I18N.setLang('${l}', true); I18N.track(true);`);
+    for (const id of ids) {
+      errors.length = 0;
+      try { ctx.__i18nDraw(id); } catch (e) { fail(`i18n ${l} #${id}`, e.message); }
+      if (errors.length) fail(`i18n ${l} #${id}`, errors[0].slice(0, 200));
+    }
+    run(`__i18nPlates()`).forEach(e => fail(`i18n ${l} plate`, e));
+    const misses = run('I18N.misses'), overs = run('I18N.overflows');
+    checks += 2;
+    if (misses.length) fail(`i18n ${l}`, `${misses.length} pieces of text drawn in English: ${misses.slice(0, 12).map(s => JSON.stringify(s.slice(0, 70))).join(', ')}`);
+    if (overs.length) fail(`i18n ${l}`, `${overs.length} translations too long for their place: ${overs.slice(0, 8).map(s => JSON.stringify(s.slice(0, 120))).join(', ')}`);
+    if (process.env.I18N_DUMP) fs.writeFileSync(`${process.env.I18N_DUMP}-${l}.json`, JSON.stringify({ misses, overs }, null, 1));
+    run(`I18N.track(false); I18N.setLang('en', true);`);
+  }
+  console.log(`languages: ${list ? list.length : 0} strings in French and Spanish, ${ids.length} templates and every plate drawn in each`);
+
+  // English spelling: every template and plate drawn in Canadian, US and UK English shows only that country's forms
+  run(`globalThis.__spellDraw = function (id) {
+    const tpl = TEMPLATES.find(t => t.id === id), out = [];
+    if (tpl.lang && tpl.lang !== 'en') return out;
+    [tpl.name, tpl.desc].concat(tpl.params.flatMap(p => [p.label].concat((p.options || []).map(o => o[1])))).forEach(s => s && out.push(TX(s)));
+    const P = Object.assign(templateDefaults(tpl), { header: 'full', footer: true });
+    const r = new VectorRecorder(); drawPaperPage(r, tpl, P, 0, {});
+    r.ops.forEach(o => { if (o.t === 'text' && o.str) out.push(o.str); });
+    return out;
+  };
+  globalThis.__spellPlates = function () {
+    const out = [];
+    PATTERNS.forEach((pat, i) => { try { selectPattern(i); state.mode = 'guided'; rebuildGeometry(); const p = currentPattern();
+      [p.name, p.subtitle, p.ratioText].forEach(s => s && out.push(TX(s))); (p.steps || []).forEach(s => { out.push(TX(s.title)); out.push(TX(s.desc)); }); } catch (e) { /* drawn above */ } });
+    selectPattern(0); rebuildGeometry();
+    return out;
+  };`);
+  const WRONG = {
+    en: /\b(maths|anticlockwise|center(s|ed|ing)?|catalog|gray|favorite|behavior|organis\w*|idealis\w*|normalis\w*|stylis\w*|summaris\w*)\b/i,
+    'en-US': /\b(\w*colour\w*|\w*centre[sd]?|grey\w*|neighbour\w*|favourite\w*|harbour\w*|behaviour\w*|labelled|labelling|\w*metres?|catalogue|chequer\w*|practis(e|ed|ing)|maths|anticlockwise)\b/i,
+    'en-GB': /\b(\w*color(?!ado)\w*|center(s|ed|ing)?|gray|favorite|behavior|organiz\w*|initializ\w*|labeled|catalog|counterclockwise)\b/i,
+  };
+  for (const v of ['en', 'en-US', 'en-GB']) {
+    run(`I18N.setLang('${v}', true); I18N.track(true);`);
+    const bad = new Set();
+    const look = arr => arr.forEach(s => { const m = WRONG[v].exec(s); if (m) bad.add(m[0] + ' in ' + JSON.stringify(s.slice(0, 60))); });
+    for (const id of ids) { try { look(ctx.__spellDraw(id)); } catch (e) { fail(`spelling ${v} #${id}`, e.message); } }
+    look(run('__spellPlates()'));
+    checks++;
+    if (bad.size) fail(`spelling ${v}`, `${bad.size} words in another country's spelling: ${[...bad].slice(0, 12).join('; ')}`);
+    if (process.env.I18N_DUMP) fs.writeFileSync(`${process.env.I18N_DUMP}-spell-${v}.json`, JSON.stringify([...bad], null, 1));
+  }
+  run(`I18N.track(false); I18N.setLang('en', true);`);
+  console.log(`spelling: ${ids.length} templates and every plate drawn in Canadian, US and UK English`);
 }
 
 // Templates: defaults, then each choice option and each true/false, then min and max of numbers

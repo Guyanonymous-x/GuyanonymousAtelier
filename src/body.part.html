@@ -16,7 +16,7 @@
       </div>
       <div>
         <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
-          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v4.1</span>
+          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v5.0</span>
         </h1>
         <p class="text-xs text-amber-100/70 hidden sm:block">
           Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing, handwriting, maths, music, crafts and braille
@@ -37,6 +37,9 @@
       </button>
       <button id="mode-paper-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph paper, writing paper, music, craft and planning templates">
         <span>📐</span> Paper &amp; Templates
+      </button>
+      <button id="mode-figure-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Figure-drawing sheets: heads, bodies, hands, feet and turnarounds (key 5)">
+        <span>🧍</span> Figure Studio
       </button>
     </div>
 
@@ -69,9 +72,17 @@
       <button id="btn-braille" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech hidden" title="Save braille files: print PDF, BRF and PEF for embossers, or tactile graphics for swell paper">Braille files</button>
       <span class="text-amber-500/40">|</span>
       <button id="btn-save-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Save every setting to an .atelier.json file (Ctrl+S)">Save settings</button>
-      <button id="btn-open-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Open an .atelier.json settings file (Ctrl+O)">Open</button>
+      <button id="btn-open-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Open an .atelier.json settings file, or a PDF or SVG page saved from this app to reopen it with its lists (Ctrl+O)">Open</button>
+      <span class="text-amber-500/40">|</span>
+      <select id="lang-select" class="bg-stone-950 border border-amber-500/40 rounded px-2 py-1 text-xs font-mono-tech text-amber-100" aria-label="Language" title="Language of the app and the templates">
+        <option value="en" data-notr>English (Canada)</option>
+        <option value="en-US" data-notr>English (US)</option>
+        <option value="en-GB" data-notr>English (UK)</option>
+        <option value="fr" data-notr>Français (Québec)</option>
+        <option value="es" data-notr>Español (Latinoamérica)</option>
+      </select>
       <button id="btn-access" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Keyboard shortcuts, high contrast and larger text">Aa</button>
-      <input id="open-settings-file" type="file" accept=".json,application/json" class="hidden" />
+      <input id="open-settings-file" type="file" accept=".json,.pdf,.svg,application/json,application/pdf,image/svg+xml" class="hidden" />
     </div>
   </header>
 

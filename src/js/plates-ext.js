@@ -14,7 +14,7 @@
       const mm = v => formatMMCM(v);
       const f1 = v => (Math.round(v * 10) / 10).toFixed(1), f2 = v => v.toFixed(2), f3 = v => v.toFixed(3);
       const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-      const ordinal = k => ({ 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh' })[k] || `${k}th`;
+      const ordinal = k => I18N.ordinal(k, k => ({ 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh' })[k] || `${k}th`);
       const sampleArc = (c, r, a0, a1, n) => { n = n || Math.max(8, Math.ceil(Math.abs(a1 - a0) * 14)); const out = []; for (let i = 0; i <= n; i++) out.push(add2(c, P2(r, a0 + (a1 - a0) * i / n))); return out; };
       const circlePts = (c, r, n) => sampleArc(c, r, 0, TAU, n || 48).slice(0, -1);
       const joinPts = (a, b) => (len2(sub2(a[a.length - 1], b[0])) <= len2(sub2(a[a.length - 1], b[b.length - 1])) ? a.concat(b) : a.concat(b.slice().reverse()));

@@ -211,7 +211,7 @@
         setText('hud-symmetry', gen.code);
         setText('step-badge', `${gen.code} • STAGE ${stepIdx + 1} OF 5`);
         setText('step-title', `${stepIdx + 1}. ${st[0]}`);
-        setText('step-desc', `${st[1]} (${getActiveGeneratorSummary()})`);
+        setText('step-desc', I18N.mark(`${TX(st[1])} (${TX(getActiveGeneratorSummary())})`)); // each part translated on its own
         if (fbEl) fbEl.classList.add('hidden');
         return;
       }
@@ -222,7 +222,7 @@
         setText('hud-radius', formatMMCM(state.baseRadiusMM));
         setText('hud-angle', `δ ${Math.round(L.phaseDeg)}°`);
         setText('hud-ratio', `a:b = ${L.a}:${L.b}`);
-        setText('hud-symmetry', 'HARMONIC');
+        setText('hud-symmetry', TX('HARMONIC'));
         setText('step-badge', `HARMONIC • STEP ${L.stepIndex + 1} OF ${LISSAJOUS_STEPS.length}`);
         setText('step-title', step.title);
         setText('step-desc', step.desc);

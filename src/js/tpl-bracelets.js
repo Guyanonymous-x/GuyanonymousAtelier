@@ -29,9 +29,13 @@
         const cx = D.x + w * (i + 0.5), cy = D.y + (D.h - 8) / 2;
         g.layer('How-to diagram', () => {
           fn(i, cx, cy, s);
-          const words = cap.split(' '), lines = ['']; const maxC = Math.max(12, Math.floor(w / 1.35));
-          words.forEach(wd => { if ((lines[lines.length - 1] + ' ' + wd).trim().length > maxC) lines.push(wd); else lines[lines.length - 1] = (lines[lines.length - 1] + ' ' + wd).trim(); });
-          lines.slice(0, 3).forEach((ln, k) => g.text(ln, cx, D.y + D.h - 7 + k * 2.6, { size: 2.1, align: 'center' }));
+          // the caption is translated whole, then broken into lines; a longer translation gets smaller letters rather than a fourth line
+          const words = TX(cap).split(' ');
+          const wrapAt = maxC => { const lines = ['']; words.forEach(wd => { if ((lines[lines.length - 1] + ' ' + wd).trim().length > maxC) lines.push(wd); else lines[lines.length - 1] = (lines[lines.length - 1] + ' ' + wd).trim(); }); return lines; };
+          const maxC = Math.max(12, Math.floor(w / 1.35));
+          let lines = wrapAt(maxC), sz = 2.1;
+          if (lines.length > 3) { lines = wrapAt(Math.floor(maxC * 1.3)); sz = 2.1 / 1.3; }
+          lines.slice(0, 3).forEach((ln, k) => g.text(I18N.mark(ln), cx, D.y + D.h - 7 + k * 2.6, { size: sz, align: 'center' }));
         });
       });
     }

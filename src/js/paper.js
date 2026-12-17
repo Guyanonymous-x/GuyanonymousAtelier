@@ -103,6 +103,17 @@
     function fmtCount(n, word) { return `${n} ${word}${n === 1 ? '' : 's'}`; }
 
     // ---- the pen: all coordinates and sizes in mm ----
+    // the translated text and the factor its size is set at to take no more width than the English
+    function trFit(str) {
+      const en = String(str), s = TX(en);
+      if (s === en) return { s, k: 1 };
+      // the translation may take the English text's width plus 15% and two letter-heights;
+      // past that it is drawn smaller, down to 62%, and anything longer still is reported by the self-test
+      const we = pdfTextWidth(en), wt = pdfTextWidth(s), room = we * 1.15 + 2000; // widths are in thousandths of the letter size
+      if (!(we > 0) || wt <= room) return { s, k: 1 };
+      if (wt * 0.62 > room) I18N.overflow(en, s);
+      return { s, k: Math.max(0.62, room / wt) };
+    }
     function makePen(c, k, P, screen) {
       const minW = screen ? 0.5 / k : 0;
       const ws = P.wScale || 1;
@@ -133,6 +144,14 @@
           if (closed) c.closePath();
           if (fill) { c.fillStyle = fill; c.globalAlpha = (o && o.fa != null) ? o.fa : 1; c.fill(); }
           if (o !== null) { g.st(o); c.stroke(); }
+          c.restore();
+        },
+        shape(rings, o, fill) { // one filled shape made of several closed rings (holes wind the other way)
+          if (!rings || !rings.length) return;
+          c.save(); c.beginPath();
+          rings.forEach(pts => { if (pts.length < 2) return; pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); });
+          if (fill) { c.fillStyle = fill; c.globalAlpha = (o && o.fa != null) ? o.fa : 1; c.fill(); }
+          if (o) { g.st(o); c.stroke(); }
           c.restore();
         },
         polys(list, o) { // many open polylines in one stroke
@@ -190,22 +209,32 @@
           pts.forEach(p => { segs.push([p[0] - s, p[1], p[0] + s, p[1]], [p[0], p[1] - s, p[0], p[1] + s]); });
           g.lines(segs, o);
         },
-        // text: size in mm (cap-to-descender em), o: {size, align, base, bold, italic, c, rot (degrees), serif, a}
+        // text: size in mm (cap-to-descender em), o: {size, align, base, bold, italic, c, rot (degrees), serif, a,
+        // free (the text is the user's own: not translated)}
+        // In French or Spanish the text is translated here; a translation longer than the English is set smaller
+        // (down to 62%) so it keeps the space the English had.
         text(str, x, y, o) {
           o = o || {};
           if (str == null || str === '') return;
-          const size = o.size || 3;
+          const tt = o.free ? { s: String(str), k: 1 } : trFit(str);
+          str = tt.s;
+          const size = (o.size || 3) * tt.k;
           c.save();
           c.fillStyle = o.c || P.textCol;
           c.globalAlpha = o.a != null ? o.a : 1;
           c.font = `${o.italic ? 'italic ' : ''}${o.bold ? 'bold ' : ''}${size}px ${o.serif ? 'Georgia, serif' : 'Helvetica, Arial, sans-serif'}`;
           c.textAlign = o.align || 'left';
           c.textBaseline = o.base || 'alphabetic';
-          if (o.rot) { c.translate(x, y); c.rotate(o.rot * DEG); c.fillText(String(str), 0, 0); }
-          else c.fillText(String(str), x, y);
+          if (o.rot) { c.translate(x, y); c.rotate(o.rot * DEG); x = 0; y = 0; }
+          // a halo (o.halo = its colour) keeps text readable over busy lines: the text drawn round about in that colour first
+          I18N.rawRun(() => {
+            if (o.halo) { const f = c.fillStyle, d = size * 0.09; c.fillStyle = o.halo; for (let k = 0; k < 8; k++) c.fillText(String(str), x + d * Math.cos(k * Math.PI / 4), y + d * Math.sin(k * Math.PI / 4)); c.fillStyle = f; }
+            c.fillText(String(str), x, y);
+          });
           c.restore();
         },
-        textWidth(str, size) { return pdfTextWidth(String(str)) * (size || 3) / 1000; },
+        // the width the text will take when drawn (translated and fitted as text() does)
+        textWidth(str, size) { const tt = trFit(str); return pdfTextWidth(tt.s) * (size || 3) * tt.k / 1000; },
         layer(name, fn) {
           c.save();
           if (c.beginLayer) c.beginLayer(name);
@@ -303,11 +332,13 @@
 
     // ---- page furniture ----
     function drawPaperHeader(g, P, A, tpl, pageIdx) {
-      const title = (P.title && P.title.trim()) || tpl.name;
+      const own = !!((P.title && P.title.trim()) || tpl.lang);
+      // a template for one language keeps its name (an English one takes the English spelling chosen)
+      const title = (P.title && P.title.trim()) || (tpl.lang === 'en' ? TX(tpl.name) : tpl.name);
       let h = 0;
       g.layer('Header', () => {
         if (P.header === 'title' || P.header === 'full') {
-          g.text(title, A.x + A.w / 2, A.y + 5, { size: 5, bold: true, align: 'center', c: P.textCol });
+          g.text(title, A.x + A.w / 2, A.y + 5, { size: 5, bold: true, align: 'center', c: P.textCol, free: own });
           h = 8.5;
         }
         if (P.header === 'nameDate' || P.header === 'full') {
@@ -341,8 +372,42 @@
       });
     }
 
+    // what the teacher typed in a French or Spanish sheet is drawn as it is: the whole text and its pieces
+    function keepTyped(v) {
+      I18N.mark(v);
+      // each line or item, also without its marks (" *1.6", "[draw]"), its label ("Reason: …") or its time ("8:30 …")
+      const forms = x => {
+        x = x.trim(); const bare = x.replace(/\s*\[[a-z]+\]/g, '').replace(/\s*\*[\d,.\s]*$/, '').trim();
+        return [x, bare, x.replace(/^[^:]*:\s*/, ''), bare.replace(/^[^:]*:\s*/, ''), bare.replace(/^\d{1,2}(\s*h\s*(\d{2})?|[:.]\d{2})?\s*/, ''), x.replace(/\s*\[[a-z]+\]/g, ''), x.replace(/\s*\[[a-z]+\]/g, '').replace(/^[^:]*:\s*/, '')];
+      };
+      v.split(/[\n;]+/).forEach(x => forms(x).forEach(y => I18N.mark(y)));
+      v.split(/[\n,;:]+| = /).forEach(x => { x = x.trim(); I18N.mark(x); if (/[-·]/.test(x)) I18N.mark(x.replace(/[-·]/g, '')); });
+    }
     // Draws one page of a template at (0,0) in mm. Returns the template's maths/info text.
+    // A template made for one language (tpl.lang) draws its page in that language whatever the menu says;
+    // a template with its own language setting says which with tpl.langOf(P)
     function drawPaperPage(c, tpl, P, pageIdx, opts) {
+      const lang = tpl.langOf ? tpl.langOf(P) : tpl.lang;
+      const run = () => {
+        if (tpl.lang && tpl.lang !== 'en') { for (const k in P) if (typeof P[k] === 'string' && P[k].length < 8000) keepTyped(P[k]); }
+        else {
+          // a text setting still at its English default is drawn in the sheet's language (in English, its spelling): translated whole, then kept as it is
+          let Q = null;
+          for (const p of tpl.params) {
+            if (p.type !== 'text' || typeof p.def !== 'string' || !p.def || P[p.k] !== p.def) continue;
+            const t = TX(p.def);
+            if (t !== p.def) { Q = Q || Object.assign({}, P); Q[p.k] = t; keepTyped(t); }
+          }
+          if (Q) P = Q;
+        }
+        return drawPaperPageIn(c, tpl, P, pageIdx, opts);
+      };
+      // English: the words of text the user typed on this page keep their spelling (only the app's own words are respelled)
+      const typed = () => (tpl.params || []).filter(p => p.type === 'text' && typeof P[p.k] === 'string' && P[p.k] && P[p.k] !== p.def).map(p => P[p.k]);
+      const go = () => (I18N.cur === 'en' ? I18N.typedWords(typed(), run) : run());
+      return lang ? I18N.withLang(lang, go) : go();
+    }
+    function drawPaperPageIn(c, tpl, P, pageIdx, opts) {
       opts = opts || {};
       const [W, H] = pageDims(P);
       const g = makePen(c, opts.k || 1, P, !!opts.screen);
@@ -364,7 +429,8 @@
       }
       if (P.footer) {
         const fy = H - Math.max(3, Math.min(P.mb, 12) / 2);
-        g.layer('Footer', () => g.text(`${(P.title && P.title.trim()) || tpl.name}  •  page ${(pageIdx || 0) + 1} of ${n}`, W / 2, fy, { size: 2.4, align: 'center', base: 'middle', c: P.textCol }));
+        const own = (P.title && P.title.trim()) || (tpl.lang && tpl.lang !== 'en' ? tpl.name : TX(tpl.name));
+        g.layer('Footer', () => g.text(own + '  •  ' + TX('page {1} of {2}', (pageIdx || 0) + 1, n), W / 2, fy, { size: 2.4, align: 'center', base: 'middle', c: P.textCol, free: true }));
       }
       c.restore();
       return info;

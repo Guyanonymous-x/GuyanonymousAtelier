@@ -1358,7 +1358,7 @@
       relesson('sixteen-divisions', (L, R, v) => {
         const O = [0, 0], k = [5, 6, 7][v];
         const pts = PROC.divide(L, O, R, 16, { circleOpts: { guide: true } });
-        const ordW = n => ({ 5: 'fifth', 6: 'sixth', 7: 'seventh' })[n];
+        const ordW = n => I18N.ordinal(n, n => ({ 5: 'fifth', 6: 'sixth', 7: 'seventh' })[n]);
         L.step('The Net of Chords', `Lay the ruler lightly from each point to the point five on (1 to 6), six on (1 to 7) and seven on (1 to 8), all the way round. These faint chords are the net that 8- and 16-fold zellij patterns are cut from. The points are ${mm(2 * R * Math.sin(Math.PI / 16))} apart.`, { ruler: [pts[0], pts[k]] });
         [5, 6, 7].forEach(kk => { for (let i = 0; i < 16; i++) L.line(pts[i], pts[(i + kk) % 16], { guide: true, faint: true }); });
         L.step(`The {16/${k}} Star`, `Ink the star: from 1 to ${1 + k}, from ${1 + k} to ${1 + 2 * k > 16 ? 1 + 2 * k - 16 : 1 + 2 * k}, and on, every ${ordW(k)} point, until the line closes on 1. Its tips are ${f1(180 - 360 * k / 16)}°.`, { ruler: [pts[0], pts[k]] });
@@ -1383,7 +1383,7 @@
 
       /* ================= CLASSICAL PLATES ================= */
       const gcdC = (a, b) => (b ? gcdC(b, a % b) : a);
-      const ordinalC = k => ({ 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth' })[k] || `${k}th`;
+      const ordinalC = k => I18N.ordinal(k, k => ({ 2: 'second', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth' })[k] || `${k}th`);
 
       /* ---------- XLIX Star polygons {n/k} ---------- */
       relesson('star-polygons', (L, R, v, fold) => {
@@ -2117,11 +2117,11 @@
         taiji(false);
         const CODES = { Qian: [1, 1, 1], Dui: [1, 1, 0], Li: [1, 0, 1], Zhen: [1, 0, 0], Xun: [0, 1, 1], Kan: [0, 1, 0], Gen: [0, 0, 1], Kun: [0, 0, 0] };
         const MEAN = { Qian: 'Heaven', Dui: 'Lake', Li: 'Fire', Zhen: 'Thunder', Xun: 'Wind', Kan: 'Water', Gen: 'Mountain', Kun: 'Earth' };
-        const DIRS = ['South', 'south-west', 'west', 'north-west', 'north', 'north-east', 'east', 'south-east'];
+        const DIRS = [TX('south'), TX('south-west'), TX('west'), TX('north-west'), TX('north'), TX('north-east'), TX('east'), TX('south-east')];
         const EARLY = ['Qian', 'Xun', 'Kan', 'Gen', 'Kun', 'Zhen', 'Li', 'Dui'], LATE = ['Li', 'Kun', 'Dui', 'Qian', 'Kan', 'Gen', 'Zhen', 'Xun'];
         const set = v === 1 ? EARLY : LATE;
         const bar = (a, rr, x0, x1) => { const u = P(1, a), n = [-u[1], u[0]], th = 0.035 * R, c = mul(u, rr); const pp = s => add(c, mul(n, s)); return [add(pp(x0), mul(u, -th)), add(pp(x1), mul(u, -th)), add(pp(x1), mul(u, th)), add(pp(x0), mul(u, th))]; };
-        const lineWord = c => c.map(b => (b ? 'whole' : 'broken')).join(', ');
+        const lineWord = c => c.map(b => (b ? TX('whole') : TX('broken'))).join(', ');
         set.forEach((nm, i) => {
           const a = -Math.PI / 2 + i * TAU / 8;
           L.step(`${nm}: ${MEAN[nm]}`, `${i === 0 ? 'South is at the top in the old Chinese charts, so east is on the left. ' : ''}In the ${DIRS[i]} box draw three bars across the sector, read from the inside out: ${lineWord(CODES[nm])}. A whole bar is yang, a broken bar yin.`, { ruler: [bar(a, 0.68 * R, -0.19 * R, 0.19 * R)[0], bar(a, 0.68 * R, -0.19 * R, 0.19 * R)[1]] });

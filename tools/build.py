@@ -10,7 +10,7 @@ import io
 import os
 import sys
 
-VERSION = '4'
+VERSION = '5'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -41,6 +41,7 @@ TAILWIND_NOTICE = '''  <!--
   SOFTWARE.
   -->'''
 JS_ORDER = [
+    'i18n.js',     # languages: T() and the tables from src/i18n/*.json (see i18n_data below)
     'core.js',
     'platonic.part.js',
     ('const PATTERNS = [\n', 'sacred.part.js', '\n    ];\n'),
@@ -61,10 +62,11 @@ JS_ORDER = [
     'tpl-art-lines.js',
     'tpl-bracelets.js',
     'wordlists.js',
+    'lists.js',
     'tpl-handwriting.js',
     'tpl-music-craft.js',
     'tpl-final.js',
-    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js',
+    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-lang.js',
     'export.js',
     'paper-export.js',
     'braille-export.js',
@@ -72,12 +74,25 @@ JS_ORDER = [
     'loop.js',
     'ui.js',
     'v41.js',
+    'v50.js',
 ]
 
 
 def read(*parts):
     with io.open(os.path.join(SRC, *parts), encoding='utf-8') as f:
         return f.read()
+
+
+def i18n_data():
+    """The translation tables, src/i18n/fr.json and es.json (English text -> translation), as one JS constant."""
+    import json
+    data = {}
+    for lang in ('fr', 'es'):
+        p = os.path.join(SRC, 'i18n', lang + '.json')
+        if os.path.exists(p):
+            with io.open(p, encoding='utf-8') as f:
+                data[lang] = json.load(f)
+    return '    const I18N_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n'
 
 
 def main():
@@ -91,8 +106,14 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v4.1: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v5.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
+    # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
+    with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:
+        lic = f.read().strip()
+    if '--' in lic:
+        sys.exit('LICENSE.md contains "--", which cannot go inside an HTML comment.')
+    head.append('  <!--\n' + '\n'.join(('  ' + l) if l else '' for l in lic.split('\n')) + '\n  -->')
     if dev:
         head.append('  <script src="https://cdn.tailwindcss.com"></script>')
     else:
@@ -109,6 +130,8 @@ def main():
         if isinstance(item, tuple):
             pre, name, post = item
             js.append(pre + read('js', name) + post)
+        elif item == 'i18n.js':
+            js.append(i18n_data() + read('js', item))
         else:
             js.append(read('js', item))
     body = read('body.part.html').rstrip()

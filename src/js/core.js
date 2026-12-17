@@ -5,7 +5,7 @@
      * to pixels (or SVG units) by the caller.
      * ============================================================================
      */
-    const APP_VERSION = '4.1';
+    const APP_VERSION = '5.0';
     const TAU = Math.PI * 2;
     const DEG = Math.PI / 180;
     const PHI = (1 + Math.sqrt(5)) / 2;

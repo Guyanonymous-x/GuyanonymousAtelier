@@ -13,7 +13,12 @@
     function paperFilteredList() {
       const q = (state.paper.search || '').trim().toLowerCase();
       return TEMPLATES.filter(t => (state.paper.cat === 'all' || t.cat === state.paper.cat) &&
-        (!q || `${t.n} ${t.name} ${t.cat} ${t.desc}`.toLowerCase().includes(q)));
+        (!q || paperHay(t).includes(q)));
+    }
+    // the text a search looks in: the English and, in French or Spanish, the translation as well
+    function paperHay(t) {
+      const en = `${t.n} ${t.name} ${t.cat} ${t.desc}`;
+      return (I18N.menu === 'en' ? en : en + ' ' + TX(t.name) + ' ' + TX(t.cat) + ' ' + TX(t.desc)).toLowerCase();
     }
     function fillPaperCategories() {
       const sel = document.getElementById('paper-cat');
@@ -33,7 +38,8 @@
         const b = document.createElement('button');
         b.type = 'button';
         b.className = 'tpl-item' + (t.id === state.paper.id ? ' active' : '');
-        b.innerHTML = `<div class="tpl-top"><span>No. ${t.n}</span><span>${escapeXML(t.cat.split(' ')[0].toUpperCase())}</span></div><div class="tpl-name">${escapeXML(t.name)}</div>`;
+        // (a template made for one language keeps its name in that language)
+        b.innerHTML = `<div class="tpl-top"><span>No. ${t.n}</span><span data-notr>${escapeXML(TX(t.cat).split(' ')[0].toUpperCase())}</span></div><div class="tpl-name"${t.lang ? ' data-notr' : ''}>${escapeXML(t.name)}</div>`;
         b.title = t.desc;
         b.addEventListener('click', () => selectTemplate(t.id));
         patternListEl.appendChild(b);
@@ -97,6 +103,8 @@
     function makeControl(tpl, p, P) {
       const wrap = document.createElement('div');
       const v = P[p.k];
+      // a setting that belongs to another choice (a province list when the US is chosen) is left out of the panel
+      if (p.show && !p.show(P)) { wrap.style.display = 'none'; return wrap; }
       if (p.type === 'len' || p.type === 'num') {
         const isLen = p.type === 'len';
         const unit = isLen ? (P.units === 'in' ? 'in' : 'mm') : (p.unit || '');
@@ -137,7 +145,7 @@
         wrap.querySelector('input').addEventListener('input', e => paperChange(tpl, p.k, e.target.value, false));
       } else if (p.type === 'text') {
         wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span></div>`;
-        const t = document.createElement('input'); t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : v; t.setAttribute('aria-label', p.label);
+        const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? TX(v) : v); // an untouched default is shown in the app's language t.setAttribute('aria-label', p.label);
         t.addEventListener('input', () => paperChange(tpl, p.k, t.value, false));
         wrap.appendChild(t);
       }
@@ -152,15 +160,16 @@
       const open = {};
       host.querySelectorAll('details').forEach(d => { open[d.dataset.g] = d.open; });
       host.innerHTML = '';
-      const group = (title, params, isOpen) => {
+      // title is the English key that remembers whether the group is open; label (optional) is what is shown
+      const group = (title, params, isOpen, label) => {
         const d = document.createElement('details'); d.className = 'pp-group'; d.dataset.g = title;
         d.open = open[title] != null ? open[title] : isOpen;
-        const s = document.createElement('summary'); s.textContent = title; d.appendChild(s);
+        const s = document.createElement('summary'); s.textContent = label || title; d.appendChild(s);
         const inner = document.createElement('div'); inner.className = 'space-y-1.5 mt-1.5';
         params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && p.k === 'overlap' && P.tile === 'same') return; inner.appendChild(makeControl(tpl, p, P)); });
         d.appendChild(inner); host.appendChild(d);
       };
-      group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true);
+      group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
       // custom size and tile overlap appear only when they apply: rebuild on those choices
       host.querySelectorAll('select').forEach(s => s.addEventListener('change', () => { if (/^(Custom|same|A4|Letter)$/.test(s.value) || s.value === 'portrait' || s.value === 'landscape') buildPaperControls(); }));
@@ -184,7 +193,8 @@
     }
     function paperAfterDraw() {
       const tpl = currentTemplate();
-      setText('step-desc', `${tpl.desc} ${PAPER_INFO}`);
+      // the description and the page's info are translated each on its own, then shown together as they are
+      setText('step-desc', I18N.mark(`${TX(tpl.desc)} ${PAPER_INFO ? TX(PAPER_INFO) : ''}`.trim()));
       const html = `<b>${escapeXML(tpl.name)}</b><br>${escapeXML(tpl.desc)}${PAPER_INFO ? `<div class="eq mt-1">${escapeXML(PAPER_INFO)}</div>` : ''}`;
       if (html !== lastPaperInfoHTML) { const el = document.getElementById('paper-info'); if (el) el.innerHTML = html; lastPaperInfoHTML = html; }
     }
@@ -311,7 +321,7 @@
         if (el.type === 'file' || el.closest('#paper-params')) return;
         controls[el.id] = el.type === 'checkbox' ? el.checked : el.value;
       });
-      return { app: "Guy's Atelier", format: 1, version: APP_VERSION, saved: new Date().toISOString(), state: st, controls };
+      return { app: "Guy's Atelier", format: 1, version: APP_VERSION, saved: new Date().toISOString(), lang: I18N.menu, state: st, controls };
     }
     function deepAssign(target, src) {
       Object.keys(src || {}).forEach(k => {
@@ -323,6 +333,7 @@
     }
     function applySettings(data) {
       if (!data || !data.state) throw new Error('This file has no Atelier settings in it.');
+      if (data.lang && data.lang !== I18N.menu) setAppLang(data.lang);
       // 1. controls first, through their own handlers, so dependent state is rebuilt the same way as by hand
       Object.entries(data.controls || {}).forEach(([id, val]) => {
         const el = document.getElementById(id);
@@ -350,6 +361,7 @@
     }
     function saveSettingsFile() {
       const data = settingsSnapshot();
+      data.lists = listsInVals(state.paper.vals || {});
       const name = state.mode === 'paper' ? `paper-${currentTemplate().id}` : state.mode;
       triggerBlobDownload(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }), `atelier-${name}-${data.saved.slice(0, 10)}.atelier.json`);
       showToast('Saved every setting to a .atelier.json file. Open it later to carry on exactly here.');
@@ -359,9 +371,10 @@
     document.getElementById('open-settings-file')?.addEventListener('change', e => {
       const f = e.target.files && e.target.files[0];
       if (!f) return;
+      if (/\.(pdf|svg|ai)$/i.test(f.name)) { setupFromFile(f, true).finally(() => { e.target.value = ''; }); return; }
       const rd = new FileReader();
       rd.onload = () => {
-        try { applySettings(JSON.parse(rd.result)); showToast(`Opened ${f.name}.`); }
+        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); applySettings(data); showToast(`Opened ${f.name}.`); }
         catch (err) { console.error(err); showToast('Could not open that file: ' + err.message); }
         e.target.value = '';
       };
@@ -501,6 +514,21 @@
         default: break;
       }
     });
+
+    /* ---------------- language (v5.0): English, Quebec French, Latin American Spanish ---------------- */
+    function setAppLang(l) {
+      I18N.setLang(l);
+      const sel = document.getElementById('lang-select'); if (sel && sel.value !== I18N.menu) sel.value = I18N.menu;
+    }
+    // everything built from code in the old language is built again
+    I18N.onChange(() => {
+      // the plate's step text is rebuilt too: it holds words made in the language (ordinals, number words)
+      try { renderPaperCatalog(); if (state.mode === 'paper') buildPaperControls(); else if (typeof rebuildGeometry === 'function') rebuildGeometry(); updateHUD(); } catch (e) { console.error(e); }
+      scheduleAutosave();
+    });
+    document.getElementById('lang-select')?.addEventListener('change', e => setAppLang(e.target.value));
+    I18N.start();
+    { const sel = document.getElementById('lang-select'); if (sel) sel.value = I18N.menu; }
 
     // Runs once, from initAtelier
     function initV3Features() {

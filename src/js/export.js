@@ -133,11 +133,20 @@
       beginLayer(name) { this.ops.push({ t: 'layer', name: String(name) }); }
       endLayer() { this.ops.push({ t: 'endlayer' }); }
       clearRect() {}
-      drawImage() {}
+      /** A picture (a canvas): kept as a JPEG with the unit square's place on the page, for SVG <image> and a PDF image. */
+      drawImage(img, x, y, w, h) {
+        if (!img || typeof img.toDataURL !== 'function' || arguments.length > 5) return;
+        if (w == null) { w = img.width; h = img.height; }
+        let url = ''; try { url = img.toDataURL('image/jpeg', 0.9); } catch (e) { return; }
+        if (!/^data:image\/jpeg;base64,/.test(url) || !(img.width > 0 && img.height > 0)) return;
+        const m = this.m, o = this._apply(x, y);
+        this.ops.push({ t: 'img', url, pw: img.width, ph: img.height, m: [m[0] * w, m[1] * w, m[2] * h, m[3] * h, o[0], o[1]] });
+      }
       _fontSize() { const m = /(\d+(?:\.\d+)?)px/.exec(this.font); return m ? parseFloat(m[1]) : 10; }
-      measureText(str) { return { width: pdfTextWidth(String(str)) * this._fontSize() / 1000 }; }
+      measureText(str) { return { width: pdfTextWidth(TX(String(str))) * this._fontSize() / 1000 }; }
       fillText(str, x, y) {
         const s = this._style('fill');
+        str = TX(String(str));
         if (!s) return;
         const p = this._apply(x, y), sf = this._scaleFactor(), m = this.m;
         const rot = [m[0] / sf, m[1] / sf, m[2] / sf, m[3] / sf];
@@ -172,6 +181,7 @@
           open[open.length - 1]++;
         } else if (op.t === 'fill') out += `<path d="${pathToSVG(op.d)}" ${svgPaint(op.s, 'fill')}/>\n`;
         else if (op.t === 'stroke') out += `<path d="${pathToSVG(op.d)}" ${svgPaint(op.s, 'stroke')}/>\n`;
+        else if (op.t === 'img') out += `<image x="0" y="0" width="1" height="1" preserveAspectRatio="none" transform="matrix(${op.m.map(v => (Math.round(v * 10000) / 10000).toString()).join(' ')})" xlink:href="${op.url}"/>\n`;
         else if (op.t === 'text') {
           const anchor = op.align === 'center' ? 'middle' : (op.align === 'right' || op.align === 'end' ? 'end' : 'start');
           const base = op.base === 'middle' ? 'central' : (op.base === 'top' ? 'hanging' : 'alphabetic');
@@ -241,6 +251,10 @@
         else if (op.t === 'save') out.push('q');
         else if (op.t === 'restore') out.push('Q');
         else if (op.t === 'clip') out.push(pathOps(op.d) + '\nW n');
+        else if (op.t === 'img') { // the image's unit square, its first row at the top
+          const im = gsTable.imgs || (gsTable.imgs = []), name = `Im${im.length}`, m = op.m; im.push({ name, url: op.url, w: op.pw, h: op.ph });
+          out.push(`q ${f(m[0])} ${f(m[1])} ${f(-m[2])} ${f(-m[3])} ${f(m[4] + m[2])} ${f(m[5] + m[3])} cm /${name} Do Q`);
+        }
         else if (op.t === 'fill') out.push(`${gs(op.s.a)} ${rgb(op.s)} rg\n${pathOps(op.d)}\nf`);
         else if (op.t === 'stroke') {
           const s = op.s;
@@ -280,6 +294,7 @@
       let length = 0;
       const push = b => { const u = typeof b === 'string' ? enc.encode(b) : b; parts.push(u); length += u.length; };
       push((layerTable.size ? '%PDF-1.5' : '%PDF-1.4') + '\n%\xE2\xE3\xCF\xD3\n');
+      if (meta && meta.setup) push(`%${SETUP_MARK} ${meta.setup}\n`); // template, settings and lists, so the file can be reopened
       const objs = [];
       const add = body => { objs.push(body); return objs.length; };
       const catalog = add(null), pagesObj = add(null);
@@ -289,7 +304,10 @@
       const ocgs = [];
       let props = '';
       layerTable.forEach((tag, name) => { const id = add(`<< /Type /OCG /Name ${pdfString(toWinAnsi(name))} >>`); ocgs.push(id); props += `/${tag} ${id} 0 R `; });
-      const res = add(`<< /Font << /F1 ${fonts[0]} 0 R /F2 ${fonts[1]} 0 R /F3 ${fonts[2]} 0 R >> /ExtGState << ${gsDict}>>${ocgs.length ? ` /Properties << ${props}>>` : ''} >>`);
+      let xo = ''; // pictures (the night-light maps): JPEG, as they were recorded
+      (gsTable.imgs || []).forEach(im => { const b64 = atob(im.url.slice(im.url.indexOf(',') + 1)), data = new Uint8Array(b64.length); for (let i = 0; i < b64.length; i++) data[i] = b64.charCodeAt(i);
+        const id = add({ dict: `<< /Type /XObject /Subtype /Image /Width ${im.w} /Height ${im.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${data.length} >>`, data }); xo += `/${im.name} ${id} 0 R `; });
+      const res = add(`<< /Font << /F1 ${fonts[0]} 0 R /F2 ${fonts[1]} 0 R /F3 ${fonts[2]} 0 R >> /ExtGState << ${gsDict}>>${xo ? ` /XObject << ${xo}>>` : ''}${ocgs.length ? ` /Properties << ${props}>>` : ''} >>`);
       const pageIds = [];
       for (const p of pages) {
         const raw = enc.encode(p.content);
@@ -368,7 +386,8 @@
       };
     }
 
-    function wrapText(str, maxPx, sizePx) {
+    // (the text is translated first: see I18N.wrapper)
+    const wrapText = I18N.wrapper(function wrapText(str, maxPx, sizePx) {
       const words = String(str).split(/\s+/), lines = [];
       let line = '';
       words.forEach(w => {
@@ -377,7 +396,7 @@
       });
       if (line) lines.push(line);
       return lines;
-    }
+    }, 0);
 
     // Records one page: the drawing at true scale plus a title block. Returns {rec, wPx, hPx}.
     function recordPage(meta, stepIdx, opts) {
@@ -457,7 +476,7 @@
       const meta = getActiveExportContext();
       const { rec, wPx, hPx } = recordPage(meta, meta.stepIndex);
       const ppm = state.pxPerMM;
-      const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(wPx / ppm).toFixed(2)}mm" height="${(hPx / ppm).toFixed(2)}mm" viewBox="0 0 ${wPx.toFixed(2)} ${hPx.toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}</desc>\n${opsToSVGBody(rec.ops, 'a')}</svg>\n`;
+      const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(wPx / ppm).toFixed(2)}mm" height="${(hPx / ppm).toFixed(2)}mm" viewBox="0 0 ${wPx.toFixed(2)} ${hPx.toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}</desc>\n${opsToSVGBody(rec.ops, 'a')}</svg>\n`;
       triggerBlobDownload(new Blob([svg], { type: 'image/svg+xml' }), `${meta.slug}.svg`);
       showToast('Saved vector SVG at true scale.');
     }

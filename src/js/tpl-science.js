@@ -411,7 +411,7 @@
           const y = y0 + (r >= 8 ? (r - 1 + P.gapF) : r) * s, x = x0 + c * s;
           g.rect(x, y, s, s, { c: P.ink2, w: 0.25 });
           if (P.fill !== 'blank') g.text(String(z), x + 0.8, y + s * 0.2, { size: s * 0.17, c: P.textCol });
-          if (P.fill === 'symbols') g.text(ELEMENTS[z - 1], x + s / 2, y + s * 0.55, { size: s * 0.32, bold: true, align: 'center', base: 'middle' });
+          if (P.fill === 'symbols') g.text(ELEMENTS[z - 1], x + s / 2, y + s * 0.55, { free: true, size: s * 0.32, bold: true, align: 'center', base: 'middle' });
           if (P.fields) g.lines([[x + s * 0.12, y + s * 0.78, x + s * 0.88, y + s * 0.78], [x + s * 0.12, y + s * 0.92, x + s * 0.88, y + s * 0.92]], { c: P.ink, w: 0.1 });
         }
         if (P.groups) {

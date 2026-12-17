@@ -20,8 +20,8 @@
           btn.className = `w-full text-left p-2.5 rounded-lg border transition ${isActive ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-stone-950/50 border-amber-500/15 text-amber-100/80 hover:border-amber-400/40'}`;
           btn.innerHTML = `
             <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-              <span>LESSON ${idx + 1}</span>
-              <span>${les.tag}</span>
+              <span>${TX('LESSON {1}', idx + 1)}</span>
+              <span>${TX(les.tag)}</span>
             </div>
             <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${les.title}</div>
             <div class="text-[11px] text-amber-100/65 truncate">${les.subtitle}</div>
@@ -82,7 +82,7 @@
           btn.innerHTML = `
             <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
               <span>${gen.code}</span>
-              <span>PARAMETRIC</span>
+              <span>${TX('PARAMETRIC')}</span>
             </div>
             <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${gen.name}</div>
             <div class="text-[11px] text-amber-100/65 truncate">${gen.subtitle}</div>
@@ -115,7 +115,7 @@
         btn.className = `w-full text-left p-2.5 rounded-lg border transition ${isActive ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-stone-950/50 border-amber-500/15 text-amber-100/80 hover:border-amber-400/40'}`;
         btn.innerHTML = `
           <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-            <span>PLATE ${p.plate}</span>
+            <span>${TX('PLATE {1}', p.plate)}</span>
             <span>${p.defaultFold}-FOLD</span>
           </div>
           <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${p.name}</div>

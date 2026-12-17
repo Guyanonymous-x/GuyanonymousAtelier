@@ -1,25 +1,44 @@
-# Guy's Atelier v4.1
+# Guy's Atelier v5.0
 
-Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing, handwriting, maths, music, crafts and braille.
+Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v4.html` from the [v4.1 release](../../releases/latest) (or `Releases/V4/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v5.html` from the [v5.0 release](../../releases/latest) (or `Releases/V5/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
 - **Plates & Drafting:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective Lessons.**
 - **Pattern Generators:** 38 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, mazes, wallpaper groups, fractals and aperiodic tilings.
-- **Paper & Templates:** 279 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Paper & Templates:** 397 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
+- **For teachers (K–8):** class lists and word lists you type once and reuse, attendance and seating charts, spelling and word study, alphabet and number strips with guided letters, graphic organizers, maths worksheets with answer keys, planning and home–school forms.
+- **Maps:** world, country, Canada and US maps, labelling worksheets, a population map and a rivers-and-lakes map of Canada, with a choice of projections.
+- **3D:** turn the Platonic solids, their duals, geodesic spheres and a globe.
+
+**Languages:** English (Canadian, US or UK spelling; Canadian is the default), French (Quebec) and Spanish (Latin America), from the menu at the top. The language changes the whole app and every template, plate and lesson. The templates whose contents belong to one language (letters, word lists, spelling games, long division, coins) come in an English, a French and a Spanish version. Braille stays English only.
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-What changed in this version: [`Releases/V4/CHANGELOG.md`](Releases/V4/CHANGELOG.md).
+What changed in this version: [`Releases/V5/CHANGELOG.md`](Releases/V5/CHANGELOG.md).
+
+## Licence
+
+Guy's Atelier is free for personal use and for a teacher's own class. Schools, school boards and districts, governments, companies and other organisations that make it available, and anyone using it commercially, need a paid licence: ask through this GitHub page. You may share copies, changed or not, free of charge and not for profit. The pages you print or export are yours to use as you like; keep any source notice printed on them. The full terms are in [`LICENSE.md`](LICENSE.md). Copyright © 2026 DRBPiercey.
 
 ## Credits and third-party licences
 
 - **Tailwind CSS v3.4.17** (MIT License, © Tailwind Labs, Inc.). Its generated stylesheet is built into the app file, and the full MIT notice is kept at the top of that file.
+- **d3-array 3.2.4, d3-geo 3.1.1 and d3-geo-projection 4.0.0** (ISC License, © Mike Bostock and contributors; d3-geo includes code from GeographicLib, © Charles Karney, MIT/X11). They draw the map projections. The full ISC notice is kept at the top of their part of the app file.
+- **Map data: Natural Earth** (public domain, naturalearthdata.com). Countries (10m), cities, and the main river courses of Canada and the US (10m), trimmed and simplified for printable maps. Natural Earth asks for no credit, but each map prints "Map data: Natural Earth (public domain)".
+- **Map data: Atlas of Canada National Scale Data 1:1,000,000**, Natural Resources Canada (open.canada.ca), under the Open Government Licence – Canada: the provinces and territories, Canada's coast, and Canada's smaller rivers and lakes. Contains information licensed under the Open Government Licence – Canada.
+- **Map data: USGS small-scale data 1:1,000,000** (public domain): the states and the smaller US rivers and lakes.
+- **Night lights: NASA Earth Observatory, Black Marble 2016** (Suomi NPP VIIRS, public domain), on the "Earth at night" maps. Each such map prints this credit.
+- **Roads and railways: Natural Earth 10m roads and railroads** (public domain), on the road maps.
+- The Canada and US maps print all three credits; the world maps print the Natural Earth credit.
+- **Population figures: Statistics Canada, 2021 Census of Population** (Statistics Canada Open Licence). They are the population and land area of each province and territory on the "Where Canadians live" map. Source: Statistics Canada. This does not mean Statistics Canada endorses this app.
+- **Word lists:** the Dolch sight words (E. W. Dolch, 1936 and 1948; generally treated as out of copyright). The 1,000 common words in ten sets, and the French and Spanish lists, are this app's own. The historical lists come from public-domain books, read from scans at the Internet Archive and Project Gutenberg: Edmund Coote, *The English Schoole-maister* (1596; the 1614 printing), its table of hard words; Thomas Dilworth, *A New Guide to the English Tongue* (1783 edition); the *Canadian Spelling Book* (1868); and Ernest Horn and Ernest J. Ashbaugh, *Lippincott's Horn-Ashbaugh Speller* (1920).
 - **No third-party 3D models, fonts or images are included.** The fonts named in the styles are used only if already installed on your computer.
 - **Future optional model pack.** If one is added, each model will be listed here with its author, source and licence. CC0 models will be credited as a courtesy, and the credit does not mean the authors endorse this app. A licence file will travel inside the pack.
 - **Models you open yourself** stay on your computer and are never bundled or shared.
@@ -27,8 +46,10 @@ What changed in this version: [`Releases/V4/CHANGELOG.md`](Releases/V4/CHANGELOG
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V4/Guyanonymous_Atelier_v4.html (offline)
+python tools/build.py          # release build: Releases/V5/Guyanonymous_Atelier_v5.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 
 The build joins `src/` into one HTML file and runs the self-test in `tools/test.js` (needs Node.js).
+
+Translations are in `src/i18n/fr.json` and `src/i18n/es.json`, keyed by the English text. `node tools/i18n/extract.js` lists every piece of text the app shows, and `node tools/test.js <built file> --only=i18n` checks that each one has its French and Spanish, draws every template and plate in both languages, and reports any text still in English or too long for its place.
