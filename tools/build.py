@@ -10,7 +10,7 @@ import io
 import os
 import sys
 
-VERSION = '5'
+VERSION = '6'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -66,7 +66,7 @@ JS_ORDER = [
     'tpl-handwriting.js',
     'tpl-music-craft.js',
     'tpl-final.js',
-    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-lang.js',
+    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-stories.js', 'tpl-lang.js',
     'export.js',
     'paper-export.js',
     'braille-export.js',
@@ -106,7 +106,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v5.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v6.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

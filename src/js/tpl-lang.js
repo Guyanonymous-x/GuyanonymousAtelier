@@ -13,7 +13,7 @@
       const IDS = ['print-tracing', 'print-stroke-chart', 'cursive-tracing', 'cursive-stroke-chart', 'word-list', 'word-tracing', 'spelling-definitions', 'copywork',
         'alphabet-strip', 'name-desk-strip', 'print-cursive-chart',
         'look-cover-write', 'spelling-test', 'word-search', 'scrambled-words', 'abc-order', 'missing-letters', 'word-sort', 'word-bingo', 'spelling-sentences', 'letter-boxes',
-        'take-home-spelling', 'crossword-maker', 'frayer-cards', 'word-flash-cards', 'sound-boxes', 'spelling-choice-board',
+        'take-home-spelling', 'crossword-maker', 'frayer-cards', 'word-flash-cards', 'sound-boxes', 'spelling-choice-board', 'wacky-stories',
         'long-division', 'coin-counting'];
       const TAG = { en: 'English', fr: 'français', es: 'español' };
       // Defaults written for each language (the others are the English defaults translated)
@@ -47,6 +47,7 @@
       // i18n-skip-end
       // English text written for the copies where the English template's own text names English-only things
       const DESC = {
+        'wacky-stories': 'The French and Spanish versions of Wacky Word Stories: the same 100 stories for each grade as the English version, retold so the grammar and the jokes work in each language. A fill-in-the-blank word game for kindergarten to grade 6. First collect a word for each numbered line (a noun, a verb, an adjective or an adverb, sometimes with a hint such as “a food”), from a partner or your own ideas, without reading the story. Then copy the words into the story’s numbered blanks and read the wacky result aloud. Kindergarten stories are short and simple, for a teacher to read with the class. Choose a grade, then a kind of writing, then a story number; print the numbered list of titles to choose from. Each blank asks for the form its sentence needs: a masculine or feminine noun, an adjective in the masculine or feminine, singular or plural, or a verb in the infinitive or the past (and in Spanish, the gerund); comparisons with more … than and the most … take the place of English adjectives ending in -er and -est. Print one story or every story of a grade, on one page with a fold line, on two pages, or as the story alone to fill in directly.',
         'word-list': 'Prints a word list (high-frequency words or your own) in columns with tick boxes, or as cut-apart flash cards, in a classroom printing style.',
         'sound-boxes': 'A box for each sound in each word, with a counter dot under each box: push a counter into a box for each sound, then write the letters. Letters that spell one sound share a box; type the word with hyphens to set the boxes yourself.',
       };

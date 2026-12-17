@@ -203,6 +203,14 @@
 
     /* ---------------- PDF writer ---------------- */
     const HELV_W = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556, 1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556, 333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584];
+    // Helvetica's widths for the WinAnsi codes above 127 that the app uses (curly quotes, dashes, accented letters),
+    // so that text with them is measured and centred as the PDF draws it; codes not listed take 556
+    const HELV_HI = { 0x80: 556, 0x82: 222, 0x84: 333, 0x85: 1000, 0x91: 222, 0x92: 222, 0x93: 333, 0x94: 333, 0x95: 350, 0x96: 556, 0x97: 1000, 0x99: 1000 };
+    [278, 333, 556, 556, 556, 556, 260, 556, 333, 737, 370, 556, 584, 333, 737, 333, 400, 584, 333, 333, 333, 556, 537, 278, 333, 333, 365, 556, 834, 834, 834, 611,
+      667, 667, 667, 667, 667, 667, 1000, 722, 667, 667, 667, 667, 278, 278, 278, 278, 722, 722, 778, 778, 778, 778, 778, 584, 778, 722, 722, 722, 722, 667, 667, 611,
+      556, 556, 556, 556, 556, 556, 889, 500, 556, 556, 556, 556, 278, 278, 278, 278, 556, 556, 556, 556, 556, 556, 556, 584, 611, 556, 556, 556, 556, 500, 556, 500]
+      .forEach((w, i) => { HELV_HI[0xA0 + i] = w; });
+    const helvW = c => (c >= 32 && c < 127 ? HELV_W[c - 32] : HELV_HI[c] || 556);
     const WIN_ANSI = { '€': 0x80, '‚': 0x82, '„': 0x84, '…': 0x85, '‘': 0x91, '’': 0x92, '“': 0x93, '”': 0x94, '•': 0x95, '–': 0x96, '—': 0x97, '™': 0x99 };
     const TRANSLIT = { 'θ': 'theta', 'δ': 'delta', 'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'φ': 'phi', 'Φ': 'Phi', 'π': 'pi', 'λ': 'lambda', 'ω': 'omega', 'Δ': 'Delta', '√': 'sqrt', '≈': '~', '→': '->', '←': '<-', '≤': '<=', '≥': '>=', '∞': 'inf', '−': '-', 'ₙ': 'n', '⁶': '^6', '⁴': '^4', '⁸': '^8', '½': '1/2', '★': '*', '✦': '*', '▶': '>', '⋅': '·' };
     '₀₁₂₃₄₅₆₇₈₉'.split('').forEach((ch, i) => { TRANSLIT[ch] = String(i); });
@@ -219,7 +227,7 @@
       return out;
     }
     function pdfTextWidth(str) {
-      return toWinAnsi(str).reduce((s, c) => s + (c >= 32 && c < 127 ? HELV_W[c - 32] : 556), 0);
+      return toWinAnsi(str).reduce((s, c) => s + helvW(c), 0);
     }
     function pdfString(codes) {
       return '(' + codes.map(c => (c === 40 || c === 41 || c === 92) ? '\\' + String.fromCharCode(c) : (c < 32 || c > 126 ? '\\' + c.toString(8).padStart(3, '0') : String.fromCharCode(c))).join('') + ')';
@@ -261,7 +269,7 @@
           out.push(`${gs(s.a)} ${rgb(s)} RG ${f(s.lw)} w ${caps[s.cap] || 0} J ${joins[s.join] || 0} j [${s.dash.map(f).join(' ')}] 0 d\n${pathOps(op.d)}\nS`);
         } else if (op.t === 'text') {
           const codes = toWinAnsi(op.str);
-          const w = codes.reduce((s, c) => s + (c >= 32 && c < 127 ? HELV_W[c - 32] : 556), 0) * op.size / 1000;
+          const w = codes.reduce((s, c) => s + helvW(c), 0) * op.size / 1000;
           const r = op.rot || [1, 0, 0, 1];
           let dx = 0, dy = 0;
           if (op.align === 'center') dx = -w / 2; else if (op.align === 'right' || op.align === 'end') dx = -w;
