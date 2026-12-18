@@ -8,5 +8,13 @@
  "Español",
  "English (Canada)",
  "English (US)",
- "English (UK)"
+ "English (UK)",
+ "brass-btn fav-panel-btn",
+ "popup=yes,width=1280,height=800",
+ "style, link[rel=\"stylesheet\"]",
+ "[role=\"dialog\"][aria-modal=\"true\"]",
+ "#grade-chips [data-band]",
+ ".fav-wrap",
+ "atelier-favourites-{1}.json",
+ "#lang-chips [data-tl]"
 ]

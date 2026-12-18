@@ -44,4 +44,12 @@
       // the French and Spanish copies of a language template go where the English one goes
       const withLang = ids => ids.concat(...ids.map(id => [id + '-fr', id + '-es']));
       AREA.forEach(([cat, ids]) => alsoIn(cat, withLang(ids)));
+      // V8 (the I teach door): the spelling book, Seyès paper, and the new pattern, colouring and illusion groups, under the subjects they serve
+      const ofCat = c => TEMPLATES.filter(t => t.cat === c).map(t => t.id);
+      alsoIn('Teaching: reading and writing', withLang(['my-spelling-book']));
+      alsoIn('Teaching: social studies and languages', ['seyes'].concat(ofCat('World & nature patterns')));
+      alsoIn('Teaching: arts, music and health', ofCat('Colouring sheets').concat(ofCat('Optical illusions'), ofCat('World & nature patterns')));
+      alsoIn('Teaching: games and early finishers', ofCat('Colouring sheets'));
+      alsoIn('Teaching: science and technology', ofCat('Optical illusions'));
+      alsoIn('Teaching: maths sheets and charts', ofCat('Maths & drawing patterns'));
     })();

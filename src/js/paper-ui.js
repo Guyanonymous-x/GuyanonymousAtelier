@@ -12,8 +12,9 @@
     /* ---------------- catalog ---------------- */
     function paperFilteredList() {
       const q = (state.paper.search || '').trim().toLowerCase();
-      return TEMPLATES.filter(t => inCat(t, state.paper.cat) &&
-        (!q || paperHay(t).includes(q)));
+      // V8: a search looks through every template, those behind the door in force first; otherwise the door's menu entry
+      if (q) { const hit = TEMPLATES.filter(t => paperHay(t).includes(q) && gradeOk(t) && langOk(t)); return hit.filter(t => inDoor(t)).concat(hit.filter(t => !inDoor(t))); }
+      return TEMPLATES.filter(t => inSection(t, state.paper.cat) && gradeOk(t) && langOk(t));
     }
     // the text a search looks in: the English and, in French or Spanish, the translation as well
     function paperHay(t) {
@@ -22,13 +23,28 @@
     }
     function fillPaperCategories() {
       const sel = document.getElementById('paper-cat');
-      if (!sel || sel.options.length) return;
-      const add = (v, label) => { const o = document.createElement('option'); o.value = v; o.textContent = label; sel.appendChild(o); };
-      add('all', `All categories (${TEMPLATES.length})`);
-      // the Teaching area's categories come first, in a group of their own; then the rest
-      const label = c => `${c} (${TEMPLATES.filter(t => inCat(t, c)).length})`, teach = TEMPLATE_CATS.filter(c => /^Teaching\b/.test(c));
-      if (teach.length) { const og = document.createElement('optgroup'); og.label = 'Teaching'; teach.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = label(c); og.appendChild(o); }); sel.appendChild(og); }
-      TEMPLATE_CATS.filter(c => !teach.includes(c)).forEach(c => add(c, label(c)));
+      if (!sel) return;
+      // V8: the menu holds the template groups behind the door in force; it is rebuilt when the door changes
+      const d = door();
+      if (sel.options.length && sel.dataset.door === d.id && sel.dataset.lang === I18N.lang) return;
+      sel.innerHTML = ''; sel.dataset.door = d.id; sel.dataset.lang = I18N.lang;
+      const opt = (host, v, label) => { const o = document.createElement('option'); o.value = v; o.textContent = label; host.appendChild(o); };
+      const n = c => TEMPLATES.filter(t => inCat(t, c)).length;
+      if (d.groups) {
+        opt(sel, 'all', `All in this door (${doorCount(d)})`);
+        d.groups().forEach(([g, cats]) => {
+          let host = sel;
+          if (g) { host = document.createElement('optgroup'); host.label = g; sel.appendChild(host); }
+          cats.filter(c => TEMPLATE_CATS.includes(c)).forEach(c => opt(host, c, d.id === 'teach' ? I18N.mark(`${teachShort(c)} (${n(c)})`) : `${c} (${n(c)})`));
+        });
+      } else {
+        opt(sel, 'all', `All categories (${TEMPLATES.length})`);
+        // the Teaching area's categories come first, in a group of their own; then the rest
+        const teach = TEMPLATE_CATS.filter(c => /^Teaching\b/.test(c));
+        if (teach.length) { const og = document.createElement('optgroup'); og.label = 'Teaching'; teach.forEach(c => opt(og, c, `${c} (${n(c)})`)); sel.appendChild(og); }
+        TEMPLATE_CATS.filter(c => !teach.includes(c)).forEach(c => opt(sel, c, `${c} (${n(c)})`));
+      }
+      if (![...sel.querySelectorAll('option')].some(o => o.value === state.paper.cat)) state.paper.cat = 'all';
       sel.value = state.paper.cat;
     }
     function renderPaperCatalog() {
@@ -36,7 +52,12 @@
       fillPaperCategories();
       patternListEl.innerHTML = '';
       const list = paperFilteredList();
-      if (!list.length) { patternListEl.innerHTML = '<p class="text-xs text-amber-100/60 p-2">No template matches. Clear the search or pick another category.</p>'; return; }
+      if (!list.length) {
+        patternListEl.innerHTML = '<p class="text-xs text-amber-100/60 p-2">No template matches. Clear the search or pick another category.</p>';
+        const q = (state.paper.search || '').trim().toLowerCase(), more = q ? TEMPLATES.filter(t => !langOk(t) && paperHay(t).includes(q) && gradeOk(t)).length : 0;
+        if (more) { const p = document.createElement('p'); p.className = 'text-xs text-amber-100/60 p-2'; p.textContent = TX('{1} more in other languages: switch them on with the language chips above.', more); patternListEl.appendChild(p); }
+        return;
+      }
       list.forEach(t => {
         const b = document.createElement('button');
         b.type = 'button';
@@ -45,8 +66,17 @@
         b.innerHTML = `<div class="tpl-top"><span>No. ${t.n}</span><span data-notr>${escapeXML(TX(t.cat).split(' ')[0].toUpperCase())}</span></div><div class="tpl-name"${t.lang ? ' data-notr' : ''}>${escapeXML(t.name)}</div>`;
         b.title = t.desc;
         b.addEventListener('click', () => selectTemplate(t.id));
-        patternListEl.appendChild(b);
+        // V8: the favourite star beside each card
+        const row = document.createElement('div'); row.className = 'tpl-row';
+        row.appendChild(b); row.appendChild(favStar(t));
+        patternListEl.appendChild(row);
       });
+      // V8: a search also tells how many sheets it found in the languages that are switched off
+      const q = (state.paper.search || '').trim().toLowerCase();
+      if (q) {
+        const more = TEMPLATES.filter(t => !langOk(t) && paperHay(t).includes(q) && gradeOk(t)).length;
+        if (more) { const p = document.createElement('p'); p.className = 'text-xs text-amber-100/60 p-2'; p.textContent = TX('{1} more in other languages: switch them on with the language chips above.', more); patternListEl.appendChild(p); }
+      }
       patternListEl.querySelector('.tpl-item.active')?.scrollIntoView?.({ block: 'nearest' });
     }
     function selectTemplate(id) {
@@ -194,6 +224,7 @@
         b.addEventListener('click', () => { try { tpl.play(getPaperParams(tpl)); } catch (e) { console.error(e); } });
         host.appendChild(b);
       }
+      host.appendChild(favPanelRow(tpl));
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
       // custom size and tile overlap appear only when they apply: rebuild on those choices
@@ -289,7 +320,7 @@
       if (canvas) canvas.style.cursor = on ? 'grab' : '';
       if (!on) { setText('hud-l1', 'Scale:'); setText('hud-l2', 'Angle/δ:'); setText('hud-l3', 'Metric/Ratio:'); setText('hud-l4', 'Mode Info:'); return; }
       setText('sidebar-left-title', 'Paper & Templates');
-      setText('catalog-count-badge', `${TEMPLATES.length} TEMPLATES`);
+      setText('catalog-count-badge', `${doorCount()} TEMPLATES`);
       fillPaperCategories();
       buildPaperControls();
     }
@@ -373,6 +404,9 @@
       if (!TEMPLATES.some(t => t.id === state.paper.id)) state.paper.id = TEMPLATES[0].id;
       selectPattern(state.patternIndex);   // resets the plate's own fields and lists
       deepAssign(state, data.state);       // then puts the saved plate fields back
+      // V8: each template's own settings, including templates not yet opened in this visit (deepAssign keeps only known keys)
+      const sv = data.state.paper && data.state.paper.vals;
+      if (sv && typeof sv === 'object') Object.keys(sv).forEach(id => { if (sv[id] && typeof sv[id] === 'object') state.paper.vals[id] = JSON.parse(JSON.stringify(sv[id])); });
       if (!PATTERNS[state.patternIndex]) state.patternIndex = 0;
       rebuildGeometry();
       renderVariationButtons();

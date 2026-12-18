@@ -99,6 +99,30 @@
           patternListEl.appendChild(btn);
         });
         if (!lissDone) addLissajous();
+        // V8 (Dave): every pattern generator in the atelier, those of the Paper & Templates lists too; choosing one opens it there
+        PATTERN_TEMPLATE_GROUPS.forEach(c => {
+          const ts = TEMPLATES.filter(t => t.cat === c && !t.lang);
+          if (!ts.length) return;
+          const hd = document.createElement('div'); hd.className = 'text-[11px] font-mono-tech uppercase tracking-wider text-amber-300/80 pt-2 pb-0.5 px-1'; hd.textContent = c; patternListEl.appendChild(hd);
+          ts.forEach(t => {
+            const btn = document.createElement('button');
+            btn.type = 'button'; btn.className = cls(false);
+            btn.innerHTML = `
+            <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
+              <span>${TX('No. {1}', t.n)}</span>
+              <span>${TX('TEMPLATE')}</span>
+            </div>
+            <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${escapeXML(t.name)}</div>`;
+            btn.addEventListener('click', () => {
+              state.paper.cat = inSection(t, state.paper.cat) ? state.paper.cat : 'all';
+              state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = '';
+              state.paper.id = t.id;
+              setStudioMode('paper');
+              selectTemplate(t.id);
+            });
+            patternListEl.appendChild(btn);
+          });
+        });
         return;
       }
 
@@ -230,7 +254,7 @@
         if (countBadge) countBadge.textContent = '6 LESSONS';
       } else if (newMode === 'generators' || newMode === 'lissajous') {
         if (leftTitle) leftTitle.textContent = 'Pattern Generators';
-        if (countBadge) countBadge.textContent = `${GENERATORS_LIST.length + 1} ENGINES`;
+        if (countBadge) countBadge.textContent = `${GENERATORS_LIST.length + 1 + TEMPLATES.filter(t => PATTERN_TEMPLATE_GROUPS.includes(t.cat) && !t.lang).length} GENERATORS`;
       } else {
         if (leftTitle) leftTitle.textContent = `${PATTERNS.length} Plates`;
         if (countBadge) countBadge.textContent = `PLATE I–${toRoman(PATTERNS.length)}`;

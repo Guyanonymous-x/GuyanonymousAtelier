@@ -10,7 +10,7 @@ import io
 import os
 import sys
 
-VERSION = '7'
+VERSION = '8'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -71,11 +71,16 @@ JS_ORDER = [
     'export.js',
     'paper-export.js',
     'braille-export.js',
+    'grades.js',
+    'doors.js',
+    'favs.js',
+    'screen.js',
     'paper-ui.js',
     'loop.js',
     'ui.js',
     'v41.js',
     'v50.js',
+    'v80.js',
 ]
 
 
@@ -119,7 +124,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v7.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v8.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

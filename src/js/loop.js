@@ -86,6 +86,7 @@
         lastSignature = sig;
         ctx.clearRect(0, 0, state.viewW, state.viewH);
         drawScene(ctx, state.viewW, state.viewH);
+        screenDirty();   // V8: the second screen redraws too
         drawLoupe();
         if (state.mode === 'paper') paperAfterDraw();
         syncNumberBoxes();

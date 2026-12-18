@@ -43,6 +43,7 @@
       const svg = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
       // the frame every overlay shares: a dialog with a title, a Close button and the Escape key, focus given back on closing
       function shell(id, title) {
+        const document = playDoc();   // V8: the second-screen window, when a puzzle is played there
         const old = document.getElementById(id); if (old) old.remove();
         const back = document.activeElement;
         const ov = mk('div', CSS.ov); ov.id = id; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', title);
@@ -187,7 +188,7 @@
           paint();
         }
         ins.forEach((inp, k) => {
-          inp.addEventListener('mousedown', () => { inp.__click = document.activeElement === inp; });
+          inp.addEventListener('mousedown', () => { inp.__click = inp.ownerDocument.activeElement === inp; });
           inp.addEventListener('click', () => { if (inp.__click) { const ws = wordsAt(k); if (ws.length > 1) { cur = ws.find(p => p !== cur) || cur; at = [...Array(cur.w.length).keys()].find(i => cellK(cur, i) === k); } } place(k); });
           inp.addEventListener('focus', () => place(k));
           inp.addEventListener('input', () => {

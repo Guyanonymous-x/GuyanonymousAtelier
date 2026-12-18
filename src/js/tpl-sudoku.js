@@ -374,6 +374,7 @@
       function play(P) {
         if (P.sdMode === 'blank') P = Object.assign({}, P, { sdMode: 'puzzle', sdLevel: { 4: '2', 6: '5', 9: '8' }[+P.sdSize || 4] });   // a puzzle of the same size
         const pzs = puzzles(P), col = P.sdCol || '#1f618d', ans = P.sdMark || '#c0392b';
+        const document = playDoc();   // V8: the second-screen window, when the sudoku is played there
         const old = document.getElementById('sudoku-play'); if (old) old.remove();
         const back = document.activeElement;
         const mk = (tag, css, text) => { const e = document.createElement(tag); if (css) e.style.cssText = css; if (text != null) e.textContent = text; return e; };

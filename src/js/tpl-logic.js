@@ -1804,6 +1804,7 @@
       function play(P) {
         if (P.lgMode === 'blank') P = Object.assign({}, P, { lgMode: 'puzzle', lgLevel: 'custom', lgDiff: 'medium' });   // a puzzle of the same size
         const pz = puzzle(P), K = pz.K, N = pz.N, col = P.lgCol || '#1f618d';
+        const document = playDoc();   // V8: the second-screen window, when the puzzle is played there
         const old = document.getElementById('logic-play'); if (old) old.remove();
         const back = document.activeElement;
         const mk = (tag, css, text) => { const e = document.createElement(tag); if (css) e.style.cssText = css; if (text != null) e.textContent = text; return e; };

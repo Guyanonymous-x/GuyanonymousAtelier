@@ -1,16 +1,19 @@
-# Guy's Atelier v7.0
+# Guy's Atelier v8.0
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v7.html` from the [v7.0 release](../../releases/latest) (or `Releases/V7/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v8.html` from the [v8.0 release](../../releases/latest) (or `Releases/V8/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
+- **Four doors:** the atelier opens on **I teach** (worksheets by subject, with K–3, 4–6, 7–9 and 10–12 grade chips, and English, French and Spanish chips for the language sheets), **I make art**, **Paper, Templates, and more**, and **Everything**. Each shows only the tools and templates you need; a sheet that suits several doors is behind each of them.
+- **Favourites:** star any template, or keep any plate, lesson or generator, with its settings. A Favourites menu with folders is at the top; export and import them to a file.
+- **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
 - **Plates & Drafting:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective Lessons.**
-- **Pattern Generators:** 38 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, mazes, wallpaper groups, fractals and aperiodic tilings.
+- **Pattern Generators:** 38 generators and harmonic labs, plus every world, maths, mandala and mosaic pattern template, including the Lissajous Lab, harmonograph, guilloché, mazes, wallpaper groups, fractals and aperiodic tilings.
 - **Paper & Templates:** 610 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
@@ -22,7 +25,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-What changed in this version: [`Releases/V7/CHANGELOG.md`](Releases/V7/CHANGELOG.md).
+What changed in this version: [`Releases/V8/CHANGELOG.md`](Releases/V8/CHANGELOG.md).
 
 ## Licence
 
@@ -47,7 +50,7 @@ Guy's Atelier is free for personal use and for a teacher's own class. Schools, s
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V7/Guyanonymous_Atelier_v7.html (offline)
+python tools/build.py          # release build: Releases/V8/Guyanonymous_Atelier_v8.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 

@@ -144,6 +144,63 @@
     body.big { font-size: 118%; }
     body.big .text-xs, body.big .text-\[11px\], body.big .text-\[10px\] { font-size: 13px !important; }
 
+    /* V8: the doors */
+    .door-off { display: none !important; }
+    .door-btn { display: flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 6px; font: 12px 'JetBrains Mono', Consolas, monospace; white-space: nowrap; }
+    .door-home { position: fixed; inset: 0; z-index: 70; background: rgba(8, 5, 3, 0.82); display: flex; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+    .door-home.hidden { display: none; }
+    .door-home-card { position: relative; background: #261910; border: 1px solid rgba(231, 201, 124, 0.6); border-radius: 14px; padding: 22px 24px; width: min(56rem, 96vw); color: #f3e4c3; }
+    .door-home-card h2 { font: 600 20px 'Cinzel', Georgia, serif; color: #f2c96a; letter-spacing: 0.05em; margin-bottom: 6px; }
+    .door-home-intro, .door-home-note { font-size: 13px; color: rgba(243, 228, 195, 0.8); }
+    .door-home-note { margin-top: 12px; font-size: 12px; color: rgba(243, 228, 195, 0.6); }
+    .door-home-close { position: absolute; top: 10px; right: 10px; padding: 2px 9px; border-radius: 6px; }
+    .door-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 12px; margin-top: 14px; }
+    .door-card { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 18px 12px; border-radius: 12px;
+      border: 1px solid rgba(212, 172, 92, 0.45); background: linear-gradient(180deg, #4b3520 0%, #312113 100%); color: #f3e4c3; cursor: pointer; }
+    .door-card:hover, .door-card.active { border-color: #e7c97c; background: linear-gradient(180deg, #5c4226 0%, #3a2816 100%); }
+    .door-icon { font-size: 30px; line-height: 1; }
+    .door-name { font: 600 15px 'Cinzel', Georgia, serif; color: #f2c96a; }
+    .door-desc { font-size: 12px; color: rgba(243, 228, 195, 0.8); }
+    .door-count { font: 11px 'JetBrains Mono', Consolas, monospace; color: #e0b860; }
+    .grade-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+    .grade-chips.hidden { display: none; }
+    .grade-label { font: 11px 'JetBrains Mono', Consolas, monospace; color: #e0b860; margin-right: 2px; }
+    .grade-chip { font: 11px 'JetBrains Mono', Consolas, monospace; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(212, 172, 92, 0.45); background: rgba(12, 8, 5, 0.5); color: #f3e4c3; }
+    .grade-chip.active { background: rgba(198, 152, 67, 0.35); border-color: #e7c97c; color: #fff3d6; }
+    .top-tools { display: flex; align-items: center; gap: 6px; }
+    .fav-wrap { position: relative; }
+    .fav-count { font-size: 10px; color: #e0b860; }
+    .fav-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 65; width: min(26rem, 92vw); max-height: 70vh; overflow-y: auto; background: #261910;
+      border: 1px solid rgba(231, 201, 124, 0.6); border-radius: 10px; padding: 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); color: #f3e4c3; }
+    .fav-menu.hidden { display: none; }
+    .fav-menu-head { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .fav-small { font: 11px 'JetBrains Mono', Consolas, monospace; padding: 3px 8px; border-radius: 6px; }
+    .fav-list { display: flex; flex-direction: column; gap: 4px; }
+    .fav-folder { font: 11px 'JetBrains Mono', Consolas, monospace; color: #e0b860; text-transform: uppercase; letter-spacing: 0.05em; padding: 6px 2px 2px; }
+    .fav-item { display: flex; align-items: center; gap: 4px; border: 1px solid rgba(184, 140, 58, 0.2); border-radius: 8px; background: rgba(12, 8, 5, 0.5); padding: 3px 4px; }
+    .fav-open { flex: 1; text-align: left; min-width: 0; padding: 2px 4px; }
+    .fav-open .fav-name { display: block; font: 600 13px 'Cinzel', Georgia, serif; line-height: 1.2; overflow-wrap: anywhere; }
+    .fav-open .fav-kind { display: block; font: 10px 'JetBrains Mono', Consolas, monospace; color: #e0b860; }
+    .fav-open:hover .fav-name { color: #fff3d6; }
+    .fav-act { font: 11px 'JetBrains Mono', Consolas, monospace; padding: 2px 6px; border-radius: 5px; border: 1px solid rgba(184, 140, 58, 0.3); background: transparent; color: #f3e4c3; }
+    .fav-act:hover { border-color: #e7c97c; }
+    .fav-empty, .fav-note { font-size: 12px; color: rgba(243, 228, 195, 0.65); }
+    .fav-note { margin-top: 8px; font-size: 11px; }
+    .tpl-row { position: relative; }
+    .tpl-row .tpl-item { padding-right: 30px; }
+    .fav-star { position: absolute; right: 6px; bottom: 5px; font-size: 16px; line-height: 1; color: rgba(231, 201, 124, 0.55); background: none; border: 0; padding: 2px; }
+    .fav-star:hover, .fav-star.on { color: #ffd76a; }
+    .fav-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .fav-panel-btn { font: 11px 'JetBrains Mono', Consolas, monospace; padding: 3px 8px; border-radius: 6px; }
+    .fav-panel-btn.on { border-color: #e7c97c; color: #ffd76a; }
+    body.hc .fav-menu, body.hc .fav-item { background: #000 !important; border-color: #ffd76a !important; color: #fff !important; }
+    body.hc .fav-star { color: #ffd76a !important; }
+    /* V8: the lesson card in a narrow middle column: its text above its buttons (the sm: classes go by the window, not the column) */
+    #step-guide-card.card-narrow { flex-direction: column !important; align-items: stretch !important; }
+    #step-guide-card.card-narrow > :last-child { align-self: flex-end !important; }
+    body.hc .door-card, body.hc .door-home-card, body.hc .grade-chip { background: #000 !important; border-color: #ffd76a !important; color: #fff !important; }
+    body.hc .grade-chip.active, body.hc .door-card.active { background: #ffd76a !important; color: #000 !important; }
+
     @media print {
       body * { visibility: hidden; }
       #print-area, #print-area * { visibility: visible; pointer-events: none; }
