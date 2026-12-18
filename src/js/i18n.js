@@ -291,7 +291,7 @@
       function isoDate(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
 
       /* ---------- the page: text nodes and tooltips ---------- */
-      const ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+      const ATTRS = ['title', 'placeholder', 'aria-label', 'alt', 'label']; // label: the Teaching group in the category menu (V6.1)
       const textRec = new WeakMap(), attrRec = new WeakMap();
       const SKIP = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'CODE', 'PRE', 'NOSCRIPT']);
       function skipEl(el) {

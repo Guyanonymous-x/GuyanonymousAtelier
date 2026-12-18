@@ -519,7 +519,8 @@
         pSel('wlFont', 'Letters', 'hand', [['hand', 'Printing (as taught)'], ['type', 'Typeface']]), pLen('wlSize', 'Letter size (baseline to midline)', 4, 2, 30), pBool('wlNum', 'Number the words', true), pBool('nameLine', 'Name and date line', false)]),
       (g, P, A0, lp, { pageIdx }) => {
         const A = hwNameLine(g, P, A0), words = wordsFor(P), style = hwStyleOf(P, 'print');
-        g.text(wordListName(P), A.x, A.y + 5, { size: 5, bold: true }); const B = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 };
+        const wn = wordListName(P), wnW = g.textWidth(wn, 5) * 1.1; // bold runs about a tenth wider
+        g.text(wn, A.x, A.y + 5, { size: wnW > A.w ? 5 * A.w / wnW : 5, bold: true }); const B = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 };
         const u = P.wlSize;
         if (P.wlLayout === 'cards') {
           const cw = B.w / P.wlCols, chh = Math.max(u * 5, 25), rows = Math.floor(B.h / chh), per = rows * P.wlCols, mine = words.slice(pageIdx * per, (pageIdx + 1) * per);
@@ -537,7 +538,10 @@
           const c = Math.floor(i / rows), r = i % rows, x = B.x + c * cw, y = B.y + r * rowH, base = y + rowH * 0.7, k = pageIdx * per + i + 1;
           g.rect(x + 1, base - 3.6, 3.6, 3.6, { c: '#777777', w: 0.2 });
           let tx = x + 7; if (P.wlNum) { g.text(k + '.', tx + 5, base, { size: 2.6, align: 'right', c: '#888888' }); tx += 7; }
-          if (P.wlFont === 'hand') hwDrawWord(g, P, w, 'print', style, tx, base, u, 'solid', { w: Math.max(0.3, u * 0.12) }); else g.text(w, tx, base, { size: u * 2.2 });
+          // a word too long for its column (the Word Collections' very long words) is drawn smaller to fit
+          const room = x + cw - tx - 2;
+          if (P.wlFont === 'hand') { const uu = Math.min(u, room / Math.max(1, hwWord(w, 'print', style).w)); hwDrawWord(g, P, w, 'print', style, tx, base, uu, 'solid', { w: Math.max(0.3, uu * 0.12) }); }
+          else { const tw = g.textWidth(w, u * 2.2); g.text(w, tx, base, { size: tw > room ? u * 2.2 * room / tw : u * 2.2 }); }
         });
         return `${words.length} words; ${mine.length} on this page.`;
       }, { pages: P => { const n = wordsFor(P).length, H = hwAreaH(P) - 9, u = P.wlSize; const per = P.wlLayout === 'cards' ? Math.floor(H / Math.max(u * 5, 25)) * P.wlCols : Math.floor(H / Math.max(u * 3.2, 7)) * P.wlCols; return Math.max(1, Math.ceil(n / Math.max(1, per))); } });
@@ -646,8 +650,8 @@
     const ansCol0 = P => P.mono ? '#000000' : P.ansCol;
     function mathGrid(g, P, A, probs, key, ansCol, pageIdx, all, sheetInfo) {
       // square size and width come from every sheet, so all pages of a set match
-      const nc = all.reduce((m, p) => Math.max(m, mathNeed(p).cols), 0);
-      const rowsOf = list => { const rn = []; list.forEach((p, i) => { const r = Math.floor(i / P.mCols); rn[r] = Math.max(rn[r] || 0, mathNeed(p).rows); }); return rn; };
+      const pT = P.gPadT || 0, pB = P.gPadB || 0, pR = P.gPadR || 0, nc0 = all.reduce((m, p) => Math.max(m, mathNeed(p).cols), 0), nc = nc0 + pR;
+      const rowsOf = list => { const rn = []; list.forEach((p, i) => { const r = Math.floor(i / P.mCols); rn[r] = Math.max(rn[r] || 0, mathNeed(p).rows + pT + pB); }); return rn; };
       const per = P.mCols * P.mRows; let tallest = 1;
       for (let s0 = 0; s0 < all.length; s0 += per) tallest = Math.max(tallest, rowsOf(all.slice(s0, s0 + per)).reduce((a, b) => a + b, 0));
       // each row of boxes is only as tall as its problems need
@@ -662,13 +666,13 @@
       const blkW = nc * q;
       if (P.groupRows) for (let r0 = 0; r0 < rowN.length; r0 += P.groupRows) g.rect(A.x, A.y + rowY[r0] * q, P.mCols * blkW, (rowY[Math.min(rowN.length, r0 + P.groupRows)] - rowY[r0]) * q, { c: '#666666', w: 0.4 });
       probs.forEach((p, i) => {
-        const r = Math.floor(i / P.mCols), X = A.x + (i % P.mCols) * blkW, Y = A.y + rowY[r] * q, blkH = rowN[r] * q;
-        g.rect(X, Y, blkW, blkH, { c: '#8fb1d6', w: 0.3 });
-        g.text(String(p.no) + '.', X + 0.6, Y + q * 0.62, { size: Math.min(fs * 0.55, 3.2), c: '#888888' });
+        const r = Math.floor(i / P.mCols), X = A.x + (i % P.mCols) * blkW, Y0 = A.y + rowY[r] * q, Y = Y0 + pT * q, blkH = rowN[r] * q;
+        g.rect(X, Y0, blkW, blkH, { c: '#8fb1d6', w: 0.3 });
+        g.text(String(p.no) + '.', X + 0.6, Y0 + q * 0.62, { size: Math.min(fs * 0.55, 3.2), c: '#888888' });
         const la = String(p.a).length, lb = String(p.b).length;
         if (p.op === 'div') {
           // centred across the box: quotient in the top row, divisor and dividend on the second row, then two rows per digit for the working
-          const wq = Math.max(la, String(p.ans).length), wd = lb + 1 + wq + (p.rem ? 3 : 0), l0 = Math.floor((nc - wd) / 2);
+          const wq = Math.max(la, String(p.ans).length), wd = lb + 1 + wq + (p.rem ? 3 : 0), l0 = Math.floor((nc0 - wd) / 2);
           const dv0 = l0 + lb + 1, dvR = dv0 + wq - 1, bx = X + dv0 * q;
           rowStr(p.b, dv0 - 2, 1, X, Y); rowStr(p.a, dvR, 1, X, Y);
           g.hline(bx, X + (dvR + 1) * q, Y + 1 * q, { c: P.ink, w: 0.5 });
@@ -677,7 +681,7 @@
           return;
         }
         // centred across the box: carries in the top row, first number on the second row, operator and second number on the third, rule, answer (or partial products)
-        const wUse = Math.max(la, lb + 1, String(p.ans).length, p.op === 'mul' && lb > 1 ? la + lb : 0), Rc = Math.floor((nc - wUse) / 2) + wUse - 1;
+        const wUse = Math.max(la, lb + 1, String(p.ans).length, p.op === 'mul' && lb > 1 ? la + lb : 0), Rc = Math.floor((nc0 - wUse) / 2) + wUse - 1;
         rowStr(p.a, Rc, 1, X, Y); rowStr(p.b, Rc, 2, X, Y); dig(OPS[p.op], Rc - Math.max(la, lb), 2, X, Y);
         const left = Rc - Math.max(la, lb);
         rule(left, Rc, 3, X, Y);
@@ -701,7 +705,9 @@
         pInt('fixB', 'Always use this second number (0 = off; e.g. 7 for the 7 times table)', 0, 0, 1000),
         pSel('regroup', 'Regrouping (carrying / borrowing)', 'any', [['any', 'Either'], ['none', 'Never'], ['must', 'Always']]),
         pBool('remainders', 'Division: allow remainders', false), pBool('negatives', 'Subtraction: allow answers below zero', false),
-        pSel('mLayout', 'Layout', 'vertical', [['vertical', 'Stacked (column) form'], ['grid', 'Squared grid: one digit per square, room for all the working'], ['horizontal', 'In a line (a + b = __)']]),
+        Object.assign(pSel('mLayout', 'Layout', 'vertical', [['vertical', 'Stacked (column) form'], ['grid', 'Squared grid: one digit per square, room for all the working'], ['horizontal', 'In a line (a + b = __)']]), { rebuild: true }),
+        // more blank squares around each problem, for more room or another method of working
+        ...[pInt('gPadT', 'Blank rows of squares at the top', 0, 0, 10), pInt('gPadB', 'Blank rows of squares at the bottom', 0, 0, 10), pInt('gPadR', 'Blank columns of squares on the right', 0, 0, 10)].map(p => Object.assign(p, { on: P => P.mLayout === 'grid' })),
         pInt('mTotal', 'Total number of problems (0 = one page full; more than a page full adds pages)', 0, 0, 500), pInt('mCols', 'Problems across (per page)', 4, 1, 8), pInt('mRows', 'Problems down (per page)', 5, 1, 15), pInt('groupRows', 'Box every this many rows (0 = no boxes)', 0, 0, 15),
         pLen('mSize', 'Number size', 6, 3, 14), pInt('mseed', 'Problem set number (change for a new set)', 1, 1, 99999), pBool('answers', 'Add an answer key page', true),
         pBool('nameLine', 'Name, date and score line', true), pText('heading', 'Heading', ''), MONO, pCol('ansCol', 'Answer-key colour', '#c0392b')],

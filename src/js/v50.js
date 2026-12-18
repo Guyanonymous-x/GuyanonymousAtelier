@@ -134,7 +134,7 @@
           close();
           if (state.mode !== 'paper') setStudioMode('paper');
           const tpl = TEMPLATES.find(t => t.id === 'platonic-nets'); if (!tpl) return;
-          if (state.paper.cat !== 'all' && state.paper.cat !== tpl.cat) state.paper.cat = 'all';
+          if (!inCat(tpl, state.paper.cat)) state.paper.cat = 'all';
           setPaperParam(tpl, 'plat', st.key); selectTemplate(tpl.id); syncFigureButton();
         });
         body.querySelector('[data-png]').addEventListener('click', () => {

@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=paper|i18n|v41]
+// Usage: node tools/test.js <built.html> [--only=paper|i18n|v41] [--range=600-679 (paper: only those template numbers)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -229,13 +229,24 @@ if (!only || only === 'paper') {
     return { ops: rec.ops, info, pages: pageCount(tpl, P), dims: pageDims(P) };
   };`);
   let variants = 0;
-  for (const id of ids) {
+  // V7: --range=600-679 draws only the templates numbered in that range (helpers test their own work quickly)
+  const range = (process.argv.find(a => a.startsWith('--range=')) || '').slice(8).split('-').map(Number);
+  const drawIds = range.length === 2 ? ids.filter((id, i) => numbers[i] >= range[0] && numbers[i] <= range[1]) : ids;
+  for (const id of drawIds) {
     const params = run(`TEMPLATES.find(t => t.id === ${JSON.stringify(id)}).params`);
     const tries = [{}];
     for (const p of params) {
       if (p.type === 'sel') p.options.forEach(o => tries.push({ [p.k]: o[0] }));
       else if (p.type === 'bool') tries.push({ [p.k]: !p.def });
       else if (p.type === 'num' || p.type === 'len') tries.push({ [p.k]: p.min }, { [p.k]: p.max });
+      // V6.1 word picker: a ready-made list with every word unticked, and with only its first word unticked
+      else if (p.type === 'wordpick') {
+        const lp = params.find(q => q.k === 'list'), L = lp && (lp.options.find(o => o[0] !== 'custom' && !/^my:/.test(o[0])) || [])[0];
+        // a template with its own lists (the spelling book) gives the picker's words itself
+        const over = L ? { list: L } : {};
+        const all = run(`(() => { const t = TEMPLATES.find(t => t.id === ${JSON.stringify(id)}), P = Object.assign(templateDefaults(t), ${JSON.stringify(over)}); return t.params.find(q => q.k === ${JSON.stringify(p.k)}).words(P); })()`);
+        if (all.length) tries.push(Object.assign({ [p.k]: all.join(', ') }, over), Object.assign({ [p.k]: all.slice(0, 1).join(', ') }, over));
+      }
     }
     tries.push({ orient: 'landscape' }, { page: 'A6' }, { header: 'full', ruler: true, footer: true }, { units: 'in' });
     for (const over of tries) {

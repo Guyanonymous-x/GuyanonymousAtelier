@@ -9,6 +9,8 @@
       const HEAD = def => [pText('sheetTitle', 'Title', def), pBool('nameLine', 'Name and date line', true)];
       const KEY = pBool('key', 'Add an answer-key page', true);
       const SEED = pInt('seed', 'Shuffle number (new problems)', 1, 1, 9999);
+      // more blank squares around each problem, for more room or another method of working
+      const PAD = [pInt('gPadT', 'Blank rows of squares at the top', 0, 0, 10), pInt('gPadB', 'Blank rows of squares at the bottom', 0, 0, 10), pInt('gPadR', 'Blank columns of squares on the right', 0, 0, 10)];
       const keyPages = P => P.key ? 2 : 1, isKey = (P, i) => P.key && i === 1;
       const ink = P => P.ink2 || '#3f75a6';
       const ri = (r, a, b) => a + Math.floor(r() * (b - a + 1));
@@ -54,26 +56,26 @@
       defTemplate(381, 'column-grid', 'Column addition, subtraction and multiplication on squares', CAT,
         'Problems written on squared paper, one digit to a square, so place values line up. Choose the operation and the number of digits; the key page writes the answers in.',
         HEAD('Column practice').concat([pSel('cwOp', 'Operation', '+', [['+', 'Addition'], ['−', 'Subtraction'], ['×', 'Multiplication'], ['mixed', 'Mixed']]), pInt('dA', 'Digits in the top number', 3, 1, 6), pInt('dB', 'Digits in the bottom number', 3, 1, 6),
-          pLen('sq', 'Square size', 7, 4, 14, 0.5), pInt('cwMax', 'Problems (most that fit)', 12, 1, 40), pBool('carry', 'A row for carrying and borrowing', true), SEED, KEY]),
+          pLen('sq', 'Square size', 7, 4, 14, 0.5), pInt('cwMax', 'Problems (most that fit)', 12, 1, 40), pBool('carry', 'A row for carrying and borrowing', true), ...PAD, SEED, KEY]),
         (g, P, A0, local, { pageIdx }) => {
           const key = isKey(P, pageIdx), A = top(g, P, A0, key ? '(answer key)' : ''), r = makeRng(P.seed * 733 + 3), s = P.sq;
           const probs = Array.from({ length: P.cwMax }, () => colProblem(r, P)), W = Math.max(...probs.map(p => String(p.ans).length), P.dA, P.dB);
-          const rowsFor = p => (P.carry ? 1 : 0) + 2 + (p.op === '×' && p.b >= 10 ? String(p.b).length + 1 : 1);
-          const bw = (W + 1.6) * s, gap = s * 0.8, per = Math.max(1, Math.floor((A.w + gap) / (bw + gap))), ox = A.x + (A.w - (per * (bw + gap) - gap)) / 2, place = [];
+          const pT = P.gPadT || 0, pB = P.gPadB || 0, pR = P.gPadR || 0, rowsFor = p => pT + pB + (P.carry ? 1 : 0) + 2 + (p.op === '×' && p.b >= 10 ? String(p.b).length + 1 : 1);
+          const bw = (W + 1.6 + pR) * s, gap = s * 0.8, per = Math.max(1, Math.floor((A.w + gap) / (bw + gap))), ox = A.x + (A.w - (per * (bw + gap) - gap)) / 2, place = [];
           for (let i = 0, y = A.y; i < probs.length; i += per) { const row = probs.slice(i, i + per), rh = Math.max(...row.map(rowsFor)) * s; if (y + rh > A.y + A.h + 0.01) break; row.forEach((p, j) => place.push([ox + j * (bw + gap), y])); y += rh + gap * 1.6; }
           const L = { per: place.length };
           probs.slice(0, L.per).forEach((p, i) => {
-            const [x0, y0] = place[i], cols = W + 1, rows = rowsFor(p);
+            const [x0, y0] = place[i], cols = W + 1 + pR, rc = W + 1, rows = rowsFor(p);
             g.text(`${i + 1}.`, x0, y0 + s * 0.7, { size: Math.min(3.2, s * 0.4), c: '#888888' });
             const gx = x0 + s * 0.6, gy = y0;
             for (let c = 0; c <= cols; c++) g.line(gx + c * s, gy, gx + c * s, gy + rows * s, { c: '#c9d6e3', w: 0.15 });
             for (let k = 0; k <= rows; k++) g.line(gx, gy + k * s, gx + cols * s, gy + k * s, { c: '#c9d6e3', w: 0.15 });
             const put = (str, row, col) => [...String(str)].reverse().forEach((d, k) => g.text(d, gx + (col - k - 0.5) * s, gy + (row + 0.55) * s, { size: s * 0.62, align: 'center', base: 'middle', c: col === undefined ? P.textCol : P.textCol }));
-            let row = P.carry ? 1 : 0;
-            put(p.a, row, cols); row++; put(p.b, row, cols); g.text(p.op, gx + 0.5 * s, gy + (row + 0.55) * s, { size: s * 0.62, align: 'center', base: 'middle', c: P.textCol }); row++;
-            g.line(gx + 0.2 * s, gy + row * s, gx + cols * s - 0.2 * s, gy + row * s, { c: P.textCol, w: 0.45 });
-            if (p.op === '×' && p.b >= 10) { const rowsP = String(p.b).length; if (key) [...String(p.b)].reverse().forEach((d, k) => put(p.a * +d, row + k, cols - k)); row += rowsP; g.line(gx + 0.2 * s, gy + row * s, gx + cols * s - 0.2 * s, gy + row * s, { c: P.textCol, w: 0.45 }); }
-            if (key) [...String(p.ans)].reverse().forEach((d, k) => g.text(d, gx + (cols - k - 0.5) * s, gy + (row + 0.55) * s, { size: s * 0.62, align: 'center', base: 'middle', c: KEYC }));
+            let row = pT + (P.carry ? 1 : 0);
+            put(p.a, row, rc); row++; put(p.b, row, rc); g.text(p.op, gx + 0.5 * s, gy + (row + 0.55) * s, { size: s * 0.62, align: 'center', base: 'middle', c: P.textCol }); row++;
+            g.line(gx + 0.2 * s, gy + row * s, gx + rc * s - 0.2 * s, gy + row * s, { c: P.textCol, w: 0.45 });
+            if (p.op === '×' && p.b >= 10) { const rowsP = String(p.b).length; if (key) [...String(p.b)].reverse().forEach((d, k) => put(p.a * +d, row + k, rc - k)); row += rowsP; g.line(gx + 0.2 * s, gy + row * s, gx + rc * s - 0.2 * s, gy + row * s, { c: P.textCol, w: 0.45 }); }
+            if (key) [...String(p.ans)].reverse().forEach((d, k) => g.text(d, gx + (rc - k - 0.5) * s, gy + (row + 0.55) * s, { size: s * 0.62, align: 'center', base: 'middle', c: KEYC }));
           });
           return `${L.per} problems${L.per < P.cwMax ? ` (${P.cwMax - L.per} did not fit; use smaller squares)` : ''}.`;
         }, { pages: keyPages });
@@ -81,33 +83,34 @@
       /* ---------- 382 long division ---------- */
       defTemplate(382, 'long-division', 'Long division frames', CAT,
         'Division brackets with the dividend written in and a grid of squares underneath for the working. Choose the digits; answers can be exact or have remainders.',
-        HEAD('Long division').concat([pInt('ldDigits', 'Digits in the dividend', 3, 2, 6), pInt('ldDivisor', 'Digits in the divisor', 1, 1, 2), pBool('ldRem', 'Allow remainders', false), pSel('ldPer', 'Problems per page', '6', [['4', '4'], ['6', '6'], ['8', '8']]), SEED, KEY]),
+        HEAD('Long division').concat([pInt('ldDigits', 'Digits in the dividend', 3, 2, 6), pInt('ldDivisor', 'Digits in the divisor', 1, 1, 2), pBool('ldRem', 'Allow remainders', false), pSel('ldPer', 'Problems per page', '6', [['4', '4'], ['6', '6'], ['8', '8']]), ...PAD, SEED, KEY]),
         (g, P, A0, local, { pageIdx }) => {
+          const pT = P.gPadT || 0, pB = P.gPadB || 0, pR = P.gPadR || 0;
           const key = isKey(P, pageIdx), A = top(g, P, A0, key ? '(answer key)' : ''), r = makeRng(P.seed * 457 + 11), n = +P.ldPer, cols = 2, rows = Math.ceil(n / cols), cw = A.w / cols, ch = A.h / rows;
           for (let i = 0; i < n; i++) {
             const dv = P.ldDivisor === 1 ? ri(r, 2, 9) : ri(r, 11, 99); let dd = ri(r, Math.pow(10, P.ldDigits - 1), Math.pow(10, P.ldDigits) - 1);
             if (!P.ldRem) { dd -= dd % dv; if (dd < Math.pow(10, P.ldDigits - 1)) dd += dv; }
             const q = Math.floor(dd / dv), rem = dd % dv, x0 = A.x + (i % cols) * cw + 4, y0 = A.y + Math.floor(i / cols) * ch + 2, ds = String(dd), dvs = String(dv);
             if (langNow() === 'fr') { // as taught in Quebec: dividend on the left, divisor to the right of the bar, quotient under the divisor
-              const rc = Math.max(dvs.length, ds.length) + 1, s = Math.min(8, (cw - 10) / (ds.length + rc + 1.4), (ch - 6) / (2 * ds.length + 2)), gx = x0 + s * 1.4, gy = y0 + s * 0.4;
-              const gr = Math.min(2 * ds.length + 1, Math.floor((ch - s * 1.5) / s)), vx = gx + ds.length * s, gc = ds.length + rc, dig = (t, x, y, c, sz) => g.text(t, x, y, { size: sz || s * 0.62, align: 'center', base: 'middle', c });
+              const rc = Math.max(dvs.length, ds.length) + 1, s = Math.min(8, (cw - 10) / (ds.length + rc + 1.4 + pR), (ch - 6) / (2 * ds.length + 2 + pT + pB)), gx = x0 + s * 1.4, gy = y0 + s * (0.4 + pT);
+              const gr = Math.min(2 * ds.length + 1 + pB, Math.floor((ch - s * (1.5 + pT)) / s)), vx = gx + ds.length * s, gc = ds.length + rc + pR, dig = (t, x, y, c, sz) => g.text(t, x, y, { size: sz || s * 0.62, align: 'center', base: 'middle', c });
               g.text(`${i + 1}.`, x0, y0 + 3, { size: 3, c: '#888888' });
-              for (let c = 0; c <= gc; c++) g.line(gx + c * s, gy, gx + c * s, gy + gr * s, { c: '#c9d6e3', w: 0.15 });
-              for (let k = 0; k <= gr; k++) g.line(gx, gy + k * s, gx + gc * s, gy + k * s, { c: '#c9d6e3', w: 0.15 });
+              for (let c = 0; c <= gc; c++) g.line(gx + c * s, gy - pT * s, gx + c * s, gy + gr * s, { c: '#c9d6e3', w: 0.15 });
+              for (let k = -pT; k <= gr; k++) g.line(gx, gy + k * s, gx + gc * s, gy + k * s, { c: '#c9d6e3', w: 0.15 });
               g.line(vx, gy - s * 0.15, vx, gy + gr * s, { c: P.textCol, w: 0.5 }); g.line(vx, gy + s, vx + rc * s, gy + s, { c: P.textCol, w: 0.5 });
               ds.split('').forEach((d, k) => dig(d, gx + (k + 0.5) * s, gy + s * 0.58, P.textCol));
               dvs.split('').forEach((d, k) => dig(d, vx + (k + 0.5) * s, gy + s * 0.58, P.textCol));
               if (key) { String(q).split('').forEach((d, k) => dig(d, vx + (k + 0.5) * s, gy + s * 1.58, KEYC)); if (rem) g.text(I18N.mark(`reste ${rem}`), vx + s * 0.3, gy + s * 2.58, { size: s * 0.5, base: 'middle', c: KEYC }); }
               continue;
             }
-            const s = Math.min(8, (cw - 14) / (ds.length + dvs.length + 3), (ch - 6) / (2 * ds.length + 2)), gx = x0 + (dvs.length + 1.2) * s, gy = y0 + s * 1.2;
+            const s = Math.min(8, (cw - 14) / (ds.length + dvs.length + 3 + pR), (ch - 6) / (2 * ds.length + 2 + pT + pB)), gx = x0 + (dvs.length + 1.2) * s, gy = y0 + s * (1.2 + pT);
             g.text(`${i + 1}.`, x0, y0 + 3, { size: 3, c: '#888888' });
-            const gc = ds.length + 1, gr = Math.min(2 * ds.length + 1, Math.floor((ch - s * 2.5) / s));
-            for (let c = 0; c <= gc; c++) g.line(gx + c * s, gy - s, gx + c * s, gy + gr * s, { c: '#c9d6e3', w: 0.15 });
-            for (let k = -1; k <= gr; k++) g.line(gx, gy + k * s, gx + gc * s, gy + k * s, { c: '#c9d6e3', w: 0.15 });
+            const gc = ds.length + 1 + pR, gr = Math.min(2 * ds.length + 1 + pB, Math.floor((ch - s * (2.5 + pT)) / s));
+            for (let c = 0; c <= gc; c++) g.line(gx + c * s, gy - (1 + pT) * s, gx + c * s, gy + gr * s, { c: '#c9d6e3', w: 0.15 });
+            for (let k = -1 - pT; k <= gr; k++) g.line(gx, gy + k * s, gx + gc * s, gy + k * s, { c: '#c9d6e3', w: 0.15 });
             dvs.split('').forEach((d, k) => g.text(d, gx - (dvs.length - k) * s - 0.6 * s + s * 0.5, gy + s * 0.58, { size: s * 0.62, align: 'center', base: 'middle', c: P.textCol }));
             const pts = []; for (let k = 0; k <= 10; k++) { const t = k / 10; pts.push([gx - 0.15 * s + Math.sin(t * Math.PI) * s * 0.28, gy + t * s * 1.02]); } g.poly(pts, { c: P.textCol, w: 0.5 }, false);
-            g.line(gx - 0.15 * s, gy, gx + gc * s, gy, { c: P.textCol, w: 0.5 });
+            g.line(gx - 0.15 * s, gy, gx + (gc - pR) * s, gy, { c: P.textCol, w: 0.5 });
             ds.split('').forEach((d, k) => g.text(d, gx + (k + 0.5) * s, gy + s * 0.58, { size: s * 0.62, align: 'center', base: 'middle', c: P.textCol }));
             if (key) { String(q).split('').reverse().forEach((d, k) => g.text(d, gx + (ds.length - k - 0.5) * s, gy - s * 0.42, { size: s * 0.62, align: 'center', base: 'middle', c: KEYC })); if (rem) g.text(`r ${rem}`, gx + (ds.length + 0.3) * s, gy - s * 0.42, { size: s * 0.5, base: 'middle', c: KEYC }); }
           }
@@ -268,5 +271,7 @@
             if (key) g.poly([[ox + s / 2, oy - 0.5]].concat(Z.path.map(c => [ox + (c % mc + 0.5) * s, oy + (Math.floor(c / mc) + 0.5) * s])).concat([[ox + (mc - 0.5) * s, oy + mr * s + 0.5]]), { c: KEYC, w: Math.max(0.4, s * 0.18) }, false);
           }
           return `${per} maze${per > 1 ? 's' : ''} of ${mc} × ${mr}.`;
-        }, { pages: keyPages });
+        }, { pages: keyPages,
+          // V6.1: the same mazes, played on screen (tpl-puzplay.js)
+          play: P => { const lv = { 1: [6, 8], 2: [12, 16], 3: [20, 26], 4: [30, 40] }, [mc, mr] = P.mzLevel === 'own' ? [P.mzCols, P.mzRows] : lv[P.mzLevel]; PUZPLAY.maze(P, [...Array(P.mzPer).keys()].map(m => ({ cols: mc, rows: mr, Z: maze(mc, mr, P.seed + m * 101) }))); } });
     })();

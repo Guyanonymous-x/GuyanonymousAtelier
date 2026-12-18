@@ -12,7 +12,7 @@
     /* ---------------- catalog ---------------- */
     function paperFilteredList() {
       const q = (state.paper.search || '').trim().toLowerCase();
-      return TEMPLATES.filter(t => (state.paper.cat === 'all' || t.cat === state.paper.cat) &&
+      return TEMPLATES.filter(t => inCat(t, state.paper.cat) &&
         (!q || paperHay(t).includes(q)));
     }
     // the text a search looks in: the English and, in French or Spanish, the translation as well
@@ -25,7 +25,10 @@
       if (!sel || sel.options.length) return;
       const add = (v, label) => { const o = document.createElement('option'); o.value = v; o.textContent = label; sel.appendChild(o); };
       add('all', `All categories (${TEMPLATES.length})`);
-      TEMPLATE_CATS.forEach(c => add(c, `${c} (${TEMPLATES.filter(t => t.cat === c).length})`));
+      // the Teaching area's categories come first, in a group of their own; then the rest
+      const label = c => `${c} (${TEMPLATES.filter(t => inCat(t, c)).length})`, teach = TEMPLATE_CATS.filter(c => /^Teaching\b/.test(c));
+      if (teach.length) { const og = document.createElement('optgroup'); og.label = 'Teaching'; teach.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = label(c); og.appendChild(o); }); sel.appendChild(og); }
+      TEMPLATE_CATS.filter(c => !teach.includes(c)).forEach(c => add(c, label(c)));
       sel.value = state.paper.cat;
     }
     function renderPaperCatalog() {
@@ -135,7 +138,8 @@
         const s = document.createElement('select'); s.className = 'pp-select'; s.setAttribute('aria-label', p.label);
         p.options.forEach(([val, label]) => { const o = document.createElement('option'); o.value = val; o.textContent = label; s.appendChild(o); });
         s.value = v;
-        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild));
+        // a new word list redraws the panel, so the word picker shows that list's words
+        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild || (p.k === 'list' && (tpl.params || []).some(q => q.type === 'wordpick'))));
         wrap.appendChild(s);
       } else if (p.type === 'bool') {
         wrap.innerHTML = `<label class="pp-check"><input type="checkbox" class="accent-amber-500"${v ? ' checked' : ''}> <span>${escapeXML(p.label)}</span></label>`;
@@ -148,6 +152,19 @@
         const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? TX(v) : v); // an untouched default is shown in the app's language t.setAttribute('aria-label', p.label);
         t.addEventListener('input', () => paperChange(tpl, p.k, t.value, false));
         wrap.appendChild(t);
+      } else if (p.type === 'wordpick') {
+        // V6.1: a tick box for each word of the chosen list; the unticked words are saved (as text) in this setting
+        const all = [...new Set((p.words(P) || []).map(String))], key = w => w.trim().toLocaleLowerCase();
+        const off = new Set(String(v || '').split(/[,\n;]+/).map(key).filter(Boolean));
+        wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span><span class="pp-unit"></span></div>`;
+        const count = wrap.firstChild.lastChild, row = document.createElement('div'); row.style.cssText = 'display:flex;gap:6px;margin:2px 0 4px';
+        const box = document.createElement('div'); box.style.cssText = 'max-height:13rem;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 8px;font-size:12px;border:1px solid rgba(128,128,128,.35);border-radius:4px;padding:4px';
+        const ticks = all.map(w => { const l = document.createElement('label'); l.style.cssText = 'display:flex;gap:4px;align-items:center;min-width:0'; const c = document.createElement('input'); c.type = 'checkbox'; c.checked = !off.has(key(w)); const s = document.createElement('span'); s.textContent = w; s.style.cssText = 'overflow:hidden;text-overflow:ellipsis;white-space:nowrap'; l.append(c, s); box.appendChild(l); return [w, c]; });
+        const save = () => { const out = ticks.filter(([, c]) => !c.checked).map(([w]) => w); count.textContent = `${all.length - out.length} / ${all.length}`; paperChange(tpl, p.k, out.join(', '), false); };
+        count.textContent = `${all.length - ticks.filter(([, c]) => !c.checked).length} / ${all.length}`;
+        ticks.forEach(([, c]) => c.addEventListener('change', save));
+        [['All', true], ['None', false]].forEach(([lb, on]) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'pp-btn'; b.textContent = TX(lb); b.style.cssText = 'font-size:11px;padding:1px 8px;border:1px solid rgba(128,128,128,.5);border-radius:4px'; b.addEventListener('click', () => { ticks.forEach(([, c]) => { c.checked = on; }); save(); }); row.appendChild(b); });
+        wrap.append(row, box);
       }
       // a setting that does not apply to the current choices is greyed out and locked
       if (p.on && !p.on(P)) { wrap.classList.add('pp-off'); wrap.style.opacity = '0.38'; wrap.title = 'Not used with the current choices'; wrap.querySelectorAll('input, select').forEach(e => { e.disabled = true; }); }
@@ -169,6 +186,14 @@
         params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && p.k === 'overlap' && P.tile === 'same') return; inner.appendChild(makeControl(tpl, p, P)); });
         d.appendChild(inner); host.appendChild(d);
       };
+      // V6.1: a template with play(P) (the logic puzzles) can also be played on screen, in an overlay of its own
+      if (typeof tpl.play === 'function') {
+        const b = document.createElement('button');
+        b.type = 'button'; b.id = 'paper-play'; b.className = 'brass-btn w-full px-3 py-1.5 mb-2 rounded font-mono-tech text-xs';
+        b.textContent = 'Play on screen';
+        b.addEventListener('click', () => { try { tpl.play(getPaperParams(tpl)); } catch (e) { console.error(e); } });
+        host.appendChild(b);
+      }
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
       // custom size and tile overlap appear only when they apply: rebuild on those choices

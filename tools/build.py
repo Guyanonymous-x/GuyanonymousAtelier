@@ -10,7 +10,7 @@ import io
 import os
 import sys
 
-VERSION = '6'
+VERSION = '7'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -61,12 +61,13 @@ JS_ORDER = [
     'tpl-science.js',
     'tpl-art-lines.js',
     'tpl-bracelets.js',
+    'wordcoll.js',
     'wordlists.js',
     'lists.js',
     'tpl-handwriting.js',
     'tpl-music-craft.js',
     'tpl-final.js',
-    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-stories.js', 'tpl-lang.js',
+    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-spellbook.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-stories.js', 'tpl-metric.js', 'tpl-tips.js', 'tpl-metric2.js', 'tpl-rulers.js', 'tpl-uscust.js', 'tpl-uscust2.js', 'tpl-manip.js', 'tpl-teachm.js', 'tpl-teachl.js', 'tpl-teachs.js', 'tpl-algo.js', 'tpl-logic.js', 'tpl-sudoku.js', 'tpl-puzplay.js', 'tpl-langdata.js', 'tpl-count.js', 'tpl-fallacy.js', 'tpl-worldpat.js', 'tpl-mathpat.js', 'tpl-colouring.js', 'tpl-illusions.js', 'tpl-lang.js', 'tpl-teaching.js',
     'export.js',
     'paper-export.js',
     'braille-export.js',
@@ -92,6 +93,15 @@ def i18n_data():
         if os.path.exists(p):
             with io.open(p, encoding='utf-8') as f:
                 data[lang] = json.load(f)
+        # V6.1: more tables in src/i18n/parts/<name>.<lang>.json (one per new template file, so several writers never
+        # edit the same file); an entry there never replaces one in the main table
+        pdir = os.path.join(SRC, 'i18n', 'parts')
+        if os.path.isdir(pdir):
+            for fn in sorted(os.listdir(pdir)):
+                if fn.endswith('.' + lang + '.json'):
+                    with io.open(os.path.join(pdir, fn), encoding='utf-8') as f:
+                        for k, v in json.load(f).items():
+                            data.setdefault(lang, {}).setdefault(k, v)
     return '    const I18N_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n'
 
 
@@ -100,13 +110,16 @@ def main():
     out_dir = os.path.join(ROOT, 'Releases', 'V' + VERSION)
     base = 'Guyanonymous_Atelier_v' + VERSION
     out_name = base + ('-dev.html' if dev else '.html')
+    out_arg = [a for a in sys.argv if a.startswith('--out=')]
+    if out_arg:
+        out_name = out_arg[0][6:]   # another file name in the same folder (helpers building at the same time)
     head = [
         '<!DOCTYPE html>',
         '<html lang="en">',
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v6.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v7.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

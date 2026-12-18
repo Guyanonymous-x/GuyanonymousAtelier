@@ -60,6 +60,9 @@
       ['h1920-9', 'Historical, 1920: Horn-Ashbaugh speller, set 9 of 10 (Grade 3), 100 words', WL('corner, count, garden, killed, own, cross, gift, later, pack, darling, grandma, least, pain, dead, great, less, party, deal, soda, lie, passing, dearly, hair, lovely, past, December, half, making, picking, deed, happen, matter, please, died, harder, mean, plum, early, hardly, pocket, eighth, having, money, point, enter, hearing, nearly, pound, evening, apples, shame, pure, fear, herself, need, queen, fight, high, nobody, rabbit, file, himself, none, reach, floor, hole, nor, riding, flour, hundred, nose, rolling, forest, indeed, oats, roof, forth, jump, only, row, safe, alike, those, seem, white, thought, sending, pork, thus, shade, yellow, tiny, shape, yourself, twenty, eight, shoe, shoot, warm, weak')],
       ['h1920-10', 'Historical, 1920: Horn-Ashbaugh speller, set 10 of 10 (Grade 3), 100 words', WL('sight, spite, washed, silver, swim, sir, things, which, sorry, gay, wonder, their, space, grave, erect, spend, golden, worked, spending, sharp, world, spoke, smell, woven, storm, smile, yesterday, sunshine, stir, above, talk, act, talking, drawn, almost, teeth, blanket, anything, feather, before, feast, fix, quilt, men, figs, rag, moon, kept, rid, mile, lamp, sauce, plant, pan, speech, bags, soul, spoon, sour, beans, spoil, steak, stain, dish, truth, straw, lead, wed, vines, hogs, roots, worms, crutch, bare, ants, prune, fought, bark, mid, smoke, blight, bend, bus, spray, led, bills, dirt, tea, comb, breath, thanks, farms, fields, choose, sea, eggs, bud, laugh, lawn, lend')],
     ];
+    // V6.1: the Word Collections (wordcoll.js), after the app's other English lists, and each word's short definition
+    if (typeof WORD_COLL !== 'undefined') WORD_LISTS.push(...WORD_COLL);
+    const wordCollDef = (P, w) => ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
     /**
      * V5.0: word lists for the French (Quebec) and Spanish (Latin American) versions of the word templates. These are
      * not official lists (not the Quebec ministry's Liste orthographique, nor any one country's list): they are common,
@@ -104,13 +107,22 @@
     const WORD_PARAMS = [
       pSel('list', 'Word list', 'dolch-pp', WORD_LIST_OPTS),
       pText('words', 'My own words (commas or new lines)', 'cat, dog, sun, fish, tree'),
+      // V6.1 (Dave, 17 December 2026: "allow users to remove words from a list if needed" / "choose the words that appear on it"):
+      // a tick box for each word of a ready-made list; the words unticked are kept in P.skip and left off the sheet
+      { k: 'skip', label: 'Choose the words (untick any to leave out)', type: 'wordpick', def: '', words: P => wordsBase(P), on: P => P.list !== 'custom' },
       pSel('order', 'Order', 'list', [['list', 'As listed'], ['abc', 'Alphabetical'], ['shuffle', 'Shuffled']]),
       pInt('wseed', 'Shuffle seed', 1, 1, 9999),
       pInt('from', 'Start at word number', 1, 1, 1000),
       pInt('upto', 'Use at most (0 = all)', 0, 0, 1000),
     ];
+    // the words of the chosen list, in the list's own order, before any are left out, sorted or cut
+    function wordsBase(P) {
+      return P.list === 'custom' ? String(P.words || '').split(/[,\n;]+/).map(s => s.trim()).filter(Boolean) : /^my:/.test(P.list || '') ? storedWords(P.list) : ((ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[2]).slice();
+    }
     function wordsFor(P) {
-      let w = P.list === 'custom' ? String(P.words || '').split(/[,\n;]+/).map(s => s.trim()).filter(Boolean) : /^my:/.test(P.list || '') ? storedWords(P.list) : ((ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[2]).slice();
+      let w = wordsBase(P);
+      const skip = new Set(String(P.list !== 'custom' && P.skip || '').split(/[,\n;]+/).map(s => s.trim().toLocaleLowerCase()).filter(Boolean));
+      if (skip.size) w = w.filter(x => !skip.has(String(x).trim().toLocaleLowerCase()));
       if (P.order === 'abc') w.sort(langCompare);
       else if (P.order === 'shuffle') { const r = makeRng(P.wseed || 1); for (let i = w.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [w[i], w[j]] = [w[j], w[i]]; } }
       w = w.slice(Math.max(0, (P.from || 1) - 1));
@@ -120,4 +132,6 @@
       const asIs = P.list === 'custom' || /^my:/.test(P.list || '') || /^h\d{4}-/.test(P.list || '');
       return langNow() === 'en' && !asIs ? w : I18N.mark(w);
     }
-    function wordListName(P) { if (/^my:/.test(P.list || '')) { const l = storedList('words', P.list); return l ? l.name : 'Word list'; } if (P.list === 'custom') return 'Word list'; const nm = (ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[1].replace(/,.*$/, '').replace(/ \(about.*$/, ''); return langNow() === 'en' ? nm : I18N.mark(nm); }
+    function wordListName(P) { if (/^my:/.test(P.list || '')) { const l = storedList('words', P.list); return l ? l.name : 'Word list'; } if (P.list === 'custom') return 'Word list'; let nm = (ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[1];
+      // a Word Collection's title may hold commas ("Snow, Ice and Winter"): drop only its last two parts, the tier and the count
+      nm = /^wc-/.test(P.list || '') ? nm.split(', ').slice(0, -2).join(', ') : nm.replace(/,.*$/, '').replace(/ \(about.*$/, ''); return langNow() === 'en' ? nm : I18N.mark(nm); }

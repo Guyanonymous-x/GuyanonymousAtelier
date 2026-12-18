@@ -131,7 +131,7 @@
           const by = gy + cell * ws.N + 6; g.text('Find these words:', A.x, by, { size: 3.4, bold: true, c: P.textCol });
           ws.words.forEach((w, i) => { const x = A.x + (i % cols) * A.w / cols, y = by + 6 + Math.floor(i / cols) * 6; g.rect(x, y - 3.2, 3.4, 3.4, { c: P.ink, w: 0.2 }); g.text(ch(w), x + 5, y, { size: 3.6, c: P.textCol }); });
           return `${ws.N} × ${ws.N} grid, ${ws.placed.length} words.${ws.missed.length ? ` Would not fit: ${ws.missed.join(', ')} (make the grid bigger).` : ''}`;
-        }, { pages: keyPages });
+        }, { pages: keyPages, play: P => PUZPLAY.wordSearch(P, wordSearch(P)) });   // V6.1: the same puzzle, played on screen (tpl-puzplay.js)
 
       /* ---------- 316 scrambled words, 317 ABC order, 318 missing letters ---------- */
       function scramble0(w, r) { if (w.length < 2) return w; for (let t = 0; t < 20; t++) { const s = shuffle([...w], r).join(''); if (s !== w) return s; } return w; }
@@ -294,7 +294,7 @@
         });
           /* ---------- 335 crossword from words and clues ---------- */
       function cwPairs(P) {
-        if (P.cwSource === 'list') return wordsFor(P).map(w => [w, '']);
+        if (P.cwSource === 'list' || P.cwSource === 'defs') return wordsFor(P).map(w => [w, P.cwSource === 'defs' ? wordCollDef(P, w) : '']);
         return String(P.cwClues || '').split(/\n+/).map(l => { const m = /^\s*([^:=\-–—]+?)\s*[:=\-–—]\s*(.*)$/.exec(l); return m ? [m[1].trim(), m[2].trim()] : [l.trim(), '']; }).filter(p => p[0]);
       }
       function crossword(P) {
@@ -349,7 +349,7 @@
       }
       defTemplate(335, 'crossword-maker', 'Crossword from words and clues', SPELL_CAT,
         'Type each word with its clue (“friend: a person you trust”) and the words are fitted together into a crossword, numbered, with Across and Down clue lists. With no clues, it uses the word list and leaves lines to write clues. The key page fills in the answers.',
-        SPELL_PARAMS.concat(TITLE('Crossword'), [pSel('cwSource', 'Words', 'clues', [['clues', 'Words and clues typed below'], ['list', 'The word list (no clues)']]),
+        SPELL_PARAMS.concat(TITLE('Crossword'), [pSel('cwSource', 'Words', 'clues', [['clues', 'Words and clues typed below'], ['list', 'The word list (no clues)'], ['defs', 'A Word Collections list, its meanings as clues']]),
           Object.assign(pText('cwClues', 'Word: clue (one per line)', 'friend: A person you like and trust\npeople: More than one person\nbecause: For the reason that\nthought: An idea in your head\nlaugh: What you do when something is funny\nagain: One more time\nenough: As much as you need\nthrough: In one side and out the other'), { multi: true, on: P => P.cwSource === 'clues' }),
           pBool('wordBank', 'Word bank', false), KEY]),
         (g, P, A0, local, { pageIdx }) => {
@@ -371,7 +371,7 @@
           });
           if (P.wordBank) { const by = A.y + A.h - 5, ws = cw.placed.map(p => p.shown).sort(langCompare); g.text('Word bank:', A.x, by, { size: 3.2, bold: true, c: P.textCol }); fitText(g, ws.join('   '), A.x + 20, by, A.w - 20, { size: 3.4, c: P.textCol }); }
           return `${cw.placed.length} words in a ${cw.cols} × ${cw.rows} grid.${cw.missed.length ? ` Would not cross the others: ${cw.missed.join(', ')} (try another shuffle seed).` : ''}`;
-        }, { pages: keyPages });
+        }, { pages: keyPages, play: P => PUZPLAY.crossword(P, crossword(P)) });   // V6.1: the same puzzle, played on screen (tpl-puzplay.js)
 
       /* ---------- 336 Frayer vocabulary cards ---------- */
       const FRAYER_PER = P => +P.frPer;
@@ -395,11 +395,11 @@
       const WF_GRID = { 8: [2, 4], 12: [3, 4], 20: [4, 5] };
       function wfPairs(P) {
         if (P.wfBack === 'pairs') return String(P.wfText || '').split(/\n+/).map(l => { const m = /^\s*([^:=]+?)\s*[:=]\s*(.*)$/.exec(l); return m ? [m[1].trim(), m[2].trim()] : [l.trim(), '']; }).filter(p => p[0]);
-        return wordsFor(P).map(w => [w, '']);
+        return wordsFor(P).map(w => [w, P.wfBack === 'defs' ? wordCollDef(P, w) : '']);
       }
       defTemplate(337, 'word-flash-cards', 'Word flash cards (double-sided)', SPELL_CAT,
         'The word on the front and, behind it, its meaning, the word in cursive, or lines to write a sentence. Pages alternate front and back, mirrored so each back lands behind its front: print double-sided or copy 1-sided to 2-sided.',
-        SPELL_PARAMS.concat([pSel('wfBack', 'On the back', 'cursive', [['cursive', 'The word in cursive'], ['pairs', 'The meaning typed below (word: meaning)'], ['lines', 'Lines to write a sentence'], ['blank', 'Nothing']]),
+        SPELL_PARAMS.concat([pSel('wfBack', 'On the back', 'cursive', [['cursive', 'The word in cursive'], ['pairs', 'The meaning typed below (word: meaning)'], ['defs', 'Its meaning (Word Collections lists)'], ['lines', 'Lines to write a sentence'], ['blank', 'Nothing']]),
           Object.assign(pText('wfText', 'Word: meaning (one per line)', 'friend: a person you like and trust\nlaugh: the sound you make when something is funny'), { multi: true, on: P => P.wfBack === 'pairs' }),
           pSel('wfFront', 'Front letters', 'hand', [['hand', 'Classroom printing'], ['type', 'Typeface']]), P_STYLE, C_STYLE, pSel('wfPer', 'Cards per page', '12', [['8', '8 (large)'], ['12', '12'], ['20', '20 (small)']]),
           pSel('wfFlip', 'Double-sided flip', 'long', [['long', 'Flip on the long edge'], ['short', 'Flip on the short edge']])]),
@@ -417,7 +417,7 @@
               if (P.wfFront === 'hand') { const ww = hwWord(w, 'print', ps).w, u = uP; hwDrawWord(g, P, w, 'print', ps, x + (cw - ww * u) / 2, y + ch / 2 + u * 0.6, u, 'solid', { col: P.textCol || '#111111', w: Math.max(0.35, u * 0.13) }); }
               else fitText(g, w, x + cw / 2, y + ch / 2, iw, { size: Math.min(ch * 0.3, 14), align: 'center', base: 'middle', bold: true, c: P.textCol });
             } else if (P.wfBack === 'cursive') { const ww = hwWord(w, 'cursive', cs).w + 0.5, u = uC; hwDrawWord(g, P, w, 'cursive', cs, x + (cw - ww * u) / 2, y + ch / 2 + u * 0.5, u, 'solid', { col: P.textCol || '#111111', w: Math.max(0.3, u * 0.1) }); }
-            else if (P.wfBack === 'pairs' && meaning) {
+            else if ((P.wfBack === 'pairs' || P.wfBack === 'defs') && meaning) {
               const words = meaning.split(/\s+/), lines = []; let cur = '', s = Math.min(ch * 0.12, 4.6);
               words.forEach(t => { if (rawW(g, cur ? cur + ' ' + t : t, s) > iw && cur) { lines.push(I18N.mark(cur)); cur = t; } else cur = cur ? cur + ' ' + t : t; }); if (cur) lines.push(I18N.mark(cur));
               lines.forEach((l, i) => g.text(l, x + cw / 2, y + ch / 2 + (i - (lines.length - 1) / 2) * s * 1.3, { size: s, align: 'center', base: 'middle', c: P.textCol }));
