@@ -465,6 +465,7 @@
       const n = pageCount(v.tpl, v.P);
       if (state.paper.pageIdx >= n) state.paper.pageIdx = n - 1;
       PAPER_INFO = drawPaperPage(c, v.tpl, v.P, state.paper.pageIdx, { screen: true, k: v.k });
+      drawPageNotes(c, v.tpl.id, state.paper.pageIdx);   // V8.1: the notes, on a layer of their own
       c.restore();
       c.save();
       c.strokeStyle = 'rgba(80, 55, 25, 0.6)'; c.lineWidth = 1;

@@ -170,6 +170,8 @@
     function startDoors() {
       buildGradeChips();
       buildLangChips();
+      startNotes();
+      startStoreWindow();
       wireFavourites();
       document.getElementById('screen-btn')?.addEventListener('click', openSecondScreen);
       // the lesson card stacks when the middle column is too narrow for its text and buttons side by side

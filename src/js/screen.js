@@ -6,7 +6,7 @@
      * Puzzles with an on-screen player can be played in it. It works from a downloaded file too: the window is a blank
      * one that this page writes into, so it needs no server and no other file.
      */
-    const SCREEN = { win: null, cv: null, dirty: true, playHere: false, light: false, size: '', hideTimer: 0 };
+    const SCREEN = { view: null, win: null, cv: null, dirty: true, playHere: false, light: false, size: '', hideTimer: 0 };
     function screenOpen() { return !!(SCREEN.win && !SCREEN.win.closed); }
     // the document the puzzle players draw in (tpl-puzplay.js, tpl-logic.js)
     function playDoc() { return SCREEN.playHere && screenOpen() ? SCREEN.win.document : document; }
@@ -31,7 +31,8 @@
         body.light { background: #ffffff; }
         #scr-cv { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
         #scr-bar { position: fixed; top: 10px; right: 10px; display: flex; gap: 6px; z-index: 50; transition: opacity 0.4s; }
-        body.idle #scr-bar { opacity: 0; pointer-events: none; }
+        body.idle #scr-bar, body.idle #scr-notes { opacity: 0; pointer-events: none; }
+        #scr-notes { position: fixed; top: 10px; left: 10px; z-index: 50; transition: opacity 0.4s; max-width: calc(100% - 20px); }
         body.idle { cursor: none; }
         #scr-bar button { font: 12px 'JetBrains Mono', Consolas, monospace; padding: 5px 10px; border-radius: 6px; }`;
       d.head.appendChild(css);
@@ -46,6 +47,7 @@
       btn('Full screen', 'Fill the screen (F); Escape to leave', fullscreen);
       btn('Light / dark', 'A white or a dark background around the page', () => { SCREEN.light = !SCREEN.light; d.body.classList.toggle('light', SCREEN.light); SCREEN.dirty = true; });
       btn('Close', 'Close the second screen', () => w.close());
+      notesOnSecondScreen(d, cv);   // V8.1: the notes toolbar, to write on the projected page
       // the buttons and the pointer fade away when the mouse is still
       const wake = () => { d.body.classList.remove('idle'); clearTimeout(SCREEN.hideTimer); SCREEN.hideTimer = w.setTimeout(() => d.body.classList.add('idle'), 2500); };
       d.addEventListener('mousemove', wake); wake();
@@ -112,6 +114,8 @@
           c.fillStyle = '#ffffff'; c.fillRect(0, 0, PW, PH);
           const n = pageCount(tpl, P);
           drawPaperPage(c, tpl, P, Math.min(state.paper.pageIdx, n - 1), { screen: true, k });
+          drawPageNotes(c, tpl.id, Math.min(state.paper.pageIdx, n - 1));
+          SCREEN.view = { k, ox, oy };   // where the page is, for drawing notes here
           c.restore();
           if (SCREEN.light) { c.strokeStyle = 'rgba(0, 0, 0, 0.25)'; c.lineWidth = 1; c.strokeRect(ox, oy, PW * k, PH * k); }
         } else {

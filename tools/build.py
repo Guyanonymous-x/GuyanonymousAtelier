@@ -41,6 +41,7 @@ TAILWIND_NOTICE = '''  <!--
   SOFTWARE.
   -->'''
 JS_ORDER = [
+    'store.js',    # V8.1: the forget-on-close switch swaps the store before anything reads it
     'i18n.js',     # languages: T() and the tables from src/i18n/*.json (see i18n_data below)
     'core.js',
     'platonic.part.js',
@@ -74,7 +75,7 @@ JS_ORDER = [
     'grades.js',
     'doors.js',
     'favs.js',
-    'screen.js',
+    'screen.js', 'notes.js',
     'paper-ui.js',
     'loop.js',
     'ui.js',
@@ -124,7 +125,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v8.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v8.1: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

@@ -16,7 +16,7 @@
       </div>
       <div>
         <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
-          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v8.0</span>
+          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v8.1</span>
         </h1>
         <p class="text-xs text-amber-100/70 hidden sm:block">
           Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing, handwriting, maths, music, crafts and braille
@@ -26,6 +26,9 @@
 
     <!-- V8: the door in force (the button brings back the home page with the four doors) and the Favourites menu -->
     <div class="top-tools">
+      <button id="store-btn" type="button" class="brass-btn door-btn" title="What the atelier keeps in this browser, and clearing it">
+        <span aria-hidden="true">🗄</span> <span>Stored here</span>
+      </button>
       <button id="screen-btn" type="button" class="brass-btn door-btn" aria-pressed="false" title="Open what is on screen in a window of its own, with nothing else in it, to drag to a projector or a second screen (it follows this window live)">
         <span aria-hidden="true">🖵</span> <span>Second screen</span>
       </button>
@@ -208,6 +211,13 @@
       <!-- PARCHMENT CANVAS CONTAINER -->
       <div id="canvas-wrapper" class="flex-1 parchment-stage rounded-xl relative overflow-hidden flex items-center justify-center pointer-events-auto">
         <canvas id="drafting-canvas" class="w-full h-full block cursor-crosshair relative z-0 pointer-events-auto"></canvas>
+
+        <!-- V8.1: NOTES ON THE PAGE (Paper & Templates) -->
+        <div class="notes-wrap pointer-events-auto">
+          <div id="notes-bar" class="notes-bar hidden" role="toolbar" aria-label="Notes"></div>
+          <div id="notes-menu" class="notes-menu hidden"></div>
+          <input id="notes-file" type="file" accept=".json,application/json" class="hidden">
+        </div>
 
         <!-- PLATE ZOOM (Plates & Drafting) -->
         <div id="plate-zoom-bar" class="pointer-events-auto" style="position:absolute;top:10px;right:10px;z-index:20;display:flex;gap:4px;align-items:center;background:rgba(38,25,16,0.85);border:1px solid rgba(251,191,36,0.4);border-radius:8px;padding:3px 5px">
@@ -703,6 +713,17 @@
   </div>
 
 <!-- V8: the home page with the four doors (v80.js) -->
+<div id="store-home" class="door-home hidden" role="dialog" aria-modal="true" aria-labelledby="store-home-title">
+  <div class="door-home-card store-card">
+    <button id="store-close" type="button" class="brass-btn door-home-close" aria-label="Close">✕</button>
+    <h2 id="store-home-title">Stored in this browser</h2>
+    <p class="door-home-intro">The atelier keeps these in this browser only, on this computer. Nothing is sent anywhere. Files you saved are never touched.</p>
+    <div id="store-list" class="store-list"></div>
+    <label class="store-forget"><input id="store-forget" type="checkbox"> <span><b>Forget everything when I close the window</b><br><span id="store-forget-state" class="store-forget-state"></span></span></label>
+    <p class="door-home-note">Good for a shared classroom computer: everything works while the window is open, and the browser forgets it all when the window closes.</p>
+    <div class="store-foot"><button id="store-clear-all" type="button" class="brass-btn store-clear-all">Clear everything</button></div>
+  </div>
+</div>
 <div id="door-home" class="door-home hidden" role="dialog" aria-modal="true" aria-labelledby="door-home-title">
   <div class="door-home-card">
     <button id="door-home-close" type="button" class="brass-btn door-home-close hidden" aria-label="Close">✕</button>

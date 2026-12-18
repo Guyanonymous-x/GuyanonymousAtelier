@@ -1,3 +1,49 @@
+# Guy's Atelier v8.1: changes
+
+Release file: `Guyanonymous_Atelier_v8.html` (the same name as v8.0; download it again to update).
+
+v8.1 lets teachers show students how to fill in a sheet, write over it in front of the class, and keep a copy for their records.
+
+## Notes on templates
+- **A ✎ Notes button over every paper template** opens a toolbar. Notes sit on a layer of their own and never change the template.
+- **Tools:**
+  - move;
+  - pen;
+  - highlighter;
+  - line and arrow;
+  - rectangle and ellipse, with an optional see-through fill;
+  - text;
+  - eraser.
+- **Shift** keeps lines to steps of 45°, and makes squares and circles.
+- **Six colours,** three sizes for each tool, and undo and redo (Ctrl+Z and Ctrl+Y).
+- **Text notes:** click a text note to change it. With the text tool, drag it to move it.
+- **The eraser** rubs out only the part of a pen or highlighter line you pass over. It removes a shape or a text note whole.
+- **The notes move and zoom with the page.** Each page of a template has its own notes, and the browser keeps them.
+- **The toolbar can be dragged anywhere on the screen** by its ⠿ handle. Double-click the handle to put it back.
+- **A small toolbar** has the main tools, a colour dot that steps through the colours, and undo. The ⇲ button switches between the two sizes. The atelier remembers where the toolbar is and which size you chose.
+- **Second screen:** the notes show there too, and you can draw there with a toolbar of its own.
+- **Saved copies:** PDF, PNG, SVG and DXF include the notes, on a layer called Notes. A switch in the Saved notes menu leaves them out. Tactile braille copies (for swell paper) always leave them out.
+- **Saved notes (💾):**
+  - save the notes of a template under a name and load them back over the template later;
+  - save them to a file for your records or another computer, and open the file again;
+  - a favourite of a template keeps its notes.
+
+## Stored here
+- **A 🗄 Stored here button at the top** opens a window. It lists what the atelier keeps in this browser:
+  - settings;
+  - class and word lists;
+  - favourites;
+  - notes;
+  - choices.
+- It shows how much room each one takes, with a Clear button for each and a Clear everything button. Each asks first.
+- **Forget everything when I close the window:** for a shared classroom computer. Everything works while the window is open, and the browser forgets it all when the window closes.
+
+## Also
+- The page title and the top of the window say v8.1.
+- French and Spanish for everything new.
+
+---
+
 # Guy's Atelier v8.0: changes
 
 Release file: `Guyanonymous_Atelier_v8.html`. It is one file and works offline. It has the same 610 paper templates as v7.0 (numbered 1–817), 730 in the list with the French and Spanish versions of the language templates.

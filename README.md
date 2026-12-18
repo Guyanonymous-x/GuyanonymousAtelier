@@ -1,15 +1,17 @@
-# Guy's Atelier v8.0
+# Guy's Atelier v8.1
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v8.html` from the [v8.0 release](../../releases/latest) (or `Releases/V8/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v8.html` from the [v8.1 release](../../releases/latest) (or `Releases/V8/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
 - **Four doors:** the atelier opens on **I teach** (worksheets by subject, with K–3, 4–6, 7–9 and 10–12 grade chips, and English, French and Spanish chips for the language sheets), **I make art**, **Paper, Templates, and more**, and **Everything**. Each shows only the tools and templates you need; a sheet that suits several doors is behind each of them.
 - **Favourites:** star any template, or keep any plate, lesson or generator, with its settings. A Favourites menu with folders is at the top; export and import them to a file.
+- **Notes on templates:** write, draw, highlight, add lines, arrows, rectangles and ellipses, and rub out, on a layer of their own over any paper template. The notes move and zoom with the page, show on the second screen (you can draw there too), and can go into saved PDF, PNG, SVG and DXF copies. Save notes under a name or to a file and load them back later. The notes toolbar can be dragged anywhere and has a small version.
+- **Stored here:** see what the atelier keeps in this browser, clear any part of it, or switch on "Forget everything when I close the window" for a shared classroom computer.
 - **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
 - **Plates & Drafting:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective Lessons.**

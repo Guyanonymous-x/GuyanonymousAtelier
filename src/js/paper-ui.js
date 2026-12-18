@@ -234,6 +234,9 @@
     /* ---------------- info panel, HUD, zoom and pan ---------------- */
     let lastPaperInfoHTML = '';
     function paperHUD() {
+      // V8.1: a note being typed is kept when the page or template changes; the Notes button counts this template's notes
+      if (noteEditor && (noteEditor.k.id !== state.paper.id || noteEditor.k.page !== state.paper.pageIdx)) commitNoteText();
+      syncNotesBars();
       const tpl = currentTemplate(), P = getPaperParams(tpl), [W, H] = pageDims(P), n = pageCount(tpl, P);
       const size = P.units === 'in' ? `${+(W / IN_MM).toFixed(2)} × ${+(H / IN_MM).toFixed(2)} in` : `${+W.toFixed(1)} × ${+H.toFixed(1)} mm`;
       setText('hud-l1', 'Page:'); setText('hud-radius', `${P.page === 'Custom' ? 'Custom' : P.page} ${size}`);
@@ -318,6 +321,7 @@
       ['btn-play-pause', 'btn-complete-all'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
       document.getElementById('mode-paper-btn')?.classList.toggle('active', on);
       if (canvas) canvas.style.cursor = on ? 'grab' : '';
+      syncNotesBars();   // V8.1: the notes toolbar shows in Paper & Templates only
       if (!on) { setText('hud-l1', 'Scale:'); setText('hud-l2', 'Angle/δ:'); setText('hud-l3', 'Metric/Ratio:'); setText('hud-l4', 'Mode Info:'); return; }
       setText('sidebar-left-title', 'Paper & Templates');
       setText('catalog-count-badge', `${doorCount()} TEMPLATES`);

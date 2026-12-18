@@ -16,5 +16,19 @@
  "#grade-chips [data-band]",
  ".fav-wrap",
  "atelier-favourites-{1}.json",
- "#lang-chips [data-tl]"
+ "#lang-chips [data-tl]",
+ "brass-btn store-clear",
+ "{1}px Arial, Helvetica, sans-serif",
+ "brass-btn notes-btn",
+ "notes-colour notes-cycle nm",
+ "notes-mini-btn nm",
+ ".notes-cycle",
+ ".notes-mini-btn",
+ "[data-tool]",
+ "[data-colour]",
+ "[data-size]",
+ ".notes-fill",
+ ".notes-eye",
+ ".notes-toggle",
+ "notes-{1}-{2}.atelier-notes.json"
 ]

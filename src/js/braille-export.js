@@ -105,12 +105,16 @@
           if (f === 'tactile') {
             const T = tactileParams(tpl, P), tac = (box.querySelector('input[name=brtac]:checked') || {}).value;
             close();
+            // V8.1: notes stay out of tactile copies (on swell paper a highlighter would rise as one block)
+            const keepNotes = NOTE_UI.inSaves; NOTE_UI.inSaves = false;
+            let p = null, list = null;
+            try { if (tac === 'svg') p = paperRecordPage(tpl, T, Math.min(state.paper.pageIdx, pageCount(tpl, T) - 1)); else list = paperPageList(tpl, T, true, false); }
+            finally { NOTE_UI.inSaves = keepNotes; }
             if (tac === 'svg') {
-              const p = paperRecordPage(tpl, T, Math.min(state.paper.pageIdx, pageCount(tpl, T) - 1));
               triggerBlobDownload(new Blob([svgDocument(p.rec.ops, p.W, p.H, 1, meta)], { type: 'image/svg+xml' }), `${meta.slug}-tactile.svg`);
               showToast('Saved tactile SVG at true size: print on swell paper at 100% and heat.');
             } else {
-              const { blob, count } = await pagesToPDFBlob(paperPageList(tpl, T, true, false), meta);
+              const { blob, count } = await pagesToPDFBlob(list, meta);
               triggerBlobDownload(blob, `${meta.slug}-tactile.pdf`);
               showToast(`Saved tactile PDF: ${count} page${count > 1 ? 's' : ''}, black only, true size. Print on swell paper at 100% and heat.`);
             }

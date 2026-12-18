@@ -26,6 +26,7 @@
       const [W, H] = pageDims(P);
       const rec = new VectorRecorder(opts || {});
       drawPaperPage(rec, tpl, P, pageIdx, {});
+      notesIntoSave(rec, tpl.id, pageIdx);   // V8.1: the notes on top
       return { rec, W, H };
     }
 
@@ -52,6 +53,7 @@
         rec.beginPath(); rec.rect(TILE_MARGIN, TILE_MARGIN, t.aw, t.ah); rec.clip();
         rec.translate(TILE_MARGIN - ox, TILE_MARGIN - oy);
         drawPaperPage(rec, tpl, P, pageIdx, {});
+        notesIntoSave(rec, tpl.id, pageIdx);
         rec.restore();
         // furniture: frame, overlap guides, corner marks, label and a little page map
         const g = makePen(rec, 1, P, false);
@@ -131,6 +133,7 @@
       oc.setTransform(k, 0, 0, k, 0, 0);
       oc.fillStyle = '#ffffff'; oc.fillRect(0, 0, W, H);
       drawPaperPage(oc, tpl, P, Math.min(state.paper.pageIdx, pageCount(tpl, P) - 1), {});
+      notesIntoSave(oc, tpl.id, Math.min(state.paper.pageIdx, pageCount(tpl, P) - 1));
       off.toBlob(b => { if (b) { triggerBlobDownload(b, `${meta.slug}-${dpi}dpi.png`); showToast(`Saved PNG at ${dpi} dpi${dpi < 300 ? ' (lowered from 300 so the image stays a sensible size)' : ''}.`); } }, 'image/png');
     }
 

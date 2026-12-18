@@ -33,7 +33,9 @@
       const m = state.mode;
       if (m === 'paper') {
         const t = currentTemplate(), vals = JSON.parse(JSON.stringify(state.paper.vals[t.id] || {}));
-        return { kind: 'tpl', ref: t.id, vals, lists: listsInVals({ [t.id]: vals }) };
+        const f = { kind: 'tpl', ref: t.id, vals, lists: listsInVals({ [t.id]: vals }) };
+        if (hasNotes(t.id)) f.notes = JSON.parse(JSON.stringify(NOTES[t.id]));   // V8.1: the notes on its pages
+        return f;
       }
       const snap = settingsSnapshot();
       delete snap.lang; if (snap.state && snap.state.paper) snap.state.paper.vals = {};
@@ -73,6 +75,7 @@
         const vals = JSON.parse(JSON.stringify(f.vals || {}));
         if (f.lists) remapListsInVals({ [t.id]: vals }, f.lists);
         state.paper.vals[t.id] = vals;
+        if (f.notes) putNotes(t.id, f.notes);
         if (!inSection(t, state.paper.cat)) state.paper.cat = 'all';
         state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = '';
         state.paper.id = t.id;
