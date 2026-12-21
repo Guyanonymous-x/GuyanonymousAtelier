@@ -48,7 +48,7 @@
       const ofCat = c => TEMPLATES.filter(t => t.cat === c).map(t => t.id);
       alsoIn('Teaching: reading and writing', withLang(['my-spelling-book']));
       alsoIn('Teaching: social studies and languages', ['seyes'].concat(ofCat('World & nature patterns')));
-      alsoIn('Teaching: arts, music and health', ofCat('Colouring sheets').concat(ofCat('Optical illusions'), ofCat('World & nature patterns')));
+      alsoIn('Teaching: arts, music and health', ofCat('Colouring sheets').concat(ofCat('Optical illusions'), ofCat('World & nature patterns'), ofCat('Learn a craft')));
       alsoIn('Teaching: games and early finishers', ofCat('Colouring sheets'));
       alsoIn('Teaching: science and technology', ofCat('Optical illusions'));
       alsoIn('Teaching: maths sheets and charts', ofCat('Maths & drawing patterns'));

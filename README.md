@@ -1,10 +1,10 @@
-# Guy's Atelier v8.1
+# Guy's Atelier v9.0
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v8.html` from the [v8.1 release](../../releases/latest) (or `Releases/V8/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v9.html` from the [v9.0 release](../../releases/latest) (or `Releases/V9/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -16,8 +16,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Plates & Drafting:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective Lessons.**
 - **Pattern Generators:** 38 generators and harmonic labs, plus every world, maths, mandala and mosaic pattern template, including the Lissajous Lab, harmonograph, guilloché, mazes, wallpaper groups, fractals and aperiodic tilings.
-- **Paper & Templates:** 610 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Paper & Templates:** 635 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
+- **Learn a craft:** 25 picture sheets, one or two pages each, that teach a craft in about half an hour: knitting, crochet, finger knitting and finger crochet, spool knitting, friendship bracelets, braids, macramé, pom-poms, knots, sewing, embroidery, weaving, string art, bookbinding, the fortune teller, paper boats and hats, the water balloon, the paper banger, paper planes, mini books, pinwheels, napkin folds, pop-up cards and quick paper toys. Each lists what you need and how to make it at home, shows every step, and says what to make first and what to do if it goes wrong.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
 - **For teachers (K–8):** class lists and word lists you type once and reuse, attendance and seating charts, spelling and word study, alphabet and number strips with guided letters, graphic organizers, maths worksheets with answer keys, planning and home–school forms, logic grid puzzles and sudoku (also playable on screen), metric and US customary units, rulers, protractors, play money and other cut-out maths tools, word collections, a child's own spelling book, and Wacky Word Stories (700 fill-in-the-blank stories on nouns, verbs, adjectives and adverbs, 100 for each grade from kindergarten to grade 6, in English, French and Spanish).
 - **Maps:** world, country, Canada and US maps, labelling worksheets, a population map and a rivers-and-lakes map of Canada, with a choice of projections.
@@ -27,7 +28,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-What changed in this version: [`Releases/V8/CHANGELOG.md`](Releases/V8/CHANGELOG.md).
+What changed in this version: [`Releases/V9/CHANGELOG.md`](Releases/V9/CHANGELOG.md).
 
 ## Licence
 
@@ -52,7 +53,7 @@ Guy's Atelier is free for personal use and for a teacher's own class. Schools, s
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V8/Guyanonymous_Atelier_v8.html (offline)
+python tools/build.py          # release build: Releases/V9/Guyanonymous_Atelier_v9.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 

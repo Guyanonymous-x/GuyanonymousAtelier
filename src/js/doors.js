@@ -22,7 +22,7 @@
           ['Colouring and illusions', ['Colouring sheets', 'Optical illusions']],
           ['Drawing', ['Art & design', 'Figure drawing', 'Geometric & drawing grids']],
           ['Lettering', ['Calligraphy']],
-          ['Crafts', ['Crafts & textiles', 'Weaving', 'Bracelets & beading', 'Paper models & nets']],
+          ['Crafts', ['Learn a craft', 'Crafts & textiles', 'Weaving', 'Bracelets & beading', 'Paper models & nets']],
           ['Worldbuilding', ['Maps & worldbuilding']]] },
       { id: 'paper', icon: '📄', name: 'Paper, Templates, and more', desc: 'Graph and lined paper, music paper, planners, maps, braille and more',
         modes: ['paper'], start: 'paper',
