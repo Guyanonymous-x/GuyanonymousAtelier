@@ -898,10 +898,10 @@
       };
       const SPEC_CACHE = {};
       const spectreMake = (a, b, name, words) => (coverMM, R) => {
-        const edgeMM = R / 7, coverU = Math.min(coverMM / edgeMM + 3, 60), depth = coverU > 28 ? 4 : 3;
+        const edgeMM = R / 7, coverU = Math.min(coverMM / edgeMM + 3, 80), depth = [3, 4].find(d => GP_TILES.spectreMiddle(d, a, b).room >= coverU) || 5; // enough levels to fill the view without a gap
         const raw = SPEC_CACHE[depth] || (SPEC_CACHE[depth] = GP_TILES.spectreTiles(depth));
         let tiles = raw.map(t => ({ pts: t.pts.map(p => { const q = GP_TILES.zToXY(p, a, b); return { x: q[0], y: q[1] }; }), cls: ((((t.T.k % 2) + 2) % 2) ^ t.T.f) ? 0 : 1 }));
-        let cx = 0, cy = 0; tiles.forEach(t => { const c = ISLAMIC.centroid(t.pts); cx += c.x; cy += c.y; }); cx /= tiles.length; cy /= tiles.length;
+        const [cx, cy] = GP_TILES.spectreMiddle(depth, a, b).at;
         tiles = tiles.map(t => ({ cls: t.cls, pts: orient(t.pts.map(p => ({ x: p.x - cx, y: p.y - cy }))) })).filter(t => { const c = ISLAMIC.centroid(t.pts); return Math.hypot(c.x, c.y) < coverU; });
         return { tiles, edgeMM, name, words, step1: ['The Spectre Patch', `Build a patch of the aperiodic ${name.split(' ')[0]} tiling by substitution (${depth} levels): each cluster of tiles is replaced by a larger cluster of the same shapes. It never repeats.`] };
       };

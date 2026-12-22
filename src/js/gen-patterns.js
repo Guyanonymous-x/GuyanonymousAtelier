@@ -439,8 +439,20 @@
       }
       // Z[ζ] → plane, with edges in even directions scaled by a and odd ones by b: Tile(a, b)
       const zToXY = (p, a, b) => { const z2 = [0.5, SQ3 / 2], z1 = [SQ3 / 2, 0.5], z3 = [0, 1]; return [a * (p[0] + p[2] * z2[0]) + b * (p[1] * z1[0] + p[3] * z3[0]), a * (p[2] * z2[1]) + b * (p[1] * z1[1] + p[3] * z3[1])]; };
+      // A patch has a ragged edge, so a picture is centred on the tile deepest inside it (found once for each level; the same
+      // tile for every edge ratio). room: the largest circle round that tile without a gap, in edge lengths.
+      const SPEC_MID = [0, 0, 65, 523, 4120, 32448], SPEC_RIM = {};
+      function spectreMiddle(depth, a, b) {
+        const S = SPEC_RIM[depth] || (SPEC_RIM[depth] = (() => {
+          const tiles = spectreTiles(depth), once = new Map();
+          tiles.forEach(t => t.pts.forEach((p, i) => { const u = p.join(), v = t.pts[(i + 1) % 14].join(), key = u < v ? u + '|' + v : v + '|' + u; if (once.has(key)) once.delete(key); else once.set(key, p); }));
+          return { mid: tiles[SPEC_MID[depth]].pts, rim: [...once.values()] };
+        })());
+        const at = cen(S.mid.map(p => zToXY(p, a, b)));
+        return { at, room: S.rim.reduce((m, p) => { const q = zToXY(p, a, b); return Math.min(m, Math.hypot(q[0] - at[0], q[1] - at[1])); }, Infinity) - Math.max(a, b) / 2 };
+      }
       // shared with the plates (plates-ext.js)
-      globalThis.GP_TILES = { multigrid, spectreTiles, zToXY, classicalLabyrinth };
+      globalThis.GP_TILES = { multigrid, spectreTiles, spectreMiddle, zToXY, classicalLabyrinth };
       defGen({
         id: 'aperiodic', group: PAT, name: 'Aperiodic Tilings', subtitle: 'Ammann–Beenker, Penrose and n-fold rhombs (de Bruijn); the Hat and the Spectre',
         blurb: 'These tilings never repeat. The rhomb tilings come from de Bruijn’s multigrid: n families of parallel lines, each crossing becoming one rhombus (n = 4 is Ammann–Beenker, n = 5 Penrose). The Spectre (2023) tiles the plane only aperiodically by itself; the Hat is the same tiling with edges of two lengths, 1 and √3, so some hats come out mirrored.',
@@ -482,9 +494,9 @@
           }
           const depth = Math.min(st === 1 ? 1 : st === 2 ? 2 : 1 + Math.ceil(P.size / 4), 4);
           const tiles = spectreTiles(depth).map(t => ({ ...t, xy: t.pts.map(p => zToXY(p, ab[0], ab[1])) }));
-          const all = tiles.flatMap(t => t.xy); const m0 = cen(all);
+          const all = tiles.flatMap(t => t.xy), mid = st >= 3 ? spectreMiddle(depth, ab[0], ab[1]) : null, m0 = mid ? mid.at : cen(all);
           let ext = 0; all.forEach(p => { ext = Math.max(ext, Math.hypot(p[0] - m0[0], p[1] - m0[1])); });
-          const k = R / (ext * (st >= 3 ? 0.5 : 1)), T = p => [(p[0] - m0[0]) * k, (p[1] - m0[1]) * k];
+          const k = R / (mid ? mid.room : ext), T = p => [(p[0] - m0[0]) * k, (p[1] - m0[1]) * k];
           const c = h.c; c.save(); h.clipCircle(R);
           const ref = t => (((t.T.k % 2) + 2) % 2) ^ t.T.f;
           if (st >= 4 && P.fill) tiles.forEach(t => h.fillPoly(t.xy.map(T), t.label.startsWith('Gamma') ? '#e6b8a2' : ref(t) ? '#a9c4cf' : '#d9c79a', 0.7));
