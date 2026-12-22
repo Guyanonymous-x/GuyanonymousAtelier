@@ -1523,11 +1523,14 @@
         pol.push([0, 0]);
         return pol.map(([q, t]) => [q * Math.cos(t * PI / 180), q * Math.sin(t * PI / 180)]);
       }
+      const sfOwn = p => Object.assign({}, p, { show: P => P.sfMode !== 'blank' });
+      const sfMode = Object.assign(pSel('sfMode', 'Print', 'both', [['look', 'The finished snowflake'], ['guide', 'The fold-and-cut template'], ['both', 'Both (two pages)'], ['blank', 'A blank wedge for your own cuts']]), { rebuild: true });
       defTemplate(709, 'paper-snowflake', 'Paper snowflake', CAT,
-        'A fold-and-cut paper craft: six-armed cut paper, one wedge of cuts mirrored and repeated, as real snow crystals have six arms. Choose the style of cuts (each design number gives another flake); prints the finished flake, a fold-and-cut template, or both.',
-        [pSel('sfStyle', 'Style', 'star', [['star', 'Star'], ['fern', 'Fern'], ['lace', 'Lace'], ['simple', 'Simple (for small hands)']]), pSel('sfMode', 'Print', 'both', [['look', 'The finished snowflake'], ['guide', 'The fold-and-cut template'], ['both', 'Both (two pages)']]),
-          pSel('sfBg', 'Background', 'blue', [['blue', 'Winter blue'], ['night', 'Night'], ['none', 'None (white)']]), SEED],
+        'A fold-and-cut paper craft: six-armed cut paper, one wedge of cuts mirrored and repeated, as real snow crystals have six arms. Choose the style of cuts (each design number gives another flake); prints the finished flake, a fold-and-cut template, or both. Or print blank wedges and draw your own cuts.',
+        [sfMode, sfOwn(pSel('sfStyle', 'Style', 'star', [['star', 'Star'], ['fern', 'Fern'], ['lace', 'Lace'], ['simple', 'Simple (for small hands)']])),
+          sfOwn(pSel('sfBg', 'Background', 'blue', [['blue', 'Winter blue'], ['night', 'Night'], ['none', 'None (white)']])), sfOwn(SEED)].concat(LENT.snow.params.map(p => Object.assign(p, { show: P => P.sfMode === 'blank' }))),
         (g, P, A, local, { pageIdx }) => {
+          if (P.sfMode === 'blank') return LENT.snow.draw(g, P, A);
           const guide = P.sfMode === 'guide' || (P.sfMode === 'both' && pageIdx % 2 === 1), wedge = flakeWedge(P), D = Doc();
           if (!guide) {
             const bg = { blue: '#4f7ca8', night: '#1f2d4a', none: WHITE }[P.sfBg] || '#4f7ca8', S = Math.min(A.w, A.h) / 100 * 0.98, cx = A.w / 2, cy = A.h / 2;

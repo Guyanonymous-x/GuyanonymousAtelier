@@ -411,68 +411,6 @@
           </label>
         </div>
 
-        <!-- 5. Chladni & Cymatic Nodal Figures Controls -->
-        <div id="gen-params-chladni" class="gen-param-group hidden space-y-2 text-xs">
-          <div class="grid grid-cols-2 gap-2">
-            <div>
-              <div class="flex justify-between mb-0.5"><span>Mode m:</span><span id="chladni-m-val" class="font-mono-tech text-amber-300">3</span></div>
-              <input type="range" id="chladni-m-slider" min="1" max="9" step="1" value="3" class="w-full">
-            </div>
-            <div>
-              <div class="flex justify-between mb-0.5"><span>Mode n:</span><span id="chladni-n-val" class="font-mono-tech text-amber-300">5</span></div>
-              <input type="range" id="chladni-n-slider" min="1" max="9" step="1" value="5" class="w-full">
-            </div>
-          </div>
-          <div class="grid grid-cols-3 gap-1 font-mono-tech text-[11px]">
-            <button data-chladni-shape="square" class="chladni-shape-btn brass-btn active py-1 rounded">Square</button>
-            <button data-chladni-shape="circle" class="chladni-shape-btn brass-btn py-1 rounded">Circular</button>
-            <button data-chladni-shape="octagon" class="chladni-shape-btn brass-btn py-1 rounded">Octagon</button>
-          </div>
-          <div>
-            <div class="flex justify-between mb-0.5"><span>Nodal Line Sharpness:</span><span id="chladni-sharp-val" class="font-mono-tech text-amber-300">0.08</span></div>
-            <input type="range" id="chladni-sharp-slider" min="0.02" max="0.22" step="0.01" value="0.08" class="w-full">
-          </div>
-        </div>
-
-        <!-- 6. Phyllotaxis & Fibonacci Spirals Controls -->
-        <div id="gen-params-phyllo" class="gen-param-group hidden space-y-2 text-xs">
-          <div>
-            <div class="flex justify-between mb-0.5"><span>Florets / Nodes:</span><span id="phyllo-count-val" class="font-mono-tech text-amber-300">180</span></div>
-            <input type="range" id="phyllo-count-slider" min="36" max="420" step="6" value="180" class="w-full">
-          </div>
-          <div>
-            <div class="flex justify-between mb-0.5"><span>Divergence Angle (°):</span><span id="phyllo-angle-val" class="font-mono-tech text-amber-300">137.508°</span></div>
-            <input type="range" id="phyllo-angle-slider" min="90" max="180" step="0.008" value="137.508" class="w-full">
-          </div>
-          <div class="flex gap-1">
-            <button id="phyllo-golden-btn" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-[10px]">Golden 137.508°</button>
-            <button id="phyllo-144-btn" class="brass-btn px-2 py-0.5 rounded font-mono-tech text-[10px]">144.0° Star</button>
-          </div>
-          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
-            <span>Parastichy Spiral Arms</span>
-            <input type="checkbox" id="phyllo-spirals-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
-          </label>
-        </div>
-
-        <!-- 7. Kaleidoscopic & Dihedral Symmetry (Dn & Wallpaper) Controls -->
-        <div id="gen-params-kaleido" class="gen-param-group hidden space-y-2 text-xs">
-          <div>
-            <div class="flex justify-between mb-0.5"><span>Symmetry Order (n):</span><span id="kaleido-n-val" class="font-mono-tech text-amber-300">8</span></div>
-            <input type="range" id="kaleido-n-slider" min="3" max="24" step="1" value="8" class="w-full">
-          </div>
-          <div class="grid grid-cols-2 gap-1 font-mono-tech text-[11px]">
-            <button data-kaleido-mode="dihedral" class="kaleido-mode-btn brass-btn active py-1 rounded">Dihedral Dₙ Mirror</button>
-            <button data-kaleido-mode="wallpaper" class="kaleido-mode-btn brass-btn py-1 rounded">Wallpaper p4m</button>
-          </div>
-          <div>
-            <div class="flex justify-between mb-0.5"><span>Wedge Complexity:</span><span id="kaleido-comp-val" class="font-mono-tech text-amber-300">5</span></div>
-            <input type="range" id="kaleido-comp-slider" min="2" max="10" step="1" value="5" class="w-full">
-          </div>
-          <label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer">
-            <span>Show Mirror / Sector Lines</span>
-            <input type="checkbox" id="kaleido-lines-toggle" checked class="accent-amber-500 w-3.5 h-3.5">
-          </label>
-        </div>
         <div id="gen-params-ext" class="gen-param-group hidden space-y-2 text-xs"></div>
       </section>
 

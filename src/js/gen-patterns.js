@@ -764,37 +764,67 @@
 
       /* =========================== KALEIDOSCOPE STUDIO =========================== */
       defGen({
-        id: 'kaleido-studio', group: PAT, name: 'Kaleidoscope Studio', subtitle: 'Mirror or turn-only symmetry, random or your own motif',
-        blurb: 'A kaleidoscope copies one wedge round the centre. With mirrors (dihedral symmetry) every other wedge is reflected; with turns only (cyclic symmetry) the pattern swirls one way. Type your own motif as points: “across, round” from 0 to 1 inside the wedge, strokes separated by ;.',
+        id: 'kaleido-studio', group: PAT, name: 'Kaleidoscope Studio', subtitle: 'Mirrors, turns or a mirror wallpaper, random or your own motif',
+        blurb: 'A kaleidoscope copies one wedge round the centre. With mirrors (dihedral symmetry) every other wedge is reflected; with turns only (cyclic symmetry) the pattern swirls one way. The wallpaper fills the page with mirrored squares instead. Type your own motif as points: “across, round” from 0 to 1 inside the wedge, strokes separated by ;.',
         params: [
-          gS('mode', 'Symmetry', 'dihedral', [['dihedral', 'Mirrors (dihedral)'], ['cyclic', 'Turns only (cyclic)']]),
-          gR('n', 'Wedges', 8, 2, 36, 1),
-          gS('motif', 'Motif', 'curves', [['curves', 'Random curves'], ['petals', 'Petals'], ['dots', 'Dots and rings'], ['custom', 'My own (typed below)']]),
+          gS('mode', 'Symmetry', 'dihedral', [['dihedral', 'Mirrors (dihedral)'], ['cyclic', 'Turns only (cyclic)'], ['wallpaper', 'Mirror wallpaper (p4m)']]),
+          gR('n', 'Wedges', 8, 2, 36, 1, { on: P => P.mode !== 'wallpaper' }), gR('cell', 'Wallpaper square (mm)', 30, 15, 60, 1, { on: P => P.mode === 'wallpaper' }),
+          gS('motif', 'Motif', 'curves', [['curves', 'Random curves'], ['petals', 'Petals'], ['dots', 'Dots and rings'], ['classic', 'Curves and dots'], ['custom', 'My own (typed below)']]),
           gR('seed', 'Random seed', 5, 1, 999, 1, { on: P => P.motif !== 'custom' }), gR('strokes', 'Strokes', 6, 1, 20, 1, { on: P => P.motif !== 'custom' }),
           gT('points', 'My motif (across,round pairs; ; between strokes)', '0.15,0.2 0.5,0.9 0.95,0.4; 0.55,0.1 0.7,0.6 0.9,0.95', { on: P => P.motif === 'custom' }),
-          gB('colour', 'Colour', true)
+          gB('lines', 'Show the mirror lines', false, { on: P => P.mode !== 'cyclic' }), gB('colour', 'Colour', true)
         ],
         steps: stagesStd(['Wedges', 'Divide the circle into wedges.'], ['Motif', 'Draw the motif in one wedge.'], ['Second wedge', 'Mirror it (or turn it) into the next wedge.'], ['All wedges', 'Copy it round the circle.'], ['Ink', 'Ink and colour.']),
-        summary: P => `${P.mode === 'dihedral' ? 'D' : 'C'}${P.n}, ${P.motif} motif`,
+        summary: P => (P.mode === 'wallpaper' ? `p4m, ${P.motif} motif` : `${P.mode === 'dihedral' ? 'D' : 'C'}${P.n}, ${P.motif} motif`),
         draw(h, P, st) {
-          const R = h.R, n = P.n, wedge = TAU / n, half = P.mode === 'dihedral' ? wedge / 2 : wedge, rng = h.rng(P.seed * 97 + n);
+          const R = h.R, c = h.c, n = P.n, wall = P.mode === 'wallpaper', mir = P.mode === 'dihedral', wedge = TAU / n, half = mir ? wedge / 2 : wedge, rng = h.rng(P.seed * 97 + n), cell = Math.max(10, P.cell);
+          const classic = P.motif === 'classic', turn = classic ? 0 : -Math.PI / 2; // the older “curves and dots” starts its first wedge at the right, not the top
           // strokes in (r, θ-fraction) inside the motif wedge
           let strokes = [];
           if (P.motif === 'custom') strokes = String(P.points || '').split(';').map(s => s.trim().split(/\s+/).map(q => q.split(',').map(Number)).filter(q => q.length === 2 && q.every(Number.isFinite)).map(([a, b]) => [Math.min(1, Math.max(0, a)), Math.min(1, Math.max(0, b))])).filter(s => s.length >= 1);
-          else for (let k = 0; k < P.strokes; k++) {
+          else if (!classic) for (let k = 0; k < P.strokes; k++) {
             if (P.motif === 'curves') { const p0 = [0.1 + 0.85 * rng(), rng()], p1 = [0.1 + 0.85 * rng(), rng()], p2 = [0.1 + 0.85 * rng(), rng()], s = []; for (let i = 0; i <= 16; i++) { const t = i / 16; s.push([(1 - t) * (1 - t) * p0[0] + 2 * t * (1 - t) * p1[0] + t * t * p2[0], (1 - t) * (1 - t) * p0[1] + 2 * t * (1 - t) * p1[1] + t * t * p2[1]]); } strokes.push(s); }
             else if (P.motif === 'petals') { const r0 = 0.15 + 0.7 * rng(), th = rng(), L = 0.1 + 0.25 * rng(), w = 0.15 + 0.3 * rng(), s = []; for (let i = 0; i <= 20; i++) { const t = i / 20 * TAU; s.push([r0 + L * Math.sin(t / 2) * Math.sin(t / 2), Math.min(1, Math.max(0, th + w * 0.5 * Math.sin(t)))]); } strokes.push(s); }
             else { const r0 = 0.15 + 0.8 * rng(), th = rng(), rr = 0.01 + 0.04 * rng(), s = []; for (let i = 0; i <= 16; i++) { const t = i / 16 * TAU; s.push([r0 + rr * Math.cos(t), Math.min(1, Math.max(0, th + rr * 3 * Math.sin(t)))]); } strokes.push(s); }
           }
           // densify in polar so lines stay inside the wedge
           const dens = s => { const out = []; s.forEach((p, i) => { if (!i) { out.push(p); return; } const q = s[i - 1]; for (let j = 1; j <= 6; j++) out.push(lerpP(q, p, j / 6)); }); return out; };
-          const toXY = (p, k, mir) => { const th = mir ? (k + 1) * wedge - p[1] * half : k * wedge + p[1] * half; const r = p[0] * R * 0.95; return [r * Math.cos(th - Math.PI / 2), r * Math.sin(th - Math.PI / 2)]; };
-          h.frame(R);
-          if (st <= 3) { h.guide(0.45, [3, 3]); for (let k = 0; k < n; k++) { const a = k * wedge - Math.PI / 2; h.line(0, 0, R * Math.cos(a), R * Math.sin(a)); if (P.mode === 'dihedral') { const b = a + half; h.guide(0.25, [1, 3]).line(0, 0, R * Math.cos(b), R * Math.sin(b)); h.guide(0.45, [3, 3]); } } }
+          // the motif in mm: { pts } or { dot, r }, in the wedge that starts at the right, or in the wallpaper's triangle 0 ≤ y ≤ x ≤ half a square
+          const toMM = p => { if (wall) { const x = p[0] * cell / 2; return [x, x * p[1]]; } const r = p[0] * R * 0.95, a = p[1] * half; return [r * Math.cos(a), r * Math.sin(a)]; };
+          const motif = [];
+          if (classic) { // one curve per stroke, some with a dot
+            const rnd = makeRng((wall ? 972 + P.strokes * 31 : 4106 + P.strokes * 53 + n) + P.seed);
+            const at = wall ? () => { const x = rnd() * cell / 2, y = rnd() * x; return [x, y]; } : () => { const r = R * (0.12 + 0.85 * Math.sqrt(rnd())), a = rnd() * half; return [r * Math.cos(a), r * Math.sin(a)]; };
+            for (let k = 0; k < P.strokes; k++) {
+              const p0 = at(), p2 = at(), p1 = at(), pts = [];
+              for (let i = 0; i <= 24; i++) { const t = i / 24; pts.push([0, 1].map(d => (1 - t) * (1 - t) * p0[d] + 2 * t * (1 - t) * p1[d] + t * t * p2[d])); }
+              motif.push({ pts, k }); if (rnd() < 0.5) motif.push({ dot: at(), r: 0.6 + rnd() * 1.6, k });
+            }
+          } else strokes.forEach((s, k) => { const d = dens(s).map(toMM); motif.push(d.length === 1 ? { dot: d[0], r: 0.6, k, ink: true } : { pts: d, k }); });
+          // the copies: each a turn (or a place in the wallpaper) with or without a reflection
+          const all = [], K = Math.ceil(R / cell) + 1;
+          if (wall) { for (let gx = -K; gx <= K; gx++) for (let gy = -K; gy <= K; gy++) for (let q = 0; q < 8; q++) all.push(([x, y]) => { if (q & 4) [x, y] = [y, x]; return [gx * cell + (q & 1 ? -x : x), gy * cell + (q & 2 ? -y : y)]; }); }
+          else for (let k = 0; k < n; k++) { const rot = (a, s) => ([x, y]) => [x * Math.cos(a) - s * y * Math.sin(a), x * Math.sin(a) + s * y * Math.cos(a)]; all.push(rot(k * wedge + turn, 1)); if (mir) all.push(rot((k + (classic ? 0 : 1)) * wedge + turn, -1)); }
+          const home = wall ? all.slice(K * (2 * K + 1) * 8 + K * 8, K * (2 * K + 1) * 8 + K * 8 + 8) : all;
+          const copies = st === 1 ? home.slice(0, 1) : st === 2 ? (wall ? home : home.slice(0, 2)) : st >= 3 ? all : [];
+          c.save();
+          if (wall || classic) h.clipCircle(R);
+          const lines = () => {
+            if (wall) { const l = []; for (let g = -K; g <= K; g++) { [g * cell, (g + 0.5) * cell].forEach(v => l.push([v, -R, v, R], [-R, v, R, v])); l.push([g * cell - 2 * R, -2 * R, g * cell + 2 * R, 2 * R], [g * cell - 2 * R, 2 * R, g * cell + 2 * R, -2 * R]); } h.guide(0.45, [3, 3]).lines(l); return; }
+            for (let k = 0; k < n; k++) { const a = k * wedge + turn; h.guide(0.45, [3, 3]).line(0, 0, R * Math.cos(a), R * Math.sin(a)); if (mir) h.guide(0.25, [1, 3]).line(0, 0, R * Math.cos(a + half), R * Math.sin(a + half)); }
+          };
+          if (st <= 3 || (P.lines && P.mode !== 'cyclic')) lines();
           const cols = ['#1f4e8c', '#9c2f1e', '#2f6b3a', '#7a4fa0', '#b5651d', '#1d7a7a'];
-          const copies = st === 1 ? [[0, false]] : st === 2 ? (P.mode === 'dihedral' ? [[0, false], [0, true]] : [[0, false], [1, false]]) : st >= 3 ? [].concat(...[...Array(n).keys()].map(k => P.mode === 'dihedral' ? [[k, false], [k, true]] : [[k, false]])) : [];
-          strokes.forEach((s, si) => { const d = dens(s); if (st >= 4 && P.colour) h.colour(cols[si % cols.length], 1.2); else if (st >= 4) h.ink(1.2); else h.thin(0.85); copies.forEach(([k, m]) => { if (d.length === 1) h.fillCircle(...toXY(d[0], k, m), 0.6, state.inkColor); else h.poly(d.map(p => toXY(p, k, m))); }); });
-          return `${P.mode === 'dihedral' ? `Dihedral symmetry D${n}: ${n} turns and ${n} mirrors` : `Cyclic symmetry C${n}: ${n} turns, no mirrors`}.`;
+          motif.forEach(m => {
+            const col = cols[m.k % cols.length];
+            if (m.dot) { h.dots(copies.map(tf => tf(m.dot)), m.r, m.ink || st < 4 ? state.inkColor : P.colour ? col : h.pal ? h.pal.secondary : state.inkColor); return; }
+            if (st >= 4 && P.colour) h.colour(col, 1.2); else if (st >= 4) h.ink(1.2); else h.thin(0.85);
+            h.polys(copies.map(tf => m.pts.map(tf)));
+          });
+          c.restore();
+          if (wall || classic) { if (st >= 4) h.ink(1.2); else h.guide(0.5, [6, 4]); h.circle(0, 0, R); } else h.frame(R);
+          if (wall) return 'Wallpaper group p4m: mirrors across, down and along both diagonals, with quarter turns where they meet.';
+          return `${mir ? `Dihedral symmetry D${n}: ${n} turns and ${n} mirrors` : `Cyclic symmetry C${n}: ${n} turns, no mirrors`}.`;
         }
       });
 

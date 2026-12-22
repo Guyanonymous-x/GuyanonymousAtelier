@@ -12,10 +12,7 @@
         'maurer-star': 'gen-params-rose',
         'celtic-knots': 'gen-params-celtic',
         'truchet-tiles': 'gen-params-truchet',
-        'penrose-girih': 'gen-params-penrose',
-        'chladni-nodal': 'gen-params-chladni',
-        'phyllotaxis': 'gen-params-phyllo',
-        'kaleidoscope': 'gen-params-kaleido'
+        'penrose-girih': 'gen-params-penrose'
       };
       const targetGroupId = GX[id] ? 'gen-params-ext' : (map[id] || 'gen-params-rose');
       if (GX[id]) gxBuildPanel();
@@ -311,104 +308,6 @@
 
     document.getElementById('penrose-girih-toggle')?.addEventListener('change', e => {
       state.generators.penrose.girih = e.target.checked;
-    });
-
-    document.getElementById('chladni-m-slider')?.addEventListener('input', e => {
-      const v = parseInt(e.target.value, 10);
-      state.generators.chladni.m = v;
-      const el = document.getElementById('chladni-m-val');
-      if (el) el.textContent = String(v);
-      updateHUD();
-    });
-
-    document.getElementById('chladni-n-slider')?.addEventListener('input', e => {
-      const v = parseInt(e.target.value, 10);
-      state.generators.chladni.n = v;
-      const el = document.getElementById('chladni-n-val');
-      if (el) el.textContent = String(v);
-      updateHUD();
-    });
-
-    document.querySelectorAll('.chladni-shape-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.chladni-shape-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        state.generators.chladni.shape = btn.dataset.chladniShape || 'square';
-        updateHUD();
-      });
-    });
-
-    document.getElementById('chladni-sharp-slider')?.addEventListener('input', e => {
-      const v = parseFloat(e.target.value);
-      state.generators.chladni.sharpness = v;
-      const el = document.getElementById('chladni-sharp-val');
-      if (el) el.textContent = v.toFixed(2);
-    });
-
-    document.getElementById('phyllo-count-slider')?.addEventListener('input', e => {
-      const v = parseInt(e.target.value, 10);
-      state.generators.phyllo.count = v;
-      const el = document.getElementById('phyllo-count-val');
-      if (el) el.textContent = String(v);
-      updateHUD();
-    });
-
-    document.getElementById('phyllo-angle-slider')?.addEventListener('input', e => {
-      const v = parseFloat(e.target.value);
-      state.generators.phyllo.angleDeg = v;
-      const el = document.getElementById('phyllo-angle-val');
-      if (el) el.textContent = `${v.toFixed(3)}°`;
-      updateHUD();
-    });
-
-    document.getElementById('phyllo-golden-btn')?.addEventListener('click', () => {
-      state.generators.phyllo.angleDeg = 137.508;
-      const sl = document.getElementById('phyllo-angle-slider');
-      const el = document.getElementById('phyllo-angle-val');
-      if (sl) sl.value = '137.508';
-      if (el) el.textContent = '137.508°';
-      updateHUD();
-    });
-
-    document.getElementById('phyllo-144-btn')?.addEventListener('click', () => {
-      state.generators.phyllo.angleDeg = 144.0;
-      const sl = document.getElementById('phyllo-angle-slider');
-      const el = document.getElementById('phyllo-angle-val');
-      if (sl) sl.value = '144';
-      if (el) el.textContent = '144.000°';
-      updateHUD();
-    });
-
-    document.getElementById('phyllo-spirals-toggle')?.addEventListener('change', e => {
-      state.generators.phyllo.spirals = e.target.checked;
-    });
-
-    document.getElementById('kaleido-n-slider')?.addEventListener('input', e => {
-      const v = parseInt(e.target.value, 10);
-      state.generators.kaleido.n = v;
-      const el = document.getElementById('kaleido-n-val');
-      if (el) el.textContent = String(v);
-      updateHUD();
-    });
-
-    document.querySelectorAll('.kaleido-mode-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.kaleido-mode-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        state.generators.kaleido.mode = btn.dataset.kaleidoMode || 'dihedral';
-        updateHUD();
-      });
-    });
-
-    document.getElementById('kaleido-comp-slider')?.addEventListener('input', e => {
-      const v = parseInt(e.target.value, 10);
-      state.generators.kaleido.complexity = v;
-      const el = document.getElementById('kaleido-comp-val');
-      if (el) el.textContent = String(v);
-    });
-
-    document.getElementById('kaleido-lines-toggle')?.addEventListener('change', e => {
-      state.generators.kaleido.showLines = e.target.checked;
     });
 
     // Lissajous Controls Wiring

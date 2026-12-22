@@ -512,49 +512,99 @@
 
     /* ---------------- Chladni plate lab (rectangular plates, mode mixes, sand) ---------------- */
     defGen({
-      id: 'chladni-lab', group: LAB, name: 'Chladni Plate Lab', subtitle: 'Rectangular plates, + and − mode mixes, a sand-grain view',
-      blurb: 'On a square plate two modes (m, n) and (n, m) sound at the same pitch, so the plate shows their sum or their difference: that is why one pair of numbers makes two different figures. A rectangular plate stretches them.',
+      id: 'chladni-lab', group: LAB, name: 'Chladni Plate Lab', subtitle: 'Rectangular, circular and octagonal plates, + and − mode mixes, sand',
+      blurb: 'On a square plate two modes (m, n) and (n, m) sound at the same pitch, so the plate shows their sum or their difference: that is why one pair of numbers makes two different figures. A rectangular plate stretches them. A round plate has circles and diameters instead.',
       params: [
-        gR('m', 'Mode m', 3, 1, 12, 1), gR('n', 'Mode n', 5, 1, 12, 1), gS('mix', 'Mix', 'minus', [['plus', 'Sum (+)'], ['minus', 'Difference (−)'], ['single', 'Single mode only']]),
-        gR('aspect', 'Plate width ÷ height', 1, 0.4, 2.5, 0.01), gS('view', 'View', 'lines', [['lines', 'Nodal lines'], ['sand', 'Sand grains'], ['both', 'Both']]),
-        gR('grains', 'Sand grains', 9000, 1000, 30000, 500), gR('res', 'Detail', 180, 80, 280, 10)
+        gR('m', 'Mode m', 3, 1, 12, 1), gR('n', 'Mode n', 5, 1, 12, 1), gS('shape', 'Plate', 'rect', [['rect', 'Square or rectangle'], ['circle', 'Circle (m rings, n − 1 diameters)'], ['octagon', 'Octagon']]),
+        gS('mix', 'Mix', 'minus', [['plus', 'Sum (+)'], ['minus', 'Difference (−)'], ['single', 'Single mode only']], { on: P => P.shape !== 'circle' }),
+        gR('aspect', 'Plate width ÷ height', 1, 0.4, 2.5, 0.01, { on: P => P.shape === 'rect' }), gS('view', 'View', 'lines', [['lines', 'Nodal lines'], ['sand', 'Sand grains'], ['both', 'Both'], ['bands', 'Shaded bands and lines']]),
+        gR('sharp', 'Width of the shaded bands', 0.08, 0.02, 0.22, 0.01, { on: P => P.view === 'bands' }),
+        gR('grains', 'Sand grains', 9000, 1000, 30000, 500, { on: P => P.view === 'sand' || P.view === 'both' }), gR('res', 'Detail', 180, 80, 280, 10)
       ],
       steps: stagesStd(['Plate', 'Draw the plate outline.'], ['Modes', 'The plate bends in m half-waves one way and n the other.'], ['Mix', 'Add or subtract the (n, m) mode of the same pitch.'], ['Sand settles', 'Sand runs to where the plate stays still.'], ['Ink', 'Ink the nodal lines.']),
-      summary: P => `(${P.m}, ${P.n}) ${P.mix}, plate ${P.aspect}:1`,
+      summary: P => (P.shape === 'circle' ? `(${P.m}, ${P.n}) round plate` : P.shape === 'octagon' ? `(${P.m}, ${P.n}) ${P.mix}, octagon` : `(${P.m}, ${P.n}) ${P.mix}, plate ${P.aspect}:1`),
       draw(h, P, st) {
-        const H = h.R * 0.95, wh = P.aspect >= 1 ? [H, H / P.aspect] : [H * P.aspect, H];
-        const f = (x, y) => { const u = (x / wh[0] + 1) / 2, v = (y / wh[1] + 1) / 2; const A = Math.cos(P.m * Math.PI * u) * Math.cos(P.n * Math.PI * v), B = Math.cos(P.n * Math.PI * u) * Math.cos(P.m * Math.PI * v); return P.mix === 'single' ? A : P.mix === 'plus' ? A + B : A - B; };
-        const inside = (x, y) => Math.abs(x) <= wh[0] && Math.abs(y) <= wh[1];
-        h.guide(0.7, []).poly([[-wh[0], -wh[1]], [wh[0], -wh[1]], [wh[0], wh[1]], [-wh[0], wh[1]]], true);
-        if (st >= 1 && st <= 2) { h.guide(0.3, [2, 3]); for (let i = 1; i < P.m; i++) h.line(-wh[0] + 2 * wh[0] * i / P.m, -wh[1], -wh[0] + 2 * wh[0] * i / P.m, wh[1]); for (let j = 1; j < P.n; j++) h.line(-wh[0], -wh[1] + 2 * wh[1] * j / P.n, wh[0], -wh[1] + 2 * wh[1] * j / P.n); }
-        if (st >= 3 && P.view !== 'lines') { const rng = h.rng(P.m * 131 + P.n * 17 + 7), g = []; let tries = 0; while (g.length < P.grains && tries++ < P.grains * 30) { const x = (rng() * 2 - 1) * wh[0], y = (rng() * 2 - 1) * wh[1]; if (Math.abs(f(x, y)) < 0.08 * (1 + rng())) g.push([x, y]); } h.dots(g, 0.13, '#8a6a3a'); }
-        if ((st >= 3 && P.view !== 'sand') || st === 2) { const segs = gxContour(f, Math.max(wh[0], wh[1]), P.res, 0, inside); if (st >= 4) h.ink(1.2); else h.thin(0.8); h.lines(segs); }
-        return P.m === P.n && P.mix === 'minus' ? 'With m = n the difference is zero everywhere: choose different numbers.' : '';
+        const H = h.R * 0.95, c = h.c, round = P.shape === 'circle', oct = P.shape === 'octagon', wh = P.shape !== 'rect' ? [H, H] : P.aspect >= 1 ? [H, H / P.aspect] : [H * P.aspect, H];
+        const order = P.n - 1;
+        // a round plate: J of order n − 1, scaled so that its m-th zero is the edge (a table, from the centre to just past the edge)
+        const bes = round ? memo('chladniJ', `${order}|${P.m}`, () => { const z = besselZero(order, P.m), t = []; for (let i = 0; i <= 880; i++) t.push(besselJ(order, z * i / 800)); return { z, t }; }) : null;
+        const Jr = r => { const q = Math.min(879.99, r * 800), i = Math.floor(q); return bes.t[i] + (bes.t[i + 1] - bes.t[i]) * (q - i); };
+        // the plate runs from −1 to 1 both ways
+        const sq = (x, y) => { const u = (x + 1) / 2, v = (y + 1) / 2, A = Math.cos(P.m * Math.PI * u) * Math.cos(P.n * Math.PI * v), B = Math.cos(P.n * Math.PI * u) * Math.cos(P.m * Math.PI * v); return P.mix === 'single' ? A : P.mix === 'plus' ? A + B : A - B; };
+        const fu = round ? (x, y) => Jr(Math.hypot(x, y)) * Math.cos(order * Math.atan2(y, x)) : oct ? (x, y) => sq(x, y) + sq(Math.SQRT1_2 * (x - y), Math.SQRT1_2 * (x + y)) : sq;
+        const inU = (x, y, e) => (round ? Math.hypot(x, y) <= 1 + e : Math.abs(x) <= 1 + e && Math.abs(y) <= 1 + e && (!oct || Math.abs(x) + Math.abs(y) <= Math.SQRT2 + e));
+        const f = (x, y) => fu(x / wh[0], y / wh[1]), plain = P.shape === 'rect';
+        const inside = (x, y) => (plain ? Math.abs(x) <= wh[0] && Math.abs(y) <= wh[1] : inU(x / wh[0], y / wh[1], 0.03));
+        const edge = oct ? ISLAMIC.regPoly(0, 0, 8, H / Math.cos(Math.PI / 8), 22.5).map(p => [p.x, p.y]) : [[-wh[0], -wh[1]], [wh[0], -wh[1]], [wh[0], wh[1]], [-wh[0], wh[1]]];
+        const outline = () => (round ? h.circle(0, 0, H) : h.poly(edge, true));
+        const N = 160, field = () => memo('chladniF', JSON.stringify([P.m, P.n, P.shape, P.mix]), () => {
+          const v = new Float64Array((N + 1) * (N + 1)); let mx = 1e-12;
+          for (let j = 0; j <= N; j++) for (let i = 0; i <= N; i++) { const x = -1 + 2 * i / N, y = -1 + 2 * j / N, q = fu(x, y); v[j * (N + 1) + i] = q; if (inU(x, y, 0)) mx = Math.max(mx, Math.abs(q)); }
+          return { v, mx };
+        });
+        // fills the cells of a grid, row by row: key(i, j) is the colour of a cell, or null
+        const cells = (n, key) => { const sx = 2 * wh[0] * h.s / n, sy = 2 * wh[1] * h.s / n, x0 = -wh[0] * h.s, y0 = -wh[1] * h.s; for (let j = 0; j < n; j++) { let a = 0, k = null; for (let i = 0; i <= n; i++) { const q = i < n ? key(i, j) : null; if (q !== k) { if (k) { c.fillStyle = k; c.fillRect(x0 + a * sx, y0 + j * sy, (i - a) * sx + 0.4, sy + 0.4); } a = i; k = q; } } } };
+        h.guide(0.7, []); outline();
+        if (st >= 1 && st <= 2 && plain) { h.guide(0.3, [2, 3]); for (let i = 1; i < P.m; i++) h.line(-wh[0] + 2 * wh[0] * i / P.m, -wh[1], -wh[0] + 2 * wh[0] * i / P.m, wh[1]); for (let j = 1; j < P.n; j++) h.line(-wh[0], -wh[1] + 2 * wh[1] * j / P.n, wh[0], -wh[1] + 2 * wh[1] * j / P.n); }
+        if (st >= 1 && st <= 2 && round) { h.guide(0.3, [2, 3]); for (let i = 1; i < P.m; i++) h.circle(0, 0, H * i / P.m); for (let j = 0; j < order; j++) { const a = Math.PI * (j + 0.5) / order; h.line(-H * Math.cos(a), -H * Math.sin(a), H * Math.cos(a), H * Math.sin(a)); } }
+        c.save();
+        if (!plain) { c.beginPath(); if (round) c.arc(0, 0, H * h.s, 0, TAU); else { edge.forEach((p, i) => (i ? c.lineTo(p[0] * h.s, p[1] * h.s) : c.moveTo(p[0] * h.s, p[1] * h.s))); c.closePath(); } c.clip(); }
+        if (P.view === 'bands' && st >= 2) {
+          const F = field(); c.globalAlpha = 1;
+          if (st === 2) cells(64, (i, j) => { const q = F.v[Math.round((j + 0.5) / 64 * N) * (N + 1) + Math.round((i + 0.5) / 64 * N)] / F.mx, l = Math.min(5, Math.ceil(Math.abs(q) * 5)); return l ? (q > 0 ? `rgba(168, 50, 43, ${(0.12 * l).toFixed(2)})` : `rgba(31, 95, 139, ${(0.12 * l).toFixed(2)})`) : null; });
+          else { const col = st >= 4 ? 'rgba(122, 88, 40, 0.55)' : 'rgba(122, 88, 40, 0.85)', thr = P.sharp * F.mx; cells(N, (i, j) => (Math.abs(F.v[j * (N + 1) + i]) < thr ? col : null)); }
+        }
+        if (st >= 3 && (P.view === 'sand' || P.view === 'both')) { const near = plain ? 0.08 : 0.04 * field().mx, rng = h.rng(P.m * 131 + P.n * 17 + 7), g = []; let tries = 0; while (g.length < P.grains && tries++ < P.grains * 30) { const x = (rng() * 2 - 1) * wh[0], y = (rng() * 2 - 1) * wh[1]; if (inside(x, y) && Math.abs(f(x, y)) < near * (1 + rng())) g.push([x, y]); } h.dots(g, 0.13, '#8a6a3a'); }
+        if ((st >= 3 && P.view !== 'sand' && !(P.view === 'bands' && st === 3)) || (st === 2 && P.view !== 'bands')) { const segs = gxContour(f, Math.max(wh[0], wh[1]), P.res, 0, inside); if (st >= 4) h.ink(1.2); else h.thin(0.8); h.lines(segs); }
+        c.restore();
+        if ((!plain || P.view === 'bands') && st >= 4) { h.ink(1.2); outline(); }
+        if (round) return `Round plate: J${order}(${bes.z.toFixed(3)}·r)·cos(${order}θ), diameters: ${order}, rings: ${P.m}.`;
+        if (P.m === P.n && P.mix === 'minus') return 'With m = n the difference is zero everywhere: choose different numbers.';
+        return oct ? 'Octagon: two square modes at 45° added together, close to the real plate but not exact.' : '';
       }
     });
 
     /* ---------------- Phyllotaxis lab (angle presets, cone and sphere) ---------------- */
     defGen({
-      id: 'phyllo-lab', group: LAB, name: 'Phyllotaxis Lab', subtitle: 'Golden, silver and Lucas angles; seeds on a disc, cone or sphere',
+      id: 'phyllo-lab', group: LAB, name: 'Phyllotaxis Lab', subtitle: 'Golden, silver and Lucas angles, coloured spiral arms; a disc, cone or sphere',
       blurb: 'Each new seed turns by the same angle from the last. The golden angle (137.5°) packs them best; the silver (or noble) and Lucas angles give other spiral counts. On a sphere the same rule spreads points almost evenly (a pine cone or a golf ball).',
       params: [
-        gP('Angle', [{ label: 'Golden 137.508°', set: { angle: 137.508 } }, { label: 'Silver 105.442°', set: { angle: 105.442 } }, { label: 'Lucas 99.502°', set: { angle: 99.502 } }, { label: 'Rational 137.143°', set: { angle: 137.143 } }]),
-        gR('angle', 'Divergence angle (°)', 137.508, 90, 180, 0.001), gR('count', 'Seeds', 400, 20, 2000, 10),
+        gP('Angle', [{ label: 'Golden 137.508°', set: { angle: 137.508 } }, { label: 'Silver 105.442°', set: { angle: 105.442 } }, { label: 'Lucas 99.502°', set: { angle: 99.502 } }, { label: 'Rational 137.143°', set: { angle: 137.143 } }, { label: 'Star 144°', set: { angle: 144 } }]),
+        gR('angle', 'Divergence angle (°)', 137.508, 90, 180, 0.001), gR('count', 'Seeds', 400, 20, 2000, 1),
         gS('surface', 'Surface', 'disc', [['disc', 'Flat disc (sunflower)'], ['cone', 'Cone (pine cone, seen from the side)'], ['sphere', 'Sphere (seen at an angle)']]),
-        gR('tilt', 'Tilt of the view (°)', 35, 0, 90, 1, { on: P => P.surface !== 'disc' }), gR('size', 'Seed size (%)', 60, 10, 100, 1)
+        gR('tilt', 'Tilt of the view (°)', 35, 0, 90, 1, { on: P => P.surface !== 'disc' }), gR('size', 'Seed size (%)', 60, 10, 100, 1),
+        gB('arms', 'Coloured spiral arms', false, { on: P => P.surface === 'disc' })
       ],
       steps: stagesStd(['Frame', 'Draw the frame.'], ['Angle', 'Show the divergence angle between seed 1 and seed 2.'], ['First seeds', 'Place the first seeds, each turned by the angle from the last.'], ['All seeds', 'Place every seed: spiral families appear.'], ['Ink', 'Ink the seeds.']),
       summary: P => `${P.count} seeds at ${P.angle}° on a ${P.surface}`,
       draw(h, P, st) {
         const R = h.R * 0.95, a = P.angle * DEG, n = st === 2 ? Math.ceil(P.count / 10) : P.count, tilt = P.tilt * DEG, pts = [];
+        // the cone: its tip at z = 1, its rim (radius 1) at z = −0.6, turned by the tilt, then centred and sized to fill the circle
+        let coneY = 0, coneK = 1;
+        if (P.surface === 'cone') {
+          const rim = [[0, -Math.sin(tilt)]]; for (let i = 0; i < 72; i++) rim.push([Math.cos(i * TAU / 72), Math.sin(i * TAU / 72) * Math.cos(tilt) + 0.6 * Math.sin(tilt)]);
+          coneY = (Math.min(...rim.map(p => p[1])) + Math.max(...rim.map(p => p[1]))) / 2;
+          coneK = 0.95 / Math.max(...rim.map(p => Math.hypot(p[0], p[1] - coneY)));
+        }
         for (let i = 0; i < n; i++) {
           if (P.surface === 'disc') { const r = R * Math.sqrt((i + 0.5) / P.count); pts.push([r * Math.cos(i * a), r * Math.sin(i * a), 1]); }
           else if (P.surface === 'sphere') { const z = 1 - 2 * (i + 0.5) / P.count, rr = Math.sqrt(1 - z * z), x = rr * Math.cos(i * a), y = rr * Math.sin(i * a); const y2 = y * Math.cos(tilt) - z * Math.sin(tilt), z2 = y * Math.sin(tilt) + z * Math.cos(tilt); if (z2 > -0.05) pts.push([R * x, R * y2, z2]); }
-          else { const tt = (i + 0.5) / P.count, rr = tt, x = rr * Math.cos(i * a), y = rr * Math.sin(i * a), z = 1 - tt * 1.6; const y2 = y * Math.cos(tilt) - z * Math.sin(tilt), z2 = y * Math.sin(tilt) + z * Math.cos(tilt); pts.push([R * x * 0.9, R * (y2 * 0.9 + 0.2), z2]); }
+          else { const tt = (i + 0.5) / P.count, rr = tt, x = rr * Math.cos(i * a), y = rr * Math.sin(i * a), z = 1 - tt * 1.6; const y2 = y * Math.cos(tilt) - z * Math.sin(tilt), z2 = y * Math.sin(tilt) + z * Math.cos(tilt); if (1.6 * Math.sin(i * a) * Math.sin(tilt) + Math.cos(tilt) > -0.05) pts.push([R * x * coneK, R * (y2 - coneY) * coneK, z2]); }
         }
         h.frame(R);
         if (st >= 1 && st <= 3) { h.guide(0.6, []).line(0, 0, R * 0.6, 0).line(0, 0, R * 0.6 * Math.cos(a), R * 0.6 * Math.sin(a)); h.text(`${P.angle}°`, R * 0.25 * Math.cos(a / 2), R * 0.25 * Math.sin(a / 2), 2.6, '#7a6a4a'); }
+        // the two families of spirals: every seed joined to its two nearest neighbours' places in the order
+        let fam = [];
+        if (P.arms && P.surface === 'disc' && st >= 3) {
+          fam = memo('phyllo', `${n}|${P.angle}`, () => {
+            const tally = {}, q = pts.map(p => [p[0], p[1]]);
+            for (let i = Math.floor(n * 0.6); i < n; i++) { const ds = []; for (let d = 1; d <= Math.min(240, i); d++) ds.push([Math.hypot(q[i][0] - q[i - d][0], q[i][1] - q[i - d][1]), d]); ds.sort((u, v) => u[0] - v[0]); ds.slice(0, 2).forEach(([, d]) => { tally[d] = (tally[d] || 0) + 1; }); }
+            return Object.entries(tally).sort((u, v) => v[1] - u[1]).slice(0, 2).map(e => +e[0]).sort((u, v) => u - v);
+          });
+          fam.forEach((d, k) => { h.colour(k ? '#a8322b' : '#1f5f8b', 1, 0.75); const segs = []; for (let i = d; i < n; i++) segs.push([pts[i][0], pts[i][1], pts[i - d][0], pts[i - d][1]]); h.lines(segs); });
+        }
         if (st >= 2) { const base = (P.size / 100) * R * Math.sqrt(1 / P.count) * 1.1; pts.sort((p, q) => p[2] - q[2]); pts.forEach(p => { const r = base * (P.surface === 'disc' ? 1 : 0.6 + 0.4 * Math.max(0, p[2])); if (st >= 4) h.fillCircle(p[0], p[1], r, state.inkColor, 0.85); else { h.thin(0.7).circle(p[0], p[1], r); } }); }
+        if (fam.length === 2) return `Spiral arms: ${fam[0]} and ${fam[1]}.`;
         return Math.abs(P.angle - 137.508) < 0.01 ? 'Golden angle: spiral counts are consecutive Fibonacci numbers.' : '';
       }
     });

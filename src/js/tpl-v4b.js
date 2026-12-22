@@ -372,10 +372,10 @@
           if (colW) { const cx = x0 + nx * cw + 3; for (let r = 0; r < ny; r++) { g.rect(cx, y0 + r * ch, 5, ch, thin(P)); g.rect(cx + 6, y0 + r * ch, 5, ch, thin(P)); } g.text('MC  CC', cx + 5.5, y0 - 1.5, { size: 2, align: 'center' }); }
           return `${nx} × ${ny} stitches; cell ${fmtLen(cw, P)} × ${fmtLen(ch, P)}.`;
         });
-      defTemplate(235, 'snowflake-cut', 'Paper snowflake fold-and-cut template', 'Crafts & textiles',
-        'A six-pointed paper snowflake: fold a hexagon (or a square) into a 30° wedge, draw your cuts on the wedge template, cut, and unfold. Several wedges per page and the folding steps.',
-        [pInt('sfN', 'Wedges per page', 2, 1, 6), pBool('sfGuide', 'Faint guide lines in the wedge', true), pBool('sfSteps', 'Folding steps', true)],
-        (g, P, A) => {
+      // V10: no longer a sheet of its own; the choice “A blank wedge for your own cuts” of No. 709 (tpl-mathpat.js) draws it
+      LENT.snow = {
+        params: [pInt('sfN', 'Wedges per page', 2, 1, 6), pBool('sfGuide', 'Faint guide lines in the wedge', true), pBool('sfSteps', 'Folding steps', true)],
+        draw: (g, P, A) => {
           const steps = P.sfSteps ? 30 : 0, R = cellsFor({ x: A.x, y: A.y, w: A.w, h: A.h - steps }, P.sfN, 0.62, 8);
           R.forEach(c => {
             const L = Math.min(c.h, c.w / Math.tan(30 * DEG)) - 2, ax = c.x + 2, ay = c.y + c.h - 1, ang = 30 * DEG;
@@ -387,7 +387,8 @@
           });
           if (steps) ['1  Cut a hexagon (or fold a square corner to corner).', '2  Fold it in half, then into thirds (60°), then in half again (30°).', '3  Lay the folded paper on a wedge, the centre on the red dot, and cut.', '4  Unfold.'].forEach((t, i) => g.text(t, A.x, A.y + A.h - steps + 8 + i * 5, { size: 2.8 }));
           return `${R.length} wedge${R.length > 1 ? 's' : ''} of 30°.`;
-        });
+        }
+      };
 
       /* ----------------------------- BRACELETS & BEADING ----------------------------- */
       const BP2 = BEAD_PARAMS.slice(0, 2);

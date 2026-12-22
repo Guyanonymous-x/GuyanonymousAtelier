@@ -171,10 +171,7 @@
       if (g.activeId === 'maurer-star') return `Maurer n = ${g.rose.k}, d = ${g.rose.dDeg}°`;
       if (g.activeId === 'celtic-knots') return `${g.celtic.rows}×${g.celtic.cols} grid, ${g.celtic.strands === 1 ? 'no' : g.celtic.strands} break${g.celtic.strands === 2 ? '' : 's'} pattern`;
       if (g.activeId === 'truchet-tiles') return `${g.truchet.grid}×${g.truchet.grid} ${g.truchet.mode}, seed ${g.truchet.seed}`;
-      if (g.activeId === 'penrose-girih') return `${g.penrose.kind === 'rhombus' ? 'P3 rhombs' : 'P2 kite & dart'}, depth ${g.penrose.iterations}`;
-      if (g.activeId === 'chladni-nodal') return `Mode (${g.chladni.m}, ${g.chladni.n}) ${g.chladni.shape}`;
-      if (g.activeId === 'phyllotaxis') return `N = ${g.phyllo.count}, α = ${g.phyllo.angleDeg.toFixed(3)}°`;
-      return g.kaleido.mode === 'wallpaper' ? 'p4m wallpaper' : `D${g.kaleido.n} mirrors`;
+      return `${g.penrose.kind === 'rhombus' ? 'P3 rhombs' : 'P2 kite & dart'}, depth ${g.penrose.iterations}`;
     }
 
     function setText(id, txt) {
@@ -206,7 +203,7 @@
         const stepIdx = state.generators.stepIndex;
         const st = (GENERATOR_STEPS[gen.id] || [])[stepIdx] || ['', ''];
         setText('hud-radius', formatMMCM(state.baseRadiusMM));
-        setText('hud-angle', gen.id === 'kaleidoscope' ? `${(360 / Math.max(3, state.generators.kaleido.n)).toFixed(1)}°` : '—');
+        setText('hud-angle', '—');
         setText('hud-ratio', getActiveGeneratorSummary());
         setText('hud-symmetry', gen.code);
         setText('step-badge', `${gen.code} • STAGE ${stepIdx + 1} OF 5`);

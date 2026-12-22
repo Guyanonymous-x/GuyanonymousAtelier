@@ -73,6 +73,7 @@ JS_ORDER = [
     'paper-export.js',
     'braille-export.js',
     'grades.js',
+    'upgrade.js',  # V10: old links, files and favourites open the sheet or generator that replaced theirs
     'library.js',  # V10: the one list: every item's home, kind and tags
     'doors.js',
     'favs.js',

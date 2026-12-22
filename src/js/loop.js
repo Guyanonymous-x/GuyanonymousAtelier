@@ -17,8 +17,6 @@
       if (GX[id]) return C.gxNote || '';
       if (id === 'rose-trochoid' || id === 'maurer-star') return C.roseNote || '';
       if (id === 'celtic-knots') return C.celticNote || '';
-      if (id === 'chladni-nodal') return C.chladniNote || '';
-      if (id === 'phyllotaxis') return C.phylloNote || '';
       return '';
     }
 

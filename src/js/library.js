@@ -188,7 +188,9 @@
       ['Lesson plans and timetables', 'Calendars, goals and lists'],
     ];
     // sheets and generators that were merged into another: an old number, search, favourite, share link or saved file opens the one named here
-    const RETIRED = {};
+    const RETIRED = {}, OLD_NAMES = {};
+    Object.values(MERGED_SHEETS).forEach(m => { const t = TEMPLATES.find(x => x.id === m.to); RETIRED[m.n] = String(t.n); (OLD_NAMES[t.n] = OLD_NAMES[t.n] || []).push(m.name); });
+    Object.values(MERGED_GENS).forEach(m => { (OLD_NAMES['G.' + m.to] = OLD_NAMES['G.' + m.to] || []).push(m.name, m.code); });
 
     // the kinds and the other tags, in the order the Tags panel shows them
     const KINDS = [['step', 'Step-by-step drawing'], ['maker', 'Pattern maker'], ['blank', 'Blank paper'], ['work', 'Worksheet'], ['chart', 'Chart or poster'],
@@ -309,6 +311,7 @@
       if (!h) {
         const parts = [libName(it), libDesc(it), it.group.name, it.section.name, kindName(it.kind)];
         if (it.type === 'sheet') parts.push(it.src.cat, it.src.id);
+        parts.push(...(OLD_NAMES[it.key] || []));
         if (it.type === 'plate') parts.push(`plate ${it.src.plate} ${it.src.defaultFold}-fold`);
         TAG_GROUPS.slice(2).forEach(([g, , list]) => list.forEach(([id, name]) => { if (it.tags.has(g + ':' + id)) parts.push(name); }));
         h = { name: libFold(libName(it) + ' ' + TX(libName(it))), all: libFold(parts.concat(parts.map(p => TX(p)), [libNumber(it)]).join(' ')) };

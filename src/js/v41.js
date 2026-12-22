@@ -499,7 +499,9 @@
       on('btn-share', openShareDialog);
       on('btn-compare', () => { if (!isPlateMode()) { showToast('Comparison works on the plates.'); return; } toggleCompare(); });
       syncComparePanel(true);
-      if (/^#a=/.test(location.hash || '')) openLinkSettings(location.hash);
+      // a link in the address opens after the last session is restored (initAtelier, also on DOMContentLoaded), or that would replace it
+      const openAddress = () => { if (/^#a=/.test(location.hash || '')) openLinkSettings(location.hash); };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', openAddress); else openAddress();
       window.addEventListener('hashchange', () => { if (/^#a=/.test(location.hash || '')) openLinkSettings(location.hash); });
     }
     wireV41();

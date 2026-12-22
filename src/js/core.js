@@ -72,9 +72,6 @@
         celtic: { rows: 4, cols: 4, strands: 2, weave: true },
         truchet: { grid: 6, mode: 'arcs', seed: 108 },
         penrose: { kind: 'rhombus', iterations: 4, girih: true },
-        chladni: { m: 3, n: 5, shape: 'square', sharpness: 0.08 },
-        phyllo: { count: 180, angleDeg: 137.508, spirals: true },
-        kaleido: { n: 8, mode: 'dihedral', complexity: 5, showLines: true },
         ext: {}               // V4 generators (gen-ext.js): one settings object per generator
       },
       lastFrameTime: 0
@@ -194,17 +191,14 @@
     ];
 
     /**
-     * 8 PATTERN GENERATORS
+     * PATTERN GENERATORS G1 to G5 (G6 to G8 became part of the Chladni, phyllotaxis and kaleidoscope labs in V10; see upgrade.js)
      */
     const GENERATORS_LIST = [
       { id: 'rose-trochoid', code: 'G1', name: 'Rose Curves & Trochoids', subtitle: 'r = R·cos(kθ), hypotrochoid & epitrochoid (spirograph)' },
       { id: 'maurer-star', code: 'G2', name: 'Maurer Roses', subtitle: 'Points every d° on a rose r = sin(nθ), joined in order' },
       { id: 'celtic-knots', code: 'G3', name: 'Celtic Knots & Plaitwork', subtitle: 'Medial-graph plait, break-lines and true over-under' },
       { id: 'truchet-tiles', code: 'G4', name: 'Truchet & Smith Tiles', subtitle: 'Quarter-arcs, two-colour Smith fill, diagonals, multi-scale' },
-      { id: 'penrose-girih', code: 'G5', name: 'Penrose Tilings & Girih Lines', subtitle: 'P3 rhombs or P2 kite & dart by subdivision; Hankin girih overlay' },
-      { id: 'chladni-nodal', code: 'G6', name: 'Chladni & Cymatic Nodal Figures', subtitle: 'Square-plate modes, circular Bessel modes, octagon approximation' },
-      { id: 'phyllotaxis', code: 'G7', name: 'Phyllotaxis & Parastichies', subtitle: 'Vogel spiral at divergence angle α, Fibonacci spiral arms' },
-      { id: 'kaleidoscope', code: 'G8', name: 'Kaleidoscope & Wallpaper', subtitle: 'Dihedral Dₙ mirrors and p4m wallpaper group' }
+      { id: 'penrose-girih', code: 'G5', name: 'Penrose Tilings & Girih Lines', subtitle: 'P3 rhombs or P2 kite & dart by subdivision; Hankin girih overlay' }
     ];
 
     const GENERATOR_STEPS = {
@@ -242,27 +236,6 @@
         ['Join into tiles', 'Pair the halves into rhombs (P3) or kites and darts (P2). The tiling never repeats.'],
         ['Girih lines', 'Draw Hankin rays at 54° from the middle of every edge: the result resembles girih strapwork.'],
         ['Colour & ink', 'Colour the two tile types and ink.']
-      ],
-      'chladni-nodal': [
-        ['Plate outline', 'Draw the plate: square, circle or octagon.'],
-        ['Mode numbers', 'Choose the mode numbers (m, n).'],
-        ['Vibration field', 'Compute how far each point of the plate moves in that mode.'],
-        ['Sand settles', 'Sand gathers where the plate does not move. The band width slider sets how much sand is shown.'],
-        ['Nodal lines', 'Ink the exact nodal lines (where the movement is zero).']
-      ],
-      'phyllotaxis': [
-        ['Frame', 'Draw the frame circle.'],
-        ['Divergence angle', 'Each new floret turns by the divergence angle α from the last (137.508° is the golden angle).'],
-        ['Vogel spiral', 'Place floret i at radius ∝ √i and angle i·α, so every floret gets the same area.'],
-        ['Parastichies', 'Join each floret to its nearest neighbours: two families of spirals appear, usually consecutive Fibonacci numbers.'],
-        ['Ink', 'Ink the florets.']
-      ],
-      'kaleidoscope': [
-        ['Frame', 'Draw the frame.'],
-        ['Mirror lines', 'Draw the mirror lines: n mirrors through the centre (Dₙ), or the square-and-diagonal mirrors of p4m.'],
-        ['Motif in one cell', 'Draw a random motif in one fundamental cell (set by the complexity slider).'],
-        ['Reflect', 'Reflect the motif across every mirror line.'],
-        ['Ink', 'Ink the completed symmetric design.']
       ]
     };
 

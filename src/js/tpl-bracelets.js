@@ -372,10 +372,10 @@
       basket: { thread: i => Math.floor(i / 2) % 2, tie: [[1, 0], [0, 1]], treadle: j => Math.floor(j / 2) % 2, shafts: 2, treadles: 2 },
       rosepath: { thread: i => [0, 1, 2, 3, 2, 1, 0, 3][i % 8], tie: [[1, 1, 0, 0], [0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1]], treadle: j => [0, 1, 2, 3, 2, 1, 0, 3][j % 8], shafts: 4, treadles: 4 }
     };
-    defTemplate(94, 'weaving-draft', 'Weaving draft paper', 'Weaving',
-      'A four-part loom draft: threading (top), tie-up (top corner), treadling (side) and the drawdown that shows the cloth. Choose an example to fill it in and see how the parts work together.',
-      [pInt('shafts', 'Shafts', 4, 2, 16), pInt('treadles', 'Treadles', 4, 2, 16), pLen('cell', 'Square size', 4, 2, 8), pSel('example', 'Fill in an example', 'twill', [['none', 'None (blank draft)'], ['plain', 'Plain weave'], ['basket', 'Basket weave'], ['twill', '2/2 twill'], ['point', 'Point twill'], ['rosepath', 'Rosepath']]), pBool('labels', 'Part labels', true), pInt('every', 'Heavier line every', 4, 0, 16)],
-      (g, P, A) => {
+    // V10: no longer a sheet of its own; the choice “Blank draft paper” of No. 607 (tpl-worldpat.js) draws it
+    LENT.draft = {
+      params: [pInt('shafts', 'Shafts', 4, 2, 16), pInt('treadles', 'Treadles', 4, 2, 16), pLen('cell', 'Square size', 4, 2, 8), pSel('example', 'Fill in an example', 'twill', [['none', 'None (blank draft)'], ['plain', 'Plain weave'], ['basket', 'Basket weave'], ['twill', '2/2 twill'], ['point', 'Point twill'], ['rosepath', 'Rosepath']]), pBool('labels', 'Part labels', true), pInt('every', 'Heavier line every', 4, 0, 16)],
+      draw: (g, P, A) => {
         const ex = DRAFTS[P.example], s = P.cell, sh = ex ? Math.max(P.shafts, ex.shafts) : P.shafts, tr = ex ? Math.max(P.treadles, ex.treadles) : P.treadles;
         const gap = s, ends = Math.floor((A.w - tr * s - gap - 2) / s), picks = Math.floor((A.h - sh * s - gap - 8) / s);
         const X0 = A.x, Y0 = A.y + 6, dX = X0, dY = Y0 + sh * s + gap, tX = X0 + ends * s + gap;
@@ -390,7 +390,8 @@
           for (let j = 0; j < picks; j++) for (let i = 0; i < ends; i++) if (ex.tie[ex.thread(i)][ex.treadle(j)]) g.fillRect(dX + (ends - 1 - i) * s + 0.3, dY + j * s + 0.3, s - 0.6, s - 0.6, '#3a78c2', 1);
         });
         return `${ends} warp ends × ${picks} picks; ${sh} shafts, ${tr} treadles.${ex ? ' Filled: black = threaded / tied / pressed; blue = warp on top in the cloth (rising shed). Ends are numbered from the right.' : ''}`;
-      }, { page: { orient: 'landscape' } });
+      }
+    };
 
     /* ---------------- 95 tablet weaving ---------------- */
     defTemplate(95, 'tablet-weaving', 'Tablet (card) weaving chart', 'Weaving',

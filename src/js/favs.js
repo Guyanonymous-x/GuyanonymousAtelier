@@ -7,7 +7,7 @@
      */
     const FAV_KEY = 'atelier-favourites';
     let FAVS = [];
-    try { const d = JSON.parse(localStorage.getItem(FAV_KEY) || 'null'); if (d && Array.isArray(d.items)) FAVS = d.items.filter(f => f && f.id && f.kind); } catch (e) { /* ignore */ }
+    try { const d = JSON.parse(localStorage.getItem(FAV_KEY) || 'null'); if (d && Array.isArray(d.items)) FAVS = d.items.filter(f => f && f.id && f.kind).map(upgradeFav); } catch (e) { /* ignore */ }
     function saveFavs() {
       try { localStorage.setItem(FAV_KEY, JSON.stringify({ app: "Guy's Atelier", favourites: 1, items: FAVS })); }
       catch (e) { showToast('Could not store the favourites in this browser (its storage may be full or blocked). Export them to a file to keep them.'); }
@@ -100,7 +100,7 @@
       let n = 0;
       items.forEach(f => {
         if (!f || !f.kind || FAVS.some(x => x.id === f.id)) return;
-        FAVS.push(Object.assign({ folder: '' }, f, { id: f.id || favId() })); n++;
+        FAVS.push(Object.assign({ folder: '' }, upgradeFav(f), { id: f.id || favId() })); n++;
       });
       saveFavs();
       return n;

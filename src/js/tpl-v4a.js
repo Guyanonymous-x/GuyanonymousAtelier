@@ -280,31 +280,6 @@
           if (extra) { g.text('+ white', A.x, y0 + (n + 0.5) * c, { size: 2.6, base: 'middle' }); g.text('+ black', A.x, y0 + (n + 1.5) * c, { size: 2.6, base: 'middle' }); }
           return `${n} × ${n} mixes, squares ${fmtLen(c, P)}.`;
         });
-      function loomis(g, P, cx, cy, r, side) {
-        const o = { c: P.ink2, w: 0.3 }, f = { c: P.ink, w: 0.2, dash: [1.2, 0.8] };
-        g.circle(cx, cy, r, o);
-        if (!side) {
-          g.ellipse(cx - r * 0.72, cy, r * 0.22, r * 0.68, 0, f); g.ellipse(cx + r * 0.72, cy, r * 0.22, r * 0.68, 0, f);
-          g.line(cx, cy - r, cx, cy + 2 * r, f);
-          [[-r, 'hairline'], [0, 'brow'], [r, 'nose'], [2 * r, 'chin']].forEach(([dy, t]) => { g.line(cx - r * 0.75, cy + dy, cx + r * 0.75, cy + dy, { c: '#c0504d', w: 0.2 }); g.text(t, cx + r * 1.05, cy + dy, { size: Math.max(1.8, r * 0.12), base: 'middle', c: '#999999' }); });
-          g.line(cx - r * 0.72, cy + r * 0.55, cx - r * 0.3, cy + 2 * r, o); g.line(cx + r * 0.72, cy + r * 0.55, cx + r * 0.3, cy + 2 * r, o); g.line(cx - r * 0.3, cy + 2 * r, cx + r * 0.3, cy + 2 * r, o);
-          g.ellipse(cx - r * 0.38, cy + r * 0.3, r * 0.17, r * 0.08, 0, { c: P.ink, w: 0.15 }); g.ellipse(cx + r * 0.38, cy + r * 0.3, r * 0.17, r * 0.08, 0, { c: P.ink, w: 0.15 });
-        } else {
-          g.circle(cx, cy, r * 0.68, f); g.line(cx, cy - r * 0.68, cx, cy + r * 0.68, f); g.line(cx - r * 0.68, cy, cx + r * 0.68, cy, f);
-          g.line(cx + r * 0.68, cy - r, cx + r * 0.95, cy + 2 * r, { c: '#c0504d', w: 0.2 });
-          [[-r], [0], [r], [2 * r]].forEach(([dy]) => g.line(cx - r * 0.3, cy + dy, cx + r * 1.2, cy + dy, { c: '#c0504d', w: 0.15 }));
-          g.line(cx - r * 0.2, cy + r * 0.55, cx + r * 0.5, cy + 2 * r, o); g.line(cx + r * 0.5, cy + 2 * r, cx + r * 0.95, cy + 2 * r, o);
-          g.ellipse(cx - r * 0.1, cy + r * 0.35, r * 0.13, r * 0.25, 0, { c: P.ink, w: 0.2 });
-        }
-      }
-      defTemplate(192, 'loomis-heads', 'Loomis head proportion sheet', CAT_ART,
-        'Andrew Loomis’s method: a ball for the cranium with the sides sliced off, and the face in three equal parts (hairline, brow, nose, chin).',
-        [pInt('heads', 'Heads per page', 4, 1, 9), pSel('view', 'View', 'both', [['front', 'Front'], ['side', 'Side (profile)'], ['both', 'Front and side alternately']])],
-        (g, P, A) => {
-          const R = cellsFor(A, P.heads, 0.8, 6);
-          R.forEach((c, i) => { const r = Math.min(c.w / 2.8, c.h / 3.6); loomis(g, P, c.x + c.w / 2 - (P.view === 'side' || (P.view === 'both' && i % 2) ? r * 0.25 : 0), c.y + r * 1.25, r, P.view === 'side' || (P.view === 'both' && i % 2 === 1)); });
-          return `${R.length} heads; the face is three equal parts below the hairline.`;
-        });
       const CARDS = { atc: ['Artist trading card', 63.5, 88.9], tarot: ['Tarot card', 70, 120], poker: ['Playing card', 63.5, 88.9], postcard: ['Postcard 4 × 6 in', 101.6, 152.4], bc: ['Business card', 88.9, 50.8], mini: ['Mini card', 70, 28] };
       defTemplate(193, 'card-sheet', 'Artist trading cards and card sheets', CAT_ART,
         'As many cards as fit on the page (ATC 2.5 × 3.5 in, tarot, postcards, business cards), with bleed and safe-area lines and crop marks.',

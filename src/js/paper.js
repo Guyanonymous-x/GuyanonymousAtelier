@@ -20,6 +20,7 @@
       ['Custom', 0, 0]
     ];
     const TEMPLATES = [];
+    const LENT = {};          // drawings of a sheet that became a choice of another one (V10): { params, draw }
 
     // ---- parameter constructors ----
     // len: a length, stored in mm, shown in the chosen units. wt: a line weight in mm.

@@ -349,19 +349,21 @@
           });
         });
 
-      /* ---------- 607 weaving draft worked out from a threading and treadling (94 is the blank draft paper) ---------- */
+      /* ---------- 607 weaving draft worked out from a threading and treadling, or blank draft paper (No. 94 until V10) ---------- */
       const lifts = (tie, n, t, sh) => {
         if (tie === 'plain') return sh % 2 === t % 2;
         const up = tie === 'twill13' ? 1 : tie === 'twill31' ? n - 1 : Math.max(1, Math.floor(n / 2));
         return ((sh - t) % n + n) % n < up;
       };
+      const wdSheet = Object.assign(pSel('wdSheet', 'Drawdown', 'filled', [['filled', 'Filled in (the cloth)'], ['blank', 'Blank to work out, with an answer page'], ['paper', 'Plain draft paper']]), { rebuild: true });
       defTemplate(607, 'weaving-draft-pattern', 'Weaving draft (drawdown)', CAT,
-        'Handweaving notation of Europe and North America: the threading, tie-up and treadling, and the drawdown that shows the cloth. Type the threading and treadling and see the cloth appear, or print the drawdown blank for pupils to work out, with an answer page. (Template 94 is blank draft paper.)',
-        HEAD('Weaving draft').concat([pInt('wdShafts', 'Shafts', 4, 2, 8), pText('wdThread', 'Threading (shaft numbers, repeated)', '123432'), pText('wdTread', 'Treadling (treadle numbers, repeated)', '123432'),
+        'Handweaving notation of Europe and North America: the threading, tie-up and treadling, and the drawdown that shows the cloth. Type the threading and treadling and see the cloth appear, or print the drawdown blank for pupils to work out, with an answer page. It also prints plain draft paper for up to 16 shafts.',
+        HEAD('Weaving draft').map(p => Object.assign(p, { show: P => P.wdSheet !== 'paper' })).concat([wdSheet], [pInt('wdShafts', 'Shafts', 4, 2, 8), pText('wdThread', 'Threading (shaft numbers, repeated)', '123432'), pText('wdTread', 'Treadling (treadle numbers, repeated)', '123432'),
           pSel('wdTie', 'Tie-up', 'twill22', [['twill22', 'Even twill (half the shafts up)'], ['twill13', 'Weft-faced twill (one shaft up)'], ['twill31', 'Warp-faced twill (one shaft down)'], ['plain', 'Plain weave (two treadles)']]),
-          pSel('wdSheet', 'Drawdown', 'filled', [['filled', 'Filled in (the cloth)'], ['blank', 'Blank to work out, with an answer page']]),
-          pLen('wdCell', 'Square size', 4.5, 2.5, 10, 0.5), pCol('wdWarp', 'Warp colour (threads up)', '#2b2620'), pCol('wdWeft', 'Weft colour', '#e8d9b5')]),
+          pLen('wdCell', 'Square size', 4.5, 2.5, 10, 0.5), pCol('wdWarp', 'Warp colour (threads up)', '#2b2620'), pCol('wdWeft', 'Weft colour', '#e8d9b5')].map(p => Object.assign(p, { show: P => P.wdSheet !== 'paper' })),
+          LENT.draft.params.map(p => Object.assign(p, { show: P => P.wdSheet === 'paper' }))),
         (g, P, A0, local, { pageIdx }) => {
+          if (P.wdSheet === 'paper') return LENT.draft.draw(g, P, A0);
           const key = P.wdSheet === 'blank' && pageIdx % 2 === 1, B = top(g, P, A0, key ? '(answer key)' : '');
           const n = Math.max(2, Math.min(8, Math.round(+P.wdShafts || 4))), tie = P.wdTie, Tn = tie === 'plain' ? 2 : n, s = Math.max(2, +P.wdCell || 4.5);
           const seq = (txt, max) => { const a = String(txt || '').split('').filter(ch => /[1-9]/.test(ch)).map(Number).filter(v => v <= max).map(v => v - 1); return a.length ? a : Array.from({ length: max }, (_, i) => i); };

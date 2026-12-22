@@ -318,6 +318,7 @@
     }
     function applySettings(data) {
       if (!data || !data.state) throw new Error('This file has no Atelier settings in it.');
+      upgradeSettings(data);
       if (data.lang && data.lang !== I18N.menu) setAppLang(data.lang);
       // 1. controls first, through their own handlers, so dependent state is rebuilt the same way as by hand
       Object.entries(data.controls || {}).forEach(([id, val]) => {

@@ -211,7 +211,7 @@
     }
     // Brings in a setup's lists; with reopen, also opens its template with its settings.
     function importSetup(o, reopen) {
-      const tpl = TEMPLATES.find(t => t.id === o.tpl), vals = Object.assign({}, o.vals || {});
+      const up = upgradeSheet(o.tpl, o.vals), tpl = TEMPLATES.find(t => t.id === up.id), vals = Object.assign({}, up.vals || {});
       let added = 0;
       ['names', 'words'].forEach(kind => ((o.lists || {})[kind] || []).forEach(l => {
         const before = STORED_LISTS[kind].length, id = mergeList(kind, l); if (!id) return;

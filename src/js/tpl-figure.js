@@ -80,7 +80,7 @@
       const ring3 = (c, u, v, r, n, a0, a1, rv) => { n = n || 48; a0 = a0 || 0; a1 = a1 == null ? TAU : a1; rv = rv == null ? r : rv; return Array.from({ length: n + 1 }, (_, i) => { const t = a0 + (a1 - a0) * i / n; return [0, 1, 2].map(d => c[d] + r * u[d] * Math.cos(t) + rv * v[d] * Math.sin(t)); }); };
       const VIEW_OPTS = [['front', 'Front'], ['three', 'Three-quarter'], ['side', 'Side (profile)'], ['back', 'Back'], ['mix', 'Front, ¾ and side in turn'], ['turn', 'A turn from front to back'], ['custom', 'My own angle (below)']];
       function yawFor(P, i, n) {
-        switch (P.view) { case 'front': return 0; case 'three': return 35; case 'side': return 90; case 'back': return 180; case 'mix': return [0, 35, 90][i % 3]; case 'turn': return n > 1 ? 180 * i / (n - 1) : 0; default: return P.yaw; }
+        switch (P.view) { case 'front': return 0; case 'three': return 35; case 'side': return 90; case 'back': return 180; case 'mix': return [0, 35, 90][i % 3]; case 'both': return i % 2 ? 90 : 0; case 'turn': return n > 1 ? 180 * i / (n - 1) : 0; default: return P.yaw; }
       }
       function angleName(yaw, pitch) {
         const y = ((Math.round(yaw) % 360) + 360) % 360, a = Math.min(y, 360 - y);
@@ -136,7 +136,7 @@
         'Measure one more equal unit below the nose for the chin.', 'Join the back of the side plane to the chin with the jaw. The ear sits just behind the middle of the side plane, between the brow and nose lines.'];
       defTemplate(282, 'loomis-any-angle', 'Loomis heads at any angle', FIGURE_CAT,
         'Andrew Loomis’s ball-and-plane head turned and tilted to any angle: the cranium ball, the flat side planes, the centre line and the three equal face units.',
-        [pInt('heads', 'Heads per page', 4, 1, 12), pSel('view', 'View', 'mix', VIEW_OPTS), pDeg('yaw', 'My own angle: turn (0 = facing you)', 30, -180, 180, 1), pDeg('pitch', 'Tilt (+ seen from above, − from below)', 10, -45, 45, 1),
+        [pInt('heads', 'Heads per page', 4, 1, 12), pSel('view', 'View', 'mix', VIEW_OPTS.slice(0, 4).concat([['both', 'Front and side in turn']], VIEW_OPTS.slice(4))), pDeg('yaw', 'My own angle: turn (0 = facing you)', 30, -180, 180, 1), pDeg('pitch', 'Tilt (+ seen from above, − from below)', 10, -45, 45, 1),
           pBool('hidden', 'Hidden lines dashed', true), pExample(true), pSteps(), pLine(), pLabels()],
         (g, P, A) => {
           const S = styles(P), B = guideStrip(g, P, A, LOOMIS_STEPS), cells = fitCells(B, P.heads, 0.78, 6);
