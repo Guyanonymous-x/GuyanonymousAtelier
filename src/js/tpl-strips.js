@@ -11,7 +11,9 @@
         es: ['abeja', 'barco', 'casa', 'dado', 'elefante', 'foca', 'gato', 'helado', 'isla', 'jirafa', 'kiwi', 'luna', 'mesa', 'nube', 'ñandú', 'oso', 'pato', 'queso', 'ratón', 'sol', 'tren', 'uva', 'vaca', 'wafle', 'xilófono', 'yoyo', 'zapato'],
         // i18n-skip-end
       };
-      const picWords = () => I18N.mark(PIC_OF[langNow()] || PIC_OF.en);
+      // beside the pictures (ABCPIC), X is a xylophone in English, as it is in the picture
+      const picWords = withPics => { const w = PIC_OF[langNow()] || PIC_OF.en; return I18N.mark(withPics ? w.map(x => x === 'box' ? 'xylophone' : x) : w); };
+      const PICS = def => pBool('pics', 'Picture for each letter', def);
       const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
       const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
       function enWord(n) {
@@ -122,7 +124,7 @@
       // one band of cells (a row or rows) for one writing family; R: {x, y, w, h}
       function letterBand(g, P, R, cells, fam, cpr, opt) {
         opt = opt || {};
-        const style = hwStyleOf(P, fam), rows = Math.ceil(cells.length / cpr), cw = R.w / cpr, rh = R.h / rows, sub = opt.sub ? 0.24 : 0;
+        const style = hwStyleOf(P, fam), rows = Math.ceil(cells.length / cpr), cw = R.w / cpr, rh = R.h / rows, wd = opt.sub ? (opt.pics ? 0.15 : 0.24) : 0, sub = wd + (opt.pics ? 0.42 : 0);
         const maxW = Math.max(...cells.map(c => strW(c, fam, style))) || 1;
         const u = cellU(P, style, maxW, cw, rh * (1 - sub));
         cells.forEach((c, i) => {
@@ -130,23 +132,24 @@
           g.rect(x, y, cw, rh, { c: '#b9b9b9', w: 0.2 });
           const col = opt.colour && isVowel(Array.from(c).pop()) ? P.vowelCol : null;
           drawCell(g, P, c, fam, style, x, y, cw, rh * (1 - sub), u, col);
-          if (opt.sub && opt.sub[i]) { let s = Math.min(rh * sub * 0.6, 3.6); while (s > 1.4 && g.textWidth(opt.sub[i], s) > cw - 1.5) s -= 0.1; g.text(opt.sub[i], x + cw / 2, y + rh - rh * sub * 0.3, { size: s, align: 'center', c: P.ink || '#444444' }); }
+          if (opt.pics) ABCPIC.draw(g, opt.pics[i], x + cw / 2, y + rh * (1 - wd - 0.21) - rh * (wd ? 0 : 0.015), Math.min(cw * 0.88, rh * 0.385), { bw: P.mono });
+          if (opt.sub && opt.sub[i]) { let s = Math.min(rh * wd * (opt.pics ? 0.74 : 0.6), opt.pics ? 5 : 3.6); while (s > 1.4 && g.textWidth(opt.sub[i], s) > cw - 1.5) s -= 0.1; g.text(opt.sub[i], x + cw / 2, y + rh - rh * wd * 0.3, { size: s, align: 'center', c: opt.pics ? '#222222' : P.ink || '#444444' }); }
         });
         return u;
       }
       const STRIP_GAP = 5;
       const stripsPer = (P, h) => Math.max(1, Math.floor((h + STRIP_GAP) / (P.stripH + STRIP_GAP)));
       hwDef(324, 'alphabet-strip', 'Alphabet strip (print, cursive or both)', 'Handwriting',
-        'Desk or wall strips with every letter on handwriting guide lines: capital and lowercase pairs, solid, to trace, or with stroke-order arrows, in print, cursive or print above cursive. Optional picture words and coloured vowels.',
+        'Desk or wall strips with every letter on handwriting guide lines: capital and lowercase pairs, solid, to trace, or with stroke-order arrows, in print, cursive or print above cursive. Optional pictures and picture words under the letters, and coloured vowels.',
         [pSel('afam', 'Writing', 'print', [['print', 'Printing'], ['cursive', 'Cursive'], ['both', 'Printing above cursive']]), P_STYLE, C_STYLE,
           pSel('acase', 'Letters', 'pairs', [['pairs', 'Capital and lowercase pairs (Aa)'], ['upper', 'Capitals'], ['lower', 'Lowercase']]), RENDER, ...GUIDE_P,
           pSel('cpr', 'Letters in each row', '13', [['13', '13 (two rows: a–m, n–z)'], ['26', '26 (one long row)'], ['9', '9 (three rows)'], ['7', '7 (four rows)']]), pLen('stripH', 'Strip height', 45, 20, 190),
-          pBool('picWords', 'Picture word under each letter (apple, ball…)', false), pBool('vowels', 'Vowels in a second colour', false), pCol('vowelCol', 'Vowel colour', '#c0392b')].concat(LOOK),
+          PICS(false), pBool('picWords', 'Picture word under each letter (apple, ball…)', false), pBool('vowels', 'Vowels in a second colour', false), pCol('vowelCol', 'Vowel colour', '#c0392b')].concat(LOOK),
         (g, P, A) => {
           const per = stripsPer(P, A.h), cells = alphaCells(P), fams = P.afam === 'both' ? ['print', 'cursive'] : [P.afam], cpr = +P.cpr;
           for (let s = 0; s < per; s++) {
             const y = A.y + s * (P.stripH + STRIP_GAP), bh = P.stripH / fams.length;
-            fams.forEach((fam, k) => letterBand(g, P, { x: A.x, y: y + k * bh, w: A.w, h: bh }, cells, fam, cpr, { sub: P.picWords && k === fams.length - 1 ? picWords() : null, colour: P.vowels }));
+            fams.forEach((fam, k) => letterBand(g, P, { x: A.x, y: y + k * bh, w: A.w, h: bh }, cells, fam, cpr, { sub: P.picWords && k === fams.length - 1 ? picWords(P.pics) : null, pics: P.pics && k === fams.length - 1 ? ABCPIC.of() : null, colour: P.vowels }));
             g.rect(A.x, y, A.w, P.stripH, { c: P.ink2 || '#555555', w: 0.4 });
             if (s < per - 1) cutLine(g, A.x - 4, A.x + A.w + 4, y + P.stripH + STRIP_GAP / 2);
           }
@@ -201,28 +204,31 @@
       /* ---------- 326 name desk strip ---------- */
       const DESK_PER = P => +P.deskPer;
       function deskNames(P) { const n = namesFor(P, { noBlanks: true }).filter(Boolean); return n.length ? n : Array(Math.max(DESK_PER(P), P.blankCopies)).fill(''); }
-      hwDef(326, 'name-desk-strip', 'Name desk strips (name, alphabet and number line)', 'Handwriting',
-        'One strip for each student in a class list: the name on guide lines, the alphabet and a number line, to tape to the desk. With no names it prints blank name boxes.',
+      // def: what the ready-made picture strips (904, tpl-picstrips.js, after the language copies) start with
+      const deskStrip = (n, id, name, desc, def) => hwDef(n, id, name, 'Handwriting', desc,
         NAME_PARAMS.filter(p => p.k !== 'blankRows').concat([pInt('blankCopies', 'Blank strips (when there are no names)', 3, 1, 60), P_STYLE, pSel('acase', 'Letters', 'pairs', [['pairs', 'Capital and lowercase pairs (Aa)'], ['lower', 'Lowercase']]),
-          RENDER, ...GUIDE_P, pInt('lineTo', 'Number line to', 20, 10, 120), pSel('deskPer', 'Strips per page', '3', [['2', '2'], ['3', '3'], ['4', '4']]), pBool('vowels', 'Vowels in a second colour', false), pCol('vowelCol', 'Vowel colour', '#c0392b')], LOOK),
+          RENDER, ...GUIDE_P, PICS(!!def.pics), Object.assign(pBool('picWords', 'Picture word under each letter', !!def.pics), { on: P => P.pics }), pInt('lineTo', 'Number line to', 20, 10, 120), pSel('deskPer', 'Strips per page', def.per || '3', [['2', '2'], ['3', '3'], ['4', '4']]), pBool('vowels', 'Vowels in a second colour', false), pCol('vowelCol', 'Vowel colour', '#c0392b')], LOOK),
         (g, P, A, local, { pageIdx }) => {
           const names = deskNames(P), per = DESK_PER(P), mine = names.slice(pageIdx * per, pageIdx * per + per), sh = (A.h - (per - 1) * STRIP_GAP) / per, style = hwStyleOf(P, 'print');
           mine.forEach((nm, s) => {
-            const y = A.y + s * (sh + STRIP_GAP), nw = A.w * 0.24, R = { x: A.x + nw, y, w: A.w - nw, h: sh * 0.62 };
+            const y = A.y + s * (sh + STRIP_GAP), nw = A.w * (P.pics ? 0.2 : 0.24), ah = P.pics ? 0.8 : 0.62, R = { x: A.x + nw, y, w: A.w - nw, h: sh * ah };
             g.rect(A.x, y, A.w, sh, { c: P.ink2 || '#555555', w: 0.45 }); g.line(A.x + nw, y, A.x + nw, y + sh, { c: P.ink2 || '#555555', w: 0.35 });
             // name
             let u = sh * 0.7 / units(style); const w = strW(nm || 'M', 'print', style); u = Math.min(u, (nw - 6) / (w + 0.3)); const base = y + sh / 2 + u * 0.5;
             hwGuides(g, P, A.x + 2, A.x + nw - 2, base, u, style, P.guides === 'none' ? 'none' : P.guides);
             if (nm) drawStr(g, P, nm, 'print', style, A.x + (nw - w * u) / 2, base, u, 'solid');
-            { const ac = alphaCells(P); letterBand(g, P, R, ac, 'print', Math.ceil(ac.length / 2), { colour: P.vowels }); }
+            { const ac = alphaCells(P); letterBand(g, P, R, ac, 'print', Math.ceil(ac.length / 2), { colour: P.vowels, pics: P.pics ? ABCPIC.of() : null, sub: P.pics && P.picWords ? picWords(true) : null }); }
             // number line
-            const N = P.lineTo, lx0 = R.x + 4, lx1 = R.x + R.w - 4, ly = y + sh * 0.62 + sh * 0.14, step = (lx1 - lx0) / N, lab = N <= 30 ? 1 : N <= 60 ? 5 : 10, ts = Math.min(sh * 0.11, step * lab * 0.7, 3.4);
+            const N = P.lineTo, lx0 = R.x + 4, lx1 = R.x + R.w - 4, ly = y + sh * ah + sh * (P.pics ? 0.07 : 0.14), step = (lx1 - lx0) / N, lab = N <= 30 ? 1 : N <= 60 ? 5 : 10, ts = Math.min(sh * 0.11, step * lab * 0.7, 3.4);
             g.line(lx0, ly, lx1, ly, { c: P.ink2 || '#555555', w: 0.35 });
             for (let k = 0; k <= N; k++) { const tx = lx0 + k * step, big = k % lab === 0; g.line(tx, ly - (big ? 1.6 : 0.8), tx, ly + (big ? 1.6 : 0.8), { c: P.ink2 || '#555555', w: big ? 0.3 : 0.18 }); if (big) g.text(String(k), tx, ly + 2.2 + ts * 0.8, { size: ts, align: 'center', c: P.textCol || '#222222' }); }
             if (s < mine.length - 1) cutLine(g, A.x - 4, A.x + A.w + 4, y + sh + STRIP_GAP / 2);
           });
           return `${names.length} strips, ${per} a page.`;
         }, { page: { orient: 'landscape' }, pages: P => Math.max(1, Math.ceil(deskNames(P).length / DESK_PER(P))) });
+      deskStrip(326, 'name-desk-strip', 'Name desk strips (name, alphabet and number line)',
+        'One strip for each student in a class list: the name on guide lines, the alphabet and a number line, to tape to the desk. With no names it prints blank name boxes. A picture for each letter if you like.', {});
+      ABCPIC.deskStrip = deskStrip;
 
       /* ---------- 327 print-to-cursive chart ---------- */
       hwDef(327, 'print-cursive-chart', 'Print to cursive chart', 'Handwriting',

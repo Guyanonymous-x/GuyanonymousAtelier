@@ -18,7 +18,7 @@
           'play-money-ca', 'play-money-us']],
         ['Teaching: reading and writing', ['primary-lines', 'wide-ruled', 'college-ruled', 'narrow-ruled', 'story-paper', 'primary-journal', 'split-page',
           'print-tracing', 'print-stroke-chart', 'cursive-tracing', 'cursive-stroke-chart', 'print-cursive-chart', 'word-list', 'word-tracing', 'spelling-definitions',
-          'copywork', 'alphabet-strip', 'name-tracing', 'pre-writing', 'shape-tracing', 'look-cover-write', 'spelling-test', 'word-search', 'scrambled-words',
+          'copywork', 'alphabet-strip', 'picture-desk-strip', 'name-tracing', 'pre-writing', 'shape-tracing', 'look-cover-write', 'spelling-test', 'word-search', 'scrambled-words',
           'abc-order', 'missing-letters', 'word-sort', 'word-bingo', 'spelling-sentences', 'letter-boxes', 'take-home-spelling', 'crossword-maker', 'frayer-cards',
           'word-flash-cards', 'sound-boxes', 'spelling-choice-board', 'wacky-stories', 'poetry-frames', 'haiku', 'hamburger-paragraph', 'oreo-opinion',
           'essay-outline', 'story-map', 'beginning-middle-end', 'character-traits', 'character-profile', 'somebody-wanted', 'story-wheel', 'reading-log',
@@ -39,7 +39,7 @@
         ['Teaching: classroom management and forms', ['attendance-month', 'attendance-week', 'sign-in-out', 'form-checklist', 'gradebook', 'skills-checklist',
           'seating-chart', 'notes-grid', 'name-plates', 'class-roster', 'random-groups', 'conference-schedule', 'contact-log', 'group-planner', 'station-rotation',
           'job-chart', 'sticker-chart', 'communication-book', 'name-labels', 'reading-log-tracker', 'weekly-lesson-plan', 'daily-lesson-plan', 'permission-slip', 'student-info-form',
-          'positive-notes', 'award-certificate', 'sub-plan', 'visual-schedule', 'all-about-me', 'timetable', 'calendar', 'name-desk-strip', 'body-map']]
+          'positive-notes', 'award-certificate', 'sub-plan', 'visual-schedule', 'all-about-me', 'timetable', 'calendar', 'name-desk-strip', 'picture-desk-strip', 'body-map']]
       ];
       // the French and Spanish copies of a language template go where the English one goes
       const withLang = ids => ids.concat(...ids.map(id => [id + '-fr', id + '-es']));

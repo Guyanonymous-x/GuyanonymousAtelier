@@ -1,3 +1,19 @@
+# Guy's Atelier v9.3: changes
+
+Release file: `Guyanonymous_Atelier_v9.html` (the same name as v9.2; download it again to update).
+
+v9.3 adds a **picture alphabet** for desk strips: something every child knows under each pair of letters (Aa apple, Bb ball, Cc cat).
+
+## Picture alphabet
+- **New sheet:** Picture alphabet desk strips, number 904, under handwriting and under classroom management and forms. Each strip has the student's name on guide lines, Aa to Zz with a picture and its word under each pair, and a number line. There are now 637 paper templates, 757 in the list with the French and Spanish versions of the language templates.
+- **On the sheets you already use:** the alphabet strip, the name desk strips, and the desk name plates and tent cards have a new choice, "Picture for each letter". It is off until you turn it on.
+- **Two versions:** colour, or black and white.
+- **Three alphabets:** English, French and Spanish each have their own words and pictures (ananas, ballon, chat; abeja, barco, casa), with ñ in Spanish.
+
+## Also
+- Desk name plates and tent cards use the alphabet of the language you choose, so Spanish has ñ.
+- The page title and the top of the window say v9.3.
+
 # Guy's Atelier v9.2: changes
 
 Release file: `Guyanonymous_Atelier_v9.html` (the same name as v9.1; download it again to update).

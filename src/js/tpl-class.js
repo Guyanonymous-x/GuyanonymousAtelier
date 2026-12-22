@@ -276,25 +276,28 @@
         }, { pages: P => pagesFor(namesFor(P).length, NOTE_PER(P)) });
 
       /* ---------- 308 name plates and tent cards ---------- */
-      const ALPHA = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
       defTemplate(308, 'name-plates', 'Desk name plates and tent cards', CLASS_CAT,
         'Each student’s name in large letters on writing lines, with an optional alphabet and number line below. Tent cards fold in half and stand on the desk.',
         NAME_PARAMS.concat([pSel('style', 'Style', 'strip', [['strip', 'Desk strip'], ['tent', 'Tent card (fold in half)']]), pInt('perPage', 'Plates per page', 3, 1, 6),
-          pBool('alpha', 'Alphabet strip', true), pSel('numLine', 'Number line', '20', [['0', 'None'], ['10', '0 to 10'], ['20', '0 to 20'], ['30', '0 to 30']]), pBool('lower', 'Lower-case alphabet too', true)]),
+          pBool('alpha', 'Alphabet strip', true), Object.assign(pBool('pics', 'Picture for each letter', false), { on: P => P.alpha }), Object.assign(pBool('picBw', 'Pictures in black and white', false), { on: P => P.alpha && P.pics }), pSel('numLine', 'Number line', '20', [['0', 'None'], ['10', '0 to 10'], ['20', '0 to 20'], ['30', '0 to 30']]), pBool('lower', 'Lower-case alphabet too', true)]),
         (g, P, A, local, { pageIdx }) => {
           const names = namesFor(P, { noBlanks: true }).filter(Boolean), list = names.length ? names : [''], per = P.perPage, s = pageSlice(list, per, pageIdx), h = A.h / per;
           s.list.forEach((nm, i) => {
             const x = A.x, y = A.y + i * h, w = A.w, hh = h - 3;
             g.rect(x, y, w, hh, { c: P.ink2, w: 0.35 }); if (i) g.line(x - 5, y - 1.5, x + w + 5, y - 1.5, { c: P.ink, w: 0.2, dash: [2, 1.5] });
             const draw = (y0, hgt, flip) => {
-              const extras = (P.alpha ? 1 : 0) + (+P.numLine ? 1 : 0), nameH = hgt * (extras ? 0.62 : 0.9), top = y0 + hgt * 0.05, base = top + nameH * 0.82, midl = top + nameH * 0.45, cap = top + nameH * 0.12;
+              const extras = (P.alpha ? 1 : 0) + (+P.numLine ? 1 : 0), pics = P.alpha && P.pics, nameH = hgt * (pics ? 0.42 : extras ? 0.62 : 0.9), top = y0 + hgt * 0.05, base = top + nameH * 0.82, midl = top + nameH * 0.45, cap = top + nameH * 0.12;
               const rot = flip ? 180 : 0, X = v => flip ? 2 * x + w - v : v, Y = v => flip ? 2 * y0 + hgt - v : v;
               g.lines([[x + 4, Y(cap), x + w - 4, Y(cap)], [x + 4, Y(base), x + w - 4, Y(base)]], { c: '#7f9fbf', w: 0.3 });
               g.line(x + 4, Y(midl), x + w - 4, Y(midl), { c: '#7f9fbf', w: 0.25, dash: [1.5, 1.2] });
               if (nm) { let size = (base - cap) * 1.38; while (size > 4 && g.textWidth(nm, size) > w - 12) size -= 0.5; g.text(nm, X(x + w / 2), Y(base), { size, align: 'center', c: P.textCol, rot }); }
               let yy = top + nameH + 1;
-              if (P.alpha) { const rowH = (hgt - nameH - 2) / extras, cw = (w - 8) / 26; for (let k = 0; k < 26; k++) { const cx = x + 4 + (k + 0.5) * cw; g.text(ALPHA[k] + (P.lower ? ALPHA[k].toLowerCase() : ''), X(cx), Y(yy + rowH * 0.6), { size: Math.min(rowH * 0.55, cw * (P.lower ? 0.55 : 0.8)), align: 'center', c: P.textCol, rot }); } yy += rowH; }
-              if (+P.numLine) { const rowH = (hgt - nameH - 2) / extras, N = +P.numLine, sx = (w - 12) / N, ly = yy + rowH * 0.25, ns = Math.min(rowH * 0.4, sx * 0.75, 3.2); g.line(X(x + 6), Y(ly), X(x + w - 6), Y(ly), { c: P.ink2, w: 0.3 }); for (let k = 0; k <= N; k++) { const tx = x + 6 + k * sx; g.line(X(tx), Y(ly - 1), X(tx), Y(ly + 1), { c: P.ink2, w: 0.3 }); g.text(String(k), X(tx), Y(ly + 1.6 + ns * 0.75), { size: ns, align: 'center', base: 'middle', c: P.textCol, rot }); } }
+              if (P.alpha) {
+                const up = Array.from(abcUpper()), lo = Array.from(abcLower()), n = up.length, rowH = (hgt - nameH - 2) * (pics && extras > 1 ? 0.68 : 1 / extras), cw = (w - 8) / n, ls = Math.min(rowH * (pics ? 0.34 : 0.55), cw * (P.lower ? 0.55 : 0.8)), ps = pics ? Math.min(cw * 0.92, rowH * 0.56) : 0;
+                for (let k = 0; k < n; k++) { const cx = x + 4 + (k + 0.5) * cw; g.text(up[k] + (P.lower ? lo[k] : ''), X(cx), Y(yy + (pics ? ls * 0.95 : rowH * 0.6)), { size: ls, align: 'center', c: P.textCol, rot, free: true }); if (pics) ABCPIC.draw(g, ABCPIC.of()[k], X(cx), Y(yy + ls * 1.25 + ps / 2), ps, { bw: P.picBw, flip }); }
+                yy += rowH;
+              }
+              if (+P.numLine) { const rowH = (hgt - nameH - 2) * (pics ? 0.32 : 1 / extras), N = +P.numLine, sx = (w - 12) / N, ns = Math.min(rowH * 0.4, sx * 0.75, 3.2), ly = Math.min(yy + rowH * 0.25, y0 + hgt - 2.4 - ns * 1.25); g.line(X(x + 6), Y(ly), X(x + w - 6), Y(ly), { c: P.ink2, w: 0.3 }); for (let k = 0; k <= N; k++) { const tx = x + 6 + k * sx; g.line(X(tx), Y(ly - 1), X(tx), Y(ly + 1), { c: P.ink2, w: 0.3 }); g.text(String(k), X(tx), Y(ly + 1.6 + ns * 0.75), { size: ns, align: 'center', base: 'middle', c: P.textCol, rot }); } }
             };
             if (P.style === 'tent') { g.line(x, y + hh / 2, x + w, y + hh / 2, { c: P.ink, w: 0.25, dash: [3, 1.5] }); draw(y + hh / 2, hh / 2, false); draw(y, hh / 2, true); }
             else draw(y, hh, false);

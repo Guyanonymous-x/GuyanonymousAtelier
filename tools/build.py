@@ -68,7 +68,7 @@ JS_ORDER = [
     'tpl-handwriting.js',
     'tpl-music-craft.js',
     'tpl-final.js',
-    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-spellbook.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-stories.js', 'tpl-metric.js', 'tpl-tips.js', 'tpl-metric2.js', 'tpl-rulers.js', 'tpl-uscust.js', 'tpl-uscust2.js', 'tpl-manip.js', 'tpl-teachm.js', 'tpl-teachl.js', 'tpl-teachs.js', 'tpl-algo.js', 'tpl-logic.js', 'tpl-sudoku.js', 'tpl-puzplay.js', 'tpl-langdata.js', 'tpl-count.js', 'tpl-fallacy.js', 'tpl-worldpat.js', 'tpl-mathpat.js', 'tpl-colouring.js', 'tpl-illusions.js', 'tpl-lang.js', 'tpl-crafts.js', 'tpl-crafts2.js', 'tpl-crafts3.js', 'tpl-crafts4.js', 'tpl-crafts5.js', 'tpl-crafts6.js', 'tpl-crafts7.js', 'tpl-crafts8.js', 'tpl-crafts9.js', 'tpl-crafts9b.js', 'tpl-homeschool.js', 'tpl-teaching.js',
+    'tpl-braille.js', 'tpl-tactile.js', 'tpl-v4a.js', 'tpl-v4b.js', 'tpl-v4c.js', 'tpl-figure.js', 'tpl-sphere.js', 'tpl-abcpics.js', 'tpl-class.js', 'tpl-spelling.js', 'tpl-spellbook.js', 'tpl-strips.js', 'tpl-organizers.js', 'tpl-maths2.js', 'tpl-bodymap.js', 'vendor-d3geo.js', 'mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'tpl-maps.js', 'tpl-teach5.js', 'tpl-stories.js', 'tpl-metric.js', 'tpl-tips.js', 'tpl-metric2.js', 'tpl-rulers.js', 'tpl-uscust.js', 'tpl-uscust2.js', 'tpl-manip.js', 'tpl-teachm.js', 'tpl-teachl.js', 'tpl-teachs.js', 'tpl-algo.js', 'tpl-logic.js', 'tpl-sudoku.js', 'tpl-puzplay.js', 'tpl-langdata.js', 'tpl-count.js', 'tpl-fallacy.js', 'tpl-worldpat.js', 'tpl-mathpat.js', 'tpl-colouring.js', 'tpl-illusions.js', 'tpl-lang.js', 'tpl-crafts.js', 'tpl-crafts2.js', 'tpl-crafts3.js', 'tpl-crafts4.js', 'tpl-crafts5.js', 'tpl-crafts6.js', 'tpl-crafts7.js', 'tpl-crafts8.js', 'tpl-crafts9.js', 'tpl-crafts9b.js', 'tpl-homeschool.js', 'tpl-picstrips.js', 'tpl-teaching.js',
     'export.js',
     'paper-export.js',
     'braille-export.js',
@@ -125,7 +125,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v9.2: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v9.3: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:
