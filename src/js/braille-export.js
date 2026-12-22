@@ -45,7 +45,7 @@
     }
 
     function openBrailleDialog() {
-      if (state.mode !== 'paper') { showToast('Open Paper & Templates and choose a sheet first.'); return; }
+      if (state.mode !== 'paper') { showToast('Open a sheet from the library first.'); return; }
       const tpl = currentTemplate(), P = getPaperParams(tpl);
       document.getElementById('braille-dialog')?.remove();
       const hasText = !!brailleModel(tpl, P, 40, 25);

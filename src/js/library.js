@@ -44,7 +44,7 @@
           ['Perspective: lessons and grids', 'blank', 'L.one-point L.two-point L.three-point L.inclined-planes L.perspective-ellipses L.sightline-grid 11 187 188'],
           ['Heads, bodies, hands and feet', 'guide', '282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 17 21'],
           ['Colour, composition and sketch sheets', 'blank', '13 14 15 16 20 22 23 24 186 190 191 193'],
-          ['Design', 'blank', '18 19 194 419'],
+          ['Design and layout', 'blank', '18 19 194 419'],
           ['Calligraphy and scripts', 'blank', '56 57 58 59 60 61 62 63 214 215 216 217 218 219'],
         ]],
         ['colouring', 'Colouring, illusions & optical toys', [
@@ -179,7 +179,7 @@
       ['Colouring for children', 'Animals and nature'],
       ['Heads, bodies, hands and feet', 'Proportion and polygons'],
       ['Perspective: lessons and grids', 'Colour, composition and sketch sheets'],
-      ['Design', 'Borders and frames'],
+      ['Design and layout', 'Borders and frames'],
       ['Lissajous and drawing machines', 'Roses, spirals and curves'],
       ['House and garden', 'Square, dot and coordinate'],
       ['Alphabet and desk strips', 'Labels, jobs, charts and rewards'],
@@ -199,7 +199,7 @@
       ['kind', 'Kind', KINDS],
       ['grade', 'Grade', [['K3', 'K–3'], ['46', '4–6'], ['79', '7–9'], ['1012', '10–12']]],
       ['use', 'Use', [['colour', 'To colour in'], ['cut', 'To cut out'], ['trace', 'To trace'], ['answers', 'Has answers'], ['class', 'For the classroom'], ['touch', 'To read by touch']]],
-      ['theme', 'Season or theme', [['animals', 'Animals'], ['plants', 'Plants'], ['seasons', 'Seasons and weather'], ['space', 'Space'], ['food', 'Food'], ['people', 'People']]]
+      ['theme', 'Season or theme', [['animals', 'Animals'], ['plants', 'Plants'], ['seasons', 'Seasons and weather'], ['space', 'Space'], ['food', 'Food'], ['people', 'People and families']]]
     ];
 
     /**
@@ -207,6 +207,9 @@
      * key is the name used in the table ('26', 'P.vesica-seed', 'L.one-point', 'G.quilt'); a French or Spanish copy of a
      * sheet has its own number and sits straight after its English one.
      */
+    const LISS_ITEM = ['Lissajous Lab', 'Two frequencies, a phase and the figures they draw'];
+    // (the fault messages in here are for the self-test, not the screen)
+    // i18n-skip-start
     const LIB = (() => {
       const items = [], byKey = new Map(), byTpl = new Map(), sections = [], groups = [], problems = [];
       const sheetN = new Map(TEMPLATES.map(t => [t.n, t]));
@@ -219,7 +222,7 @@
         if (key[1] !== '.') { const t = sheetN.get(+key); return t && { type: 'sheet', src: t }; }
         if (key[0] === 'P') { const i = PATTERNS.findIndex(p => p.id === id); return i < 0 ? null : { type: 'plate', src: PATTERNS[i], i }; }
         if (key[0] === 'L') { const i = PERSPECTIVE_LESSONS.findIndex(p => p.id === id); return i < 0 ? null : { type: 'lesson', src: PERSPECTIVE_LESSONS[i], i }; }
-        if (id === 'lissajous') return { type: 'lissajous', src: { id, name: 'Lissajous Lab', subtitle: 'Two frequencies, a phase and the figures they draw' } };
+        if (id === 'lissajous') return { type: 'lissajous', src: { id, name: LISS_ITEM[0], subtitle: LISS_ITEM[1] } };
         const g = GENERATORS_LIST.find(x => x.id === id); return g && { type: 'gen', src: g };
       };
       const add = (key, grp, usual) => {
@@ -265,6 +268,7 @@
       if (new Set(groups.map(g => g.name)).size !== groups.length) problems.push('two groups have the same name');
       return { shelves, sections, groups, items, byKey, byTpl, problems };
     })();
+    // i18n-skip-end
 
     // an item's name and short description, in English (the page translates what it shows)
     const libName = it => it.src.name || it.src.title;

@@ -229,9 +229,10 @@
           sh.sections.forEach(x => { const n = libCount(x.items); if (n) opt(og, x.id, `${x.name} (${n})`); });
           sel.appendChild(og);
         });
-        sel.value = L.section;
+        sel.value = L.q ? '' : L.section;   // a search looks through every section
       }
-      setText('catalog-count-badge', TX('{1} items', list ? list.length : L.shelf ? libCount(LIB.items.filter(it => it.shelf.id === L.shelf)) : libCount(LIB.items)));
+      const total = list ? list.length : L.shelf ? libCount(LIB.items.filter(it => it.shelf.id === L.shelf)) : libCount(LIB.items);
+      setText('catalog-count-badge', total === 1 ? TX('1 item') : TX('{1} items', total));
       find('lib-clear')?.classList.toggle('hidden', !L.q && !L.tags.length);
       const tb = find('lib-tags-btn');
       if (tb) { tb.setAttribute('aria-expanded', LIB_UI.tags ? 'true' : 'false'); tb.classList.toggle('active', L.tags.length > 0); setText('lib-tags-n', L.tags.length ? `(${L.tags.length})` : ''); }

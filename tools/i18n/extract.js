@@ -15,7 +15,7 @@ function jsFiles() {
   const block = /JS_ORDER = \[([\s\S]*?)\n\]/.exec(py)[1];
   return [...block.matchAll(/'([\w.-]+\.js)'/g)].map(m => m[1]).filter(f => !NOT_TEXT_FILES.has(f));
 }
-const CODEY = /\b(px-|py-|pt-|pb-|pl-|pr-|text-(xs|sm|lg|xl|amber|stone|white)|bg-|border-|rounded|flex\b|grid-cols|w-\d|h-\d|gap-|items-|justify-|font-|hover:|mt-|mb-|ml-|mr-|p-\d|m-\d|hidden\b|absolute\b|relative\b|inset-|z-\d|opacity-)/;
+const CODEY = /\b(brass-btn|px-|py-|pt-|pb-|pl-|pr-|text-(xs|sm|lg|xl|amber|stone|white)|bg-|border-|rounded|flex\b|grid-cols|w-\d|h-\d|gap-|items-|justify-|font-|hover:|mt-|mb-|ml-|mr-|p-\d|m-\d|hidden\b|absolute\b|relative\b|inset-|z-\d|opacity-)/;
 function isText(s) {
   const t = s.replace(/\{\d+\}/g, ' ').replace(/<[^>]*>/g, ' ').trim();
   if (!/[A-Za-z]{2,}/.test(t)) return false;
@@ -23,6 +23,9 @@ function isText(s) {
   if (/^[a-z]+[A-Z]\w*$/.test(t)) return false;              // camelCase
   if (/^[A-Z0-9_]{2,}$/.test(t) && !/^[A-Z]{2,3}$/.test(t)) return false;
   if (/^#[0-9a-f]{3,8}$/i.test(t)) return false;
+  if (/^([PLG]\.[\w.-]+|\d+)(\s+([PLG]\.[\w.-]+|\d+))*$/.test(t)) return false; // lists of library items (library.js)
+  if (/^(kind|grade|use|theme):\w*$/.test(t)) return false;  // library tags
+  if (/^[.#[][\w-]/.test(t) && /^[\w\s,.#=:"(){}[\]-]+$/.test(t) && !/[.!?:]$/.test(t)) return false; // CSS selectors
   if (CODEY.test(t) && !/[.!?:]$/.test(t)) return false;
   if (/\d(px|pt|em)\b/.test(t) && /serif|sans|Georgia|Helvetica|Arial|monospace/.test(t)) return false;
   if (/^(bold |italic |normal )*(\d+(\.\d+)?px )/.test(t)) return false;

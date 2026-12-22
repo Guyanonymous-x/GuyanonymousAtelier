@@ -171,7 +171,7 @@
       const tpl = currentTemplate(), P = getPaperParams(tpl), [W, H] = pageDims(P), n = pageCount(tpl, P);
       const size = P.units === 'in' ? `${+(W / IN_MM).toFixed(2)} × ${+(H / IN_MM).toFixed(2)} in` : `${+W.toFixed(1)} × ${+H.toFixed(1)} mm`;
       setText('hud-l1', 'Page:'); setText('hud-radius', `${P.page === 'Custom' ? 'Custom' : P.page} ${size}`);
-      setText('hud-l2', 'Template:'); setText('hud-angle', `No. ${tpl.n} of ${TEMPLATES.length}`);
+      setText('hud-l2', 'Sheet:'); setText('hud-angle', `No. ${tpl.n}`);
       setText('hud-l3', 'Section:'); setText('hud-ratio', (LIB.byTpl.get(tpl.id) || { section: { name: '' } }).section.name);
       setText('hud-l4', 'Pages:'); setText('hud-symmetry', String(n));
       setText('step-badge', `TEMPLATE ${tpl.n} • PAGE ${state.paper.pageIdx + 1} OF ${n}`);
@@ -417,10 +417,10 @@
 
     /* ---------------- keyboard, labels, contrast (R8) ---------------- */
     const SHORTCUTS = [
-      ['← / →', 'Previous / next step (in Paper mode: previous / next template)'],
+      ['← / →', 'Previous / next step of a drawing, or previous / next sheet'],
       ['Space', 'Animate or pause the steps'],
-      ['Page Up / Page Down', 'Previous / next page (Paper mode)'],
-      ['+ / − / 0', 'Zoom in, zoom out, fit (plates and Paper mode); the mouse wheel zooms too'],
+      ['Page Up / Page Down', 'Previous / next page of a sheet'],
+      ['+ / − / 0', 'Zoom in, zoom out, fit (plates and sheets); the mouse wheel zooms too'],
       ['1 – 4', 'The shelves of the library: School, Art & craft, Patterns, Paper & everyday'],
       ['5', 'Figure Studio: heads, bodies, hands and feet'],
       ['/', 'Search the library'],
