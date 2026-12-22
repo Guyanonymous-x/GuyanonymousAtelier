@@ -1,3 +1,23 @@
+# Guy's Atelier v9.2: changes
+
+Release file: `Guyanonymous_Atelier_v9.html` (the same name as v9.1; download it again to update).
+
+v9.2 adds a **Home and school communication book** for teachers: a page a day between school and home.
+
+## Home and school communication book
+- **Where:** I teach and Everything, under classroom management and forms. It is number 903. There are now 636 paper templates, 756 in the list with the French and Spanish versions of the language templates.
+- **On the page:**
+  - a line for the student's name and one for the date;
+  - a row for each subject, with a picture, a box for notes and three faces to circle or colour;
+  - an empty row for another subject;
+  - lines for comments at the bottom.
+- **Two versions:** colour, or black and white with outlines only, which saves ink.
+- **Yours to change:** type the student's name, change the list of subjects (each one gets a picture that suits its name), and choose how many empty rows and comment lines there are.
+- In English, French and Spanish.
+
+## Also
+- The page title and the top of the window say v9.2.
+
 # Guy's Atelier v9.1: changes
 
 Release file: `Guyanonymous_Atelier_v9.html` (the same name as v9.0; download it again to update).

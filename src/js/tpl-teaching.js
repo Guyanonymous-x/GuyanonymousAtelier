@@ -38,7 +38,7 @@
           'word-search', 'scrambled-words', 'tangram-pentomino', 'snowflake-cut', 'spinners']],
         ['Teaching: classroom management and forms', ['attendance-month', 'attendance-week', 'sign-in-out', 'form-checklist', 'gradebook', 'skills-checklist',
           'seating-chart', 'notes-grid', 'name-plates', 'class-roster', 'random-groups', 'conference-schedule', 'contact-log', 'group-planner', 'station-rotation',
-          'job-chart', 'sticker-chart', 'name-labels', 'reading-log-tracker', 'weekly-lesson-plan', 'daily-lesson-plan', 'permission-slip', 'student-info-form',
+          'job-chart', 'sticker-chart', 'communication-book', 'name-labels', 'reading-log-tracker', 'weekly-lesson-plan', 'daily-lesson-plan', 'permission-slip', 'student-info-form',
           'positive-notes', 'award-certificate', 'sub-plan', 'visual-schedule', 'all-about-me', 'timetable', 'calendar', 'name-desk-strip', 'body-map']]
       ];
       // the French and Spanish copies of a language template go where the English one goes
