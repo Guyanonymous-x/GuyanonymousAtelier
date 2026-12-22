@@ -1,22 +1,25 @@
-# Guy's Atelier v9.3
+# Guy's Atelier v10.0
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v9.html` from the [v9.3 release](../../releases/latest) (or `Releases/V9/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v10.html` from the [v10.0 release](../../releases/latest) (or `Releases/V10/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
-- **Four doors:** the atelier opens on **I teach** (worksheets by subject, with K–3, 4–6, 7–9 and 10–12 grade chips, and English, French and Spanish chips for the language sheets), **I make art**, **Paper, Templates, and more**, and **Everything**. Each shows only the tools and templates you need; a sheet that suits several doors is behind each of them.
-- **Favourites:** star any template, or keep any plate, lesson or generator, with its settings. A Favourites menu with folders is at the top; export and import them to a file.
+- **One library:** every sheet, plate, lesson and pattern generator has one place on one of four shelves: **School**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 16 sections. One search box looks through all of it, by word or by number.
+- **Tags:** narrow the list by kind (worksheet, blank paper, something to make), by grade (K–3, 4–6, 7–9, 10–12), by use (to colour, to cut out, has answers) or by season and theme. Each tag shows how many items it has, and one button clears them all.
+- **See also:** each group links to related groups elsewhere in the library.
+- **Four doors:** **I teach**, **I make art**, **Paper, Templates, and more**, and **Everything**. A door shows the part of the library that suits you; the search still looks through everything.
+- **Favourites:** star any sheet, or keep any plate, lesson or generator, with its settings. A Favourites menu with folders is at the top; export and import them to a file.
 - **Notes on templates:** write, draw, highlight, add lines, arrows, rectangles and ellipses, and rub out, on a layer of their own over any paper template. The notes move and zoom with the page, show on the second screen (you can draw there too), and can go into saved PDF, PNG, SVG and DXF copies. Save notes under a name or to a file and load them back later. The notes toolbar can be dragged anywhere and has a small version.
 - **Stored here:** see what the atelier keeps in this browser, clear any part of it, or switch on "Forget everything when I close the window" for a shared classroom computer.
 - **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
-- **Plates & Drafting:** 68 compass-and-straightedge plates with step-by-step constructions.
-- **Perspective Lessons.**
-- **Pattern Generators:** 38 generators and harmonic labs, plus every world, maths, mandala and mosaic pattern template, including the Lissajous Lab, harmonograph, guilloché, mazes, wallpaper groups, fractals and aperiodic tilings.
-- **Paper & Templates:** 637 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Plates:** 68 compass-and-straightedge plates with step-by-step constructions.
+- **Perspective:** 6 step-by-step lessons, and perspective grids.
+- **Pattern generators:** 35 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings.
+- **Sheets:** 634 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
 - **Learn a craft:** 25 picture sheets, one or two pages each, that teach a craft in about half an hour: knitting, crochet, finger knitting and finger crochet, spool knitting, friendship bracelets, braids, macramé, pom-poms, knots, sewing, embroidery, weaving, string art, bookbinding, the fortune teller, paper boats and hats, the water balloon, the paper snapper (banger), paper planes, mini books, pinwheels, napkin folds, pop-up cards and quick paper toys. Each lists what you need and how to make it at home, shows every step, and says what to make first and what to do if it goes wrong.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
@@ -28,7 +31,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-What changed in this version: [`Releases/V9/CHANGELOG.md`](Releases/V9/CHANGELOG.md).
+Links, favourites, settings files and notes made in version 9 open in version 10.
+
+What changed in this version: [`Releases/V10/CHANGELOG.md`](Releases/V10/CHANGELOG.md).
 
 ## Licence
 
@@ -53,10 +58,12 @@ Guy's Atelier is free for personal use and for a teacher's own class. Schools, s
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V9/Guyanonymous_Atelier_v9.html (offline)
+python tools/build.py          # release build: Releases/V10/Guyanonymous_Atelier_v10.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 
-The build joins `src/` into one HTML file and runs the self-test in `tools/test.js` (needs Node.js).
+The build joins `src/` into one HTML file and runs the self-test in `tools/test.js` (needs Node.js). To run one part of the test, add `--only=library`, `v41`, `i18n`, `paper`, `gen` or `plates`; `--only=paper --range=1-60` draws only those sheets.
+
+The library is one table, `src/js/library.js`: the shelves, sections and groups with the items in them, the kind of each item, its tags, and the See also links. A new sheet, plate, lesson or generator needs a line there, and the self-test fails if an item has no place or no kind. `src/js/upgrade.js` turns the names and settings of sheets that were merged into others into the new ones, so old links and files keep working.
 
 Translations are in `src/i18n/fr.json` and `src/i18n/es.json`, keyed by the English text. `node tools/i18n/extract.js` lists every piece of text the app shows, and `node tools/test.js <built file> --only=i18n` checks that each one has its French and Spanish, draws every template and plate in both languages, and reports any text still in English or too long for its place.
