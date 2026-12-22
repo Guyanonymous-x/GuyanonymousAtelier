@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper: only those template numbers)]
+// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper: only those template numbers)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -219,12 +219,13 @@ if (!only || only === 'library') {
 // Languages: every string the app shows has its French and Spanish; every template and plate drawn
 // with the app in French and in Spanish leaves nothing in English; no translation is too long for its place.
 if (!only || only === 'i18n') {
+  const langPart = (process.argv.find(a => a.startsWith('--lang=')) || '').slice(7), langs = ['fr', 'es'].filter(l => !langPart || langPart === l);
   let list = null;
   try { list = require('./i18n/extract.js').collect().map(x => x.s); }
   catch (e) { fail('i18n', 'could not read the source strings: ' + e.message); }
   if (list) {
     ctx.__strings = list;
-    for (const l of ['fr', 'es']) {
+    for (const l of langs) {
       checks++;
       const missing = run(`(() => { const t = I18N.table('${l}'); return __strings.filter(s => t[s] == null); })()`);
       if (missing.length) fail(`i18n ${l}`, `${missing.length} strings have no translation, e.g. ${missing.slice(0, 8).map(s => JSON.stringify(s.slice(0, 60))).join(', ')}`);
@@ -257,7 +258,7 @@ if (!only || only === 'i18n') {
     return out;
   };`);
   const ids = run('TEMPLATES.map(t => t.id)');
-  for (const l of ['fr', 'es']) {
+  for (const l of langs) {
     run(`I18N.setLang('${l}', true); I18N.track(true);`);
     for (const id of ids) {
       errors.length = 0;
@@ -272,7 +273,7 @@ if (!only || only === 'i18n') {
     if (process.env.I18N_DUMP) fs.writeFileSync(`${process.env.I18N_DUMP}-${l}.json`, JSON.stringify({ misses, overs }, null, 1));
     run(`I18N.track(false); I18N.setLang('en', true);`);
   }
-  console.log(`languages: ${list ? list.length : 0} strings in French and Spanish, ${ids.length} templates and every plate drawn in each`);
+  if (langs.length) console.log(`languages: ${list ? list.length : 0} strings in ${langs.map(l => ({ fr: 'French', es: 'Spanish' })[l]).join(' and ')}, ${ids.length} templates and every plate drawn in each`);
 
   // English spelling: every template and plate drawn in Canadian, US and UK English shows only that country's forms
   run(`globalThis.__spellDraw = function (id) {
@@ -296,7 +297,7 @@ if (!only || only === 'i18n') {
     'en-US': /\b(\w*colour\w*|\w*centre[sd]?|grey\w*|neighbour\w*|favourite\w*|harbour\w*|behaviour\w*|labelled|labelling|\w*metres?|catalogue|chequer\w*|practis(e|ed|ing)|maths|anticlockwise)\b/i,
     'en-GB': /\b(\w*color(?!ado)\w*|center(s|ed|ing)?|gray|favorite|behavior|organiz\w*|initializ\w*|labeled|catalog|counterclockwise)\b/i,
   };
-  for (const v of ['en', 'en-US', 'en-GB']) {
+  for (const v of !langPart || langPart === 'spelling' ? ['en', 'en-US', 'en-GB'] : []) {
     run(`I18N.setLang('${v}', true); I18N.track(true);`);
     const bad = new Set();
     const look = arr => arr.forEach(s => { const m = WRONG[v].exec(s); if (m) bad.add(m[0] + ' in ' + JSON.stringify(s.slice(0, 60))); });
@@ -307,7 +308,7 @@ if (!only || only === 'i18n') {
     if (process.env.I18N_DUMP) fs.writeFileSync(`${process.env.I18N_DUMP}-spell-${v}.json`, JSON.stringify([...bad], null, 1));
   }
   run(`I18N.track(false); I18N.setLang('en', true);`);
-  console.log(`spelling: ${ids.length} templates and every plate drawn in Canadian, US and UK English`);
+  if (!langPart || langPart === 'spelling') console.log(`spelling: ${ids.length} templates and every plate drawn in Canadian, US and UK English`);
 }
 
 // Templates: defaults, then each choice option and each true/false, then min and max of numbers
