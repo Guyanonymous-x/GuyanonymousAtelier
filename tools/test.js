@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=paper|i18n|v41] [--range=600-679 (paper: only those template numbers)]
+// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper: only those template numbers)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -113,6 +113,96 @@ if (!only || only === 'v41') {
   }
   run('selectPattern(0); rebuildGeometry();');
   console.log(`v4.1: ${n} share links, ${pages} colouring pages, compare and step-sheet cells`);
+}
+
+// V10: the library: every item has one home and one kind, every item opens, search and tags find it, and whatever names a
+// sheet or generator that was merged into another (links, settings files, favourites, saved pages, notes, old numbers) opens the other
+if (!only || only === 'library') {
+  const need = (what, ok, why) => { checks++; if (!ok) fail('library ' + what, why || 'not so'); };
+  run('buildPaperControls = () => {}; saveFavs = () => {}');   // (the settings panel needs a real page; the browser checks cover it)
+  run('LIB.problems').forEach(p => { checks++; fail('library', p); });
+  const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
+  need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
+  need('shelves', count.shelves === 4 && count.sections === 16, `${count.shelves} shelves and ${count.sections} sections`);
+  const faults = run(`(() => {
+    const out = [], kinds = KINDS.map(k => k[0]);
+    LIB.items.forEach(it => {
+      if (!kinds.includes(it.kind)) out.push(it.key + ' has no kind');
+      if ([...it.tags].filter(t => t.startsWith('kind:')).length !== 1) out.push(it.key + ' does not have one kind');
+      if (it.type === 'sheet' && it.shelf.id === 'school' && ![...it.tags].some(t => t.startsWith('grade:'))) out.push(it.key + ' is on the School shelf without a grade');
+      if (!DOORS.some(d => d.id !== 'all' && d.has(it))) out.push(it.key + ' is behind no door but Everything');
+    });
+    return out;
+  })()`);
+  need('item', !faults.length, faults.slice(0, 12).join('; '));
+  // each item opens and is then the one on screen; its number, typed in the search, finds it first
+  const shut = run(`(() => {
+    const out = []; DOOR = 'all'; LANGS_ON = null;
+    LIB.items.forEach(it => {
+      openLibItem(it.key); if (libCurrentKey() !== it.key) out.push(it.key + ' opened ' + libCurrentKey());
+      libReveal(); if (state.lib.section !== it.section.id && !(libList(true) || []).includes(it)) out.push(it.key + ' is not in the list after opening');
+      if (it.type === 'sheet') { state.lib.q = 'No. ' + it.n; const hit = libList(true)[0]; if (!hit || hit.key !== it.key) out.push('No. ' + it.n + ' finds ' + (hit && hit.key)); state.lib.q = ''; }
+    });
+    return out;
+  })()`.replace(' LANGS_ON = null;', ''));
+  need('opening', !shut.length, shut.slice(0, 12).join('; '));
+  // every tag shows as many items as its count says
+  const tags = run(`(() => {
+    const out = []; Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); const n = libTagCounts();
+    Object.keys(n).forEach(t => { state.lib.tags = [t]; const got = libList().length; if (got !== n[t] || !got) out.push(t + ': ' + n[t] + ' counted, ' + got + ' shown'); });
+    state.lib.tags = []; return out;
+  })()`);
+  need('tags', !tags.length, tags.join('; '));
+  // the merged ones, as v9.3 wrote them
+  const old = {
+    gens: [['chladni-nodal', 'chladni', { m: 4, n: 4, shape: 'octagon', sharpness: 0.12 }, 'chladni-lab', { m: 4, n: 4, shape: 'octagon', sharp: 0.12, mix: 'plus', view: 'bands' }],
+      ['phyllotaxis', 'phyllo', { count: 246, angleDeg: 144, spirals: false }, 'phyllo-lab', { count: 246, angle: 144, arms: false, surface: 'disc' }],
+      ['kaleidoscope', 'kaleido', { n: 5, mode: 'wallpaper', complexity: 7, showLines: true }, 'kaleido-studio', { n: 5, mode: 'wallpaper', strokes: 7, lines: true, motif: 'classic' }]],
+    sheets: [[94, 'weaving-draft', { example: 'point', cell: 6 }, 'weaving-draft-pattern', { example: 'point', cell: 6, wdSheet: 'paper', orient: 'landscape' }],
+      [192, 'loomis-heads', { heads: 6, view: 'side' }, 'loomis-any-angle', { heads: 6, view: 'side', pitch: 0, steps: false, example: false }],
+      [235, 'snowflake-cut', { sfN: 4 }, 'paper-snowflake', { sfN: 4, sfMode: 'blank' }]]
+  };
+  ctx.__old = old;
+  const lost = run(`(() => {
+    const out = [], has = (what, got, want) => Object.keys(want).forEach(k => { if (!got || got[k] !== want[k]) out.push(what + ': ' + k + ' is ' + (got && got[k]) + ', not ' + want[k]); });
+    const link = o => '#a=' + b64urlEncode(JSON.stringify(o)), copy = o => JSON.parse(JSON.stringify(o));
+    const gen0 = { stepIndex: 4, chladni: { m: 3, n: 5, shape: 'square', sharpness: 0.08 }, phyllo: { count: 180, angleDeg: 137.508, spirals: true }, kaleido: { n: 8, mode: 'dihedral', complexity: 5, showLines: true }, ext: {} };
+    __old.gens.forEach(([id, key, vals, to, want]) => {
+      const G = Object.assign(copy(gen0), { activeId: id, [key]: vals });
+      const check = how => { if (state.mode !== 'generators' || state.generators.activeId !== to) out.push(id + ' by ' + how + ' opened ' + state.generators.activeId); has(id + ' by ' + how, state.generators.ext[to], want); if (gen0[key] && state.generators[key]) out.push(key + ' left behind'); };
+      const away = () => { setStudioMode('generators'); state.generators.activeId = 'rose-trochoid'; state.generators.ext[to] = gxDefaults(to); };
+      away(); openLinkSettings(link({ m: 'generators', G: copy(G) })); check('link');
+      const snap = copy(settingsSnapshot()); snap.state.mode = 'generators'; snap.state.generators = copy(G);
+      away(); applySettings(copy(snap)); check('settings file');
+      FAVS = []; importFavs(JSON.stringify({ favourites: 1, items: [{ id: 'fOld', kind: 'generators', ref: 'generators', label: 'old name', snap }] })); away(); openFav('fOld'); check('favourite');
+      if (FAVS[0].label !== GX[to].name) out.push('the favourite kept the name ' + FAVS[0].label);
+      // changed settings of an old generator that is not on screen are kept too
+      snap.state.generators.activeId = 'quilt'; away(); applySettings(copy(snap)); has(id + ' off screen', state.generators.ext[to], want); if (state.generators.activeId !== 'quilt') out.push('quilt did not open');
+      state.lib.q = GX[to].name; if (!libList(true).some(it => it.key === 'G.' + to)) out.push('search does not find ' + to);
+      state.lib.q = MERGED_GENS[id].name; const hit = libList(true)[0]; if (!hit || hit.key !== 'G.' + to) out.push('the old name ' + state.lib.q + ' finds ' + (hit && hit.key)); state.lib.q = '';
+    });
+    __old.sheets.forEach(([n, id, vals, to, want]) => {
+      const check = how => { if (state.mode !== 'paper' || state.paper.id !== to) out.push(id + ' by ' + how + ' opened ' + state.paper.id); has(id + ' by ' + how, state.paper.vals[to], want); if (state.paper.vals[id]) out.push(id + ' left behind'); };
+      const away = () => { setStudioMode('paper'); state.paper.id = 'square-grid'; state.paper.vals = {}; };
+      const paper = { id, zoom: 1, panX: 0, panY: 0, pageIdx: 0, vals: { [id]: vals } };
+      away(); openLinkSettings(link({ m: 'paper', Pa: copy(paper) })); check('link');
+      const snap = copy(settingsSnapshot()); snap.state.mode = 'paper'; snap.state.paper = copy(paper);
+      away(); applySettings(copy(snap)); check('settings file');
+      FAVS = []; importFavs(JSON.stringify({ favourites: 1, items: [{ id: 'fOld', kind: 'tpl', ref: id, vals: copy(vals), notes: { 0: [] } }] })); away(); openFav('fOld'); check('favourite'); if (!isTplFav(to)) out.push('the star of ' + to + ' is off');
+      away(); importSetup({ tpl: id, vals: copy(vals), lists: {} }, true); check('saved page');
+      snap.state.paper.id = 'square-grid'; away(); applySettings(copy(snap)); has(id + ' off screen', state.paper.vals[to], want);
+      const pen = [{ k: 'pen' }], notes = { [id]: { 0: pen } }, saved = [{ id: 'nOld', tpl: id, pages: {} }]; upgradeNotes(notes, saved);
+      if (!notes[to] || notes[to][0] !== pen || notes[id] || saved[0].tpl !== to) out.push('notes of ' + id + ' lost');
+      const both = { [id]: { 0: pen }, [to]: { 0: [{ k: 'text' }] } }, kept = []; upgradeNotes(both, kept); if (kept.length !== 1 || kept[0].tpl !== to || both[to][0][0].k !== 'text') out.push('notes of ' + id + ' overwrote others');
+      if (mergedInto(id) !== to) out.push('a notes file of ' + id + ' has no sheet');
+      state.lib.q = String(n); const hit = libList(true)[0]; if (!hit || hit.src.id !== to) out.push('number ' + n + ' finds ' + (hit && hit.key)); state.lib.q = '';
+      if (TEMPLATES.some(t => t.n === n || t.id === id)) out.push(n + ' is still a sheet of its own');
+    });
+    FAVS = []; state.paper.vals = {}; state.paper.id = 'square-grid'; Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); selectPattern(0); setStudioMode('guided'); hideLibPage();
+    return out;
+  })()`);
+  need('merged', !lost.length, lost.slice(0, 20).join('; '));
+  console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages`);
 }
 
 // Languages: every string the app shows has its French and Spanish; every template and plate drawn
