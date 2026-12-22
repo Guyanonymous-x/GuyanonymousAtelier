@@ -146,6 +146,17 @@ if (!only || only === 'library') {
     return out;
   })()`.replace(' LANGS_ON = null;', ''));
   need('opening', !shut.length, shut.slice(0, 12).join('; '));
+  // a search for the topic of a word list finds the sheets that offer it, and opens them with that list
+  const topics = run(`(() => {
+    const out = [], sheets = LIB.items.filter(it => libTopics(it).length), all = new Set(sheets.flatMap(it => libTopics(it).map(t => t[1])));
+    sheets.forEach(it => { if (libTopics(it).some(t => !it.src.params.find(p => p.k === 'list').options.some(o => o[0] === t[0]))) out.push(it.key + ' names a list it does not have'); });
+    all.forEach(topic => { const q = libFold(topic).split(/\\s+/).filter(w => w.length > 2).join(' '); state.lib.q = q; if (!libList(true).some(it => libTopics(it).some(t => t[1] === topic))) out.push('nothing found for ' + topic); });
+    ['dinosaurs', 'hockey', 'farm', 'phobias', 'horn-ashbaugh'].forEach(q => { state.lib.q = q; const hits = libList(true).filter(it => libFoundList(it)); if (hits.length < 20) out.push(q + ' finds ' + hits.length + ' sheets with a list'); });
+    state.lib.q = 'dinosaurs'; const it = LIB.byKey.get('315'); openFound(it); const got = state.paper.vals[it.src.id].list; if (state.paper.id !== it.src.id || got !== 'wc-dinosaurs-all') out.push('315 opened with the list ' + got);
+    state.lib.q = ''; state.paper.vals = {};
+    return { out, sheets: sheets.length, topics: all.size };
+  })()`);
+  need('word lists', !topics.out.length, topics.out.slice(0, 12).join('; '));
   // every tag shows as many items as its count says
   const tags = run(`(() => {
     const out = []; Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); const n = libTagCounts();
@@ -202,7 +213,7 @@ if (!only || only === 'library') {
     return out;
   })()`);
   need('merged', !lost.length, lost.slice(0, 20).join('; '));
-  console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages`);
+  console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages; ${topics.topics} word list topics found in ${topics.sheets} sheets`);
 }
 
 // Languages: every string the app shows has its French and Spanish; every template and plate drawn

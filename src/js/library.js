@@ -323,6 +323,27 @@
       }
       return h;
     }
+    // the word lists a sheet offers (Dinosaurs, Horn-Ashbaugh speller...), one for each topic: [the list's id, its topic, the
+    // text to look in]; the list with every level of a topic stands for it, else the topic's first list
+    const listTopics = new Map();
+    function libTopics(it) {
+      const p = it.type === 'sheet' && it.src.params.find(x => x.k === 'list' && x.type === 'sel' && x.dyn === 'words');
+      if (!p) return [];
+      const key = p.options.map(o => o[0]).join(); let list = listTopics.get(key);
+      if (!list) {
+        const by = new Map();
+        p.options.forEach(([id, label]) => {
+          if (id === 'custom' || /^my:/.test(id)) return;
+          const topic = label.replace(/^Word collection: /, '').replace(/, \d+ (words|mots|palabras)$/, '').replace(/, (set \d|all tiers|Starter|Stretch|Expert|Treasure).*$/, '');
+          if (!by.has(topic) || /-all$/.test(id)) by.set(topic, id);
+        });
+        list = [...by].map(([topic, id]) => [id, topic, libFold(topic + ' ' + id.replace(/^wc-|-all$/g, '').replace(/-/g, ' '))]); listTopics.set(key, list);
+      }
+      return list;
+    }
+    const libTopic = (it, Q) => (Q.words.length && Q.words.every(w => w.length > 2) && libTopics(it).find(t => Q.words.every(w => t[2].includes(w)))) || null;
+    // the word list an item was found by, when its own name and description do not match the search
+    function libFoundList(it) { const Q = libQuery(); return Q.q && libScore(it, Q) === 0.5 ? libTopic(it, Q) : null; }
     // how well an item matches the search, 0 for not at all; a number typed alone finds that number first
     function libScore(it, Q) {
       if (Q.num != null) {
@@ -330,7 +351,7 @@
         if ((it.type === 'plate' && it.i + 1 === Q.num) || it.src.code === 'G' + Q.num) return 5;
       }
       const h = libHay(it);
-      if (!Q.words.every(w => h.all.includes(w))) return 0;
+      if (!Q.words.every(w => h.all.includes(w))) return libTopic(it, Q) ? 0.5 : 0;
       if (Q.words.every(w => h.name.includes(w))) return h.name.startsWith(Q.words[0]) ? 4 : 3;
       return Q.words.some(w => h.name.includes(w)) ? 2 : 1;
     }

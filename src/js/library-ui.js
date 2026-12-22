@@ -75,6 +75,14 @@
     function showLibPage() { LIB_UI.open = true; document.getElementById('lib-page')?.classList.remove('hidden'); renderCatalogList(); }
     function hideLibPage() { if (!LIB_UI.open) return; LIB_UI.open = false; document.getElementById('lib-page')?.classList.add('hidden'); syncShelfButtons(); }
 
+    // opens an item from the list; one found by a word list opens with that list chosen
+    function openFound(it) {
+      const found = libFoundList(it);
+      if (found) state.paper.vals[it.src.id] = Object.assign({}, state.paper.vals[it.src.id], { list: found[0] });
+      openLibItem(it.key);
+      if (found) showToast(TX('Word list: {1}', found[1]));
+    }
+
     /* ---------- the cards ---------- */
     function libCard(it, wide, where) {
       const row = libEl('div', 'tpl-row'), b = libEl('button', 'tpl-item' + (wide ? ' wide' : ''));
@@ -86,8 +94,10 @@
       b.append(top, name);
       if (wide && libDesc(it)) b.appendChild(libEl('div', 'tpl-desc', libDesc(it)));
       if (where) { const w = libEl('div', 'tpl-where'); w.append(libEl('span', '', it.section.name), document.createTextNode(' › '), libEl('span', '', it.group.name)); b.appendChild(w); }
+      const found = where && libFoundList(it);
+      if (found) { const w = libEl('div', 'tpl-where', TX('Word list: {1}', found[1])); w.dataset.notr = ''; b.appendChild(w); }
       b.title = libDesc(it);
-      b.addEventListener('click', () => openLibItem(it.key));
+      b.addEventListener('click', () => openFound(it));
       row.appendChild(b);
       if (it.type === 'sheet') row.appendChild(favStar(it.src));   // V8: the favourite star beside each card
       return row;
@@ -286,7 +296,7 @@
       on('lib-search', 'input', e => { const v = e.target.value || ''; clearTimeout(wait); wait = setTimeout(() => { state.lib.q = v; renderCatalogList(); }, 120); });
       on('lib-search', 'keydown', e => {
         if (e.key === 'Escape' && e.target.value) { e.stopPropagation(); e.target.value = ''; state.lib.q = ''; renderCatalogList(); }
-        if (e.key === 'Enter') { state.lib.q = e.target.value || ''; const first = state.lib.q.trim() && libList()[0]; if (first) { e.target.blur(); renderCatalogList(); openLibItem(first.key); } }
+        if (e.key === 'Enter') { state.lib.q = e.target.value || ''; const first = state.lib.q.trim() && libList()[0]; if (first) { e.target.blur(); renderCatalogList(); openFound(first); } }
       });
       on('lib-place', 'change', e => libGo({ section: e.target.value }));
       on('lib-tags-btn', 'click', () => { LIB_UI.tags = !LIB_UI.tags; LIB_UI.sig = ''; renderCatalogList(); });

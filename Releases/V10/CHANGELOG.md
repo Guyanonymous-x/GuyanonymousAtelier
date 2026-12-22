@@ -7,7 +7,7 @@ v10 puts everything into **one library**. Before, plates, lessons, generators an
 ## One library
 - **Four shelves:** School, Art & craft, Patterns, and Paper & everyday, with 16 sections. Every item has one place. The buttons at the top open the shelves; the fifth button opens the Figure Studio.
 - **The atelier opens on the library**, with every shelf and section in view.
-- **One search** looks through everything, by word or by number. Old names and numbers still work.
+- **One search** looks through everything, by word or by number. Old names and numbers still work. A word list's topic works too: search for "dinosaurs" or "hockey" and the spelling and word sheets open with that list chosen.
 - **Tags** narrow the list by kind, grade, use, and season or theme. All are off at the start, each shows how many items it has, and one button clears them.
 - **See also** links lead from a group to related ones, such as from mazes to labyrinths.
 - **The doors stay:** I teach, I make art, Paper, and Everything. Each shows the part of the library that suits it, and lists what the search finds behind the other doors.
