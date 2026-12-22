@@ -38,9 +38,10 @@
 
       // ---- text ----
       const tw = (s, size) => pdfTextWidth(String(s)) * size / 1000;   // width of text drawn as it is (numbers and symbols)
+      // a no-break space holds: 2 cm stays together, and so does French punctuation with the word before it
       const wrapLines = I18N.wrapper(function (g, s, w, size) {
         const out = []; let cur = '';
-        String(s || '').split(/\s+/).filter(Boolean).forEach(t => { const n = cur ? cur + ' ' + t : t; if (cur && g.textWidth(n, size) > w) { out.push(cur); cur = t; } else cur = n; });
+        String(s || '').replace(/(\d) (?=(?:cm|mm|m|km)(?:[\s.,;:)?!]|$))/g, '$1' + NB).split(/[ \t\r\n]+/).filter(Boolean).forEach(t => { const n = cur ? cur + ' ' + t : t; if (cur && g.textWidth(n, size) > w) { out.push(cur); cur = t; } else cur = n; });
         if (cur) out.push(cur);
         return out;
       }, 1);

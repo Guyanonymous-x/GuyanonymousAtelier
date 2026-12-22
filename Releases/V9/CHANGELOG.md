@@ -1,3 +1,23 @@
+# Guy's Atelier v9.1: changes
+
+Release file: `Guyanonymous_Atelier_v9.html` (the same name as v9.0; download it again to update).
+
+v9.1 corrects the 25 **Learn a craft** sheets.
+
+## Corrections to Learn a craft
+Every Learn a craft sheet was checked step by step against real instructions, and the mistakes were fixed.
+- **Paper snapper (banger):** new, correct folds, and pictures of the swing and the snap. The boat's snapper stays on the paper boat sheet, with clearer steps.
+- **Paper folding:** corrected folds, sizes and turns in the fortune teller, hat and boat, water balloon, planes, pinwheel, pop-up cards, napkins and paper toys.
+- **Yarn:** corrected loops, crossings and counts in knitting, crochet, finger crochet, finger knitting, spool knitting, bracelets, braids and macramé.
+- **Cloth, thread and books:** corrected knots (square knot, bow), stitches, thread paths and lengths in knots, pom-poms, sewing, embroidery, weaving, string art and bookbinding.
+- **Hands:** every hand is now drawn from the 3D hand model, the open hands in finger knitting and on the last bracelet step too. The old hand drawings are gone.
+- **Black and white:** the text now also makes sense without colour ("orange (or dark)").
+- **French and Spanish:** new text for every change, and labels that were cut off or unclear fixed.
+- **Lines of text:** a number stays with its unit ("2 cm"), and French punctuation stays with its word.
+
+## Also
+- The page title and the top of the window say v9.1.
+
 # Guy's Atelier v9.0: changes
 
 Release file: `Guyanonymous_Atelier_v9.html`. It is one file and works offline. v8.1 stays in `Releases/V8/`.

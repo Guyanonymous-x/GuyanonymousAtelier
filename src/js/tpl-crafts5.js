@@ -90,20 +90,17 @@
         const held = o.bundle ? o.bundle.map((c, i) => ({ p: q([[-1.4 + i * 0.7, -15, 0], [0.2 + i * 1.5, -10, 0], [i * 1.5 - 0.6, 0, 0], [i * 1.5 - 0.6, 12, 0], [i * 1.5 - 0.6, 42, 0]]), c, w: 1.1 })) : [{ p: q([[-0.8, -15, 0], [1.6, -10, 0], [2.4, 0, 0], [2.4, 12, 0], [2.4, 42, 0]]), c: o.held || C.a }];
         V.scene((o.bundle ? [] : wait).concat(held, [{ p: q(TIE[stage]), c: C.b }]));
         anchor(V, 0, -17, all, f);
-        V.pinch(2.4 * f, stage === 'again' ? 20.4 : 17.8, left ? -46 : 46, left);
+        V.pinch(2.4 * f, 27, left ? -46 : 46, left);      // low, so that the place where the strings cross can be seen
         if (stage === 'four') V.pinch(22 * f, 8.6, left ? 8 : -8, !left); else V.pinch(24 * f, -7.6, left ? 4 : -4, !left);
         return { V, X: x => x * f, q };
       };
 
-      // an open left hand, palm up, its fingers off the top of the picture and its wrist off the bottom
-      const openHand = K => {
-        const FX = [-10, -3.4, 3.3, 9.9];
-        const web = [0, 1, 2].map(i => [FX[i] * 1.02 + 2.75, FX[i + 1] * 1.02 - 2.75]);
-        K.palm([[-13, -16]].concat(...web.map(([a, b]) => [[a - 0.05, -14.4], [a + 0.2, -14.8], [(a + b) / 2, -15], [b - 0.2, -14.8], [b + 0.05, -14.4]]), [[12.4, -16], [13.1, -10], [13.5, -5], [12.8, 0], [11.9, 4.6], [11.8, 10], [12.7, 22], [13, 44], [-13, 44], [-12.7, 22], [-11.8, 10], [-12.2, 6.6], [-13.4, 4.4], [-14.9, 2.2], [-15.8, -0.4], [-14, -5]]), [[[12.8, -15], [13.1, -10], [13.5, -5], [12.8, 0], [11.9, 4.6], [11.8, 10], [12.7, 22], [13, 44]], [[-12.9, -15], [-13.2, -11], [-13.9, -7.4]], [[-16.4, -1.6], [-14.9, 2.2], [-13.4, 4.4], [-12.2, 6.6], [-11.8, 10], [-12.7, 22], [-13, 44]]]);
-        FX.forEach((x, i) => K.fing([[x * 0.95, -4], [x * 1.02, -14], [x * 1.1, -40]], { w0: 6.3, w1: 5.9, bare: 0.27, cr: [0.4, -0.4] }));
-        // no web line: the fingers touch, and their side outlines end at the palm
-        K.fing([[-6.6, 1.6], [-14.2, -4], [-19.4, -11], [-21.4, -19]], { w0: 9.4, w1: 6, bare: 0.3, bare2: 0, cr: [0.66] });
-        K.line([[-8.4, -7.6], [-4.4, -5.6], [-3, -1.4], [-4.4, 3.6]], { smooth: true, w: 0.28 }); K.line([[12, -6.4], [6, -5.2], [0, -7.4]], { smooth: true, w: 0.28 });
+      // the wrist of an open left hand, palm up (the 3D hand model of tpl-crafts.js): its middle at (0, y), the fingers off the
+      // top of the picture
+      const openHand = (K, y) => {
+        const k = 1.42, h = K.openPose(-2.1 * k, y - 24.6 * k, k, { thumb: 'out', b: 50 }), P = q => [-q[1] * k, y - q[0] * k];
+        K.openBack(h); K.scene(K.openFingers(h)); K.openThumb(h);
+        K.line([[20, 6.6], [16.5, 4.4], [11, 1.6], [5, 0.9]].map(P), { smooth: true, w: 0.28 }); K.line([[19, -8.4], [17.4, -4], [18.6, 1]].map(P), { smooth: true, w: 0.28 });      // two lines of the palm
       };
 
       craft(883, 'learn-friendship-bracelets', 'Friendship bracelets', 'Two pages of pictures for a first friendship bracelet: the forward and backward knots, a striped, a V-pattern and a spiral bracelet, and how to tie it on.', {
@@ -136,13 +133,13 @@
             [1, 2, 3, 4, 5, 6].forEach(i => V.num(i, (i - 3.5) * 10 - 4.6, 18));
           }],
           ['The knot: lay string 1 across the top of string 2. The two strings make the shape of a 4.', K => {
-            const T = tying(K, 'four', 1), V = T.V; V.num(1, -14, -5); V.num(2, 7, -3); V.arrow([[4, 15], [16, 14.6]]);
+            const T = tying(K, 'four', 1), V = T.V; V.num(1, -14, -5); V.num(2, 7, -3); V.arrow([[6, 14], [18, 13.4]]);
           }],
           ['Take the end of string 1 under string 2, and bring it up through the hole of the 4.', K => {
             const T = tying(K, 'through', 1), V = T.V; V.num(1, -13, -5); V.num(2, 7, 4); V.label('hole', -5, 5); V.arrow([[20, 5.6], [19.4, 0], [15, -4]]);
           }],
           ['Hold string 2 straight and tight. Pull string 1 until its loop slides up to the top.', K => {
-            const T = tying(K, 'snug', 1), V = T.V; V.num(1, -10, -12); V.num(2, 7, 4); V.arrow([[-9, 7], [-9, -4]]); V.label('hold tight', 6, 13, { align: 'left' });
+            const T = tying(K, 'snug', 1), V = T.V; V.num(1, -10, -12); V.num(2, 7, 4); V.arrow([[-9, 7], [-9, -4]]); V.label('hold tight', 6, 11, { align: 'left' });
           }],
           ['Do steps 5 to 7 once more with the same two strings. 2 times makes 1 finished knot.', K => {
             const T = tying(K, 'again', 1), V = T.V; V.label('1st time', -8, -11, { align: 'right' }); V.label('2nd time', -14, 2, { align: 'right' }); V.arrow([[20, 8.4], [19.6, 3], [15.6, -1.4]]);
@@ -152,7 +149,7 @@
             const W = [[-2.6, -15, 0], [-6, -9.6, 1], [-6.4, -4, 1], [-7.4, 3, 1], [-5, 8.6, 2], [4, 10.4, 2], [13, 9.4, 2], [17.6, 4.4, 1], [14, -0.2, 0], [5, -1.2, -2], [0.6, -1.6, 0], [-0.6, -4.4, 2], [2.4, -7, 3], [8, -7.4, 3], [15, -8, 2]].concat(R1);
             V.scene([C.b, C.a, C.c].map((c, i) => ({ p: [[1.2 + i * 0.8, -15, 0], [6, -13.8 - i * 1.6, 0], [14, -14.2 - i * 2, 0], [26, -15.4 - i * 2.1, 0], [54, -17.8 - i * 2.3, 0]], c, w: 1.4 })).concat([
               { p: [[-1.6, -15, 0], [-6, -9.6, 0], [-12, -4.4, 0], [-20, 0, 0], [-54, 8, 0]], c: C.a }, { p: [[0, -15, 0], [4.4, -10, 0], [5.4, 0, 0], [5.4, 12, 0], [5.4, 42, 0]], c: C.c }, { p: W, c: C.b }]));
-            bead(V, -6, -9.6, C.b, 1, 5.6, 3, same); anchor(V, 0, -17, [C.b, C.a, C.c]); V.pinch(5.4, 17.8, -46, true); V.pinch(24, -7.6, 4, false);
+            bead(V, -6, -9.6, C.b, 1, 5.6, 3, same); anchor(V, 0, -17, [C.b, C.a, C.c]); V.pinch(5.4, 27, -46, true); V.pinch(24, -7.6, 4, false);
             V.num(1, -11, 3.4); V.num(2, -22, -5); V.num(3, 10, 4);
           }],
           ['Go on with strings 4, 5 and 6. That is 1 row: 5 knots. String 1 is now on the right.', K => {
@@ -172,7 +169,7 @@
           }]
         ], [
           ['Backward knot: start on the right. Lay the last string across the next one, to the left.', K => {
-            const T = tying(K, 'four', -1, {}), V = T.V; V.arrow([[-4, 15], [-16, 14.6]]); V.label('last string', 14, -4, { align: 'left' });
+            const T = tying(K, 'four', -1, {}), V = T.V; V.arrow([[-6, 14], [-18, 13.4]]); V.label('last string', 14, -4, { align: 'left' });
           }],
           ['Take it under, up through the hole, and pull it up. Do it 2 times, as in steps 5 to 8.', K => {
             const T = tying(K, 'through', -1, {}), V = T.V; V.label('hole', 5, 5); V.arrow([[-20, 5.6], [-19.4, 0], [-15, -4]]);
@@ -225,8 +222,8 @@
             weave(V, { x: 0, y: -52, d: 3, h: 1.7, cols: c, knots: veeRows(8), end: -21.4, gather: [0, -16], w: 1.2, m }); bigKnot(V, 0, -16, [C.b, C.a, C.c], m); dim(V, -10, 20, -14.6, '8 cm');
           }],
           ['Put it round your wrist. Push one braid through the loop, then tie the two braids together.', K => {
-            const V = K.view(0.65, 0, 9.5), C = V.C, c = [C.b, C.a, C.c, C.c, C.a, C.b], m = lying(0, 0);
-            openHand(K);
+            const V = K.view(0.47, 0, 10), C = V.C, c = [C.b, C.a, C.c, C.c, C.a, C.b], m = lying(0, 0);
+            openHand(K, 5.6);
             weave(V, { x: 0, y: -24, d: 2.2, h: 1.25, cols: c, knots: veeRows(3), end: -13.4, gather: [0, -11], w: 0.9, m }); weave(V, { x: 0, y: 15, d: 2.2, h: 1.25, from: [0, 11], cols: c, knots: veeRows(4), end: 34, w: 0.9, m });
             [-1, 1].forEach(f => { V.area([[19.4 * f, -8], [48 * f, -8], [48 * f, 8], [19.4 * f, 8]], '#ffffff', { none: true }); V.line([[18.6 * f, -6.8], [19.5 * f, -5], [19.6 * f, 0], [19.5 * f, 5], [18.6 * f, 6.8]], { smooth: true, w: 0.45 }); });
             V.scene(folded([[-11, 0, 1], [-7, 0, 1], [-3, 0, 1]], [C.b, C.a, C.c], 1, 2, 0.85).concat(braid([[11, -1, 0], [7, -3, 0], [2, -2.4, -2], [-3, -0.6, -2], [-5.4, 2, 3], [-5.4, 7, 4], [-4, 11.4, 2]], [C.b, C.a, C.c], { amp: 1.1, w: 1, len: 7 }), braid([[11, 1, 0], [7.6, 3.4, 0], [6, 8, 0], [6, 11.4, 0]], [C.c, C.a, C.b], { amp: 1.1, w: 1, len: 7 })));
@@ -267,7 +264,7 @@
       };
 
       craft(884, 'learn-braids', 'Braids and twisted cord', 'Two pages of pictures for three kinds of cord: a braid with three strands, a twisted cord that winds itself up, and a round braid with four strands.', {
-        subs: ['Three ways to turn yarn into strong cord. The red arrow shows the strand that moves.', 'Twisted cord and round braid.'],
+        subs: ['Three ways to turn yarn into strong cord. The arrow shows the strand that moves.', 'Twisted cord and round braid.'],
         need: [['yarn', 'Yarn or string in 2 to 4 colours'], ['scissors', 'Scissors'], ['tape', 'Tape'], ['pencil', 'A pencil, for the twisted cord']],
         home: ['Strands: strips 2 cm wide, cut from an old T-shirt, make a thick, soft braid.', 'No tape? Tie the strands to a chair or a door handle.'],
         make: ['A bracelet: braid 3 strands, each 40 cm long.', 'A cord for a gift or a bag: 2 strands of 2 m make about 80 cm of twisted cord.'],
@@ -306,16 +303,16 @@
             const V = K.view(0.8), C = V.C, c = [C.a, C.b];
             cord(V, c, ribbon([[-14.6, -1, 0], [0, -0.4, 0], [20.6, -1, 0]], c, 2.2, 1.5)); V.label('chair', -19, -15, { align: 'left' }); V.label('pencil', 24, -11, { align: 'right' });
           }],
-          ['Pull the strands tight. Turn the pencil round and round, always the same way.', K => {
+          ['Pull the strands tight. Turn the pencil round and round like a propeller, always the same way.', K => {
             const V = K.view(0.8), C = V.C, c = [C.a, C.b];
-            cord(V, c, twist([[-14.6, -1, 0], [3, -1, 0], [20.6, -1, 0]], c, { amp: 0.9, len: 5, f: 1 })); V.pinch(27, 10, 40, false); V.arrow([[21.6, -10], [23.4, -14], [27, -15.4], [30.6, -14], [32.4, -10]]);
+            cord(V, c, twist([[-14.6, -1, 0], [3, -1, 0], [20.6, -1, 0]], c, { amp: 0.9, len: 5, f: 1 })); V.pinch(27, 10, 40, false); V.line(Array.from({ length: 17 }, (_, i) => { const t = i * Math.PI / 40; return [27 - 5 * Math.sin(t), -1 - 14.5 * Math.cos(t)]; }), { w: 0.4, dash: [1.2, 1] }); V.arrow([[27.4, -15.6], [30, -13.4], [31.6, -8.6], [32, -4]]);
           }],
           ['When the cord wants to curl up, hold the middle. Bring the pencil to the chair. Keep it tight.', K => {
             const V = K.view(0.8), C = V.C, c = [C.a, C.b];
             cord(V, c, twist([[-14.6, -8, 0], [0, -7.4, 0], [16, -5.4, 0], [22, -3, 0], [23.6, 0, 0], [22, 3, 0], [16, 5.4, 0], [3, 8, 0], [-7.8, 8.4, 0]], c, { amp: 0.9, len: 5, f: 1 }), { y: -8, pen: [-14.2, 8.4, 1] });
             V.pinch(23.6, 0, 0, false); V.pinch(-14.2, 18, -40, true);
           }],
-          ['Let go of the middle. The 2 halves wind round each other. Untie the ends and knot them together.', K => {
+          ['Let go of the middle. The 2 halves wind round each other. Knot the ends together, then take them off the chair and the pencil.', K => {
             const V = K.view(1.25, -2, 0), C = V.C, c = [C.a, C.b];
             const H = twist([[-16, 0, 0], [0, 0, 0], [17, 0, 0]], [0, 1], { amp: 1.7, len: 10, f: -1, w: 1 }), S = [];
             H.forEach((h, j) => { const e = h.p[h.p.length - 1], f = j ? 1 : -1; S.push(...twist(h.p.concat([[e[0] + 2.4, e[1] + f * 0.6, e[2]], [e[0] + 4.6, f * 1.8, 0], [e[0] + 5.6, 0, 0]]), c, { amp: 0.75, len: 4.2, f: 1, zk: 2.4, w: 1.3, t: j * Math.PI })); });
@@ -324,7 +321,7 @@
           }],
           ['Round braid, 4 strands: take the right strand behind the next 2, then back over 1.', K => {
             const V = K.view(0.8), C = V.C, c = [C.a, C.c, C.d, C.b];
-            V.scene(plait(c, { D: 10, top: -13, end: 34, moves: [['R', -5, 20]] })); start(V, 0, -14, c); V.arrow([[16, 4], [6, 1.4], [-6.4, 3.4], [-9, 7], [-4, 9.4]]); V.label('behind 2', 18, -4, { align: 'left' }); V.label('over 1', -9, 15, { align: 'right' });
+            V.scene(plait(c, { D: 10, top: -13, end: 34, moves: [['R', -5, 20]] })); start(V, 0, -14, c); V.arrow([[16, 4], [6, 1.4], [-6.4, 3.4], [-9, 7], [-4, 9.4]]); V.label('behind 2', 18, -4, { align: 'left' }); V.label('over 1', -19, 6, { align: 'right' }); V.line([[-18.4, 5], [-5, 9]], { w: 0.4 });
           }],
           ['Then the left strand: behind 2, back over 1. Go on, right and left, to make a round cord.', K => {
             const V = K.view(0.8), C = V.C, c = [C.a, C.c, C.d, C.b];
@@ -373,7 +370,7 @@
       };
 
       craft(885, 'learn-macrame', 'First macramé', 'Two pages of pictures for a first macramé key fob: the lark\'s head knot on a stick, the square knot, and the half-knot spiral.', {
-        subs: ['Macramé is knots, and only knots. Two knots are enough to make a key fob. Red arrows show what moves.', 'Finish the square knot, try the spiral, and make the key fob.'],
+        subs: ['Macramé is knots, and only knots. Two knots are enough to make a key fob. The arrows show what moves.', 'Finish the square knot, try the spiral, and make the key fob.'],
         need: [['string', 'Cotton cord or thick string: 2 pieces, each 1 m long'], ['sticks', 'A stick, a dowel or a pencil'], ['tape', 'Tape'], ['ring', 'A key ring'], ['scissors', 'Scissors']],
         home: ['Cord: kitchen string, shoelaces, or a T-shirt cut into strips 1 cm wide.', 'No key ring? Tie the fob to a zip or a bag with its loop.'],
         make: ['A key fob: 8 square knots make about 6 cm.', 'Then try a spiral key fob: 20 half knots, all the same way.'],
@@ -407,7 +404,7 @@
             V.num(1, 17, 8); V.num(4, -17, 8); V.arrow([[17, 12.4], [25, 15.4]]); V.arrow([[-17, 12.4], [-25, 15.4]]);
           }]
         ], [
-          ['That is half a knot. Now the same the other way: strand 1, on the right, over; strand 4 over it.', K => {
+          ['That is half a knot. Now the other way: strand 1, on the right, goes over the middle. Strand 4 goes over it, under the middle strands, and up through the loop on the right.', K => {
             const V = K.view(1), C = V.C;
             V.scene(cords(V, [[-9, 5, 4, 1], [-2, 14, 8, -1]], { a1: 4, ys: -9, tails: { L: q => [[-12, 14, 0], [-18, 18, 0], [-34, 24, 0]], R: q => [[12, 14, 0], [18, 18, 0], [34, 24, 0]] } })); tapes(V);
           }],
@@ -423,11 +420,11 @@
             V.arrow([[-10, -8], [-13, 0], [-10, 8]]);
           }],
           ['Key fob: after 8 square knots, tie all 4 strands in one knot. Trim the ends to 3 cm.', K => {
-            const V = K.view(1), C = V.C, H = []; for (let i = 0; i < 8; i++) H.push([-12 + i * 3, 3, 3.4, i % 2 ? -1 : 1]);
-            V.scene(cords(V, H, { a1: 3.4, ys: -12, end: 13.6 }).concat([C.a, C.a, C.c, C.c].map((c, i) => ({ p: [[(i - 1.5) * 0.9, 13, 0], [(i - 1.5) * 1.8, 16, 0], [(i - 1.5) * 2.6, 19, 0]], c, w: 1.9, cut: [0, 1] })))); tapes(V);
-            bigKnot(V, 0, 13.6, [C.a, C.c], same, 0.7); V.scissors(15, 15, -150, 0.9);
+            const V = K.view(1), C = V.C, H = []; for (let i = 0; i < 6; i++) H.push([-12 + i * 3, 3, 3.4, i % 2 ? -1 : 1]);
+            V.scene(cords(V, H, { a1: 3.4, ys: -12, end: 7.6 }).concat([C.a, C.a, C.c, C.c].map((c, i) => ({ p: [[(i - 1.5) * 0.9, 7, 0], [(i - 1.5) * 2, 11, 0], [(i - 1.5) * 2.8, 20.4, 0]], c, w: 1.9, cut: [0, 1] })))); tapes(V);
+            bigKnot(V, 0, 7.6, [C.a, C.c], same, 0.7); V.scissors(14, 17, 180, 0.9);
           }],
-          ['Slide the loops off the stick. Open a key ring and put it through both loops.', K => {
+          ['Take off the tape at one end and slide the loops off the stick. Open a key ring and put it through both loops.', K => {
             const V = K.view(1), C = V.C, H = []; for (let i = 0; i < 6; i++) H.push([-6 + i * 3, 3, 3.4, i % 2 ? -1 : 1]);
             const ring = []; for (let i = 0; i <= 48; i++) { const t = 2 * Math.PI * i / 48; ring.push([12 * Math.sin(t), -27 + 12 * Math.cos(t), 0]); }
             const S = cords(V, H, { a1: 3.4, ys: -6, end: 13.6, lk: { r: 1, g: 2 } }); S.shift();
@@ -445,8 +442,8 @@
       const wound = (V, x, y, ro, ri, a0, a1, n, c, w) => { for (let i = 0; i < n; i++) { const t = (a0 + (a1 - a0) * i / Math.max(1, n - 1)) * DEG, u = t + 0.04; V.tube([[x + (ri - 0.4) * Math.cos(u), y + (ri - 0.4) * Math.sin(u)], [x + (ro + 0.6) * Math.cos(t), y + (ro + 0.6) * Math.sin(t)]], c, w || 1.2, 'round'); } };
       // a fluffy ball: lots of cut ends
       const fluff = (V, x, y, r, c) => {
-        V.circ(x, y, r * 0.9, c, { w: 0.5 });
-        for (let i = 0; i < 70; i++) { const t = i * 2.39996, k = 0.25 + 0.75 * ((i * 0.618) % 1), a = [x + Math.cos(t) * r * k * 0.7, y + Math.sin(t) * r * k * 0.7], b = [x + Math.cos(t + 0.15) * r * (0.55 + 0.45 * k), y + Math.sin(t + 0.15) * r * (0.55 + 0.45 * k)]; V.tube([a, b], c, 1.1, 'butt'); }
+        V.circ(x, y, r * 0.8, c, { w: 0.5 }); const n = 150;      // from the edge inwards, so that each tuft covers the foot of the one outside it
+        for (let i = 0; i < n; i++) { const t = i * 2.39996, k = Math.sqrt(1 - i / n), e = r * (k + 0.05 * Math.sin(i * 1.7)), q = Math.max(0, e - r * 0.3), u = t + 0.12 * Math.sin(i * 2.3); V.tube([[x + Math.cos(t) * q, y + Math.sin(t) * q], [x + Math.cos(u) * e, y + Math.sin(u) * e]], c, 1.1, 'butt'); }
       };
       const fork = (V, x, y) => { const C = V.C; [-3.3, -1.1, 1.1, 3.3].forEach(d => V.tube([[x + d, y - 14], [x + d, y - 2]], C.metal, 1.1, 'round')); V.area([[x - 4, y - 3], [x + 4, y - 3], [x + 3.2, y + 1], [x + 1.4, y + 2.6], [x - 1.4, y + 2.6], [x - 3.2, y + 1]], C.metal, { smooth: true }); V.tube([[x, y + 2], [x + 0.6, y + 30]], C.metal, 2.8, 'butt'); };
       const knotTie = (V, x, y, c, up) => { V.tube([[x - 0.6, y], [x - 2.4, y - 4 * up], [x - 3.4, y - 7 * up]], c, 1.1, 'butt'); V.tube([[x + 0.6, y], [x + 2.4, y - 4 * up], [x + 3.4, y - 7 * up]], c, 1.1, 'butt'); V.oval(x, y, 1.5, 1.2, c, { w: 0.5 }); };
@@ -461,16 +458,16 @@
       craft(886, 'learn-pompoms', 'Pom-poms and tassels', 'Two pages of pictures: a big pom-pom on card rings, a small one on a fork, and a tassel wound on a piece of card.', {
         subs: ['Three things to make from leftover yarn, for hats, bags, gifts and key rings.', 'Finish the small pom-pom, then make a tassel.'],
         need: [['yarn', 'Yarn: any kind, any colour'], ['card', 'Thin card, such as a cereal box'], ['fork', 'A fork, for small pom-poms'], ['scissors', 'Sharp scissors'], ['pencil', 'A pencil, and a cup to draw round']],
-        home: ['Rings: draw round a cup for the outside and a coin for the hole.', 'No card? A fork makes small pom-poms, and your hand makes big ones.'],
+        home: ['Rings: draw round a cup for the outside and a coin for the hole.', 'No card? A fork makes small pom-poms. For a big one, wind yarn round 4 fingers, slide it off, tie the middle and cut the loops.'],
         make: ['A hat or a bag: tie a big pom-pom on with its long ends.', 'A bookmark: tie a tassel to a ribbon 25 cm long.'],
         wrong: ['The pom-pom is thin and floppy? Wind more yarn: fill the hole right up.', 'It falls apart? Tie the middle tighter, with strong yarn, and knot it 2 times.'],
         pages: [[
           ['Draw 2 rings on card, 7 cm across, with a 3 cm hole. Cut them out. (An adult helps with the scissors.)', K => {
             const V = K.view(0.8), C = V.C; disc(V, -13, 1, 12, 5); disc(V, 13, 3, 12, 5); dim(V, 1, 25, -12.6, '7 cm'); dim(V, 8, 18, 19, '3 cm'); V.line([[8, 3], [8, 19]], { w: 0.3, dash: [0.8, 0.8] }); V.line([[18, 3], [18, 19]], { w: 0.3, dash: [0.8, 0.8] }); V.scissors(-26, 19, -40, 0.8);
           }],
-          ['Hold the 2 rings together. Wind yarn round and round, through the hole, until the hole is full.', K => {
+          ['Hold the 2 rings together. Make a small ball of yarn that fits through the hole. Wind it round and round until the hole is full.', K => {
             const V = K.view(0.8), C = V.C; disc(V, 0, 0, 13, 5); wound(V, 0, 0, 13, 5, -80, 200, 70, C.a, 1.3);
-            V.scene([{ p: [[13.4, -3, 0], [20, -9, 0], [27, -12, 0]], c: C.a, w: 1.3 }]); V.ball(29, -14, 5); V.pinch(0, 13, 40, false); V.arrow([[-17, -6], [-16, -14], [-9, -18]]);
+            V.scene([{ p: [[-12.6, -4.6, 0], [-18, -3.4, 0], [-22, 1, 0], [-25, 5, 0]], c: C.a, w: 1.3 }]); V.ball(-26, 7, 3.6); V.pinch(0, 13, 40, false); V.arrow([[-17, -6], [-16, -14], [-9, -18]]);
           }],
           ['Push the scissors between the 2 rings at the edge. Cut the yarn all the way round.', K => {
             const V = K.view(0.8), C = V.C; disc(V, 0, 0, 13, 4); wound(V, 0, 0, 13.6, 2.6, 0, 355, 80, C.a, 1.3); V.circ(0, 0, 2.4, '#ffffff');
@@ -504,7 +501,7 @@
           }],
           ['Tassel: cut a piece of card 10 cm long. Wind yarn round it the long way, 20 times.', K => {
             const V = K.view(0.8), C = V.C; V.box(-7, -11, 14, 22, C.card); for (let i = 0; i < 12; i++) V.tube([[-3.6 + i * 0.66, -11.6], [-3.6 + i * 0.66, 11.6]], C.a, 1.2, 'round');
-            V.scene([{ p: [[3.8, 11.6, 0], [10, 12, 0], [18, 10, 0], [24, 6, 0]], c: C.a, w: 1.2 }]); V.ball(27, 4, 5); dim(V, -11, -11, 0, ''); V.label('10 cm', -12, 1, { align: 'right' }); V.line([[-10, -11], [-10, 11]], { w: 0.5 });
+            V.scene([{ p: [[3.8, 11.6, 0], [10, 12, 0], [18, 10, 0], [24, 6, 0]], c: C.a, w: 1.2 }]); V.ball(27, 4, 5); V.label('10 cm', -12, 1, { align: 'right' }); V.line([[-10, -11], [-10, 11]], { w: 0.5 }); [-11, 11].forEach(y => V.line([[-11.4, y], [-8.6, y]], { w: 0.5 }));
           }],
           ['Push a piece of yarn under the loops at the top. Tie it tight in a knot.', K => {
             const V = K.view(0.8), C = V.C; V.box(-7, -11, 14, 22, C.card); V.tube([[-6, -11.4], [6, -11.4]], C.b, 1.1, 'butt');
@@ -525,18 +522,23 @@
       // an overhand knot drawn as an opened trefoil: S = size; tails leave the top, to the left (the end) and to the right (the long part)
       const tref = (cx, cy, S, o) => {
         o = o || {}; const g = 0.5, pts = [], T = o.to != null ? o.to : 3 * Math.PI - g;
-        for (let t = Math.PI + g; t <= T + 1e-9; t += 0.06) pts.push([cx + S * (Math.sin(t) + 2 * Math.sin(2 * t)), cy + S * (Math.cos(t) - 2 * Math.cos(2 * t)), -1.5 * Math.sin(3 * t)]);
+        for (let t = Math.PI + g; t <= T + 1e-9; t += 0.06) pts.push([cx + S * (Math.sin(t) + 2 * Math.sin(2 * t)), cy + S * (Math.cos(t) - 2 * Math.cos(2 * t)), 1.5 * Math.sin(3 * t)]);
         const a = pts[0], b = pts[pts.length - 1], R = o.R || [[40, cy - 3 * S - 5, 0], [26, cy - 3 * S - 5, 0], [a[0] + 4, cy - 3 * S - 4, 0], [a[0] + 0.6, a[1] - 2, 0]];
         const L = o.L || [[b[0] - 0.6, b[1] - 2, 0], [b[0] - 4, cy - 3 * S - 4, 0], [-26, cy - 3 * S - 5, 0], [-40, cy - 3 * S - 5, 0]];
         return R.concat(pts, L);
       };
       const KW = 2.3;
-      // the two bights of a square knot, side by side; k = size, z flips for the blue one
+      // the two bights of a square knot, side by side: the long parts below, the ends above; k = size. Each loop goes round both
+      // cords of the other colour on the same side (at the left the blue loop is under both, at the right the orange one over both)
       const reef = (k, cx, cy) => {
-        const O = [[-40, -1.6, 0], [-11, -1.6, 0], [-8.8, -1.6, -1], [-5, -1.9, 0], [0, -2.8, 1], [4, -4.1, 0], [7.4, -3.9, 0], [8.8, -1.6, -1], [9.3, 0, 0], [8.8, 1.6, 1], [7.4, 3.9, 0], [4, 4.1, 0], [0, 2.8, -1], [-5, 1.9, 0], [-8.8, 1.6, 1], [-11, 1.6, 0], [-40, 1.6, 0]];
+        const O = [[-40, 1.6, 0], [-11, 1.6, 0], [-8.8, 1.6, 1], [-5, 1.9, 0], [0, 2.8, -1], [4, 4.1, 0], [7.4, 3.9, 0], [8.8, 1.6, 1], [9.3, 0, 1], [8.8, -1.6, 1], [7.4, -3.9, 0], [4, -4.1, 0], [0, -2.8, -1], [-5, -1.9, 0], [-8.8, -1.6, 1], [-11, -1.6, 0], [-40, -1.6, 0]];
         const f = (q, m) => [cx + m * q[0] * k, cy + q[1] * k, m * q[2]];
         return [O.map(q => f(q, 1)), O.map(q => f(q, -1))];
       };
+      // a half knot: the cord that starts at the left goes over, under and over the other one, and leaves at the right.
+      // (0, y): its middle; d: half its width; h: half its height. The other cord is the same, turned round (see pair)
+      const twist3 = (y, d, h, m) => [[-d, y, 1], [-d / 2, y - h, 0], [0, y, -1], [d / 2, y + h, 0], [d, y, 1]].map(q => [q[0] * (m || 1), q[1], q[2]]);
+      const pair = (V, O, o) => V.scene([Object.assign({ p: O, c: V.C.b, w: KW, cut: [0, 1] }, o), Object.assign({ p: O.map(q => [-q[0], q[1], -q[2]]), c: V.C.a, w: KW, cut: [0, 1] }, o)]);
 
       // clove hitch, front view: stick from y -3 to 3, z 0; in front z > 0, behind z < 0. done: the end tucked up under the cross
       const hitch = done => {
@@ -545,11 +547,11 @@
           [[-9, 3, 2], [0, 0, 2], [9, -3, 2]], cap(9, -3, -1), [[6, 0, -1.5]], [[3, 1.5, -1]].concat(cap(3, 3, 1).slice(1, 4).map(q => [q[0], q[1], -q[2]])));
         return P.concat(done ? [[3, 3, 1], [3, 0, 1], [3, -3, 1], [3, -10, 0.5], [3, -20, 0.5]] : [[3, 6, 0.5], [4, 12, 0.5], [6, 20, 0.5]]);
       };
-      // a half knot with each end folded into a loop; crossed: the loops crossed over each other
+      // a half knot with each end folded into a loop; crossed: the right loop crossed over the left one
       const ears = crossed => {
-        const base = [[-40, 23, 0], [-16, 23, 0], [-6, 21.2, 0], [-1.5, 17.6, 1], [2.5, 15, 0], [1.6, 12.4, -1], [-2, 10.4, 0], [-5, 8, 0]];
-        const loop = crossed ? [[-2.6, 4, 0.5], [0, 0, 1.5], [4, -4, 0.5], [10, -10, 0], [16, -15, 0], [20, -16, 0], [20, -12, 0], [15, -8, 0], [11.6, -6, 0]]
-          : [[-8, 3, 0], [-14, -4, 0], [-19, -10, 0], [-21, -15, 0], [-17, -17, 0], [-12, -12, 0], [-8, -5, 0], [-5, -1, 0], [-3.6, 2, 0]];
+        const base = [[-40, 20, 0], [-18, 19, 0], [-11, 16.4, 0]].concat(twist3(13, 6.4, 2.8));
+        const loop = crossed ? [[9.6, 8.6, 0], [6.6, 3.4, 0.5], [0, -3.2, 1.5], [-8, -10, 0], [-14.6, -15.6, 0], [-19, -17, 0], [-21, -13.8, 0], [-17, -8.6, 0], [-9.6, -3, 0.5], [-4.6, 0.6, 1.5], [-1.6, 3, 1.5]]
+          : [[9.6, 8.6, 0], [12.4, 2, 0], [17, -7, 0], [20.6, -13.6, 0], [19, -17.4, 0], [14.6, -14.6, 0], [10.6, -8, 0], [6.4, -1.4, 0], [4.4, 2.4, 0]];
         return base.concat(loop);
       };
       craft(901, 'learn-knots', 'Useful knots', 'Two pages of pictures for four everyday knots: the overhand knot, the square knot, the clove hitch on a stick, and the bow.', {
@@ -557,7 +559,7 @@
         need: [['string', '2 shoelaces or cords in different colours, each about 60 cm long'], ['pencil', 'A stick or a pencil']],
         home: ['No shoelaces? Use thick string, or thin rope from a hardware shop.', 'Both cords the same colour? Colour one end of each with a marker.'],
         make: ['Tie a parcel with a square knot, and finish it with a bow.', 'Thread a bead onto a cord, with an overhand knot on each side to hold it.'],
-        wrong: ['The square knot slips or twists? You crossed the same way twice. The second time, start with the other end.', 'Safety: never tie a cord round anyone\u2019s neck. These knots are not for climbing or for holding a person.'],
+        wrong: ['The square knot slips, or the bow sits crooked? You crossed the same way twice. The second time, start with the other end.', 'Safety: never tie a cord round anyone\u2019s neck. These knots are not for climbing or for holding a person.'],
         pages: [[
           ['Overhand knot: make a loop near the end of the cord, with the end on top of the long part.', K => {
             const V = K.view(1), C = V.C;
@@ -572,19 +574,17 @@
             const V = K.view(1), C = V.C; V.scene([{ p: tref(0, 7, 2.4), c: C.a, w: KW }]);
             V.arrow([[-14, -12], [-24, -12]]); V.arrow([[14, -12], [24, -12]]);
           }],
-          ['Square knot: hold one end in each hand. Cross the left end over the right one, then under it and up.', K => {
+          ['Square knot: cross the left end over the right one. Tuck it under, and up through the gap.', K => {
             const V = K.view(1), C = V.C;
-            const O = [[-40, 15, 0], [-16, 15, 0], [-6, 12, 0], [-1.5, 6, 1], [2.5, 1.6, 0], [1.6, -2.6, -1], [-2, -6, 0], [-6, -12, 0], [-9, -17.6, 0]];
-            V.scene([{ p: O, c: C.b, w: KW, cut: [0, 1] }, { p: O.map(q => [-q[0], q[1], -q[2]]), c: C.a, w: KW, cut: [0, 1] }]);
-            V.arrow([[-12.6, -9.4], [-15.4, -15.6]]); V.label('left end', -16, -4, { align: 'right' }); V.label('right end', 16, -4, { align: 'left' });
+            pair(V, [[-40, 20, 0], [-22, 17, 0], [-13, 9.4, 0]].concat(twist3(3, 8.4, 4.4), [[12.4, -4, 0], [16, -11, 0], [18.4, -17.6, 0]]));
+            V.arrow([[19.4, -6.6], [22.4, -13.4]]); V.label('left end', 22.6, -1.4); V.label('right end', -23.6, -6);
           }],
-          ['Now cross the right end over the left one, then under it and up.', K => {
+          ['Now the other way: cross the right end over the left one. Tuck it under, and up through the gap.', K => {
             const V = K.view(1), C = V.C;
-            const O = [[-40, 18, 0], [-14, 18, 0], [-5, 16, 0], [-1.5, 12, 1], [2, 9, 0], [1.5, 6, -1], [-1.5, 4, 0], [-3, 1, 0], [-1.5, -2, -1], [2, -5, 0], [1.5, -8, 1], [-2, -11, 0], [-6, -15.6, 0], [-9, -18.6, 0]];
-            V.scene([{ p: O, c: C.b, w: KW, cut: [0, 1] }, { p: O.map(q => [-q[0], q[1], -q[2]]), c: C.a, w: KW, cut: [0, 1] }]);
-            V.arrow([[12.4, -11.6], [15.4, -17.4]]);
+            pair(V, [[-40, 20.4, 0], [-20, 18.6, 0], [-12.4, 14.4, 0]].concat(twist3(10, 7, 3), [[11.6, 5, 0], [13, 0.6, 0], [11.6, -3.6, 0]], twist3(-7.6, 7, 3, -1), [[-11.4, -12, 0], [-15, -18, 0]]));
+            V.arrow([[-17, -9], [-20.4, -15.4]]);
           }],
-          ['Pull tight. Each colour comes out on one side, next to itself: a flat, strong square knot.', K => {
+          ['Pull tight. Each loop goes round both cords of the other colour, on the same side: a flat, strong knot.', K => {
             const V = K.view(1), C = V.C, [O, B] = reef(1.35, 0, 1);
             V.scene([{ p: O, c: C.b, w: KW }, { p: B, c: C.a, w: KW }]);
             V.arrow([[-17, -7], [-26, -7]]); V.arrow([[17, -7], [26, -7]]);
@@ -601,26 +601,23 @@
             V.arrow([[-9, 12], [-9, 20]]); V.arrow([[9, -10], [9, -18]]); V.label('cross', 16, 10, { align: 'left' }); V.line([[15.4, 9], [6.4, -1.2]], { w: 0.4 });
           }],
           ['Bow: tie the first half of a square knot. Fold each end into a loop, like rabbit ears.', K => {
-            const V = K.view(1), C = V.C, O = ears(false).map(q => [q[0], q[1] * 0.9 - 3, q[2]]);
-            V.scene([{ p: O, c: C.b, w: KW, cut: [0, 1] }, { p: O.map(q => [-q[0], q[1], -q[2]]), c: C.a, w: KW, cut: [0, 1] }]);
+            const V = K.view(1), C = V.C, O = ears(false); pair(V, O);
           }],
-          ['Cross the loops. Push one loop behind the other and out through the hole below.', K => {
-            const V = K.view(1), C = V.C, O = ears(true).map(q => [q[0], q[1] * 0.9 - 3, q[2]]);
-            V.scene([{ p: O, c: C.b, w: KW, cut: [0, 1] }, { p: O.map(q => [-q[0], q[1], -q[2]]), c: C.a, w: KW, cut: [0, 1] }]);
-            V.arrow([[24.4, -17], [27, -9], [17, -1.4], [6, 1]]);
+          ['Cross the right loop over the left one. Push it behind, and out through the hole below.', K => {
+            const V = K.view(1), C = V.C, O = ears(true); V.arrow([[-23.6, -15], [-25.6, -6], [-17, 3.6], [-2.4, 7.4]]); pair(V, O);      // the arrow passes behind the left loop
           }],
           ['Pull the 2 loops out to the sides. To undo the bow, pull one end.', K => {
             const V = K.view(1), C = V.C;
             const O = [[-40, 16, 0], [-14, 14, 0], [-4, 9, 0], [-1, 4, -1], [-5, -1, 0], [-13, -6, 0], [-21, -4.6, 0], [-21.6, 1.4, 0], [-13, 2.6, 0], [-3, 2, -1], [-0.6, 5.4, -1], [-5, 12, 0], [-9, 18.6, 0]];
             V.scene([{ p: O, c: C.b, w: KW, cut: [0, 1] }, { p: O.map(q => [-q[0], q[1] + 0.4, q[2]]), c: C.a, w: KW, cut: [0, 1] }, { p: [[-3.2, 2.2, 3], [0, 2.4, 3], [3.2, 2.2, 3]], c: C.b, w: KW }]);
-            V.arrow([[-22, -9], [-28, -10.6]]); V.arrow([[22, -9], [28, -10.6]]);
+            V.arrow([[-22, -9], [-28, -10.6]]); V.arrow([[22, -9], [28, -10.6]]); [-13.4, 13.4].forEach(x => V.label('end', x, 20));
           }],
           ['Which knot? Each one has its own job.', K => {
             const tag = (V, n, t) => { V.label(n, 0, 0, { size: 2.6 }); V.label(t, 0, 3.4, { size: 2.6, bold: false }); };
             let V = K.view(0.3, -15, -16.4), C = V.C, w = KW / 0.3 * 0.42;
             V.scene([{ p: tref(0, 7, 2.4), c: C.a, w }]); tag(K.view(1, -15, -7), 'Overhand', 'stops a bead');
             V = K.view(0.3, 15, -15); const [Ro, Rb] = reef(1.35, 0, 0);
-            V.scene([{ p: Ro, c: C.b, w }, { p: Rb, c: C.a, w }]); tag(K.view(1, 15, -7), 'Square knot', 'joins 2 ends');
+            V.scene([{ p: Ro, c: C.b, w }, { p: Rb, c: C.a, w }]); tag(K.view(1, 15, -7), 'Square knot', 'ties a parcel');
             V = K.view(0.26, -15, 5.4);
             V.scene([{ rod: [-40, 0, 44, 0], w: 6, c: C.wood, z: 0 }, { p: hitch(true), c: C.b, w }]); tag(K.view(1, -15, 13.2), 'Clove hitch', 'holds a cord to a stick');
             V = K.view(0.3, 15, 3.6);

@@ -45,11 +45,11 @@
         const fold = (st, A, B, o) => {
           o = o || {}; const sg = o.side ? Math.sign(crs(A, B, o.side)) : 1, R = ref(A, B), stay = [], moved = [], cr = st.cr.slice();
           st.L.forEach((l, i) => {
-            if (o.only && !o.only(l, i)) { stay.push(l); return; }
+            if (o.only && !o.only(l, i)) { stay.push(Object.assign({}, l, { mv: false })); return; }
             const w = world(l), Mi = inv(l.M), keep = clip(w, A, B, -sg), mv = clip(w, A, B, sg);
-            if (keep.length > 2 && Math.abs(area(keep)) > 1e-7) stay.push(Object.assign({}, l, { p: keep.map(q => ap(Mi, q)) }));
+            if (keep.length > 2 && Math.abs(area(keep)) > 1e-7) stay.push(Object.assign({}, l, { p: keep.map(q => ap(Mi, q)), mv: false }));
             if (mv.length > 2 && Math.abs(area(mv)) > 1e-7) {
-              moved.push(Object.assign({}, l, { p: mv.map(q => ap(Mi, q)), M: comp(R, l.M), g: l.g + 1 }));
+              moved.push(Object.assign({}, l, { p: mv.map(q => ap(Mi, q)), M: comp(R, l.M), g: l.g + 1, mv: true }));
               const s = keep.length > 2 && Math.abs(area(keep)) > 1e-7 ? span(w, A, B) : null;
               if (s) { const P = t => ap(Mi, [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]); cr.push([P(s[0]), P(s[1])]); }
             }
@@ -97,13 +97,14 @@
             });
             if (o.on) o.on(l, w, m, li);
           });
-          if (o.next) [].concat(Array.isArray(o.next[0][0]) ? o.next : [o.next]).forEach(n => foldLine(K, st, m, n[0], n[1], n[2]));
+          if (o.next) [].concat(Array.isArray(o.next[0][0]) ? o.next : [o.next]).forEach(n => foldLine(K, st, m, n[0], n[1], n[2], n[3]));
           return m;
         };
         // the fold to make: dashed (valley) or dash-dot (mountain), a little longer than the paper it crosses
-        const foldLine = (K, st, m, A, B, t) => {
+        // seg: only from A to B
+        const foldLine = (K, st, m, A, B, t, seg) => {
           let t0 = Infinity, t1 = -Infinity; st.L.forEach(l => { const s = span(world(l), A, B); if (s) { t0 = Math.min(t0, s[0]); t1 = Math.max(t1, s[1]); } });
-          if (t0 > t1) return; const P = t => m([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]), p = P(t0), q = P(t1), L = Math.hypot(q[0] - p[0], q[1] - p[1]), ux = (q[0] - p[0]) / L, uy = (q[1] - p[1]) / L;
+          if (seg) { t0 = 0; t1 = 1; } if (t0 > t1) return; const P = t => m([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t]), p = P(t0), q = P(t1), L = Math.hypot(q[0] - p[0], q[1] - p[1]), ux = (q[0] - p[0]) / L, uy = (q[1] - p[1]) / L;
           const e = [[p[0] - ux * 1.6, p[1] - uy * 1.6], [q[0] + ux * 1.6, q[1] + uy * 1.6]];
           K.line(e, { w: 1.3, c: '#ffffff' }); K.line(e, { w: 0.55, dash: t === 'm' ? [2.2, 0.9, 0.4, 0.9] : [1.8, 1.1] });
         };
@@ -163,7 +164,7 @@
         const mv = (v, k, side) => { const phi = 45 + 90 * k, sx = Math.sign(Math.cos(phi * DEG)), sy = Math.sign(Math.sin(phi * DEG)), f = v[2] / H; return [v[0] + sx * ox * (0.6 + 4.6 * f), v[1] + sy * oy * (0.6 + 4.6 * f), v[2]]; };
         const faces = [];
         for (let k = 0; k < 4; k++) {
-          const phi = 45 + 90 * k, T = P(Rt, phi, H), B = P(Rb, phi, 0), I = [0, 0, -1.5], col = cols[[1, 0, 3, 2][k]];
+          const phi = 45 + 90 * k, T = P(Rt, phi, H), B = P(Rb, phi, 0), I = [0, 0, -1.5], col = cols[k];      // seen from the number side, so left and right are swapped
           [-45, 45].forEach(d => {
             const Sd = P(Rs, phi + d, Zs), j = Math.round((((-(phi + d / 2) + 112.5) % 360) + 360) % 360 / 45) % 8;
             faces.push({ v: [T, Sd, B].map(q => mv(q, k)), ref: mv([0, 0, -6], k), c: col, k });
@@ -235,12 +236,12 @@
             const m = F.draw(K, ft.small, { x: 0, y: 0, h: 30, next: [[[-0.5, 0.2], [-0.5, 0.8], 'v'], [[-0.8, 0.5], [-0.2, 0.5], 'v']] });
             F.arrow(K, m, [-0.7, 0.27], [-0.3, 0.27], -0.32); const a = m([-0.5, 0.2]), b = m([-0.8, 0.5]); K.num(1, a[0], a[1] - 2.4); K.num(2, b[0] - 2.4, b[1]);
           }],
-          ['Turn it over. Four small squares: under each one is a pocket for a finger.', K => {
+          ['Turn it over. Four small squares: each one is a pocket for a finger, open at the middle.', K => {
             const m = F.draw(K, ft.pockets, { x: 7, y: 0, h: 30 }); turnSign(K, -20, -4);
-            const c = m([0.5, 0.5]); K.arrow([[c[0] + 9, c[1] + 15], [c[0] + 4, c[1] + 6], [c[0] + 1.8, c[1] + 1.8]]); K.label('pocket', c[0] + 12, c[1] + 18.4, { size: 2.6 });
+            const c = m([0.5, 0.5]); K.arrow([[c[0] - 1.6, c[1] - 1.6], [c[0] + 4, c[1] + 3], [c[0] + 9, c[1] + 9]]); K.label('pocket', c[0] + 12, c[1] + 18.4, { size: 2.6 });
           }]
         ], [
-          ['Triangle side up: write the numbers 1 to 8, one in each small triangle.', K => {
+          ['Turn it back, triangle side up. Write the numbers 1 to 8, one in each small triangle.', K => {
             const m = F.draw(K, ft.flaps, { x: -4, y: 0, h: 33 }); NUMS(ft.C, 0.25).forEach((q, i) => { const p = m(q); K.label(I18N.mark(String(i + 1)), p[0], p[1] + 1.1, { size: 3.2 }); });
             pencil(K, 15, -8, -35);
           }],
@@ -254,9 +255,10 @@
             const cols = COLS(K), m = F.draw(K, ft.pockets, { x: 7, y: 0, h: 30, paint: (l, w, up) => { if (!up) return null; const c = w.reduce((s, q) => [s[0] + q[0] / w.length, s[1] + q[1] / w.length], [0, 0]); return cols[(c[1] < 0.5 ? 0 : 2) + ((c[0] < 0.5) === (c[1] < 0.5) ? 0 : 1)]; } });
             turnSign(K, -20, -4); [[0.33, 0.33], [0.67, 0.33], [0.67, 0.67], [0.33, 0.67]].forEach((q, i) => { const p = m(q); K.label(CNAMES[i], p[0], p[1] + 1, { size: 2.5 }); });
           }],
-          ['Push your thumbs and first fingers up into the four pockets. Pinch the points together.', K => {
-            const p = held(K, 0, 0); push(K, p[2][0] + 1, 16, 4.8); push(K, p[1][0] - 5, 16, 4.8); push(K, p[3][0] - 1, 16, 4.8); push(K, p[0][0] + 5, 16, 4.8);
-            K.label('thumbs', 0, 19, { size: 2.5 }); K.label('first', -20, 10, { size: 2.5 }); K.label('fingers', -20, 13, { size: 2.5 }); K.label('first', 20, 10, { size: 2.5 }); K.label('fingers', 20, 13, { size: 2.5 });
+          ['Push your thumbs into the two front pockets and your first fingers into the two back ones. Pinch the points together.', K => {
+            const p = held(K, 0, 0); push(K, p[2][0] + 1, 16, 4.8); push(K, p[3][0] - 1, 16, 4.8);
+            [-1, 1].forEach(g => K.arrow([[19 * g, 5], [20 * g, -6], [10.4 * g, -10]]));
+            K.label('thumbs', 0, 19, { size: 2.5 }); [-21, 21].forEach(x => { K.label('first finger', x, 9.6, { size: 2.5 }); });
           }],
           ['Pull your hands apart: it opens one way, and 4 numbers show inside.', K => {
             held(K, 1, 0); K.arrow([[-13, 13], [-22, 13]]); K.arrow([[13, 13], [22, 13]]); K.label('pull apart', 0, 15, { size: 2.5 });
@@ -265,7 +267,7 @@
             held(K, 0, 1, { tilt: 78 }); K.arrow([[-14, -2], [-14, -11]]); K.arrow([[-14, 2], [-14, 11]]); K.arrow([[14, -2], [14, -11]]); K.arrow([[14, 2], [14, 11]]);
           }],
           ['Play: a friend picks a colour. Spell it out, opening one way, then the other, for each letter.', K => {
-            const V = K.view(1, -5, 0); FT3(V, { oy: 1, s: 1.4, tilt: 78 });
+            const V = K.view(1, -5, 0); FT3(V, { ox: 1, s: 1.4 });
             [...I18N.T('green').toUpperCase()].forEach((c, i) => { K.circ(21, -14 + i * 6.2, 2.4, i < 3 ? '#ffffff' : '#ffffff', { w: 0.35 }); K.label(I18N.mark(c), 21, -13 + i * 6.2, { size: 2.8 }); });
             K.label('1 letter,', 21, 18, { size: 2.3 }); K.label('1 move', 21, 21, { size: 2.3 });
           }],
@@ -282,7 +284,7 @@
       // ---------------------------------------------------------------------------------------------------------------
       const bt = (() => {
         const s = {}, h = LET, y0 = h / 2, yb = y0 + 0.5;
-        s.sheet = F.sheet(1, h, false);                                                              // Letter, coloured side down
+        s.sheet = F.sheet(1, h, true);                                                               // Letter, coloured side up: the boat's outside
         s.half = F.fold(s.sheet, [0, y0], [1, y0], { side: [0.5, 0] });                                // top edge down to the bottom
         s.mid = F.unfold(s.half, F.fold(s.half, [0.5, 0], [0.5, 2], { side: [0, 1] }));                // the middle creased
         s.corn = F.fold(F.fold(s.mid, [0.5, y0], [0, yb], { side: [0, y0] }), [0.5, y0], [1, yb], { side: [1, y0] });
@@ -294,27 +296,35 @@
         s.tuck = F.fold(F.fold(s.hat, [-0.5, y0], [-1, yb], { side: [-0.99, yb - 0.05], mountain: true }), [-0.5, y0], [0, yb], { side: [-0.01, yb - 0.05], mountain: true });
         return s;
       })();
-      // the hat opened and flattened the other way: a square on its corner, top T(0,0), r its half-width. Front and back each
-      // have the two brim halves on their lower half, meeting in the middle. k marks the front (f) and back (b) layers.
-      const dia = r => {
-        const D = [[0, 0], [r, r], [0, 2 * r], [-r, r]], id = [1, 0, 0, 1, 0, 0], L = (p, k) => ({ p, M: id, g: 1, k });
-        return { L: [L([[-r, r], [0, 2 * r], [0, r]], 'b'), L([[0, r], [0, 2 * r], [r, r]], 'b'), L(D, 'b'), L(D, 'f'), L([[-r, r], [0, r], [0, 2 * r]], 'f'), L([[0, r], [r, r], [0, 2 * r]], 'f')], cr: [], W: 99, H: 99, up: true };
+      // the hat opened at the bottom and flattened the other way: a square on its corner, top T(0,0), r its half-width. The brim
+      // (t wide) lies along its two lower edges, and one of its ends laps over the other. f and b: front and back; the back
+      // layers face away. Outside white, inside coloured, as the hat is.
+      const flat = (p, k, col) => ({ p: col ? p : p.map(q => [-q[0], q[1]]), M: col ? [1, 0, 0, 1, 0, 0] : [-1, 0, 0, 1, 0, 0], g: 0, k });
+      const dia = (r, t) => {
+        const D = [[0, 0], [r, r], [0, 2 * r], [-r, r]], u = t / Math.SQRT2, band = g => [[g * r, r], [0, 2 * r], [0, 2 * r - 2 * u], [g * (r - u), r - u]], lap = [[0, 2 * r], [u, 2 * r - u], [0, 2 * r - 2 * u]];
+        return { L: [flat(band(1), 'b', false), flat(band(-1), 'b', false), flat(D, 'b', true), flat(D, 'f', false), flat(band(-1), 'f', true), flat(band(1), 'f', true), flat(lap, 'f', true)], cr: [], W: 99, H: 99, up: true };
+      };
+      // the triangle of step 9 opened and flattened again: two coloured halves with a slit from top to bottom, the white sail between them
+      const dia2 = r => {
+        const D = [[0, 0], [r, r], [0, 2 * r], [-r, r]], half = g => [[0, 0], [g * r, r], [0, 2 * r]], L = [flat(D, 's', false)];
+        [-1, 1].forEach(g => L.push(Object.assign(flat(half(g), 'f', true), { g: 1 }))); return { L, cr: [], W: 99, H: 99, up: true };
       };
       const bd = (() => {
         const s = {}, r = 0.354;
-        s.sq = dia(r);
+        s.sq = dia(r, LET / 2 - 0.5);
         s.one = F.fold(s.sq, [-1, r], [1, r], { side: [0, 2 * r], only: l => l.k === 'f' });          // front point up to the top
         s.two = F.fold(F.turn(s.one), [-1, r], [1, r], { side: [0, 2 * r], only: l => l.k === 'b' });
-        s.small = dia(0.25);
+        s.small = dia2(0.25);
         return s;
       })();
-      // the boat, seen from the side and a little above. Its outside is coloured, its inside white. (X, Y): the middle of its bottom
+      // the boat, seen from the side and a little above. Its outside is coloured, its sail and its inside white. (X, Y): the middle of its bottom
       const BOAT = (K, X, Y, sz, o) => {
         o = o || {}; const pr = v => [X + sz * (v[0] + 0.22 * v[1]), Y - sz * (v[2] + 0.5 * v[1])], pc = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a;
         const w = 0.15, wb = 0.09, E1 = [-0.5, 0, 0.27], E2 = [0.5, 0, 0.27], Mn = [0, -w, 0.15], Mf = [0, w, 0.15];
         const Bn1 = [-0.21, -wb, 0], Bn2 = [0.21, -wb, 0], Bf1 = [-0.21, wb, 0], Bf2 = [0.21, wb, 0];
-        K.area([E1, Mf, E2, Bf2, Bf1].map(pr), '#ffffff', { w: 0.4 });                                   // the far side, seen from inside
-        K.area([[0, 0, 0.42], [0.2, 0, 0.08], [-0.2, 0, 0.08]].map(pr), K.shade(pc, 0.9), { w: 0.4 });   // the sail
+        K.area([E1, Mf, E2, Bf2, Bf1].map(pr), '#ffffff', { w: 0.4 });                                   // the far side, seen from inside,
+        K.area([E1, Mf, E2, [0.42, 0.02, 0.2], [0, w, 0.09], [-0.42, 0.02, 0.2]].map(pr), K.shade(pc, 0.85), { w: 0.3 });   // with the brim along its rim
+        K.area([[0, 0, 0.42], [0.2, 0, 0.08], [-0.2, 0, 0.08]].map(pr), '#ffffff', { w: 0.4 });           // the sail: the paper's white side
         K.line([[0, 0, 0.42], [0, 0, 0.08]].map(pr), { w: 0.22 });
         K.area([E1, Mn, E2, Bn2, Bn1].map(pr), pc, { w: 0.45 });                                       // the near side
                 return pr;
@@ -325,7 +335,7 @@
       const SNAP = (K, X, Y, sz, open) => {
         const pc = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a, a = (open || 0) * DEG / 2, R = (q, b) => [X + sz * (q[0] * Math.cos(b) - q[1] * Math.sin(b)), Y + sz * (q[0] * Math.sin(b) + q[1] * Math.cos(b))];
         const up = q => R(q, a), dn = q => R(q, -a);
-        if (open) K.area([[0, 0], [-1, 0]].map(up).concat([dn([-1, 0])]), '#ffffff', { w: 0.4 });     // the inside of the mouth
+        if (open) K.area([up([0, 0]), up([-0.56, 0]), R([-0.36, 0], 0), dn([-0.56, 0])], '#e4e4e4', { w: 0.35 });   // the paper deep inside the mouth: the front is open
         K.area([[0, 0], [-1, 0], [-0.5, 0.5]].map(dn), K.shade(pc, 0.85), { w: 0.45 }); K.line([[-0.5, 0.5], [-0.5, 0]].map(dn), { w: 0.22 });
         K.area([[0, 0], [-1, 0], [-0.5, -0.5]].map(up), pc, { w: 0.45 }); K.line([[-0.5, -0.5], [-0.5, 0]].map(up), { w: 0.22 });
         const e = up([-0.28, -0.16]); K.circ(e[0], e[1], 0.9, '#ffffff', { w: 0.35 }); K.circ(e[0], e[1], 0.35, '#333333', { w: 0.1 });
@@ -339,7 +349,7 @@
         make: ['How many coins will your boat carry before it sinks?', 'Make a fleet in different sizes and race them in a tub of water. An adult stays near the water.'],
         wrong: ['The ends stick out at step 8? Fold the brim corners behind first (step 7).', 'The boat will not open? Pull the two top points, not the bottom ones, and pull slowly.', 'It tears in the middle? Thinner paper, and press the creases flat before you pull.'],
         pages: [[
-          ['Letter paper, coloured side down. Fold the top edge down to the bottom edge.', K => {
+          ['Letter paper, coloured side up. Fold the top edge down to the bottom edge.', K => {
             const m = F.draw(K, bt.sheet, { x: 0, y: 0, h: 34, next: [[0, bt.y0], [1, bt.y0], 'v'] });
             F.arrow(K, m, [0.3, 0.03], [0.3, LET - 0.04], 0.22);
           }],
@@ -361,18 +371,18 @@
           }],
           ['A hat! Open it at the bottom to wear it. From Letter paper it fits a doll; from newspaper, you.', K => {
             const m = F.draw(K, bt.hat, { x: -8, y: 0, w: 34, h: 26 }); const a = m([-0.5, LET]); K.arrow([[a[0] - 7, a[1] + 5], [a[0] - 3, a[1] + 1.2]]); K.arrow([[a[0] + 7, a[1] + 5], [a[0] + 3, a[1] + 1.2]]);
-            K.label('open', a[0], a[1] + 5.6, { size: 2.5 });
+            K.label('open it', a[0], a[1] + 5.6, { size: 2.5 });
           }],
-          ['For the boat: fold the ends of the brim behind, on both sides, along the hat\'s edges.', K => {
+          ['For the boat: fold the front brim\'s ends behind, along the hat\'s edges. Turn over and fold the other ends the same way.', K => {
             const y0 = bt.y0, yb = bt.yb, m = F.draw(K, bt.hat, { x: 0, y: 0, w: 40, h: 28, next: [[[-0.5, y0], [-1, yb], 'm'], [[-0.5, y0], [0, yb], 'm']] });
             const L = m([-1, yb - 0.07]), R = m([0, yb - 0.07]); K.arrow([[L[0] + 1, L[1] - 3.2], [L[0] - 3.4, L[1] - 1.6], [L[0] - 2.4, L[1] + 3]]); K.arrow([[R[0] - 1, R[1] - 3.2], [R[0] + 3.4, R[1] - 1.6], [R[0] + 2.4, R[1] + 3]]);
             K.label('behind', L[0] - 7.4, L[1] - 3.4, { size: 2.4 }); K.label('behind', R[0] + 7.4, R[1] - 3.4, { size: 2.4 });
           }]
         ], [
           ['Open it at the bottom. Push the two ends together and flatten it: a square.', K => {
-            const m = F.draw(K, bt.tuck, { x: -16, y: 2, w: 22, h: 18 }), b = m([-0.5, bt.yb]);
+            const m = F.draw(K, bt.tuck, { x: -15, y: 2, k: 27 }), b = m([-0.5, bt.yb]);
             K.arrow([[b[0] - 9, b[1] - 1], [b[0] - 5, b[1] + 3], [b[0] - 1.6, b[1] + 3.4]]); K.arrow([[b[0] + 9, b[1] - 1], [b[0] + 5, b[1] + 3], [b[0] + 1.6, b[1] + 3.4]]);
-            K.arrow([[-2, 0], [3, 0]], { size: 2.2 }); F.draw(K, bd.sq, { x: 17, y: 0, h: 26 });
+            K.arrow([[-2, 0], [3, 0]], { size: 2.2 }); F.draw(K, bd.sq, { x: 17, y: 0, k: 36 });
           }],
           ['Fold the front bottom point up to the top. Turn it over and do the same.', K => {
             const m = F.draw(K, bd.sq, { x: -12, y: 0, h: 30, next: [[-1, 0.354], [1, 0.354], 'v'] }); F.arrow(K, m, [0.05, 0.66], [0.05, 0.05], 0.12);
@@ -383,30 +393,41 @@
             K.arrow([[b[0] - 11, b[1] + 1], [b[0] - 6, b[1] + 5], [b[0] - 1.6, b[1] + 5]]); K.arrow([[b[0] + 11, b[1] + 1], [b[0] + 6, b[1] + 5], [b[0] + 1.6, b[1] + 5]]);
             K.arrow([[-1, 0], [4, 0]], { size: 2.2 }); F.draw(K, bd.small, { x: 18, y: 0, h: 24 });
           }],
-          ['Take the two loose points at the top and pull them gently apart. The boat opens out.', K => {
-            const m = F.draw(K, bd.small, { x: -14, y: 2, h: 26 }), t = m([0, 0]); K.arrow([[t[0] - 1, t[1] + 1], [t[0] - 6, t[1] - 1], [t[0] - 10, t[1] + 1]]); K.arrow([[t[0] + 1, t[1] + 1], [t[0] + 6, t[1] - 1], [t[0] + 10, t[1] + 1]]);
+          ['Take the two loose points at the top, left and right of the slit, and pull them gently apart. The boat opens out.', K => {
+            const m = F.draw(K, bd.small, { x: -14, y: 2, h: 26 }), t = m([0, 0]); K.arrow([[t[0] - 1.6, t[1] + 2.4], [t[0] - 6, t[1] - 0.4], [t[0] - 10, t[1] + 1.4]]); K.arrow([[t[0] + 1.6, t[1] + 2.4], [t[0] + 6, t[1] - 0.4], [t[0] + 10, t[1] + 1.4]]);
             K.label('pull', t[0], t[1] - 2.6, { size: 2.5 }); K.arrow([[1, 4], [5, 4]], { size: 2.2 }); BOAT(K, 18, 12, 24);
           }],
           ['Shape the bottom flat with a finger, so that it stands up. Float it!', K => {
             waves(K, -26, 26, 9, 2); const pr = BOAT(K, 0, 9, 40); waves(K, -24, 24, 13, 1);
             const q = pr([0.05, 0, 0.3]); K.label('sail', 18, -12, { size: 2.5 }); K.line([[15, -11.6], [q[0] + 0.6, q[1]]], { w: 0.3 });
           }],
-          ['Snapper: push the sail flat inside the boat. Then push the two ends of the boat toward you.', K => {
-            // the boat from above: its rim, the sail pushed flat to one side
-            const sx = 34, P = q => [q[0] * sx, q[1] * sx - 4], rim = [[-0.5, 0], [-0.25, -0.13], [0, -0.16], [0.25, -0.13], [0.5, 0], [0.25, 0.13], [0, 0.16], [-0.25, 0.13]];
-            const pc = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a; K.area(rim.map(P), pc, { w: 0.45 }); K.area([[-0.42, 0], [-0.2, -0.09], [0, -0.11], [0.2, -0.09], [0.42, 0], [0.2, 0.09], [0, 0.11], [-0.2, 0.09]].map(P), '#ffffff', { w: 0.35 });
-            K.area([[-0.22, 0.02], [0.22, 0.02], [0, 0.1]].map(P), K.shade(pc, 0.9), { w: 0.35 }); K.arrow([P([0, -0.07]), P([0, 0.0])], { size: 1.8 });
-            const a = P([-0.5, 0]), b = P([0.5, 0]); K.arrow([[a[0] - 1, a[1] + 1.4], [a[0] + 2, a[1] + 11], [a[0] + 12, a[1] + 15]]); K.arrow([[b[0] + 1, b[1] + 1.4], [b[0] - 2, b[1] + 11], [b[0] - 12, b[1] + 15]]);
-            K.label('seen from above', 0, -16.4, { size: 2.4 }); K.label('sail', 0, 6.6, { size: 2.4 });
+          ['Snapper: tuck the sail under one side. Then bring the two ends up until they meet: the sides spread out.', K => {
+            // the boat from above: its rim is a loop, the sail lies flat and its point goes under the flap of the far side
+            const pc = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a, at = (x, y, k) => q => [x + q[0] * k, y + q[1] * k];
+            const P = at(-13, 2, 30), out = [[-0.5, 0], [0, -0.17], [0.5, 0], [0, 0.17]], inn = [[-0.36, 0], [0, -0.095], [0.36, 0], [0, 0.095]];
+            K.area(out.map(P), pc, { w: 0.45 }); K.area(inn.map(P), '#ffffff', { w: 0.35 });
+            K.area([[-0.13, 0.02], [0.13, 0.02], [0.06, -0.083], [-0.06, -0.083]].map(P), '#eeeeee', { w: 0.35 }); K.arrow([P([0, 0.0]), P([0, -0.15])], { size: 1.6 });
+            const a = P([-0.5, 0]), b = P([0.5, 0]), f = P([0, 0.17]);
+            K.arrow([[a[0], a[1] - 1.6], [a[0] + 2.4, a[1] - 7], [a[0] + 8, a[1] - 9.4]]); K.arrow([[b[0], b[1] - 1.6], [b[0] - 2.4, b[1] - 7], [b[0] - 8, b[1] - 9.4]]);
+            K.arrow([[f[0], f[1] + 1.2], [f[0], f[1] + 6]], { size: 2 });
+            K.label('sail', a[0] + 3, f[1] + 5, { size: 2.4 }); K.line([[a[0] + 5.6, f[1] + 3.4], P([-0.07, 0.0])], { w: 0.3 });
+            // the ends nearly together: the rim is now a tall slit, and the corners of the flat bottom show on the left and right
+            K.arrow([[5, 2], [9, 2]], { size: 2.2 });
+            const Q = at(21, 2, 25), t = [0, -0.5], u = [0, 0.5];
+            K.area([t, [0.4, 0], u, [-0.4, 0]].map(Q), pc, { w: 0.45 }); K.area([t, [0.07, 0], u, [-0.07, 0]].map(Q), '#ffffff', { w: 0.4 });
+            [-1, 1].forEach(g => K.line([[0.4 * g, 0], [0.07 * g, 0]].map(Q), { w: 0.22 }));
+            K.label('seen from above', 0, -16.4, { size: 2.4 });
           }],
-          ['The two halves of the rim turn into jaws: a mouth. Hold it by the back corners.', K => {
-            SNAP(K, -5, 0, 22, 0); K.arrow([[-1, 0], [4, 0]], { size: 2.2 }); K.label('closed', -16, -15, { size: 2.5 });
-            SNAP(K, 29, 0, 22, 44); K.label('open', 17, -17, { size: 2.5 });
+          ['Turn it on its side: the two ends are now jaws. Hold the two corners of the boat\'s flat bottom.', K => {
+            const hold = q => K.circ(q[0], q[1], 2.3, null, { w: 0.6, c: K.C.arrow });
+            const c = SNAP(K, -5, 1, 22, 0); hold(c.up([-0.5, -0.5])); hold(c.dn([-0.5, 0.5])); K.arrow([[-1, 1], [4, 1]], { size: 2.2 }); K.label('closed', -24, -11, { size: 2.5 });
+            const o = SNAP(K, 27, 1, 20, 44); hold(o.up([-0.5, -0.5])); hold(o.dn([-0.5, 0.5])); K.label('open', 8, -11, { size: 2.5 });
+            K.label('hold here', 4.5, -15.4, { size: 2.4 }); K.line([[-1.6, -15], [-12.6, -11.2]], { w: 0.3 }); K.line([[10.6, -15.2], [18.4, -14.6]], { w: 0.3 });
           }],
-          ['Push the back corners together and apart: it snaps! It can pick up a scrap of paper.', K => {
+          ['Press those two corners together, then let go: it snaps! It can pick up a scrap of paper.', K => {
             const o = SNAP(K, 14, 0, 22, 34), u = o.up([-0.5, -0.5]), d = o.dn([-0.5, 0.5]);
             K.arrow([[u[0] + 1, u[1] - 6], [u[0] + 0.4, u[1] - 1]]); K.arrow([[d[0] + 1, d[1] + 6], [d[0] + 0.4, d[1] + 1]]);
-            K.label('snap!', -19, -8, { size: 3.2 }); const t = o.dn([-1, 0]); K.area([[t[0] - 5, t[1] + 6], [t[0] + 1, t[1] + 4.6], [t[0] + 2, t[1] + 7.4], [t[0] - 4, t[1] + 8.6]], '#ffffff', { w: 0.35 });
+            K.label('snap!', -19, -8, { size: 3.2 }); K.area([[-12.4, -1.4], [-5.4, -2.4], [-4.8, 0.6], [-11.8, 1.6]], '#ffffff', { w: 0.35 });
           }]
         ]]
       });
@@ -431,13 +452,13 @@
         s.up1 = (st, k, X) => F.fold(F.fold(st, X(C), X([0.25, 0.25]), { side: X(L), only: l => l.k === k }), X(C), X([0.75, 0.25]), { side: X(R), only: l => l.k === k });
         s.side2 = (st, k, X) => F.fold(F.fold(st, X([0.375, 0]), X([0.375, 1]), { side: X([0.3, 0.25]), only: l => l.k === k }), X([0.625, 0]), X([0.625, 1]), { side: X([0.7, 0.25]), only: l => l.k === k });
         s.down3 = (st, k, X) => F.fold(st, X([0, 0.125]), X([1, 0.125]), { side: X([0.5, 0]), only: l => l.k === k && l.g >= 2 });
-        // the small triangle slides into the pocket: it ends up under the front layers, out of sight
+        // the small triangle, and the bit of flap under it, go into the pocket: they end up under the front layers, out of sight
         const tuck = (st, k, A2, B2, side, only) => {
           const t = Object.assign({}, st, { L: st.L.map(l => Object.assign({}, l, { tk: only(l), og: l.g })) }), f = F.fold(t, A2, B2, { side, only: l => l.tk });
           const mv = f.L.filter(l => l.tk && l.g === l.og + 1), rest = f.L.filter(l => !(l.tk && l.g === l.og + 1)), i = rest.findIndex(l => l.k === k);
           return Object.assign({}, f, { L: rest.slice(0, i).concat(mv, rest.slice(i)) });
         };
-        s.tuck4 = (st, k, X) => { const sg = X([1, 0])[0]; return tuck(tuck(st, k, X([0.375, 0.125]), X([0.5, 0.25]), X([0.5, 0.125]), l => l.k === k && l.g >= 3 && cx(l) * sg < 0.5 * sg * sg + 0 * sg && (sg > 0 ? cx(l) < 0.5 : cx(l) > -0.5)), k, X([0.625, 0.125]), X([0.5, 0.25]), X([0.5, 0.125]), l => l.k === k && l.g >= 3 && (sg > 0 ? cx(l) > 0.5 : cx(l) < -0.5)); };
+        s.tuck4 = (st, k, X) => { const sg = X([1, 0])[0]; return tuck(tuck(st, k, X([0.375, 0.125]), X([0.5, 0.25]), X([0.5, 0.125]), l => l.k === k && l.g >= 2 && (sg > 0 ? cx(l) < 0.5 : cx(l) > -0.5)), k, X([0.625, 0.125]), X([0.5, 0.25]), X([0.5, 0.125]), l => l.k === k && l.g >= 2 && (sg > 0 ? cx(l) > 0.5 : cx(l) < -0.5)); };
         s.b1 = both(s.base, s.up1);
         s.b2 = both(s.b1, s.side2);
         s.f3 = s.down3(s.b2, 'f', X0);
@@ -464,7 +485,7 @@
         need: [['paper', 'A square of thin, crisp paper, 15 to 22 cm, coloured on one side'], ['scissors', 'Scissors, to cut a square from Letter paper']],
         home: ['A square from Letter paper (21.6 x 27.9 cm): fold the top corner down to the side, cut off the strip.', 'Printer paper works. A 21.6 cm square gives a cube about 5.5 cm wide.', 'Thin paper fills well with air; for water, a stronger paper lasts longer.'],
         make: ['Hang a few on a string: a row of paper lanterns.', 'Toss one up and keep it in the air by tapping it with your fingers.'],
-        wrong: ['It springs open? Tuck the little triangles right into the pockets (step 7).', 'It will not blow up? Blow into the small hole at the end away from the point, and press the creases hard first.', 'It leaks at once? A tear at a corner: make a new one with fresh paper.'],
+        wrong: ['It springs open? Tuck the little triangles right into the pockets (step 7).', 'It will not blow up? Blow into the small hole at the open end, and press the creases hard first.', 'It leaks at once? A tear at a corner: make a new one with fresh paper.'],
         pages: [[
           ['Make a square: cut Letter paper as on the fortune teller sheet. Coloured side up: fold it in half both ways and open.', K => {
             const m = F.draw(K, wb.sq, { x: 0, y: 0, h: 33, next: [[[0.5, 0], [0.5, 1], 'v'], [[0, 0.5], [1, 0.5], 'v']] });
@@ -495,19 +516,19 @@
             F.arrow(K, m, [0.47, 0.02], [0.47, 0.23], 0.5); K.label('loose points', 16, -14, { size: 2.4 }); const a = m([0.52, 0.04]); K.line([[9.6, -14.4], [a[0] + 0.6, a[1]]], { w: 0.3 });
           }],
         ], [
-          ['Each point is now a small triangle. Fold it over and slide it into the pocket beside it.', K => {
-            const m = F.draw(K, wb.f3, { x: 0, y: 0, h: 34, next: [[[0.375, 0.125], [0.5, 0.25], 'v'], [[0.625, 0.125], [0.5, 0.25], 'v']] });
+          ['The side triangles are pockets, open along their slanted top edge. Fold each small triangle over that edge and push it in.', K => {
+            const m = F.draw(K, wb.f3, { x: 0, y: 0, h: 34, next: [[[0.375, 0.125], [0.5, 0.25], 'v', true], [[0.625, 0.125], [0.5, 0.25], 'v', true]] });
             F.arrow(K, m, [0.48, 0.15], [0.4, 0.22], 0.6); F.arrow(K, m, [0.52, 0.15], [0.6, 0.22], -0.6);
             const pk = m([0.39, 0.3]); K.label('pocket', pk[0] - 11, pk[1] + 3, { size: 2.4 }); K.line([[pk[0] - 7, pk[1] + 2.2], [pk[0], pk[1]]], { w: 0.3 });
           }],
           ['Both triangles tucked in. Turn it over and do the last two steps on the back.', K => {
             F.draw(K, wb.f4, { x: 8, y: 0, h: 34 }); turnSign(K, -18, -5);
           }],
-          ['Done folding. The hole is at the end away from the point.', K => {
+          ['Done folding. The hole is at the open end. Turn it upside down, so that the hole is on top.', K => {
             const m = F.draw(K, wb.b4, { x: 0, y: -3, h: 31 }), c = m([0.5, 0.5]); K.label('hole', c[0] + 9, c[1] + 4, { size: 2.5 }); K.line([[c[0] + 6, c[1] + 3], [c[0] + 0.8, c[1] + 0.6]], { w: 0.3 });
-            const a = m([0.5, 0]); K.label('point', a[0] + 9, a[1] + 1, { size: 2.5 });
+            const a = m([0.5, 0]); K.label('closed end', a[0] + 10, a[1] + 1, { size: 2.5 });
           }],
-          ['Hold it by the side flaps and spread them a little. Blow hard into the hole.', K => {
+          ['Open the four side flaps into a plus sign and hold them. Blow gently into the hole until it fills.', K => {
             CUBE(K, 0, -4, 17, { hole: true }); K.arrow([[0, -18], [0, -5.2]], { size: 2.4 }); K.label('blow', 6, -15, { size: 2.6 });
             K.label('a cube', 20, 8, { size: 2.6 });
           }],
@@ -539,12 +560,66 @@
         return s;
       })();
 
-      craft(894, 'learn-paper-banger', 'Paper banger', 'Two pages of pictures: fold a sheet of paper into a banger that goes off with a loud crack when you flick it down.', {
-        subs: ['Six folds turn one sheet of paper into a banger. Thin paper is loudest.', 'Hold it by the two long points, flick it down hard: crack!'],
+      // The banger in 3D, checked against photos of a real one. T, the middle of the long fold, is the one point where all its
+      // creases meet, so each of its two layers is a fan of four 45-degree sectors round T: tip, middle, middle, tip. Folded,
+      // both middles point down, inside. When air catches the inner layer (B), its middle swings up and out to the side and the
+      // outer layer (A) stays folded: a pouch, open on its loose side. bA: how wide the pouch stands open (degrees, 0 = flat);
+      // see: how far round to its open side we look. (X, Y): the held points; sz: mm for the paper's short side; turn: degrees.
+      const BANG3 = (K, X, Y, sz, o) => {
+        const pc = o.ghost ? '#eeeeee' : K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a, inC = o.ghost ? '#e2e2e2' : K.shade(pc, 0.78), h = pb.h, w = (o.w || 0.3), S = Math.SQRT1_2;
+        const v = (d, r) => d.map(q => q * r), mix = (a, b, t) => { const s0 = Math.sin((1 - t) * 45 * DEG) / S, s1 = Math.sin(t * 45 * DEG) / S; return a.map((q, i) => q * s0 + b[i] * s1); };
+        const ps = (o.see == null ? 25 : o.see) * DEG, pt = (o.pitch || 0) * DEG, tr = (o.turn || 0) * DEG;
+        const cam = q => { const x = q[0] * Math.cos(ps) - q[2] * Math.sin(ps), z = q[0] * Math.sin(ps) + q[2] * Math.cos(ps), y = q[1] * Math.cos(pt) + z * Math.sin(pt); return [x, y]; };
+        const P3 = [0, -h, 0], p0 = cam(P3), pr = q => { const c = cam(q), x = (c[0] - p0[0]) * sz, y = -(c[1] - p0[1]) * sz; return [X + x * Math.cos(tr) - y * Math.sin(tr), Y + x * Math.sin(tr) + y * Math.cos(tr)]; };
+        const T = [0, 0, 0], dR = az => [S * Math.cos(az * DEG), -S, S * Math.sin(az * DEG)];
+        // one half of a layer; out: its middle has swung out
+        const half = (az, out) => {
+          const r = dR(az), f = out ? 2 * Math.atan(Math.cos(az * DEG)) : 0, c = [Math.sin(f), -Math.cos(f), 0], e = mix(c, r, 16.4 / 45), k = h - 0.5;
+          return { R: v(r, h * S), C: v(c, 0.5), E: v(e, 0.5212), M: v(r, k * Math.SQRT2), N: [0, -k, 0], c, r };
+        };
+        const face = (q, fill) => K.area(q.map(pr), fill, { w });
+        const tip = (H, fill) => face([T, P3, H.R], fill), mid = (H, fill) => face([T, H.R, H.E, H.C], fill);
+        const inside = H => { mid(H, inC); K.area([T, H.M, H.E, H.C].map(pr), '#ffffff', { w: 0.22 }); };   // white, with the corner turned in
+        const b = o.bA || 0, a = b * 0.45, Bf = half(-b, o.out), Bn = half(b, o.out), Af = half(-a, false), An = half(a, false);
+        tip(Bf, inC); inside(Bf); inside(Af); inside(An); if (o.mid) o.mid();
+        if (o.out) { mid(Bn, pc); tip(Bn, pc); } else { mid(Bn, inC); tip(Bn, pc); }
+        return { pr, T: pr(T), P: pr(P3), R: pr(Bn.R), Rf: pr(Bf.R), C: pr(Bn.C), E: pr(Bn.E), Ef: pr(Bf.E) };
+      };
+      // the banger folded flat, with its loose layers peeping out of the lower side
+      const BANGF = (K, X, Y, sz, o) => {
+        o = o || {}; const pc = o.ghost ? '#eeeeee' : K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a, h = pb.h, tr = (o.turn || 0) * DEG, w = o.w || 0.4;
+        const pr = q => { const x = q[0] * sz, y = (q[1] + h) * -sz; return [X + x * Math.cos(tr) - y * Math.sin(tr), Y + x * Math.sin(tr) + y * Math.cos(tr)]; };
+        const T = [0, 0], P = [0, -h], R = [h / 2, -h / 2], E = [h - 0.5, -0.5];
+        [[0.05, -0.05], [0.026, -0.026]].forEach((d, i) => K.area([T, [R[0] + d[0] * 0.4, R[1] + d[1] * 0.4], [E[0] + d[0], E[1] + d[1]], [0.03, -0.5 + d[1]]].map(pr), i ? K.shade(pc, 0.8) : '#ffffff', { w: 0.3 }));
+        K.area([T, P, R].map(pr), pc, { w });
+        return { pr, T: pr(T), P: pr(P), R: pr(R), E: pr(E) };
+      };
+      // a child seen from the side, facing right, one arm drawn for each of arms: a = its angle, 0 straight ahead, 90 straight up;
+      // ghost: where the arm was before. Returns the hands
+      const KID = (K, X, Y, k, arms) => {
+        const m = q => [X + q[0] * k, Y + q[1] * k], sh = [-0.6, -24.6], sk = K.C.skin;
+        const arm = A => {
+          const a = A.a * DEG, el = [sh[0] + 7.5 * Math.cos(a - 0.08), sh[1] - 7.5 * Math.sin(a - 0.08)], hd = [sh[0] + 15 * Math.cos(a), sh[1] - 15 * Math.sin(a)];
+          K.tube([sh, el, hd].map(m), A.ghost ? '#ffffff' : sk, 2.7 * k, 'round');
+          K.tube([sh, [sh[0] + 3.4 * Math.cos(a), sh[1] - 3.4 * Math.sin(a)]].map(m), A.ghost ? '#ffffff' : K.C.d, 3.5 * k, 'round'); return m(hd);
+        };
+        const out = []; arms.forEach((A, i) => { if (A.ghost) out[i] = arm(A); });
+        K.tube([[-1.2, -13], [-3.4, -6.6], [-4.4, -0.8]].map(m), K.C.cloth2, 3.6 * k, 'round'); K.tube([[-0.6, -13], [2, -6.8], [2, -0.8]].map(m), K.C.cloth2, 3.6 * k, 'round');
+        [[-4.6, 0], [1.8, 0]].forEach(q => K.area([[q[0] - 2, 1.2], [q[0] - 2, -1], [q[0] + 1.4, -1.2], [q[0] + 4.2, 0], [q[0] + 4.4, 1.2]].map(m), '#666666', { w: 0.35 }));
+        K.area([[-3.6, -27], [2, -27.2], [3.2, -24], [2.8, -12.4], [-3.8, -12.4], [-4.2, -20]].map(m), K.C.d, { w: 0.45 });
+        const hd = m([0.6, -32.4]); K.circ(hd[0], hd[1], 5.2 * k, sk, { w: 0.45 });
+        K.area([[-3.6, -29], [-5, -33], [-3.4, -37], [0.8, -38.6], [4.8, -36.8], [5.6, -34.4], [2, -34.8], [-0.6, -33.6], [-1.6, -31]].map(m), K.C.a === '#ffffff' ? '#8c8c8c' : '#7a5a3a', { smooth: true, w: 0.35 });
+        const ey = m([3.6, -32.6]); K.circ(ey[0], ey[1], 0.5 * k, '#333333', { w: 0.1 }); K.line([[4.4, -29.8], [3, -29.3], [2, -29.8]].map(m), { w: 0.3, smooth: true });
+        arms.forEach((A, i) => { if (!A.ghost) out[i] = arm(A); });
+        return out;
+      };
+
+      craft(894, 'learn-paper-banger', 'Paper snapper (banger)', 'Two pages of pictures: fold a sheet of paper or newspaper into a snapper that bangs when you swing your arm down.', {
+        subs: ['Six steps turn one sheet of paper into a snapper. Thin paper is loudest.', 'Pinch the two long points, swing your arm down hard: snap!'],
         need: [['paper', 'A sheet of Letter paper (21.6 x 27.9 cm), or thin paper of about that size'], ['paper', 'Louder: a sheet of newspaper, 28 x 43 cm or bigger']],
-        home: ['Printer paper works. Newspaper and big, thin sheets are louder.', 'Card and small sheets stay quiet.', 'Fold it again and again: push the folds back in after each bang.'],
+        home: ['Printer paper works. Newspaper and big, thin sheets are louder.', 'Card and small sheets stay quiet.', 'Use it again and again: push the inside layer back in after each snap.'],
         make: ['Which paper is loudest? Try three kinds, and the same size of each.', 'A tiny one from a sticky note: how quiet can it be?'],
-        wrong: ['No bang? You held the loose inside folds too: hold only the two long points.', 'Still quiet? Loosen the folds with a finger so that they swing out freely.', 'Never near ears or faces. Tell people first, and skip it where a bang could frighten someone.'],
+        wrong: ['No snap? You pinched the loose layers too: pinch only the two long points.', 'Still quiet? Open the loose side a little with a finger, so that the air can get in.', 'Never near ears or faces. Tell people first, and skip it where a bang could frighten someone.'],
         pages: [[
           ['Letter paper on its side, coloured side down. Fold it in half, long edge to long edge, and open.', K => {
             const m = F.draw(K, pb.sheet, { x: 0, y: 0, w: 40, h: 30, next: [[0, 0.5], [pb.r, 0.5], 'v'] }); F.arrow(K, m, [0.3, 0.03], [0.3, 0.97], 0.25);
@@ -564,30 +639,32 @@
             const h = pb.h, m = F.draw(K, pb.c4, { x: 0, y: 0, w: 44, h: 26, next: [[[h, 0.5], [h - 0.4, 0.9], 'v'], [[h, 0.5], [h + 0.4, 0.9], 'v']] });
             F.arrow(K, m, [0.04, 0.53], [h - 0.06, 0.95], 0.25); F.arrow(K, m, [pb.r - 0.04, 0.53], [h + 0.06, 0.95], -0.25);
           }],
-          ['Fold it in half behind you, down the middle crease. The banger is ready.', K => {
+          ['Fold it in half backward, down the middle crease. The long points stay on the outside.', K => {
             const h = pb.h, m = F.draw(K, pb.c5, { x: -9, y: 0, h: 32, next: [[h, 0], [h, 2], 'm'] }); F.arrow(K, m, [h - 0.3, 0.62], [h + 0.3, 0.62], -0.25);
-            K.arrow([[10, 2], [15, 2]], { size: 2.2 }); F.draw(K, pb.c6, { x: 21, y: 2, h: 22 }); K.label('fold behind', -9, 19, { size: 2.4 });
+            K.arrow([[10, 2], [15, 2]], { size: 2.2 }); F.draw(K, pb.c6, { x: 21, y: 2, h: 22 }); K.label('fold behind', -9, 20.6, { size: 2.4 });
           }]
         ], [
-          ['Hold it by the two long points only, the fold at the top. Let the inside folds swing free.', K => {
-            const m = F.draw(K, pb.c6, { x: -4, y: -3, h: 32 });
-            const p = m([pb.h, 0.5 + 0.648]); K.circ(p[0], p[1] - 1.4, 3.2, null, { w: 0.6, c: K.C.arrow });
-            K.label('hold here', p[0] + 13.5, p[1] - 1, { size: 2.6 }); K.line([[p[0] + 6.2, p[1] - 1.2], [p[0] + 3.4, p[1] - 1.3]], { w: 0.3 });
+          ['Pinch the two long points together. Leave the loose layers free, on the side away from you.', K => {
+            const X = -4, Y = 9; let b;
+            K.pinch(X + 0.4, Y - 1.8, -38, true, { mid: () => { b = BANGF(K, X, Y, 54); } });
+            K.label('two long points', X + 18, Y + 9, { size: 2.6 }); K.line([[X + 9, Y + 6.8], [X + 2.6, Y + 0.8]], { w: 0.3 });
+            K.label('loose layers', 20, 2, { size: 2.6 }); K.line([[12.4, 0.6], [b.R[0] - 5.4, b.R[1] + 7.4]], { w: 0.3 });
           }],
-          ['Raise it high, then flick your arm down hard, like cracking a whip.', K => {
-            F.draw(K, pb.c6, { x: -16, y: -8, h: 18, paint: () => '#eeeeee' }); F.draw(K, pb.c6, { x: 14, y: 6, h: 18 });
-            K.arrow([[-9, -16], [6, -16], [16, -9], [17, -4]], { size: 2.6 }); K.label('fast!', 2, -19.4, { size: 2.6 });
+          ['Raise it over your head. Swing your arm down as fast as you can, and flick your wrist.', K => {
+            const Hs = KID(K, -11, 27, 1.1, [{ a: 72, ghost: true }, { a: -10 }]);
+            BANGF(K, Hs[0][0], Hs[0][1] + 0.6, 20, { ghost: true, turn: 12, w: 0.3 }); BANGF(K, Hs[1][0], Hs[1][1], 20, { turn: 84, w: 0.35 });
+            K.arrow([[8, -24], [17, -18], [20, -8]], { size: 2.8 }); K.label('fast!', 22, -20, { size: 3 });
           }],
-          ['Crack! The inside folds burst out with a bang. Never near ears or faces.', K => {
-            const m = F.draw(K, pb.c6, { x: -6, y: 3, h: 26 }), a = m([pb.h, 0.5]), b = m([pb.h, 0.5 + 0.648]);
-            const c = m([pb.h + 0.324, 0.5 + 0.324]), t = [a[0] + 20, a[1] - 9];
-            K.area([a, t, c], '#ffffff', { w: 0.45 }); K.line([[(a[0] + c[0]) / 2, (a[1] + c[1]) / 2], t], { w: 0.22 });
-            [[0, -1], [0.6, -0.8], [1, -0.2], [0.8, 0.5]].forEach(d => K.line([[t[0] + d[0] * 2, t[1] + d[1] * 2], [t[0] + d[0] * 5, t[1] + d[1] * 5]], { w: 0.6 }));
-            K.label('CRACK!', -6, -17, { size: 3.6 }); K.label('the inside fold', 20, 9, { size: 2.4 }); K.line([[13, 7.4], [8, 2]], { w: 0.3 });
+          ['Snap! Air catches the inside layer and it bursts out. Never near ears or faces.', K => {
+            const X = -10, Y = 13; let b;
+            K.pinch(X + 0.4, Y - 1.8, -38, true, { mid: () => { b = BANG3(K, X, Y, 56, { bA: 38, out: true, see: 28, pitch: -8 }); } });
+            const c = b.C; [[0.3, -1], [0.9, -0.5], [1, 0.15]].forEach(d => K.line([[c[0] + d[0] * 2, c[1] + d[1] * 2], [c[0] + d[0] * 5.4, c[1] + d[1] * 5.4]], { w: 0.7 }));
+            K.label('SNAP!', 16, -25, { size: 4 }); K.label('air', 20, 17, { size: 2.8 }); K.arrow([[18, 13], [13, 7], [6, 0]], { size: 2.6 });
           }],
-          ['To use it again, push the burst folds back inside and close it.', K => {
-            const m = F.draw(K, pb.c6, { x: 0, y: 0, h: 30 }), a = m([pb.h, 0.5]);
-            K.arrow([[a[0] + 16, a[1] - 2], [a[0] + 9, a[1] + 2], [a[0] + 2.4, a[1] + 4]], { size: 2.4 }); K.label('push in', a[0] + 18, a[1] - 5, { size: 2.6 });
+          ['To use it again, push the inside layer back in and fold it flat.', K => {
+            const X = -25, Y = 14, b = BANG3(K, X, Y, 46, { bA: 38, out: true, see: 28, pitch: -8 });
+            K.arrow([[b.C[0] + 6, b.C[1] - 1.4], [b.C[0] + 0.6, b.C[1] + 4.6], [b.C[0] - 7, b.C[1] + 8]], { size: 3 }); K.label('push in', b.C[0] + 5, b.C[1] - 4, { size: 2.8 });
+            K.arrow([[4, 4], [9, 4]], { size: 2.4 }); BANGF(K, 13, 14, 38);
           }]
         ]]
       });
@@ -604,31 +681,40 @@
         const e = 0.5 + 0.5 * Math.SQRT2;                                                                  // 1.207: where the slanted edge lands
         s.e = e;
         s.d3 = F.fold(F.fold(s.d2, [0.5, 0], [0, e], { side: [0, 0.7] }), [0.5, 0], [1, e], { side: [1, 0.7] });
-        s.d4 = F.fold(s.d3, [0.5, 0], [0.5, h], { side: [0.2, 1], mountain: true });
+        // folded in half: every layer is on the front (k: 'f') or the back half; each wing then folds down on its own side
+        const halves = (st, o) => { const t = F.fold(st, [0.5, 0], [0.5, h], Object.assign({ side: [0.2, 1] }, o)); return Object.assign({}, t, { L: t.L.map(l => Object.assign({}, l, { k: l.mv === !o.mountain ? 'f' : 'b' })) }); };
+        const wings = (st, A, B, side) => F.fold(F.fold(st, A, B, { side, only: l => l.k === 'f' }), A, B, { side, mountain: true, only: l => l.k === 'b' });
+        s.d4 = halves(s.d3, {});                                                                          // the dart: flaps inside
         s.dw = [0.5 + (h - 0) * Math.tan(Math.atan2(0.5, e) / 2) * 0 + 0.257, h];                              // wing crease ends here
-        s.d5 = F.fold(s.d4, [0.5, 0], s.dw, { side: [0.99, h - 0.01] });
+        s.d5 = wings(s.d4, [0.5, 0], s.dw, [0.99, h - 0.01]);
         // the stunt plane
         s.t2 = F.fold(s.d2, [0, 0.5], [1, 0.5], { side: [0.5, 0.1] });
-        s.t3 = F.fold(F.fold(s.t2, [0.35, 0.5], [0, 0.85], { side: [0, 0.52] }), [0.65, 0.5], [1, 0.85], { side: [1, 0.52] });
-        s.t4 = F.fold(s.t3, [0.5, 0], [0.5, h], { side: [0.2, 1], mountain: true });
-        s.t5 = F.fold(s.t4, [0.62, 0], [0.62, h], { side: [0.99, h - 0.05] });
+        s.t2.L.forEach(l => { l.tri = l.mv; });
+        // the corners meet on the middle line at (0.5, tm), leaving a nose 2 cm wide; the tip of the triangle then folds up over them
+        const nose = 0.45, tm = s.tm = 0.5 + Math.sqrt(nose * nose - 0.0025), ny = s.ny = 0.5 + nose * 0.5 / (tm - 0.5);
+        s.t3a = F.fold(F.fold(s.t2, [nose, 0.5], [0, ny], { side: [0, 0.52] }), [1 - nose, 0.5], [1, ny], { side: [1, 0.52] });
+        s.t3 = F.fold(s.t3a, [0, tm], [1, tm], { side: [0.5, 1], only: l => l.tri });
+        const tip = s.t3.L.filter(l => l.mv);                                                              // too small to draw layer by layer: one coloured triangle
+        s.t3 = Object.assign({}, s.t3, { L: s.t3.L.filter(l => !l.mv).concat(Object.assign({}, tip[tip.length - 1], flat([[0.5, 2 * tm - 1], [1.5 - tm, tm], [tm - 0.5, tm]], 'f', false), { g: 1 })) });
+        s.t4 = halves(s.t3, { mountain: true });                                                         // the flaps outside
+        s.t5 = wings(s.t4, [0.62, 0], [0.62, h], [0.99, h - 0.05]);
         return s;
       })();
-      // a ring of card seen from the side, a little turned: a closed band
-      const ring = (K, x, y, rx, ry, c) => {
-        const pts = []; for (let i = 0; i <= 48; i++) { const t = i / 48 * 2 * Math.PI; pts.push([x + rx * Math.cos(t), y + ry * Math.sin(t)]); }
-        K.line(pts, { w: 2.4 }); K.line(pts, { w: 1.5, c });
+      // a ring of card: a short tube with its axis from left to right, seen a little from its left end. (x, y): the middle of
+      // its left opening; rx, ry: that opening; d: how wide the strip looks
+      const ring = (K, x, y, rx, ry, d, c) => {
+        const N = 48, at = (i, x1) => { const t = i / N * 2 * Math.PI; return [x1 + rx * Math.cos(t), y + ry * Math.sin(t)]; }, hull = [];
+        for (let i = -N / 4; i <= N / 4; i++) hull.push(at(i, x + d)); for (let i = N / 4; i <= 3 * N / 4; i++) hull.push(at(i, x));
+        K.area(hull, c, { w: 0.45 }); K.area(Array.from({ length: N }, (_, i) => at(i, x)), K.shade(c, 0.78), { w: 0.45 });
+        // what you see right through: inside both openings
+        const r = (t, cx) => { const a = Math.cos(t) / rx, b = Math.sin(t) / ry, e = (x + d / 2 - cx) / rx, A = a * a + b * b, B = a * e; return (-B + Math.sqrt(Math.max(0, B * B - A * (e * e - 1)))) / A; };
+        if (d / 2 < rx) K.area(Array.from({ length: N }, (_, i) => { const t = i / N * 2 * Math.PI, R = Math.min(r(t, x), r(t, x + d)); return [x + d / 2 + R * Math.cos(t), y + R * Math.sin(t)]; }), '#ffffff', { w: 0.3 });
       };
-      // the opened dart and stunt plane from above, drawn by hand
-      const dartTop = (K, x, y, k, c) => {
-        const P = q => [x + q[0] * k, y + q[1] * k];
-        K.area([[0, -14], [-13, 12], [-1.2, 12], [0, 9]].map(P), c, { w: 0.4 }); K.area([[0, -14], [13, 12], [1.2, 12], [0, 9]].map(P), c, { w: 0.4 });
-        K.line([[0, -14], [0, 12]].map(P), { w: 0.25 }); K.line([[0, -14], [-5.6, 12]].map(P), { w: 0.22 }); K.line([[0, -14], [5.6, 12]].map(P), { w: 0.22 });
-      };
+      // the opened stunt plane from above
       const stuntTop = (K, x, y, k, c, tabs) => {
         const P = q => [x + q[0] * k, y + q[1] * k];
-        K.area([[-2.4, -14], [2.4, -14], [17, -1], [17, 12], [-17, 12], [-17, -1]].map(P), c, { w: 0.4 });
-        K.line([[0, -14], [0, 12]].map(P), { w: 0.25 }); K.line([[-2.4, -14], [-8, -1]].map(P), { w: 0.22 }); K.line([[2.4, -14], [8, -1]].map(P), { w: 0.22 });
+        K.area([[-1.7, -14], [1.7, -14], [17, 3], [17, 12], [-17, 12], [-17, 3]].map(P), c, { w: 0.4 });
+        K.line([[0, -14], [0, 12]].map(P), { w: 0.25 }); [-4.1, 4.1].forEach(v => K.line([[v, -11.3], [v, 12]].map(P), { w: 0.22 }));      // the wing creases
         if (tabs) [-1, 1].forEach(sg => {
           const a = 6.5 * sg, b = 13 * sg;
           K.area([[a, 12], [a, 9.6], [b, 9.6], [b, 12]].map(P), K.shade(c, 0.8), { w: 0.4 });
@@ -651,12 +737,12 @@
             const e = pp.e, m = F.draw(K, pp.d2, { x: 0, y: 0, h: 34, next: [[[0.5, 0], [0, e], 'v'], [[0.5, 0], [1, e], 'v']] });
             F.arrow(K, m, [0.03, 0.75], [0.46, 0.75], -0.3); F.arrow(K, m, [0.97, 0.75], [0.54, 0.75], 0.3);
           }],
-          ['Fold it in half behind you, down the middle crease. Lay it on its side, nose to the left.', K => {
-            const m = F.draw(K, pp.d3, { x: -12, y: -2, h: 32, next: [[0.5, 0], [0.5, pp.h], 'm'] });
-            F.arrow(K, m, [0.25, 0.95], [0.75, 0.95], -0.3); K.label('fold behind', -12, 18.6, { size: 2.4 });
+          ['Fold it in half toward you, down the middle crease, flaps inside. Lay it on its side, nose to the left.', K => {
+            const m = F.draw(K, pp.d3, { x: -12, y: -1, h: 32, next: [[0.5, 0], [0.5, pp.h], 'v'] });
+            F.arrow(K, m, [0.2, 0.95], [0.8, 0.95], -0.3);
             K.arrow([[1, 0], [6, 0]], { size: 2.2 }); F.draw(K, pp.side(pp.d4), { x: 18, y: 0, w: 22 });
           }],
-          ['Fold the wing down so that its slanted edge lies on the bottom edge. Turn over: same again.', K => {
+          ['Fold the wing down so that its slanted edge lies on the bottom edge. Turn over: same again. Open the wings level.', K => {
             const st = pp.side(pp.d4), m = F.draw(K, st, { x: -9, y: -6, w: 34, next: [pp.R([0.5, 0]), pp.R(pp.dw), 'v'] });
             F.arrow(K, m, pp.R([0.97, 0.9]), pp.R([0.62, 1.15]), 0.3);
             turnSign(K, 22, -14); K.arrow([[-4, 7], [-4, 10.5]], { size: 2 }); F.draw(K, pp.side(pp.d5), { x: -4, y: 15, w: 26 });
@@ -667,15 +753,13 @@
             K.area([[-20, -6], [20, -6], [20, -2], [-20, -2]], c, { w: 0.4 }); K.label('25 cm', 0, -9, { size: 2.3 });
             K.label('2.5 cm', 26, -4, { size: 2.3 });
             K.arrow([[-10, 0], [-10, 4.5]], { size: 2 }); K.arrow([[10, 0], [10, 3]], { size: 2 });
-            ring(K, -10, 11, 4.2, 4.2, c); ring(K, 10, 13, 8.4, 8.4, c);
-            [[-10, 6.8], [10, 4.6]].forEach(q => K.area([[q[0] - 1.6, q[1] - 0.9], [q[0] + 1.6, q[1] - 0.9], [q[0] + 1.6, q[1] + 0.9], [q[0] - 1.6, q[1] + 0.9]], '#f4ecc8', { w: 0.3 }));
+            ring(K, -12, 10.4, 2.4, 3.6, 4, c); ring(K, 8, 11.4, 4.4, 7, 4, c);
+            [[-10, 7], [10, 4.6]].forEach(q => K.area([[q[0] - 1.4, q[1] - 0.6], [q[0] + 1.4, q[1] - 0.6], [q[0] + 1.4, q[1] + 1], [q[0] - 1.4, q[1] + 1]], '#f4ecc8', { w: 0.3 }));
           }],
           ['Tape a ring to each end of the straw, the straw inside. Throw it gently, small ring first.', K => {
             const c = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a, y = 6;
-            ring(K, 14, y - 7.6, 3, 8, c);
-            K.area([[-14, y - 0.6], [14, y - 0.6], [14, y + 0.6], [-14, y + 0.6]], '#ffffff', { w: 0.4 });
-            ring(K, -14, y - 3.4, 1.6, 4, c);
-            K.area([[13, y - 1.4], [15.6, y - 1.4], [15.6, y + 0.4], [13, y + 0.4]], '#f4ecc8', { w: 0.3 }); K.area([[-15, y - 1.4], [-12.6, y - 1.4], [-12.6, y + 0.4], [-15, y + 0.4]], '#f4ecc8', { w: 0.3 });
+            const straw = (x1, x2) => K.area([[x1, y - 0.6], [x2, y - 0.6], [x2, y + 0.6], [x1, y + 0.6]], '#ffffff', { w: 0.4 }), tp = x => K.area([[x - 1, y - 1], [x + 1, y - 1], [x + 1, y + 1], [x - 1, y + 1]], '#f4ecc8', { w: 0.3 });
+            ring(K, 12, y - 5.6, 4.4, 7, 4, c); straw(-14, 13); tp(12.6); ring(K, -17, y - 2.2, 2.4, 3.6, 4, c); straw(-17.6, -15.4); tp(-16.4);
             K.label('straw', 0, y + 4, { size: 2.4 }); K.label('small ring', -14, y + 4, { size: 2.3 }); K.label('big ring', 14, y + 6.2, { size: 2.3 });
             K.arrow([[-6, -14], [-24, -14]], { size: 2.4 }); K.label('throw this way', -6, -18, { size: 2.4 });
           }]
@@ -683,33 +767,33 @@
           ['Stunt plane: start as for the dart, step 1. Fold the top triangle down along its bottom edge.', K => {
             const m = F.draw(K, pp.d2, { x: 0, y: 0, h: 34, next: [[0, 0.5], [1, 0.5], 'v'] }); F.arrow(K, m, [0.5, 0.06], [0.5, 0.92], 0.3);
           }],
-          ['Fold the new top corners in to the middle, leaving a blunt nose. Tape them down.', K => {
-            const m = F.draw(K, pp.t2, { x: -10, y: 0, w: 34, h: 30, next: [[[0.35, 0.5], [0, 0.85], 'v'], [[0.65, 0.5], [1, 0.85], 'v']] });
-            F.arrow(K, m, [0.03, 0.53], [0.33, 0.83], 0.35); F.arrow(K, m, [0.97, 0.53], [0.67, 0.83], -0.35);
-            K.arrow([[9, 0], [13, 0]], { size: 2 }); const n = F.draw(K, pp.t3, { x: 21.5, y: 0, w: 16 });
-            const a = n([0.42, 0.74]), b = n([0.58, 0.82]); K.area([a, [b[0], a[1]], b, [a[0], b[1]]], '#f4ecc8', { w: 0.3 }); K.label('tape', 21.5, 9.6, { size: 2.3 });
+          ['Fold the new top corners in until they meet at the middle, leaving a nose 2 cm wide. Fold the small tip up over them: a lock.', K => {
+            const m = F.draw(K, pp.t2, { x: -14, y: 0, w: 28, h: 30, next: [[[0.45, 0.5], [0, pp.ny], 'v'], [[0.55, 0.5], [1, pp.ny], 'v']] });
+            F.arrow(K, m, [0.03, 0.53], [0.45, 0.9], 0.35); F.arrow(K, m, [0.97, 0.53], [0.55, 0.9], -0.35);
+            K.arrow([[2.4, 0], [6, 0]], { size: 2 }); const n = F.draw(K, pp.t3a, { x: 18.4, y: 0, w: 22, next: [[0.4, pp.tm], [0.6, pp.tm], 'v', true] });
+            K.arrow([[14, 11], [18.4, 11], [18.4, 5]], { size: 2 });
           }],
           ['Fold it in half behind you, down the middle crease. Lay it on its side, nose to the left.', K => {
-            const m = F.draw(K, pp.t3, { x: -12, y: 0, h: 30, next: [[0.5, 0], [0.5, pp.h], 'm'] });
-            F.arrow(K, m, [0.25, 1], [0.75, 1], -0.3); K.label('fold behind', -12, 18, { size: 2.4 });
+            const m = F.draw(K, pp.t3, { x: -13, y: 0, h: 27, next: [[0.5, 0], [0.5, pp.h], 'm'] });
+            F.arrow(K, m, [0.25, 1], [0.75, 1], -0.3); K.label('fold behind', -13, 17, { size: 2.4 });
             K.arrow([[3, 0], [7, 0]], { size: 2.2 }); F.draw(K, pp.side(pp.t4), { x: 19, y: 0, w: 20 });
           }],
           ['Fold the wing down about 2.5 cm above the bottom edge. Turn over: same again. Open them level.', K => {
             const st = pp.side(pp.t4), m = F.draw(K, st, { x: -9, y: -7, w: 30, next: [pp.R([0.62, 0]), pp.R([0.62, pp.h]), 'v'] });
-            F.arrow(K, m, pp.R([0.97, 1]), pp.R([0.56, 1]), 0.4);
+            F.arrow(K, m, pp.R([0.97, 1]), pp.R([0.54, 1]), 0.4);
             turnSign(K, 22, -14); K.arrow([[16, 0], [16, 4.5]], { size: 2 }); F.draw(K, pp.side(pp.t5), { x: 2, y: 12, w: 24 });
           }],
           ['Cut two small slits, 1 cm deep and 4 cm apart, at the back of each wing. Bend the tabs up.', K => {
             const c = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a;
             stuntTop(K, -2, 0, 1.25, c, true); K.label('cut', -27, 17, { size: 2.4 }); K.line([[-24, 16.4], [-18.6, 14.4]], { w: 0.3 });
-            K.label('bend up', 25, 20, { size: 2.4 }); K.line([[19, 19], [15.5, 14.6]], { w: 0.3 }); K.label('top view', -2, -20, { size: 2.3 });
+            K.label('bend up', 24.4, 20, { size: 2.4 }); K.line([[19, 19], [15.5, 14.6]], { w: 0.3 }); K.label('top view', -2, -20, { size: 2.3 });
           }],
           ['Dart: throw it hard and level. Stunt plane: throw it up, gently, and it loops. Watch for people.', K => {
-            const c = K.C.a === '#ffffff' ? '#cfcfcf' : K.C.a;
-            F.draw(K, F.turn(pp.side(pp.d5)), { x: -18, y: -12, w: 14 }); K.arrow([[-9, -12], [24, -12]], { size: 2.4 }); K.label('dart', -18, -18, { size: 2.4 });
-            F.draw(K, F.turn(pp.side(pp.t5)), { x: -18, y: 12, w: 14 });
-            const L = [[-9, 12]]; for (let i = 0; i <= 28; i++) { const t = -Math.PI / 2 + i / 28 * 2 * Math.PI * 0.95; L.push([10 + 9 * Math.cos(t + Math.PI), 4 + 8 * Math.sin(t) * -1]); }
-            K.arrow(L, { size: 2.4 }); K.label('stunt plane', -18, 19.5, { size: 2.4 });
+            // both seen from above, wings open, nose to the right
+            F.draw(K, F.rot(pp.d3, 90), { x: -18, y: -10, w: 15 }); K.arrow([[-8, -10], [24, -10]], { size: 2.4 }); K.label('dart', -18, -18.4, { size: 2.4 });
+            F.draw(K, F.rot(F.turn(pp.t3), 90), { x: -18, y: 11, w: 11 });
+            const L = [[-9, 13], [0, 14]]; for (let i = 0; i <= 26; i++) { const t = (90 - i / 26 * 360) * DEG; L.push([10 + 8 * Math.cos(t), 6 + 8 * Math.sin(t)]); } L.push([17, 13], [25, 10.4]);
+            K.arrow(L, { size: 2.4 }); K.label('stunt plane', -18, 20.6, { size: 2.4 });
           }]
         ]]
       });

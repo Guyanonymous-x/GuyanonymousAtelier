@@ -36,7 +36,7 @@
 
       craft(887, 'learn-string-art', 'String art on card', 'Two pages of pictures: straight threads that make a curve. Stitch it on card with a needle, or wrap yarn round a notched circle with no needle at all.', {
         subs: ['Every thread is straight, but together they make a curve. This page: one corner with 10 threads.', 'More patterns from the same corner, and a round one that needs no needle.'],
-        need: [['card', 'Stiff card, about 12 cm square'], ['thread', 'Strong thread or embroidery floss, 1.2 m'], ['needle', 'A needle with a big eye, and a pushpin'], ['ruler', 'A ruler and a pencil'], ['tape', 'Tape, and scissors']],
+        need: [['card', 'Stiff card, 12 cm by 16 cm. For the round one: 16 cm square'], ['thread', 'Strong thread or embroidery floss, 1.2 m (page 2 says how much each pattern needs)'], ['yarn', 'For the round one: 4 m of yarn, and a bowl to draw round'], ['needle', 'A needle with a big eye, and a pushpin'], ['ruler', 'A ruler and a pencil'], ['tape', 'Tape, and scissors']],
         home: ['Card: the plain side of a cereal box.', 'Thread: thin yarn or crochet cotton also works.', 'Something to push into: a towel folded 4 times, or a piece of thick cardboard.', 'Safety: an adult pricks the holes for young children. Count the pins and needles before and after.'],
         make: ['The corner on the front of a folded card. Glue paper over the back of the stitches.', 'For a bigger design, open "String Art & Envelope Curves" in Guy\'s Atelier, and tick "Pins".'],
         wrong: ['The threads do not make a curve? Check the numbers: A starts at the corner, B starts at the far end.', 'The card bends? The thread is too tight. Pull it just straight.', 'A hole tears? Put tape on the back and prick it again.'],
@@ -83,15 +83,15 @@
             const V = K.view(0.98, 0, 0); card(V); corner(V); V.scene(front(V, 10, 1)); dots(V, null, true); names(V, false); letters(V); V.label('a curve!', 6, -5); V.arrow([[4, -3.6], [1, -0.8], [-1.6, 1]], { size: 2.4 });
           }]
         ], [
-          ['A leaf: draw a second corner that closes the square, and stitch both corners.', K => {
+          ['A leaf: draw a second corner that closes the square, and stitch both corners. (1.6 m of thread)', K => {
             const V = K.view(0.98, 0, 0), d = 2.6, n = 10, L = d * (n + 1); V.box(-19, -18.6, 38, 37.2, V.C.cloth); const a = [-L / 2, L / 2], b = [L / 2, -L / 2]; V.box(-L / 2, -L / 2, L, L, null);
             V.scene(fan(V, a, [0, -1], [1, 0], d, n, V.C.a)); V.scene(fan(V, b, [0, 1], [-1, 0], d, n, V.C.b)); V.label('1', a[0] - 2, a[1] + 2); V.label('2', b[0] + 2, b[1] - 0.6);
           }],
-          ['A round window: stitch all 4 corners of the square. Each corner is made like the first.', K => {
+          ['A round window: draw a square 8.8 cm wide. Stitch all 4 corners. Corners side by side use the same holes. (3.2 m of thread)', K => {
             const V = K.view(0.98, 0, 0), d = 2.6, n = 10, L = d * (n + 1), h = L / 2; V.box(-19, -18.6, 38, 37.2, V.C.cloth); V.box(-h, -h, L, L, null);
             [[[-h, h], [0, -1], [1, 0], V.C.a], [[h, -h], [0, 1], [-1, 0], V.C.a], [[-h, -h], [1, 0], [0, 1], V.C.b], [[h, h], [-1, 0], [0, -1], V.C.b]].forEach(q => V.scene(fan(V, q[0], q[1], q[2], d, n, q[3])));
           }],
-          ['A star: draw a cross. The 4 corners in the middle each get 10 threads of their own.', K => {
+          ['A star: draw a cross with arms 5.5 cm long. Mark 10 dots on each arm, 5 mm apart. Stitch the 4 corners in the middle, using each hole twice. (2 m of thread)', K => {
             const V = K.view(0.98, 0, 0), d = 1.6, n = 10; V.box(-19, -18.6, 38, 37.2, V.C.cloth); V.line([[-17.4, 0], [17.4, 0]], { w: 0.35 }); V.line([[0, -17.4], [0, 17.4]], { w: 0.35 });
             [[[1, 0], [0, -1], V.C.b], [[0, -1], [-1, 0], V.C.a], [[-1, 0], [0, 1], V.C.b], [[0, 1], [1, 0], V.C.a]].forEach(q => V.scene(fan(V, [0, 0], q[0], q[1], d, n, q[2])));
           }],
@@ -114,7 +114,7 @@
           ['Behind to notch 3, across to 12, behind to 13, across to 4. Go on, always 9 notches across.', K => {
             const V = K.view(0.94, 0, 0); disc(V, false, true); V.scene(lines(V, 6, 2, 1)); nums(V, [1, 2, 3, 4, 5, 6, 10, 11, 12, 13, 14, 15]);
           }],
-          ['After 24 lines you are back at notch 1. A circle appears in the middle. Tape the end behind.', K => {
+          ['After 24 lines, every notch has 2 threads. A circle appears in the middle. Tape the end behind.', K => {
             const V = K.view(0.94, 0, 0); disc(V, false, true); V.scene(lines(V, 24, 1, 0.6)); nums(V, [1, 7, 13, 19]);
           }]
         ]]
@@ -126,7 +126,7 @@
      */
     (() => {
       const { craft } = CRAFTS;
-      const h = 15, rc = 0.3 * h, WHITE = '#ffffff', GREY = '#9a9a9a';
+      const h = 15, rc = 0.24 * h, WHITE = '#ffffff', GREY = '#9a9a9a';
       // the top quarter of the square; the other quarters are the same, turned by 90 degrees each
       const TL = [-h, -h], TR = [h, -h], O = [0, 0], cL = [-rc, -rc], cR = [rc, -rc], M = [0, -h], BU = [-0.66 * h, -0.74 * h];
       const turn = (p, k, s, d) => { const a = k * Math.PI / 2, c = Math.cos(a), n = Math.sin(a); return [(p[0] * c - p[1] * n) * (s || 1) + (d ? d[0] : 0), (p[0] * n + p[1] * c) * (s || 1) + (d ? d[1] : 0)]; };
@@ -154,10 +154,10 @@
 
       craft(897, 'learn-pinwheel', 'A paper pinwheel', 'One page of pictures: a square of paper, four cuts and a pin make a pinwheel that spins when you blow on it.', {
         subs: ['Four cuts, four points bent to the middle, and it spins in the wind.'],
-        need: [['paper', 'A square of paper, about 15 cm on each side'], ['scissors', 'Scissors, and a ruler'], ['needle', 'A pin, and a small bead'], ['pencil', 'A pencil with an eraser on the end']],
+        need: [['paper', 'A square of paper, about 15 cm on each side'], ['scissors', 'Scissors, and a ruler'], ['headpin', 'A pin with a round head, and a small bead'], ['pencil', 'A pencil with an eraser on the end']],
         home: ['Paper: a magazine page or gift wrap. Paper coloured on one side looks best.', 'No bead? Roll a tiny tube of paper and slide it on the pin.', 'Stick: a straw or a thin stick instead of the pencil. Tape a cork or an eraser to the top.', 'Safety: for young children, use a paper fastener through a straw instead of a pin.'],
         make: ['Make two pinwheels, one from thin paper and one from card. Which one spins more easily?', 'Decorate both sides of the square before you cut it.'],
-        wrong: ['It falls apart? A cut went into the circle. Start again with a new square.', 'It will not spin? The bead is missing, or the pin is pushed in too far. Leave a little space.', 'It spins the wrong way? Two points next to each other were bent in. Bend every second point only.'],
+        wrong: ['It falls apart? A cut went into the circle. Start again with a new square.', 'It will not spin? The bead is missing, or the pin is pushed in too far. Leave a little space.', 'It wobbles or sticks? Two points next to each other were bent in. Bend every second point only.'],
         pages: [[
           ['No square? Fold the top edge of a sheet down to the side edge. Cut off the strip at the bottom.', K => {
             const V = K.view(0.88, 0, 0), x0 = -14, x1 = 14, y0 = -19, yf = y0 + (x1 - x0);
@@ -171,7 +171,7 @@
             V.line([[h, -h], [-h, h]], { w: 0.45, dash: [1.4, 1] });              // the new fold
             V.arrow([[-h + 3.4, -h + 2.6], [h - 4, -h + 4], [h - 2.6, h - 3.4]], { size: 2.6 });
           }],
-          ['Draw a circle in the middle, the size of a coin. Cut along each crease from the corner to the circle.', K => {
+          ['Draw a circle in the middle, about 5 cm across: trace a small glass. Cut along each crease from the corner to the circle.', K => {
             const V = K.view(0.95, 0, 0); wheel(V, { cut: true, circle: true }); const p = turn(cR, 3), q = turn(TR, 3);
             V.scissors(q[0] - 6.4, q[1] + 6.8, -45, 0.6); V.line([q, [p[0] - 0.2, p[1] + 0.2]], { w: 0.9 });
           }],
@@ -179,7 +179,8 @@
             const V = K.view(0.95, 0, 0); wheel(V, { cut: true, dots: true });
           }],
           ['Bend the first dotted point to the middle. Do not crease it. Hold it there.', K => {
-            const V = K.view(0.95, 0, 0); wheel(V, { cut: true, dots: true, curled: [true] }); V.arrow([[-h - 1, -h + 2], [-h + 3, -5], [-4, -1.4]], { size: 2.4 });
+            const V = K.view(0.95, 0, 0); wheel(V, { cut: true, dots: true, curled: [true] }); V.line([TL, M], { w: 0.35, dash: [1.2, 1] });      // where the point was
+            V.circ(-0.74 * h, -0.9 * h, 0.9, '#3a3a3a', { w: 0.2 }); V.arrow([[-0.66 * h, -0.94 * h], [-0.2 * h, -0.8 * h], [-0.06 * h, -0.14 * h]], { size: 2.4 });
           }],
           ['Bend the other 3 dotted points to the middle, one at a time. Hold them all with one finger.', K => {
             const V = K.view(0.95, 0, 0); wheel(V, { cut: true, curled: [true, true, true, true] });
@@ -189,15 +190,16 @@
           }],
           ['From the side: slide a bead onto the pin behind the pinwheel. Push the pin into the eraser.', K => {
             const V = K.view(0.95, 0, 0), y = -7;
-            V.pin(-15, y, 11.2, y, { w: 1 }); pencil(V, 11, y + 3.4, 24, 5);
-            V.area([[-9.4, -24], [-7.6, -24], [-6.4, -12], [-4.6, y - 1.6], [-4.6, y + 1.6], [-6.4, y + 4], [-7.6, 8], [-9.4, 8], [-8.6, y]], V.C.b, { w: 0.45, smooth: false });
-            V.circ(-1.6, y, 2, V.C.a); V.label('bead', -1.6, y + 6); V.label('eraser', 15, y + 0.2, { align: 'left' }); V.label('pinwheel', -14, 13, { align: 'center' });
+            V.line([[-15, y], [11.2, y]], { w: 0.9 }); V.circ(-15, y, 2, V.C.metal, { w: 0.45 }); pencil(V, 11, y + 3.4, 24, 5);
+            // flat behind, toward the bead; the bent points bulge out in front, toward the pin's head
+            V.area([[-5.4, y - 13.4], [-4, y - 13.4], [-4, y + 13.4], [-5.4, y + 13.4], [-6.6, y + 5], [-9.6, y + 1.6], [-9.6, y - 1.6], [-6.6, y - 5]], V.C.b, { w: 0.45, smooth: false });
+            V.circ(-1.8, y, 2, V.C.a); V.label('bead', 0.4, y + 6); V.label('pin', -15, y - 4); V.label('eraser', 15, y + 0.2, { align: 'left' }); V.label('pinwheel', -6, y + 18, { align: 'center' });
           }],
-          ['Hold it up and blow on it, or walk into the wind. It spins!', K => {
+          ['Hold it up and blow straight at the front, or walk into the wind. It spins!', K => {
             const V = K.view(0.95, 0, 0), c = [-5, -4];
             pencil(V, c[0], c[1] + 2, 26, 3.4); wheel(V, { cut: true, curled: [true, true, true, true], pin: true, s: 0.72, d: c });
-            [0, 2].forEach(i => { const a = i * Math.PI + 0.2; V.arrow(Array.from({ length: 6 }, (_, j) => { const t = a + j * 0.16; return [c[0] + 19 * Math.cos(t), c[1] + 19 * Math.sin(t)]; }), { size: 2.4 }); });
-            [-2, 0, 2].forEach(i => V.line([[22, -8 + i * 2.6], [17, -6 + i * 2.2]], { w: 0.5 }));
+            [0, 1].forEach(i => { const a = i * Math.PI - 0.2; V.arrow(Array.from({ length: 6 }, (_, j) => { const t = a - j * 0.16;      // anticlockwise: the closed, round sides go first
+              return [c[0] + 19 * Math.cos(t), c[1] + 19 * Math.sin(t)]; }), { size: 2.4 }); });
           }]
         ]]
       });
@@ -260,17 +262,17 @@
             V.label('fold', -W / 2 + 4, y0 - 1.4); V.label('slit', 0, y0 + 7.4); V.arrow([[0, y0 + 4.6], [0, y0 + 1.3]], { size: 1.6 });
           }],
           ['Hold the two ends and push them towards each other. The slit opens out in the middle.', K => {
-            const V = K.view(0.78, 0, 1), c = Math.cos(40 * DEG) * u, s = Math.sin(40 * DEG) * u, e = c + u;
+            const V = K.view(0.78, 0, 1), c = Math.cos(40 * DEG) * u, s = Math.sin(40 * DEG) * u, e = c + u; const L = ob(-e, 0, 7.5), R = ob(e, 0, 7.5), hands = f => { V.hold(L[0] + 5, L[1], true, 0.8, f); V.hold(R[0] - 5, R[1], false, 0.8, f); }; hands(false);
             panel(V, [-c, 0], [0, s], C2(V)); panel(V, [0, s], [c, 0], C2(V)); panel(V, [-e, 0], [-c, 0], PAPER); panel(V, [c, 0], [e, 0], PAPER);
             panel(V, [-c, 0], [0, -s], PAPER); panel(V, [0, -s], [c, 0], C2(V));
-            const L = ob(-e, 0, 7.5), R = ob(e, 0, 7.5); V.hold(L[0], L[1], true, 0.66); V.hold(R[0], R[1], false, 0.66);
+            hands(true);
             V.arrow([[-34, 14.5], [-25, 14.5]]); V.arrow([[34, 14.5], [25, 14.5]]);
             V.line([[-10, -20], [-4, -20], [0, -17.4], [4, -20], [10, -20]], { w: 1 }); V.line([[-4, -20], [0, -22.6], [4, -20]], { w: 1 }); V.label('from above', 12, -19.2, { size: 2.6, align: 'left' });
           }],
           ['Keep pushing until the 4 sides meet in a plus sign.', K => {
-            const V = K.view(0.78, 0, 1);
+            const V = K.view(0.78, 0, 1); const L = ob(-u, 0, 7.5), R = ob(u, 0, 7.5), hands = f => { V.hold(L[0] + 4, L[1], true, 0.8, f); V.hold(R[0] - 4, R[1], false, 0.8, f); }; hands(false);
             panel(V, [0, 0], [0, u], C2(V)); panel(V, [-u, 0], [0, 0], PAPER); panel(V, [0, 0], [u, 0], PAPER);
-            const L = ob(-u, 0, 7.5), R = ob(u, 0, 7.5); V.hold(L[0], L[1], true, 0.66); V.hold(R[0], R[1], false, 0.66); panel(V, [0, 0], [0, -u], C2(V));
+            hands(true); panel(V, [0, 0], [0, -u], C2(V));
             V.line([[-5, -20], [5, -20]], { w: 1 }); V.line([[0, -25], [0, -15]], { w: 1 }); V.label('from above', 7, -19.2, { size: 2.6, align: 'left' });
           }],
           ['Fold all the pages round to one side and press flat. The book has a cover and 7 more pages.', K => {

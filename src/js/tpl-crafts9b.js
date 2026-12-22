@@ -145,7 +145,7 @@
         if (c) { K.area(P([[x1, D - c, 0], [x2, D - c, 0], [x2, D, 0], [x1, D, 0]]), o.outer ? GOOD(K) : HOLE, { w: 0.35 });
           K.area(P([[x1, D - c, c], [x2, D - c, c], [x2, D, c], [x1, D, c]]), K.shade(INSIDE, 0.93), { w: 0.4 });   // the step's top
           K.area(P([[x1, D - c, 0], [x2, D - c, 0], [x2, D - c, c], [x1, D - c, c]]), INSIDE, { w: 0.4 }); }      // and its front
-        K.line(P([[-W, D, 0], [W, D, 0]]), { w: 0.3 });
+        (c ? [[-W, x1 - 0.3 * c], [x2, W]] : [[-W, W]]).forEach(q => K.line(P([[q[0], D, 0], [q[1], D, 0]]), { w: 0.3 }));     // the card's fold: not across the step
         if (o.pic) o.pic(K, pr, D - c);
         return pr;
       };
@@ -177,10 +177,11 @@
           if (st) { K.line([P(2.5, 0), P(2.5, 8)], { w: 0.3 }); K.line([P(0, 10), P(1.5, 10)], { w: 0.3 }); K.line([P(5, 10), P(3.5, 10)], { w: 0.3 }); }
           dash(K, P(-0.4, 8), P(5.4, 8)); dash(K, P(1.5, 10), P(1.5, 20.4)); dash(K, P(3.5, 10), P(3.5, 20.4));
         } else {
-          K.area([P(0, 0), P(5, 0), P(5, 10), P(3.5, 10), P(3.5, 20), P(1.5, 20), P(1.5, 10), P(0, 10)], g, { w: 0.45 });
+          const e = st === 3 ? 18 : 20;      // the bottom 2 cm folded up
+          K.area([P(0, 0), P(5, 0), P(5, 10), P(3.5, 10), P(3.5, e), P(1.5, e), P(1.5, 10), P(0, 10)], g, { w: 0.45 });
           K.line([P(2.5, 0), P(2.5, 8)], { w: 0.35 }); dash(K, P(-0.4, 8), P(5.4, 8));
-          rect(K, P(1.5, 10)[0], P(1.5, 10)[1], P(2.9, 20)[0], P(2.9, 20)[1], K.shade(g, 0.88), 0.35); rect(K, P(2.1, 10)[0], P(2.1, 10)[1], P(3.5, 20)[0], P(3.5, 20)[1], K.shade(g, 0.8), 0.35);
-          if (st === 3) { const a = P(1.2, 17.6), b = P(3.8, 20.4); K.line([[a[0], b[1]], [a[0], a[1]], [b[0], a[1]], [b[0], b[1] - 0.6 * u], [a[0] + 0.5 * u, b[1] - 0.6 * u], [a[0] + 0.5 * u, a[1] + 0.8 * u]], { w: 0.6, c: '#555555' }); }
+          rect(K, P(1.5, 10)[0], P(1.5, 10)[1], P(2.9, e)[0], P(2.9, e)[1], K.shade(g, 0.88), 0.35); rect(K, P(2.1, 10)[0], P(2.1, 10)[1], P(3.5, e)[0], P(3.5, e)[1], K.shade(g, 0.8), 0.35);
+          if (st === 3) { rect(K, P(1.5, 16)[0], P(1.5, 16)[1], P(3.5, 18)[0], P(3.5, 18)[1], K.shade(g, 0.94), 0.45); const a = P(1.9, 15.4), b = P(3.1, 18.5); K.line([[a[0], b[1]], [a[0], a[1]], [b[0], a[1]], [b[0], b[1] - 0.6 * u], [a[0] + 0.5 * u, b[1] - 0.6 * u], [a[0] + 0.5 * u, a[1] + 0.8 * u]], { w: 0.6, c: '#555555' }); }
         }
         return P;
       };
@@ -209,7 +210,7 @@
       craft(898, 'learn-napkins', 'Napkin and serviette folds', 'Two pages of pictures: fold a napkin or a paper serviette into a cutlery pocket, a water lily, a candle and a fan.', {
         subs: ['The coloured side is the good side. Both folds lie flat, and work with cloth napkins or paper serviettes.', 'Two folds that stand up on the plate.'],
         need: [['cloth', 'A square napkin, about 40 cm across, or a big paper serviette'], ['fork', 'A knife and a fork, for the pocket'], ['ring', 'A small glass, for the water lily']],
-        home: ['A paper serviette comes folded in 4: open it out flat first.', 'No napkin? A clean tea towel or a square scarf works too.', 'Wash your hands first: people will eat with these.', 'Standing folds need a stiff napkin. Iron a cloth one, with a little spray starch.'],
+        home: ['A paper serviette comes folded in 4: open it out flat first.', 'No napkin? A clean tea towel or a square scarf works too.', 'Wash your hands first: people will eat with these.', 'Standing folds need a stiff napkin. An adult irons a cloth one, with a little spray starch.'],
         make: ['Set a table for your family: a pocket at every place.', 'A party table: a water lily with a treat in it on every plate.', 'A winter dinner: a candle on every plate, in the same colour.'],
         wrong: ['The stripes are not even? Unfold that layer and fold it again, a finger\'s width short of the last.', 'The lily\'s middle comes undone? Keep the glass pressed down until all 8 points are out.', 'The paper tears? Pull the points out a little at a time.', 'The candle leans? Unroll it and roll again, keeping the bottom edge level.', 'The fan falls over? Pleat it tighter, and push the stand further behind the pleats.'],
         pages: [[
@@ -222,10 +223,10 @@
             const m = F.draw(K, pk.q, { x: 0, y: 1, h: 30, next: line(pk.D[0]) }); F.arrow(K, m, [0.985, 0.015], [0.53, 0.47], 0.12);
             const c = m([1, 0]); K.label('4 loose corners', c[0] - 4, c[1] - 2.6, { size: 2.4 });
           }],
-          ['Fold the next layer\'s corner down too, but stop 1 cm short. Tuck its tip under the first fold.', K => {
+          ['Fold the next layer\'s corner down too, but stop 2 cm short. Tuck its tip under the first fold.', K => {
             const m = F.draw(K, pk.f1, { x: 0, y: 1, h: 30, next: line(pk.D[1]) }); F.arrow(K, m, [0.985, 0.015], [0.6, 0.4], 0.12);
           }],
-          ['Fold the third layer the same way, 1 cm shorter again. Now there are 3 stripes.', K => {
+          ['Fold the third layer the same way, 2 cm shorter again. Now there are 3 stripes.', K => {
             const m = F.draw(K, pk.f2, { x: 0, y: 1, h: 30, next: line(pk.D[2]) }); F.arrow(K, m, [0.985, 0.015], [0.67, 0.33], 0.12);
           }],
           ['Fold the left side and the right side behind, so that the pocket is a long rectangle.', K => {
@@ -286,13 +287,13 @@
           }],
           ['Fan. Fold the napkin in half, bottom to top. Fold pleats 2.5 cm wide from the right end: forward, back, forward.', K => {
             const m = F.draw(K, fn.half, { x: 0, y: -5, w: 48, next: pleatLines() });
-            const zz = []; for (let i = 0; i <= 12; i++) zz.push(m([1 - i * fn.p, 0]).map((v, j) => j ? 12 + (i % 2 ? -2 : 0) : v));
+            const zz = []; for (let i = 0; i <= 12; i++) zz.push(m([1 - i * fn.p, 0]).map((v, j) => j ? 11 + (i % 2 ? 2 : 0) : v));
             K.line(zz, { w: 0.6, c: GOOD(K) === '#cfcfcf' ? '#555555' : GOOD(K) }); K.label('from the side', zz[12][0] - 9, 12, { size: 2.4 });
           }],
-          ['Stop 10 cm from the left end. Fold it in half, top to bottom, with the pleats on the outside.', K => {
+          ['Stop 10 cm from the left end. Turn it so that the pleats are underneath. Fold it in half, bottom to top.', K => {
             const k = 56, h = 0.5 * k, c = pleated(K, -10, -h / 2 + 1, k, h);
             K.line([[-12, 1], [c[0] + 8, 1]], { w: 1.3, c: '#ffffff' }); K.line([[-12, 1], [c[0] + 8, 1]], { w: 0.55, dash: [1.8, 1.1] });
-            K.arrow([[-6, -h / 2 + 2.6], [-10.6, -4], [-6, 1 + h / 2 - 2.6]]);
+            K.arrow([[-6, 1 + h / 2 - 2.6], [-10.6, 6], [-6, -h / 2 + 2.6]]);
             K.label('pleats', c[0] + 10, -h / 2 + 3, { size: 2.4 });
           }],
           ['Fold the top corner of the flat end down, and tuck it in behind the pleats.', K => {
@@ -310,7 +311,7 @@
       craft(899, 'learn-pop-up-card', 'Pop-up cards', 'One page of pictures: make a card with a step that pops up when it opens, and a card with a mouth that talks.', {
         subs: ['Two cuts make a step that pops up. One cut makes a mouth that opens and shuts.'],
         need: [['card', 'Thin card, such as a cereal box, and paper'], ['scissors', 'Scissors'], ['ruler', 'A ruler'], ['pencil', 'A pencil and felt pens'], ['tape', 'A glue stick, or tape']],
-        home: ['The inside card can be printer paper. The outside card should be stiffer.', 'Cereal box card: glue white paper on its grey side.'],
+        home: ['The inside card can be printer paper. The outside card should be stiffer.', 'Cereal box card: glue white paper on its grey side.', 'The talking card can have a second card behind it too. Keep the glue away from the mouth.'],
         make: ['A birthday card with a cake on the step.', 'Two or three steps side by side, each a different height.', 'A talking frog, bird or crocodile round the mouth.'],
         wrong: ['The step is crooked? The 2 cuts are not the same length. Measure them again.', 'The picture shows when the card is shut? Glue it lower down, or make it smaller.', 'The mouth will not shut flat? Crease the triangles harder, both ways.'],
         pages: [[
@@ -330,13 +331,13 @@
             K.label('up', a + 10, yb - c, { size: 2.4 }); K.label('down', -a - 11, yb - c, { size: 2.4 });
           }],
           ['Open the card halfway. Push the strip through to the inside, so it stands up as a step.', K => {
-            const pr = POP(K, { x: -2, y: 15 }); K.arrow([pr(0.42, 0.8, 0.5), pr(0.25, 0.65, 0.42), pr(0.16, 0.56, 0.34)]);
+            const pr = POP(K, { x: -2, y: 15 }); K.line([pr(0, 1.36, 0.3), pr(0, 0.86, 0.3)], { w: 0.9, dash: [1.4, 1], c: K.C.arrow }); K.arrow([pr(0, 0.84, 0.3), pr(0, 0.56, 0.3)], { size: 2.2 }); const q = pr(0, 1.36, 0.3); K.label('from behind', q[0], q[1] - 1.6, { size: 2.4 });
             const t = pr(-0.17, 0.5, 0.3); K.label('step', t[0] - 6, t[1] - 1, { size: 2.4 });
           }],
           ['Draw a picture and cut it out. Glue it to the front of the step. Shut the card: the picture must hide inside.', K => {
             POP(K, { x: -2, y: 15, pic: cake });
           }],
-          ['Glue the card inside a second, stiffer card, so that the holes are hidden. Write your message.', K => {
+          ['Glue it inside a second, stiffer card to hide the holes. No glue on the step! Write your message.', K => {
             const pr = POP(K, { x: -2, y: 15, outer: true, pic: cake });
             [0.12, 0.22, 0.32].forEach(z => { const a = pr(-0.5, 0.06, 0), b = pr(-0.5, 0.06 + z, 0); K.line([[a[0] + 2, b[1]], [a[0] + 11, b[1] - 0.2]], { w: 0.35, c: '#555555' }); });
           }],
@@ -349,19 +350,21 @@
             K.area([[0, yb - c], [-c, yb - c], [-c, yb]], K.shade(INSIDE, 0.9), { w: 0.4 }); K.area([[0, yb - c], [c, yb - c], [c, yb]], K.shade(INSIDE, 0.9), { w: 0.4 });
             cut(K, [0, yb], [0, yb - c]); K.arrow([[-3.6, yb - 1.6], [-c * 0.5 - 1, yb - c * 0.45], [-c + 2, yb - c + 1.6]]); K.arrow([[3.6, yb - 1.6], [c * 0.5 + 1, yb - c * 0.45], [c - 2, yb - c + 1.6]]);
           }],
-          ['Open the card. Push both triangles through to the inside, and shut it. Open and shut it: the mouth talks!', K => {
-            const W = 19, top = -17, fy = 2, bot = 19;
-            K.area([[-W, top], [W, top], [W, fy], [-W, fy]], K.shade(INSIDE, 0.93), { w: 0.45 }); K.area([[-W, fy], [W, fy], [W, bot], [-W, bot]], INSIDE, { w: 0.45 });
-            K.area([[-8, fy], [0, fy - 3], [8, fy], [0, fy + 5]], '#7a3b3b', { w: 0.45 }); K.oval(0, fy + 2.4, 3, 1.3, '#e58a8a', { w: 0.3 });
-            K.line([[-8, fy], [0, fy - 3], [8, fy]], { w: 0.5 }); K.line([[-8, fy], [0, fy + 5], [8, fy]], { w: 0.5 });
-            [-6, 6].forEach(x => { K.circ(x, fy - 10, 3, '#ffffff', { w: 0.45 }); K.circ(x + 0.6, fy - 9.6, 1.3, '#333333', { w: 0.2 }); });
-            K.arrow([[W + 2.4, fy - 1], [W + 5.4, fy - 7], [W + 2.4, fy - 13]]); K.label('open', W + 5.4, fy + 3.2, { size: 2.4 }); K.label('and', W + 5.4, fy + 6.4, { size: 2.4 }); K.label('shut', W + 5.4, fy + 9.6, { size: 2.4 });
+          ['Open it. Turn it so that the fold stands up. Push both triangles to the inside. Draw eyes. Shut and open it: it talks!', K => {
+            // the card of steps 7 and 8 opened like a book and turned: the fold runs up and down, the cut lies across it
+            const W = 18.5, top = -20, bot = 9, my = -3, m = 8;
+            K.area([[-W, top], [0, top], [0, bot], [-W, bot]], INSIDE, { w: 0.45 }); K.area([[0, top], [W, top], [W, bot], [0, bot]], K.shade(INSIDE, 0.93), { w: 0.45 });
+            K.area([[-m, my], [0, my - 3], [m, my], [0, my + 3]], '#7a3b3b', { w: 0.45 }); K.oval(0, my + 1, 2.6, 1.1, '#e58a8a', { w: 0.3 });
+            [-1, 1].forEach(g => { K.area([[-m, my], [0, my + g * m], [0, my + g * 2.4]], K.shade(INSIDE, 0.9), { w: 0.4 }); K.area([[m, my], [0, my + g * m], [0, my + g * 2.4]], K.shade(INSIDE, 0.8), { w: 0.4 }); });
+            [-9.5, 9.5].forEach(x => { K.circ(x, my - 9.6, 3, '#ffffff', { w: 0.45 }); K.circ(x + 0.4, my - 9.2, 1.3, '#333333', { w: 0.2 }); });
+            K.label('fold', 4, bot - 1.2, { size: 2.4 });
+            K.arrow([[-W + 1, bot + 2.4], [-12, bot + 5.4], [-6, bot + 4]]); K.arrow([[W - 1, bot + 2.4], [12, bot + 5.4], [6, bot + 4]]); K.label('open and shut', 0, bot + 9.4, { size: 2.4 });
           }]
         ]]
       });
 
       craft(900, 'learn-paper-toys', 'Quick paper toys', 'Two pages of pictures: a paper helicopter, a paper chain, a chain of paper dolls and a paper lantern, each from scrap paper.', {
-        subs: ['Scrap paper, scissors and tape. Dashed lines are folds; solid lines are cuts.', 'Two more to cut and fold.'],
+        subs: ['Scrap paper, scissors and tape. Dashed lines are folds; solid lines are cuts.', 'Two more to cut and fold. A dash-dot line folds away from you.'],
         need: [['paper', 'Paper: scrap paper, old magazines or wrapping paper'], ['scissors', 'Scissors'], ['ruler', 'A ruler and a pencil'], ['clips', 'A paper clip'], ['tape', 'Tape or a glue stick']],
         home: ['No paper clip? Fold the bottom of the stem up twice more, or add a piece of tape.', 'Thick paper is hard to cut in layers: use thin paper for the dolls.', 'Lantern: use a battery light inside it, never a candle.'],
         make: ['Hold a helicopter race: whose lands last?', 'A paper chain across the classroom, one loop for each day until a holiday.', 'A lantern for each person, in a row on a string.'],
@@ -379,7 +382,7 @@
             K.arrow([[a[0] - 1, a[1] - 3], [a[0] - 4, a[1] + 1], [a[0] + 3, a[1] + 4]]); K.arrow([[b[0] + 1, b[1] - 3], [b[0] + 4, b[1] + 1], [b[0] - 3, b[1] + 4]]);
           }],
           ['Fold the bottom of the stem up 2 cm, and put the paper clip on it to hold it.', K => {
-            const P = HELI(K, -4.5, -18, 1.8, 3), a = P(3.8, 19); K.label('paper clip', a[0] + 9, a[1], { size: 2.4 });
+            const P = HELI(K, -4.5, -18, 1.8, 3), a = P(3.8, 17); K.label('paper clip', a[0] + 9, a[1], { size: 2.4 }); K.label('2 cm', P(0, 17)[0] - 2.6, a[1] + 0.8, { size: 2.4 }); K.arrow([[P(1, 19.4)[0], P(1, 19.4)[1]], [P(0.2, 18)[0], P(0.2, 18)[1]], [P(1, 16.4)[0], P(1, 16.4)[1]]], { size: 1.8 });
           }],
           ['Fold one blade toward you and the other blade away from you.', K => {
             FLY(K, 0, -4, 16); K.label('toward you', -13, 8.6, { size: 2.4 }); K.label('away', 14, -11, { size: 2.4 });
@@ -399,9 +402,9 @@
             ring(K, 17, 0, 10, 7, K.C.c); ring(K, 4, 0, 3, 9, K.C.b, -20, 20);
           }]
         ], [
-          ['Paper dolls: cut a strip 10 cm high. Fold it back and forth, like a fan, into 4 layers.', K => {
+          ['Paper dolls: cut a strip 10 cm high and 28 cm long. Fold it back and forth, like a fan, into 4 layers.', K => {
             const g = GOOD(K); rect(K, -26, -12, 26, 6, g); [-13, 0, 13].forEach((x, i) => { if (i % 2) { K.line([[x, -13], [x, 7]], { w: 1.3, c: '#ffffff' }); K.line([[x, -13], [x, 7]], { w: 0.55, dash: [2.2, 0.9, 0.4, 0.9] }); } else dash(K, [x, -13], [x, 7]); });
-            K.line([[-26, 14], [-13, 10], [0, 14], [13, 10], [26, 14]], { w: 0.6, c: g === '#cfcfcf' ? '#555555' : g }); K.label('from the side', 0, 18.4, { size: 2.4 });
+            K.line([[-26, 10], [-13, 14], [0, 10], [13, 14], [26, 10]], { w: 0.6, c: g === '#cfcfcf' ? '#555555' : g }); K.label('from the side', 0, 18.4, { size: 2.4 });
           }],
           ['Draw a person on the top layer. The hands must touch both side edges.', K => {
             rect(K, -10, -16, 10, 16, GOOD(K)); DOLL(K, 0, 1, 20, null);
@@ -421,10 +424,13 @@
             rect(K, -22, -8, 22, 8, '#ffffff'); K.line([[-22, 8], [22, 8]], { w: 1 }); K.line([[-22, -4.4], [22, -4.4]], { w: 0.3, c: '#777777' });
             for (let x = -18; x <= 18; x += 3) cut(K, [x, 8], [x, -4.4]); K.scissors(15, 13.2, -90, 0.55); K.label('fold', -26, 8.6, { size: 2.4 });
           }],
-          ['Open it out. Roll it into a tube, with the cuts going up and down. Tape the edges together.', K => {
-            const g = GOOD(K); rect(K, -11, -12, 11, 12, g); K.oval(0, -12, 11, 3, pale(g), { w: 0.45 }); K.oval(0, 12, 11, 3, null, { w: 0.45 });
-            for (let i = -4; i <= 4; i++) { const x = 11 * Math.sin(i * 18 * DEG); K.line([[x, -8], [x, 8]], { w: 0.4 }); }
-            rect(K, -1.4, -14, 1.4, -9, '#e9eef2', 0.3); rect(K, -1.4, 9, 1.4, 14, '#e9eef2', 0.3); K.label('tape', 7, -17.6, { size: 2.4 });
+          ['Open it out. Roll it into a tube, with the cuts going up and down. Tape the two short edges together.', K => {
+            // the join: the two short edges overlap, in front, with tape at the top and the bottom
+            const g = GOOD(K), R = 11, sag = x => 3 * Math.sqrt(Math.max(0, 1 - x * x / R / R)), b = [[-R, -12]]; for (let i = 0; i <= 24; i++) { const x = -R * Math.cos(i / 24 * Math.PI); b.push([x, 11 + sag(x)]); } b.push([R, -12]);
+            K.area(b, g, { w: 0.45 }); K.oval(0, -12, R, 3, pale(g), { w: 0.45 });
+            for (let i = -4; i <= 4; i++) if (i) { const x = R * Math.sin(i * 19 * DEG); K.line([[x, -8 + sag(x)], [x, 7 + sag(x)]], { w: 0.4 }); }
+            K.line([[0.6, -9], [0.6, 14]], { w: 0.7 }); rect(K, -1.6, -8.4, 2.8, -5.6, '#e9eef2', 0.3); rect(K, -1.6, 10.2, 2.8, 13, '#e9eef2', 0.3);
+            K.label('tape', 17.4, -12, { size: 2.4 }); K.line([[14.6, -11.8], [3, -7.4]], { w: 0.3 });
           }],
           ['Push the top down a little, so the middle bulges out. Tape on a strip for a handle.', K => {
             const g = GOOD(K); K.line([[-10, -9], [-12, -18], [0, -21], [12, -18], [10, -9]], { smooth: true, w: 2.6, c: '#333333' }); K.line([[-10, -9], [-12, -18], [0, -21], [12, -18], [10, -9]], { smooth: true, w: 1.8, c: g });

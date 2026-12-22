@@ -70,8 +70,8 @@
       craft(888, 'learn-sewing', 'Learn to sew by hand', 'Thread a needle, tie a knot, and sew a running stitch, a backstitch, a whip stitch and a button, with pictures of both sides of the cloth.', {
         subs: ['The back of the cloth is blue (or grey). Dashed thread is behind the cloth. Watch the orange (or dark) thread.', 'Join two pieces of cloth, sew on a button, and finish so that it never comes undone.'],
         need: [['thread', 'Sewing thread in a colour you can see on your cloth'], ['needle', 'A needle with a long eye (an embroidery needle)'], ['scissors', 'Scissors'], ['cloth', 'Plain cotton cloth or felt, about 20 cm square'], ['button', 'A button with 4 holes, and a toothpick']],
-        home: ['Cloth: an old cotton shirt, sheet or pillowcase.', 'Buttons: cut them off worn-out clothes.', 'Needle threader: fold a thin strip of paper over the end of the thread. Push the paper through the eye.', 'Safety: count your needles before and after. Park them in a folded cloth, never in your mouth. An adult helps young sewers.'],
-        make: ['A practice cloth: draw two pencil lines 10 cm long. Sew a running stitch on one and a backstitch on the other.', 'A felt pouch: use a piece 10 cm by 20 cm. Sew a button on one end. Fold it in half, then whip stitch the two sides.'],
+        home: ['Cloth: an old cotton shirt, sheet or pillowcase.', 'Buttons: cut them off worn-out clothes.', 'Left-handed? Turn the pictures round: work from left to right.', 'Needle threader: fold a thin strip of paper over the end of the thread. Push the paper through the eye.', 'Safety: count your needles before and after. Park them in a folded cloth, never in your mouth. An adult helps young sewers.'],
+        make: ['A practice cloth: draw two pencil lines 10 cm long. Sew a running stitch on one and a backstitch on the other.', 'A felt pouch: use a piece 10 cm by 20 cm. Sew a button on one end, and cut a small slit for it in the other. Fold it in half, then whip stitch the two sides.'],
         wrong: ['The thread slips out of the needle? Leave a longer short end, and hold it at the eye as you pull.', 'The knot pops through the cloth? Tie another knot on top of it.', 'The cloth bunches up? You pulled too tight. Smooth it flat with your thumb.', 'The thread twists and tangles? Let the needle hang down and spin.'],
         pages: [[
           ['Cut 45 cm of thread. Cut it at a slant, so that the end is thin and pointed.', K => {
@@ -107,7 +107,7 @@
           }],
           ['Go down at 2 and come up at 3 in one push. Leave the same space each time, about 5 mm.', K => {
             const V = K.view(0.85, -3); cloth(V, -24, -13, 100, 29); hole(V, 19, 4); behind(V, [[19, 4], [23, 7]], V.C.b); knot(V, 24.6, 8.2, V.C.b, true);
-            sewing(V, [27, -2.4, -18, 4.4], [7, 0.6], [-5, 2.4], [[19, 4, 1], [17, 9, 1], [22, 13, 1], [30, 11, 1], [32, 4, 1]], [12.4, 0.6, -80], { tail: [[30, -5.6, -1], [34.5, -6.4, -1], [38.5, -3, -1]] });
+            sewing(V, [27, -2.4, -18, 4.4], [7, 0.6], [-5, 2.4], [[19, 4, 1], [17, 9, 1], [22, 13, 1], [30, 11, 1], [32, 4, 1]], [22, -1.6, -20], { tail: [[30, -5.6, -1], [34.5, -6.4, -1], [38.5, -3, -1]] });
             hold(V, -18, 10, 6, true); V.num(1, 14.4, 6.4); V.num(2, 7, 6.4); V.num(3, -5, 8); V.arrow([[-8, -5], [-18, -5]]);
           }],
           ['Pull it through and keep going. The thread goes over, under, over, under.', K => {
@@ -124,10 +124,10 @@
           }],
           ['Go back and down at 2, where the last stitch ended. Come up at 4, one stitch past 3.', K => {
             const V = K.view(0.85, -3); cloth(V, -60, -13, 120, 31); const y = 4; [24, 12, 0].forEach(x => hole(V, x, y)); knot(V, 28, y, null, true); behind(V, [[12, y + 0.6], [0, y + 0.6]], V.C.a);
-            sewing(V, [31, 0, -23, 6.2], [12, 2.2], [-12, 5], [[0, y, 1], [-1, 9, 1], [5, 14, 1], [18, 15, 1], [30, 12, 1], [35, 5, 1]], [18, 1, -80], { tail: [[33, -3.4, -1], [36.6, -4.6, -1], [39.6, -1.6, -1]], more: [{ p: [[24, y, -2], [12, y, -2]], c: V.C.a }] });
-            V.num(1, 24, 9); V.num(2, 12, 9); V.num(3, -5, 9.6); V.num(4, -12, 10); V.arrow([[-5, -4], [-1, -8], [3, -4]]);
+            sewing(V, [31, 0, -23, 6.2], [12, 2.2], [-12, 5], [[0, y, 1], [-1, 9, 1], [5, 14, 1], [18, 15, 1], [30, 12, 1], [35, 5, 1]], [25, 0.7, -20], { tail: [[33, -3.4, -1], [36.6, -4.6, -1], [39.6, -1.6, -1]], more: [{ p: [[24, y, -2], [12, y, -2]], c: V.C.a }] });
+            V.num(1, 24, 9); V.num(2, 12, 9); V.num(3, 0, -0.8); V.num(4, -12, 0);
           }],
-          ['Pull it through. Go back down at 3 and come up at 5, and so on. The front has no gaps.', K => {
+          ['Pull it through. Then down at 3, up at 5, down at 4, up at 6, and so on. The front has no gaps.', K => {
             const V = K.view(0.85), y = 2; cloth(V, -60, -12, 120, 27); [26, 16, 6, -4, -14, -24].forEach(x => hole(V, x, y)); knot(V, 30, y, null, true);
             behind(V, [[-4, y], [-14, y + 3], [-24, y]], V.C.b);
             scene(V, [[26, 16], [6, 16], [-4, 6]].map(q => ({ p: [[q[0] + (q[0] > q[1] ? -0.3 : 0.3), y, 0], [q[1] - (q[0] > q[1] ? -0.3 : 0.3), y, 0]], c: V.C.a })).concat([{ p: [[-13.7, y, 0], [-4.3, y, 0]], c: V.C.b }, { p: [[-24, y, 0], [-30, y - 2, 0], [-50, y - 8, 0]], c: V.C.b }]));
@@ -137,7 +137,7 @@
             const V = K.view(0.85), p = [[34, 10, 0], [31, 8, 0], [28, 4, 0], [28, -2, 0], [25, -5, 0], [19, -5, 0]]; slice(V, -60, -2, 120, 4);
             // in each hole one thread goes down on the left and one comes up on the right, so both can be seen
             p.push([15.9, -2, 0], [15.9, 2, 0], [13, 6.6, 0], [6, 6.6, 0], [2.9, 2, 1], [2.9, -2, 1], [5.4, -5, 1], [11.6, -5, 1], [14.1, -2, 1], [14.1, 2, 1], [11, 6.6, 1], [2, 8.4, 1], [-7, 6.6, 1], [-10.1, 2, 2], [-10.1, -2, 2], [-7.6, -5, 2], [-1.4, -5, 2], [1.1, -2, 2], [1.1, 2, 2], [-2, 6.6, 2], [-11, 8.4, 2], [-20, 6.6, 2], [-23.1, 2, 2], [-23.1, -2, 2], [-28, -7, 2], [-50, -12, 2]);
-            scene(V, [{ p, w: 1.3, cols: [[0, V.C.a], [19.5, V.C.b]] }]); knot(V, 34, 10.6); V.label('front', 34, -4.4, small); V.label('back', -32, 7, small); [1, 2, 3, 4, 5].forEach((n, i) => V.num(n, 28 - i * 13, -10.4));
+            scene(V, [{ p, w: 1.3, cols: [[0, V.C.a], [19.5, V.C.b]] }]); knot(V, 34, 10.6); V.label('front', 32, -4.4, small); V.label('back', -32, 7, small); [1, 2, 3, 4, 5].forEach((n, i) => V.num(n, 28 - i * 13, -10.4));
           }]
         ], [
           ['Whip stitch: hold two pieces together. Start between them, so that the knot is hidden inside.', K => {
@@ -251,9 +251,9 @@
         o = o || {}; const m = q => rot(q, deg, ox, oy), nd0 = [24, -0.8, -14, 0.8], a = m([nd0[0], nd0[1]]), b = m([nd0[2], nd0[3]]), nd = [a[0], a[1], b[0], b[1]], e = eyeOf(nd), L = Math.hypot(nd[2] - nd[0], nd[3] - nd[1]);
         const inAt = m([8, -0.14]), outAt = m([-2, 0.27]), dOf = p => Math.hypot(p[0] - nd[0], p[1] - nd[1]);
         hiddenNeedle(V, nd, dOf(inAt), dOf(outAt)); hole(V, inAt[0], inAt[1]); hole(V, outAt[0], outAt[1]);
-        const p = [[8, -0.9, 1], [6.4, -3.6, 1], [1, -5.6, 1], [-5, -4.6, 1], [-7.6, -1.6, 1], [-7.8, 1, -1], [-6, 4.6, -1], [-1, 6.8, -1], [8, 7.4, -1], [18, 6.6, -1], [24.6, 3.4, -1]].map(m).concat([[e[0], e[1], -1]], [[27, -3.6, -1], [29.6, -5.4, -1], [32.4, -4.6, -1]].map(m));
-        const h = m([15, 0.07]);
-        hold(V, h[0], h[1], -80 + deg, false, () => scene(V, (o.more || []).concat([{ p, c: V.C.b, cut: [0, 1], eye: 11, eyeBefore: true }, { nd, z: 0, parts: [[0, dOf(inAt)], [dOf(outAt), L]] }])));
+        const p = [[8, -0.9, 1], [6.4, -3.6, 1], [1, -5.6, 1], [-5, -4.6, 1], [-7.6, -1.6, 1], [-7.8, 1, -1], [-6.6, 5.4, -1], [-1, 8.2, -1], [8, 8.8, -1], [18, 7.6, -1], [24.6, 3.4, -1]].map(m).concat([[e[0], e[1], -1]], [[27, -3.6, -1], [29.6, -5.4, -1], [32.4, -4.6, -1]].map(m));
+        const h = m([19.4, -0.5]);      // the hand holds the needle by its eye end, so that both holes can be seen
+        hold(V, h[0], h[1], -20 + deg, false, () => scene(V, (o.more || []).concat([{ p, c: V.C.b, cut: [0, 1], eye: 11, eyeBefore: true }, { nd, z: 0, parts: [[0, dOf(inAt)], [dOf(outAt), L]] }])));
         return { inAt, outAt, m };
       };
 
@@ -261,7 +261,7 @@
         subs: ['Dashed thread is behind the cloth. Watch the orange (or dark) thread: it is the stitch you are making.', 'Two more stitches, then put them all together to make a flower.'],
         need: [['thread', 'Embroidery thread (floss) in 3 or 4 colours'], ['needle', 'An embroidery needle: a long eye and a sharp point'], ['hoop', 'An embroidery hoop, 15 to 20 cm across'], ['cloth', 'Plain cotton cloth, about 25 cm square'], ['scissors', 'Small scissors'], ['pencil', 'A pencil']],
         home: ['Cloth: an old cotton pillowcase, shirt or tea towel.', 'No hoop? Sew on felt: it stays flat without one.', 'No embroidery thread? Use sewing thread, doubled, or thin wool on loose-weave cloth.', 'Safety: count your needles before and after. Park them in the cloth, never in your mouth. An adult helps young stitchers.'],
-        make: ['A sampler: draw 6 lines, each 8 cm long. Sew a different stitch on each line.', 'A flower card: sew the flower on felt, then glue the felt onto a folded card.'],
+        make: ['A sampler: draw 5 lines, each 8 cm long, and 1 small leaf. Fill the leaf with satin stitch, and sew a different stitch on each line.', 'A flower card: sew the flower on felt, then glue the felt onto a folded card.'],
         wrong: ['The thread knots at the back? Ease the knot open with the needle tip. If it will not open, cut it and start again.', 'The cloth puckers? Pull each stitch only until it lies flat, and tighten the hoop.', 'The French knot pulls through? Go down next to the hole, not in it, and hold the thread tighter.', 'The thread is too short to finish? End it at the back and start a new one there.'],
         pages: [[
           ['Lay the cloth over the small ring. Press the big ring down over it, from above.', K => {
@@ -293,12 +293,12 @@
           ['Running stitch: go down and up along the line. Stitches and gaps are the same size.', K => {
             const V = K.view(0.85), L = x => 1.2 + (9 - x) * 2 / 39, nd = [9, 1.2, -30, 3.2], e = eyeOf(nd), P = x => [x, L(x)];
             field(V); [30, 24, 18, 12, 6].forEach(x => hole(V, x, L(x))); behind(V, [P(24), P(18)]); behind(V, [P(12), P(6)]); knot(V, 32.4, L(30) + 1.4, null, true);
-            sewing(V, nd, P(0), P(-6), [[6, L(6), 1], [4.4, 6, 1], [6.4, 10.4, 1], [11, 10.6, 1], [12.8, 6, 1]], [2.6, L(2.6), -80], { tail: [[12, -2, -1], [14, -4.4, -1], [17, -4, -1]], more: [[30, 24], [18, 12]].map(q => ({ p: [[q[0], L(q[0]), 0], [q[1], L(q[1]), 0]], c: V.C.a })) });
+            sewing(V, nd, P(0), P(-6), [[6, L(6), 1], [4.4, 6, 1], [6.4, 10.4, 1], [11, 10.6, 1], [12.8, 6, 1]], [6.4, L(6.4), -30], { tail: [[12, -2, -1], [14, -4.4, -1], [17, -4, -1]], more: [[30, 24], [18, 12]].map(q => ({ p: [[q[0], L(q[0]), 0], [q[1], L(q[1]), 0]], c: V.C.a })) });
             V.arrow([[-14, -6], [-24, -6]]);
           }],
           ['Backstitch: come up one stitch ahead, at 3. Go back down at 2 and come up at 4.', K => {
             const V = K.view(0.85, -3); field(V); const y = 4; [24, 12, 0].forEach(x => hole(V, x, y)); knot(V, 28, y, null, true); behind(V, [[12, y + 0.6], [0, y + 0.6]], V.C.a);
-            sewing(V, [31, 0, -23, 6.2], [12, 2.2], [-12, 5], [[0, y, 1], [-1, 9, 1], [5, 14, 1], [18, 15, 1], [30, 12, 1], [35, 5, 1]], [18, 1, -80], { tail: [[33, -3.4, -1], [36.6, -4.6, -1], [39.6, -1.6, -1]], more: [{ p: [[24, y, -2], [12, y, -2]], c: V.C.a }] });
+            sewing(V, [31, 0, -23, 6.2], [12, 2.2], [-12, 5], [[0, y, 1], [-1, 9, 1], [5, 14, 1], [18, 15, 1], [30, 12, 1], [35, 5, 1]], [25, 0.7, -20], { tail: [[33, -3.4, -1], [36.6, -4.6, -1], [39.6, -1.6, -1]], more: [{ p: [[24, y, -2], [12, y, -2]], c: V.C.a }] });
             V.num(1, 24, 9); V.num(2, 12, 9); V.num(3, 0, -0.8); V.num(4, -12, 0);
           }],
           ['Satin stitch: fill a shape with stitches side by side. Come up on one edge, go down on the other.', K => {
@@ -310,7 +310,7 @@
             V.label('pencil shape', -12, 12, small);
           }],
           ['Chain stitch: come up at 1. Go down in the same hole and up at 2, with the loop under the needle.', K => {
-            const V = K.view(0.85, -3); field(V); const r = chainStep(V, 0, 0, 1); V.num(1, r.inAt[0], r.inAt[1] + 12.8); V.num(2, r.outAt[0], r.outAt[1] + 12.8); V.label('loop', -12, -6, small);
+            const V = K.view(0.85, -3); field(V); const r = chainStep(V, 0, 0, 1); [[1, 9.6, -4.6], [2, -1.6, 4]].forEach(([n, x, y]) => V.num(n, ...r.m([x, y]))); V.label('loop', -12, -6, small);
           }],
           ['Pull until the loop lies flat. Go down inside it and repeat. A tiny stitch holds the last loop.', K => {
             const V = K.view(0.85); field(V); const y = 0, xs = [20, 11, 2, -7], L = 11.5;
@@ -321,7 +321,7 @@
           ['French knot: come up. Hold the thread tight and wrap it round the needle twice.', K => {
             const V = K.view(0.85), Y = x => (28 - x) * 4 / 34, nd = [28, 0, -6, 4], e = eyeOf(nd); field(V); hole(V, 9, 11);
             const coil = [[9, 11, 0], [8.4, 7, -1], [7.6, Y(7.6) - 3, -1], [6.8, Y(6.8) - 4, 0], [6, Y(6) - 3, 1], [5.4, Y(5.4) + 3, 1], [4.8, Y(4.8) + 4, 0], [4.2, Y(4.2) + 3, -1], [3.6, Y(3.6) - 3, -1], [3, Y(3) - 4, 0], [2.4, Y(2.4) - 3, 1], [1.8, Y(1.8) + 3.4, 1], [0, 8, 0], [-8, 10, 0], [-17, 10, 0], [-17, 14, 0], [-10, 18, 0], [6, 19.4, 0], [24, 17, 0], [33, 10, 0], [31, 3, 0]];
-            hold(V, -17, 10, 6, true, () => hold(V, 20, Y(20), -80, false, () => scene(V, [{ nd, z: 0 }, { p: coil.concat([[e[0], e[1], -1], [31, -3, -1], [34, -4, -1]]), c: V.C.b, cut: [0, 1], eye: coil.length, eyeBefore: true }])));
+            hold(V, -17, 10, 6, true, () => hold(V, 23, Y(23), -20, false, () => scene(V, [{ nd, z: 0 }, { p: coil.concat([[e[0], e[1], -1], [31, -3, -1], [34, -4, -1]]), c: V.C.b, cut: [0, 1], eye: coil.length, eyeBefore: true }])));
             V.label('2 times', -5, -6, small);
           }],
           ['Push the needle down right next to where it came up. Hold the thread tight until it is through.', K => {
@@ -332,8 +332,8 @@
             V.arrow([[7, -3], [7, 4]]); V.label('from the side', 22, 18.6, small); V.label('front', 22, 6.4, small);
           }]
         ], [
-          ['Lazy daisy: it is one chain stitch. Up at 1, down in the same hole, and up at 2.', K => {
-            const V = K.view(0.85); ring(V); pen(V, ell(0, 8.6, 3.6, 3.6), { smooth: false }); const r = chainStep(V, 90, 0, -4); V.num(1, r.inAt[0] - 4, r.inAt[1]); V.num(2, r.outAt[0] - 4.4, r.outAt[1]);
+          ['Lazy daisy: one chain stitch. Up at 1, down in the same hole, up at 2, with the loop under the needle.', K => {
+            const V = K.view(0.85); ring(V); pen(V, ell(0, 8.6, 3.6, 3.6), { smooth: false }); const r = chainStep(V, 90, 0, -4); [[1, 9.6, -4.6], [2, -1.6, 4]].forEach(([n, x, y]) => V.num(n, ...r.m([x, y])));
           }],
           ['Pull the loop snug. Go down at 3, just past its tip, to hold it. That is one petal.', K => {
             const V = K.view(0.85); ring(V); pen(V, ell(0, 8.6, 3.6, 3.6), { smooth: false }); const m = q => [q[1], 4 + q[0], q[2]];
@@ -353,7 +353,7 @@
             scene(V, [{ nd, z: 0 }].concat([[24, 16], [12, 4], [0, -8]].map(q => ({ p: [[q[0], y, 1], [q[1], y, 1]], c: V.C.a }))).concat([{ p: [[-12, y, 1], [-13, 9, 1], [-19, 11, 1], [-24, 8, 1], [e[0], e[1], -1], [-14, 0, -1], [-11, -4, -1], [-7, -5, -1]], c: V.C.b, cut: [0, 1], eye: 4, eyeBefore: true }]));
             V.arrow([[18, -6], [30, -6]]); V.label('back of the cloth', -18, -9, small); V.label('3 stitches', 6, 13, small);
           }],
-          ['Undo the screw and take your flower out of the hoop. Rub out any pencil that shows.', K => {
+          ['Undo the screw and take your flower out of the hoop. Rub out any pencil that shows, or wash it out gently.', K => {
             const V = K.view(0.85); cloth(V, -24, -23, 40, 50); flower(V, -4, -6, 3); hoopBand(V, 33, 4, 15); V.arrow([[18, 13], [25, 16]]);
           }]
         ]]
@@ -402,10 +402,10 @@
           ['Cut a slit 1 cm deep at each mark, top and bottom. Keep your fingers away from the blades.', K => {
             const V = K.view(0.62); loom(V, { bot: 5 }); V.scissors(WX[5], HH + 9.6, -90, 0.9); V.label('1 cm deep', -31, -24, small); V.arrow([[-24, -20.6], [WX[0] - 0.8, WT + 0.4]]);
           }],
-          ['Tape the yarn end to the back, by the first bottom slit. Take the yarn up the front to the first top slit.', K => {
-            const V = K.view(0.62); loom(V); tapeAt(V, WX[0] + 1.6, WB - 5, true); behind(V, [[WX[0], WB], [WX[0] + 1.4, WB - 5]], V.C.b); behind(V, [[WX[0], WT], [HW, -12]]);
+          ['Leave a 10 cm tail and tape it behind the first bottom slit. Go up the front to the first top slit.', K => {
+            const V = K.view(0.62); loom(V); tapeAt(V, WX[0] + 1.6, WB - 5, true); behind(V, [[WX[0], WB], [WX[0] + 1.4, WB - 5], [-9, 9], [0, 6], [8, 9], [12.6, 3]], V.C.b); behind(V, [[WX[0], WT], [HW, -12]]);
             scene(V, [{ p: [[WX[0], WB, 0], [WX[0], WT, 0]], c: V.C.b, w: 1.8 }, { p: [[HW, -12, 0], [22, -11, 0], [27, -12, 0]], w: 1.8 }]); V.ball(31, -12, 4.6);
-            V.arrow([[-22, 12], [-22, -8]]); V.label('tape at the back', 0, 29.6, small);
+            V.arrow([[-22, 12], [-22, -8]]); V.label('tape at the back', 0, 29.6, small); V.label('tail, 10 cm', 20, 6, { size: 2.6, align: 'left' });
           }],
           ['Go down the back to the next bottom slit. Come up the front to the next top slit. Keep it tight.', K => {
             const V = K.view(0.62); loom(V); tapeAt(V, WX[0] + 1.6, WB - 5, true); behind(V, [[WX[0], WB], [WX[0] + 1.4, WB - 5]]);
@@ -413,20 +413,20 @@
             scene(V, [0, 1, 2, 3].map(j => warp(V, j, null, 1.8)).concat([warp(V, 4, V.C.b, 1.8), { p: [[HW, -12, 0], [22, -11, 0], [27, -12, 0]], w: 1.8 }])); V.ball(31, -12, 4.6);
             V.label('front: up', -33, 0, small); V.label('back: down', -33, 6, small);
           }],
-          ['At the last top slit, cut the yarn and tape the end to the back. This yarn is the warp.', K => {
+          ['At the last top slit, cut the yarn. Leave a 10 cm tail and tape it to the back. This yarn is the warp.', K => {
             const V = K.view(0.62); loom(V); tapeAt(V, WX[0] + 1.6, WB - 5, true); behind(V, [[WX[0], WB], [WX[0] + 1.4, WB - 5]]);
             for (let j = 0; j < 9; j++) diag(V, j); tapeAt(V, WX[9] - 1.6, WT + 5, true); behind(V, [[WX[9], WT], [WX[9] - 1.4, WT + 5]], V.C.b);
             scene(V, WX.map((x, j) => warp(V, j, null, 1.8))); V.label('warp', 27, 0, small); V.label('10 warps', 0, 29.6, small);
           }],
-          ['Thread 1 m of yarn on the blunt needle. Weave across: under one warp, over the next.', K => {
+          ['Thread 1 m of yarn on the blunt needle. Weave across: over one warp, under the next.', K => {
             const V = near(K, 1, 19.5); loom(V); const nd = [3.4, RY(0), -13.6, RY(0)], e = eyeOf(nd, 0.9);
             scene(V, WX.map((x, j) => warp(V, j)).concat([{ nd, k: 0.9, blunt: true, zf: zOf(0) }, { p: TAIL.concat(row(0, 9, 6), [[e[0], e[1], -1], [1.8, RY(0) + 1.4, 3], [3.6, RY(0) + 2.6, 3]]), c: V.C.b, w: 1.5, cut: [1, 1], eye: 10, eyeBefore: true }]));
             V.label('warp', 21, 8, small); V.label('weft', 21, 14.6, small);
           }],
-          ['Pull the yarn through. Leave a 5 cm tail at the start, hanging at the edge.', K => {
+          ['Pull the yarn through. Leave a 10 cm tail at the start, hanging at the edge.', K => {
             const V = near(K, 1, 19.5), nd = [-20.2, 15.6, -20.6, 3.4], e = eyeOf(nd, 0.9); loom(V);
             scene(V, WX.map((x, j) => warp(V, j)).concat([{ nd, k: 0.9, blunt: true }, { p: TAIL.concat(row(0, 9, 0), [[-17.8, RY(0) - 0.6, 0], [-19.4, 18.6, 0], [e[0], e[1], -1], [-21.3, 16.4, 3], [-21.6, 19, 3]]), c: V.C.b, w: 1.5, cut: [1, 1], eye: 24, eyeBefore: true }]));
-            V.label('tail, 5 cm', 7, 27.6, small);
+            V.label('tail, 10 cm', 7, 27.6, small);
           }],
           ['Turn at the edge and weave back. Go over the warps you went under, and under the ones you went over.', K => {
             const V = near(K, 1, 19.5); loom(V); const nd = [-3.4, RY(1), 12.6, RY(1)], e = eyeOf(nd, 0.9);
@@ -446,7 +446,7 @@
             scene(V, WX.map((x, j) => warp(V, j, null, 1.8)).concat([{ p: TAIL.concat(rows(0, N), [[17.4, RY(N) - 1, 0], [22, RY(N) - 8, 0], [30, RY(N) - 12, 0]]), c: V.C.c, w: 1.5, cut: [1, 0] }]));
             V.label('straight edges', 0, 32, small); V.arrow([[-24, 24], [-18.4, 16]]); V.arrow([[24, 24], [18.4, 16]]);
           }],
-          ['To change colour, stop at an edge. Start the new colour from the same edge. Leave both tails.', K => {
+          ['New colour, or yarn run out? Stop at an edge and start the new piece from the same edge. Leave both tails.', K => {
             const V = near(K, 1, 19.5); loom(V);
             scene(V, WX.map((x, j) => warp(V, j)).concat([{ p: TAIL.concat(rows(0, 4), [[-17.6, RY(4) + 0.2, 0], [-19.4, RY(4) + 2, 0], [-20.2, RY(4) + 5.4, 0]]), c: V.C.c, w: 1.5, cut: [1, 1] },
               { p: [[-20.4, RY(5) - 5.4, 0], [-19.4, RY(5) - 2.4, 0], [-17.4, RY(5) - 0.2, 0]].concat(row(5, 0, 9), [[17.4, RY(5) - 1, 0], [21, RY(5) - 6, 0], [27, RY(5) - 9, 0]]), c: V.C.b, w: 1.5, cut: [1, 0] }]));
@@ -459,11 +459,12 @@
               { nd, z: 3, k: 0.9, blunt: true, parts: [[0, 3.4], [14, L]] }, { p: [[16.6, RY(0) + 0.3, 1], [17.4, 23, 1], [16.6, 26.4, 1], [e[0], e[1], 4], [12.4, 27, 4], [12, 28.6, 4]], c: V.C.b, w: 1.5, cut: [0, 1], eye: 3, eyeBefore: true }]));
             hiddenNeedle(V, nd, 3.4, 14); V.label('3 cm', 21.4, 12, small);
           }],
-          ['Turn the card over. Cut all the yarn across the middle of the back.', K => {
+          ['Turn the card over. Peel off the tape and move the 2 tails aside. Cut the other yarn across the middle.', K => {
             const V = K.view(0.62); loom(V); const it = [];
-            for (let j = 0; j < 9; j++) { const a = [-WX[j], WT], b = [-WX[j + 1], WB], m = [(a[0] + b[0]) / 2, 0]; if (j < 5) { it.push({ p: [[a[0], a[1], 0], [m[0] + 0.05, -0.8, 0]], cut: [0, 1], w: 1.8 }, { p: [[m[0] - 0.05, 0.8, 0], [b[0], b[1], 0]], cut: [1, 0], w: 1.8 }); } else it.push({ p: [[a[0], a[1], 0], [b[0], b[1], 0]], w: 1.8, c: j === 5 ? V.C.b : V.C.a }); }
-            it.push({ p: [[-WX[0], WB, 0], [-WX[0] - 1.4, WB - 5, 0]], cut: [0, 1], w: 1.8 }, { p: [[-WX[9], WT, 0], [-WX[9] + 1.4, WT + 5, 0]], cut: [0, 1], w: 1.8 });
-            snip(V, -16, 0.6, -4, 1.3, () => scene(V, it)); tapeAt(V, -WX[0] - 1.6, WB - 5); tapeAt(V, -WX[9] + 1.6, WT + 5); V.label('back of the card', 0, -29.6, small); V.label('cut here', -32, -9, small);
+            // cut from the left, where the scissors come in; the 2 tails are off the tape and out of the way
+            for (let j = 0; j < 9; j++) { const a = [-WX[j], WT], b = [-WX[j + 1], WB], m = (a[0] + b[0]) / 2, g = 2.2; if (j > 5) it.push({ p: [[a[0], a[1], 0], [m + 0.17, -g, 0]], cut: [0, 1], w: 1.8 }, { p: [[m - 0.17, g, 0], [b[0], b[1], 0]], cut: [1, 0], w: 1.8 }); else it.push({ p: [[a[0], a[1], 0], [b[0], b[1], 0]], w: 1.8, c: j === 5 ? V.C.b : V.C.a }); }
+            [1, -1].forEach(f => it.push({ p: [[15.3 * f, 22.1 * f, 0], [20 * f, 19.4 * f, 0], [27 * f, 21 * f, 0], [35 * f, 18 * f, 0], [42 * f, 19 * f, 0]], cut: [0, 1], w: 1.8 }));
+            snip(V, -16, 0.6, -4, 1.3, () => scene(V, it)); V.label('back of the card', 0, -29.6, small); V.label('cut here', -32, -9, small); V.label('tail, 10 cm', 31, 27.6, small);
           }],
           ['Bend the tabs and lift the weaving off. Tie the ends next to each other in pairs, with a double knot.', K => {
             const V = near(K, 1, 19.5), it = [];
@@ -522,12 +523,12 @@
           subs: ['An accordion book: one long strip folded like a fan, with card covers.', 'A sewn booklet: fold the pages, make 3 holes, and sew them with one long stitch.'],
           need: [['paper', 'Paper: 5 sheets, A4 or letter size'], ['card', 'Thin card, such as a cereal box'], ['scissors', 'Scissors'], ['ruler', 'A ruler and a pencil'], ['tape', 'Sticky tape'], ['glue', 'A glue stick'], ['string', 'Thin string or embroidery thread, about 70 cm'], ['blunt', 'A blunt needle with a big eye'], ['pin', 'A pushpin, or the point of a compass']],
           home: ['Card: the side of a cereal box, or an old folder.', 'No blunt needle? Wrap tape round the end of the string to make it stiff, and push it through the holes.', 'Safety: an adult makes the holes with the pushpin. Keep your fingers away from the point.'],
-          make: ['A story in 8 pictures: draw one picture on each panel of the accordion book.', 'A diary or a sketchbook: the sewn booklet with blank pages.', 'A zine: write and draw the pages first, then fold and sew them.'],
+          make: ['A story in 8 pictures: draw on the side of the accordion book without covers. It has all 8 panels.', 'A diary or a sketchbook: the sewn booklet with blank pages.', 'A zine: write and draw the pages first, then fold and sew them.'],
           wrong: ['The panels are not the same size? Fold in halves, as in the steps. Measuring each panel lets small mistakes grow.', 'The accordion will not stay shut? Press it under a heavy book for a night before you glue the covers.', 'The knot slips? Both ends are on the same side of the long stitch. Untie, move one end across, and tie again.', 'The pages stick out at the open edge? That is normal. Trim them straight with scissors.'],
           pages: [[
             ['Lay a sheet of paper sideways. Cut it in half the long way, to make 2 long strips.', K => {
               const V = K.view(0.9); sheetBox(V, -22, -15, 44, 30);
-              V.line([[-25, 0], [25, 0]], { w: 0.5, dash: [1.4, 1] }); V.scissors(30.4, 0, 180, 0.7); V.label('cut', -27.6, -2.4, small);
+              V.line([[-25, 0], [25, 0]], { w: 0.5, dash: [1.4, 1] }); V.scissors(27.4, 0, 180, 0.62); V.label('cut', -27.6, -2.4, small);
             }],
             ['Tape the 2 strips together, end to end, to make one long strip.', K => {
               const V = K.view(0.9); sheetBox(V, -29, -4.5, 29.6, 9); sheetBox(V, -0.6, -4.5, 29.6, 9);
@@ -570,18 +571,18 @@
               const V = K.view(0.9); sheetBox(V, -21, -14, 42, 28); V.line([[0, -16], [0, 16]], { w: 0.5, dash: [1.4, 1] });
               V.arrow([[18, -15.6], [0, -20.6], [-18, -15.6]]); V.label('4 times', 22, 17.4, small);
             }],
-            ['Fold a piece of card the same way, for the cover. Slide the folded papers inside it, folds together.', K => {
+            ['Fold a piece of card the same size as the paper, for the cover. Slide the folded papers inside it, folds together.', K => {
               const V = K.view(0.9), y = 13;
               V.line([[-20, -12], [0, y], [20, -12]], { w: 1.6, c: DARK }); V.line([[-19.2, -12.4], [0, y - 0.9], [19.2, -12.4]], { w: 0.9, c: V.C.card });
               [0, 1, 2, 3].forEach(i => V.line([[-16 + i * 0.8, -14 - i * 0.3], [0, y - 2.6 - i * 1.3], [16 - i * 0.8, -14 - i * 0.3]], { w: 0.45 }));
-              V.label('cover', 22, -4, small); V.label('papers', -22, -4, small); V.label('seen from the end', 0, -17.6, small);
+              V.label('cover', 24, -4, small); V.line([[-17.6, -4.6], [-8.6, -6.6]], { w: 0.25 }); V.label('papers', -23, -4, small); V.label('seen from the end', 0, -17.6, small);
             }],
             ['Open the book at the middle. Mark 3 dots on the fold: the middle, and 2 cm in from each end.', K => {
               const V = K.view(0.85); spread(V, true);
               [[-16, -13], [16, 13]].forEach(([a, b]) => V.line([[5, a], [5, b]], { w: 0.3 })); V.line([[3.6, -16], [6.4, -16]], { w: 0.3 }); V.line([[3.6, 16], [6.4, 16]], { w: 0.3 });
-              V.label('2 cm', 10, -14.2, small); V.label('2 cm', 10, 15, small); V.label('middle', 8.6, 0.8, small);
+              V.label('2 cm', 10.4, -12.2, small); V.label('2 cm', 10.4, 14.2, small); V.label('middle', 8.6, 0.8, small);
             }],
-            ['An adult helps: lay the book open on an old magazine. Push a pushpin through each dot.', K => {
+            ['An adult helps: lay the book open on an old magazine. Push a pushpin through each dot. Wiggle it until the needle fits the hole.', K => {
               const V = K.view(0.72, 0, 3); V.box(-30, -21, 60, 42, '#dcdcdc', { w: 0.45 }); spread(V, true, false); hole(V, 0, 0); hole(V, 0, 13);
               hold(V, 1.6, -15.6, -28, false, () => { V.pin(0.6, -18.6, 0, -13, { w: 0.7 }); V.area([[-0.6, -22], [2.2, -22.6], [2.6, -18.6], [-0.2, -18]], V.C.a, { w: 0.4 }); V.oval(1, -22.3, 1.4, 0.6, V.C.a); });
               V.label('adult', -11, -21.6, small); V.label('magazine', -36.4, 0, small);

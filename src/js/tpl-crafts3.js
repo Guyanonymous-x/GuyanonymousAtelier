@@ -17,7 +17,7 @@
       const finger = (K, x, y) => { const h = pose(K, x, y); K.hookBack(h); return K.hookFinger(h, 0); };
       const overFinger = (K, x, y) => { const h = pose(K, x, y), on = h.on; return [on(1, 0.85, 2.4, -1), on(1, 0.72, -1.9, -1), on(1, 0.55, -2.2, 1), on(1, 0.38, 2.1, 2), on(0, 0.75, 2.8, 2), h.under]; };
       const hold = (K, x, y, ball) => {
-        if (ball !== false) { K.scene([{ p: [[x - 22, y + 9, 0], [x - 18, y + 14.6, 0], [x - 11, y + 17, 0], [x - 4, y + 16.4, 0]], c: K.C.a }]); K.ball(x + 1, y + 15, 5.4); }
+        if (ball !== false) { const b = ball || 1, w = b + 22; K.scene([{ p: [[x - 22, y + 9, 0], [x - 22 + w * 0.17, y + 14.6, 0], [x - 22 + w * 0.48, y + 17, 0], [x - 22 + w * 0.78, y + 16.4, 0]], c: K.C.a }]); K.ball(x + b, y + 15, 5.4); }
         K.hookFront(pose(K, x, y), null, ball === false);
       };
       const fingerTip = (K, x, y) => pose(K, x, y).tip;
@@ -27,7 +27,7 @@
       const lp = (x, y, top, o) => { const w = (o && o.w) || 2.1; return [[x - w, y, 1], [x - w - 0.3, top + 4, 1], [x - w * 0.7, top + 0.5, 1.2], [x, top - 0.4, 2], [x + w * 0.7, top + 0.5, 3], [x + w + 0.3, top + 4, 3], [x + w, y, 2]]; };
 
       craft(879, 'learn-crochet', 'Learn to crochet', 'Two pages of pictures for a first try at crochet: the slip knot, the chain, single crochet, turning and finishing, with a hook you can make yourself.', {
-        subs: ['Crochet pulls loops of yarn through other loops with one hook. In the pictures, orange is the part of the yarn to watch.', 'Single crochet, the first stitch to learn. (In the United Kingdom it is called double crochet.)'],
+        subs: ['Crochet pulls loops of yarn through other loops with one hook. In the pictures, orange (or dark) is the part of the yarn to watch.', 'Single crochet, the first stitch to learn. (In the United Kingdom it is called double crochet.)'],
         need: [['yarn', 'Smooth, light-coloured yarn, medium thick (size 4, worsted)'], ['hook', 'A crochet hook, 5 to 6 mm thick'], ['scissors', 'Scissors'], ['blunt', 'A blunt needle with a big eye, for the ends']],
         home: ['A hook from a stick or a 10 mm dowel: an adult cuts a notch near one end. Round off the tip and sand until nothing snags.',
           'Yarn: cut a T-shirt into one long strip 2 cm wide, or cut plastic bags into loops and knot them in a line.',
@@ -45,7 +45,7 @@
           ['Pinch the knot with your left thumb and middle finger. Let the yarn run up over your first finger.', K => {
             const V = K.view(0.72, 2, 2), L = slipAt(V, 9, -4, 0, 0.85);
             V.scene([finger(V, 0.5, 9), { p: L.slice(0, -1).concat([[0.6, 4.6, -1], [-2, 0, -1]], overFinger(V, 0.5, 9)), cols: [[0, V.C.a], [22, V.C.b]], cut: [1] }, { hook: [-5, -4, 0, 80], z: 2 }]);
-            hold(V, 0.5, 9); V.grip(22, -4, 0); const ft = fingerTip(V, 0.5, 9); V.label('first finger', ft[0] - 7, ft[1] + 3, { align: 'right' });
+            hold(V, 0.5, 9); V.grip(22, -4, 0); const ft = fingerTip(V, 0.5, 9); V.label('first finger', ft[0] - 3, ft[1] - 5);
           }],
           ['Yarn over: slide the hook under the yarn, so the yarn lies over the hook. Catch it in the notch.', K => {
             const V = K.view(0.72, 2, 2), L = slipAt(V, 13, -4, 0, 0.85);
@@ -90,24 +90,24 @@
             hold(V, -15, 14, false); V.grip(22, -8.2, 0); V.arrow([[-2, -16], [11, -16]]);
           }],
           ['Make 1 single crochet in every chain, from right to left. You will have 10.', K => {
-            const V = K.view(0.8, 0, 1), d = 5; V.chain(-32, 13, 12, d); V.scRow(-1, 3.4, 6, d, 9, { w: 1.7 }); V.chain(4, 2.4, 5, d);
-            V.scene([{ p: [[2.6, 5, 0]].concat(lp(1.6, 0, -11, { w: 1.6 }), [[3.4, 4, 0]]), w: 1.7, c: V.C.b }, { hook: [-11, -7.6, 0, 80], z: 2 }]); V.grip(20, -7.6, 0);
-            [1, 2, 3, 4, 5].forEach(q => V.num(q, 26.6 - (q - 1) * d, -3.4 + 22)); V.arrow([[-8, 6], [-28, 6]]);
+            const V = K.view(0.8, 0, 1), d = 5; V.chain(-32, 13, 11, d); V.scRow(-7, 3.4, 5, d, 9, { w: 1.7 }); V.chain(-2, 2.4, 4, d);
+            V.scene([{ p: [[-3.4, 5, 0]].concat(lp(-4.4, 0, -11, { w: 1.6 }), [[-2.6, 4, 0]]), w: 1.7, c: V.C.b }, { hook: [-17, -7.6, 0, 80], z: 2 }]); V.grip(14, -7.6, 0);
+            [1, 2, 3, 4, 5].forEach(q => V.num(q, 15.6 - (q - 1) * d, 18.6)); V.arrow([[-12, 6], [-30, 6]]); V.label('chain 1', 21, 19.6, { size: 2.6, align: 'left' });
           }],
           ['At the end of the row, chain 1. Then turn the work round, like a page of a book.', K => {
             const V = K.view(0.8, 0, 1), d = 4.4; V.chain(-22, 17, 10, d); V.scRow(-22, 8.4, 10, d, 8, { w: 1.6 }); V.chain(-21, 7.4, 10, d); V.chain(-22.4, 2.2, 1, 4.6, { c: V.C.b });
             V.scene([{ p: [[-20, 2, 0]].concat(lp(-19.4, -2, -10, { w: 1.6 }), [[-17.4, 2.6, 0]]), w: 1.6, c: V.C.b }, { hook: [-31, -6.8, 0, 80], z: 2 }]); V.grip(2, -6.8, 0);
-            V.arrow([[-14, 22], [6, 25.4], [28, 20], [32, 8]]); V.label('chain 1', -26, 1, { align: 'right', size: 2.6 });
+            V.line([[0, -1], [0, 27]], { w: 0.5, dash: [1.4, 1.2] }); V.arrow([[-15, 21.4], [-9, 23.6], [0, 24.4], [9, 23.6], [15, 21.4]]); V.label('chain 1', -25, 1, { align: 'right', size: 2.5 });
           }],
-          ['Next row: 1 single crochet in each stitch. Push the hook under both strands of the V on top.', K => {
+          ['Next row: start in the first V (the chain 1 does not count). Push the hook under both strands of the V. 1 single crochet in each V.', K => {
             const V = K.view(0.8, 0, 1), d = 12; V.scRow(-46, 4, 8, d, 15, { w: 2.4 }); V.scene([{ p: chainP(-46, 20.4, 8, d), w: 2.4 }]);
-            const p = chainP(-46, 3, 8, d); V.scene([{ p, w: 2.4, cols: [[0, V.C.a], [9 * 4 - 0.6, V.C.b], [9 * 4 + 6.4, V.C.a]] }, { hook: [1.6, -9, 36, 80], zs: [[0, -2], [0.2, -1.6], [0.24, 2.4], [1, 3]] }]);
-            V.grip(25, 8, 36); V.arrow([[16, -13], [6, -16], [-2, -11]]);
+            const p = chainP(-46, 3, 8, d); V.scene([{ p, w: 2.4, cols: [[0, V.C.a], [9 * 4 - 0.6, V.C.b], [9 * 4 + 6.4, V.C.a]] }, { hook: [2.6, -8.4, 60, 80], zs: [[0, -2], [0.245, -1.6], [0.25, 2.4], [1, 3]] }]);
+            V.grip(17.6, 17.6, 60); V.arrow([[17, -4], [11.4, -13]]);
           }],
-          ['To finish, cut the yarn. Pull the end right through the last loop, and pull it tight.', K => {
-            const V = K.view(0.8, 0, 1), d = 4.4; [0, 1].forEach(r => { V.chain(-30, 19 - r * 9, 8, d); V.scRow(-30, 10.4 - r * 9, 8, d, 8, { w: 1.6 }); }); V.chain(-30, 1, 8, d);
-            V.scene([{ p: [[4, 3, 1], [3.4, -6, 1], [6, -13, 1], [12, -14, 2], [14.4, -8.6, 3], [10, -2, 3], [6, 3, 2], [10, 8, 2], [18, 7, 2], [22, -1, 2], [17, -7.4, 1], [9, -9.4, 2], [0, -11, 3], [-11, -12.5, 3], [-19, -12.5, 3]], cols: [[0, V.C.a], [6.4, V.C.b]], cut: [0, 1] }]);
-            V.scissors(-31, -13.5, 0, 0.8); V.arrow([[-3, -16.4], [-15, -18.4]]);
+          ['To finish, cut the yarn, 15 cm long. Pull the end right through the last loop, and pull it tight.', K => {
+            const V = K.view(0.8, 0, 1), d = 4.4; [0, 1].forEach(r => { V.chain(-5.2, 19 - r * 9, 8, d); V.scRow(-5.2, 10.4 - r * 9, 8, d, 8, { w: 1.6 }); }); V.chain(-5.2, 1, 8, d);
+            V.scene([{ p: [[4, 3, 1], [3.4, -6, 1], [6, -13, 1], [12, -14, 2], [14.4, -8.6, 3], [10, -2, 3], [6, 3, 2], [10, 8, 2], [18, 7, 2], [22, -1, 2], [17, -7.4, 1], [9, -9.4, 2], [0, -11, 3], [-11, -12.5, 3], [-19, -12.5, 3]].map(q => [-q[0], q[1], q[2]]), cols: [[0, V.C.a], [6.4, V.C.b]], cut: [0, 1] }]);
+            V.scissors(31, -13.5, 180, 0.8); V.arrow([[3, -16.4], [15, -18.4]]);
           }],
           ['Hide both ends: thread them into the blunt needle, weave them along inside the stitches, then trim.', K => {
             const V = K.view(0.8, 0, 1), d = 4.4; [0, 1, 2].forEach(r => { V.chain(-28, 18 - r * 9, 10, d); V.scRow(-28, 9.4 - r * 9, 10, d, 8, { w: 1.6 }); }); V.chain(-28, -9, 10, d); const y = 4;

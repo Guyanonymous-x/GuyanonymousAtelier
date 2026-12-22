@@ -12,76 +12,7 @@
       const COL = { a: '#5b9bd5', b: '#f0934a', c: '#6fb97a', d: '#e2c044', wood: '#e8c48c', metal: '#c3ccd4', cloth: '#f6ead2', cloth2: '#dfeaf3', card: '#d2a772', arrow: '#c8372d', red: '#d9534f' };
       const BW = { a: '#ffffff', b: '#b4b4b4', c: '#dcdcdc', d: '#8c8c8c', wood: '#f2f2f2', metal: '#e6e6e6', cloth: '#fafafa', cloth2: '#ececec', card: '#dedede', arrow: '#000000', red: '#6a6a6a' };
 
-      // ---- the hand model (V9.0; Dave, 21 December 2026: "check that every hand is anatomically accurate") ----
-      // Bones with an adult's proportions (1 unit is about 4 mm), bent only at real joints. Hand coordinates: the first
-      // finger's knuckle at (0, 0), a straight finger points to -x, the palm faces +y. L: the bones from the knuckle out
-      // (for the thumb: from its root at the wrist); W: the width at each joint and at the tip; at: where the chain starts.
-      const HB = {
-        i: { L: [10.3, 6.0, 4.6], W: [4.4, 4.3, 4.1, 3.8], at: [0, 0] },
-        m: { L: [11.2, 7.0, 4.8], W: [4.6, 4.5, 4.3, 3.9], at: [-0.6, 0.5] },
-        r: { L: [10.5, 6.6, 4.6], W: [4.4, 4.2, 4.0, 3.7], at: [1.3, 1.4] },
-        l: { L: [8.3, 4.8, 4.2], W: [3.9, 3.8, 3.6, 3.3], at: [3.1, 2.6] },
-        t: { L: [10.4, 6.0, 4.6], W: [7.0, 4.7, 4.5, 4.2], at: [13.5, 8.0] }
-      };
       const HD = Math.PI / 180, HSZ = 1.25;              // HSZ: hands are drawn this much larger, to suit the thick yarn and tools
-      const hdir = a => [-Math.cos(a * HD), Math.sin(a * HD)];        // along a bone at angle a (0: straight, more: bent towards the palm)
-      const hnorm = a => [Math.sin(a * HD), Math.cos(a * HD)];        // across that bone, towards its palm side
-      const hrot = (p, a0) => [p[0] * Math.cos(a0 * HD) + p[1] * Math.sin(a0 * HD), -p[0] * Math.sin(a0 * HD) + p[1] * Math.cos(a0 * HD)];
-      // a finger or the thumb: k (i, m, r, l, t), the hand's tilt a0, the bend at each joint, the start (default: its place in the hand)
-      const hchain = (k, a0, flex, at, start) => {
-        const b = HB[k], J = [at || hrot(b.at, a0)], A = []; let a = start == null ? a0 : start;
-        b.L.forEach((l, i) => { a += flex[i]; A.push(a); const d = hdir(a); J.push([J[i][0] + d[0] * l, J[i][1] + d[1] * l]); });
-        return { J, A, W: b.W, L: b.L };
-      };
-      // a point on bone i, t of the way out, on its palm side (side 1), its back (-1) or its middle (0)
-      const halong = (c, i, t, side) => {
-        const p = c.J[i], q = c.J[i + 1], w = c.W[i] + (c.W[i + 1] - c.W[i]) * t, n = hnorm(c.A[i]);
-        return [p[0] + (q[0] - p[0]) * t + n[0] * w / 2 * side, p[1] + (q[1] - p[1]) * t + n[1] * w / 2 * side];
-      };
-      // the bends at two joints (vary: [[joint, lowest, highest], [joint, lowest, highest]]) that bring the side of the end bone,
-      // near its tip, to the point aim
-      const hreach = (k, a0, flex, vary, aim, side, at, start) => {
-        let best = null; const f = flex.slice(), [u, v] = vary, n = HB[k].L.length - 1;
-        for (let x1 = u[1]; x1 <= u[2]; x1 += 2) for (let x2 = v[1]; x2 <= v[2]; x2 += 2) {
-          f[u[0]] = x1; f[v[0]] = x2; const c = hchain(k, a0, f, at, start);
-          for (let t = 0.5; t < 1.001; t += 0.1) {
-            const p = halong(c, n, t, side), e = Math.hypot(p[0] - aim[0], p[1] - aim[1]) + 0.0001 * (x1 * x1 + x2 * x2) + 0.4 * Math.abs(t - 0.75);
-            if (!best || e < best.e) best = { e, f: f.slice() };
-          }
-        }
-        return best.f;
-      };
-      // a chain cut into short pieces that taper, a little narrower between the joints so the knuckles show;
-      // from: start that far along the first bone (the thumb's root is hidden in the palm)
-      const hwid = (c, i, t) => (c.W[i] + (c.W[i + 1] - c.W[i]) * t) * (1 - 0.06 * Math.sin(Math.PI * t));
-      const hparts = (c, from, closed) => {
-        const L = [], Rt = [], n = c.L.length, f0 = from || 0;
-        for (let i = 0; i < n; i++) for (let k = 0; k <= 5; k++) {
-          if (k === 0 && i > 0) continue;
-          const t = i === 0 ? f0 + (1 - f0) * k / 5 : k / 5, p = c.J[i], q = c.J[i + 1];
-          // at a joint the outline turns half way between the two bones
-          const ang = k === 0 && i > 0 ? (c.A[i - 1] + c.A[i]) / 2 : k === 5 && i < n - 1 ? (c.A[i] + c.A[i + 1]) / 2 : c.A[i];
-          const nn = hnorm(ang), w = hwid(c, i, t) / 2, x = p[0] + (q[0] - p[0]) * t, y = p[1] + (q[1] - p[1]) * t;
-          L.push([x + nn[0] * w, y + nn[1] * w]); Rt.push([x - nn[0] * w, y - nn[1] * w]);
-        }
-        // a round fingertip, and a round knuckle at the root (none where the root is hidden)
-        const cap = (o, a, r, from, to) => Array.from({ length: 7 }, (_, j) => { const u = (from + (to - from) * (j + 1) / 8) * HD; const d = hdir(a), nn = hnorm(a); return [o[0] + r * (d[0] * Math.cos(u) + nn[0] * Math.sin(u)), o[1] + r * (d[1] * Math.cos(u) + nn[1] * Math.sin(u))]; });
-        const e = c.J[n], ra = c.A[0], r0 = hwid(c, 0, f0) / 2, o0 = [c.J[0][0] + (c.J[1][0] - c.J[0][0]) * f0, c.J[0][1] + (c.J[1][1] - c.J[0][1]) * f0];
-        return [{ area: L.concat(cap(e, c.A[n - 1], c.W[n] / 2, 90, -90), Rt.reverse(), from && !closed ? [] : cap(o0, ra, r0, -90, -270)), open: !!from && !closed }];
-      };
-      // the thumb with the mound at its root: one closed outline from 0.35 along its root bone (Dave, 21 December 2026: "make
-      // sure each hand/finger/thumb outline is complete")
-      const hthumb = c => hparts(c, 0.04, true);
-      // the palm's outline: the back of the hand, the first knuckle, the web of skin from A (first finger) to W (thumb), then
-      // under the thumb along the mound at its root to the wrist
-      const hpalm = (a0, I, T, A, W, web) => {
-        const R = p => hrot(p, a0);
-        return [R([120, -2.2]), R([70, -2.4]), R([24, -2.8]), R([12, -3.1]), R([4, -2.7]), R([0.6, -1.8]), I.J[0], A].concat(hcurve(A, web, W).slice(1),
-          [T.J[1], halong(T, 0, 0.6, 0.9), halong(T, 0, 0.3, 1.05), halong(T, 0, 0.05, 1.1), R([24, 10.4]), R([34, 9.8]), R([70, 9.4]), R([120, 9.2])]);
-      };
-      // a quadratic curve from a to b, pulled towards c
-      const hcurve = (a, c, b, n) => Array.from({ length: (n || 8) + 1 }, (_, i) => { const t = i / (n || 8), r = 1 - t; return [0, 1].map(j => r * r * a[j] + 2 * r * t * c[j] + t * t * b[j]); });
-
       // ---- the hand in 3D (V9.0; Dave, 21 December 2026: "view each hand - consider if it look anatomically correct and
       // possible"). A right hand: x towards the fingertips, y towards the thumb, z out of the back of the hand; 1 unit is
       // about 4 mm, the middle of the wrist at (0, 0, 0). k: the knuckle (for the thumb: its root joint near the wrist); s: how
@@ -195,7 +126,7 @@
         const ti = T.J[1], md = va(T.J[0], T.J[1]).map(v => v / 2), pad = T.N[0].map(v => -v), I = F.i;
         const palm = h3hull([].concat(ring([0, 0, -0.6], 6.2, 3.4), ring([10, 0.3, -1], 8.6, 3.5), ring([18.5, 0.2, -0.8], 9.4, 2.8), circ([9, -5.4, -1.6], 3.3), ...['i', 'm', 'r', 'l'].map(k => circ(F[k].J[0], F[k].R[0] - 0.25))));
         const then = h3hull([].concat(circ(va(T.J[0], [0, 0, -0.4]), 3.3), circ(va(md, pad, 1.1), 3.3), circ(ti, T.R[1] + 0.15), circ([11, 2.5, -1.4], 3.3)));
-        const arm = h3hull(ring([0, 0, -0.6], 6.2, 3.4).concat(ring([-70, 0, -0.8], 7.6, 5)));
+        const arm = h3hull(ring([4, 0.1, -0.7], 6.2, 3.4).concat(ring([-70, 0, -0.8], 7.6, 5)));
         const side = (c, i, t, to) => { const p = va(c.J[i], c.D[i], c.L[i] * t), w = va(to, p, -1), u = vn(va(w, c.D[i], -vd(w, c.D[i]))); return va(p, u, c.R[i] + (c.R[i + 1] - c.R[i]) * t); };
         const wi = side(I, 0, 0.34, ti), wt = side(T, 1, 0.4, I.J[0]), half = (a, b) => [0, 1, 2].map(j => (a[j] + b[j]) / 2), cm = half(wi, wt), cn = half(I.J[0], ti), ctl = va(cm, va(cn, cm, -1), 0.4);
         const web = Array.from({ length: 11 }, (_, i) => { const t = i / 10, r = 1 - t; return P([0, 1, 2].map(j => r * r * wi[j] + 2 * r * t * ctl[j] + t * t * wt[j])); });
@@ -205,7 +136,7 @@
         then.forEach((p, i) => { const q = then[(i + 1) % then.length], dense = [0, 0.25, 0.5, 0.75].map(t => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t]);
           dense.forEach(r => { if (out(r)) run.push(r); else { if (run.length > 1) thenLines.push(run); run = []; } }); });
         if (run.length > 1) { if (thenLines.length && out(then[0])) thenLines[0] = run.concat(thenLines[0]); else thenLines.push(run); }
-        const pal = { k: 'p', parts: [palm, arm].map(o => ({ fill: o, line: o, closed: true })).concat(webs, [{ fill: web.concat([P(ti), P(I.J[0])]), line: web, closed: false }]), nails: [], lines: [], z: Z([12, 0, -1]) };
+        const pal = { k: 'p', parts: [palm, arm].map(o => ({ fill: o, line: o, closed: true })).concat(webs, [{ fill: web.concat([P(ti), P([12, 2, -1]), P(I.J[0])]), line: web, closed: false }]), nails: [], lines: [], z: Z([12, 0, -1]) };
         const tg = fg(T, 't', 1); tg.parts.unshift({ fill: then, line: [], closed: false }, ...thenLines.map(l => ({ fill: [], line: l, closed: false })));
         // skin behind everything between the palm and the curled fingers, so no gap shows through the hand
         const fist = { k: 'f', parts: ['m', 'r', 'l'].map(k => ({ fill: h3hull([].concat(...F[k].J.map((q, j) => circ(q, F[k].R[j] * 0.9)), circ(va(F[k].J[0], [-6, 0, -2.6]), 2))), line: [], closed: true })).concat(['i', 'm', 'r', 'l'].map(k => { const c = F[k]; return { fill: h3hull([].concat(circ(c.J[0], c.R[0] * 0.95), circ(va(c.J[0], c.D[0], c.L[0] * 0.4), c.R[1] * 0.95), circ(va(c.J[0], [-3.5, 0, -1.6]), c.R[0]))), line: [], closed: true }; })), nails: [], lines: [], z: -1e9 };
@@ -287,12 +218,6 @@
             xs.forEach((x, i) => { p.push([x - 1.7, y + 4.6], [x - 2.1, y + 1], [x, y - 3.2]); f.push(p.length - 1); p.push([x + 2.1, y + 1], [x + 1.7, y + 4.6]); if (i < xs.length - 1) p.push([(x + xs[i + 1]) / 2, y + 6.4]); });
             const q = p.concat(lead); K.yarn(q, o); mid(); f.forEach(i => K.yarn(q, Object.assign({}, o, { from: i - 0.3, to: i + 1.8 })));
           },
-          // a thumb or finger pointing up, its tip at (x, y), cut off at the foot of the picture
-          digit(x, y, w) {
-            const q = [], r = w / 2; for (let i = 0; i <= 16; i++) { const t = Math.PI + Math.PI * i / 16; q.push([x + r * Math.cos(t), y + r + r * Math.sin(t)]); }
-            const e = [[x - r, 20]].concat(q, [[x + r, 20]]); K.area(e, C.skin, { none: true }); K.line(e, { w: 0.45 });
-            K.area([[x - r * 0.62, y + r * 0.95], [x - r * 0.5, y + r * 0.4], [x, y + r * 0.22], [x + r * 0.5, y + r * 0.4], [x + r * 0.62, y + r * 0.95], [x + r * 0.5, y + r * 1.7], [x, y + r * 1.85], [x - r * 0.5, y + r * 1.7]], '#ffffff', { smooth: true, w: 0.3 });
-          },
           // a piece of plain knitting
           knitFab(x, y, w, h, c) {
             K.box(x, y, w, h, c || C.a);
@@ -315,25 +240,6 @@
           knitV(x, y, cols, rows, d, c) {
             for (let r = rows - 1; r >= 0; r--) for (let i = 0; i < cols; i++) { const q = x + i * d, t = y + r * d * 0.86, w = d * 0.36; [0, 1].forEach(m => K.tube([[q + d * (m ? 0.92 : 0.08), t], [q + d * 0.5, t + d * 0.95]], c || C.a, w, 'round')); }
           },
-          // a left hand, palm towards you, fingers up: thumb on the left
-          FX: [-9.6, -3.2, 3.2, 9.4], FT: [-14, -17.5, -15.5, -9.5],
-          hand() { g.clip(X(-30), Y(-21), 60 * s, 41 * s, () => K.handIn()); },
-          handIn() {
-            const w = 5.2, parts = K.FX.map((x, i) => [[[x, 8], [x, K.FT[i]]], w]);
-            parts.push([[[-7, 15], [-14, 8], [-18.5, 1]], 5.4], [[[-9, 10], [-9, 16], [9, 16], [9, 10], [-9, 10]], 6], [[[-5, 16], [-5, 22]], 8], [[[5, 16], [5, 22]], 8]);
-            parts.forEach(p => g.poly(p[0].map(pt), st(INK, p[1] + 0.8, 'round')));
-            g.poly([[-9, 8], [9, 8], [9, 20], [-9, 20]].map(pt), null, true, C.skin);
-            parts.forEach(p => g.poly(p[0].map(pt), st(C.skin, p[1], 'round')));
-            K.line([[-6, 9], [-9, 13], [-8, 18]], { smooth: true, w: 0.3 }); K.line([[8, 9.5], [0, 11], [-4, 9.5]], { smooth: true, w: 0.3 });
-          },
-          finger(i, y0, y1) { K.tube([[K.FX[i], y0], [K.FX[i], y1]], C.skin, 5.2); },
-          // yarn woven across the four fingers and back: in front of fingers 0 and 2 going, 1 and 3 coming back
-          weave(y, c, o) {
-            o = o || {};
-            const go = [[-16, y + 3.5], [-12, y + 1], [-9.6, y + 0.4], [-3.2, y + 0.4], [3.2, y + 0.4], [9.4, y + 0.4], [13, y - 0.2]], back = [[12.2, y + 0.3], [13.6, y - 1], [12.6, y - 2.4], [9.4, y - 2.6], [3.2, y - 2.6], [-3.2, y - 2.6], [-9.6, y - 2.6], [-14, y - 2.2], [-20, y - 5]];
-            K.yarn(go, { c, w: 1.7 }); [1, 3].forEach(i => K.finger(i, y - 1.1, y + 2.2));
-            if (!o.half) { K.yarn(back, { c, w: 1.7 }); [0, 2].forEach(i => K.finger(i, y - 4.2, y - 0.9)); }
-          },
           // a sewing needle, eye at (x1, y1), point at (x2, y2)
           pin(x1, y1, x2, y2, o) {
             o = o || {}; const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, at = (d, n) => [x1 + ux * d - uy * n, y1 + uy * d + ux * n], w = o.w || 0.9;
@@ -348,7 +254,6 @@
           // ---- whole strands: every strand is drawn from end to end, and at each crossing the higher one is drawn again on top ----
           // items: { p: [[x, y, z], ...], c, w, cols: [[point number, colour], ...], cut: [start, end] } a piece of yarn
           //        { rod: [x1, y1, x2, y2], z or zs: [[0..1, z], ...], w, c, knob, kind: 'needle' | 'stick' }
-          //        { thumb: [x, yBottom, yTip], w, z } a finger or thumb pointing up
           scene(items) {
             const its = items.filter(Boolean).map(it => K.prep(it)), cell = new Map(), cross = [];
             its.forEach((it, i) => { for (let a = 0; a < it.q.length - 1; a++) {
@@ -388,15 +293,6 @@
               o.draw = (a, b) => {
                 const d1 = L - a, d0 = L - b, ds = [d0].concat([0.5, 0.6, 2, 2.4, 4.4, 4.9, 6, 8, 10.5].map(v => v * k).filter(v => v > d0 && v < d1), [d1]), T1 = ds.map(d => m(d, k * prof(top, d / k))), B1 = ds.map(d => m(d, k * prof(bot, d / k)));
                 K.area(T1.concat(B1.slice().reverse()), it.c || C.metal, { none: true }); K.line(T1, { w: 0.45 }); K.line(B1, { w: 0.45 });
-              };
-            } else if (it.thumb) {
-              const [x, yb, yt] = it.thumb, r = o.w / 2, n = Math.ceil(yb - yt), z = it.z || 0;
-              o.q = Array.from({ length: n + 1 }, (_, i) => [x, yb + (yt - yb) * i / n, z]);
-              o.draw = (a, b) => {
-                const y0 = yb - a, y1 = yb - b, tip = y1 < yt + r, R = y => r * (1 + 0.1 * Math.max(0, Math.min(1, (y - yt - 3 * r) / (2.4 * r)))), yk = yt + 2.5 * r, e = [[x - R(y0), y0]];
-                if (tip) { e.push([x - r * 0.97, yt + r * 1.6]); for (let i = 1; i < 16; i++) { const t = Math.PI + Math.PI * i / 16; e.push([x + r * 0.96 * Math.cos(t), yt + r * 0.9 + r * 0.9 * Math.sin(t)]); } e.push([x + r * 0.97, yt + r * 1.6], [x + R(y0), y0]); } else e.push([x - R(y1), y1], [x + R(y1), y1], [x + R(y0), y0]);
-                K.area(e, C.skin, { none: true }); if (tip) { K.line(e, { smooth: true, w: 0.45 }); if (it.nail) { const sd = it.nail === true ? 0 : it.nail; K.nail(x + sd * r * 0.66, yt + r * 1.1, r * (0.5 - 0.3 * Math.abs(sd)), r * 0.62, 0); } } else { K.line([e[0], e[1]], { w: 0.45 }); K.line([e[2], e[3]], { w: 0.45 }); }
-                if (yk > y1 && yk < y0) { K.line([[x - r * 0.42, yk + 0.2], [x, yk - 0.3], [x + r * 0.42, yk + 0.2]], { smooth: true, w: 0.28 }); K.line([[x - r * 0.26, yk + 1], [x + r * 0.26, yk + 1]], { smooth: true, w: 0.22 }); }
               };
             } else {
               const p = it.p || it.fing, q = [], T = [];
@@ -453,69 +349,8 @@
           // turn and move points (with height): about (0, 0) by deg, then by (dx, dy)
           move(p, dx, dy, deg, k) { const ca = Math.cos((deg || 0) * DEG) * (k || 1), sa = Math.sin((deg || 0) * DEG) * (k || 1); return p.map(q => [dx + q[0] * ca - q[1] * sa, dy + q[0] * sa + q[1] * ca, q[2]]); },
           nail(x, y, rx, ry, deg) { const q = [[-1, 0.5], [-0.9, -0.5], [0, -1], [0.9, -0.5], [1, 0.5], [0.6, 1], [-0.6, 1]].map(v => [v[0] * rx, v[1] * ry]); K.area(K.move(q, x, y, deg), P.look === 'bw' ? '#ffffff' : '#fbe9dd', { smooth: true, w: 0.3 }); },
-          // shapes that join into one skin-coloured shape: [points, width] or { area: points }
-          flesh(parts, m) {
-            m = m || (q => q);
-            parts.forEach(p => p.area ? g.poly(smooth(p.area.concat([p.area[0]])).map(m).map(pt), st(INK, 0.9), true, null) : g.poly(p[0].map(m).map(pt), st(INK, p[1] + 0.9, 'round')));
-            parts.forEach(p => p.area ? g.poly(smooth(p.area.concat([p.area[0]])).map(m).map(pt), null, true, C.skin) : g.poly(p[0].map(m).map(pt), st(C.skin, p[1], 'round')));
-          },
-          // one finger on its own: points from the knuckle to the tip. w0, w1: width at each end; nail: 0 in the middle, up to
-          // 0.35 to one side; cr: where the creases are (a minus sign: on the other side); bare: the part next to the palm that has no edge line
-          fing(p, o, m) {
-            const it = Object.assign({ fing: (m ? p.map(m) : p).map(q => [q[0], q[1], 0]) }, o || {});
-            if (m) { const a = m([0, 0]), b = m([1, 0]), c = m([0, 1]); if ((b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]) < 0) { const t = it.bare2 == null ? it.bare || 0 : it.bare2; it.bare2 = it.bare || 0; it.bare = t; } }
-            const f = K.prep(it); f.draw(0, f.S); return f;
-          },
-          // the skin between the first finger and the thumb: one smooth U from the finger's lower edge (at ti) to the thumb's upper edge (at tt)
-          webU(ei, ti, et, tt) {
-            const a = ei.edge(ti, -1), b = et.edge(tt, 1), a1 = ei.edge(ti + 0.04, -1), b1 = et.edge(tt + 0.04, 1);
-            const un = (p, q) => { const l = Math.hypot(p[0] - q[0], p[1] - q[1]) || 1; return [(p[0] - q[0]) / l, (p[1] - q[1]) / l]; };
-            const u = un(a, a1), v = un(b, b1), k = Math.hypot(a[0] - b[0], a[1] - b[1]) * 0.5, P1 = [a[0] + u[0] * k, a[1] + u[1] * k], P2 = [b[0] + v[0] * k, b[1] + v[1] * k], c = [];
-            for (let i = 0; i <= 16; i++) { const t = i / 16, r = 1 - t; c.push([0, 1].map(j => r * r * r * a[j] + 3 * r * r * t * P1[j] + 3 * r * t * t * P2[j] + t * t * t * b[j])); }
-            return { line: [a1].concat(c, [b1]), fill: c.concat([[b[0] + v[0] * 6, b[1] + v[1] * 6], [a[0] + u[0] * 6, a[1] + u[1] * 6]]), apex: c.reduce((r, q) => q[0] > r[0] ? q : r) };
-          },
-          rawFing(p, w0, w1) { return K.prep({ fing: p.map(q => [q[0], q[1], 0]), w0, w1 }); },
-          // skin without an edge, then the edge lines that show
-          palm(shape, edges, m) { m = m || (q => q); K.area(smooth(shape.concat([shape[0]])).map(m), C.skin, { none: true }); (edges || []).forEach(e => K.line(e.map(m), { smooth: true, w: 0.45 })); },
-          sleeve(x, m, top, bot) { const t = top == null ? -9.4 : top, b = bot == null ? 12 : bot; K.area([[x, t], [x + 60, t - 4], [x + 60, b + 5], [x, b]].map(m), C.cloth2, { w: 0.45 }); K.line([m([x + 3, t - 0.2]), m([x + 3, b + 0.25])], { w: 0.3 }); },
           // (x, y): where the finger and the thumb meet. The hand lies towards the right, turned by deg; left: the other hand, from the left.
           handMap(x, y, deg, left) { const m = q => K.move([left ? [-q[0], q[1]] : q], x, y, deg || 0)[0]; m.deg = deg || 0; return m; },
-          // V9.0 hands (Dave, 21 December 2026: "fingers and hands in learn a craft templates are still terrible"): each hand is one
-          // smooth outline with a few joint lines and nails, the thumb drawn on top. A skin shape: o.open = [i, j] gives an edge
-          // line to points i..j only (the rest joins another skin shape)
-          skin(m, p, o) {
-            o = o || {};
-            if (!o.open) return K.area(p.map(m), C.skin, { smooth: true, w: 0.45 });
-            K.area(p.map(m), C.skin, { smooth: true, none: true });
-            K.line(p.slice(o.open[0], o.open[1] + 1).map(m), { smooth: true, w: 0.45 });
-          },
-          crease(m, p, w) { K.line(p.map(m), { smooth: true, w: w || 0.3 }); },
-          nailAt(m, q, rx, ry, deg, d) { const c = m(q); K.nail(c[0], c[1], rx, ry, deg * d + (m.deg || 0)); },
-          // ---- hands drawn from the hand model (HB, hchain, ... above the kit) ----
-          // skin shapes that join into one outline: [points, width, cap] pieces, or { area: points }
-          hflesh(parts, m) {
-            const q = p => p.map(m).map(pt);
-            parts.forEach(p => p.fill ? 0 : p.line ? g.poly(q(smooth(p.line)), st(INK, 0.9, 'round'), false, null) : p.area ? g.poly(q(smooth(p.open ? p.area.slice(2, -2) : p.area.concat([p.area[0]]))), st(INK, 0.9, 'round'), !p.open, null) : g.poly(q(p[0]), st(INK, p[1] + 0.9, p[2] || 'round')));
-            parts.forEach(p => p.line ? 0 : p.fill ? g.poly(q(smooth(p.fill.concat([p.fill[0]]))), null, true, C.skin) : p.area ? g.poly(q(smooth(p.area.concat([p.area[0]]))), null, true, C.skin) : g.poly(q(p[0]), st(C.skin, p[1], p[2] || 'round')));
-          },
-          // a finger's nail seen from the side: a thin shell on the back of the last bone, to the tip. back: which side the back
-          // of the finger is on (-1 for the fingers, +1 for the thumb, whose pad faces the fingers)
-          hnailSide(m, c, back) {
-            const i = c.L.length - 1, d = hdir(c.A[i]), n = hnorm(c.A[i]).map(v => v * -(back || -1)), w = c.W[i + 1], e = c.J[i + 1];
-            const o = (t, k) => { const p = halong(c, i, t, 0), h = (c.W[i] + (c.W[i + 1] - c.W[i]) * t) / 2 - k; return [p[0] - n[0] * h, p[1] - n[1] * h]; };
-            K.area([o(0.42, 0), o(0.75, -0.08), [e[0] + d[0] * w * 0.27 - n[0] * w * 0.39, e[1] + d[1] * w * 0.27 - n[1] * w * 0.39], o(0.8, 0.72), o(0.48, 0.62)].map(m),
-              P.look === 'bw' ? '#ffffff' : '#fbe9dd', { smooth: true, w: 0.3 });
-          },
-          // a nail seen from above, on the last bone; off: towards the palm side (+) or the back (-)
-          hnailFace(m, c, off) {
-            const i = c.L.length - 1, a = m(halong(c, i, 0.6, off || 0)), b = m(halong(c, i, 0.95, off || 0)), u = [b[0] - a[0], b[1] - a[1]], l = Math.hypot(u[0], u[1]) || 1;
-            K.nail(a[0], a[1], c.W[i + 1] * 0.3 * (m.k || 1), c.L[i] * 0.3 * (m.k || 1), Math.atan2(u[0] / l, -u[1] / l) / HD);
-          },
-          // the skin crease at joint j, on the palm side (side 1) or the back (-1)
-          hcrease(m, c, j, side, len) {
-            const a = (c.A[j - 1] + c.A[j]) / 2, n = hnorm(a), w = c.W[j] / 2 * (side || 1), p = c.J[j], k = 1 - (len || 0.3);
-            K.line([[p[0] + n[0] * w * 0.9, p[1] + n[1] * w * 0.9], [p[0] + n[0] * w * k, p[1] + n[1] * w * k]].map(m), { w: 0.25 });
-          },
           // ---- hands from the 3D hand model (H3, h3view, ... above the kit) ----
           // one part of a hand: all its outlines first, then all its skin, so its pieces join into one shape; then nails, creases
           h3draw(G, m) {
@@ -587,39 +422,46 @@
           },
           // the thumb, in front of the work
           hookFront(h, mid) { if (mid) mid(); h.V.groups.forEach(G => G.k === 't' && K.h3draw(G, h.m)); },
-          // the left hand with its thumb up and its fingers curled, seen by the person whose hand it is; thumb centre at x. Draw back first, then the scene, then front.
-          fistBack(x, y) {
-            const m = q => [x + q[0], y + q[1]];
-            K.palm([[-4.4, -1], [3.4, -1], [4.6, 3], [5, 12], [4, 20], [-4, 24], [-16, 24], [-30, 28], [-46, 32], [-46, 14], [-30, 11], [-18, 8], [-9, 3.6]], [[[-4.4, -1], [-9, 3.6], [-18, 8], [-30, 11], [-46, 14]], [[4.6, 22], [-4, 24], [-16, 24.4], [-30, 28], [-46, 32]]], m);
-            K.area([[-34, 8], [-90, 18], [-90, 46], [-33, 30.4]].map(m), C.cloth2, { w: 0.45 }); K.line([m([-37, 8.7]), m([-36, 31])], { w: 0.3 });
+          // the left hand with its thumb up and its fingers curled, seen by the person whose hand it is, the tip of the thumb at
+          // (x, y). fist(x, y) gives the pose; draw fistBack(h), then the scene with fistThumb(h, z) in it, then fistFront(h)
+          fist(x, y, deg) {
+            const F = { i: h3f('i', [72, 100, 62]), m: h3f('m', [76, 100, 62]), r: h3f('r', [80, 100, 60]), l: h3f('l', [84, 98, 58]) };
+            const T = h3t({ a: 24, b: 70, r: 40, f: [-6, -4] }), V = h3view(F, T, [0, 0.12, -1], [0, 1, 0]), m = K.h3map(V, T.J[3], x, y, deg == null ? -16 : deg, true);
+            return { V, m, T };
           },
-          fistFront(x, y) {
-            const m = q => [x + q[0], y + q[1]];
-            // the four curled fingers as one shape: their middle joints make the bumps on the right, their tips are tucked into the palm on the left
-            const F = [[-4.3, -1.6], [-1, 1.2], [3.6, 1.6], [7.4, 2], [9.6, 3.6], [10.2, 6], [9, 7.8], [10.4, 9.8], [10.6, 12.2], [9.2, 13.8], [10, 15.8], [9.8, 18], [8.2, 19.4],
-              [8.4, 21], [7, 23], [3.4, 24.2], [-2, 24.2], [-6, 23.6], [-10, 22.4], [-11.4, 16], [-11, 9], [-9, 3.6]];
-            K.area(F.map(m), C.skin, { smooth: true, none: true });
-            K.line([[3.6, 1.6], [7.4, 2], [9.6, 3.6], [10.2, 6], [9, 7.8], [10.4, 9.8], [10.6, 12.2], [9.2, 13.8], [10, 15.8], [9.8, 18], [8.2, 19.4], [8.4, 21], [7, 23], [3.4, 24.2], [-2, 24.2], [-6, 23.6]].map(m), { smooth: true, w: 0.45 });
-            // the gaps between the fingers, fading out towards the palm
-            [[[9, 7.8], [5, 8.2], [0, 8.4], [-4.4, 8.6]], [[9.2, 13.8], [5, 14], [0, 14.2], [-5, 14.6]], [[8.2, 19.4], [4, 19.6], [-1, 19.8], [-5.4, 20.4]]].forEach(q => K.line(q.map(m), { smooth: true, w: 0.4 }));
-            // the fingertips, pressed into the palm
-            [[[-4.4, 8.6], [-6.4, 7], [-6.6, 4.6]], [[-5, 14.6], [-7.2, 12.8], [-7.4, 10.4]], [[-5.4, 20.4], [-7.6, 18.8], [-7.8, 16.6]], [[-6, 23.6], [-8, 22.6], [-8.4, 21]]].forEach(q => K.line(q.map(m), { smooth: true, w: 0.3 }));
-            // the middle joints
-            [[[6.4, 3.4], [7.2, 5.2]], [[6.8, 9.4], [7.6, 11.6]], [[6.6, 15.2], [7.2, 17.4]], [[5.6, 20.6], [6, 22.2]]].forEach(q => K.line(q.map(m), { smooth: true, w: 0.28 }));
+          fistBack(h) {
+            K.h3hand(h.V, h.m, { skip: ['i', 'm', 'r', 'l', 't'] });
+            const G = h.V.groups.find(g => g.k === 't'); K.h3draw({ parts: G.parts.map((q, i) => i < G.parts.length - 2 ? q : { fill: q.fill, line: [] }), nails: [], lines: [] }, h.m);   // the mound at the thumb's root
           },
-          // a hand holding the end of a standing sheet, seen from the thumb side: the thumb lies on the front of the sheet and the
-          // fingers are curled behind it. (x, y): the middle of the sheet's end edge; the hand lies to the right (left: to the left); s: size
-          hold(x, y, left, s) {
-            s = s || 1; const f = left ? -1 : 1, m = q => [x + f * q[0] * s, y + q[1] * s];
-            K.sleeve(36, m, -11.6, 12.4);
-            K.palm([[-0.6, -6.6], [1.2, -9.6], [4.6, -11.2], [9.6, -12], [14.4, -12.6], [19, -12], [27, -11.2], [34, -11.4], [52, -11.4], [52, 12.4], [34, 12.2], [27, 11.4], [19, 11.8], [12, 12], [6.4, 11.2], [2.4, 9], [-0.6, 6.4]],
-              [[[-0.3, -6.9], [1.2, -9.6], [4.6, -11.2], [9.6, -12], [14.4, -12.6], [19, -12], [27, -11.2], [34, -11.4], [37, -11.5]],
-               [[-0.3, 6.6], [2.4, 9], [6.4, 11.2], [12, 12], [19, 11.8], [27, 11.4], [34, 12.2], [37, 12.3]],
-               [[0.2, -3.6], [4.4, -5.6], [10, -6.4], [15.6, -7.6]],
-               [[13.6, -12.2], [14.6, -10.6]], [[4.4, -10.8], [5.2, -9.4]]], m);
-            K.sleeve(36, m, -11.6, 12.4);
-            K.fing([[22, 5.6], [12, 4], [2, 1.8], [-6, 0.4]], { w0: 9.6, w1: 5.4, bare: 0.36, nail: 0, cr: [0.56 * f] }, m);
+          fistThumb(h, z) {
+            const T = h.T, p = [1, 2, 3].map(i => h.m(h.V.P(T.J[i])).concat([z || 0])), n = T.L[1] + T.L[2];
+            return { fing: p, w0: 2 * T.R[1] * HSZ, w1: 2 * T.R[3] * HSZ, j1: T.L[1] / n, j2: 2, bare: 0.2, bare2: 0.08, cr: [0.53], nailSide: -1.1 };
           },
+          fistFront(h) { K.h3hand(h.V, h.m, { skip: ['f', 'p', 't'] }); },
+          // an open left hand, fingers up, its middle knuckle at (x, y), k picture units to a unit of the model; the palm towards
+          // you, or (o.back) the back of the hand. o.thumb: 'in' (the thumb against the side of the hand) or 'out'; o.sp: how far
+          // the four fingers are spread. Draw openBack(h), then the scene with openFingers(h) in it, then openThumb(h)
+          openPose(x, y, k, o) {
+            o = o || {}; const sp = o.sp || [1, 1, 0, 0], f = o.f || [6, 7, 5], F = {}; ['i', 'm', 'r', 'l'].forEach((n, i) => { F[n] = h3f(n, f, sp[i]); });
+            const T = o.thumb === 'out' ? h3t({ a: 22, b: o.b || 48, r: 30, f: [2, 4] }) : h3reach(va(va(F.i.J[0], F.i.D[0], -2.5), [0, F.i.R[0] + 0.6, -0.8]), [0, -1, 0.25], { a: 20, b: 20, r: 10 }, vn([1, 0.05, -0.1]));
+            const V = h3view(F, T, [0, 0, o.back ? 1 : -1], [1, 0, 0]), a = V.P(F.m.J[0]), m = q => K.move([[-(q[0] - a[0]) * k, (q[1] - a[1]) * k]], x, y, o.deg || 0)[0].slice(0, 2);
+            m.deg = o.deg || 0; m.k = k; return { V, m, back: o.back };
+          },
+          openBack(h) { 
+            const G = k => h.V.groups.find(g => g.k === k); if (h.back) K.h3draw(G('t'), h.m); K.h3draw(G('p'), h.m);
+            // the outer edge of the hand runs in one smooth line into the little finger
+            const l = h.V.F.l, e = [[8, -8.6, 0], [13, -9.2, 0], [17.6, -9.5, 0], [21.6, -9.1, 0]].concat([0.4, 0.62].map(t => va(va(l.J[0], l.D[0], l.L[0] * t), [0, -1, 0], l.R[0] + 0.02))).map(p => h.m(h.V.P(p)));
+            K.area(smooth(e).concat([[14, 0, 0], [8, 0, 0]].map(p => h.m(h.V.P(p)))), C.skin, { none: true }); K.line(e, { smooth: true, w: 0.45 });
+          },
+          // the four fingers as scene items; z: how near the viewer
+          openFingers(h, z) {
+            return ['i', 'm', 'r', 'l'].map((n, i) => { const c = h.V.F[n], out = i === 0 ? -1 : i === 3 ? 1 : 0, L = out * (h.back ? -1 : 1), S = c.L[0] + c.L[1] + c.L[2], j1 = c.L[0] / S, j2 = (c.L[0] + c.L[1]) / S;
+              return { fing: c.J.map(p => h.m(h.V.P(p)).concat([z || 0])), w0: 2 * c.R[0] * h.m.k, w1: 2 * c.R[3] * h.m.k, j1, j2, bare: i === 3 && L < 0 ? 0.32 : L < 0 ? 0.03 : 0.2, bare2: i === 3 && L > 0 ? 0.32 : L > 0 ? 0.03 : 0.2, nail: h.back ? 0 : null, cr: h.back ? [] : [j1, -j1, j2, -j2], n: 12 }; });
+          },
+          openThumb(h) { h.V.groups.forEach(G => G.k === 't' && K.h3draw(G, h.m)); },
+          // a hand holding the end of a standing sheet at (x, y): draw it once before the sheet (the fingers, behind it) and once
+          // after it with front (the thumb). The hand lies to the right (left: to the left); k: its size
+          hold(x, y, left, k, front) { const V = K.view(k || 1, x, y); V.pinch(0, 0, left ? 6 : -6, left, { skip: front ? ['f', 'p', 'i', 'm', 'r', 'l'] : ['t'] }); },
           ball(x, y, r, c) {
             K.circ(x, y, r, c || C.a);
             [[-0.5, 0.75], [0, 0.95], [0.45, 0.8]].forEach(q => K.line([[x - r * q[1], y + r * (q[0] * 0.6 - 0.1)], [x + r * 0.05, y + r * (q[0] - 0.35)], [x + r * q[1] * 0.95, y + r * q[0] * 0.5]], { smooth: true, w: 0.35 }));
@@ -637,7 +479,7 @@
         hook: K => K.hook(-7, 0, 0, 14.5),
         scissors: K => K.scissors(-1.5, 0, 0, 0.62),
         blunt: K => { K.thread([[-6, 1], [-8, 4], [-3, 4]]); K.pin(-6, 1, 7, -2, { w: 1 }); },
-        hand: K => { K.FX.forEach((x, i) => K.tube([[x * 0.32, 1], [x * 0.32, K.FT[i] * 0.3]], K.C.skin, 1.6, 'round')); K.tube([[-2.4, 3.4], [-5.6, 0.6]], K.C.skin, 1.7, 'round'); K.area([[-3.6, 0], [3.7, 0], [3.2, 5], [-2.8, 5]], K.C.skin); },
+        hand: K => { [[-3.1, -4.2], [-1, -5.2], [1, -4.6], [3, -2.9]].forEach(([x, y]) => K.tube([[x, 1], [x, y]], K.C.skin, 1.6, 'round')); K.tube([[-2.4, 3.4], [-5.6, 0.6]], K.C.skin, 1.7, 'round'); K.area([[-3.6, 0], [3.7, 0], [3.2, 5], [-2.8, 5]], K.C.skin); },
         tube: K => { K.oval(0, 4, 3, 1, K.C.card); K.box(-3, -4, 6, 8, K.C.card, { none: true }); K.line([[-3, -4], [-3, 4]]); K.line([[3, -4], [3, 4]]); K.oval(0, -4, 3, 1, '#ffffff'); },
         sticks: K => [-4, -1.4, 1.2, 3.8].forEach((x, i) => K.tube([[x, 4], [x + 0.4, -4 + (i % 2) * 0.6]], K.C.wood, 1.5, 'round')),
         tape: K => { K.area([[-1, 4.2], [7, 4.2], [7, 2.6], [2, 2.6]], K.C.d); K.circ(-1, 0, 4.2, K.C.d); K.circ(-1, 0, 2.2, '#ffffff'); },
@@ -645,6 +487,7 @@
         cloth: K => K.area([[-6, -3.4], [-1, -4], [6, -3.2], [5.6, 3.6], [0, 4.2], [-5.6, 3.4]], K.C.cloth, { smooth: true }),
         thread: K => { K.box(-2.6, -3, 5.2, 6, K.C.red); [-1.5, 0, 1.5].forEach(y => K.line([[-2.6, y - 0.4], [2.6, y + 0.4]], { w: 0.3 })); K.box(-3.6, -4.6, 7.2, 1.6, K.C.wood); K.box(-3.6, 3, 7.2, 1.6, K.C.wood); },
         needle: K => K.pin(-7, 2, 7, -2, { w: 0.9 }),
+        headpin: K => { K.line([[-4.6, 1.4], [7, -2]], { w: 0.7 }); K.circ(-5, 1.5, 1.7, K.C.red, { w: 0.4 }); },
         button: K => { K.circ(0, 0, 4.2, K.C.b); K.circ(0, 0, 3, K.C.b, { w: 0.25 }); [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(p => K.circ(p[0], p[1], 0.5, '#ffffff', { w: 0.25 })); },
         clips: K => K.line([[-5, 1], [-5, -2.6], [4.6, -2.6], [4.6, 2.2], [-3.4, 2.2], [-3.4, -1], [3, -1]], { w: 0.7 }),
         hoop: K => { K.circ(0, 0.4, 4.6, K.C.wood); K.circ(0, 0.4, 3.7, K.C.cloth); K.box(-0.9, -5.6, 1.8, 1.6, K.C.metal); },
