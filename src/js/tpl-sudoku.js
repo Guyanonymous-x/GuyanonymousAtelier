@@ -500,7 +500,6 @@
           on(pBool('sdWork', 'Worked solution in the answer key', true), P => puz(P) && P.key),
           pCol('sdCol', 'Grid colour', '#1f618d'), pCol('sdMark', 'Answer colour', '#c0392b')],
         draw, { pages: P => plan(P).pages.length, play });
-      alsoIn('Teaching: games and early finishers', ['sudoku']);
 
       return { LEVELS, geo, fill, solve, answers, make, stepText, plan };
     })();

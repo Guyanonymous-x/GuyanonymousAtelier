@@ -20,7 +20,6 @@
       ['Custom', 0, 0]
     ];
     const TEMPLATES = [];
-    const TEMPLATE_CATS = [];
 
     // ---- parameter constructors ----
     // len: a length, stored in mm, shown in the chosen units. wt: a line weight in mm.
@@ -62,17 +61,9 @@
     // ---- template registry ----
     // extra: { page: {common defaults}, pages: P => number of pages it makes, notes }
     function defTemplate(n, id, name, cat, desc, params, draw, extra) {
-      if (!TEMPLATE_CATS.includes(cat)) TEMPLATE_CATS.push(cat);
       TEMPLATES.push(Object.assign({ n, id, name, cat, desc, params, draw }, extra || {}));
     }
-    // V6.1: a template can be listed in more categories than its own (the Teaching area lists tools from many places)
-    function alsoIn(cat, ids) {
-      if (!TEMPLATE_CATS.includes(cat)) TEMPLATE_CATS.push(cat);
-      ids.forEach(id => { const t = TEMPLATES.find(x => x.id === id); if (!t || t.cat === cat) return; t.also = t.also || []; if (!t.also.includes(cat)) t.also.push(cat); });
-    }
-    const inCat = (t, c) => c === 'all' || t.cat === c || !!(t.also && t.also.includes(c));
-
-    state.paper = { id: 'square-grid', cat: 'all', search: '', zoom: 1, panX: 0, panY: 0, pageIdx: 0, vals: {} };
+    state.paper = { id: 'square-grid', zoom: 1, panX: 0, panY: 0, pageIdx: 0, vals: {} };
 
     function templateDefaults(tpl) {
       const d = {};

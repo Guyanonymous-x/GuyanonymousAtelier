@@ -9,87 +9,18 @@
      * ============================================================================
      */
 
-    /* ---------------- catalog ---------------- */
-    function paperFilteredList() {
-      const q = (state.paper.search || '').trim().toLowerCase();
-      // V8: a search looks through every template, those behind the door in force first; otherwise the door's menu entry
-      if (q) { const hit = TEMPLATES.filter(t => paperHay(t).includes(q) && gradeOk(t) && langOk(t)); return hit.filter(t => inDoor(t)).concat(hit.filter(t => !inDoor(t))); }
-      return TEMPLATES.filter(t => inSection(t, state.paper.cat) && gradeOk(t) && langOk(t));
-    }
-    // the text a search looks in: the English and, in French or Spanish, the translation as well
-    function paperHay(t) {
-      const en = `${t.n} ${t.name} ${t.cat} ${t.desc}`;
-      return (I18N.menu === 'en' ? en : en + ' ' + TX(t.name) + ' ' + TX(t.cat) + ' ' + TX(t.desc)).toLowerCase();
-    }
-    function fillPaperCategories() {
-      const sel = document.getElementById('paper-cat');
-      if (!sel) return;
-      // V8: the menu holds the template groups behind the door in force; it is rebuilt when the door changes
-      const d = door();
-      if (sel.options.length && sel.dataset.door === d.id && sel.dataset.lang === I18N.lang) return;
-      sel.innerHTML = ''; sel.dataset.door = d.id; sel.dataset.lang = I18N.lang;
-      const opt = (host, v, label) => { const o = document.createElement('option'); o.value = v; o.textContent = label; host.appendChild(o); };
-      const n = c => TEMPLATES.filter(t => inCat(t, c)).length;
-      if (d.groups) {
-        opt(sel, 'all', `All in this door (${doorCount(d)})`);
-        d.groups().forEach(([g, cats]) => {
-          let host = sel;
-          if (g) { host = document.createElement('optgroup'); host.label = g; sel.appendChild(host); }
-          cats.filter(c => TEMPLATE_CATS.includes(c)).forEach(c => opt(host, c, d.id === 'teach' ? I18N.mark(`${teachShort(c)} (${n(c)})`) : `${c} (${n(c)})`));
-        });
-      } else {
-        opt(sel, 'all', `All categories (${TEMPLATES.length})`);
-        // the Teaching area's categories come first, in a group of their own; then the rest
-        const teach = TEMPLATE_CATS.filter(c => /^Teaching\b/.test(c));
-        if (teach.length) { const og = document.createElement('optgroup'); og.label = 'Teaching'; teach.forEach(c => opt(og, c, `${c} (${n(c)})`)); sel.appendChild(og); }
-        TEMPLATE_CATS.filter(c => !teach.includes(c)).forEach(c => opt(sel, c, `${c} (${n(c)})`));
-      }
-      if (![...sel.querySelectorAll('option')].some(o => o.value === state.paper.cat)) state.paper.cat = 'all';
-      sel.value = state.paper.cat;
-    }
-    function renderPaperCatalog() {
-      if (!patternListEl) return;
-      fillPaperCategories();
-      patternListEl.innerHTML = '';
-      const list = paperFilteredList();
-      if (!list.length) {
-        patternListEl.innerHTML = '<p class="text-xs text-amber-100/60 p-2">No template matches. Clear the search or pick another category.</p>';
-        const q = (state.paper.search || '').trim().toLowerCase(), more = q ? TEMPLATES.filter(t => !langOk(t) && paperHay(t).includes(q) && gradeOk(t)).length : 0;
-        if (more) { const p = document.createElement('p'); p.className = 'text-xs text-amber-100/60 p-2'; p.textContent = TX('{1} more in other languages: switch them on with the language chips above.', more); patternListEl.appendChild(p); }
-        return;
-      }
-      list.forEach(t => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'tpl-item' + (t.id === state.paper.id ? ' active' : '');
-        // (a template made for one language keeps its name in that language)
-        b.innerHTML = `<div class="tpl-top"><span>No. ${t.n}</span><span data-notr>${escapeXML(TX(t.cat).split(' ')[0].toUpperCase())}</span></div><div class="tpl-name"${t.lang ? ' data-notr' : ''}>${escapeXML(t.name)}</div>`;
-        b.title = t.desc;
-        b.addEventListener('click', () => selectTemplate(t.id));
-        // V8: the favourite star beside each card
-        const row = document.createElement('div'); row.className = 'tpl-row';
-        row.appendChild(b); row.appendChild(favStar(t));
-        patternListEl.appendChild(row);
-      });
-      // V8: a search also tells how many sheets it found in the languages that are switched off
-      const q = (state.paper.search || '').trim().toLowerCase();
-      if (q) {
-        const more = TEMPLATES.filter(t => !langOk(t) && paperHay(t).includes(q) && gradeOk(t)).length;
-        if (more) { const p = document.createElement('p'); p.className = 'text-xs text-amber-100/60 p-2'; p.textContent = TX('{1} more in other languages: switch them on with the language chips above.', more); patternListEl.appendChild(p); }
-      }
-      patternListEl.querySelector('.tpl-item.active')?.scrollIntoView?.({ block: 'nearest' });
-    }
+    /* ---------------- choosing a template (the list itself is in library-ui.js) ---------------- */
     function selectTemplate(id) {
       state.paper.id = id;
       state.paper.pageIdx = 0;
       state.paper.zoom = 1; state.paper.panX = 0; state.paper.panY = 0;
-      renderPaperCatalog();
+      renderCatalogList();
       buildPaperControls();
       updateHUD();
       document.getElementById('catalog-sidebar')?.classList.add('-translate-x-full');
     }
     function stepTemplate(delta) {
-      const list = paperFilteredList();
+      const list = libSteps();
       if (!list.length) return;
       const i = list.findIndex(t => t.id === state.paper.id);
       const next = list[(Math.max(0, i) + delta + list.length) % list.length];
@@ -127,7 +58,7 @@
       if (!e) { showToast('Nothing to ' + (fromStack === paperUndo ? 'undo.' : 'redo.')); return; }
       toStack.push({ id: e.id, vals: snapshotVals(e.id) });
       state.paper.vals[e.id] = JSON.parse(e.vals);
-      if (state.paper.id !== e.id) { state.paper.id = e.id; renderPaperCatalog(); }
+      if (state.paper.id !== e.id) { state.paper.id = e.id; renderCatalogList(); }
       paperBurst = null;
       buildPaperControls();
       updateHUD();
@@ -241,7 +172,7 @@
       const size = P.units === 'in' ? `${+(W / IN_MM).toFixed(2)} × ${+(H / IN_MM).toFixed(2)} in` : `${+W.toFixed(1)} × ${+H.toFixed(1)} mm`;
       setText('hud-l1', 'Page:'); setText('hud-radius', `${P.page === 'Custom' ? 'Custom' : P.page} ${size}`);
       setText('hud-l2', 'Template:'); setText('hud-angle', `No. ${tpl.n} of ${TEMPLATES.length}`);
-      setText('hud-l3', 'Category:'); setText('hud-ratio', tpl.cat);
+      setText('hud-l3', 'Section:'); setText('hud-ratio', (LIB.byTpl.get(tpl.id) || { section: { name: '' } }).section.name);
       setText('hud-l4', 'Pages:'); setText('hud-symmetry', String(n));
       setText('step-badge', `TEMPLATE ${tpl.n} • PAGE ${state.paper.pageIdx + 1} OF ${n}`);
       setText('step-title', tpl.name);
@@ -296,8 +227,6 @@
     canvas?.addEventListener('pointerup', endPaperDrag);
     canvas?.addEventListener('pointercancel', endPaperDrag);
 
-    document.getElementById('paper-search')?.addEventListener('input', e => { state.paper.search = e.target.value || ''; renderPaperCatalog(); });
-    document.getElementById('paper-cat')?.addEventListener('change', e => { state.paper.cat = e.target.value; renderPaperCatalog(); });
     document.getElementById('paper-zoom-in')?.addEventListener('click', () => paperZoomAt(1.25));
     document.getElementById('paper-zoom-out')?.addEventListener('click', () => paperZoomAt(0.8));
     document.getElementById('paper-zoom-fit')?.addEventListener('click', paperFit);
@@ -315,17 +244,13 @@
 
     // Called by setStudioMode
     function applyPaperModeUI(on) {
-      const ids = ['paper-filter-wrap', 'paper-controls-panel', 'btn-braille'];
+      const ids = ['paper-controls-panel', 'btn-braille'];
       ids.forEach(id => document.getElementById(id)?.classList.toggle('hidden', !on));
       ['drafting-panel', 'ink-panel', 'tessellation-panel'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
       ['btn-play-pause', 'btn-complete-all'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
-      document.getElementById('mode-paper-btn')?.classList.toggle('active', on);
       if (canvas) canvas.style.cursor = on ? 'grab' : '';
       syncNotesBars();   // V8.1: the notes toolbar shows in Paper & Templates only
       if (!on) { setText('hud-l1', 'Scale:'); setText('hud-l2', 'Angle/δ:'); setText('hud-l3', 'Metric/Ratio:'); setText('hud-l4', 'Mode Info:'); return; }
-      setText('sidebar-left-title', 'Paper & Templates');
-      setText('catalog-count-badge', `${doorCount()} TEMPLATES`);
-      fillPaperCategories();
       buildPaperControls();
     }
 
@@ -373,12 +298,12 @@
     }
 
     /* ---------------- settings files and autosave (R1) ---------------- */
-    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM', 'plateZoom', 'platePanX', 'platePanY']);
+    const TRANSIENT_KEYS = new Set(['lastFrameTime', 'isPlaying', 'pointerPos', 'pointerPx', 'snappedVertex', 'dragStart', 'draggingHandle', 'viewW', 'viewH', 'pxPerMM', 'plateZoom', 'platePanX', 'platePanY', 'lib']);
     function settingsSnapshot() {
       const st = JSON.parse(JSON.stringify(state, (k, v) => (TRANSIENT_KEYS.has(k) ? undefined : v)));
       const controls = {};
       document.querySelectorAll('aside input[id], aside select[id], #catalog-sidebar input[id], #practice-toolbar input[id]').forEach(el => {
-        if (el.type === 'file' || el.closest('#paper-params')) return;
+        if (el.type === 'file' || el.closest('#paper-params, #lib-filter')) return;
         controls[el.id] = el.type === 'checkbox' ? el.checked : el.value;
       });
       return { app: "Guy's Atelier", format: 1, version: APP_VERSION, saved: new Date().toISOString(), lang: I18N.menu, state: st, controls };
@@ -417,8 +342,6 @@
       document.querySelectorAll('.ink-btn').forEach(b => b.classList.toggle('active', b.dataset.ink === state.inkColor));
       document.querySelectorAll('.illum-btn').forEach(b => b.classList.toggle('active', b.dataset.illum === state.illumination));
       document.querySelectorAll('.tile-btn').forEach(b => b.classList.toggle('active', parseInt(b.dataset.tile, 10) === state.tileCount));
-      const ps = document.getElementById('paper-search'); if (ps) ps.value = state.paper.search || '';
-      const pc = document.getElementById('paper-cat'); if (pc && pc.options.length) pc.value = state.paper.cat;
       setStudioMode(mode === 'practice' ? 'practice' : mode);
       syncNumberBoxes();
     }
@@ -437,7 +360,7 @@
       if (/\.(pdf|svg|ai)$/i.test(f.name)) { setupFromFile(f, true).finally(() => { e.target.value = ''; }); return; }
       const rd = new FileReader();
       rd.onload = () => {
-        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); applySettings(data); showToast(`Opened ${f.name}.`); }
+        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); applySettings(data); libReveal(); showToast(`Opened ${f.name}.`); }
         catch (err) { console.error(err); showToast('Could not open that file: ' + err.message); }
         e.target.value = '';
       };
@@ -453,7 +376,7 @@
       let raw = null;
       try { raw = localStorage.getItem(AUTOSAVE_KEY); } catch (e) { return; }
       if (!raw || /[?&]fresh\b/.test(location.search || '')) return;
-      try { applySettings(JSON.parse(raw)); showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
+      try { applySettings(JSON.parse(raw)); LIB_UI.opened = true; showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
       catch (err) { console.error('Autosave could not be restored', err); try { localStorage.removeItem(AUTOSAVE_KEY); } catch (e) { /* ignore */ } }
     }
 
@@ -497,7 +420,9 @@
       ['Space', 'Animate or pause the steps'],
       ['Page Up / Page Down', 'Previous / next page (Paper mode)'],
       ['+ / − / 0', 'Zoom in, zoom out, fit (plates and Paper mode); the mouse wheel zooms too'],
-      ['1 – 4', 'Plates, Perspective, Generators (with the Lissajous Lab), Paper'],
+      ['1 – 4', 'The shelves of the library: School, Art & craft, Patterns, Paper & everyday'],
+      ['5', 'Figure Studio: heads, bodies, hands and feet'],
+      ['/', 'Search the library'],
       ['Ctrl+Z / Ctrl+Y', 'Undo / redo (template settings or practice strokes)'],
       ['Ctrl+S / Ctrl+O', 'Save settings / open settings'],
       ['?', 'This help']
@@ -569,10 +494,9 @@
         case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(1.25); break;
         case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(0.8); break;
         case '0': if (state.mode === 'paper') paperFit(); else if (state.mode === 'guided' || state.mode === 'practice') fitPlate(false); break;
-        case '1': click('mode-guided-btn'); break;
-        case '2': click('mode-perspective-btn'); break;
-        case '3': click('mode-generators-btn'); break;
-        case '4': click('mode-paper-btn'); break;
+        case '1': case '2': case '3': case '4': openShelf(LIB.shelves[+e.key - 1].id); break;
+        case '5': openFigureStudio(); break;
+        case '/': e.preventDefault(); document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); break;
         case '?': showAccessPanel(); break;
         default: break;
       }
@@ -586,7 +510,7 @@
     // everything built from code in the old language is built again
     I18N.onChange(() => {
       // the plate's step text is rebuilt too: it holds words made in the language (ordinals, number words)
-      try { renderPaperCatalog(); if (state.mode === 'paper') buildPaperControls(); else if (typeof rebuildGeometry === 'function') rebuildGeometry(); updateHUD(); } catch (e) { console.error(e); }
+      try { renderCatalogList(); if (state.mode === 'paper') buildPaperControls(); else if (typeof rebuildGeometry === 'function') rebuildGeometry(); updateHUD(); } catch (e) { console.error(e); }
       scheduleAutosave();
     });
     document.getElementById('lang-select')?.addEventListener('change', e => setAppLang(e.target.value));

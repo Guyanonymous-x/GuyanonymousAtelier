@@ -1154,9 +1154,5 @@
         });
 
       // the Teaching area
-      alsoIn('Teaching: reading and writing', ['desk-mats', 'sentence-starters', 'editing-checklists', 'anticipation-guide', 'close-reading', 'plot-arc']);
-      alsoIn('Teaching: organizers and study skills', ['anticipation-guide', 'close-reading', 'bell-ringers', 'scratch-paper', 'study-grid', 'gallery-walk', 'project-proposal', 'dry-erase']);
-      alsoIn('Teaching: social studies and languages', ['verb-grid']);
-      alsoIn('Teaching: classroom management and forms', ['class-slips', 'makeup-work', 'role-cards', 'dry-erase', 'sentence-starters']);
       return { STEMS, ROLES };
     })();

@@ -1942,7 +1942,6 @@
           on(pSel('lgWork', 'Worked solution', 'auto', [['auto', 'Every step up to level 5, clue steps above'], ['full', 'Every step'], ['key', 'The clue steps only'], ['none', 'None (solved grid only)']]), P => puz(P) && P.key),
           pCol('lgCol', 'Heading and grid colour', '#1f618d'), pCol('lgMark', 'Answer colour', '#c0392b')],
         drawLogic, { pages: P => (P.lgMode === 'blank' ? blankPlan(P, areaOf(P)).pages : plan(P).pages.length), play });
-      alsoIn('Teaching: games and early finishers', ['logic-grid']);
 
       return { NO, YES, LEVELS, solver, blank, build, makeClue, puzzle, plan, clueText, stepText, solutionLines, workMode, THEMES, CATS };
     })();

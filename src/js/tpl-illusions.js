@@ -1917,6 +1917,5 @@
           return '';
         }, { pages: P => (P.extra ? 2 : 1) });
 
-      alsoIn('Art & design', ['mach-card', 'benham-top', 'newton-spinner', 'thaumatrope', 'phenakistiscope', 'zoetrope', 'flip-book', 'barrier-grid', 'ames-room', 'hollow-dragon', HAND_ID, 'cylinder-mirror', 'anamorphic-hole', 'moire-overlays']);
       return { CAT };
     })();

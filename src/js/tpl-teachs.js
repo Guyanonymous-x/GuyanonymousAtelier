@@ -1438,10 +1438,5 @@
         }, { page: { orient: 'landscape' } });
 
       // the Teaching area
-      alsoIn('Teaching: science and technology', ['data-table-graph', 'circuit-symbols', 'lab-safety', 'design-process', 'orthographic', 'code-trace', 'chem-balancing', 'free-body', 'food-web']);
-      alsoIn('Teaching: maths sheets and charts', ['data-table-graph', 'orthographic', 'recipe-scaling']);
-      alsoIn('Teaching: arts, music and health', ['recipe-scaling', 'nutrition-compare', 'fitness-log', 'rhythm-grid', 'design-process']);
-      alsoIn('Teaching: social studies and languages', ['cause-continuity']);
-      alsoIn('Teaching: organizers and study skills', ['cause-continuity', 'design-process']);
       return { RXN: RXN_OK, atoms, CT, FBD, WEBS };
     })();

@@ -2061,7 +2061,6 @@
           render(g, D, mmView(A));
         });
 
-      alsoIn('Geometric & drawing grids', ['penrose-arcs-rhombs', 'penrose-arcs-kites', 'penrose-vertex-stars', 'pentagrid-worksheet', 'penrose-3d-blocks', 'penrose-colouring-sheet', 'robinson-worksheet', 'penrose-mandala', 'penrose-birds', 'penrose-within']);
 
       // @@TEMPLATES
       return { K: { Doc, render, mmView, pageView, fitView, pathTo, flatten, circD, polyD, lineD, segD, cr, starPts, inPoly, bbOf, clipHP, shade, mix, ramp, pat, fillWith, KINDS, rng, top, say, wrapText, below, cutStyle, sitesIn, gridRuns, gridEdges, isoD, INK, RED, BLUE, WHITE, PALS, PAL, palOf, SEED, MONO, HEADP, F, PI, PHI } };

@@ -272,7 +272,5 @@
             pBool('key', 'Answer key on the next pages', true)].map(p => Object.assign(p, { on: P => P.lfSheet === 'practice' })),
           pCol('lfCol', 'Colour', '#6c3483')],
         drawFallacies, { page: { orient: 'portrait' }, pages: pagesOf });
-      alsoIn('Teaching: reading and writing', ['logical-fallacies']);
-      alsoIn('Teaching: organizers and study skills', ['logical-fallacies']);
       return { F, FAM };
     })();

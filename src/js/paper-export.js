@@ -108,17 +108,14 @@
       showToast(`${ext === 'ai' ? 'Saved .ai (PDF-compatible)' : 'Saved PDF'}: ${count} page${count > 1 ? 's' : ''}${tiled ? ` tiled onto ${P.tile}` : ''}, true size, layers on.`);
     }
 
-    // Every template in the current category (or the search results), one page each
+    // V10: every sheet of the group of the sheet on screen, one page each, in the languages chosen
     async function paperExportBooklet() {
-      const list = paperFilteredList();
-      if (!list.length) { showToast('No templates match the current category and search.'); return; }
-      const pages = [];
-      list.forEach(tpl => { const P = getPaperParams(tpl); pages.push(paperRecordPage(tpl, P, 0)); });
-      const cat = state.paper.cat === 'all' ? 'all-templates' : state.paper.cat.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-      const meta = { title: `Atelier paper templates: ${state.paper.cat === 'all' ? 'all categories' : state.paper.cat}`, slug: `paper-booklet-${cat}`, params: '' };
+      const it = LIB.byTpl.get(currentTemplate().id), list = it.group.items.filter(x => x.type === 'sheet' && (libLangOk(x) || x === it));
+      const pages = list.map(x => paperRecordPage(x.src, getPaperParams(x.src), 0));
+      const meta = { title: `Guy's Atelier: ${it.group.name}`, slug: `paper-booklet-${it.group.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, params: '' };
       const { blob, count } = await pagesToPDFBlob(pages, meta);
       triggerBlobDownload(blob, `${meta.slug}.pdf`);
-      showToast(`Saved a ${count}-page booklet, one page per template, each at its own true size.`);
+      showToast(TX('Saved a booklet of the group “{1}”: {2} pages, one for each sheet, at true size.', TX(it.group.name), count));
     }
 
     async function paperExportPNG() {

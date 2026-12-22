@@ -354,7 +354,5 @@
         [pSel('gwWhat', 'Show', 'hello', [...KEYS.map(k => [k, (PHR[k] && PHR[k].en) || k]), ['count', 'The numbers 1 to 10']]),
           pCol('gwCol', 'Colour', '#1f618d')],
         drawWorld);
-      alsoIn('Teaching: social studies and languages', ['count-languages', 'phrases-languages', 'world-languages']);
-      alsoIn('Maths, science & technical', ['count-languages']);
       return { st, sw, plain };
     })();

@@ -38,7 +38,7 @@
         return f;
       }
       const snap = settingsSnapshot();
-      delete snap.lang; if (snap.state && snap.state.paper) snap.state.paper.vals = {};
+      delete snap.lang; if (snap.state) { delete snap.state.lib; if (snap.state.paper) snap.state.paper.vals = {}; }
       let label = '';
       if (m === 'guided' || m === 'practice') label = PATTERNS[state.patternIndex]?.name || 'Plate';
       else if (m === 'perspective') label = PERSPECTIVE_LESSONS[state.perspective.lessonIndex]?.title || 'Perspective lesson';
@@ -76,18 +76,15 @@
         if (f.lists) remapListsInVals({ [t.id]: vals }, f.lists);
         state.paper.vals[t.id] = vals;
         if (f.notes) putNotes(t.id, f.notes);
-        if (!inSection(t, state.paper.cat)) state.paper.cat = 'all';
-        state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = '';
-        state.paper.id = t.id;
-        if (state.mode !== 'paper') setStudioMode('paper');
-        selectTemplate(t.id);
+        openLibItem(LIB.byTpl.get(t.id).key);
+        buildPaperControls();
       } else {
         const snap = JSON.parse(JSON.stringify(f.snap || {}));
         if (snap.state && snap.state.paper) { delete snap.state.paper; }
-        // a page behind another door opens in Everything for this visit
-        if (snap.state && !doorAllows(snap.state.mode)) { DOOR = 'all'; applyDoor(false); }
+        if (snap.state) delete snap.state.lib;   // the list stays where it is, unless this page is not in it
         try { applySettings(snap); } catch (e) { console.error(e); showToast('Could not open that favourite: ' + e.message); return; }
       }
+      libReveal();
       showToast(`Opened ${favTitle(f)}.`);
     }
     function exportFavs() {

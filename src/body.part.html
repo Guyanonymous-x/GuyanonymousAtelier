@@ -3,8 +3,8 @@
   <!-- TOP BRASS HEADER BAR -->
   <header class="wood-panel border-b px-4 py-2 flex flex-wrap items-center justify-between gap-2 relative z-30 shrink-0 pointer-events-auto">
     <div class="flex items-center gap-3">
-      <button id="toggle-catalog-btn" class="lg:hidden brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech" title="Toggle Pattern Catalog">
-        ☰ Patterns
+      <button id="toggle-catalog-btn" class="lg:hidden brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech" title="Show or hide the library list">
+        ☰ Library
       </button>
       <div class="w-8 h-8 rounded-full border border-amber-400/60 flex items-center justify-center bg-amber-950/60 shadow-inner">
         <svg class="w-5 h-5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
@@ -16,10 +16,10 @@
       </div>
       <div>
         <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
-          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v9.3</span>
+          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v10.0</span>
         </h1>
         <p class="text-xs text-amber-100/70 hidden sm:block">
-          Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing, handwriting, maths, music, crafts and braille
+          One library of things to draw, print and make: school, art and craft, patterns, and paper for every day
         </p>
       </div>
     </div>
@@ -52,22 +52,22 @@
       </button>
     </div>
 
-    <!-- FOUR TOP-LEVEL STUDIO MODES -->
+    <!-- V10: THE FOUR SHELVES OF THE LIBRARY, AND FIGURE STUDIO -->
     <div class="flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
-      <button id="mode-guided-btn" class="brass-btn active px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
-        <span>🧭</span> Plates &amp; Drafting
+      <button data-shelf="school" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Maths, reading, languages, maps, history and the classroom (key 1)">
+        <span aria-hidden="true">🎒</span> <span>School</span>
       </button>
-      <button id="mode-perspective-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
-        <span>🏛️</span> Perspective Lessons
+      <button data-shelf="art" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Drawing, perspective, lettering, colouring, illusions and crafts (key 2)">
+        <span aria-hidden="true">🎨</span> <span>Art &amp; craft</span>
       </button>
-      <button id="mode-generators-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1">
-        <span>⚙️</span> Pattern Generators
+      <button data-shelf="patterns" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="The pattern library, Islamic patterns, sacred geometry, harmonics and curves (key 3)">
+        <span aria-hidden="true">✴️</span> <span>Patterns</span>
       </button>
-      <button id="mode-paper-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph paper, writing paper, music, craft and planning templates">
-        <span>📐</span> Paper &amp; Templates
+      <button data-shelf="paper" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph and lined paper, music, planning, games and braille (key 4)">
+        <span aria-hidden="true">📐</span> <span>Paper &amp; everyday</span>
       </button>
       <button id="mode-figure-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Figure-drawing sheets: heads, bodies, hands, feet and turnarounds (key 5)">
-        <span>🧍</span> Figure Studio
+        <span aria-hidden="true">🧍</span> <span>Figure Studio</span>
       </button>
     </div>
 
@@ -117,33 +117,21 @@
   <!-- MAIN WORKSPACE -->
   <div class="flex-1 flex overflow-hidden relative z-10 pointer-events-auto">
 
-    <!-- LEFT SIDEBAR: 60 PLATE CATALOG / PERSPECTIVE LESSONS / 8 GENERATORS -->
+    <!-- LEFT SIDEBAR: THE LIBRARY (library-ui.js) -->
     <aside id="catalog-sidebar" class="wood-panel border-r w-72 shrink-0 flex flex-col z-20 absolute lg:static inset-y-0 left-0 transform -translate-x-full lg:translate-x-0 transition-transform duration-200 pointer-events-auto">
       <div class="p-3 border-b border-amber-500/25 flex items-center justify-between">
-        <span id="sidebar-left-title" class="font-display text-xs tracking-widest uppercase text-amber-300">48 Plates</span>
-        <span id="catalog-count-badge" class="font-mono-tech text-[11px] text-amber-200/60">PLATE I–XLVIII</span>
+        <button id="lib-home-btn" type="button" class="lib-home-btn font-display" title="Open the whole library: every shelf and section">Library</button>
+        <span id="catalog-count-badge" class="font-mono-tech text-[11px] text-amber-200/60"></span>
       </div>
-
-      <!-- Search Input -->
-      <div id="plate-search-wrap" class="px-2.5 pt-2">
-        <input id="pattern-search" type="text" placeholder="Search plates (e.g. rosette, 4.8.8, Yantra)..." class="w-full bg-stone-950/80 border border-amber-500/30 rounded px-2.5 py-1 text-xs text-amber-100 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 font-mono-tech" />
-      </div>
-
-      <!-- Filter Pills -->
-      <div id="plate-filter-wrap" class="px-2.5 py-2 grid grid-cols-3 gap-1 border-b border-amber-500/20 text-[10px] font-mono-tech">
-        <button data-filter="all" class="filter-pill brass-btn active py-1 rounded">All</button>
-        <button data-filter="sacred" class="filter-pill brass-btn py-1 rounded">Sacred</button>
-        <button data-filter="classical" class="filter-pill brass-btn py-1 rounded">Classical</button>
-        <button data-filter="islamic6" class="filter-pill brass-btn py-1 rounded">6/12×</button>
-        <button data-filter="islamic8" class="filter-pill brass-btn py-1 rounded">8/16×</button>
-        <button data-filter="complex" class="filter-pill brass-btn py-1 rounded">Girih+</button>
-      </div>
-
-      <!-- Paper template search and categories (Paper mode) -->
-      <div id="paper-filter-wrap" class="hidden px-2.5 py-2 space-y-1.5 border-b border-amber-500/20">
-        <input id="paper-search" type="text" placeholder="Search templates (e.g. hex, music, calendar)..." class="w-full bg-stone-950/80 border border-amber-500/30 rounded px-2.5 py-1 text-xs text-amber-100 placeholder-amber-200/40 focus:outline-none focus:border-amber-300 font-mono-tech" aria-label="Search templates" />
-        <select id="paper-cat" class="w-full bg-stone-950 border border-amber-500/40 rounded px-2 py-1 text-xs font-mono-tech text-amber-100" aria-label="Template category"></select>
-        <div id="grade-chips" class="grade-chips hidden" role="group" aria-label="Grades"></div>
+      <div id="lib-filter" class="lib-filter">
+        <input id="lib-search" type="search" class="pp-text" placeholder="Search everything (a word or a number)" aria-label="Search the library">
+        <select id="lib-place" class="pp-select" aria-label="Section"></select>
+        <div class="lib-tools">
+          <button id="lib-tags-btn" type="button" class="brass-btn fav-small" aria-expanded="false" aria-controls="lib-tags" title="Narrow the list by kind, grade, use, season or theme">🏷 <span>Tags</span> <span id="lib-tags-n"></span></button>
+          <button id="lib-clear" type="button" class="brass-btn fav-small hidden" title="Clear the search and every tag">✕ <span>Clear</span></button>
+        </div>
+        <div id="grade-chips" class="hidden"></div>
+        <div id="lib-tags" class="lib-tags hidden"></div>
         <div id="lang-chips" class="grade-chips" role="group" aria-label="Languages of the language sheets"></div>
       </div>
 
@@ -152,6 +140,9 @@
         <!-- Populated dynamically via JS -->
       </div>
     </aside>
+
+    <!-- V10: the library page, over the drawing table -->
+    <div id="lib-page" class="lib-page hidden" role="region" aria-label="The library"></div>
 
     <!-- CENTER DRAFTING TABLE STAGE -->
     <main class="flex-1 flex flex-col p-2 sm:p-4 overflow-hidden relative">
@@ -728,8 +719,8 @@
   <div class="door-home-card">
     <button id="door-home-close" type="button" class="brass-btn door-home-close hidden" aria-label="Close">✕</button>
     <h2 id="door-home-title">Welcome to Guy&#8217;s Atelier</h2>
-    <p class="door-home-intro">Choose a door. It shows the tools and templates for what you do. You can change it at any time with the door button at the top.</p>
+    <p class="door-home-intro">Choose a door. It shows the part of the library that suits what you do. You can change it at any time with the door button at the top.</p>
     <div id="door-list" class="door-list"></div>
-    <p class="door-home-note">A template that suits several doors is behind each of them. Search always looks through every template.</p>
+    <p class="door-home-note">What suits several doors is behind each of them. Search always looks through everything.</p>
   </div>
 </div>

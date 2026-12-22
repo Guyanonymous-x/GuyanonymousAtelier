@@ -156,6 +156,8 @@
       if (state.currentStep > n - 1) { state.currentStep = Math.max(0, n - 1); state.stepProgress = 1; }
       if (typeof fitPlate === 'function' && (state.mode === 'guided' || state.mode === 'practice')) fitPlate(true);
       updateHUD();
+      LIB_UI.linked = true;
+      libReveal();
       try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* file:// may refuse */ }
       showToast('Opened the settings from the link.');
       return true;

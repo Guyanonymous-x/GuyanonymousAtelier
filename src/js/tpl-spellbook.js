@@ -121,5 +121,4 @@
           drawLetterPage(g, P, A, pg, plan.lay);
           return `${plan.pages.length} pages; ${pg.words.length} words printed and ${plan.lay.cap - pg.words.length} empty lines on this page.`;
         }, { pages: P => sbPlan(P, hwAreaH(P)).pages.length, page: { header: 'none' } });
-      alsoIn('Handwriting', ['my-spelling-book']);
     })();

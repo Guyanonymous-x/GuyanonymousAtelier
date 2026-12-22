@@ -2001,7 +2001,6 @@
           return '';
         });
 
-      alsoIn('Crafts & textiles', ['tartan', 'gingham', 'houndstooth', 'glen-check', 'argyle', 'herringbone', 'basketweave', 'weaving-draft-pattern', 'ikat', 'fair-isle-pattern', 'selbu-star', 'cross-stitch-pattern', 'polka-dots', 'paisley', 'damask']);
 
       return { look, allOver, mix, shade };
     })();

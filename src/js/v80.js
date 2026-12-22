@@ -1,9 +1,7 @@
     /**
      * V8: the doors on screen (see doors.js). The home page with its four doors, the door button at the top that brings
-     * it back, the grade chips of the I teach door, and the tools each door shows.
+     * it back, and the language chips. Since v10 a door filters the one library (library-ui.js).
      */
-    const DOOR_MODE_BTN = { 'mode-guided-btn': 'guided', 'mode-perspective-btn': 'perspective', 'mode-generators-btn': 'generators', 'mode-paper-btn': 'paper' };
-
     function showDoorHome() {
       const box = document.getElementById('door-home'), list = document.getElementById('door-list');
       if (!box || !list) return;
@@ -12,7 +10,7 @@
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'door-card' + (DOOR === d.id ? ' active' : '');
         b.innerHTML = `<span class="door-icon" aria-hidden="true">${d.icon}</span><span class="door-name">${escapeXML(d.name)}</span>` +
-          `<span class="door-desc">${escapeXML(d.desc)}</span><span class="door-count">${doorCount(d)} templates</span>`;
+          `<span class="door-desc">${escapeXML(d.desc)}</span><span class="door-count">${TX('{1} items', doorCount(d))}</span>`;
         b.addEventListener('click', () => chooseDoor(d.id));
         list.appendChild(b);
       });
@@ -29,49 +27,15 @@
       applyDoor(true);
     }
 
-    // show the door's tools and templates; moved: the door was just changed (go to its first tool and template)
-    function applyDoor(moved) {
+    // the door button's name; moved: the door was just changed (the library opens on its shelves)
+    function syncDoor() {
       const d = door();
-      Object.keys(DOOR_MODE_BTN).forEach(id => document.getElementById(id)?.classList.toggle('door-off', !doorAllows(DOOR_MODE_BTN[id], d)));
-      document.getElementById('mode-figure-btn')?.classList.toggle('door-off', !(d.figure || !d.groups));
       const lbl = document.getElementById('door-btn-label'); if (lbl) lbl.textContent = d.name;
       const ic = document.getElementById('door-btn-icon'); if (ic) ic.textContent = d.icon;
-      document.getElementById('grade-chips')?.classList.toggle('hidden', !d.grades);
-      syncGradeChips();
-      if (moved) { state.paper.cat = 'all'; state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = ''; }
-      fillPaperCategories();
-      if (moved && d.start) setStudioMode(d.start);
-      else if (!doorAllows(state.mode, d)) setStudioMode(d.start || d.modes[0]);
-      const cur = TEMPLATES.find(t => t.id === state.paper.id);
-      if (!cur || !inDoor(cur, d) || !gradeOk(cur)) { const first = paperFilteredList()[0]; if (first) state.paper.id = first.id; }
-      if (state.mode === 'paper') { setText('catalog-count-badge', `${doorCount(d)} TEMPLATES`); renderPaperCatalog(); buildPaperControls(); }
-      if (typeof syncFigureButton === 'function') syncFigureButton();
-      renderCatalogList();
-      updateHUD();
     }
-
-    function syncGradeChips() {
-      document.querySelectorAll('#grade-chips [data-band]').forEach(b => {
-        const on = GRADES_ON.includes(b.dataset.band);
-        b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-    }
-    function buildGradeChips() {
-      const box = document.getElementById('grade-chips');
-      if (!box || box.childElementCount) return;
-      const lab = document.createElement('span'); lab.className = 'grade-label'; lab.textContent = 'Grades'; box.appendChild(lab);
-      GRADE_BANDS.forEach(([band, label]) => {
-        const b = document.createElement('button');
-        b.type = 'button'; b.className = 'grade-chip'; b.dataset.band = band; b.textContent = label;
-        b.title = 'Show the templates for these grades (choose one or more; none chosen shows every grade)';
-        b.addEventListener('click', () => {
-          GRADES_ON = GRADES_ON.includes(band) ? GRADES_ON.filter(x => x !== band) : GRADES_ON.concat(band);
-          try { localStorage.setItem(GRADE_KEY, JSON.stringify(GRADES_ON)); } catch (e) { /* ignore */ }
-          syncGradeChips();
-          renderPaperCatalog();
-        });
-        box.appendChild(b);
-      });
+    function applyDoor(moved) {
+      syncDoor();
+      if (moved) openLibrary(); else renderCatalogList();
     }
 
     /* ---------- the Favourites menu (favs.js keeps the favourites) ---------- */
@@ -130,7 +94,8 @@
       // a star or a menu change redraws the stars and the menu
       document.addEventListener('atelier-favs', () => {
         renderFavMenu();
-        if (state.mode === 'paper') { const y = patternListEl ? patternListEl.scrollTop : 0; renderPaperCatalog(); if (patternListEl) patternListEl.scrollTop = y; buildPaperControls(); }
+        const y = patternListEl ? patternListEl.scrollTop : 0; renderCatalogList(); if (patternListEl) patternListEl.scrollTop = y;
+        if (state.mode === 'paper') buildPaperControls();
       });
       renderFavMenu();
     }
@@ -158,7 +123,7 @@
           TLANGS_SET = next;
           try { localStorage.setItem(TLANG_KEY, JSON.stringify(next)); } catch (e) { /* ignore */ }
           syncLangChips();
-          renderPaperCatalog();
+          renderCatalogList();
         });
         box.appendChild(b);
       });
@@ -168,10 +133,10 @@
     }
 
     function startDoors() {
-      buildGradeChips();
       buildLangChips();
       startNotes();
       startStoreWindow();
+      wireLibrary();
       wireFavourites();
       document.getElementById('screen-btn')?.addEventListener('click', openSecondScreen);
       // the lesson card stacks when the middle column is too narrow for its text and buttons side by side
@@ -180,16 +145,8 @@
       document.getElementById('door-btn')?.addEventListener('click', showDoorHome);
       document.getElementById('door-home-close')?.addEventListener('click', hideDoorHome);
       document.getElementById('door-home')?.addEventListener('keydown', e => { if (e.key === 'Escape' && DOOR) { e.stopPropagation(); hideDoorHome(); } });
-      // the number keys open only the tools behind the door
-      document.addEventListener('keydown', e => {
-        if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName || '') || e.ctrlKey || e.metaKey || e.altKey) return;
-        const m = { 1: 'guided', 2: 'perspective', 3: 'generators', 4: 'paper' }[e.key];
-        if ((m && !doorAllows(m)) || (e.key === '5' && !(door().figure || !door().groups))) e.stopImmediatePropagation();
-      }, true);
-      // a share link or saved settings that open something outside the door: show Everything for this visit
-      const cur = TEMPLATES.find(t => t.id === state.paper.id);
-      if (DOOR && (!doorAllows(state.mode) || (state.mode === 'paper' && cur && !inDoor(cur)))) DOOR = 'all';
-      applyDoor(false);
+      // the atelier opens on its library; a share link opens its page, in Everything for this visit if it is behind another door
+      if (LIB_UI.linked) { syncDoor(); libReveal(); } else applyDoor(true);
       if (!DOOR) showDoorHome();
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startDoors);

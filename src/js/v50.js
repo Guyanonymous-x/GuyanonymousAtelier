@@ -1,31 +1,4 @@
     /**
-     * V5.0: the Figure Studio button. It opens Paper & Templates filtered to the Figure drawing category.
-     */
-    function openFigureStudio() {
-      state.paper.cat = FIGURE_CAT;
-      state.paper.search = '';
-      const search = document.getElementById('paper-search'); if (search) search.value = '';
-      if (state.mode !== 'paper') setStudioMode('paper');
-      const cur = TEMPLATES.find(t => t.id === state.paper.id);
-      if (!cur || cur.cat !== FIGURE_CAT) selectTemplate(TEMPLATES.find(t => t.cat === FIGURE_CAT).id);
-      else { renderPaperCatalog(); buildPaperControls(); updateHUD(); }
-      syncFigureButton();
-    }
-    function syncFigureButton() {
-      const fig = state.mode === 'paper' && state.paper.cat === FIGURE_CAT;
-      document.getElementById('mode-figure-btn')?.classList.toggle('active', fig);
-      if (state.mode === 'paper') document.getElementById('mode-paper-btn')?.classList.toggle('active', !fig);
-      const pc = document.getElementById('paper-cat'); if (pc && pc.options.length && pc.value !== state.paper.cat) pc.value = state.paper.cat;
-    }
-    function wireV50() {
-      document.getElementById('mode-figure-btn')?.addEventListener('click', openFigureStudio);
-      document.getElementById('mode-paper-btn')?.addEventListener('click', () => { if (state.paper.cat === FIGURE_CAT) { state.paper.cat = 'all'; renderPaperCatalog(); } syncFigureButton(); });
-      document.getElementById('paper-cat')?.addEventListener('change', syncFigureButton);
-      ['mode-guided-btn', 'mode-perspective-btn', 'mode-generators-btn'].forEach(id => document.getElementById(id)?.addEventListener('click', syncFigureButton));
-      document.addEventListener('keydown', e => { if (e.key === '5' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName || '') && !e.ctrlKey && !e.metaKey && !e.altKey) openFigureStudio(); });
-    }
-
-    /**
      * V5.0 (plans 2.7 and 4.8): turn the Platonic solids in 3D, with their duals, geodesic spheres and the globe.
      * Our own small renderer: back-face test, painter's order, hidden edges dashed.
      */
@@ -132,10 +105,8 @@
         cv.addEventListener('keydown', e => { const d = { ArrowLeft: [-0.1, 0], ArrowRight: [0.1, 0], ArrowUp: [0, -0.1], ArrowDown: [0, 0.1] }[e.key]; if (!d) return; e.preventDefault(); st.yaw += d[0]; st.pitch = Math.max(-1.5, Math.min(1.5, st.pitch + d[1])); dirty = true; });
         netBtn.addEventListener('click', () => {
           close();
-          if (state.mode !== 'paper') setStudioMode('paper');
           const tpl = TEMPLATES.find(t => t.id === 'platonic-nets'); if (!tpl) return;
-          if (!inCat(tpl, state.paper.cat)) state.paper.cat = 'all';
-          setPaperParam(tpl, 'plat', st.key); selectTemplate(tpl.id); syncFigureButton();
+          setPaperParam(tpl, 'plat', st.key); openLibItem(LIB.byTpl.get(tpl.id).key); libReveal();
         });
         body.querySelector('[data-png]').addEventListener('click', () => {
           cv.toBlob(b => { if (!b) return; const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `atelier-3d-${st.key}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); });
@@ -196,6 +167,5 @@
       };
       refreshListOptions();
     }
-    wireV50();
     wire3D();
     wireLists();

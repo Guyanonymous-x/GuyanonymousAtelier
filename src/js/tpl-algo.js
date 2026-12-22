@@ -798,6 +798,5 @@
           pCol('rmCol', 'Colour', '#7d3c98')],
         drawRoman, { pages: P => ((P.rmSheet === 'practice' || (P.rmSheet === 'chart' && P.rmBlank !== 'full')) && P.key ? 2 : 1) });
 
-      alsoIn('Teaching: maths sheets and charts', ['calc-methods', 'calc-practice', 'japanese-multiplication', 'roman-numerals']);
       return { METHODS, roman, romanBig, rText };
     })();

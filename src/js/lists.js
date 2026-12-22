@@ -227,8 +227,8 @@
       saveStoredLists();
       if (reopen && tpl) {
         state.paper.vals[tpl.id] = vals;
-        if (state.mode !== 'paper') setStudioMode('paper');
-        selectTemplate(tpl.id);
+        openLibItem(LIB.byTpl.get(tpl.id).key);
+        buildPaperControls(); libReveal();
       }
       return { tpl, added, seatsId };
     }

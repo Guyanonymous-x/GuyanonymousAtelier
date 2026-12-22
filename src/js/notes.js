@@ -585,13 +585,8 @@
       if (!data || data.notes !== 1 || typeof data.tpl !== 'string' || !data.pages) { showToast('This file has no Atelier notes in it.'); return; }
       const t = TEMPLATES.find(x => x.id === data.tpl);
       if (!t) { showToast('The template of these notes is not in this version of the atelier.'); return; }
-      if (state.mode !== 'paper') setStudioMode('paper');
-      if (state.paper.id !== t.id) {
-        if (!inSection(t, state.paper.cat)) state.paper.cat = 'all';
-        state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = '';
-        if (!inDoor(t) && typeof chooseDoor === 'function') chooseDoor('all');
-        selectTemplate(t.id);
-      }
+      if (state.mode !== 'paper' || state.paper.id !== t.id) openLibItem(LIB.byTpl.get(t.id).key);
+      libReveal();
       putNotes(t.id, data.pages);
       NOTE_UI.open = true; NOTE_UI.show = true; syncNotesBars();
       showToast('Loaded the notes from the file. Undo brings back the notes that were there.');

@@ -4,155 +4,6 @@
      * ============================================================================
      */
     const patternListEl = document.getElementById('pattern-list');
-    let activeFilter = 'all';
-    let searchQuery = '';
-
-    function renderCatalogList() {
-      if (!patternListEl) return;
-      if (state.mode === 'paper') { renderPaperCatalog(); return; }
-      patternListEl.innerHTML = '';
-
-      if (state.mode === 'perspective') {
-        PERSPECTIVE_LESSONS.forEach((les, idx) => {
-          const btn = document.createElement('button');
-          const isActive = idx === state.perspective.lessonIndex;
-          btn.type = 'button';
-          btn.className = `w-full text-left p-2.5 rounded-lg border transition ${isActive ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-stone-950/50 border-amber-500/15 text-amber-100/80 hover:border-amber-400/40'}`;
-          btn.innerHTML = `
-            <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-              <span>${TX('LESSON {1}', idx + 1)}</span>
-              <span>${TX(les.tag)}</span>
-            </div>
-            <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${les.title}</div>
-            <div class="text-[11px] text-amber-100/65 truncate">${les.subtitle}</div>
-          `;
-          btn.addEventListener('click', () => {
-            state.perspective.lessonIndex = idx;
-            state.perspective.stepIndex = 4;
-            renderCatalogList();
-            updateHUD();
-            const catSidebar = document.getElementById('catalog-sidebar');
-            if (catSidebar) catSidebar.classList.add('-translate-x-full');
-          });
-          patternListEl.appendChild(btn);
-        });
-        return;
-      }
-
-      if (state.mode === 'generators' || state.mode === 'lissajous') {
-        const LISS_GROUP = 'Harmonic & parametric labs', inLiss = state.mode === 'lissajous';
-        const closeSidebar = () => { const cs = document.getElementById('catalog-sidebar'); if (cs) cs.classList.add('-translate-x-full'); };
-        const cls = on => `w-full text-left p-2.5 rounded-lg border transition ${on ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-stone-950/50 border-amber-500/15 text-amber-100/80 hover:border-amber-400/40'}`;
-        // The Lissajous Lab is one of the generators: listed first among the harmonic labs, with its ratio presets under it while it is open
-        const addLissajous = () => {
-          const btn = document.createElement('button');
-          btn.type = 'button'; btn.className = cls(inLiss);
-          btn.innerHTML = `
-            <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-              <span>〰️ LAB</span>
-              <span>HARMONIC</span>
-            </div>
-            <div class="font-display text-xs sm:text-sm font-semibold leading-snug">Lissajous Lab</div>
-            <div class="text-[11px] text-amber-100/65 truncate">Two frequencies, a phase and the figures they draw</div>
-          `;
-          btn.addEventListener('click', () => { if (!inLiss) setStudioMode('lissajous'); });
-          patternListEl.appendChild(btn);
-          if (!inLiss) return;
-          const box = document.createElement('div'); box.className = 'pl-3 space-y-1 border-l border-amber-500/30 ml-1';
-          LISSAJOUS_PRESETS.forEach(pr => {
-            const L = state.lissajous, on = pr.a === L.a && pr.b === L.b && pr.phase === L.phaseDeg, pb = document.createElement('button');
-            pb.type = 'button'; pb.className = cls(on).replace('p-2.5', 'px-2 py-1');
-            pb.innerHTML = `<div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300"><span>${pr.a} : ${pr.b}</span><span>&delta; = ${pr.phase}&deg;</span></div><div class="text-xs leading-snug">${pr.label}</div>`;
-            pb.addEventListener('click', () => { state.lissajous.a = pr.a; state.lissajous.b = pr.b; state.lissajous.phaseDeg = pr.phase; syncLissajousUI(); renderCatalogList(); closeSidebar(); });
-            box.appendChild(pb);
-          });
-          patternListEl.appendChild(box);
-        };
-        let lastGroup = null, lissDone = false;
-        GENERATORS_LIST.forEach(gen => {
-          const grp = gen.group || 'Classic generators';
-          if (grp !== lastGroup) {
-            lastGroup = grp; const hd = document.createElement('div'); hd.className = 'text-[11px] font-mono-tech uppercase tracking-wider text-amber-300/80 pt-2 pb-0.5 px-1'; hd.textContent = grp; patternListEl.appendChild(hd);
-            if (grp === LISS_GROUP && !lissDone) { addLissajous(); lissDone = true; }
-          }
-          const btn = document.createElement('button');
-          const isActive = !inLiss && gen.id === state.generators.activeId;
-          btn.type = 'button';
-          btn.className = cls(isActive);
-          btn.innerHTML = `
-            <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-              <span>${gen.code}</span>
-              <span>${TX('PARAMETRIC')}</span>
-            </div>
-            <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${gen.name}</div>
-            <div class="text-[11px] text-amber-100/65 truncate">${gen.subtitle}</div>
-          `;
-          btn.addEventListener('click', () => {
-            state.generators.activeId = gen.id;
-            state.generators.stepIndex = 4;
-            if (state.mode !== 'generators') setStudioMode('generators');
-            syncGeneratorGroupVisibility();
-            renderCatalogList();
-            updateHUD();
-            closeSidebar();
-          });
-          patternListEl.appendChild(btn);
-        });
-        if (!lissDone) addLissajous();
-        // V8 (Dave): every pattern generator in the atelier, those of the Paper & Templates lists too; choosing one opens it there
-        PATTERN_TEMPLATE_GROUPS.forEach(c => {
-          const ts = TEMPLATES.filter(t => t.cat === c && !t.lang);
-          if (!ts.length) return;
-          const hd = document.createElement('div'); hd.className = 'text-[11px] font-mono-tech uppercase tracking-wider text-amber-300/80 pt-2 pb-0.5 px-1'; hd.textContent = c; patternListEl.appendChild(hd);
-          ts.forEach(t => {
-            const btn = document.createElement('button');
-            btn.type = 'button'; btn.className = cls(false);
-            btn.innerHTML = `
-            <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-              <span>${TX('No. {1}', t.n)}</span>
-              <span>${TX('TEMPLATE')}</span>
-            </div>
-            <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${escapeXML(t.name)}</div>`;
-            btn.addEventListener('click', () => {
-              state.paper.cat = inSection(t, state.paper.cat) ? state.paper.cat : 'all';
-              state.paper.search = ''; const ps = document.getElementById('paper-search'); if (ps) ps.value = '';
-              state.paper.id = t.id;
-              setStudioMode('paper');
-              selectTemplate(t.id);
-            });
-            patternListEl.appendChild(btn);
-          });
-        });
-        return;
-      }
-
-      const q = searchQuery.trim().toLowerCase();
-      PATTERNS.forEach((p, idx) => {
-        if (activeFilter !== 'all' && p.category !== activeFilter) return;
-        if (q) {
-          const hay = `${p.plate} ${p.name} ${p.subtitle} ${p.defaultFold}`.toLowerCase();
-          if (!hay.includes(q)) return;
-        }
-        const btn = document.createElement('button');
-        const isActive = idx === state.patternIndex;
-        btn.type = 'button';
-        btn.className = `w-full text-left p-2.5 rounded-lg border transition ${isActive ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-stone-950/50 border-amber-500/15 text-amber-100/80 hover:border-amber-400/40'}`;
-        btn.innerHTML = `
-          <div class="flex items-center justify-between text-[11px] font-mono-tech text-amber-300 mb-0.5">
-            <span>${TX('PLATE {1}', p.plate)}</span>
-            <span>${p.defaultFold}-FOLD</span>
-          </div>
-          <div class="font-display text-xs sm:text-sm font-semibold leading-snug">${p.name}</div>
-          <div class="text-[11px] text-amber-100/65 truncate">${p.subtitle}</div>
-        `;
-        btn.addEventListener('click', () => {
-          selectPattern(idx);
-          const catSidebar = document.getElementById('catalog-sidebar');
-          if (catSidebar) catSidebar.classList.add('-translate-x-full');
-        });
-        patternListEl.appendChild(btn);
-      });
-    }
 
     function syncGeneratorGroupVisibility() {
       const id = state.generators.activeId;
@@ -224,11 +75,8 @@
       if (playIcon) playIcon.textContent = '▶';
       if (playLabel) playLabel.textContent = 'Animate';
 
-      document.getElementById('mode-guided-btn')?.classList.toggle('active', newMode === 'guided' || newMode === 'practice');
       const zoomBar = document.getElementById('plate-zoom-bar');
       if (zoomBar) zoomBar.style.display = (newMode === 'guided' || newMode === 'practice') ? 'flex' : 'none';
-      document.getElementById('mode-perspective-btn')?.classList.toggle('active', newMode === 'perspective');
-      document.getElementById('mode-generators-btn')?.classList.toggle('active', newMode === 'generators' || newMode === 'lissajous');
 
       document.getElementById('submode-guided')?.classList.toggle('active', newMode === 'guided');
       document.getElementById('submode-practice')?.classList.toggle('active', newMode === 'practice');
@@ -236,8 +84,6 @@
       const isPlateMode = (newMode === 'guided' || newMode === 'practice');
       document.getElementById('plate-submode-bar')?.classList.toggle('hidden', !isPlateMode);
       document.getElementById('practice-toolbar')?.classList.toggle('hidden', newMode !== 'practice');
-      document.getElementById('plate-search-wrap')?.classList.toggle('hidden', !isPlateMode);
-      document.getElementById('plate-filter-wrap')?.classList.toggle('hidden', !isPlateMode);
       document.getElementById('geometry-variations-panel')?.classList.toggle('hidden', !isPlateMode);
 
       applyPaperModeUI(newMode === 'paper');
@@ -245,47 +91,13 @@
       document.getElementById('generators-controls-panel')?.classList.toggle('hidden', newMode !== 'generators');
       document.getElementById('lissajous-controls-panel')?.classList.toggle('hidden', newMode !== 'lissajous');
 
-      const leftTitle = document.getElementById('sidebar-left-title');
-      const countBadge = document.getElementById('catalog-count-badge');
-      if (newMode === 'paper') {
-        // titles set by applyPaperModeUI
-      } else if (newMode === 'perspective') {
-        if (leftTitle) leftTitle.textContent = 'Perspective Atelier';
-        if (countBadge) countBadge.textContent = '6 LESSONS';
-      } else if (newMode === 'generators' || newMode === 'lissajous') {
-        if (leftTitle) leftTitle.textContent = 'Pattern Generators';
-        if (countBadge) countBadge.textContent = `${GENERATORS_LIST.length + 1 + TEMPLATES.filter(t => PATTERN_TEMPLATE_GROUPS.includes(t.cat) && !t.lang).length} GENERATORS`;
-      } else {
-        if (leftTitle) leftTitle.textContent = `${PATTERNS.length} Plates`;
-        if (countBadge) countBadge.textContent = `PLATE I–${toRoman(PATTERNS.length)}`;
-      }
-
       if (newMode === 'generators') syncGeneratorGroupVisibility();
       renderCatalogList();
       updateHUD();
     }
 
-    document.getElementById('mode-guided-btn')?.addEventListener('click', () => setStudioMode('guided'));
-    document.getElementById('mode-perspective-btn')?.addEventListener('click', () => setStudioMode('perspective'));
-    document.getElementById('mode-generators-btn')?.addEventListener('click', () => setStudioMode('generators'));
-    document.getElementById('mode-paper-btn')?.addEventListener('click', () => setStudioMode('paper'));
-
     document.getElementById('submode-guided')?.addEventListener('click', () => setStudioMode('guided'));
     document.getElementById('submode-practice')?.addEventListener('click', () => setStudioMode('practice'));
-
-    document.querySelectorAll('.filter-pill').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeFilter = btn.dataset.filter || 'all';
-        renderCatalogList();
-      });
-    });
-
-    document.getElementById('pattern-search')?.addEventListener('input', e => {
-      searchQuery = e.target.value || '';
-      renderCatalogList();
-    });
 
     // Step Navigation & Playback
     function stepBy(delta) {
@@ -619,6 +431,8 @@
       updateHUD();
     }
 
+    // V10: the presets the old list showed under the lab, after the menu's own
+    { const sel = document.getElementById('liss-preset-select'); if (sel) { const og = document.createElement('optgroup'); og.label = 'More presets'; LISSAJOUS_PRESETS.forEach(pr => { const v = `${pr.a},${pr.b},${pr.phase}`; if ([...(sel.options || [])].some(o => o.value === v)) return; const o = document.createElement('option'); o.value = v; o.textContent = `${pr.label.replace(/ \(.*$/, '')} (${pr.phase}°)`; og.appendChild(o); }); sel.appendChild(og); } }
     document.getElementById('liss-preset-select')?.addEventListener('change', e => {
       const parts = String(e.target.value || '3,4,45').split(',').map(Number);
       state.lissajous.a = parts[0] || 3;
