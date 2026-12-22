@@ -586,7 +586,10 @@
       if (!data || data.notes !== 1 || typeof data.tpl !== 'string' || !data.pages) { showToast('This file has no Atelier notes in it.'); return; }
       const t = TEMPLATES.find(x => x.id === mergedInto(data.tpl));
       if (!t) { showToast('The template of these notes is not in this version of the atelier.'); return; }
-      if (state.mode !== 'paper' || state.paper.id !== t.id) openLibItem(LIB.byTpl.get(t.id).key);
+      // notes of a sheet that was merged into this one: show the page they were drawn on
+      const merged = t.id !== data.tpl;
+      if (merged) state.paper.vals[t.id] = Object.assign({}, state.paper.vals[t.id], upgradeSheet(data.tpl, {}).vals);
+      if (merged || state.mode !== 'paper' || state.paper.id !== t.id) openLibItem(LIB.byTpl.get(t.id).key);
       libReveal();
       putNotes(t.id, data.pages);
       NOTE_UI.open = true; NOTE_UI.show = true; syncNotesBars();
