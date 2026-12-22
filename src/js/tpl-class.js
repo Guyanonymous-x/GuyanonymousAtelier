@@ -218,9 +218,9 @@
       /* ---------- 306 seating chart ---------- */
       function shuffled(arr, seed) { const a = arr.slice(), r = makeRng(seed || 1); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
       defTemplate(306, 'seating-chart', 'Seating chart', CLASS_CAT,
-        'Desks in rows, pairs, groups or a U, with the board and teacher’s desk at the front. Names go in as listed, shuffled, or the desks are left blank to write in.',
-        NAME_PARAMS.concat(CLASS_INFO, [pSel('layout', 'Layout', 'rows', [['rows', 'Rows'], ['pairs', 'Pairs'], ['pods', 'Groups'], ['u', 'U-shape']]), pInt('dRows', 'Rows of desks', 5, 1, 12), pInt('dCols', 'Desks across', 6, 1, 14),
-          pSel('pod', 'Group size', '4', [['4', '4'], ['6', '6']]), pSel('fill', 'Names', 'order', [['order', 'In list order'], ['shuffle', 'Shuffled'], ['blank', 'Blank desks']]), pInt('seed', 'Shuffle number', 1, 1, 9999),
+        'Desks in rows, pairs, groups or a U, or shared desks and tables of 24 kinds (two-student desks, round, square, library, trapezoid, rainbow and kidney tables), with the board and teacher’s desk at the front. Names go in as listed, shuffled, or the seats are left blank to write in.',
+        NAME_PARAMS.concat(CLASS_INFO, [Object.assign(pSel('layout', 'Layout', 'rows', [['rows', 'Rows'], ['pairs', 'Pairs'], ['pods', 'Groups'], ['u', 'U-shape'], ['tables', 'Shared desks and tables']]), { rebuild: true })], SEATS10.PARAMS, [Object.assign(pInt('dRows', 'Rows of desks', 5, 1, 12), { show: P => P.layout !== 'tables' }), Object.assign(pInt('dCols', 'Desks across', 6, 1, 14), { show: P => P.layout !== 'tables' }),
+          Object.assign(pSel('pod', 'Group size', '4', [['4', '4'], ['6', '6']]), { show: P => P.layout === 'pods' }), pSel('fill', 'Names', 'order', [['order', 'In list order'], ['shuffle', 'Shuffled'], ['blank', 'Blank desks']]), pInt('seed', 'Shuffle number', 1, 1, 9999),
           pText('front', 'Front of the room', 'Board'), pSel('door', 'Door', 'right', [['left', 'Front left'], ['right', 'Front right'], ['none', 'Not shown']]), pBool('teacherDesk', 'Teacher’s desk', true)]),
         (g, P, A0) => {
           const arrange = list => P.fill === 'blank' ? [] : P.fill === 'shuffle' ? shuffled(list, P.seed) : list;
@@ -235,6 +235,7 @@
           let top = fy + fh + 4;
           if (P.teacherDesk) { const tw = Math.min(40, A.w * 0.22), tx = P.door === 'left' ? A.x + A.w - tw : A.x; g.rect(tx, top, tw, 9, o); g.text('Teacher', tx + tw / 2, top + 4.5, { size: 2.8, align: 'center', base: 'middle', c: P.textCol }); top += 13; }
           const R = { x: A.x, y: top, w: A.w, h: A.y + A.h - top }, desks = [];
+          if (P.layout === 'tables') return noteInfo(namesFor(P), SEATS10.draw(g, P, R, all.length, names));
           if (P.layout === 'u') {
             const n = Math.max(3, P.dCols), m = Math.max(2, P.dRows), dw = R.w / (n + 2), dh = Math.min(R.h / (m + 1.5), dw * 0.62);
             for (let i = 0; i < m; i++) desks.push([R.x, R.y + i * dh * 1.08, dw, dh]);

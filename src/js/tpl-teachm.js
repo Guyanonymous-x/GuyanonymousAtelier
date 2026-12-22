@@ -218,7 +218,7 @@
       }
       defTemplate(429, 'geoboard-dots', 'Geoboard dot paper', CAT,
         'Geoboard recording paper for when there are no geoboards or elastic bands: 5 by 5 or 11 by 11 square boards, an isometric (triangle) board, or a circle of 12 pegs with a centre peg. Students join the dots to make shapes, then find the area and perimeter.',
-        [pSel('gbKind', 'Board', 'sq5', [['sq5', 'Square, 5 by 5 pegs'], ['sq11', 'Square, 11 by 11 pegs'], ['iso', 'Isometric (triangles)'], ['circle', 'Circle of 12 pegs and a centre']]),
+        [pSel('gbKind', 'Kind of geoboard', 'sq5', [['sq5', 'Square, 5 by 5 pegs'], ['sq11', 'Square, 11 by 11 pegs'], ['iso', 'Isometric (triangles)'], ['circle', 'Circle of 12 pegs and a centre']]),
           pSel('gbPer', 'Boards per page', '4', [['1', '1'], ['2', '2'], ['4', '4'], ['6', '6'], ['9', '9']]),
           pSel('gbUnder', 'Under each board', 'area', [['none', 'Nothing'], ['name', 'A line to name the shape'], ['area', 'Lines for area and perimeter']]),
           pBool('gbLines', 'Faint lines between the pegs', false), pBool('gbName', 'Name and date line', true), PRINT_TIPS.param()],

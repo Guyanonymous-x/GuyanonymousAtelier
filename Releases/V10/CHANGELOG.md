@@ -13,6 +13,22 @@ v10 puts everything into **one library**. Before, plates, lessons, generators an
 - **The doors stay:** I teach, I make art, Paper, and Everything. Each shows the part of the library that suits it, and lists what the search finds behind the other doors.
 - **Grades** were added to 37 school sheets that had none, among them handwriting, spelling, word games and long division.
 
+## New sheets
+Fourteen new sheets, numbers 905 to 918, and two older ones that do much more:
+
+- **Read it all first** (905): a page of instructions with a surprise in the last one, for five grade levels.
+- **People bingo** (906): an ice-breaker for the first week. Every card in the set is different.
+- **Consent lessons** (907 to 911): five levels from kindergarten to grade 12, each with a student page and a teacher page, and help lines for Canada, the US or the UK. Every web address and phone number was checked in December 2026.
+- **Class rules puzzle** (912): a jigsaw with one piece for each rule, on one page or as large pieces for the wall.
+- **Advice book for new students** (913): students draw themselves, their advice, and what following it looks like.
+- **Feelings chart** (914): 9 to 63 faces and words for four grade levels, with a daily check-in page.
+- **Box and grid maker** (915): storyboards, vocabulary charts, exit tickets, cards and more, in any number and size.
+- **Square matching puzzles** (916): cut out the cards and place them so that every side matches. 16 sets, four levels, and one answer each.
+- **Calendar to build** (917): a 12-sided ball or a three-sided desk stand, for any year.
+- **Time booklet** (918): clocks, the 24-hour clock, dates and how much time has passed, with answers.
+- **Certificates** (372): 16 ready certificates, new borders in any colour, seals, a choice of lettering, and a different reason for each person. "Simple certificate" is the one from version 9.
+- **Seating chart** (306): shared desks and tables of 24 kinds, such as two-student desks, round, library, trapezoid, rainbow and kidney tables. The atelier places them in the room and puts a name at every seat. Rows, pairs, groups and the U-shape are as before.
+
 ## Six duplicates merged
 Nothing was lost: each one's settings are now in the one that stays.
 

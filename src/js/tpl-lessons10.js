@@ -201,6 +201,8 @@
         { key: "g1012", grades: "Grades 10 to 12", side: 5,
           squares: ["has a plan for next year", "has no plan yet and is fine with that", "has had a job or volunteer role", "has read a book that changed their opinion", "can cook three different meals", "has given a speech", "would rather start a business than work for one", "can recommend a documentary", "has learned something from a mistake this month", "speaks or is learning another language", "has written to a company, politician or newspaper", "has a skill they taught themselves", "follows the news every day", "has mentored or tutored someone", "would live in another country for a year", "has a strong opinion about breakfast", "can explain a scientific idea in one minute", "has made something they are proud of", "has changed a course or a plan", "prefers a deadline to an open schedule", "keeps a journal, sketchbook or planner", "has organized an event", "can name a historical figure they would like to meet", "plays or follows a less common sport", "has a study method that works", "would choose a time machine over a teleporter", "would choose a teleporter over a time machine", "has visited a museum or gallery this year", "can play a song on an instrument", "has solved a problem with math outside school", "has tried meditation or yoga", "likes public transit", "has debated a topic from the side they disagree with", "knows basic first aid", "has designed a poster, website or logo", "has a favourite quotation", "has grown, built or sewn something useful", "can explain a news story from this week", "prefers working in a team", "prefers working alone", "has gone outside to look at the night sky this month", "has a favourite place to think", "has asked for advice and followed it", "can describe their ideal workday", "has finished something they wanted to quit", "has written code, a story or music", "can name a teacher who made a difference", "has read a contract or an agreement to the end", "wants to learn a trade or hands-on skill", "has an unusual talent"] }
       ];
+      // things a classmate does on the spot; they are mixed in with the squares of the grade level
+      const ACTS = { k1: ["will hop five times with you", "can make a silly face", "will clap a beat with you", "can stand on one foot"], g23: ["will do five jumping jacks with you", "will hum a tune for you", "can make you laugh without touching you", "will do a silly dance for ten seconds", "can balance on one foot for 20 seconds"], other: ["will do ten jumping jacks with you", "will sing or hum a line of a song for you", "can make you laugh without touching you", "will do a dance move for ten seconds", "can balance on one foot, eyes closed, for 10 seconds", "was born in the month just before or after yours"] };
       const K = KIT, levelOf = P => LEVELS.find(l => l.key === P.level) || LEVELS[2];
       const own = P => String(P.own || '').split(/\n+/).map(s => s.trim()).filter(Boolean).slice(0, 200);
       const freeMiddle = (P, side) => P.free && side % 2 === 1;
@@ -209,8 +211,8 @@
       // deals from a shuffled pile, so all squares are used about equally often, and no two cards of a set are the same
       let kept = { key: '', cards: [] };
       function deal(P) {
-        const L = levelOf(P), side = +P.side || L.side, mine = own(P), pool = mine.length && P.mix === 'only' ? mine.map(s => [s, true]) : L.squares.map(s => [s, false]).concat(mine.map(s => [s, true]));
-        const need = side * side - (freeMiddle(P, side) ? 1 : 0), count = cardCount(P), key = JSON.stringify([P.level, side, need, count, P.set, P.mix, mine]);
+        const L = levelOf(P), side = +P.side || L.side, mine = own(P), pool = mine.length && P.mix === 'only' ? mine.map(s => [s, true]) : L.squares.concat(P.acts ? ACTS[L.key] || ACTS.other : []).map(s => [s, false]).concat(mine.map(s => [s, true]));
+        const need = side * side - (freeMiddle(P, side) ? 1 : 0), count = cardCount(P), key = JSON.stringify([P.level, side, need, count, P.set, P.mix, P.acts, mine]);
         if (kept.key === key) return kept.cards;
         const next = K.rng(P.set * 7919 + L.squares.length * 31 + side), cards = [], seen = new Set(); let pile = [], tries = 0;
         while (cards.length < count) {
@@ -228,7 +230,7 @@
         kept = { key, cards }; return cards;
       }
       defTemplate(906, 'people-bingo', 'People bingo (find someone who…)', 'Games & puzzles',
-        'An ice-breaker: students look for a classmate who fits each square and collect a signature. Every card in the set is different. Five grade levels, your own squares, and a card with a name on it for each student on your class list.',
+        'An ice-breaker: students look for a classmate who fits each square and collect a signature. Every card in the set is different. Five grade levels, some “do it now” squares, your own squares, and a card with a name on it for each student on your class list.',
         [pSel('level', 'Grade level', 'g46', LEVELS.map(l => [l.key, l.grades])), pSel('side', 'Squares on a card', '0', [['0', 'The usual number for the grade'], ['3', '3 × 3'], ['4', '4 × 4'], ['5', '5 × 5']]),
           Object.assign(pSel('who', 'Cards to print', 'number', [['number', 'A number of cards'], ['list', 'One for each name on a class list']]), { rebuild: true }),
           Object.assign(pInt('cards', 'Number of cards', 24, 1, 40), { on: P => P.who !== 'list' }),
@@ -236,7 +238,7 @@
           Object.assign({}, NAME_PARAMS[2], { on: P => P.who === 'list' }), Object.assign({}, NAME_PARAMS[3], { on: P => P.who === 'list' }),
           pInt('set', 'Set number (another number: all new cards)', 1, 1, 9999),
           pSel('signs', 'One person may sign', '1', [['1', 'One square on a card'], ['2', 'Two squares on a card (small classes)'], ['0', 'As many squares as fit them']]),
-          pBool('free', 'Free square in the middle', true), Object.assign(pText('own', 'Your own squares (one per line)', ''), { multi: true }),
+          pBool('free', 'Free square in the middle', true), Object.assign(pBool('acts', 'Some “do it now” squares', true), { on: P => !(P.mix === 'only' && own(P).length) }), Object.assign(pText('own', 'Your own squares (one per line)', ''), { multi: true }),
           Object.assign(pSel('mix', 'Your own squares', 'add', [['add', 'Mixed with the ready-made squares'], ['only', 'Only these']]), { on: P => own(P).length > 0 }), K.LOOK],
         (g, P, A, pageIdx) => {
           const L = levelOf(P), side = +P.side || L.side, C = K.tone(P), cards = deal(P), card = cards[pageIdx % cards.length].slice(), u = Math.min(1.4, A.w / 180, A.h / 250), mid = (side * side - 1) / 2;

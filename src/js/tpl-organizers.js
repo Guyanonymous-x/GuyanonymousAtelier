@@ -589,12 +589,14 @@
         }
       }
       defTemplate(372, 'award-certificate', 'Award certificate', ORG_CAT,
-        'An ornamental border, a title, “presented to” with the name (one certificate for each student on a class list, or blank), what it is for, and date and signature lines.',
-        NAME_PARAMS.filter(p => p.k !== 'blankRows').concat([pText('certTitle', 'Title', 'Certificate of Achievement'), pText('presented', 'Line above the name', 'This certificate is proudly presented to'), pText('reason', 'For', 'for outstanding effort and a positive attitude'),
-          pSel('border', 'Border', 'stars', [['stars', 'Stars'], ['circles', 'Rings'], ['chevron', 'Zigzag'], ['plain', 'Plain double line']]), pCol('certCol', 'Border colour', '#b08a2e'), pText('sig1', 'Signature line 1', 'Teacher'), pText('sig2', 'Signature line 2', 'Date')]),
+        'A certificate for each student on a class list, or blank: 16 ready certificates or your own words, nine borders in any colour, a seal, and lines for the date and signatures.',
+        [Object.assign(pSel('start', 'Start with (fills in the settings below)', 'simple', CERT10.START), { fills: CERT10.fills })].concat(NAME_PARAMS.filter(p => p.k !== 'blankRows'), [pText('certTitle', 'Title', 'Certificate of Achievement'), pText('presented', 'Line above the name', 'This certificate is proudly presented to'), pText('reason', 'For', 'for outstanding effort and a positive attitude'),
+          pSel('border', 'Border', 'stars', [['stars', 'Stars'], ['circles', 'Rings'], ['chevron', 'Zigzag'], ['plain', 'Plain double line']].concat(CERT10.BORDER_OPTS)), pCol('certCol', 'Border colour', '#b08a2e'), pText('sig1', 'Signature line 1', 'Teacher'), pText('sig2', 'Signature line 2', 'Date')], CERT10.PARAMS),
         (g, P, A, local, { pageIdx }) => {
           const names = namesFor(P, { noBlanks: true }).filter(Boolean), nm = names.length ? names[pageIdx] || '' : '';
-          certBorder(g, P, A.x, A.y, A.w, A.h, P.border, P.certCol);
+          const own = CERT10.BORDERS[P.border], many = names.length ? `${names.length} certificates.` : 'One certificate (choose a class list to make one for each student).';
+          if (P.start !== 'simple') { if (!own) certBorder(g, P, A.x, A.y, A.w, A.h, P.border, P.certCol); return CERT10.draw(g, P, A, nm, own ? null : { inside: 24 }) ? TX('{1} The words were made smaller to fit.', TX(many)) : many; }
+          if (own) CERT10.border(g, P, A); else certBorder(g, P, A.x, A.y, A.w, A.h, P.border, P.certCol);
           const cx = A.x + A.w / 2, iw = A.w - 50; let y = A.y + A.h * 0.24;
           fitText(g, P.certTitle || '', cx, y, iw, { size: 13, bold: true, align: 'center', c: P.textCol }); y += A.h * 0.13;
           fitText(g, P.presented || '', cx, y, iw, { size: 5, italic: true, align: 'center', c: P.textCol }); y += A.h * 0.14;
@@ -603,7 +605,7 @@
           const L = wrap(g, P.reason || '', iw * 0.85, 5); L.forEach((l, k) => g.text(l, cx, y + k * 7, { size: 5, align: 'center', c: P.textCol }));
           const sy = A.y + A.h * 0.84;
           [[P.sig1, cx - iw * 0.27], [P.sig2, cx + iw * 0.27]].forEach(([t, sx]) => { if (!t) return; g.line(sx - iw * 0.18, sy, sx + iw * 0.18, sy, { c: P.textCol, w: 0.3 }); g.text(t, sx, sy + 5, { size: 3.6, align: 'center', c: P.textCol }); });
-          return names.length ? `${names.length} certificates.` : 'One certificate (choose a class list to make one for each student).';
+          return many;
         }, { page: { orient: 'landscape' }, pages: P => Math.max(1, namesFor(P, { noBlanks: true }).filter(Boolean).length) });
 
       /* ---------- 373 task cards ---------- */

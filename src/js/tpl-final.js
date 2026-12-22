@@ -389,7 +389,7 @@
       });
     defTemplate(140, 'board-diagrams', 'Chess / Go / draughts diagram paper', 'Games & puzzles',
       'Blank boards with coordinates for recording positions: chess and draughts (8 × 8), Go (9, 13 or 19 lines with star points), with move lines beside each.',
-      [pSel('game', 'Board', 'chess', [['chess', 'Chess (8 × 8, a–h, 1–8)'], ['drafts10', 'International draughts (10 × 10)'], ['go9', 'Go 9 × 9'], ['go13', 'Go 13 × 13'], ['go19', 'Go 19 × 19']]), pInt('boards', 'Boards per page', 6, 1, 12), pBool('shade', 'Shade dark squares', true), pBool('moveLines', 'Lines for notes beside each board', true)],
+      [pSel('game', 'Game board', 'chess', [['chess', 'Chess (8 × 8, a–h, 1–8)'], ['drafts10', 'International draughts (10 × 10)'], ['go9', 'Go 9 × 9'], ['go13', 'Go 13 × 13'], ['go19', 'Go 19 × 19']]), pInt('boards', 'Boards per page', 6, 1, 12), pBool('shade', 'Shade dark squares', true), pBool('moveLines', 'Lines for notes beside each board', true)],
       (g, P, A) => {
         const go = /^go/.test(P.game), n = go ? +P.game.slice(2) : P.game === 'chess' ? 8 : 10;
         fillCells(A, P.boards, P.boards <= 2 ? 1 : 2, 6).forEach(c => {

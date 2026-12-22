@@ -5,7 +5,7 @@ import glob, os, re, subprocess, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOT_PAGES = ('P.net', 'w3.org', 'purl.org', 'daisy.org/ns', 'inkscape.org/namespaces')     # names of file formats, not pages to visit
-NUMBER_PAGES = ['https://kidshelpphone.ca/text/', 'https://jeunessejecoute.ca/', 'https://www.childhelphotline.org/', 'https://www.loveisrespect.org/', 'https://www.crisistextline.org/', 'https://www.crisistextline.org/es/', 'https://www.childline.org.uk/', 'https://rapecrisis.org.uk/']
+NUMBER_PAGES = ['https://kidshelpphone.ca/need-help-now-text-us/', 'https://jeunessejecoute.ca/', 'https://www.childhelphotline.org/', 'https://www.loveisrespect.org/', 'https://www.crisistextline.org/', 'https://www.crisistextline.org/es/', 'https://www.childline.org.uk/', 'https://rapecrisis.org.uk/']
 SITE = re.compile(r'(?<![\w@.])(?:https?://)?(?:[A-Za-z0-9-]+\.)+(?:com|org|ca|net|edu|gov|io|uk)(?:/[\w./#%?=&-]*)?(?!\w)')
 PHONE = re.compile(r'(?<![\d.])(?:(?:1[- ])?\d{3}[- ]\d{3}[- ]\d{4}|0\d{3} (?:\d{3} )?\d{4})(?!\d)')
 TEXT_NO = re.compile(r'\b([A-Z]{4,}) (?:to|au|al) (\d{5,6})\b')
