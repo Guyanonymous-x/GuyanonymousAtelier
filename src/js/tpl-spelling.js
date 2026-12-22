@@ -355,7 +355,8 @@
         (g, P, A0, local, { pageIdx }) => {
           const cw = crossword(P); if (!cw.placed.length) return emptySheet(g, P, A0);
           const key = isKey(P, pageIdx), A = top(g, P, A0, key ? '(answer key)' : ''), across = cw.placed.filter(p => p.dx).sort((a, b) => a.n - b.n), down = cw.placed.filter(p => p.dy).sort((a, b) => a.n - b.n);
-          const clueLines = Math.max(across.length, down.length) + 1, clueH = Math.min(A.h * 0.42, clueLines * 6 + 8 + (P.wordBank ? 12 : 0));
+          const more = p => (P.cwSource === 'defs' ? INDIG.after(P.list, p.shown, true) : ''), deep = cw.placed.some(p => more(p)); // the people a word came from follow its meaning, on as many lines as they need
+          const clueLines = Math.max(across.length, down.length) + 1, clueH = Math.min(A.h * (deep ? 0.52 : 0.42), clueLines * (deep ? 13 : 6) + 8 + (P.wordBank ? 12 : 0));
           const cell = Math.min(A.w / cw.cols, (A.h - clueH - 4) / cw.rows, 11), gx = A.x + (A.w - cell * cw.cols) / 2, gy = A.y + 1;
           cw.grid.forEach((ch, k) => {
             const [x, y] = k.split(',').map(Number), px = gx + (x - cw.x0) * cell, py = gy + (y - cw.y0) * cell;
@@ -364,7 +365,14 @@
             if (key) g.text(ch, px + cell / 2, py + cell * 0.6, { size: cell * 0.55, align: 'center', base: 'middle', c: '#c0392b' });
           });
           let y = gy + cell * cw.rows + 7; const half = A.w / 2, lh = Math.min(6, (A.y + A.h - y - (P.wordBank ? 12 : 0)) / clueLines);
-          [[across, 'Across'], [down, 'Down']].forEach(([list, head], c) => {
+          if (deep) {
+            const room = A.y + A.h - y - (P.wordBank ? 12 : 0), rowsOf = (p, s) => { const out = []; let cur = ''; `${p.clue}${more(p)} (${p.w.length})`.split(' ').forEach(t => { if (cur && rawW(g, cur + ' ' + t, s) > half - 12) { out.push(cur); cur = t; } else cur = cur ? cur + ' ' + t : t; }); return out.concat(cur); };
+            let s = 3.4; const tall = list => list.reduce((t, p) => t + rowsOf(p, s).length * s * 1.25 + s * 0.45, s * 1.9); while (s > 1.6 && Math.max(tall(across), tall(down)) > room) s -= 0.1;
+            [[across, 'Across'], [down, 'Down']].forEach(([list, head], c) => {
+              const x = A.x + c * half; let ty = y; g.text(head, x, ty, { size: 3.8, bold: true, c: P.textCol }); ty += s * 1.9;
+              list.forEach(p => { g.text(`${p.n}.`, x + 6, ty, { size: s, align: 'right', c: P.textCol }); rowsOf(p, s).forEach(t => { g.text(I18N.mark(t), x + 8, ty, { size: s, c: P.textCol }); ty += s * 1.25; }); ty += s * 0.45; });
+            });
+          } else [[across, 'Across'], [down, 'Down']].forEach(([list, head], c) => {
             const x = A.x + c * half; g.text(head, x, y, { size: 3.8, bold: true, c: P.textCol });
             list.forEach((p, i) => { const ty = y + (i + 1) * lh; g.text(`${p.n}.`, x + 6, ty, { size: Math.min(3.4, lh * 0.65), align: 'right', c: P.textCol });
               if (p.clue) fitText(g, `${p.clue} (${p.w.length})`, x + 8, ty, half - 12, { size: Math.min(3.4, lh * 0.65), c: P.textCol }); else g.line(x + 8, ty + 0.6, x + half - 6, ty + 0.6, { c: P.ink, w: 0.15 }); });
@@ -395,7 +403,7 @@
       const WF_GRID = { 8: [2, 4], 12: [3, 4], 20: [4, 5] };
       function wfPairs(P) {
         if (P.wfBack === 'pairs') return String(P.wfText || '').split(/\n+/).map(l => { const m = /^\s*([^:=]+?)\s*[:=]\s*(.*)$/.exec(l); return m ? [m[1].trim(), m[2].trim()] : [l.trim(), '']; }).filter(p => p[0]);
-        return wordsFor(P).map(w => [w, P.wfBack === 'defs' ? wordCollDef(P, w) : '']);
+        return wordsFor(P).map(w => [w, P.wfBack === 'defs' ? wordCollDef(P, w) + INDIG.after(P.list, w) : '']);
       }
       defTemplate(337, 'word-flash-cards', 'Word flash cards (double-sided)', SPELL_CAT,
         'The word on the front and, behind it, its meaning, the word in cursive, or lines to write a sentence. Pages alternate front and back, mirrored so each back lands behind its front: print double-sided or copy 1-sided to 2-sided.',
@@ -419,7 +427,8 @@
             } else if (P.wfBack === 'cursive') { const ww = hwWord(w, 'cursive', cs).w + 0.5, u = uC; hwDrawWord(g, P, w, 'cursive', cs, x + (cw - ww * u) / 2, y + ch / 2 + u * 0.5, u, 'solid', { col: P.textCol || '#111111', w: Math.max(0.3, u * 0.1) }); }
             else if ((P.wfBack === 'pairs' || P.wfBack === 'defs') && meaning) {
               const words = meaning.split(/\s+/), lines = []; let cur = '', s = Math.min(ch * 0.12, 4.6);
-              words.forEach(t => { if (rawW(g, cur ? cur + ' ' + t : t, s) > iw && cur) { lines.push(I18N.mark(cur)); cur = t; } else cur = cur ? cur + ' ' + t : t; }); if (cur) lines.push(I18N.mark(cur));
+              const wrap = () => { lines.length = 0; cur = ''; words.forEach(t => { if (rawW(g, cur ? cur + ' ' + t : t, s) > iw && cur) { lines.push(I18N.mark(cur)); cur = t; } else cur = cur ? cur + ' ' + t : t; }); if (cur) lines.push(I18N.mark(cur)); };
+              for (wrap(); lines.length * s * 1.3 > ch - 5 && s > 1.8; wrap()) s *= 0.94; // a long meaning is set smaller, to stay on its card
               lines.forEach((l, i) => g.text(l, x + cw / 2, y + ch / 2 + (i - (lines.length - 1) / 2) * s * 1.3, { size: s, align: 'center', base: 'middle', c: P.textCol }));
             } else if (P.wfBack === 'lines') for (let l = 1; l <= 3; l++) g.line(x + 6, y + ch * l / 4 + 2, x + cw - 6, y + ch * l / 4 + 2, { c: P.ink || '#999999', w: 0.2 });
           });

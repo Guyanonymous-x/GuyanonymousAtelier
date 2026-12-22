@@ -19,7 +19,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Plates:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective:** 6 step-by-step lessons, and perspective grids.
 - **Pattern generators:** 35 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings.
-- **Sheets:** 648 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Sheets:** 649 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
 - **Learn a craft:** 25 picture sheets, one or two pages each, that teach a craft in about half an hour: knitting, crochet, finger knitting and finger crochet, spool knitting, friendship bracelets, braids, macramé, pom-poms, knots, sewing, embroidery, weaving, string art, bookbinding, the fortune teller, paper boats and hats, the water balloon, the paper snapper (banger), paper planes, mini books, pinwheels, napkin folds, pop-up cards and quick paper toys. Each lists what you need and how to make it at home, shows every step, and says what to make first and what to do if it goes wrong.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.

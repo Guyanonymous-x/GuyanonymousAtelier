@@ -14,10 +14,10 @@ v10 puts everything into **one library**. Before, plates, lessons, generators an
 - **Grades** were added to 37 school sheets that had none, among them handwriting, spelling, word games and long division.
 
 ## New sheets
-Fourteen new sheets, numbers 905 to 918, and two older ones that do much more:
+Fifteen new sheets, numbers 905 to 919, and two older ones that do much more:
 
 - **Read it all first** (905): a page of instructions with a surprise in the last one, for five grade levels.
-- **People bingo** (906): an ice-breaker for the first week. Every card in the set is different.
+- **People bingo** (906): an ice-breaker for the first week, with some “do it now” squares and your own. Every card in the set is different.
 - **Consent lessons** (907 to 911): five levels from kindergarten to grade 12, each with a student page and a teacher page, and help lines for Canada, the US or the UK. Every web address and phone number was checked in December 2026.
 - **Class rules puzzle** (912): a jigsaw with one piece for each rule, on one page or as large pieces for the wall.
 - **Advice book for new students** (913): students draw themselves, their advice, and what following it looks like.
@@ -26,6 +26,7 @@ Fourteen new sheets, numbers 905 to 918, and two older ones that do much more:
 - **Square matching puzzles** (916): cut out the cards and place them so that every side matches. 16 sets, four levels, and one answer each.
 - **Calendar to build** (917): a 12-sided ball or a three-sided desk stand, for any year.
 - **Time booklet** (918): clocks, the 24-hour clock, dates and how much time has passed, with answers.
+- **Words from many Indigenous languages of the Americas** (919): 80 words, such as moose, kayak and Saskatchewan, each with its meaning, the people whose word it was first, and their home territory. No speaker of these languages has checked the list yet, and the sheet says so. The word lists have the new title too, and their crosswords and flash cards name the people.
 - **Certificates** (372): 16 ready certificates, new borders in any colour, seals, a choice of lettering, and a different reason for each person. "Simple certificate" is the one from version 9.
 - **Seating chart** (306): shared desks and tables of 24 kinds, such as two-student desks, round, library, trapezoid, rainbow and kidney tables. The atelier places them in the room and puts a name at every seat. Rows, pairs, groups and the U-shape are as before.
 
