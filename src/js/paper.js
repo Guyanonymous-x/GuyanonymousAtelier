@@ -239,6 +239,7 @@
           try { fn(); } finally { if (c.endLayer) c.endLayer(); c.restore(); }
         },
         clip(x, y, w, h, fn) { c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); try { fn(); } finally { c.restore(); } },
+        clipPoly(rings, fn) { c.save(); c.beginPath(); rings.forEach(pts => { pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); }); c.clip(); try { fn(); } finally { c.restore(); } },
         clipCircle(cx, cy, r, fn) { c.save(); c.beginPath(); c.arc(cx, cy, r, 0, TAU); c.clip(); try { fn(); } finally { c.restore(); } },
         // ---- composite helpers ----
         // Square / rectangular grid fitted to whole cells inside A. o: every, everyY, minor{}, major{}, align, wholeMajor, noBorder

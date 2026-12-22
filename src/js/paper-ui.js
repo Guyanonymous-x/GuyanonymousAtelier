@@ -39,7 +39,7 @@
 
     let paperUndo = [], paperRedo = [], paperBurst = null;
     function snapshotVals(id) { return JSON.stringify(state.paper.vals[id] || {}); }
-    function paperChange(tpl, k, v, rebuild) {
+    function paperChange(tpl, k, v, rebuild, also) {
       // one undo entry per burst of changes to the same control
       const key = tpl.id + '|' + k;
       if (!paperBurst || paperBurst.key !== key || Date.now() - paperBurst.t > 900) {
@@ -49,7 +49,8 @@
       }
       paperBurst = { key, t: Date.now() };
       setPaperParam(tpl, k, v);
-      if (k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
+      if (also) Object.entries(also).forEach(([q, w]) => setPaperParam(tpl, q, w)); // a ready page (V10) fills in other settings, undone in one step
+      if (also || k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
       if (rebuild) buildPaperControls();
       updateHUD();
     }
@@ -100,7 +101,7 @@
         p.options.forEach(([val, label]) => { const o = document.createElement('option'); o.value = val; o.textContent = label; s.appendChild(o); });
         s.value = v;
         // a new word list redraws the panel, so the word picker shows that list's words
-        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild || (p.k === 'list' && (tpl.params || []).some(q => q.type === 'wordpick'))));
+        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild || !!p.fills || (p.k === 'list' && (tpl.params || []).some(q => q.type === 'wordpick')), p.fills ? p.fills(s.value) : null));
         wrap.appendChild(s);
       } else if (p.type === 'bool') {
         wrap.innerHTML = `<label class="pp-check"><input type="checkbox" class="accent-amber-500"${v ? ' checked' : ''}> <span>${escapeXML(p.label)}</span></label>`;
