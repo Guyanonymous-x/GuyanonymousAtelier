@@ -225,7 +225,7 @@
         if (s == null) return s;
         s = String(s);
         const l = cur;
-        if (l === 'en') { const p = spell(s); return args.length ? p.replace(/\{(\d+)\}/g, (m, i) => (args[+i - 1] == null ? '' : String(args[+i - 1]))) : p; }
+        if (l === 'en') { const p = args.length ? spell(s) : englishName(s) || spell(s); return args.length ? p.replace(/\{(\d+)\}/g, (m, i) => (args[+i - 1] == null ? '' : String(args[+i - 1]))) : p; }
         if (raw) return args.length ? s.replace(/\{(\d+)\}/g, (m, i) => (args[+i - 1] == null ? '' : String(args[+i - 1]))) : s;
         if (args.length) { const t = table(l); const r = fill(t[s] != null ? t[s] : s, args, l); if (!ownNumbers) outs[l].add(r); return r; }
         if (ownNumbers ? table(l)[s] == null && (kept.has(s) || keptEn.has(s)) : outs[l].has(s) || kept.has(s) || keptEn.has(s)) return s; // a sheet with its own numbers keeps its own list of what it has translated
@@ -275,8 +275,15 @@
       }
       // Names from map data (MAP_NAMES, by tools/mapdata/make_mapnames.py): added where the tables have none; a map name
       // with no translation of its own is left as it is without counting as missing (known() lists them all)
-      let knownFn = null, knownSet = null;
+      let knownFn = null, knownSet = null, enFn = null, enNames = null;
+      // the English name of a place whose name in the map data is French or another language ("Lac Saint-Jean": Lake Saint-Jean); text the user typed stays as typed
+      function englishName(s) {
+        if (enFn) { enNames = enFn(); enFn = null; }
+        const n = enNames && !raw ? enNames.get(s) : null;
+        return n && !kept.has(s) && !(spTyped && (s.match(/[A-Za-z]+/g) || []).every(w => spTyped.has(w))) ? n : null;
+      }
       function addNames(m, known) {
+        if (m && m.en) { enFn = m.en; enNames = null; }
         for (const l of ['fr', 'es']) { const t = DATA[l] || (DATA[l] = {}), a = (m && m[l]) || {}; for (const k in a) if (t[k] == null) t[k] = a[k]; delete rev[l]; delete pats[l]; delete ups[l]; memo[l].clear(); outs[l].clear(); }
         if (known) { knownFn = known; knownSet = null; }
       }

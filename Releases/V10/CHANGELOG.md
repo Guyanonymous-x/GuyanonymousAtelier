@@ -12,6 +12,17 @@ v10.1 corrects **help line details on some French and Spanish pages**. If you pr
 - **French, Hope for Wellness:** the French website is espoirpourlemieuxetre.ca.
 - Every help line number, text word and website in the atelier was looked up again on the organization's own page on December 22, 2026.
 
+## The library lists start closed
+The lists of templates and patterns now start folded, in the list at the left and on the library page. Click a heading or its arrow to unfold it, and click again to fold it. The group of the sheet you open unfolds by itself, and a search still shows everything it finds.
+
+## Names on the maps
+- **Every capital is named** on the maps of Canada and the United States (390), on the country map of Canada (389) and on the road map of Canada (405) when you switch the names of the capitals on. Before, a name was left out when there was no room beside its mark. Now it is printed smaller, right beside its mark. In the few places where even that does not fit, it is close by, with a thin line to its mark.
+- **Sizes on 389 and 390:** provinces and states in bold, 11 points; capitals in 8 points, down to 5 beside a crowded mark; lakes in 6 to 7 points; rivers in 4 to 5 points. A name is smaller only where there is no room.
+- **Lakes** (388, 389, 390, 396 and 405): the name is on its lake where it fits. If it does not fit, it is right beside the lake.
+- **Rivers:** the names are much smaller and follow the river, about 1 mm from the line and never more than 2 mm. The French and Spanish maps no longer print English names such as "Athabasca River".
+- **English names on the English maps:** Lake Saint-Jean, Gouin Reservoir, Quebec and Quebec City, where the maps had Lac Saint-Jean, Réservoir Gouin and Québec. The French maps keep the French names.
+- **Map of Canada** (389): Newfoundland was cut off at the edge. The whole country is now on the page.
+
 ## Other corrections
 - **Conversion tables** (1040): to turn inches of mercury into kilopascals, multiply by 3 and add a little. The page said divide. The shoe sizes have a new note on where the numbers come from (the standard ISO/TS 19407) and how sizes for men and women differ.
 - **Drawing guides** (283 to 288 and 290 to 297) and **map projections** (299): on the French and Spanish pages, some steps and one line under the map mixed English with French or Spanish. They are now all in one language. A few English words left on 282, 289, 295, 298 and 393 are translated too.

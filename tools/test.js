@@ -139,6 +139,16 @@ if (!only || only === 'library') {
     return out;
   })()`);
   need('item', !faults.length, faults.slice(0, 12).join('; '));
+  // V10.1: the lists start folded, a heading folds and unfolds its group, and an item that is opened unfolds its own (the page itself is a stub here)
+  const folds = run(`(() => {
+    const out = [], name = LIB.groups[0].name, it = LIB.items.find(x => x.type === 'sheet' && x.group.name !== name);
+    if (LIB_UI.spread.size) out.push('something is unfolded at the start: ' + [...LIB_UI.spread].join(', '));
+    libFoldAt(name, null); if (!LIB_UI.spread.has(name)) out.push(name + ' does not unfold');
+    libFoldAt(name, null); if (LIB_UI.spread.has(name)) out.push(name + ' does not fold');
+    DOOR = 'all'; openLibItem(it.key); libReveal(); if (!LIB_UI.spread.has(it.group.name)) out.push('an opened sheet does not unfold its group');
+    LIB_UI.spread.clear(); return out;
+  })()`);
+  need('folded', !folds.length, folds.slice(0, 12).join('; '));
   // each item opens and is then the one on screen; its number, typed in the search, finds it first
   const shut = run(`(() => {
     const out = []; DOOR = 'all'; LANGS_ON = null;

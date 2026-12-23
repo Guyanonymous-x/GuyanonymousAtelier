@@ -294,12 +294,16 @@
     .lib-sec-btn, .lib-group-btn, .lib-group-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; width: 100%; text-align: left; }
     .lib-sec-btn { font: 600 13px 'Cinzel', Georgia, serif; line-height: 1.25; padding: 6px 8px; margin-bottom: 3px; border-radius: 8px; border: 1px solid rgba(184, 140, 58, 0.25); background: rgba(12, 8, 5, 0.5); color: #f3e4c3; }
     .lib-sec-btn:hover { border-color: #e7c97c; }
-    .lib-groups { padding: 0 0 8px 8px; }
+    .lib-groups { padding: 0 0 8px 34px; }
+    .lib-sec-row { display: flex; align-items: stretch; gap: 4px; margin-bottom: 3px; }
+    .lib-sec-row .lib-sec-btn { margin-bottom: 0; }
+    .lib-fold { flex: none; width: 28px; border-radius: 8px; border: 1px solid rgba(184, 140, 58, 0.25); background: rgba(12, 8, 5, 0.5); color: #f2d48a; font-size: 20px; line-height: 1; }
+    .lib-fold:hover { border-color: #e7c97c; }
     .lib-group-btn { font-size: 13px; line-height: 1.3; padding: 3px 6px; border-radius: 5px; color: rgba(243, 228, 195, 0.88); }
     .lib-group-btn:hover { background: rgba(231, 201, 124, 0.14); color: #fff3d6; }
     .lib-sec-head { font: 600 13px 'Cinzel', Georgia, serif; color: #f2c96a; padding: 10px 2px 2px; }
     .lib-group-head { position: sticky; top: -8px; z-index: 2; font-size: 13px; font-weight: 700; line-height: 1.25; color: #f2d48a; background: #281a11; padding: 7px 4px 5px; border-bottom: 1px solid rgba(184, 140, 58, 0.35); }
-    .lib-group-head .lib-nm::before { content: '▾ '; font-size: 10px; }
+    .lib-group-head .lib-nm::before { content: '▾ '; font-size: 14px; }
     .lib-group-head.shut .lib-nm::before { content: '▸ '; }
     .lib-stack { display: flex; flex-direction: column; gap: 5px; padding-top: 5px; }
     .tpl-item .tpl-top { gap: 8px; }
@@ -339,10 +343,9 @@
     .tpl-item.wide .tpl-name { font-size: 15px; margin: 3px 0; }
     .tpl-item .tpl-desc { font-size: 13px; line-height: 1.3; color: rgba(243, 228, 195, 0.75); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .lib-page .lib-group-head { position: static; background: none; font-size: 16px; }
-    .lib-page .lib-group-head .lib-nm::before { content: ''; }
     .lib-page .lib-group-head:hover .lib-nm { text-decoration: underline; }
     .lib-page .lib-sec-head { font-size: 18px; padding-top: 18px; }
-    body.hc .lib-page, body.hc .lib-shelf, body.hc .tpl-item, body.hc .lib-sec-btn, body.hc .lib-group-head { background: #000 !important; border-color: #ffd76a !important; color: #fff !important; }
+    body.hc .lib-page, body.hc .lib-shelf, body.hc .tpl-item, body.hc .lib-sec-btn, body.hc .lib-fold, body.hc .lib-group-head { background: #000 !important; border-color: #ffd76a !important; color: #fff !important; }
     body.hc .tpl-item.active { background: #ffd76a !important; }
     body.hc .tpl-item.active * { color: #000 !important; }
 

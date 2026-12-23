@@ -6,6 +6,37 @@
      */
     (() => {
       const CAT = 'Maps & geography';
+      /**
+       * English names on the English maps (Dave, 23 December 2026: "use English names on the maps", "not lac. LAKE."). The map data
+       * keep the names of their source, many of them French; here "Lac Saint-Jean" becomes "Lake Saint-Jean", "Rivière du Lièvre"
+       * "Lièvre River", "Réservoir Gouin" "Gouin Reservoir". The French pages keep the French names.
+       */
+      // i18n-skip-start
+      const EN_FIXED = {
+        'Québec': 'Quebec', 'Québec City': 'Quebec City', 'Montréal': 'Montreal', 'København': 'Copenhagen',
+        "Lac-à-l'Eau-Claire": 'Clearwater Lake', 'Lac des Deux Montagnes': 'Lake of Two Mountains', 'Lac Memphrémagog': 'Lake Memphremagog', 'Lac Moeru': 'Lake Mweru',
+        'R. des Outaouais': 'Ottawa River', 'La Grande Rivière': 'La Grande River', 'Grande Rivière': 'Grande River', 'La Belle Rivière': 'La Belle River', 'Grande Rivière de la Baleine': 'Great Whale River',
+        'Petite rivière de la Baleine': 'Little Whale River', 'Rivière à la Baleine': 'Whale River', 'Rivière aux Feuilles': 'Leaf River', 'Rivière aux Mélèzes': 'Larch River', 'Mélèzes River': 'Larch River',
+        'Bénoué River': 'Benue River', 'Sénégal River': 'Senegal River', 'Kadéï River': 'Kadei River', 'Nakanbé River': 'White Volta', 'River Hébert': 'Hébert River', 'River aux Sables': 'Sables River',
+      };
+      const EN_SIDE = { nord: 'North', sud: 'South', est: 'East', ouest: 'West', 'nord-est': 'Northeast', 'nord-ouest': 'Northwest', 'sud-est': 'Southeast', 'sud-ouest': 'Southwest' };
+      function englishPlace(n) {
+        if (EN_FIXED[n]) return EN_FIXED[n];
+        const m = /^(?:(grande?|petite?)s? )?(lacs?|r[ée]servoirs?|r[ée]s\.|rivi[èe]re|ruisseau|lago)\s+(.+)$/i.exec(n); if (!m) return null;
+        const size = !m[1] ? '' : /^g/i.test(m[1]) ? 'Grand ' : 'Little ', kind = m[2].toLowerCase(); let rest = m[3].replace(/^(?:du |des |de la |de l['’]|de |d['’]|aux? |à la |à l['’]|à )/, ''), side = '';
+        const of = rest !== m[3]; rest = rest.replace(/(?:^| )((?:nord|sud)(?:-est|-ouest)?|est|ouest)$/i, (t, d) => { side = EN_SIDE[d.toLowerCase()]; return ''; });
+        rest = [side, rest && rest[0].toUpperCase() + rest.slice(1)].filter(Boolean).join(' ');
+        if (kind === 'lago') return 'Lake ' + rest;
+        if (kind[0] === 'l') return kind === 'lacs' ? `${size}${rest} Lakes` : of ? `${size}${rest} Lake` : `${size}Lake ${rest}`;
+        return size + rest + (kind === 'ruisseau' ? ' Creek' : kind[2] === 's' ? ' Reservoir' : ' River');
+      }
+      // i18n-skip-end
+      I18N.addNames({ en: () => {
+        const all = new Map(Object.keys(EN_FIXED).map(n => [n, EN_FIXED[n]]));
+        ['lakes', 'rivers', 'cwl', 'cwr'].forEach(k => ((MAPDATA[k] || {}).f || []).forEach(f => { const n = f.p.n && englishPlace(f.p.n); if (n) all.set(f.p.n, n); })); return all;
+      } });
+      /** The name of a capital: Quebec City, not the province's name, on the English maps. */
+      const capName = n => (n === 'Québec' && I18N.cur === 'en' ? EN_FIXED['Québec City'] : n);
       const KEYC = '#c0392b';
       const _cache = {};
       /** [west, south, east, north] of a list of rings in degrees. */
@@ -164,13 +195,18 @@
       /** Every line drawn in a view, widened by half a millimetre each side, plus any boxes in extra. */
       /** Clears every lake (each one on its own, its islands kept) from a mask being drawn. */
       function clearLakes(c, v) { c.globalCompositeOperation = 'destination-out'; (v.lakeSets || [v.lakeRings]).forEach(rs => { traceLo(c, rs); c.fill('evenodd'); }); c.globalCompositeOperation = 'source-over'; }
-      function inkSpace(v, extra, hard, skip, fine) { const R = v.rect; return rasterMask(R[0], R[1], R[0] + R[2], R[1] + R[3], c => { (v.ink || []).forEach(({ rs, w, soft, river }) => { if (rs === skip || (hard === 'rivers' ? river || soft : hard && soft)) return; c.lineWidth = w + (fine ? 0.7 : 1.1); traceLo(c, rs); c.stroke(); });
+      function inkSpace(v, extra, hard, skip, fine, win) { const R = win || v.rect; return rasterMask(R[0], R[1], R[0] + R[2], R[1] + R[3], c => { (v.ink || []).forEach(({ rs, w, soft, river }) => { if (skip && skip.includes(rs) || (hard === 'rivers' ? river || soft : hard && soft)) return; c.lineWidth = w + (fine ? 0.7 : 1.1); traceLo(c, rs); c.stroke(); });
         // a filled lake hides whatever was drawn under it (borders through the Great Lakes): clear it, then keep only its shore
-        if (v.lakeRings && v.lakeRings.length) { clearLakes(c, v); c.lineWidth = fine ? 0.7 : 1.4; (v.lakeSets || [v.lakeRings]).forEach(rs => { if (rs === skip || (hard && rs.soft)) return; traceLo(c, rs); c.stroke(); }); } (extra || []).forEach(b => c.fillRect(b[0], b[1], b[2], b[3])); }, a => a > 20, fine ? 4 : 2); }
+        if (v.lakeRings && v.lakeRings.length) { clearLakes(c, v); if (skip) { c.globalCompositeOperation = 'destination-out'; c.lineWidth = 3.4; skip.forEach(rs => { traceLo(c, rs); c.stroke(); }); c.globalCompositeOperation = 'source-over'; } /* the lake's own shore, also where a coast or a border runs along it */ c.lineWidth = fine ? 0.7 : 1.4; (v.lakeSets || [v.lakeRings]).forEach(rs => { if (skip && skip.includes(rs) || (hard && rs.soft)) return; traceLo(c, rs); c.stroke(); }); } (extra || []).forEach(b => c.fillRect(b[0], b[1], b[2], b[3])); }, a => a > 20, fine ? 4 : 2); }
       /** Inside a region (and out of its holes): set cells are the outside. */
       function regionFit(R, rs, holes, kk) {
         const b = bboxOf(rs), x0 = Math.max(R[0], b[0]), y0 = Math.max(R[1], b[1]), x1 = Math.min(R[0] + R[2], b[2]), y1 = Math.min(R[1] + R[3], b[3]); if (x1 - x0 < 1 || y1 - y0 < 1) return null;
         return rasterMask(x0, y0, x1, y1, c => { traceLo(c, rs); c.fill('evenodd'); if (holes && holes.length) { c.globalCompositeOperation = 'destination-out'; traceLo(c, holes); c.fill(); } }, a => a <= 127, kk);
+      }
+      /** The inside of a lake drawn in two halves, the seam between them closed. */
+      function wholeFit(R, rs, parts) {
+        const b = bboxOf(rs), x0 = Math.max(R[0], b[0]), y0 = Math.max(R[1], b[1]), x1 = Math.min(R[0] + R[2], b[2]), y1 = Math.min(R[1] + R[3], b[3]); if (x1 - x0 < 1 || y1 - y0 < 1) return null;
+        return rasterMask(x0, y0, x1, y1, c => parts.forEach(p => { traceLo(c, p); c.fill('evenodd'); c.lineWidth = 0.6; c.stroke(); }), a => a <= 127, 4);
       }
       const hits = (used, b) => used.some(u => b[0] < u[0] + u[2] && b[0] + b[2] > u[0] && b[1] < u[1] + u[3] && b[1] + b[3] > u[1]);
       /** The open spot nearest q for a w x h box: inside the frame R, no ink under it (S), clear of used, inside region M when given, within maxD mm. */
@@ -202,33 +238,40 @@
       const leadStart = (ids, a, e) => { if (!ids) return a; const own = ids.at(a[0], a[1]); if (own <= 0) return a; let hit = null; along(e, a, (q, t) => { if (ids.at(q[0], q[1]) === own) { hit = t; return true; } return false; }); if (hit == null) return a; const L = Math.max(1e-6, Math.hypot(a[0] - e[0], a[1] - e[1])), t2 = Math.min(1, hit + 2 / L); return [e[0] + (a[0] - e[0]) * t2, e[1] + (a[1] - e[1]) * t2]; };
       /** A name split over two lines at the space nearest its middle. */
       // the name is translated first, so the break falls in the French or Spanish name
-      const twoLines = t0 => { const t = TX(t0); const sp = [...t.matchAll(/ /g)].map(m => m.index); if (!sp.length) return null; const k = sp.reduce((x, y) => Math.abs(y - t.length / 2) < Math.abs(x - t.length / 2) ? y : x); return [I18N.mark(t.slice(0, k)), I18N.mark(t.slice(k + 1))]; };
+      const twoLines = t0 => { const t = TX(t0); const sp = [...t.matchAll(/[ -](?=.)/g)].map(m => m.index); if (!sp.length) return null; /* at a space, or after a hyphen (Virginie-/Occidentale) */ const k = sp.reduce((x, y) => Math.abs(y - t.length / 2) < Math.abs(x - t.length / 2) ? y : x); return [I18N.mark(t.slice(0, t[k] === '-' ? k + 1 : k)), I18N.mark(t.slice(k + 1))]; };
       /**
        * A region's name in open space inside it: on one line, then on two, shrinking down to 60 per cent; when it still
        * does not fit (and o.outside), just outside the region in open space with a short leader line into it. False when nowhere.
        */
       function labelIn(g, v, d, q, names, s0, used, style, o) {
-        o = o || {}; const M = regionFit(v.rect, d.r, v.lakeRings), minS = floorOf(s0), st = Object.assign({ align: 'center', base: 'middle', c: '#222222' }, style);
+        o = o || {}; const M = d.fit !== undefined && d.fitOf === v ? d.fit : (d.fitOf = v, d.fit = regionFit(v.rect, d.r, v.lakeRings)), minS = floorOf(s0), st = Object.assign({ align: 'center', base: 'middle', c: '#222222' }, style), wide = st.bold && o.must ? 1.08 : 1; // bold letters are wider than the measured ones
         const put = (ls, s, b, halo) => { used.push(b); const lh = s * 1.05; ls.forEach((l, i) => g.text(l, b[0] + b[2] / 2, b[1] + lh * (i + 0.5), Object.assign({ size: s }, st, halo ? { halo: st.haloC || HALO } : {}))); };
         const forms = txt => [[txt]].concat(twoLines(txt) ? [twoLines(txt)] : []);
         for (const txt of names) {
           if (!txt) continue;
           // open space; then space that only thin streams cross; then (a region's name before a river) space across rivers
-          for (const S of [v.space, hardSpace(v)].concat(v.hasRivers ? [lakeSpace(v)] : [])) if (S || S === v.space) for (const s of sizes(s0, minS)) for (const ls of forms(txt)) {
-            const w = Math.max(...ls.map(l => g.textWidth(l, s))) + 0.6, h = s * 1.05 * ls.length; let b;
+          // (a province or state, o.must: at each size over the rivers too, before a smaller size is tried)
+          const spaces = [v.space, hardSpace(v)].concat(v.hasRivers || (o.must && (v.ink || []).some(i => i.river)) ? [lakeSpace(v)] : []).filter(S => S || S === v.space), all = sizes(s0, minS);
+          for (const [S, s] of o.must ? all.flatMap(z => spaces.map(S => [S, z])) : spaces.flatMap(S => all.map(z => [S, z]))) for (const ls of forms(txt)) {
+            const w = Math.max(...ls.map(l => g.textWidth(l, s))) * wide + 0.6, h = s * 1.05 * ls.length; let b;
             if (M) b = openSpot(S, M, v.rect, q, w, h, used);
             else { const bb = bboxOf(d.r); b = w <= (bb[2] - bb[0]) * 1.1 && h <= (bb[3] - bb[1]) ? [q[0] - w / 2, q[1] - h / 2, w, h] : null; }
             if (b) { put(ls, s, b, S !== v.space); return true; }
           }
           if (o.outside && M) {
-            const ids = idsOf(v), s = Math.max(minS, Math.min(s0, PT6), s0 * 0.8);
-            for (const ls of forms(txt)) {
-              const w = Math.max(...ls.map(l => g.textWidth(l, s))) + 0.6, h = s * 1.05 * ls.length;
-              const b = openSpot(v.space, null, v.rect, q, w, h, used, 22, bx => leadOk(ids, q, boxEnd(q, bx)));
+            const ids = idsOf(v), s1 = Math.max(minS, Math.min(s0, PT6), s0 * 0.8);
+            for (const [s, reach] of o.must ? [[s0, 18], [s1, 22], [(s1 + PT6) / 2, 26], [PT6, 34]] : [[s1, 22]]) for (const ls of forms(txt)) {
+              const w = Math.max(...ls.map(l => g.textWidth(l, s))) * wide + 0.6, h = s * 1.05 * ls.length;
+              const b = openSpot(v.space, null, v.rect, q, w, h, used, reach, bx => leadOk(ids, q, boxEnd(q, bx)));
               if (!b) continue;
               const e = boxEnd(q, b), a = leadStart(ids, q, e); g.line(a[0], a[1], e[0], e[1], { c: '#666666', w: 0.18 }); put(ls, s, b); return true;
             }
           }
+        }
+        if (o.must) for (const txt of names) for (const ls of txt ? forms(txt).reverse() : []) {
+          const s = minS + 2e-6, w = Math.max(...ls.map(l => g.textWidth(l, s))) * wide + 0.4, h = s * 1.05 * ls.length, ids = idsOf(v), own = ids ? ids.at(q[0], q[1]) : 0;
+          const b = openSpot(null, null, v.rect, q, w, h, used, 9, bx => { if (!ids || own <= 0) return true; let n = 0; for (const fx of [0.1, 0.3, 0.5, 0.7, 0.9]) for (const fy of [0.2, 0.8]) if (ids.at(bx[0] + w * fx, bx[1] + h * fy) === own) n++; return n >= 5; });
+          if (b) { put(ls, s, b, true); return 'over'; }
         }
         return false;
       }
@@ -238,12 +281,16 @@
       const nameSpace = v => (v.labelHard && hardSpace(v)) || v.space;
       /** For a lake's name inside it: the rivers drawn across the lake do not count (the name gets a halo). */
       // lake names: a finer mask (4 cells a millimetre) and a third of a millimetre clear of the shore, so a name that fits in the water goes there
-      const lakeSpace = v => v.spaceLake || (v.spaceLake = inkSpace(v, v.spaceExtra || [], 'rivers', null, true));
+      const lakeSpace = v => v.spaceLake !== undefined ? v.spaceLake : (v.spaceLake = inkSpace(v, v.spaceExtra || [], 'rivers', null, true));
       const HALO = 'rgba(255,255,255,0.9)';
       // map names shrink to fit as far as 6 pt (2.12 mm), never smaller; a name that starts below 6 pt keeps its size
       const PT6 = 6 * 25.4 / 72, floorOf = s0 => Math.min(s0, PT6) - 1e-6;
       // lake and river names may shrink further, to 4 pt, and a lake name goes on its lake whenever it fits there (Dave, 16 December 2026: "5pt is fine", "they can go smaller than that", "if they can fit, they should go on the lake itself")
       const PTW = 4 * 25.4 / 72, floorW = s0 => Math.min(s0, PTW) - 1e-6;
+      // Dave, 23 December 2026: lake names in the lakes where they fit, "smaller fonts, down to 6pt"; river names "much smaller" than the province names. So lake names run from 7 pt down to 6 pt
+      // and river names from 5 pt down to 4 pt, whatever the label size for the provinces, states and countries is
+      // capitals 8 pt and provinces and states 11 pt ("the city/capital names should be smaller....8pt", "state/province names should be 11pt"), smaller only where there is no room
+      const LAKE_MAX = 7 * 25.4 / 72, RIVER_MAX = 5 * 25.4 / 72, RIVER_MIN = 4 * 25.4 / 72, CAP_PT = 8 * 25.4 / 72, CAP_MIN = 5 * 25.4 / 72; // "city names can be smaller too, so they can fit by the city itself": down to 5 pt beside the city before a line leads the name away
       // sizes to try: down by a tenth at a time, the last one exactly at the floor
       const sizes = (s0, lo) => { const a = []; for (let s = s0; s >= lo; s *= 0.9) a.push(s); if (!a.length || a[a.length - 1] > lo + 0.02) a.push(lo + 1e-6); return a; };
       /** Open space that ignores the thin river lines (a name may cross a river when nothing else is free). */
@@ -360,7 +407,7 @@
        * one is left to tiltedIn, which sets the name as one piece of text).
        */
       function curvedIn(g, v, M, l, s, used, st, bentOnly) {
-        const R = v.rect, S = lakeSpace(v), chars = [...l.n], cw = chars.map(ch => g.textWidth(ch, s)), w = cw.reduce((a, b) => a + b, 0), h = s, q = h * 0.8;
+        const R = v.rect, S = lakeSpace(v), chars = [...TX(l.n)], cw = chars.map(ch => g.textWidth(ch, s)), w = cw.reduce((a, b) => a + b, 0), h = s, q = h * 0.8;
         const r0 = l.r.reduce((a, b) => b.length > a.length ? b : a); let sx = 0, sy = 0, n = 0; r0.forEach(([x, y]) => { sx += x; sy += y; n++; }); const cx = sx / n, cy = sy / n;
         let xx = 0, yy = 0, xy = 0; r0.forEach(([x, y]) => { xx += (x - cx) ** 2; yy += (y - cy) ** 2; xy += (x - cx) * (y - cy); });
         const a = 0.5 * Math.atan2(2 * xy, xx - yy), ux = Math.cos(a), uy = Math.sin(a);
@@ -424,36 +471,62 @@
         }
         return false;
       }
-      function lakeLabels(g, P, v, used, key, minSz, col) {
-        const R = v.rect, s0 = Math.max(PT6, P.labSize ? P.labSize * 0.8 : 2.4), list = [];
+      function lakeLabels(g, P, v, used, key, minSz, col, inOnly) {
+        const R = v.rect, s0 = Math.min(LAKE_MAX, Math.max(PT6, P.labSize ? P.labSize * 0.8 : 2.4)), list = [], done = v.lakeNamed || (v.lakeNamed = new Set());
         layer(key || v.lakeKey || 'lakes').forEach(f => { const n = f.p.n; if (!n || !lakeBigEnough(v, f, Math.min(6, minSz || 10))) return; const r = rings(v.proj, f); if (!r.length) return; const b = bboxOf(r); if (b[2] < R[0] || b[0] > R[0] + R[2] || b[3] < R[1] || b[1] > R[1] + R[3]) return; list.push({ f, n: GREAT[n] || n, r, b, sz: Math.max(b[2] - b[0], b[3] - b[1]), great: !!GREAT[n] }); });
-        const merged = new Map(); list.forEach(l => { const o = merged.get(l.n); if (!o || l.sz > o.sz) merged.set(l.n, l); });
+        const merged = new Map(); list.forEach(l => {
+          l.fs = [l.f]; l.parts = [l.r]; const o = merged.get(l.n); if (!o) { merged.set(l.n, l); return; }
+          if (!l.great) { if (l.sz > o.sz) merged.set(l.n, l); return; }
+          o.r = o.r.concat(l.r); o.fs.push(l.f); o.parts.push(l.r); o.b = [Math.min(o.b[0], l.b[0]), Math.min(o.b[1], l.b[1]), Math.max(o.b[2], l.b[2]), Math.max(o.b[3], l.b[3])]; o.sz = Math.max(o.b[2] - o.b[0], o.b[3] - o.b[1]);   // Lake Huron: one half in each country
+        });
         const all = [...merged.values()], greatOn = all.some(l => l.great && l.sz >= 6);
         all.sort((a, b) => (b.great - a.great) || b.sz - a.sz).forEach(l => {
-          if (!(l.great ? greatOn : l.sz >= (minSz || 10))) return;
-          const q = [(l.b[0] + l.b[2]) / 2, (l.b[1] + l.b[3]) / 2], M = regionFit(R, l.r, null, 4);
-          const st = { italic: true, align: 'center', base: 'middle', c: col || '#1f5f99', halo: v.labelHard || v.hasRivers ? HALO : null }, sMin = floorW(s0);
+          if (!(l.great ? greatOn : l.sz >= (minSz || 10)) || done.has(l.n)) return;
+          const q = [(l.b[0] + l.b[2]) / 2, (l.b[1] + l.b[3]) / 2], fits = v.lakeFits || (v.lakeFits = new Map()), M = fits.has(l.n) ? fits.get(l.n) : (fits.set(l.n, l.fs.length > 1 ? wholeFit(R, l.r, l.parts) : regionFit(R, l.r, null, 4)), fits.get(l.n));
+          const st = { italic: true, align: 'center', base: 'middle', c: col || '#1f5f99', halo: v.labelHard || v.hasRivers ? HALO : null }, sMin = floorOf(s0);
           // inside the lake: on one line, on two, following the lake's curve, or turned along its length; else just beside it
           if (M) for (const s of sizes(s0, sMin)) {
             for (const ls of [[l.n]].concat(twoLines(l.n) ? [twoLines(l.n)] : [])) {
               const w = Math.max(...ls.map(t => g.textWidth(t, s))) + 0.6, h = s * 1.05 * ls.length, b = openSpot(lakeSpace(v), M, R, q, w, h, used);
-              if (b) { used.push(b); ls.forEach((t, i) => g.text(t, b[0] + b[2] / 2, b[1] + s * 1.05 * (i + 0.5), Object.assign({ size: s }, st))); return; }
+              if (b) { used.push(b); ls.forEach((t, i) => g.text(t, b[0] + b[2] / 2, b[1] + s * 1.05 * (i + 0.5), Object.assign({ size: s }, st))); done.add(l.n); return; }
             }
             // a bending lake: the name follows its curve; a straight one: turned along it; then letters along any middle line
-            if (curvedIn(g, v, M, l, s, used, st, true) || tiltedIn(g, v, M, l, s, used, st) || curvedIn(g, v, M, l, s, used, st, false)) return;
+            if (curvedIn(g, v, M, l, s, used, st, true) || tiltedIn(g, v, M, l, s, used, st) || curvedIn(g, v, M, l, s, used, st, false)) { done.add(l.n); return; }
           }
-          const near = bx => bx[0] < l.b[2] + 1.5 && bx[0] + bx[2] > l.b[0] - 1.5 && bx[1] < l.b[3] + 1.5 && bx[1] + bx[3] > l.b[1] - 1.5; // touching the lake's own box
+          // a little too long for the lake at 6 pt: still on the lake, level or along it, over a bit of its own shore (on a halo), when most of it is on the water
+          const own = v.lakeOf && v.lakeOf.get(l.f) && l.fs.map(f => v.lakeOf.get(f)), inks = v.lakeInk || (v.lakeInk = new Map());
+          if (own && !inks.has(l.n)) { const x = Math.max(R[0], l.b[0] - 24), y = Math.max(R[1], l.b[1] - 8); inks.set(l.n, inkSpace(v, v.spaceExtra || [], v.hasRivers ? 'rivers' : true, own, false, [x, y, Math.min(R[0] + R[2], l.b[2] + 24) - x, Math.min(R[1] + R[3], l.b[3] + 8) - y])); }   // everything round this lake but its own shore
+          const O = own && inks.get(l.n);
+          if (M && O) {
+            const r0 = l.r.reduce((a, b) => b.length > a.length ? b : a), n = r0.length, cx = r0.reduce((a, p) => a + p[0], 0) / n, cy = r0.reduce((a, p) => a + p[1], 0) / n;
+            let xx = 0, yy = 0, xy = 0; r0.forEach(([x, y]) => { xx += (x - cx) ** 2; yy += (y - cy) ** 2; xy += (x - cx) * (y - cy); });
+            let turn = 0.5 * Math.atan2(2 * xy, xx - yy); if (Math.cos(turn) < 0) turn += Math.PI;
+            const s = sMin + 2e-6, two = twoLines(l.n); let top = null;
+            [[[l.n], 0], [two, 0], [[l.n], turn], [two, turn]].forEach(([ls, a]) => {
+              if (!ls || (a && Math.abs(Math.sin(a)) < 0.12)) return;
+              const ux = Math.cos(a), uy = Math.sin(a), lh = s * 1.05, ws = ls.map(t => g.textWidth(t, s) + 0.3), q0 = lh * 0.5;
+              const st1 = Math.max(0.6, l.sz / 30);
+              for (let mx = l.b[0]; mx <= l.b[2]; mx += st1) for (let my = l.b[1]; my <= l.b[3]; my += st1) {
+                const sq = []; let on = 0, bad = false;
+                ls.forEach((t, i) => { const o = (i - (ls.length - 1) / 2) * lh, m = Math.max(2, Math.ceil(ws[i] / q0)); for (let j = 0; j < m && !bad; j++) for (const k of [-0.25, 0.25]) { const d = -ws[i] / 2 + ws[i] * (j + 0.5) / m, x = mx + ux * d - uy * (o + k * lh), y = my + uy * d + ux * (o + k * lh), b = [x - q0 / 2, y - q0 / 2, q0, q0]; if (b[0] < R[0] || b[1] < R[1] || b[0] + q0 > R[0] + R[2] || b[1] + q0 > R[1] + R[3] || hits(used, b) || !O.clear(b)) { bad = true; break; } sq.push(b); if (M.clear(b)) on++; } });
+                if (bad) continue; const share = on / sq.length - Math.hypot(mx - q[0], my - q[1]) * 0.004 - (ls.length - 1) * 0.04;
+                if (!top || share > top.share) top = { share, ls, a, mx, my, sq, lh, ux, uy };
+              }
+            });
+            if (top && top.share >= 0.55) { top.sq.forEach(b => used.push(b)); top.ls.forEach((t, i) => { const o = (i - (top.ls.length - 1) / 2) * top.lh; g.text(t, top.mx - top.uy * o, top.my + top.ux * o, Object.assign({ size: s, rot: top.a * 180 / Math.PI }, st, { halo: HALO })); }); done.add(l.n); return; }
+          }
+          if (inOnly) return;
+          // right beside the lake: measured to its shore, not to the box around it (a slanted lake's box has wide empty corners)
+          const pts = l.r.flat(), skip = Math.max(1, Math.floor(pts.length / 200)), shore = pts.filter((_, i) => i % skip === 0), to = bx => { let d = 1e9; for (const [x, y] of shore) { const dx = Math.max(bx[0] - x, 0, x - bx[0] - bx[2]), dy = Math.max(bx[1] - y, 0, y - bx[1] - bx[3]), e = dx * dx + dy * dy; if (e < d) d = e; } return Math.sqrt(d); };
+          const box = bx => bx[0] < l.b[2] + 1.5 && bx[0] + bx[2] > l.b[0] - 1.5 && bx[1] < l.b[3] + 1.5 && bx[1] + bx[3] > l.b[1] - 1.5, near = bx => box(bx) && to(bx) <= 1.6, by = bx => to(bx) <= 2.5, last = bx => to(bx) <= 4.5;
           const SS = [nameSpace(v)]; if (!v.labelHard && hardSpace(v)) SS.push(hardSpace(v)); // then over thin streams and small lakes
-          for (const S of SS) for (const s of sizes(s0, sMin)) {
-            const w = g.textWidth(l.n, s) + 0.6, h = s * 1.05, b = openSpot(S, null, R, q, w, h, used, l.sz / 2 + w / 2 + 2, near);
-            if (b) { used.push(b); g.text(l.n, b[0] + b[2] / 2, b[1] + b[3] / 2, Object.assign({ size: s }, st, S !== v.space ? { halo: HALO } : {})); return; }
-          }
+          const besideForms = [[l.n]].concat(twoLines(l.n) ? [twoLines(l.n)] : []), spot = (S, s, ls, reach, where, halo) => {
+            const w = Math.max(...ls.map(t => g.textWidth(t, s))) + 0.6, h = s * 1.05 * ls.length, b = openSpot(S, null, R, q, w, h, used, l.sz / 2 + w / 2 + reach, where); if (!b) return false;
+            used.push(b); ls.forEach((t, i) => g.text(t, b[0] + b[2] / 2, b[1] + s * 1.05 * (i + 0.5), Object.assign({ size: s }, st, halo ? { halo: HALO } : {}))); done.add(l.n); return true;
+          };
+          for (const S of SS) for (const s of sizes(s0, sMin)) for (const ls of besideForms) if (spot(S, s, ls, 2, near, S !== v.space)) return;
           // a narrow lake on a small map: across its own shore, on a halo, still clear of every other line and name
-          const own = v.lakeOf && v.lakeOf.get(l.f), O = own && inkSpace(v, v.spaceExtra || [], v.hasRivers ? 'rivers' : true, own);
-          if (O) for (const s of sizes(s0, sMin)) {
-            const w = g.textWidth(l.n, s) + 0.6, h = s * 1.05, b = openSpot(O, null, R, q, w, h, used, l.sz / 2 + w / 2 + 2, near);
-            if (b) { used.push(b); g.text(l.n, b[0] + b[2] / 2, b[1] + b[3] / 2, Object.assign({ size: s }, st, { halo: HALO })); return; }
-          }
+          if (O) for (const where of l.great || l.sz >= 8 ? [near, by, last] : [near, by]) for (const s of sizes(s0, sMin)) for (const ls of besideForms) if (spot(O, s, ls, 4, where, true)) return;
         });
       }
       /** A river's name set along a fairly straight stretch of it, just beside the line, tilted with it, where nothing else is drawn. */
@@ -470,7 +543,10 @@
         const W = 4, sm = pts.map((_, i) => { let x = 0, y = 0, k = 0; for (let j = Math.max(0, i - W); j <= Math.min(n - 1, i + W); j++) { x += pts[j][0]; y += pts[j][1]; k++; } return [x / k, y / k]; });
         const tan = i => { const a = sm[Math.max(0, i - 4)], b = sm[Math.min(n - 1, i + 4)], L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [(b[0] - a[0]) / L, (b[1] - a[1]) / L]; };
         const total = (n - 1) * step, chars = [...name];
-        for (const sz of sizes(s0, floorW(s0))) {
+        // Dave, 23 December 2026: "hugging the river, a mm or at most 2mm away from the river itself": every letter is measured to the drawn line,
+        // first within 1 mm on average (1.5 mm at most), at every size; only then within 2 mm; a name that cannot keep to that is left off
+        const gapTo = (bx, i) => { let d = 1e9; for (let j = Math.max(0, i - 16); j <= Math.min(n - 1, i + 16); j++) { const dx = Math.max(bx[0] - pts[j][0], 0, pts[j][0] - bx[0] - bx[2]), dy = Math.max(bx[1] - pts[j][1], 0, pts[j][1] - bx[1] - bx[3]), e = dx * dx + dy * dy; if (e < d) d = e; } return Math.sqrt(d); };
+        for (const [mean, most] of [[1, 1.5], [2, 2]]) for (const sz of sizes(s0, Math.min(s0, s0 > RIVER_MAX + 0.01 ? PTW : RIVER_MIN) - 1e-6)) {
           const cw = chars.map(ch => g.textWidth(ch, sz)), w = cw.reduce((a, b) => a + b, 0), h = sz; if (total < w * 1.3) continue;
           // as close to the river as the open space allows (from about 1.3 mm off its middle line outward), then nearest the middle of the run
           for (const gap of [0.2, 0.4, 0.65, 1.0, 1.5]) for (const fr of [0.5, 0.45, 0.55, 0.4, 0.6, 0.35, 0.65, 0.3, 0.7, 0.25, 0.75, 0.2, 0.8, 0.15, 0.85, 0.1, 0.9]) {
@@ -487,7 +563,7 @@
               const oc = ix.map(i => { let [tx, ty] = tan(i); if (rev) { tx = -tx; ty = -ty; } return [sm[i][0] + ty * off * side, sm[i][1] - tx * off * side, tx, ty]; });
               const oL = [0]; for (let i = 1; i < oc.length; i++) oL.push(oL[i - 1] + Math.hypot(oc[i][0] - oc[i - 1][0], oc[i][1] - oc[i - 1][1]));
               const s0L = (oL[oL.length - 1] - w) / 2; if (s0L < 0) continue;
-              let d = s0L, ok = true, j = 1;
+              let d = s0L, ok = true, j = 1, far = 0;
               for (let c = 0; c < chars.length && ok; c++) {
                 const along = d + cw[c] / 2; d += cw[c];
                 while (j < oL.length - 1 && oL[j] < along) j++;
@@ -495,9 +571,10 @@
                 const cx = A[0] + (B[0] - A[0]) * t, cy = A[1] + (B[1] - A[1]) * t, tx = A[2] + (B[2] - A[2]) * t, ty = A[3] + (B[3] - A[3]) * t;
                 const bx = [cx - q / 2, cy - q / 2, q, q], bt = [bx[0] + 0.3, bx[1] + 0.3, q - 0.6, q - 0.6]; // the open-space test on the letter's body, so it may come close to lines
                 if (bx[0] < R[0] || bx[1] < R[1] || bx[0] + q > R[0] + R[2] || bx[1] + q > R[1] + R[3] || (S && !S.clear(bt)) || hits(used, bx)) ok = false;
+                if (ok) { const e = gapTo(bx, ix[j]); far += e; if (e > most) ok = false; }
                 put.push([chars[c], cx, cy, Math.atan2(ty, tx) * 180 / Math.PI, bx]);
               }
-              if (!ok) continue;
+              if (!ok || far / chars.length > mean) continue;
               put.forEach(([ch, x, y, rot, bx]) => { used.push(bx); if (ch !== ' ') g.text(ch, x, y, Object.assign({ size: sz, italic: true, align: 'center', base: 'middle', rot, halo: v.labelHard ? HALO : null }, st)); });
               return true;
             }
@@ -505,8 +582,10 @@
         }
         return false;
       }
-      const riverName = n => /\b(river|creek|fleuve|rivi[eè]re|brook|bayou|fork|r[ií]o|run|stream|canal)\b/i.test(n) ? n : n + ' River';
+      const riverName = n => /^R\. |\b(river|creek|fleuve|rivi[eè]re|brook|bayou|fork|r[ií]o|run|stream|canal)\b/i.test(n) ? n : n + ' River';
       /** Names of the rivers drawn in a view, longest first, each once, wherever there is room beside it. */
+      // French and Spanish: the river's own name in that language, or the bare name (Athabasca), never "Athabasca River"
+      const riverText = n => (I18N.cur !== 'en' ? TX(n) : TX(riverName(n)));
       function riverNames(g, P, v, used, o) {
         o = o || {}; const key = o.key || v.riverKey || 'rivers', max = o.max != null ? o.max : key === 'cwr' ? (v.riverMax || (v.single ? 9 : 7)) : (v.riverMax || 6), R = v.rect, best = new Map();
         const inR = ([x, y]) => x > R[0] && x < R[0] + R[2] && y > R[1] && y < R[1] + R[3];
@@ -529,12 +608,36 @@
           let bestRun = null, bestL = 0; rs.forEach(r => { const L = len(r); if (L > bestL) { bestL = L; bestRun = r; } });
           if (bestRun) best.set(n, { r: bestRun, L: bestL });
         });
-        const s0 = o.size || Math.max(PT6, (P.labSize || 2.6) * 0.7);
+        const s0 = o.size || RIVER_MAX;
         // rivers of the mapped country first: rank by the length that runs inside it
         const ids = idsOf(v); if (ids) best.forEach(it => { const r = it.r; let k = 0; r.forEach(q => { if (ids.at(q[0], q[1]) !== 0) k++; }); it.L *= 0.15 + 0.85 * k / r.length; });
-        [...best.entries()].sort((a, b) => b[1].L - a[1].L).slice(0, o.limit || 60).forEach(([n, it]) => riverLabel(g, v, it.r, riverName(n), s0, used, { c: o.col || '#1f5f99' }));
+        [...best.entries()].sort((a, b) => b[1].L - a[1].L).slice(0, o.limit || 60).forEach(([n, it]) => riverLabel(g, v, it.r, riverText(n), s0, used, { c: o.col || '#1f5f99' }));
       }
       /** Lake and river names for the main (not inset) view, when they are switched on. */
+      /**
+       * The names of a country's provinces or states with their capitals and lakes: lakes on the water, capitals at their markers, lakes
+       * beside, then the regions (drawRegions). A region that would lose its name to a capital's is named before the capitals; a trial run finds those.
+       */
+      function nameAll(g, P, views, used, drawRegions) {
+        const v = views.find(x => !x.inset) || views[0], lakes = (h, u, inOnly) => { if (P.lakes && P.lakeNames) lakeLabels(h, P, v, u, null, null, null, inOnly); };
+        const run = (h, u, first) => {
+          v.lakeNamed = new Set(); const lost = [], isFirst = d => first.includes(d.f);
+          lakes(h, u, true); if (first.length) drawRegions(h, u, { only: isFirst, lost, must: true });
+          capNamesAll(h, P, views, u); lakes(h, u, false); drawRegions(h, u, { only: d => !isFirst(d), lost, must: true }); return lost;
+        };
+        let first = [];
+        if (P.capLabels && (P.labels === 'names' || P.labels === 'codes')) {
+          // the trial is made once for the same settings, not again each time the page is moved or zoomed
+          const key = [JSON.stringify(P), v.rect, I18N.lang, I18N.cur, I18N.spelling].join('|'), known = nameAll.known || (nameAll.known = new Map());
+          if (known.has(key)) first = known.get(key);
+          else {
+            const dry = { textWidth: (a, b) => g.textWidth(a, b), text() {}, line() {}, circle() {} }, lost = run(dry, used.slice(), []);
+            if (lost.length && run(dry, used.slice(), lost).length < lost.length) first = lost;
+            if (known.size > 60) known.clear(); known.set(key, first);
+          }
+        }
+        run(g, used, first);
+      }
       function nameWater(g, P, views, used) {
         const v = views.find(x => !x.inset) || views[0];
         if (P.lakes && P.lakeNames) lakeLabels(g, P, v, used);
@@ -553,7 +656,7 @@
         list.forEach(c => {
           if (!visible(v.proj, [c.x, c.y], v.projId)) return; const q = v.proj([c.x, c.y]); if (!q || q[0] < R[0] || q[0] > R[0] + R[2] || q[1] < R[1] || q[1] > R[1] + R[3]) return;
           if (c.k === 0) star(g, q[0], q[1], 1.5); else provCap(g, q[0], q[1], 0.9);
-          used.push([q[0] - 1.7, q[1] - 1.7, 3.4, 3.4]); v.capPts.push({ n: c.n, q }); done.push(c.k);
+          used.push([q[0] - 1.7, q[1] - 1.7, 3.4, 3.4]); v.capPts.push({ n: capName(c.n), q, k: c.k }); done.push(c.k);
         });
         return done;
       }
@@ -568,6 +671,58 @@
         }));
       }
       /**
+       * The capital names of a country, province or state: every one of them, touching its marker, before the region names are
+       * placed. Of all the places round the marker the best is taken: clear of other text always; then in its own region, off the
+       * borders and coasts (else on a halo). Where the markers crowd, the name goes out to open space with a line to its marker.
+       */
+      function capNamesAll(g, P, views, used) {
+        if (!P.capLabels) return;
+        views.forEach(v => {
+          const R = v.rect, S = v.space, ids = idsOf(v), leads = [], todo = (v.capPts || []).map(({ n, q, k }) => ({ n: n.replace(/\s+/g, ' '), q, r: k === 0 ? 1.7 : 1.15 }));
+          const inside = b => b[0] >= R[0] + 0.3 && b[1] >= R[1] + 0.3 && b[0] + b[2] <= R[0] + R[2] - 0.3 && b[1] + b[3] <= R[1] + R[3] - 0.3 && !(v.spaceExtra || []).some(u => hits([u], b));
+          const lineHits = (a, e, b) => { let t0 = 0, t1 = 1; for (const i of [0, 1]) { const d = e[i] - a[i], lo = b[i] - a[i], hi = lo + b[i + 2]; if (Math.abs(d) < 1e-9) { if (lo >= 0 || hi <= 0) return false; continue; } const p = Math.min(lo / d, hi / d), q = Math.max(lo / d, hi / d); t0 = Math.max(t0, p); t1 = Math.min(t1, q); } return t0 < t1; };
+          const places = c => {
+            const out = [], own = ids ? ids.at(c.q[0], c.q[1]) : 0, near = used.filter(u => u !== c.mark && Math.abs(u[0] + u[2] / 2 - c.q[0]) < u[2] / 2 + 40 && Math.abs(u[1] + u[3] / 2 - c.q[1]) < u[3] / 2 + 10);
+            sizes(CAP_PT, CAP_MIN - 1e-6).forEach((s, si) => {
+              const w = g.textWidth(c.n, s) + 0.5, h = s * 1.0, [x, y] = c.q, r = c.r + 0.15, d = r * 0.75;
+              [[x + r, y - h / 2, 0], [x - r - w, y - h / 2, 0.3], [x - w / 2, y - r - h, 0.4], [x - w / 2, y + r, 0.4], [x + d, y - d - h, 0.5], [x + d, y + d, 0.5], [x - d - w, y - d - h, 0.6], [x - d - w, y + d, 0.6],
+                [x - w * 0.25, y - r - h, 0.45], [x - w * 0.75, y - r - h, 0.45], [x - w * 0.25, y + r, 0.45], [x - w * 0.75, y + r, 0.45]].forEach(([bx, by, cost]) => {
+                const b = [bx, by, w, h]; if (!inside(b) || hits(near, b) || leads.some(l => lineHits(l[0], l[1], b))) return;
+                let ink = 0, away = 0; const n = Math.max(3, Math.ceil(w / 1.5));
+                for (let i = 0; i < n; i++) { const p = [bx + w * i / n, by, w / n, h]; if (S && !S.clear(p)) ink++; if (ids) { const t = ids.at(bx + w * (i + 0.5) / n, by + h / 2); if (t > 0 && t !== own) away++; } }
+                out.push({ s, b, ink, cost: cost + si * 0.3 + 4 * ink / n + 2.5 * away / n });
+              });
+            });
+            return out.sort((a, b) => a.cost - b.cost);
+          };
+          todo.forEach(c => { c.mark = used.find(u => Math.abs(u[0] + u[2] / 2 - c.q[0]) < 1e-6 && Math.abs(u[1] + u[3] / 2 - c.q[1]) < 1e-6); });
+          while (todo.length) {
+            // the capital with the fewest good places left goes first
+            let best = null; todo.forEach(c => { c.at = places(c); const good = c.at.filter(p => p.cost < 2).length; if (!best || good < best.good) best = { c, good }; });
+            const c = best.c, p = c.at[0]; todo.splice(todo.indexOf(c), 1);
+            const st = { italic: true, align: 'center', base: 'middle', c: '#222222' }, put = (b, s, halo) => { used.push(b); g.text(c.n, b[0] + b[2] / 2, b[1] + b[3] / 2, Object.assign({ size: s }, st, halo ? { halo: HALO } : {})); };
+            if (p && p.cost < 3.2) { put(p.b, p.s, p.ink > 0); continue; }
+            let s = PT6, w = 0, h = 0; const others = used.filter(u => u !== c.mark), set = z => { s = z; w = g.textWidth(c.n, s) + 0.5; h = s * 1.05; };
+            const own = ids ? ids.at(c.q[0], c.q[1]) : 0, free = bx => { const e = boxEnd(c.q, bx); return !leads.some(l => crossed(c.q, e, l[0], l[1]) || lineHits(l[0], l[1], bx)) && !others.some(u => lineHits(c.q, e, u)); };
+            const home = bx => { if (!ids) return true; for (const f of [0.05, 0.5, 0.95]) { const t = ids.at(bx[0] + bx[2] * f, bx[1] + bx[3] / 2); if (t > 0 && t !== own) return false; } return true; };
+            // outward from the marker, a millimetre at a time, in 32 directions: the first open place
+            const outward = (max, ok) => { for (let d = 2.5; d <= max; d++) for (let i = 0; i < 32; i++) { const t = i * Math.PI / 16, x = Math.cos(t), y = Math.sin(t), k = d + Math.min(w / 2 / Math.max(1e-6, Math.abs(x)), h / 2 / Math.max(1e-6, Math.abs(y))), bx = [c.q[0] + x * k - w / 2, c.q[1] + y * k - h / 2, w, h]; if (inside(bx) && (!S || S.clear(bx)) && !hits(others, bx) && ok(bx)) return bx; } return null; };
+            let b = null; for (const z of sizes(CAP_PT, PT6 - 1e-6)) { set(z); b = outward(26, bx => home(bx) && free(bx) && leadOk(ids, c.q, boxEnd(c.q, bx))) || outward(18, bx => home(bx) && free(bx)); if (b) break; }
+            if (!b && !p) b = outward(40, free);
+            const far = b ? (z => Math.hypot(z[0] - c.q[0], z[1] - c.q[1]))(boxEnd(c.q, b)) : 0;
+            if (b && (!p || 3.2 + far * 0.07 < p.cost)) {
+              const e = boxEnd(c.q, b), L = Math.hypot(e[0] - c.q[0], e[1] - c.q[1]) || 1, a = [c.q[0] + (e[0] - c.q[0]) * c.r / L, c.q[1] + (e[1] - c.q[1]) * c.r / L];
+              if (L > c.r) { g.line(a[0], a[1], e[0], e[1], { c: '#666666', w: 0.18 }); leads.push([a, e]); along(a, e, z => { used.push([z[0] - 0.3, z[1] - 0.3, 0.6, 0.6]); return false; }); }
+              put(b, s, false); continue;
+            }
+            if (p) { put(p.b, p.s, true); continue; }
+            put([Math.min(c.q[0] + c.r + 0.15, R[0] + R[2] - w - 0.3), c.q[1] - h / 2, w, h], s, true);
+          }
+        });
+      }
+      /** True when two line pieces cross. */
+      const crossed = (a, b, c, d) => { const o = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); return o(a, b, c) * o(a, b, d) < 0 && o(c, d, a) * o(c, d, b) < 0; };
+      /**
        * Names (or codes) of the drawn regions, each in open space inside its own region, smallest regions first so the
        * crowded ones get their room; numbers mode puts numbered circles instead. Returns the numbered names.
        */
@@ -577,7 +732,8 @@
         drawn.map(d => ({ d, b: bboxOf(d.r) })).sort((a, b) => (a.b[2] - a.b[0]) * (a.b[3] - a.b[1]) - (b.b[2] - b.b[0]) * (b.b[3] - b.b[1])).forEach(({ d, b }) => {
           const f = d.f, q = key(f); if (!q) return;
           if (P.labels === 'numbers') { if (b[2] - b[0] < 1.5 && b[3] - b[1] < 1.5) return; list.push({ q, d }); return; }
-          labelIn(g, v, d, q, [P.labels === 'codes' ? codeOf(f) : nameOf(f)], s0, used, o.style, { outside: true });
+          if (o.only && !o.only(d)) return;
+          const got = labelIn(g, v, d, q, [P.labels === 'codes' ? codeOf(f) : nameOf(f)], s0, used, o.style, { outside: true, must: o.must && f.p.pc !== 'DC' }); if (o.lost && got !== true) o.lost.push(f);
         });
         if (P.labels === 'numbers') {
           list.sort((a, b) => a.q[1] - b.q[1] || a.q[0] - b.q[0]).forEach((it, i) => {
@@ -650,7 +806,7 @@
         HEAD.concat([pSel('country', 'Country', 'CAN', MAPDATA.w50.f.map(f => [f.p.a3, f.p.n]).filter((x, i, a) => a.findIndex(y => y[0] === x[0]) === i).sort((a, b) => a[1].localeCompare(b[1]))), pSel('proj', 'Projection', 'auto', PROJ), pBool('neigh', 'Show neighbouring countries', true)], STYLE),
         (g, P, A) => {
           if (!window.d3) return 'Map library missing.';
-          const d3 = window.d3, fs = layer('w50'), target = fs.find(f => f.p.a3 === P.country) || fs[0], main = mainParts(target, 0.2), b = d3.geoBounds(main);
+          const d3 = window.d3, fs = layer('w50'), target = fs.find(f => f.p.a3 === P.country) || fs[0], main = mainParts(target, target.p.a3 === 'CAN' ? 0.01 : 0.2) /* Canada: with Newfoundland, so St. John’s is on the map */, b = d3.geoBounds(main);
           let span = b[1][0] - b[0][0]; if (span < 0) span += 360;
           const id = P.proj === 'auto' ? (span >= 40 ? 'equalearth' : 'robinson') : P.proj, c = d3.geoCentroid(main);
           const top = header(g, P, A, P.mapTitle || target.p.nl || target.p.n, P.showProj ? 'Projection: ' + PNAME[id] : '');
@@ -661,12 +817,11 @@
             : { proj, projId: id, rect: [F.x, F.y, F.w, F.h], targets: [target], others: P.neigh ? fs.filter(f => f !== target) : [] };
           const drawn = drawView(g, P, v), used = []; prepSpace([v]);
           const caps = drawCaps(g, P, v, capsFor(P, [target.p.a3]).filter(cp => cp.a3 === target.p.a3), used);
-          if (P.labels !== 'none') {
-            if (det && P.a1Borders !== false) labelFeatures(g, P, v, drawn, f => proj(labelPt(f)), f => f.p.pc, f => f.p.n, used);
-            else labelFeatures(g, P, v, [{ f: target, r: drawn.flatMap(d => d.r) }], f => proj([f.p.lx, f.p.ly]), f => f.p.a3, f => f.p.n, used);
-          }
+          nameAll(g, P, [v], used, (h, u, o) => {
+            if (det && P.a1Borders !== false) labelFeatures(h, Math.abs(P.labSize - 2.6) < 1e-6 ? Object.assign({}, P, { labSize: 3.9 }) : P, v, drawn, f => proj(labelPt(f)), f => f.p.pc, f => f.p.n, u, Object.assign({ style: { bold: true } }, o)); // 11 pt as on 390
+            else labelFeatures(h, P, v, [{ f: target, r: drawn.flatMap(d => d.r) }], f => proj([f.p.lx, f.p.ly]), f => f.p.a3, f => f.p.n, u, o);
+          });
           nameWater(g, P, [v], used);
-          capNames(g, P, [v], used);
           if (P.north && !P.grat) northArrow(g, proj, F);
           footer(g, P, A, F, proj, legendItems(P, caps, det ? { a1: P.a1Borders === false ? '' : target.p.a3 === 'USA' ? 'State border' : 'Provincial or territorial border' } : {}), [], P.scaleBar !== 'off');
           return `${target.p.n}, ${PNAME[id]}.`;
@@ -725,7 +880,7 @@
       defTemplate(390, 'canada-us-map', 'Canada and US map (provinces, territories, states)', CAT,
         'Canada with its provinces and territories, the US with its states (Alaska and Hawaii in insets), or one province, territory or state with its neighbours. Lambert conformal conic by default, as the official maps of both countries use. Styles, labels (names or postal codes), capitals, lakes, rivers, scale bar and legend.',
         HEAD.concat([Object.assign(pSel('a1view', 'Show', 'CAN', [['CAN', 'Canada: provinces and territories'], ['USA', 'United States: states'], ['oneCAN', 'One province or territory of Canada'], ['oneUSA', 'One state of the US']]), { rebuild: true })],
-          pickParams(P => P.a1view === 'oneCAN', P => P.a1view === 'oneUSA'), [pSel('proj', 'Projection', 'auto', PROJ), Object.assign(pBool('insets', 'Alaska and Hawaii insets', true), { show: P => P.a1view === 'USA' })], STYLE.map(p => p.k === 'caps' ? Object.assign({}, p, { def: 'all' }) : p)),
+          pickParams(P => P.a1view === 'oneCAN', P => P.a1view === 'oneUSA'), [pSel('proj', 'Projection', 'auto', PROJ), Object.assign(pBool('insets', 'Alaska and Hawaii insets', true), { show: P => P.a1view === 'USA' })], STYLE.map(p => p.k === 'caps' ? Object.assign({}, p, { def: 'all' }) : p.k === 'labSize' ? Object.assign({}, p, { def: 3.9 }) : p)),
         (g, P, A) => {
           if (!window.d3) return 'Map library missing.';
           const fs = A1(), id = P.proj === 'auto' ? 'lambert' : P.proj;
@@ -743,10 +898,9 @@
           }
           const drawn = drawA1Views(g, P, views, id), used = [];
           let caps = []; views.forEach(v => { caps = caps.concat(drawCaps(g, P, v, capsFor(P, a3s).filter(c => c.k === 0 ? a3s.includes(c.a3) : a3s.includes(c.a3) && v.targets.concat(v.others || []).some(t => t.p && t.p.n === c.a1)), used)); });
-          views.forEach(v => labelFeatures(g, P, v, drawn.filter(d => d.v === v), f => v.proj(labelPt(f)), f => f.p.pc, f => f.p.n, used));
+          nameAll(g, P, views, used, (h, u, o) => views.forEach(v => labelFeatures(h, P, v, drawn.filter(d => d.v === v), f => v.proj(labelPt(f)), f => f.p.pc, f => f.p.n, u, Object.assign({ style: { bold: true } }, o))));
           if (one && P.labels !== 'none') { const v = views[0]; v.otherDrawn.filter(d => d.f.p.pc && d.f.p.n).forEach(d => { const q = v.proj(labelPt(d.f)); if (q && q[0] > v.rect[0] && q[0] < v.rect[0] + v.rect[2] && q[1] > v.rect[1] && q[1] < v.rect[1] + v.rect[3]) labelIn(g, v, d, q, [d.f.p.n], Math.min(2.6, P.labSize), used, { italic: true, c: '#8a8a8a' }); }); }
           nameWater(g, P, views, used);
-          capNames(g, P, views, used);
           if (P.north && !P.grat) northArrow(g, views[0].proj, F);
           footer(g, P, A, F, views[0].proj, legendItems(P, caps, { a1: P.a1Borders === false ? '' : P.a1view === 'USA' || P.a1view === 'oneUSA' ? 'State border' : 'Provincial or territorial border' }), [], P.scaleBar !== 'off');
           return `${title}, ${PNAME[id]}.`;
@@ -1011,8 +1165,8 @@
           const ids = idsOf(v);
           cities.slice(0, P.nCityLabels).forEach(c => { const q = proj([c.x, c.y]); if (!q) return; const r = rOf(c.p), home = ids ? ids.at(q[0], q[1]) : 0;
             const ok = bx => { if (!ids) return true; const t = ids.at(bx[0] + bx[2] / 2, bx[1] + bx[3] / 2); return t <= 0 || t === home; };
-            for (const sz of sizes(2.5, PT6 - 1e-6)) { const w = g.textWidth(c.n, sz) + 0.4, h = sz * 1.05, b = openSpot(v.space, null, v.rect, q, w, h, used, r + w / 2 + 4, ok);
-              if (b) { used.push(b); g.text(c.n, b[0] + b[2] / 2, b[1] + b[3] / 2, { size: sz, italic: true, align: 'center', base: 'middle', c: '#111111' }); break; } } });
+            for (const sz of sizes(2.5, PT6 - 1e-6)) { const nm = capName(c.n), w = g.textWidth(nm, sz) + 0.4, h = sz * 1.05, b = openSpot(v.space, null, v.rect, q, w, h, used, r + w / 2 + 4, ok);
+              if (b) { used.push(b); g.text(nm, b[0] + b[2] / 2, b[1] + b[3] / 2, { size: sz, italic: true, align: 'center', base: 'middle', c: '#111111' }); break; } } });
           nameWater(g, P, [v], used);
           if (P.north) northArrow(g, proj, F);
           // legend: density classes and circle sizes
@@ -1279,7 +1433,7 @@
           const caps = drawCaps(g, Q, v, capsFor(Q, a3s).filter(c => a3s.includes(c.a3)), used);
           nrNames(g, Q, v, drawn, used, { c: '#555555', bold: P.view === 'CAN' });
           nameWater(g, Q, [v], used);
-          capNames(g, Q, [v], used);
+          (P.view === 'CAN' ? capNamesAll : capNames)(g, Q, [v], used);
           if (P.north && P.view !== 'world') northArrow(g, proj, F);
           const roadKey = [[0, 'Major highway'], [1, 'Highway'], [2, 'Other road']].filter(([i]) => i < maxR).concat(P.ferries ? [[3, 'Ferry']] : []).map(([i, t]) => [{ line: Object.assign({ cap: 'round' }, ST[i]) }, t])
             .concat(P.rail === 'none' || !MAPDATA.rail ? [] : [[0, 'Main railway'], [1, 'Other railway']].filter(([i]) => i === 0 || P.rail === 'all').map(([i, t]) => [{ line: RS[i].map(st => Object.assign({ cap: 'butt' }, st)) }, t]));
