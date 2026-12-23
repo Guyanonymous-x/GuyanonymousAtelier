@@ -32,7 +32,7 @@
           if (this.tag === 'select') { const o = this.options; if (this._v != null && o.some(x => x.value === this._v)) return this._v; const s = o.filter(x => 'selected' in x.at).pop() || o[0]; return s ? s.value : ''; }
           if (this._v != null) return this._v; if (this.tag === 'textarea') return this.textContent; return this.at.value != null ? this.at.value : this.type === 'checkbox' || this.type === 'radio' ? 'on' : '';
         }
-        set value(v) { this._v = String(v == null ? '' : v); }
+        set value(v) { v = String(v == null ? '' : v); this._v = this.type === 'number' && v.trim() && isNaN(+v) ? '' : v; }
         get min() { return this.at.min == null ? '' : String(this.at.min); } set min(v) { this.at.min = String(v); } set max(v) { this.at.max = String(v); } get max() { return this.at.max == null ? '' : String(this.at.max); }
         get valueAsNumber() { return parseFloat(this.value); }
         get checked() { return this._c == null ? 'checked' in this.at : this._c; } set checked(v) { this._c = !!v; if (v && this.type === 'radio') this.root.all.forEach(k => { if (k !== this && k.type === 'radio' && k.name === this.name) k._c = false; }); }
@@ -170,7 +170,7 @@
         const doc = { getElementById: byId, querySelector: s => (/\.page$/.test(s) ? byId('pages').sheets[0] || null : root.querySelector(s)), querySelectorAll: s => (/\.page$/.test(s) ? byId('pages').sheets : root.querySelectorAll(s)), createElement: t => (t === 'canvas' ? { getContext: penOf } : new Node10(t)), createElementNS: (ns, t) => new Shape10(t), addEventListener() {}, head: new Node10('head'), body: root, fonts: { ready: { then: () => {} }, load: () => ({ then: () => {} }) } };
         const win = { print() {}, addEventListener() {}, document: doc };
         live.api = M.code(Object.assign({}, BASE, { find: byId, pen: penOf(), document: doc, window: win, print() {}, addEventListener() {}, inLang: shown, short10, dots10, TX: TX10, locale10: { fr: 'fr-CA', es: 'es-419' }[I18N.cur] || 'en-CA', setTimeout: f => { f(); return 0; }, clearTimeout() {}, held10: () => live.hold }));
-        live.nodes = M.params.map(p => nodeOf(root, p.at || p.k)); M.params.forEach((p, i) => { const n = live.nodes[i]; if (n && p.min != null) { n.at.min = p.min; n.at.max = p.max; } });
+        live.nodes = M.params.map(p => nodeOf(root, p.at || p.k)); M.params.forEach((p, i) => { const n = live.nodes[i]; if (n && p.min != null) { n.at.min = p.min; n.at.max = p.max; } if (n && p.type === 'sel') n.options.forEach(o => { const own = p.options.find(x => String(Array.isArray(x) ? x[0] : x) === o.value); if (own && !o.textContent) o.words = shown(Array.isArray(own) ? own[1] : own); }); }); // a model may read the words of its own menus
         return (M.live = live);
       }
       function nodeOf(root, at) { const m = /^(\.[\w-]+|#[\w-]+ input):(\d+)$/.exec(at); return m ? root.querySelectorAll(m[1])[+m[2]] : root.all.find(n => n.at.id === at); }

@@ -166,7 +166,7 @@ function settings(rt, name, M, words, T) {
     const k = take(camel(n.at.id || (n.className.split(' ')[0] || (n.closest('[id]') || { at: { id: 'tick' } }).at.id) + '-' + (/^[\w-]+$/.test(n.at.value || '') ? n.at.value : (seen[n.className] = (seen[n.className] || 0) + 1)))), p = { k, at: at === k ? null : at, label: (T.labels && T.labels[k]) || lab };
     if (n.type === 'checkbox' || n.type === 'radio') Object.assign(p, { type: 'bool', def: n.checked });
     else if (n.tag === 'select') Object.assign(p, { type: 'sel', def: n.value, options: n.options.map(o => [o.value, (o.textContent || o.value).replace(/\s+/g, ' ').trim()]) });
-    else if (n.type === 'number' || n.type === 'range') Object.assign(p, { type: 'num', def: +n.value, min: n.at.min != null ? +n.at.min : 0, max: n.at.max != null ? +n.at.max : 100, step: +n.at.step || 1 });
+    else if (n.type === 'number' && n.value === '') Object.assign(p, { type: 'text', def: '' }); /* a number that is left blank stays blank */ else if (n.type === 'number' || n.type === 'range') Object.assign(p, { type: 'num', def: +n.value, min: n.at.min != null ? +n.at.min : 0, max: n.at.max != null ? +n.at.max : 100, step: +n.at.step || 1 });
     else Object.assign(p, { type: 'text', def: n.value, multi: n.tag === 'textarea' });
     p.node = n; out.push(p);
   }

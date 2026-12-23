@@ -8,7 +8,7 @@
         pSel('turn', 'Direction', 'tall', [['tall', 'Tall'], ['wide', 'Wide']]),
         Object.assign(pNum('size', 'Size of a figure (mm)', 62, 20, 200, 1), { hides: true }),
         Object.assign(pSel('close', 'Overlap', '.3', [['0', 'None'], ['.15', 'A little'], ['.3', 'Medium'], ['.45', 'A lot']]), { hides: true }),
-        Object.assign(pNum('many', 'How many on top (empty = as many as fit)', 0, 1, 400, 1), { hides: true }),
+        Object.assign(pText('many', 'How many on top (empty = as many as fit)', ''), { hides: true }),
         Object.assign(pSel('spin', 'Turned', '14', [['0', 'All upright'], ['14', 'A little'], ['180', 'Any way']]), { hides: true }),
         Object.assign(pBool('mix', 'Mix three sizes', false), { hides: true }),
         pSel('pen', 'Line (mm)', '.4', [['.25', 'Fine, 0.25'], ['.4', 'Medium, 0.4'], ['.7', 'Thick, 0.7']]),
