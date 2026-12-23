@@ -45,8 +45,12 @@ function runtime() {
 
 // ---- the page of the model ----
 const strip = s => s.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (m, k) => String.fromCharCode(k)).replace(/\s+/g, ' ').trim();
+// the picture library is one file of its own: a model gets that copy, whatever copy it came with, and its sheet leaves it out
+const PICS = (text => text.slice(text.indexOf('const PICTURES = ')).trimEnd())(fs.readFileSync(path.join(SRC, 'pictures.js'), 'utf8').replace(/\r\n/g, '\n'));
+const withPics = html => { const at = html.indexOf('const PICTURES = (() => {'), end = at < 0 ? -1 : html.indexOf('\n})();', at); return end < 0 ? html : html.slice(0, at) + PICS + html.slice(end + 6); };
+const leavePics = code => { if (!code.includes('const PICTURES = (() => {')) return code; if (code.split(PICS).length !== 2) throw new Error('the picture library was changed by the conversion'); return code.replace(PICS, () => ''); };
 function readModel(name, T) {
-  let html = fs.readFileSync(path.join(dir, name + '.html'), 'utf8').replace(/\r\n/g, '\n');
+  let html = withPics(fs.readFileSync(path.join(dir, name + '.html'), 'utf8').replace(/\r\n/g, '\n'));
   for (const [from, to] of T.fix || []) { if (html.split(from).length !== 2) throw new Error(`${name}: a repair fits ${html.split(from).length - 1} places: ${from.slice(0, 80)}`); html = html.replace(from, () => to); }
   // answer pages are known by their title, in the three languages
   html = html.split('answers\\b/i').join('(?:answers|réponses|respuestas)(?![\\p{L}])/iu').split('/^Answer/').join('/^(?:Answer|Réponse|Respuesta)/');
@@ -247,7 +251,7 @@ function paramSource(p) {
 function write(name, T, B, rep) {
   const wide = rep.first.filter(p => p.w > p.h).length > rep.first.length / 2, extra = []; if (wide) extra.push('page: { orient: \'landscape\' }'); if (T.lang) extra.push(`lang: ${q(T.lang)}`);
   const title = T.name || B.R.h1, desc = T.desc || B.R.p;
-  fs.writeFileSync(path.join(SRC, `mod-${name}.js`), `    // V10: ${title}. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.\n    MODEL10.make(${T.n}, ${q(T.id || name)}, ${q(title)}, ${q(T.cat || 'Teaching')},\n      ${q(desc)},\n      [${B.params.map(paramSource).join(',\n        ')}],\n      { ${extra.join(', ')} },\n      /* i18n-words: ${JSON.stringify([...B.dual].filter(s => /\p{L}/u.test(s)).sort()).replace(/\*\//g, '')} */\n      // i18n-model-code\n      ${q(B.panel)},\n      ${B.wrap});\n`);
+  fs.writeFileSync(path.join(SRC, `mod-${name}.js`), `    // V10: ${title}. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.\n    MODEL10.make(${T.n}, ${q(T.id || name)}, ${q(title)}, ${q(T.cat || 'Teaching')},\n      ${q(desc)},\n      [${B.params.map(paramSource).join(',\n        ')}],\n      { ${extra.join(', ')} },\n      /* i18n-words: ${JSON.stringify([...B.dual].filter(s => /\p{L}/u.test(s)).sort()).replace(/\*\//g, '')} */\n      // i18n-model-code\n      ${q(B.panel)},\n      ${leavePics(B.wrap)});\n`);
 }
 
 const todo = Object.keys(TABLE).filter(k => !only.length || only.includes(k)), sum = [];

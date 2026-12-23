@@ -49,18 +49,18 @@
     }
     // the pages of a pack: [{ rec, W, H }]. say(n, of) is called as each is made
     async function packPages(items, o, say) {
-      const use = items.filter(x => x.tpl && x.on), counts = use.map(x => (x.all ? x.count : 1)), front = [], W = 215.9, H = 279.4, INK = '#1b2a41', rows = 34, extra = (o.cover ? 1 : 0) + (o.contents ? Math.ceil(use.length / rows) : 0), total = counts.reduce((a, b) => a + b, extra);
+      const use = items.filter(x => x.tpl && x.on), counts = use.map(x => (x.all ? x.count : 1)), front = [], [W, H] = use.some(x => x.P.page === 'A4') && !use.some(x => x.P.page === 'Letter') ? [210, 297] : [215.9, 279.4], INK = '#1b2a41', rows = 34, extra = (o.cover ? 1 : 0) + (o.contents ? Math.ceil(use.length / rows) : 0), total = counts.reduce((a, b) => a + b, extra);
       const starts = []; counts.reduce((a, b, i) => { starts[i] = a; return a + b; }, extra + 1);
       const sheet = draw => { const rec = new VectorRecorder({}); draw(makePen(rec, 1, { textCol: INK, ink: INK }, false), rec); front.push({ rec, W, H }); };
       const words = (g, s, x, y, size, w, more) => { let k = size; while (k > 3 && pdfTextWidth(s) * k / 1000 * 1.07 > w) k -= 0.2; g.text(s, x, y, Object.assign({ size: k, c: INK, free: true }, more)); };
       if (o.cover) sheet((g, rec) => {
         words(g, I18N.mark(o.title), W / 2, 42, 12, 170, { align: 'center', bold: true }); if (o.line) words(g, I18N.mark(o.line), W / 2, 55, 6, 170, { align: 'center' });
-        words(g, I18N.mark(new Date().toLocaleDateString({ fr: 'fr-CA', es: 'es-419' }[I18N.cur] || 'en-CA', { year: 'numeric', month: 'long', day: 'numeric' })), W / 2, 262, 4.2, 170, { align: 'center' });
-        const it = use[0]; if (it) { const [w, h] = pageDims(it.P), k = Math.min(140 / w, 180 / h), x = (W - w * k) / 2, y = 68 + (180 - h * k) / 2; rec.save(); rec.translate(x, y); rec.scale(k, k); rec.beginPath(); rec.rect(0, 0, w, h); rec.clip(); drawPaperPage(rec, it.tpl, it.P, 0, {}); rec.restore(); g.rect(x, y, w * k, h * k, { c: INK, w: 0.4 }); }
+        words(g, I18N.mark(new Date().toLocaleDateString({ fr: 'fr-CA', es: 'es-419' }[I18N.cur] || 'en-CA', { year: 'numeric', month: 'long', day: 'numeric' })), W / 2, H - 17.4, 4.2, 170, { align: 'center' });
+        const it = use[0]; if (it) { const [w, h] = pageDims(it.P), k = Math.min(140 / w, (H - 99.4) / h), x = (W - w * k) / 2, y = 68 + (H - 99.4 - h * k) / 2; rec.save(); rec.translate(x, y); rec.scale(k, k); rec.beginPath(); rec.rect(0, 0, w, h); rec.clip(); drawPaperPage(rec, it.tpl, it.P, 0, {}); rec.restore(); g.rect(x, y, w * k, h * k, { c: INK, w: 0.4 }); }
       });
       if (o.contents) for (let from = 0; from < use.length; from += rows) sheet(g => {
         g.text('Contents', 20, 26, { size: 8, bold: true, c: INK });
-        use.slice(from, from + rows).forEach((it, i) => { const y = 38 + i * 6.7, name = I18N.mark(favTitle(it.f).replace(/^\d+\.\s*/, '')), at = String(starts[from + i]); words(g, it.f.name || it.tpl.lang ? name : I18N.mark(TX(it.tpl.name)), 20, y, 4.2, 150); g.hline(173, 188, y, { c: '#8a96a8', w: 0.2, dash: [0.6, 1.4] }); g.text(at, 196, y, { size: 4.2, align: 'right', c: INK, free: true }); });
+        use.slice(from, from + rows).forEach((it, i) => { const y = 38 + i * 6.7, name = it.f.name || it.tpl.lang ? I18N.mark(favTitle(it.f).replace(/^\d+\.\s*/, '')) : I18N.mark(TX(it.tpl.name)), at = String(starts[from + i]), wide = Math.min(150, pdfTextWidth(name) * 4.2 / 1000 * 1.07); words(g, name, 20, y, 4.2, 150); g.hline(23 + wide, W - 28, y, { c: '#8a96a8', w: 0.2, dash: [0.6, 1.4] }); g.text(at, W - 20, y, { size: 4.2, align: 'right', c: INK, free: true }); });
       });
       const out = front.slice(); if (say) say(out.length, total);
       for (let i = 0; i < use.length; i++) for (let p = 0; p < counts[i]; p++) { out.push(packPage(use[i], p)); if (say && out.length % 4 === 0) { say(out.length, total); await new Promise(r => setTimeout(r)); } }
