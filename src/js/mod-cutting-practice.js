@@ -1,6 +1,6 @@
     // V10: Cutting practice. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(937, 'cutting-practice', 'Cutting practice', 'Teaching',
-      'First snips, then straight, wavy and zigzag lines, spirals, and simple shapes to cut and build with.',
+      'First snips, then straight, wavy and zigzag lines, spirals, and simple shapes to cut and build with. For Kindergarten and grade 1, and for anyone who is new to scissors.',
       [pSel('level', 'Lines', '2', [['1', 'First cuts: wide lines, gentle turns'], ['2', 'Some practice: medium lines'], ['3', 'Good at it: thin lines, more turns']]),
         pSel('look', 'Look', 'both', [['both', 'Both'], ['outline', 'Blackline masters, to colour'], ['colour', 'Colour'], ['grey', 'Grey']]),
         pSel('many', 'Cuts on each page', '4', ['3', '4', '5']),
@@ -24,7 +24,7 @@
       // i18n-model-code
       '<div><div><label><select id="level"><option value="1"></option><option value="2" selected></option><option value="3"></option></select></label><label><select id="look"><option value="both" selected></option><option value="outline"></option><option value="colour"></option><option value="grey"></option></select></label><label><select id="many"><option value="3"></option><option value="4" selected></option><option value="5"></option></select></label></div><div><fieldset><label class="tick"><input type="checkbox" id="snip" checked></label><label class="tick"><input type="checkbox" id="straight" checked></label><label class="tick"><input type="checkbox" id="slant"></label><label class="tick"><input type="checkbox" id="wave" checked></label><label class="tick"><input type="checkbox" id="zigzag" checked></label><label class="tick"><input type="checkbox" id="castle"></label><label class="tick"><input type="checkbox" id="mixed"></label><label class="tick"><input type="checkbox" id="spiral" checked></label></fieldset></div><div><fieldset><label class="tick"><input type="checkbox" id="shapes" checked></label><label class="tick"><input type="checkbox" id="more"></label><label class="tick"><input type="checkbox" id="house" checked></label><label class="tick"><input type="checkbox" id="fish"></label><label class="tick"><input type="checkbox" id="cone"></label><label class="tick"><input type="checkbox" id="hold" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

@@ -1,18 +1,18 @@
     // V10: First reading booklets. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(946, 'first-readers', 'First reading booklets', 'Teaching',
-      'Fold-up books of eight small pages, printed on one side of one sheet. Each book uses only the letter sounds taught so far and a few tricky words, which are listed on the back.',
-      [pSel('stage', 'Sounds taught so far', '1', [['1', '1: s a t p i n'], ['2', '2: + m d g o c k'], ['3', '3: + e u r h b f l'], ['4', '4: + j v w x y z qu ck ff ll ss'], ['5', '5: + sh ch th ng'], ['6', '6: two and three consonants together'], ['7', '7: silent e'], ['8', '8: ee ai oa']]),
-        pSel('book', 'Book', '0', [['0', 'The Ant'], ['1', 'Tip'], ['2', 'Sip, Sip'], ['all', 'All three books']]),
-        pSel('look', 'Pictures', 'both', [['both', 'Both: blackline and colour'], ['outline', 'Blackline only, to colour'], ['colour', 'Colour only'], ['grey', 'In greys']]),
-        pBool('how', 'How to fold, and notes for the adult', true),
-        pBool('cards', 'Word cards to practise first', true),
-        pBool('blank', 'A blank book to write and draw', false)],
+      'Fold-up books of eight small pages, printed on one side of one sheet. Each book uses only the letter sounds taught so far and a few tricky words, which are listed on the back. For Kindergarten to Grade 2, and for older students who are learning these letter sounds.',
+      [Object.assign(pSel('stage', 'Sounds taught so far', '1', [['1', '1: s a t p i n'], ['2', '2: + m d g o c k'], ['3', '3: + e u r h b f l'], ['4', '4: + j v w x y z qu ck ff ll ss'], ['5', '5: + sh ch th ng'], ['6', '6: two and three consonants together'], ['7', '7: silent e'], ['8', '8: ee ai oa']]), { rebuild: true }),
+        Object.assign(pSel('book', 'Book', '0', [['0', 'The Ant'], ['1', 'Tip'], ['2', 'Sip, Sip'], ['all', 'All three books']]), { renames: true, rebuild: true }),
+        Object.assign(pSel('look', 'Pictures', 'both', [['both', 'Both: blackline and colour'], ['outline', 'Blackline only, to colour'], ['colour', 'Colour only'], ['grey', 'In greys']]), { rebuild: true }),
+        Object.assign(pBool('how', 'How to fold, and notes for the adult', true), { rebuild: true }),
+        Object.assign(pBool('cards', 'Word cards to practise first', true), { rebuild: true }),
+        Object.assign(pBool('blank', 'A blank book to write and draw', false), { rebuild: true })],
       { lang: 'en' },
       /* i18n-words: [] */
       // i18n-model-code
       '<div><div><label><select id="stage"></select></label><label><select id="book"></select></label></div><div><label><select id="look"><option value="both" selected></option><option value="outline"></option><option value="colour"></option><option value="grey"></option></select></label><p id="sounds"></p></div><div><fieldset><label class="tick"><input type="checkbox" id="how" checked></label><label class="tick"><input type="checkbox" id="cards" checked></label><label class="tick"><input type="checkbox" id="blank"></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

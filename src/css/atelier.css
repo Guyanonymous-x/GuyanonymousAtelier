@@ -186,6 +186,20 @@
     .fav-menu-head { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
     .fav-small { font: 11px 'JetBrains Mono', Consolas, monospace; padding: 3px 8px; border-radius: 6px; }
     .fav-list { display: flex; flex-direction: column; gap: 4px; }
+    .fav-folder { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .fav-folder .fav-act { font-size: 11px; text-transform: none; letter-spacing: 0; width: auto; padding: 3px 8px; }
+    .pack-window { z-index: 90; }
+    .pack-card { width: min(46rem, 96vw); max-height: 92vh; overflow: auto; margin: auto; font-size: 14px; }
+    .pack-card p { margin: 0 0 10px; }
+    .pack-field { display: grid; gap: 3px; margin-bottom: 8px; }
+    .pack-ticks { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 4px 0 10px; }
+    .pack-list { display: grid; gap: 4px; max-height: 44vh; overflow: auto; margin-bottom: 8px; }
+    .pack-item, .pack-row { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border: 1px solid rgba(231, 201, 124, 0.25); border-radius: 8px; }
+    .pack-item { cursor: grab; } .pack-item.off { opacity: 0.6; }
+    .pack-item .pp-select { width: auto; }
+    .pack-row { margin-bottom: 6px; } .pack-words { flex: 1; display: grid; gap: 2px; } .pack-words span { font-size: 12px; opacity: 0.85; }
+    .pack-name { flex: 1; min-width: 0; }
+    .pack-foot { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
     .fav-folder { font: 11px 'JetBrains Mono', Consolas, monospace; color: #e0b860; text-transform: uppercase; letter-spacing: 0.05em; padding: 6px 2px 2px; }
     .fav-item { display: flex; align-items: center; gap: 4px; border: 1px solid rgba(184, 140, 58, 0.2); border-radius: 8px; background: rgba(12, 8, 5, 0.5); padding: 3px 4px; }
     .fav-open { flex: 1; text-align: left; min-width: 0; padding: 2px 4px; }

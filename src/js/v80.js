@@ -49,7 +49,9 @@
       folders.forEach(fd => {
         const items = FAVS.filter(f => (f.folder || '') === fd);
         if (!items.length) return;
-        if (fd) { const h = document.createElement('div'); h.className = 'fav-folder'; h.dataset.notr = ''; h.textContent = fd; list.appendChild(h); }
+        const h = document.createElement('div'), s = document.createElement('span'), pdf = document.createElement('button'); h.className = 'fav-folder'; s.textContent = fd || 'Not in a folder'; if (fd) s.dataset.notr = '';
+        pdf.type = 'button'; pdf.className = 'fav-act'; pdf.textContent = 'Save as one PDF'; pdf.title = 'Save these sheets as one PDF, in the order you choose'; pdf.addEventListener('click', () => { closeFavMenu(); openPack(fd); });
+        h.append(s, pdf); list.appendChild(h);
         items.forEach(f => {
           const row = document.createElement('div'); row.className = 'fav-item';
           const o = document.createElement('button'); o.type = 'button'; o.className = 'fav-open';
@@ -84,6 +86,7 @@
       menu?.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); closeFavMenu(); btn?.focus(); } });
       document.getElementById('fav-add')?.addEventListener('click', () => addFav());
       document.getElementById('fav-export')?.addEventListener('click', exportFavs);
+      document.getElementById('fav-packs')?.addEventListener('click', () => { closeFavMenu(); openReadyPacks(); });
       document.getElementById('fav-import')?.addEventListener('click', () => document.getElementById('fav-import-file')?.click());
       document.getElementById('fav-import-file')?.addEventListener('change', e => {
         const f = e.target.files && e.target.files[0]; if (!f) return;

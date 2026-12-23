@@ -18,7 +18,7 @@
       // i18n-model-code
       '<div><div><fieldset><label class="tick"><input type="checkbox" id="numbers" checked></label><label class="tick"><input type="checkbox" id="letters" checked></label><label class="tick"><input type="checkbox" id="beads" checked></label><label class="tick"><input type="checkbox" id="picture" checked></label><label class="tick"><input type="checkbox" id="own"></label><label class="tick"><input type="checkbox" id="answers" checked></label></fieldset></div><div><label><select id="level"><option value="1"></option><option value="2"></option></select></label><label><select id="which"></select></label><label><select id="code"><option value="bits"></option><option value="runs"></option></select></label></div><div><label><input id="message" maxlength="24" value="CODE IS FUN"></label><label><input id="name" maxlength="8" value="MAYA"></label></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

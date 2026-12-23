@@ -2,11 +2,11 @@
     MODEL10.make(1001, 'sewing-patterns', 'First sewing patterns', 'Teaching',
       'Type the finished size you want. The pages give the size of every piece, a cutting plan, the fabric to buy and the steps with pictures.',
       [Object.assign(pSel('what', 'What to sew', 'tote', [['tote', 'Tote bag'], ['draw', 'Drawstring bag'], ['pillow', 'Pillowcase'], ['apron', 'Apron']]), { rebuild: true }),
-        Object.assign(pSel('ready', 'Ready sizes', '0', [['0', 'Library bag'], ['1', 'Small lunch bag'], ['2', 'Flat book bag'], ['3', 'Beach bag']]), { moves: true }),
-        pNum('size1', 'Width', 36, 0, 100, 0.5),
-        pNum('size2', 'Height', 38, 0, 100, 0.5),
-        Object.assign(pNum('size3', 'Depth (0 for flat)', 8, 0, 100, 0.5), { hides: true }),
-        Object.assign(pNum('size4', 'Handle length', 60, 0, 100, 0.5), { hides: true }),
+        Object.assign(pSel('ready', 'Ready sizes', '0', [['0', 'Library bag'], ['1', 'Small lunch bag'], ['2', 'Flat book bag'], ['3', 'Beach bag']]), { moves: true, renames: true }),
+        pNum('size1', 'Width', 36, 15, 55, 0.5),
+        pNum('size2', 'Height', 38, 15, 55, 0.5),
+        Object.assign(pNum('size3', 'Depth (0 for flat)', 8, 0, 20, 0.5), { hides: true }),
+        Object.assign(pNum('size4', 'Handle length', 60, 25, 90, 0.5), { hides: true }),
         pSel('seam', 'Seam allowance', '1.5', [['1', '1 cm'], ['1.5', '1.5 cm']]),
         pSel('cloth', 'Fabric width', '110', [['110', '110 cm'], ['140', '140 cm'], ['150', '150 cm']]),
         pBool('plan', 'Pieces and cutting plan', true),
@@ -19,7 +19,7 @@
       // i18n-model-code
       '<div><div><label><select id="what"><option value="tote" selected></option><option value="draw"></option><option value="pillow"></option><option value="apron"></option></select></label><label><select id="ready"></select></label></div><div><fieldset><div><label><span id="name1"></span><input type="number" id="size1" step="0.5"></label><label><span id="name2"></span><input type="number" id="size2" step="0.5"></label></div><div><label id="box3"><span id="name3"></span><input type="number" id="size3" step="0.5"></label><label id="box4"><span id="name4"></span><input type="number" id="size4" step="0.5"></label></div></fieldset></div><div><div><label><select id="seam"><option value="1"></option><option value="1.5" selected></option></select></label><label><select id="cloth"><option value="110" selected></option><option value="140"></option><option value="150"></option></select></label></div><fieldset><label class="tick"><input type="checkbox" id="plan" checked></label><label class="tick"><input type="checkbox" id="steps" checked></label><label class="tick"><input type="checkbox" id="curve" checked></label><label class="tick"><input type="checkbox" id="tips" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

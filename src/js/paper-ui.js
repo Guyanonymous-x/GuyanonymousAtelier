@@ -31,7 +31,7 @@
     const COMMON_GROUPS = [
       ['Page & margins', ['page', 'orient', 'cw', 'ch', 'units', 'mt', 'mb', 'ml', 'mr']],
       ['Colours & line weight', ['ink', 'ink2', 'textCol', 'wScale', 'paper', 'fillPaper']],
-      ['Header, footer & printing', ['header', 'title', 'footer', 'ruler', 'copies', 'tile', 'overlap']]
+      ['Header, footer & printing', ['header', 'title', 'lead', 'about', 'example', 'footer', 'least', 'enlarge', 'ruler', 'forms', 'copies', 'tile', 'overlap']]
     ];
     function lenToShown(mm, P) { return P.units === 'in' ? mm / IN_MM : mm; }
     function shownToLen(v, P) { return P.units === 'in' ? v * IN_MM : v; }
@@ -40,6 +40,7 @@
     let paperUndo = [], paperRedo = [], paperBurst = null;
     function snapshotVals(id) { return JSON.stringify(state.paper.vals[id] || {}); }
     function paperChange(tpl, k, v, rebuild, also) {
+      if (k === 'least') { setLeast(v); updateHUD(); return; }
       // one undo entry per burst of changes to the same control
       const key = tpl.id + '|' + k;
       if (!paperBurst || paperBurst.key !== key || Date.now() - paperBurst.t > 900) {
@@ -50,7 +51,7 @@
       paperBurst = { key, t: Date.now() };
       setPaperParam(tpl, k, v);
       if (also) Object.entries(also).forEach(([q, w]) => setPaperParam(tpl, q, w)); // a ready page (V10) fills in other settings, undone in one step
-      if (also || k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
+      if (also || k === 'example' || k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
       if (rebuild) buildPaperControls();
       updateHUD();
     }
@@ -70,6 +71,7 @@
       const v = P[p.k];
       // a setting that belongs to another choice (a province list when the US is chosen) is left out of the panel
       if (p.show && !p.show(P)) { wrap.style.display = 'none'; return wrap; }
+      if (p.named) p = Object.assign({}, p, p.named(P)); // choices named to suit the grade
       if (p.type === 'len' || p.type === 'num') {
         const isLen = p.type === 'len';
         const unit = isLen ? (P.units === 'in' ? 'in' : 'mm') : (p.unit || '');
@@ -175,7 +177,7 @@
         d.open = open[title] != null ? open[title] : isOpen;
         const s = document.createElement('summary'); s.textContent = label || title; d.appendChild(s);
         const inner = document.createElement('div'); inner.className = 'space-y-1.5 mt-1.5';
-        params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && p.k === 'overlap' && P.tile === 'same') return; inner.appendChild(makeControl(tpl, p, P)); });
+        params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && ((p.k === 'overlap' && P.tile === 'same') || (p.k === 'lead' && !tpl.how) || (p.k === 'about' && !tpl.about) || (p.k === 'example' && !tpl.examples))) return; inner.appendChild(makeControl(tpl, p, P)); });
         d.appendChild(inner); host.appendChild(d);
       };
       // V6.1: a template with play(P) (the logic puzzles) can also be played on screen, in an overlay of its own

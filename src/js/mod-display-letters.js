@@ -1,6 +1,6 @@
     // V10: Display letters and door signs. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(940, 'display-letters', 'Display letters and door signs', 'Teaching',
-      'Any words in large letters, filled with a pattern. Accents and numbers work too.',
+      'Any words in large letters, filled with a pattern. Accents and numbers work too. For every grade: classroom displays for all, and titles for students’ own posters from grade 1 up.',
       [Object.assign(pText('words', 'Words', 'Welcome'), { multi: true }),
         pSel('make', 'Make', 'cut', [['cut', 'Letters to cut out, close together'], ['one', 'One letter on each page'], ['sign', 'A sign on one page'], ['flags', 'Flags for a banner']]),
         pSel('turn', 'Page', 'up', [['up', 'Upright'], ['side', 'Sideways']]),
@@ -19,7 +19,7 @@
       // i18n-model-code
       '<div><div><label><textarea id="words" rows="3"></textarea></label><label><select id="make"><option value="cut"></option><option value="one"></option><option value="sign"></option><option value="flags"></option></select></label><label><select id="turn"><option value="up"></option><option value="side"></option></select></label></div><div><label><select id="tall"><option value="40"></option><option value="60"></option><option value="80" selected></option><option value="100"></option><option value="150"></option><option value="220"></option></select></label><label><select id="style"><option value="round"></option><option value="block"></option></select></label><label><select id="heavy"><option value=".18"></option><option value=".23" selected></option><option value=".28"></option></select></label><label><select id="caps"><option value="as"></option><option value="up"></option></select></label></div><div><label><select id="fill"><option value="one"></option><option value="each"></option><option value="solid"></option><option value="none"></option></select></label><label><select id="pattern"></select></label><label><select id="versions"><option value="both" selected></option><option value="line"></option><option value="colour"></option></select></label><label><select id="palette"></select></label><label><select id="scale"><option value=".6"></option><option value="1" selected></option><option value="1.6"></option></select></label><label><input id="under" value="Please knock"></label></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

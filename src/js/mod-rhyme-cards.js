@@ -1,6 +1,6 @@
     // V10: Rhymes and first sounds. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(994, 'rhyme-cards', 'Rhymes and first sounds', 'Teaching',
-      'Cards and pages with pictures, for children who are learning to hear sounds in words. New pictures each time, with answers and a list of what each picture is called.',
+      'Cards and pages with pictures, for children who are learning to hear sounds in words, most often in Kindergarten to Grade 2. New pictures each time, with answers and a list of what each picture is called.',
       [pSel('kind', 'Page', 'circle', [['circle', 'Circle the picture that rhymes'], ['odd', 'Which one does not rhyme?'], ['lines', 'Draw lines between rhymes'], ['match', 'Rhyme cards to cut out'], ['sound', 'Circle the pictures with this first sound'], ['write', 'Write the first letter'], ['mats', 'Sorting mats and cards']]),
         pSel('level', 'Level', '1', [['1', 'Level 1'], ['2', 'Level 2'], ['3', 'Level 3']]),
         pSel('many', 'Number of pages', '2', ['1', '2', '3', '4']),
@@ -14,7 +14,7 @@
       // i18n-model-code
       '<div><div><label><select id="kind"><optgroup><option value="circle"></option><option value="odd"></option><option value="lines"></option><option value="match"></option></optgroup><optgroup><option value="sound"></option><option value="write"></option><option value="mats"></option></optgroup></select></label><label><select id="level"><option value="1"></option><option value="2"></option><option value="3"></option></select></label></div><div><label><select id="many"><option value="1"></option><option value="2" selected></option><option value="3"></option><option value="4"></option></select></label><label><select id="look"><option value="both" selected></option><option value="outline"></option><option value="colour"></option><option value="grey"></option></select></label></div><div><fieldset><label class="tick"><input type="checkbox" id="words"></label><label class="tick"><input type="checkbox" id="answers" checked></label><label class="tick"><input type="checkbox" id="names" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

@@ -316,16 +316,16 @@
       (gsTable.imgs || []).forEach(im => { const b64 = atob(im.url.slice(im.url.indexOf(',') + 1)), data = new Uint8Array(b64.length); for (let i = 0; i < b64.length; i++) data[i] = b64.charCodeAt(i);
         const id = add({ dict: `<< /Type /XObject /Subtype /Image /Width ${im.w} /Height ${im.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${data.length} >>`, data }); xo += `/${im.name} ${id} 0 R `; });
       const res = add(`<< /Font << /F1 ${fonts[0]} 0 R /F2 ${fonts[1]} 0 R /F3 ${fonts[2]} 0 R >> /ExtGState << ${gsDict}>>${xo ? ` /XObject << ${xo}>>` : ''}${ocgs.length ? ` /Properties << ${props}>>` : ''} >>`);
-      const pageIds = [];
+      const pageIds = [], form = pdfForm(pages, add, fonts[0]); // V10: the blanks to fill in, if any
       for (const p of pages) {
         const raw = enc.encode(p.content);
         const z = await deflate(raw);
         const stream = z ? { dict: `<< /Length ${z.length} /Filter /FlateDecode >>`, data: z } : { dict: `<< /Length ${raw.length} >>`, data: raw };
         const cid = add(stream);
-        pageIds.push(add(`<< /Type /Page /Parent ${pagesObj} 0 R /MediaBox [0 0 ${p.wPt.toFixed(2)} ${p.hPt.toFixed(2)}] /Resources ${res} 0 R /Contents ${cid} 0 R >>`));
+        pageIds.push(add(`<< /Type /Page /Parent ${pagesObj} 0 R /MediaBox [0 0 ${p.wPt.toFixed(2)} ${p.hPt.toFixed(2)}] /Resources ${res} 0 R /Contents ${cid} 0 R${(form.onPage[pageIds.length] || []).length ? ` /Annots [${form.onPage[pageIds.length].map(n => `${n} 0 R`).join(' ')}]` : ''} >>`));
       }
       const ocList = ocgs.map(i => `${i} 0 R`).join(' ');
-      objs[catalog - 1] = `<< /Type /Catalog /Pages ${pagesObj} 0 R${ocgs.length ? ` /OCProperties << /OCGs [${ocList}] /D << /Order [${ocList}] /ON [${ocList}] >> >>` : ''} >>`;
+      objs[catalog - 1] = `<< /Type /Catalog /Pages ${pagesObj} 0 R${ocgs.length ? ` /OCProperties << /OCGs [${ocList}] /D << /Order [${ocList}] /ON [${ocList}] >> >>` : ''}${form.form} >>`;
       objs[pagesObj - 1] = `<< /Type /Pages /Kids [${pageIds.map(i => `${i} 0 R`).join(' ')}] /Count ${pageIds.length} >>`;
       const info = add(`<< /Title ${pdfString(toWinAnsi(meta.title || 'Atelier drawing'))} /Creator ${pdfString(toWinAnsi('Guy\'s Atelier ' + APP_VERSION))} /Producer ${pdfString(toWinAnsi('Atelier vector writer'))} >>`);
       objs.forEach((o, i) => {

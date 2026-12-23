@@ -252,7 +252,7 @@
 
       /* ---------- 601 gingham ---------- */
       defTemplate(601, 'gingham', 'Gingham', CAT,
-        'A Malay name for a cloth of the English and Indian cotton mills of the 1700s: an even check of one colour on white, darkest where the stripes cross. Choose the colour and check size; prints in colour or as a colouring grid.',
+        'A cotton cloth with a Malay name (genggang), known in Europe since the 1700s, when it was often striped. Today it is an even check of one colour on white, darkest where the stripes cross. Choose the colour and check size; prints in colour or as a colouring grid.',
         [pCol('ghCol', 'Colour', '#2f5597'), pCol('ghBg', 'Background', '#ffffff'), pLen('ghSize', 'Check size', 8, 2, 40, 0.5), pBool('ghGuide', 'Colouring grid: dots in the darkest squares', true), ...COLOURING],
         (g, P, A) => {
           const s = Math.max(2, +P.ghSize || 8), nx = Math.ceil(A.w / s), ny = Math.ceil(A.h / s), c = hx(P.ghCol), tint = mix(c, P.ghBg || '#ffffff', 0.55);
@@ -273,7 +273,7 @@
 
       /* ---------- 602 houndstooth ---------- */
       defTemplate(602, 'houndstooth', 'Houndstooth', CAT,
-        'From the Scottish Lowlands, 1800s: four dark and four light threads each way, woven in a 2/2 twill, make the broken check of four-pointed teeth. Choose the tooth size and colours.',
+        'Known best from Scottish tweed, but far older: a Swedish cloak from before 100 BC has it. Four dark and four light threads each way, woven in a 2/2 twill, make the broken check of four-pointed teeth. Choose the tooth size and colours.',
         [pLen('htSize', 'Tooth size (one repeat)', 16, 5, 80, 0.5), pCol('htDark', 'Dark colour', '#2b2620'), pCol('htLight', 'Light colour', '#f1e9d6'), ...COLOURING],
         (g, P, A) => {
           const t = Math.max(0.6, (+P.htSize || 16) / 8), D = hx(P.htDark), Lc = hx(P.htLight);
@@ -318,7 +318,7 @@
 
       /* ---------- 605 herringbone ---------- */
       defTemplate(605, 'herringbone', 'Herringbone twill', CAT,
-        'Woven since Roman and Celtic times, and in tweed: columns of short slanted twill lines that reverse direction each column, like a fish skeleton. Choose the column width, slant and colours.',
+        'Woven since the Iron Age, and in tweed today: columns of short slanted twill lines that reverse direction each column, like a fish skeleton. Choose the column width, slant and colours.',
         [pLen('hbCol', 'Column width', 12, 3, 60, 0.5), pLen('hbPitch', 'Line spacing', 4, 1.2, 20, 0.1), pDeg('hbSlant', 'Slant', 22, 5, 60, 1), pBool('hbBreak', 'Broken (columns offset by half a line)', true),
           pCol('hbDark', 'Dark colour', '#4a4238'), pCol('hbLight', 'Light colour', '#d9d0bf'), ...COLOURING],
         (g, P, A) => {
@@ -635,7 +635,7 @@
       const SPRIG = ['M0,-9 C4,-5 4,1 0,6 C-4,1 -4,-5 0,-9Z', 'M1,3 C5,2 9,5 10,9 C6,9 3,7 1,5Z', 'M-1,3 C-5,2 -9,5 -10,9 C-6,9 -3,7 -1,5Z'];
       const OGEE = 'M0,-42 C20,-36 20,-20 38,0 C20,20 20,36 0,42 C-20,36 -20,20 -38,0 C-20,-20 -20,-36 0,-42Z';
       defTemplate(614, 'damask', 'Damask', CAT,
-        'Named after Damascus, Syria, and woven in Byzantine and Chinese silk: a mirror-symmetric floral medallion in one colour on another of the same tone, in a half-drop repeat. Choose the medallion, its size and the two tones; prints as a colouring sheet.',
+        'Named after Damascus, Syria, although this way of weaving silk began in China: a mirror-symmetric floral medallion in one colour on another of the same tone, in a half-drop repeat. Choose the medallion, its size and the two tones; prints as a colouring sheet.',
         [pSel('dmMotif', 'Medallion', 'scroll', [['scroll', 'Leaf scrolls'], ['tulip', 'Tulip and leaves']]), pLen('dmSize', 'Medallion height', 70, 25, 250, 1), pBool('dmOgee', 'Ogee frame lines', true),
           pCol('dmBg', 'Background', '#b9a070'), pCol('dmFg', 'Motif colour', '#e8dcb6'), ...COLOURING],
         (g, P, A) => {
@@ -952,7 +952,7 @@
         return out;
       }
       defTemplate(626, 'snow-crystals', 'Snow crystals', CAT,
-        'Falling snow worldwide: every crystal has six arms that grow the same branches at once, so each flake is six-fold but no two are alike. One large crystal or a sky full of them.',
+        'Falling snow worldwide: the six arms of a snow star grow in the same air at the same time, so they match, but each star takes its own path and looks different. One large crystal or a sky full of them.',
         [pSel('scLayout', 'Layout', 'many', [['one', 'One large crystal'], ['many', 'Many crystals']]), pInt('scCount', 'Crystals (many)', 18, 3, 60),
           pCol('scBg', 'Background', '#1d3a5f'), pCol('scIce', 'Ice colour', '#eaf4fb'), SEED, ...COLOURING],
         (g, P, A) => {
@@ -1091,7 +1091,7 @@
 
       /* ---------- 631 uroko ---------- */
       defTemplate(631, 'uroko', 'Uroko (scales)', CAT,
-        'From Japan: rows of triangles in two colours, the fish or dragon scales worn to ward off harm. Choose the triangle size and the colours.',
+        'From Japan: rows of triangles in two colours, like the scales of a fish or a serpent. Choose the triangle size and the colours.',
         [SIZE('urSize', 18, 5, 80), pCol('urA', 'Colour 1', '#8c2a2a'), pCol('urB', 'Colour 2', '#f1e6cf'), ...COLOURING],
         (g, P, A) => {
           const s = Math.max(3, +P.urSize || 18), h = s * 0.866;
@@ -1106,7 +1106,7 @@
 
       /* ---------- 632 yagasuri ---------- */
       defTemplate(632, 'yagasuri', 'Yagasuri (arrow feathers)', CAT,
-        'From Japan: columns of arrow fletching, pointing up and down in turn, worn for luck and for an arrow that never comes back. Choose the size and the colours.',
+        'From Japan: columns of arrow fletching, pointing up and down in turn. Choose the size and the colours.',
         [SIZE('ygSize', 16, 5, 60), pCol('ygA', 'Colour 1', '#5b2a6e'), pCol('ygB', 'Colour 2', '#f4eee2'), pBool('ygShaft', 'Centre lines', true), ...COLOURING],
         (g, P, A) => {
           const w = Math.max(3, +P.ygSize || 16), h = w * 1.25;
@@ -1350,7 +1350,7 @@
       /* ---------- 641 Ndebele house painting ---------- */
       const NDEBELE = ['#f2c12e', '#2f6db5', '#c8322f', '#2f8a4a', '#f2f0e8', '#7a4a9a'];
       defTemplate(641, 'ndebele', 'Ndebele house painting', CAT,
-        'From the Ndebele people of South Africa: bright geometric panels of steps, chevrons, diamonds and razor-blade shapes, each colour framed in thick black lines. Choose the number of panels and the seed; prints well as a colouring sheet.',
+        'From the Ndebele people of South Africa: bright geometric panels of steps, chevrons and diamonds, each colour framed in thick black lines. Choose the number of panels and the seed; prints well as a colouring sheet.',
         [pInt('ndCols', 'Panels across', 3, 1, 8), pInt('ndRows', 'Panels down', 4, 1, 10), pLen('ndLine', 'Black line width', 1.6, 0.6, 5, 0.1), pCol('ndBg', 'Background', '#f2f0e8'), SEED, ...COLOURING],
         (g, P, A) => {
           const r = rngOf(P, 41), nc = Math.max(1, Math.round(+P.ndCols || 3)), nr = Math.max(1, Math.round(+P.ndRows || 4)), pw = A.w / nc, ph = A.h / nr;
@@ -1444,8 +1444,8 @@
 
       /* ---------- 644 wycinanki ---------- */
       defTemplate(644, 'wycinanki', 'Wycinanki (paper cuts)', CAT,
-        'From Poland: layered paper cuts in bright colours, either a round star (gwiazda) or a tree of life (leluja), each layer cut from a folded sheet so both halves match. Print the finished picture or each layer separately to cut out.',
-        [pSel('wyKind', 'Design', 'star', [['star', 'Round star (gwiazda)'], ['tree', 'Tree of life (leluja)']]), pSel('wyShow', 'Show', 'whole', [['whole', 'Finished picture'], ['layers', 'Each layer separately, to cut out']]),
+        'From Poland: layered paper cuts in bright colours, in the style of Łowicz, either a round star (gwiazda) or a tree of life, each layer cut from a folded sheet so both halves match. The leluja, the tree of the Kurpie region, is cut from one sheet in one colour. Print the finished picture or each layer separately to cut out.',
+        [pSel('wyKind', 'Design', 'star', [['star', 'Round star (gwiazda)'], ['tree', 'Tree of life']]), pSel('wyShow', 'Show', 'whole', [['whole', 'Finished picture'], ['layers', 'Each layer separately, to cut out']]),
           pCol('wyBg', 'Background', '#f6f1e4'), pCol('wyA', 'Colour 1', '#1d1d1d'), pCol('wyB', 'Colour 2', '#c8322f'), pCol('wyC', 'Colour 3', '#2f7a4a'), pCol('wyD', 'Colour 4', '#f0b52a'), pCol('wyE', 'Colour 5', '#2f5db5')],
         (g, P, A) => {
           const C = [P.wyA, P.wyB, P.wyC, P.wyD, P.wyE];
@@ -1691,7 +1691,7 @@
 
       /* ---------- 653 cobblestone fans ---------- */
       defTemplate(653, 'cobble-fans', 'Cobblestone fans', CAT,
-        'Streets of Germany, Portugal and Europe: small square setts laid in overlapping fans (segmental arcs), so carts and rain spread out. Choose the fan size, the stone size and the colours.',
+        'Streets of Germany and other parts of Europe: small square setts laid in arcs that lock together and spread the weight of the traffic. Choose the fan size, the stone size and the colours.',
         [pLen('cfFan', 'Fan width', 70, 25, 250, 1), pLen('cfStone', 'Stone size', 7, 3, 25, 0.5), pCol('cfJoint', 'Joint colour', '#4a4743'), pCol('cfStoneCol', 'Stone colour', '#9a958c'), SEED, ...COLOURING],
         (g, P, A) => {
           const r = rngOf(P, 53), W = Math.max(8, +P.cfFan || 70), st = Math.max(1.5, +P.cfStone || 7), R = W * 0.72, gap = st * 0.12;
@@ -1803,7 +1803,7 @@
 
       /* ---------- 658 terrazzo ---------- */
       defTemplate(658, 'terrazzo', 'Terrazzo', CAT,
-        'From Venice, Italy: chips of marble and glass set in cement and polished flat. Choose the chip size, how many chips and the colours.',
+        'From Venice, Italy: chips of marble set in cement or lime and polished flat. Choose the chip size, how many chips and the colours.',
         [pLen('tzChip', 'Chip size', 6, 1.5, 30, 0.5), pNum('tzDense', 'How many chips', 1, 0.2, 3, 0.1, '×'), pCol('tzBg', 'Background', '#efe9df'), pCol('tzA', 'Colour 1', '#c96f4a'), pCol('tzB', 'Colour 2', '#3f6f7a'), pCol('tzC', 'Colour 3', '#d9b45a'), pCol('tzD', 'Colour 4', '#8f8a80'), SEED, ...COLOURING],
         (g, P, A) => {
           const r = rngOf(P, 58), s = Math.max(1, +P.tzChip || 6), C = [P.tzA, P.tzB, P.tzC, P.tzD];

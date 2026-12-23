@@ -1,6 +1,6 @@
     // V10: Model alphabets with stroke order. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(970, 'model-alphabets', 'Model alphabets with stroke order', 'Teaching',
-      'Italic, uncial, blackletter and Roman capitals for a broad pen, with numbered strokes, arrows and the pen angle.',
+      'Italic, uncial, blackletter and Roman capitals for a broad pen, with numbered strokes, arrows and the pen angle. For a broad pen and a steady hand, from about grade 5 to 12 and adults.',
       [pSel('hand', 'Alphabet', 'italic', [['italic', 'Italic, small letters'], ['italiccap', 'Italic, capitals'], ['uncial', 'Uncial'], ['black', 'Blackletter, small letters'], ['roman', 'Roman capitals']]),
         pSel('nib', 'Width of the pen', '3', [['2', '2 mm'], ['3', '3 mm'], ['3.8', '3.8 mm'], ['5', '5 mm']]),
         pBool('about', 'How the pen works', true),
@@ -17,7 +17,7 @@
       // i18n-model-code
       '<div><div><label><select id="hand"><option value="italic"></option><option value="italiccap"></option><option value="uncial"></option><option value="black"></option><option value="roman"></option></select></label><label><select id="nib"><option value="2"></option><option value="3" selected></option><option value="3.8"></option><option value="5"></option></select></label></div><div><fieldset><label class="tick"><input type="checkbox" id="about" checked></label><label class="tick"><input type="checkbox" id="model" checked></label><label class="tick"><input type="checkbox" id="warm" checked></label><label class="tick"><input type="checkbox" id="groups" checked></label><label class="tick"><input type="checkbox" id="text" checked></label><label class="tick"><input type="checkbox" id="blank"></label></fieldset></div><div><label><textarea id="words" rows="3"></textarea></label><label><input id="only" value=""></label><label class="tick"><input type="checkbox" id="numbers" checked></label></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

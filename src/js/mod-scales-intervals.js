@@ -1,6 +1,6 @@
     // V10: Scales, keys and intervals. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(997, 'scales-intervals', 'Scales, keys and intervals', 'Teaching',
-      'Any scale on a staff and a keyboard, blank or filled in, with interval and key practice.',
+      'Any scale on a staff and a keyboard, blank or filled in, with interval and key practice. For students who can already read notes, from about grade 5 to 12.',
       [pSel('root', 'Starts on', 'C', ['C', 'C♯', 'D♭', 'D', 'D♯', 'E♭', 'E', 'F', 'F♯', 'G♭', 'G', 'G♯', 'A♭', 'A', 'A♯', 'B♭', 'B', 'C♭']),
         pSel('kind', 'Scale', 'major', [['major', 'Major'], ['natural', 'Natural minor'], ['harmonic', 'Harmonic minor'], ['melodic', 'Melodic minor, up and down'], ['pentaMajor', 'Major pentatonic'], ['pentaMinor', 'Minor pentatonic'], ['blues', 'Blues'], ['dorian', 'Dorian mode'], ['phrygian', 'Phrygian mode'], ['lydian', 'Lydian mode'], ['mixolydian', 'Mixolydian mode'], ['locrian', 'Locrian mode'], ['whole', 'Whole tone'], ['chromatic', 'Chromatic']]),
         pSel('clef', 'Clef', 'treble', [['treble', 'Treble'], ['bass', 'Bass'], ['alto', 'Alto'], ['tenor', 'Tenor']]),

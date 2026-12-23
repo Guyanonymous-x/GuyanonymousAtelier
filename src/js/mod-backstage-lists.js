@@ -1,6 +1,6 @@
     // V10: Backstage pages. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(924, 'backstage-lists', 'Backstage pages', 'Teaching',
-      'Props, costumes, cues and scene plans for one play. The stage areas match the stage blocking diagram.',
+      'Props, costumes, cues and scene plans for one play. The stage areas match the stage blocking diagram. For plays that students run themselves, from about grade 5 to 12.',
       [pText('play', 'Name of the play', 'The Last Bus'),
         pSel('stage', 'Stage', 'front', [['front', 'Audience in front'], ['thrust', 'Audience on three sides (thrust)'], ['round', 'Audience all around'], ['sides', 'Audience on two sides (traverse)']]),
         pSel('fill', 'Fill the pages with', 'blank', [['blank', 'Empty rows to write in'], ['example', 'An example, for learning']]),
@@ -19,7 +19,7 @@
       // i18n-model-code
       '<div><div><label><input id="play" value="The Last Bus"></label><label><select id="stage"><option value="front"></option><option value="thrust"></option><option value="round"></option><option value="sides"></option></select></label><label><select id="fill"><option value="blank"></option><option value="example"></option></select></label></div><div><label><textarea id="scenes" rows="8"></textarea></label></div><div><fieldset><label class="tick"><input type="checkbox" id="chart" checked></label><label class="tick"><input type="checkbox" id="props" checked></label><label class="tick"><input type="checkbox" id="tableplan" checked></label><label class="tick"><input type="checkbox" id="costumes" checked></label><label class="tick"><input type="checkbox" id="changes" checked></label><label class="tick"><input type="checkbox" id="cues" checked></label><label class="tick"><input type="checkbox" id="plans" checked></label><label class="tick"><input type="checkbox" id="checks" checked></label><label class="tick"><input type="checkbox" id="words" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

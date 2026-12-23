@@ -4279,7 +4279,7 @@ const front=on('index')&&levels.length?(guideList.length?1:0)+levels.length:0,nu
 list.forEach(one=>{if(!one.page)one.page=contentsPage(one.level,units,numberOf)});
 if(front){const pages=indexPages(levels,units,numberOf).map((page,index)=>({page,key:'index-'+levels[index],foot:TX('Instructor guide'),secret:true}));if(guideList.length)pages.unshift({page:guideContents([...levels.map(level=>[TX('Index: {1}', LEVELS[level].name),'index-'+level]),...guideList],key=>key.startsWith('index-')?levels.indexOf(key.slice(6))+2:numberOf(key)),key:'contents',foot:TX('Instructor guide'),secret:true});list.unshift(...pages)}
 window.lastPages=list.map(one=>one.page);window.lastList=list;
-deliver(list.map((one,index)=>one.page.html(one.foot===null?'':[inLang(bookTitle()),one.foot,TX('page {1}{2}', index, 1)].filter(Boolean).join('  ·  '))))}
+deliver(list.map((one,index)=>one.page.html(one.foot===null?'':[inLang(bookTitle()),one.foot,TX('page {1}', index+1)].filter(Boolean).join('  ·  '))))}
 find('whole').onclick=()=>{[...ORDER,'cover','info','sheet','extras','help','index','guide','back','plan','answers','forms'].forEach(id=>find(id).checked=true);find('path').value='all';show()};
 UNITS.forEach((_,unit)=>find('unit'+unit).addEventListener('input',()=>find('path').value='pick'));
 start(show);

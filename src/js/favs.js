@@ -33,7 +33,7 @@
       const m = state.mode;
       if (m === 'paper') {
         const t = currentTemplate(), vals = JSON.parse(JSON.stringify(state.paper.vals[t.id] || {}));
-        const f = { kind: 'tpl', ref: t.id, vals, lists: listsInVals({ [t.id]: vals }) };
+        const f = { kind: 'tpl', v: 10, ref: t.id, vals, lists: listsInVals({ [t.id]: vals }) };
         if (hasNotes(t.id)) f.notes = JSON.parse(JSON.stringify(NOTES[t.id]));   // V8.1: the notes on its pages
         return f;
       }

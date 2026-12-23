@@ -23,7 +23,7 @@
     // one sheet's own settings: { id, vals } under the old name, returned under the new
     function upgradeSheet(id, vals) {
       const M = Object.hasOwn(MERGED_SHEETS, id) ? MERGED_SHEETS[id] : null;
-      return M ? { id: M.to, vals: M.vals(vals || {}) } : { id, vals };
+      return M ? { id: M.to, vals: keepOldLook(M.to, M.vals(vals || {})) } : { id, vals };
     }
     function upgradeGenerators(G) {
       if (!G || typeof G !== 'object') return;
@@ -57,12 +57,13 @@
       return data;
     }
     function upgradeFav(f) {
-      if (f.kind === 'tpl' && Object.hasOwn(MERGED_SHEETS, f.ref)) { const u = upgradeSheet(f.ref, f.vals); return Object.assign({}, f, { ref: u.id, vals: u.vals }); }
+      if (f.kind === 'tpl' && Object.hasOwn(MERGED_SHEETS, f.ref)) { const u = upgradeSheet(f.ref, f.vals); return Object.assign({}, f, { v: 10, ref: u.id, vals: u.vals }); }
       const G = f.kind === 'generators' && f.snap && f.snap.state && f.snap.state.generators;
       if (G && Object.hasOwn(MERGED_GENS, G.activeId)) {
         const snap = upgradeSettings(JSON.parse(JSON.stringify(f.snap)));
         return Object.assign({}, f, { snap, label: GX[snap.state.generators.activeId].name });
       }
+      if (f.kind === 'tpl' && !f.v) return Object.assign({}, f, { v: 10, vals: keepOldLook(f.ref, f.vals) }); // saved before V10
       return f;
     }
     // notes by sheet: moved to the replacement; where it has notes of its own, the old ones join its saved notes

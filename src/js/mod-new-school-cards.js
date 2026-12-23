@@ -1,8 +1,8 @@
     // V10: First days in a new school. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(976, 'new-school-cards', 'First days in a new school', 'Teaching',
-      'Picture cards for a student who is new to the language: “I need the washroom”, “I do not understand” and more, with two languages on each card.',
-      [Object.assign(pSel('first', 'School language', 'en', [['en', 'English'], ['fr', 'French']]), { moves: true }),
-        pSel('second', 'Student’s language', 'uk', [['fr', 'French'], ['es', 'Spanish'], ['uk', 'Ukrainian'], ['ar', 'Arabic'], ['zh', 'Chinese (simplified)'], ['tl', 'Tagalog'], ['pa', 'Punjabi'], ['hi', 'Hindi'], ['fa', 'Persian (Farsi, Dari)'], ['vi', 'Vietnamese'], ['ko', 'Korean'], ['pt', 'Portuguese'], ['own', 'Another language (lines to write on)'], ['en', 'English']]),
+      'Picture cards for a student who is new to the language: “I need the washroom”, “I do not understand” and more, with two languages on each card. For every grade, Kindergarten to Grade 12.',
+      [Object.assign(pSel('first', 'School language', 'en', [['en', 'English'], ['fr', 'French']]), { moves: true, rebuild: true }),
+        Object.assign(pSel('second', 'Student’s language', 'uk', [['fr', 'French'], ['es', 'Spanish'], ['uk', 'Ukrainian'], ['ar', 'Arabic'], ['zh', 'Chinese (simplified)'], ['tl', 'Tagalog'], ['pa', 'Punjabi'], ['hi', 'Hindi'], ['fa', 'Persian (Farsi, Dari)'], ['vi', 'Vietnamese'], ['ko', 'Korean'], ['pt', 'Portuguese'], ['own', 'Another language (lines to write on)'], ['en', 'English']]), { renames: true }),
         pSel('kind', 'Make', 'cards', [['cards', 'Large cards (8 on a page)'], ['ring', 'Small cards for a ring or a pocket (15 on a page)'], ['board', 'Pointing board (20 on a page)']]),
         pSel('who', 'Who uses them', 'S', [['S', 'The student'], ['T', 'The teacher and classmates'], ['B', 'Both']]),
         pSel('look', 'Pictures', 'both', [['both', 'Both: blackline and colour'], ['outline', 'Blackline only, to colour'], ['colour', 'Colour only']]),
@@ -12,7 +12,7 @@
       // i18n-model-code
       '<div><div><label><select id="first"><option value="en"></option><option value="fr"></option></select></label><label><select id="second"></select></label></div><div><label><select id="kind"><option value="cards"></option><option value="ring"></option><option value="board"></option></select></label><label><select id="who"><option value="S"></option><option value="T"></option><option value="B"></option></select></label></div><div><label><select id="look"><option value="both" selected></option><option value="outline"></option><option value="colour"></option></select></label><fieldset><label class="tick"><input type="checkbox" id="blank"></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

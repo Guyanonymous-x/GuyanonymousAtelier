@@ -19,7 +19,9 @@
       class Node10 {
         constructor(tag, at) { this.tag = tag; this.at = at || {}; this.kids = []; this.parentElement = null; this.on = {}; this.style = {}; this.words = ''; this._v = null; this._c = null; this._hid = 'hidden' in this.at; this._off = 'disabled' in this.at; this.files = []; }
         get id() { return this.at.id || ''; } get type() { return this.at.type || (this.tag === 'input' ? 'text' : this.tag); } get name() { return this.at.name || ''; } get className() { return this.at.class || ''; } get tagName() { return this.tag.toUpperCase(); }
-        get dataset() { const d = {}; Object.keys(this.at).forEach(k => { if (k.startsWith('data-')) d[k.slice(5).replace(/-(\w)/g, (m, c) => c.toUpperCase())] = this.at[k]; }); return d; }
+        get dataset() { const d = {}, at = this.at; Object.keys(at).forEach(k => { if (k.startsWith('data-')) d[k.slice(5).replace(/-(\w)/g, (m, c) => c.toUpperCase())] = at[k]; }); return new Proxy(d, { set(o, k, v) { o[k] = String(v); at['data-' + k.replace(/[A-Z]/g, c => '-' + c.toLowerCase())] = String(v); return true; } }); }
+        get parentNode() { return this.parentElement; }
+        get nextSibling() { const p = this.parentElement; return p ? { get data() { return p.words; }, set data(v) { p.words = String(v); } } : null; } // the words beside a tick box
         get classList() { const has = c => this.className.split(' ').includes(c); return { contains: has, add: c => { if (!has(c)) this.at.class = (this.className + ' ' + c).trim(); }, remove: c => { this.at.class = this.className.split(' ').filter(x => x !== c).join(' '); }, toggle: (c, on) => { this.at.class = this.className.split(' ').filter(x => x !== c).concat(on == null ? !has(c) : on ? [c] : []).join(' '); } }; }
         get hidden() { return this._hid; } set hidden(v) { this._hid = !!v; } get disabled() { return this._off; } set disabled(v) { this._off = !!v; }
         get all() { return this.kids.flatMap(k => [k].concat(k.all)); } get children() { return this.kids; } get firstElementChild() { return this.kids[0] || null; } get firstChild() { return this.kids[0] || null; } get lastElementChild() { return this.kids[this.kids.length - 1] || null; }
@@ -31,7 +33,7 @@
           if (this._v != null) return this._v; if (this.tag === 'textarea') return this.textContent; return this.at.value != null ? this.at.value : this.type === 'checkbox' || this.type === 'radio' ? 'on' : '';
         }
         set value(v) { this._v = String(v == null ? '' : v); }
-        get min() { return this.at.min == null ? '' : String(this.at.min); } get max() { return this.at.max == null ? '' : String(this.at.max); }
+        get min() { return this.at.min == null ? '' : String(this.at.min); } set min(v) { this.at.min = String(v); } set max(v) { this.at.max = String(v); } get max() { return this.at.max == null ? '' : String(this.at.max); }
         get valueAsNumber() { return parseFloat(this.value); }
         get checked() { return this._c == null ? 'checked' in this.at : this._c; } set checked(v) { this._c = !!v; if (v && this.type === 'radio') this.root.all.forEach(k => { if (k !== this && k.type === 'radio' && k.name === this.name) k._c = false; }); }
         get root() { let n = this; while (n.parentElement) n = n.parentElement; return n; }
@@ -207,6 +209,8 @@
             params.forEach((q, i) => { const n1 = L.nodes[i]; if (q === p || q.seed || q.type === 'photo' || !n1) return; let now = n1.type === 'checkbox' || n1.type === 'radio' ? n1.checked : n1.value; if (q.type === 'num') now = +now; const old = q.type === 'text' && was[q.k] === q.def ? TX(q.def) : was[q.k]; if (String(now) !== String(old)) out[q.k] = now; }); L.lastKey = ''; return out;
           };
         });
+        // a choice that is called something else at another grade
+        params.forEach((p, i) => { if (p.renames) p.named = P => { try { const L = wake(M); run(M, P); const n1 = L.nodes[i]; if (p.type === 'bool') return { label: n1.nextSibling.data.trim() || p.label }; if (p.type === 'sel') { const now = new Map(n1.options.map(o => [o.value, o.textContent.trim()])); return { options: p.options.map(([v, label]) => [v, now.get(v) || label]) }; } } catch (e) { /* its first name */ } return {}; }; });
         params.forEach(p => { if (p.hides) { p.show = P => { try { const L = wake(M); run(M, P); let n1 = L.nodes[params.indexOf(p)]; for (; n1; n1 = n1.parentElement) if (n1.hidden || n1.style.display === 'none') return false; } catch (e) { /* shown */ } return true; }; } });
         defTemplate(n, id, name, cat, desc, params, (g, P, A, i, X) => sheet(M, g, P, A, i, X), Object.assign({ model: true, pages: P => { try { return run(M, P).pages.length; } catch (e) { console.error(e); return 1; } } }, extra, { page: Object.assign({ page: 'Letter' }, extra.page) }));
       }

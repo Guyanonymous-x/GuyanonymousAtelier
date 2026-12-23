@@ -187,7 +187,7 @@
     }
     function setupPayload(tpl, P) {
       try {
-        const o = { app: "Guy's Atelier setup", format: 1, tpl: tpl.id, name: tpl.name, vals: state.paper.vals[tpl.id] || {}, lists: listsUsed(tpl, P) };
+        const o = { app: "Guy's Atelier setup", format: 1, v: 10, tpl: tpl.id, name: tpl.name, vals: state.paper.vals[tpl.id] || {}, lists: listsUsed(tpl, P) };
         if (SEATS[tpl.id] && SEATS[tpl.id].some(Boolean) && P.fill !== 'blank') o.seats = SEATS[tpl.id];
         return b64utf8(JSON.stringify(o));
       } catch (e) { return ''; }
@@ -211,7 +211,7 @@
     }
     // Brings in a setup's lists; with reopen, also opens its template with its settings.
     function importSetup(o, reopen) {
-      const up = upgradeSheet(o.tpl, o.vals), tpl = TEMPLATES.find(t => t.id === up.id), vals = Object.assign({}, up.vals || {});
+      const up = upgradeSheet(o.tpl, o.vals), tpl = TEMPLATES.find(t => t.id === up.id), vals = Object.assign({}, o.v ? up.vals : tpl ? keepOldLook(tpl.id, up.vals) : up.vals);
       let added = 0;
       ['names', 'words'].forEach(kind => ((o.lists || {})[kind] || []).forEach(l => {
         const before = STORED_LISTS[kind].length, id = mergeList(kind, l); if (!id) return;

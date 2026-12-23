@@ -1,6 +1,6 @@
     // V10: Invitations, place cards and tags. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(981, 'party-cards', 'Invitations, place cards and tags', 'Teaching',
-      'One list of names and one pattern make a matching set: invitations, place cards, gift tags, name tags, table numbers and napkin rings.',
+      'One list of names and one pattern make a matching set: invitations, place cards, gift tags, name tags, table numbers and napkin rings. For Kindergarten to grade 12 and adults. A grown-up types the names for the youngest, who can then colour the set.',
       [Object.assign(pText('names', 'Names, one on each line', 'Guest 1\nGuest 2\nGuest 3\nGuest 4\nGuest 5\nGuest 6'), { multi: true }),
         pBool('spare', 'Add empty ones to fill the last sheet', false),
         pBool('invite', 'Invitations', true),
@@ -26,7 +26,7 @@
       // i18n-model-code
       '<div><div><label><textarea id="names" rows="8"></textarea></label><label class="tick"><input type="checkbox" id="spare"></label></div><div><fieldset><label class="tick"><input type="checkbox" id="invite" checked></label><label class="tick"><input type="checkbox" id="place2" checked></label><label class="tick"><input type="checkbox" id="tags" checked></label><label class="tick"><input type="checkbox" id="badges" checked></label><label class="tick"><input type="checkbox" id="tables" checked></label><label class="tick"><input type="checkbox" id="rings" checked></label></fieldset><label><input type="number" id="tablemany" value="4" min="1" max="30"></label><label><select id="pattern"></select></label><label><select id="versions"><option value="both" selected></option><option value="line"></option><option value="colour"></option></select></label><label><select id="palette"></select></label><label><select id="scale"><option value=".5"></option><option value=".75" selected></option><option value="1.1"></option></select></label><label><select id="picture"></select></label></div><div><fieldset><label><input id="title" value="Come to my party"></label><label><input id="what" value=""></label><label><input id="day" value=""></label><label><input id="hour" value=""></label><label><input id="where" value=""></label><label><input id="answer" value=""></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

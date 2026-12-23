@@ -11,6 +11,20 @@ const ROOT = path.resolve(__dirname, '..', '..'), SRC = path.join(ROOT, 'src', '
 const { isText } = require('../i18n/extract.js');
 const TABLE = require('./models.js');
 const dir = process.argv[2], only = process.argv.slice(3).filter(a => !a.startsWith('--')), show = process.argv.includes('--show');
+// the converted sheet against the model as it was written: in English every page must be the same
+function against(B, name, T) {
+  const { rt, params, R } = B, asWritten = wrapOf(convertCode(R.scripts, name, Object.assign({}, T, { lang: 'en' }), new Set(), new Set(), B.ids), T), out = [];
+  const mk = wrap => ({ id: name, panel: B.panel, code: vm.runInContext('(' + wrap + ')', rt, { filename: name }), params: params.map(p => Object.assign({}, p, { at: p.at || p.k })) }), was = mk(asWritten), is = mk(B.wrap);
+  const D = Object.fromEntries(params.map(p => [p.k, p.def])), sets = [D]; params.forEach(p => { if (p.type === 'sel') p.options.forEach(o => { if (o[0] !== p.def) sets.push(Object.assign({}, D, { [p.k]: o[0] })); }); else if (p.type === 'bool') sets.push(Object.assign({}, D, { [p.k]: !p.def })); else if (p.type === 'num') sets.push(Object.assign({}, D, { [p.k]: p.max })); });
+  const since = Date.now(); rt.spies.mark = false;
+  for (const P of sets) {
+    if (Date.now() - since > 12000 && out.done > 4) break; out.done = (out.done || 0) + 1; let one, two; const read = M => { rt.again(); return rt.MODEL10.run(M, P).pages.map(p => p.body).join('\n'); };
+    try { one = read(was); two = read(is); } catch (e) { was.live = is.live = null; out.push('failed: ' + e.message); continue; }
+    if (one !== two) { let at = 0; while (at < one.length && one[at] === two[at]) at++; const near = s => s.slice(Math.max(0, at - 90), at + 60).replace(/<[^>]*>/g, ' ').replace(/^[^<>]*>/, '').replace(/\s+/g, ' ').trim(); out.push(near(one) + ' => ' + near(two)); }
+  }
+  return out;
+}
+
 const MARK = '\u2060', KIT_NAMES = new Set(['PW', 'PH', 'LEFT', 'RIGHT', 'WIDE', 'MID', 'INK', 'GREY', 'PALE', 'find', 'num', 'pen', 'FACE', 'safe', 'wideOf', 'say', 'draw1', 'line', 'box', 'round', 'place', 'fitSize', 'lines', 'flow', 'Page', 'table', 'clock', 'chance']);
 
 // ---- the runtime, with stand-ins for the rest of the app ----
@@ -100,7 +114,9 @@ function convertCode(code, name, T, words, dual, ids) {
     parts.forEach(x => { const t = x.trim(); if (/^[|\n]$/.test(x) || !t) { run += x; return; } if (!keep.has(t) && !/^[\d\s.,:/+-]*$/.test(t) && (force.has(t) || wanted(t, true) || (/ /.test(t) && /\p{Ll}{3,}/u.test(t) && !listed(t) && wanted(t)))) { any = true; if (run) out.push(q(run)); run = ''; out.push(emit(n, x, []).trim()); } else { if (/\p{L}{2,}/u.test(t)) loose.add(t); run += x; } });
     if (run) out.push(q(run)); return any ? '(' + out.join(' + ') + ')' : null;
   };
-  const chain = n => (n.type === 'BinaryExpression' && n.operator === '+' ? chain(n.left).concat(chain(n.right)) : [n]);
+  // the parts of a joined text; a sum with no text in it, 'page ' + (index + 1), stays one part
+  const texty = n => (n.type === 'Literal' && typeof n.value === 'string') || n.type === 'TemplateLiteral' || (n.type === 'BinaryExpression' && n.operator === '+' && (texty(n.left) || texty(n.right)));
+  const chain = n => (n.type === 'BinaryExpression' && n.operator === '+' && texty(n) ? chain(n.left).concat(chain(n.right)) : [n]);
   function visit(root, trail0, list) {
     walk(root, (n, trail) => {
       const parent = trail[trail.length - 1] || trail0[0];
@@ -181,14 +197,14 @@ function build(name, T, words, dual) {
   const Mx = { id: name, panel: panelFull, code: factory, params: params.map(p => Object.assign({}, p, { at: p.at || p.k })) }, L = rt.MODEL10.wake(Mx), root = L.root, val = n => (n.type === 'checkbox' || n.type === 'radio' ? n.checked : n.value), hid = n => { for (; n; n = n.parentElement) if (n.hidden || n.style.display === 'none') return true; return false; };
   const nodes = L.nodes, base = nodes.map(n => n && val(n)), hidden0 = nodes.map(n => n && hid(n)), opts = nodes.map(n => (n && n.tag === 'select' ? n.options.map(o => [o.value, (o.textContent || o.value).trim()]) : null));
   const reset = () => { nodes.forEach((n, i) => { if (n && !params[i].seed) { if (n.type === 'checkbox' || n.type === 'radio') n.checked = base[i]; else n.value = base[i]; } }); };
-  const errs = [];
+  const errs = [], nameOf = n => (n.tag === 'select' ? n.options.map(o => o.value + '=' + o.textContent).join('|') : n.type === 'checkbox' && n.nextSibling ? n.nextSibling.data : ''), names0 = nodes.map(n => n && nameOf(n));
   params.forEach((p, i) => {
     const n = nodes[i]; if (!n || p.seed || p.type === 'photo') return; const tries = p.type === 'sel' ? opts[i].map(o => o[0]) : p.type === 'bool' ? [!p.def, p.def] : p.type === 'num' ? [p.min, p.max, p.def] : [p.def + ' x', p.def];
     for (const v of tries) {
       reset(); if (p.type === 'bool') n.checked = v; else n.value = v; const before = nodes.map(x => x && val(x)); L.hold = true; try { n.fire('input'); n.fire('change'); } catch (e) { errs.push(`${p.k}=${v}: ${e.message}`); } L.hold = false;
       nodes.forEach((x, j) => { if (x && j !== i && val(x) !== before[j]) p.moves = true; });
       try { L.api.draw(); } catch (e) { errs.push(`${p.k}=${v}: ${e.message}`); }
-      nodes.forEach((x, j) => { if (!x) return; if (hid(x) !== hidden0[j]) params[j].hides = p.rebuild = true; if (x.tag === 'select') x.options.forEach(o => { if (!opts[j].some(q1 => q1[0] === o.value)) { opts[j].push([o.value, (o.textContent || o.value).trim()]); if (j !== i) p.moves = true; } }); });
+      nodes.forEach((x, j) => { if (!x) return; if (hid(x) !== hidden0[j]) params[j].hides = p.rebuild = true; if (names0[j] && !p.moves && nameOf(x) !== names0[j]) params[j].renames = p.rebuild = true; if (x.tag === 'select') x.options.forEach(o => { if (!opts[j].some(q1 => q1[0] === o.value)) { opts[j].push([o.value, (o.textContent || o.value).trim()]); if (j !== i) p.moves = true; } }); });
       reset(); if (p.moves) { L.hold = true; if (p.type === 'bool') n.checked = base[i]; else n.value = base[i]; n.fire('input'); L.hold = false; reset(); }
     }
   });
@@ -225,7 +241,7 @@ function trial(B, name, most, first) {
 const js = v => (typeof v === 'string' ? q(v) : JSON.stringify(v));
 function paramSource(p) {
   const s = p.type === 'bool' ? `pBool(${q(p.k)}, ${q(p.label)}, ${p.def})` : p.type === 'sel' ? `pSel(${q(p.k)}, ${q(p.label)}, ${q(p.def)}, [${p.options.map(o => (o[0] === o[1] ? q(o[0]) : `[${q(o[0])}, ${q(o[1])}]`)).join(', ')}])` : p.type === 'photo' ? `pPhoto(${q(p.k)}, ${q(p.label)})` : p.type === 'num' ? `pNum(${q(p.k)}, ${q(p.label)}, ${p.def}, ${p.min}, ${p.max}, ${p.step})` : `pText(${q(p.k)}, ${q(p.label)}, ${q(p.def)})`;
-  const more = []; if (p.at) more.push(`at: ${q(p.at)}`); if (p.moves) more.push('moves: true'); if (p.hides) more.push('hides: true'); if (p.rebuild) more.push('rebuild: true'); if (p.seed) more.push('seed: true'); if (p.multi) more.push('multi: true');
+  const more = []; if (p.at) more.push(`at: ${q(p.at)}`); if (p.moves) more.push('moves: true'); if (p.hides) more.push('hides: true'); if (p.renames) more.push('renames: true'); if (p.rebuild) more.push('rebuild: true'); if (p.seed) more.push('seed: true'); if (p.multi) more.push('multi: true');
   return more.length ? `Object.assign(${s}, { ${more.join(', ')} })` : s;
 }
 function write(name, T, B, rep) {
@@ -259,10 +275,10 @@ for (const name of todo) {
     if (process.argv.includes('--why') && rep.bad.length) { // the first place where the marked page is another
       const w = trial(B, name, 0, rep.bad.slice(0, 1)).pair || [], a = w[0] || '', b = w[1] || ''; let i = 0; while (i < a.length && a[i] === b[i]) i++; console.log('   ' + a.slice(Math.max(0, i - 160), i + 160) + '\n   ----\n   ' + b.slice(Math.max(0, i - 160), i + 160));
     }
-    write(name, T, B, rep); const left = T.lang === 'en' ? [] : [...rep.unmarked.keys()];
-    const line = `${T.n} ${name}: ${B.params.length} settings, ${rep.first.length} pages, ${rep.many} trials, ${B.C.texts.size} texts${dual.size ? ', ' + dual.size + ' keys' : ''}${rep.errors.length ? `, ${rep.errors.length} ERRORS` : ''}${B.errs.length ? `, ${B.errs.length} panel errors` : ''}${rep.differs.length ? `, ${rep.differs.length} DIFFER` : ''}${left.length ? `, ${left.length} in English` : ''}`;
+    const changed = T.lang === 'en' ? [] : against(B, name, T); write(name, T, B, rep); const left = T.lang === 'en' ? [] : [...rep.unmarked.keys()];
+    const line = `${T.n} ${name}: ${B.params.length} settings, ${rep.first.length} pages, ${rep.many} trials, ${B.C.texts.size} texts${dual.size ? ', ' + dual.size + ' keys' : ''}${rep.errors.length ? `, ${rep.errors.length} ERRORS` : ''}${B.errs.length ? `, ${B.errs.length} panel errors` : ''}${changed.length ? `, ${changed.length} CHANGED` : ''}${rep.differs.length ? `, ${rep.differs.length} DIFFER` : ''}${left.length ? `, ${left.length} in English` : ''}`;
     sum.push(line); console.log(line + ` (${Math.round((Date.now() - began) / 1000)} s)`);
-    const say = (h, l) => l.length && console.log('   ' + h + ': ' + l.slice(0, show ? 60 : 4).map(s => String(s).slice(0, show ? 300 : 170)).join(show ? '\n      ' : ' | ')); say('errors', rep.errors); say('panel', B.errs); say('differ', rep.differs); if (left.length) console.log('   in English: ' + [...new Set(left.map(s => rep.words.get(s)))].slice(0, show ? 400 : 14).join(' | ') + '\n      as in: ' + left.slice(0, 2).join(' | ').slice(0, 200)); if (!B.params.every(p => p.label)) say('no label', B.params.filter(p => !p.label).map(p => p.k)); const odd = [...rep.sizes.keys()].filter(z => !/^(215.9 x 279.4|279.4 x 215.9)$/.test(z)); say('page sizes', odd.map(z => z + ' (' + rep.sizes.get(z) + ')')); const tags = [...rep.tags].filter(t => !['text', 'path', 'rect', 'circle', 'g', 'ellipse', 'clipPath', 'defs', 'use'].includes(t)); say('tags', tags); if (B.C.freshDoes && !B.C.seeded) say('fresh button does', [B.C.freshDoes]);
+    const say = (h, l) => l.length && console.log('   ' + h + ': ' + l.slice(0, show ? 60 : 4).map(s => String(s).slice(0, show ? 300 : 170)).join(show ? '\n      ' : ' | ')); say('errors', rep.errors); say('changed', [...new Set(changed)]); say('panel', B.errs); say('differ', rep.differs); if (left.length) console.log('   in English: ' + [...new Set(left.map(s => rep.words.get(s)))].slice(0, show ? 400 : 14).join(' | ') + '\n      as in: ' + left.slice(0, 2).join(' | ').slice(0, 200)); if (!B.params.every(p => p.label)) say('no label', B.params.filter(p => !p.label).map(p => p.k)); const odd = [...rep.sizes.keys()].filter(z => !/^(215.9 x 279.4|279.4 x 215.9)$/.test(z)); say('page sizes', odd.map(z => z + ' (' + rep.sizes.get(z) + ')')); const tags = [...rep.tags].filter(t => !['text', 'path', 'rect', 'circle', 'g', 'ellipse', 'clipPath', 'defs', 'use'].includes(t)); say('tags', tags); if (B.C.freshDoes && !B.C.seeded) say('fresh button does', [B.C.freshDoes]);
   } catch (e) { console.log(`${T.n} ${name}: FAILED ${(e.stack || String(e)).split('\n').slice(0, 5).join(' ')}`); sum.push(name + ' FAILED'); }
 }
-console.log(sum.length, 'models;', sum.filter(s => /FAILED|ERRORS|DIFFER|in English/.test(s)).length, 'to look at');
+console.log(sum.length, 'models;', sum.filter(s => /FAILED|ERRORS|CHANGED|DIFFER|in English/.test(s)).length, 'to look at');

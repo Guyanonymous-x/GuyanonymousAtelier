@@ -13,7 +13,7 @@
       // i18n-model-code
       '<div><div><label><select id="grade"><option value="low"></option><option value="mid" selected></option><option value="high"></option></select></label></div><div><label><input type="text" id="piece" maxlength="46" value=""></label><label><input type="text" id="by" maxlength="46" value=""></label></div><div><fieldset><label class="tick"><input type="checkbox" id="page" checked></label><label class="tick"><input type="checkbox" id="words" checked></label><label class="tick"><input type="checkbox" id="compare"></label><label class="tick"><input type="checkbox" id="notes" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

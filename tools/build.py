@@ -94,14 +94,16 @@ JS_ORDER = [
     'mod-ref-team-building.js', 'mod-ref-behaviour-activities.js', 'mod-ref-life-skills.js',
     'tpl-lang.js', 'tpl-crafts.js', 'tpl-crafts2.js', 'tpl-crafts3.js', 'tpl-crafts4.js', 'tpl-crafts5.js', 'tpl-crafts6.js', 'tpl-crafts7.js', 'tpl-crafts8.js', 'tpl-crafts9.js', 'tpl-crafts9b.js', 'tpl-homeschool.js', 'tpl-lessons10.js', 'tpl-class10.js', 'tpl-feelings10.js', 'tpl-boxes10.js', 'tpl-calendar10.js', 'tpl-time10.js', 'tpl-matching10.js', 'tpl-picstrips.js',
     'export.js',
+    'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
     'braille-export.js',
     'grades.js',
     'upgrade.js',  # V10: old links, files and favourites open the sheet or generator that replaced theirs
+    'about.js', 'page10.js', 'examples.js',  # V10: instructions, captions with their sources, the smallest text size
     'twins.js',  # V10: near twins among the sheets, linked in the panel
     'library.js',  # V10: the one list: every item's home, kind and tags
     'doors.js',
-    'favs.js',
+    'favs.js', 'packs.js',  # V10: a folder of favourites as one PDF, and ready packs
     'screen.js', 'notes.js',
     'paper-ui.js',
     'library-ui.js',

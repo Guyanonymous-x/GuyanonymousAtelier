@@ -52,9 +52,15 @@
       pBool('fillPaper', 'Print the paper colour', false),
       pSel('header', 'Header', 'none', [['none', 'None'], ['title', 'Title'], ['nameDate', 'Name and date'], ['full', 'Title, name and date']]),
       pText('title', 'Title text (blank = template name)', ''),
+      pBool('lead', 'Instruction for the pupils', false),
+      pBool('about', 'Say what the pattern is', false),
+      pSel('example', 'A finished example first', 'none', [['none', 'No'], ['young', 'Yes, for grades 1 to 3'], ['older', 'Yes, for grade 4 and up']]),
       pBool('footer', 'Footer with page number', false),
       pBool('ruler', 'Scale-check ruler', false),
+      pBool('forms', 'PDF to fill in on screen', false),
       pInt('copies', 'Pages in the PDF', 1, 1, 100),
+      pSel('least', 'Smallest text (on every sheet)', '0', [['0', 'As designed'], ['8', '8 points, where there is room'], ['10', '10 points, where there is room'], ['12', '12 points, where there is room']]),
+      pSel('enlarge', 'Enlarge the page', '1', [['1', 'No: true size'], ['1.294', '129 %, Letter to Tabloid'], ['1.414', '141 %, A4 to A3'], ['2', '200 %, for a poster in tiles']]),
       pSel('tile', 'Print on', 'same', [['same', 'One sheet of this size'], ['A4', 'Tiles of A4'], ['Letter', 'Tiles of Letter']]),
       pLen('overlap', 'Tile overlap', 10, 0, 40)
     ];
@@ -83,15 +89,18 @@
       const vals = state.paper.vals[tpl.id] || (state.paper.vals[tpl.id] = {});
       vals[k] = v;
     }
-    function pageDims(P) {
+    function pageDims(P) { const s = +P.enlarge || 1; return pageSize(P).map(v => v * s); } // V10: the whole page can be enlarged
+    function pageSize(P) {
       const e = PAGE_SIZES.find(p => p[0] === P.page) || PAGE_SIZES[2];
       let w = e[1], h = e[2];
       if (P.page === 'Custom') { w = Math.max(20, +P.cw || 210); h = Math.max(20, +P.ch || 297); return [w, h]; }
       const a = Math.min(w, h), b = Math.max(w, h);
       return P.orient === 'landscape' ? [b, a] : [a, b];
     }
+    const ownPages = (tpl, P) => (tpl.pages ? Math.max(1, Math.round(tpl.pages(P))) : 1) + (tpl.examples && P.example && P.example !== 'none' ? 1 : 0); // V10: the example is a page of its own
     function pageCount(tpl, P) {
-      const own = tpl.pages ? Math.max(1, Math.round(tpl.pages(P))) : 1;
+      if (+P.enlarge > 1) P = Object.assign({}, P, { enlarge: '1' }); // the same pages, only larger
+      const own = ownPages(tpl, P);
       return Math.max(1, Math.min(400, own * Math.max(1, Math.round(P.copies || 1))));
     }
     function fmtLen(mm, P) {
@@ -112,7 +121,7 @@
       if (wt * 0.62 > room) I18N.overflow(en, s);
       return { s, k: Math.max(0.62, room / wt) };
     }
-    function makePen(c, k, P, screen) {
+    function makePen(c, k, P, screen, grow) {
       const minW = screen ? 0.5 / k : 0;
       const ws = P.wScale || 1;
       const g = {
@@ -216,7 +225,8 @@
           if (str == null || str === '') return;
           const tt = o.free ? { s: String(str), k: 1 } : trFit(str);
           str = tt.s;
-          const size = (o.size || 3) * tt.k;
+          let size = (o.size || 3) * tt.k;
+          if (grow) { if (grow.by) size *= grow.by[grow.n++] || 1; else grow.tag = grow.n++; }
           c.save();
           c.fillStyle = o.c || P.textCol;
           c.globalAlpha = o.a != null ? o.a : 1;
@@ -229,6 +239,7 @@
             if (o.halo) { const f = c.fillStyle, d = size * 0.09; c.fillStyle = o.halo; for (let k = 0; k < 8; k++) c.fillText(String(str), x + d * Math.cos(k * Math.PI / 4), y + d * Math.sin(k * Math.PI / 4)); c.fillStyle = f; }
             c.fillText(String(str), x, y);
           });
+          if (grow) grow.tag = null;
           c.restore();
         },
         // the width the text will take when drawn (translated and fitted as text() does)
@@ -412,30 +423,47 @@
     }
     function drawPaperPageIn(c, tpl, P, pageIdx, opts) {
       opts = opts || {};
-      const [W, H] = pageDims(P);
-      const g = makePen(c, opts.k || 1, P, !!opts.screen);
-      let info = '';
+      const big = +P.enlarge || 1; if (big !== 1) P = Object.assign({}, P, { enlarge: '1', ruler: false });
+      const [W, H] = pageDims(P), least = (+P.least || 0) * PT;
+      let grow = opts.grow, info = '';
+      if (least && !grow) {
+        const all = growWords([tpl.id, pageIdx, I18N.cur, I18N.menu, JSON.stringify(P)].join('|'), W, H, least, (pen, notes) => { try { drawPaperPageIn(pen, tpl, P, pageIdx, { k: opts.k, grow: notes }); } catch (e) { console.error(e); } });
+        grow = { by: all.by, left: all.left, n: 0 };
+      }
+      const g = makePen(c, (opts.k || 1) * big, P, !!opts.screen, grow);
       c.save();
+      if (big !== 1) c.scale(big, big);
       if (opts.screen || P.fillPaper) g.layer('Paper colour', () => g.fillRect(0, 0, W, H, P.paper, 1));
       let A = { x: +P.ml, y: +P.mt, w: W - P.ml - P.mr, h: H - P.mt - P.mb };
       if (A.w < 10 || A.h < 10) A = { x: 2, y: 2, w: W - 4, h: H - 4 };
       if (P.header && P.header !== 'none' && !tpl.noHeader) { const hh = drawPaperHeader(g, P, A, tpl, pageIdx); A.y += hh; A.h -= hh; }
+      if (P.lead && tpl.how) { const lh = drawPageLead(g, P, A, tpl); A.y += lh; A.h -= lh; }
       if (P.ruler) { drawScaleRuler(g, P, A); A.h -= 10; }
+      const caption = P.about && tpl.about ? pageCaption(g, P, A, tpl, H) : null; if (caption) A.h -= caption[0];
       const n = pageCount(tpl, P);
-      const own = tpl.pages ? Math.max(1, Math.round(tpl.pages(P))) : 1;
-      const local = (pageIdx || 0) % own;
+      const own = ownPages(tpl, P), shows = tpl.examples && P.example && P.example !== 'none';
+      let local = (pageIdx || 0) % own, Q = P;
+      if (shows) {
+        if (local) local--; else { // the sheet with its first settings, filled in
+          Q = Object.assign({}, P); const D = templateDefaults(tpl); tpl.params.forEach(p => { Q[p.k] = p.type === 'text' && typeof p.def === 'string' ? TX(p.def) : D[p.k]; });
+          g.ex = exampleTexts(tpl, P.example); g.text('Example', A.x + A.w, A.y - 2, { size: 4, bold: true, italic: true, align: 'right', c: EXAMPLE_INK });
+        }
+      }
       try {
-        info = tpl.draw(g, P, A, local, { W, H, pageIdx: pageIdx || 0, pages: n }) || '';
+        info = tpl.draw(g, Q, A, local, { W, H, pageIdx: pageIdx || 0, pages: n }) || '';
       } catch (err) {
         console.error('Template failed', tpl.id, err);
         info = 'This template could not be drawn with these settings: ' + err.message;
       }
+      if (caption) caption[1]();
       if (P.footer) {
         const fy = H - Math.max(3, Math.min(P.mb, 12) / 2);
         const own = (P.title && P.title.trim()) || (tpl.lang && tpl.lang !== 'en' ? tpl.name : TX(tpl.name));
         g.layer('Footer', () => g.text(own + '  •  ' + TX('page {1} of {2}', (pageIdx || 0) + 1, n), W / 2, fy, { size: 2.4, align: 'center', base: 'middle', c: P.textCol, free: true }));
       }
       c.restore();
+      if (grow && grow.left) info = I18N.mark((TX(info) + ' ' + TX('{1} small words or numbers stay under {2} points: there is no room for them to grow.', grow.left, P.least)).trim());
+      if (big !== 1) info = I18N.mark((TX(info) + ' ' + TX('The page is enlarged to {1} %, so everything measured on it is larger too.', Math.round(big * 100))).trim());
       return info;
     }
 

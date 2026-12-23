@@ -15,7 +15,7 @@
       // i18n-model-code
       '<div><div><label><select id="grade"><option value="0"></option><option value="1"></option><option value="2" selected></option><option value="3"></option></select></label><label><select id="cards"><option value="1"></option><option value="2" selected></option><option value="4" id="four"></option></select></label></div><div><label><input type="text" id="project" maxlength="40"></label><label><input type="text" id="group" maxlength="40"></label></div><div><fieldset><label class="tick"><input type="checkbox" id="card" checked></label><label class="tick"><input type="checkbox" id="example" checked></label><label class="tick"><input type="checkbox" id="plan" checked></label><label class="tick"><input type="checkbox" id="words" checked></label><label class="tick"><input type="checkbox" id="notes" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

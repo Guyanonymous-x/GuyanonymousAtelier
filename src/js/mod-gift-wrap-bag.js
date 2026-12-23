@@ -1,6 +1,6 @@
     // V10: Gift wrap, bag and box maker. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(950, 'gift-wrap-bag', 'Gift wrap, bag and box maker', 'Teaching',
-      'Measure the gift. The wrapping paper, the bag and the box with a lid come out in the right size, in any pattern.',
+      'Measure the gift. The wrapping paper, the bag and the box with a lid come out in the right size, in any pattern. For every age: students measure and fold on their own from about grade 4, and younger ones with help.',
       [pNum('long', 'Length', 12, 2, 60, 0.5),
         pNum('wide', 'Width', 8, 2, 45, 0.5),
         pNum('high', 'Height', 5, 1, 45, 0.5),
@@ -22,7 +22,7 @@
       // i18n-model-code
       '<div><div><fieldset><label><input type="number" id="long" value="12" min="2" max="60" step=".5"></label><label><input type="number" id="wide" value="8" min="2" max="45" step=".5"></label><label><input type="number" id="high" value="5" min="1" max="45" step=".5"></label></fieldset><fieldset><label class="tick"><input type="checkbox" id="wrap" checked></label><label class="tick"><input type="checkbox" id="bag" checked></label><label class="tick"><input type="checkbox" id="boxlid" checked></label><label class="tick"><input type="checkbox" id="how" checked></label></fieldset></div><div><label><select id="pattern"></select></label><label><select id="versions"><option value="both" selected></option><option value="line"></option><option value="colour"></option></select></label><label><select id="palette"></select></label><label><select id="scale"><option value=".7"></option><option value="1.2" selected></option><option value="2.2"></option><option value="3.5"></option></select></label><label><select id="turn"><option value="0"></option><option value="45"></option></select></label></div><div><fieldset><label class="tick"><input type="checkbox" id="sheetown"></label><label><input type="number" id="sheetwide" value="50" min="10" max="120"></label><label><input type="number" id="sheettall" value="70" min="10" max="150"></label><label class="tick"><input type="checkbox" id="lidpattern" checked></label></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

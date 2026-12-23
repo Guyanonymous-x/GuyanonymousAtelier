@@ -1,6 +1,6 @@
     // V10: Puppets and a paper stage. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(989, 'puppet-stage', 'Puppets and a paper stage', 'Teaching',
-      'Print finger, stick or jointed puppets, a stage that folds up from card, and scenery that fits it.',
+      'Print finger, stick or jointed puppets, a stage that folds up from card, and scenery that fits it. For Kindergarten to grade 12: finger and stick puppets for the youngest, jointed puppets and the stage from about grade 4.',
       [Object.assign(pSel('kind', 'Kind of puppet', 'stick', [['stick', 'Stick puppets, to fit the stage'], ['finger', 'Finger puppets'], ['joint', 'Jointed puppets'], ['none', 'No puppets']]), { rebuild: true }),
         Object.assign(pBool('castGirl', 'Girl', true), { at: '#cast input:0' }),
         Object.assign(pBool('castBoy', 'Boy', false), { at: '#cast input:1' }),
@@ -32,7 +32,7 @@
       // i18n-model-code
       '<div><div><label><select id="kind"><option value="stick"></option><option value="finger"></option><option value="joint"></option><option value="none"></option></select></label><fieldset><div id="cast"></div></fieldset></div><div><label><select id="look"><option value="both" selected></option><option value="outline"></option><option value="colour"></option><option value="grey"></option></select></label><label id="fingerRow" hidden><select id="finger"><option value="44"></option><option value="50" selected></option><option value="62"></option></select></label><fieldset><label class="tick"><input type="checkbox" id="stage" checked></label><label class="tick"><input type="checkbox" id="how" checked></label><label class="tick"><input type="checkbox" id="plan"></label></fieldset></div><div><fieldset><div id="scenes"></div></fieldset></div></div><div></div></div>',
       function (K) {
-'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10 } = K;
+'use strict'; const { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, find, num, pen, FACE, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock, chance, document, window, print, setTimeout, clearTimeout, addEventListener, held10, inLang, TX, locale10, short10, dots10 } = K;
 // Shared drawing kit. All sizes are millimetres on a letter page.
 
 // Text with **bold** words and {20} for a blank line 20 mm wide. A word such as ~10~ keeps its spaces.

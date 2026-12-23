@@ -1,6 +1,6 @@
     // V10: Hats, mitts and scarves to your size. Made by tools/models/convert.js from its working model: change the model or tools/models/models.js, then convert again.
     MODEL10.make(962, 'knit-to-size', 'Hats, mitts and scarves to your size', 'Teaching',
-      'Knitting and crochet patterns worked out from your own gauge and your own measurements, with the stitch count after every change.',
+      'Knitting and crochet patterns worked out from your own gauge and your own measurements, with the stitch count after every change. For students who can knit or crochet a flat piece and measure it, from about grade 6 to 12 and adults.',
       [Object.assign(pSel('craft', 'Make it by', 'knit', [['knit', 'Knitting'], ['crochet', 'Crochet']]), { moves: true }),
         pSel('item', 'What to make', 'hat', [['hat', 'Hat'], ['mitts', 'Mittens'], ['open', 'Fingerless mitts'], ['scarf', 'Scarf'], ['neck', 'Neck warmer']]),
         Object.assign(pSel('size', 'Start from this size', 'child', [['baby', 'Baby, 6 to 12 months'], ['toddler', 'Child, 2 to 4 years'], ['child', 'Child, 5 to 8 years'], ['youth', 'Child, 9 to 12 years'], ['small', 'Teen or adult, smaller'], ['large', 'Adult, larger']]), { moves: true }),

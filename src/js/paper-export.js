@@ -25,9 +25,14 @@
     function paperRecordPage(tpl, P, pageIdx, opts) {
       const [W, H] = pageDims(P);
       const rec = new VectorRecorder(opts || {});
+      if (P.forms && P.showLines && tpl.params.some(p => p.k === 'showLines')) { // V10: a box to type in needs no lines, if it is a box
+        const room = Q => { const r = new VectorRecorder(opts || {}); drawPaperPage(r, tpl, Q, pageIdx, {}); return formFields(r.ops, W, H).reduce((a, f) => a + f.w * f.h, 0); }, Q = Object.assign({}, P, { showLines: false });
+        if (room(Q) >= room(P) * 0.95) P = Q;
+      }
       drawPaperPage(rec, tpl, P, pageIdx, {});
+      const fields = P.forms ? formFields(rec.ops, W, H) : [];
       notesIntoSave(rec, tpl.id, pageIdx);   // V8.1: the notes on top
-      return { rec, W, H };
+      return { rec, W, H, fields };
     }
 
     // Splits one page into home-printer sheets. Returns [{rec, W, H}] (one entry if it fits).
@@ -84,7 +89,7 @@
 
     async function pagesToPDFBlob(pages, meta) {
       const gsTable = new Map(), layerTable = new Map();
-      const pdfPages = pages.map(p => ({ wPt: p.W * MM_TO_PT, hPt: p.H * MM_TO_PT, content: opsToPDFContent(p.rec.ops, MM_TO_PT, p.H * MM_TO_PT, gsTable, layerTable) }));
+      const pdfPages = pages.map(p => ({ wPt: p.W * MM_TO_PT, hPt: p.H * MM_TO_PT, content: opsToPDFContent(p.rec.ops, MM_TO_PT, p.H * MM_TO_PT, gsTable, layerTable), fields: p.fields }));
       return { blob: await buildPDF(pdfPages, gsTable, meta, layerTable), count: pdfPages.length };
     }
 
@@ -106,6 +111,7 @@
       triggerBlobDownload(ext === 'ai' ? new Blob([blob], { type: 'application/postscript' }) : blob, `${meta.slug}.${ext || 'pdf'}`);
       const tiled = TILE_SHEETS[P.tile] && count > pageCount(tpl, P);
       showToast(`${ext === 'ai' ? 'Saved .ai (PDF-compatible)' : 'Saved PDF'}: ${count} page${count > 1 ? 's' : ''}${tiled ? ` tiled onto ${P.tile}` : ''}, true size, layers on.`);
+      if (P.forms) { const n = pages.reduce((a, p) => a + (p.fields || []).length, 0); showToast(n ? TX('Saved a PDF to fill in on screen, with {1} blanks to type in or tick.', n) : TX('Saved the PDF. There was nothing on this sheet to fill in on screen.')); }
     }
 
     // V10: every sheet of the group of the sheet on screen, one page each, in the languages chosen

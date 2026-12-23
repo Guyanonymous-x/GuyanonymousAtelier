@@ -73,6 +73,11 @@
         if (b.num && !b.label) y0 = Math.max(y0, b.y + 9);
         if (b.draw) { const dh = (b.y + b.h - y0) * (b.drawFrac || 0.55); g.rect(b.x + 3, y0 + 1, b.w - 6, dh - 2, { c: P.ink, w: 0.25, dash: [1.5, 1] }); y0 += dh; }
         if (b.lines !== false && b.shape !== 'diamond') writeLines(g, P, b.x, y0 - (P.lineGap || 8) + 5, b.w, b.y + b.h - y0 + (P.lineGap || 8) - 5, clip);
+        if (g.ex && b.ex !== false && b.shape !== 'diamond') { // V10: the finished example
+          if (b.shape === 'ellipse' && !b.label) exampleLine(g, cx, cy + 1.4, b.w * 0.82, 4.2, 'center');
+          else if (b.lines === false) exampleLine(g, lx + (b.label ? g.textWidth(b.label, 3.8) * 1.07 + 3 : 0), b.y + b.h - 4.2, b.x + b.w - 3 - lx - (b.label ? g.textWidth(b.label, 3.8) * 1.07 + 3 : 0), 4);
+          else exampleIn(g, b.x + 3.5, y0 + 5, b.w - 7, b.y + b.h - 1.6, P.lineGap || 8, b.center);
+        }
       }
       const headPrompt = s => { const i = s.indexOf(':'); return i < 0 ? [s.trim(), ''] : [s.slice(0, i).trim(), s.slice(i + 1).trim()]; };
 
@@ -84,7 +89,7 @@
           Object.assign(pText('kwlHeads', 'Headings (one per line, Heading: prompt)', 'Before: What I think\nDuring: What I notice\nAfter: What I know now'), { multi: true, on: P => P.kwl === 'own' }), pText('topicLabel', 'Topic line', 'Topic')], LINES),
         (g, P, A0) => {
           let A = top(g, P, A0);
-          if (P.topicLabel) { g.text(P.topicLabel + ':', A.x, A.y + 4, { size: 3.4, bold: true, c: P.textCol }); g.line(A.x + g.textWidth(P.topicLabel + ':', 3.4) + 2, A.y + 4.6, A.x + A.w, A.y + 4.6, { c: P.ink, w: 0.2 }); A = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 }; }
+          if (P.topicLabel) { g.text(P.topicLabel + ':', A.x, A.y + 4, { size: 3.4, bold: true, c: P.textCol }); g.line(A.x + g.textWidth(P.topicLabel + ':', 3.4) + 2, A.y + 4.6, A.x + A.w, A.y + 4.6, { c: P.ink, w: 0.2 }); if (g.ex) exampleLine(g, A.x + g.textWidth(P.topicLabel + ':', 3.4) + 5, A.y + 3.8, A.w * 0.7, 4); A = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 }; }
           const heads = linesOf(P.kwl === 'own' ? P.kwlHeads : KWL[P.kwl]).map(headPrompt), n = Math.max(1, heads.length), cw = A.w / n;
           heads.forEach(([h, s], i) => box(g, P, { x: A.x + i * cw, y: A.y, w: cw, h: A.h, label: h, sub: s, center: true, labelSize: 6 }));
           return `${n} columns.`;
@@ -96,10 +101,10 @@
         HEAD('T-chart').concat([pText('tHeads', 'Column headings', 'Pros, Cons'), pText('topicLabel', 'Topic line', 'Topic')], LINES),
         (g, P, A0) => {
           let A = top(g, P, A0);
-          if (P.topicLabel) { g.text(P.topicLabel + ':', A.x, A.y + 4, { size: 3.4, bold: true, c: P.textCol }); g.line(A.x + g.textWidth(P.topicLabel + ':', 3.4) + 2, A.y + 4.6, A.x + A.w, A.y + 4.6, { c: P.ink, w: 0.2 }); A = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 }; }
+          if (P.topicLabel) { g.text(P.topicLabel + ':', A.x, A.y + 4, { size: 3.4, bold: true, c: P.textCol }); g.line(A.x + g.textWidth(P.topicLabel + ':', 3.4) + 2, A.y + 4.6, A.x + A.w, A.y + 4.6, { c: P.ink, w: 0.2 }); if (g.ex) exampleLine(g, A.x + g.textWidth(P.topicLabel + ':', 3.4) + 5, A.y + 3.8, A.w * 0.7, 4); A = { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 }; }
           const heads = listOf(P.tHeads), n = Math.max(1, heads.length), cw = A.w / n, hh = 11;
           g.line(A.x, A.y + hh, A.x + A.w, A.y + hh, { c: ink(P), w: 0.8 });
-          heads.forEach((h, i) => { fitText(g, h, A.x + (i + 0.5) * cw, A.y + 7.5, cw - 4, { size: 5.5, bold: true, align: 'center', c: P.textCol }); if (i) g.line(A.x + i * cw, A.y, A.x + i * cw, A.y + A.h, { c: ink(P), w: 0.8 }); writeLines(g, P, A.x + i * cw, A.y + hh, cw, A.h - hh); });
+          heads.forEach((h, i) => { fitText(g, h, A.x + (i + 0.5) * cw, A.y + 7.5, cw - 4, { size: 5.5, bold: true, align: 'center', c: P.textCol }); if (i) g.line(A.x + i * cw, A.y, A.x + i * cw, A.y + A.h, { c: ink(P), w: 0.8 }); writeLines(g, P, A.x + i * cw, A.y + hh, cw, A.h - hh); if (g.ex) exampleIn(g, A.x + i * cw + 4, A.y + hh + (P.lineGap || 8), cw - 8, A.y + A.h - 2, P.lineGap || 8); });
           return `${n} columns.`;
         });
 
@@ -268,22 +273,23 @@
         'Question, hypothesis, materials, numbered procedure, a data table and the conclusion.',
         HEAD('Lab report').concat([pInt('steps', 'Procedure steps', 5, 2, 10), pInt('dRows', 'Data table rows', 5, 2, 12), pText('dCols', 'Data table columns', 'Trial, Measurement, Notes')], LINES),
         (g, P, A0) => {
-          const A = top(g, P, A0), gap = 3, q = A.h * 0.09, hyp = A.h * 0.11, mat = A.h * 0.11, cols = listOf(P.dCols), dH = Math.min(A.h * 0.28, (P.dRows + 1) * 8);
+          const A = top(g, P, A0), gap = 3, q = A.h * 0.09, hyp = A.h * 0.11, cols = listOf(P.dCols), dH = Math.min(A.h * 0.28, (P.dRows + 1) * 8);
           let y = A.y; const half = (A.w - gap) / 2;
           box(g, P, { x: A.x, y, w: A.w, h: q, label: 'Question' }); y += q + gap;
           box(g, P, { x: A.x, y, w: A.w, h: hyp, label: 'Hypothesis', sub: 'If …, then …, because …' }); y += hyp + gap;
           const procH = A.h - (y - A.y) - dH - A.h * 0.14 - gap * 3 - 5;
-          box(g, P, { x: A.x, y, w: half, h: procH + mat + gap, label: 'Materials' });
-          box(g, P, { x: A.x + half + gap, y, w: half, h: procH + mat + gap, label: 'Procedure', lines: false });
-          const sh = (procH + mat + gap - 9) / P.steps;
-          for (let i = 0; i < P.steps; i++) { const sy = y + 9 + (i + 1) * sh - 1.5; g.text(`${i + 1}.`, A.x + half + gap + 3, sy - 0.6, { size: 3, c: P.textCol }); g.line(A.x + half + gap + 8, sy, A.x + A.w - 3, sy, { c: P.ink, w: 0.15 }); }
-          y += procH + mat + gap * 2;
+          box(g, P, { x: A.x, y, w: half, h: procH, label: 'Materials' });
+          box(g, P, { x: A.x + half + gap, y, w: half, h: procH, label: 'Procedure', lines: false, ex: false });
+          const sh = (procH - 9) / P.steps;
+          for (let i = 0; i < P.steps; i++) { const sy = y + 9 + (i + 1) * sh - 1.5; g.text(`${i + 1}.`, A.x + half + gap + 3, sy - 0.6, { size: 3, c: P.textCol }); g.line(A.x + half + gap + 8, sy, A.x + A.w - 3, sy, { c: P.ink, w: 0.15 }); if (g.ex) exampleLine(g, A.x + half + gap + 9, sy - 1.1, half - 13, 3.6); }
+          y += procH + gap;
           g.text('Data', A.x, y + 3.5, { size: 3.8, bold: true, c: P.textCol }); y += 5;
           const rh = dH / (P.dRows + 1), cw = A.w / Math.max(1, cols.length);
           g.fillRect(A.x, y, A.w, rh, '#eef2f6', 1);
           for (let r = 0; r <= P.dRows + 1; r++) g.line(A.x, y + r * rh, A.x + A.w, y + r * rh, { c: r === 0 || r === P.dRows + 1 ? ink(P) : P.ink, w: r === 1 ? 0.45 : 0.2 });
           cols.forEach((c, i) => { fitText(g, c, A.x + (i + 0.5) * cw, y + rh * 0.65, cw - 2, { size: Math.min(3.4, rh * 0.5), bold: true, align: 'center', c: P.textCol }); g.line(A.x + i * cw, y, A.x + i * cw, y + dH, { c: P.ink, w: 0.2 }); });
           g.line(A.x + A.w, y, A.x + A.w, y + dH, { c: P.ink, w: 0.2 });
+          if (g.ex) for (let r = 1; r <= P.dRows; r++) for (let i = 0; i < 3; i++) exampleLine(g, A.x + i * cw + 2, y + (r + 0.68) * rh, cw - 4, 3.6);
           y += dH + gap;
           box(g, P, { x: A.x, y, w: A.w, h: A.y + A.h - y, label: 'Conclusion', sub: 'Was my hypothesis right? What did I learn?' });
           return `${P.steps} steps, ${P.dRows} data rows.`;
@@ -305,8 +311,8 @@
           }
           for (let i = 0; i < n; i++) {
             const x = cx + Rx * Math.cos(ang(i)) - bw / 2, y = cy + Ry * Math.sin(ang(i)) - bh / 2;
-            box(g, Object.assign({}, P, { showLines: false }), { x, y, w: bw, h: bh, num: i + 1, draw: P.drawBox, drawFrac: 0.72, lines: false, tint: '#ffffff' });
-            if (names[i]) fitText(g, names[i], x + bw / 2, y + bh - 3.5, bw - 6, { size: 3.6, bold: true, align: 'center', c: P.textCol }); else g.line(x + 4, y + bh - 3, x + bw - 4, y + bh - 3, { c: P.ink, w: 0.2 });
+            box(g, Object.assign({}, P, { showLines: false }), { x, y, w: bw, h: bh, num: i + 1, draw: P.drawBox, drawFrac: 0.72, lines: false, tint: '#ffffff', ex: false });
+            if (names[i]) fitText(g, names[i], x + bw / 2, y + bh - 3.5, bw - 6, { size: 3.6, bold: true, align: 'center', c: P.textCol }); else { g.line(x + 4, y + bh - 3, x + bw - 4, y + bh - 3, { c: P.ink, w: 0.2 }); if (g.ex) exampleLine(g, x + bw / 2, y + bh - 4, bw - 8, 4, 'center'); }
           }
           if (P.centreWord) fitText(g, P.centreWord, cx, cy, Rx, { size: 6, bold: true, align: 'center', base: 'middle', c: P.textCol });
           return `${n} stages.`;
