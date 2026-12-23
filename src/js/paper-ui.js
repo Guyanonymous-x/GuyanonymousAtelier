@@ -98,10 +98,14 @@
       } else if (p.type === 'sel') {
         wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span></div>`;
         const s = document.createElement('select'); s.className = 'pp-select'; s.setAttribute('aria-label', p.label);
-        p.options.forEach(([val, label]) => { const o = document.createElement('option'); o.value = val; o.textContent = label; s.appendChild(o); });
+        const words = p.dyn === 'words' && p.options.length > 40; let into = s;
+        p.options.forEach(([val, label]) => {
+          if (words && val !== 'custom') { const name = wordListGroup(val); if (into.label !== name) { into = [...s.children].find(x => x.label === name) || s.appendChild(Object.assign(document.createElement('optgroup'), { label: name })); } }
+          const o = document.createElement('option'); o.value = val; o.textContent = label; (val === 'custom' ? s : into).appendChild(o);
+        });
         s.value = v;
         // a new word list redraws the panel, so the word picker shows that list's words
-        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild || !!p.fills || (p.k === 'list' && (tpl.params || []).some(q => q.type === 'wordpick')), p.fills ? p.fills(s.value) : null));
+        s.addEventListener('change', () => paperChange(tpl, p.k, s.value, ['units', 'page'].includes(p.k) || p.rebuild || !!p.fills || (p.k === 'list' && (tpl.params || []).some(q => q.type === 'wordpick')), p.fills ? p.fills(s.value, getPaperParams(tpl)) : null));
         wrap.appendChild(s);
       } else if (p.type === 'bool') {
         wrap.innerHTML = `<label class="pp-check"><input type="checkbox" class="accent-amber-500"${v ? ' checked' : ''}> <span>${escapeXML(p.label)}</span></label>`;
@@ -111,9 +115,15 @@
         wrap.querySelector('input').addEventListener('input', e => paperChange(tpl, p.k, e.target.value, false));
       } else if (p.type === 'text') {
         wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span></div>`;
-        const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? TX(v) : v); // an untouched default is shown in the app's language t.setAttribute('aria-label', p.label);
+        const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? TX(v) : v); t.setAttribute('aria-label', p.label); // an untouched default is shown in the app's language
         t.addEventListener('input', () => paperChange(tpl, p.k, t.value, false));
         wrap.appendChild(t);
+      } else if (p.type === 'photo') { // V10: a picture from this computer, kept only until the Atelier is closed
+        wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span></div>`;
+        const f = document.createElement('input'), out = document.createElement('button'), row = document.createElement('div'); f.type = 'file'; f.accept = 'image/*'; f.setAttribute('aria-label', p.label); f.style.cssText = 'font-size:11px;min-width:0;flex:1';
+        out.type = 'button'; out.className = 'pp-btn'; out.textContent = TX('Remove the picture'); out.style.cssText = 'font-size:11px;padding:1px 8px;border:1px solid rgba(128,128,128,.5);border-radius:4px'; out.hidden = !PHOTO10.get(v); row.style.cssText = 'display:flex;gap:6px;align-items:center'; row.append(f, out);
+        f.addEventListener('change', () => { if (f.files[0]) PHOTO10.read(f.files[0], id => (id ? paperChange(tpl, p.k, id, true) : showToast('This file could not be opened as a picture.'))); }); out.addEventListener('click', () => paperChange(tpl, p.k, '', true));
+        const note = document.createElement('div'); note.style.cssText = 'font-size:11px;opacity:.75;margin-top:2px'; note.textContent = TX('The picture stays on this computer. It is not saved with your settings.'); wrap.append(row, note);
       } else if (p.type === 'wordpick') {
         // V6.1: a tick box for each word of the chosen list; the unticked words are saved (as text) in this setting
         const all = [...new Set((p.words(P) || []).map(String))], key = w => w.trim().toLocaleLowerCase();
@@ -131,6 +141,26 @@
       // a setting that does not apply to the current choices is greyed out and locked
       if (p.on && !p.on(P)) { wrap.classList.add('pp-off'); wrap.style.opacity = '0.38'; wrap.title = 'Not used with the current choices'; wrap.querySelectorAll('input, select').forEach(e => { e.disabled = true; }); }
       return wrap;
+    }
+    // V10: the sheets that do nearly the same job (twins.js), with the reason to choose each; the class or word list goes along
+    function twinPanel(tpl) {
+      const own = tpl.lang ? TEMPLATES.find(t => t.id === tpl.id.replace(new RegExp(`-${tpl.lang}$`), '')) || tpl : tpl, list = [];
+      TWINS.forEach(([a, b, forB, forA]) => { if (a === own.n) list.push([b, forB]); else if (b === own.n) list.push([a, forA]); });
+      if (!list.length) return null;
+      const box = document.createElement('div'); box.className = 'twins'; const head = document.createElement('div'); head.className = 'twins-head'; head.textContent = 'See also'; box.appendChild(head);
+      list.forEach(([n, why]) => {
+        const base = TEMPLATES.find(t => t.n === n); if (!base) return; const to = (tpl.lang && TEMPLATES.find(t => t.id === `${base.id}-${tpl.lang}`)) || base;
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'twins-btn';
+        const name = document.createElement('b'), text = document.createElement('span'); name.textContent = to.name; text.textContent = I18N.mark(TX('Choose it for {1}.', TX(why))); b.append(name, text);
+        b.addEventListener('click', () => {
+          const P = getPaperParams(tpl), take = {};
+          to.params.forEach(p => { const q = p.dyn && tpl.params.find(x => x.dyn === p.dyn); if (q && p.options && (/^my:/.test(P[q.k] || '') || p.options.some(o => o[0] === P[q.k]))) { take[p.k] = P[q.k]; if (P[q.k] === 'custom' && 'words' in P && to.params.some(x => x.k === 'words')) take.words = P.words; } });
+          if (Object.keys(take).length) state.paper.vals[to.id] = Object.assign({}, state.paper.vals[to.id], take);
+          selectTemplate(to.id);
+        });
+        box.appendChild(b);
+      });
+      return box;
     }
     function buildPaperControls() {
       const host = document.getElementById('paper-params');
@@ -159,6 +189,7 @@
       host.appendChild(favPanelRow(tpl));
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
+      const twins = twinPanel(tpl); if (twins) host.appendChild(twins);
       // custom size and tile overlap appear only when they apply: rebuild on those choices
       host.querySelectorAll('select').forEach(s => s.addEventListener('change', () => { if (/^(Custom|same|A4|Letter)$/.test(s.value) || s.value === 'portrait' || s.value === 'landscape') buildPaperControls(); }));
     }

@@ -99,20 +99,62 @@
       }
       const pale = (hex, a) => { if (a >= 1 || !/^#/.test(hex)) return hex; const f = hex.length === 4 ? '#' + [...hex.slice(1)].map(q => q + q).join('') : hex; return '#' + [1, 3, 5].map(i => Math.round(parseInt(f.slice(i, i + 2), 16) * a + 255 * (1 - a)).toString(16).padStart(2, '0')).join(''); };
       const shut = r => r.length > 2 && r[0][0] === r[r.length - 1][0] && r[0][1] === r[r.length - 1][1];
-      function put(g, text, x, y, s) { // draws a piece with its 0,0 at x,y, s times as large
-        const { root, ids } = parse(text), outline = (n, m) => {
-          const at = (a, b) => [m[0] * a + m[2] * b + m[4], m[1] * a + m[3] * b + m[5]], v = k => +(n.at[k] || 0);
-          if (n.tag === 'path') return KIT.path(n.at.d || '', at).filter(r => r.length > 1);
-          if (n.tag === 'rect') return [(v('rx') ? KIT.round(v('x'), v('y'), v('width'), v('height'), v('rx')) : [[v('x'), v('y')], [v('x') + v('width'), v('y')], [v('x') + v('width'), v('y') + v('height')], [v('x'), v('y') + v('height')]]).map(p => at(p[0], p[1]))].map(r => r.concat([r[0].slice()]));
-          const rx = n.tag === 'circle' ? v('r') : v('rx'), ry = n.tag === 'circle' ? v('r') : v('ry'); return [Array.from({ length: 41 }, (_, i) => at(v('cx') + rx * Math.cos(i % 40 * Math.PI / 20), v('cy') + ry * Math.sin(i % 40 * Math.PI / 20)))];
+      const rgb = v => { const h = /^#([0-9a-f]{3,6})$/i.exec(v || ''); if (!h) return (String(v).match(/[\d.]+/g) || [0, 0, 0]).slice(0, 3).map(Number); const f = h[1].length === 3 ? [...h[1]].map(q => q + q).join('') : h[1]; return [0, 2, 4].map(i => parseInt(f.slice(i, i + 2), 16)); };
+      const inside = (p, r) => { let is = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) if ((r[i][1] > p[1]) !== (r[j][1] > p[1]) && p[0] < (r[j][0] - r[i][0]) * (p[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) is = !is; return is; };
+      const turnOf = r => r.reduce((t, p, i) => { const q = r[(i + 1) % r.length]; return t + p[0] * q[1] - q[0] * p[1]; }, 0);
+      const holes = rings => rings.map((r, i) => { const deep = rings.filter((q, j) => j !== i && inside(r[0], q)).length % 2; return (turnOf(r) > 0) === !deep ? r : r.slice().reverse(); }); // fill-rule evenodd, for a pen that fills by the way a ring turns
+      const thick = (rings, w) => { // the outline of a thick line with round ends, as pieces that turn the same way
+        const out = [], h = w / 2; rings.forEach(r => r.forEach((p, i) => {
+          out.push(Array.from({ length: 20 }, (_, k) => [p[0] + h * Math.cos(k * Math.PI / 10), p[1] + h * Math.sin(k * Math.PI / 10)])); if (!i) return;
+          const q = r[i - 1], l = Math.hypot(p[0] - q[0], p[1] - q[1]); if (!l) return; const x = (p[1] - q[1]) / l * h, y = -(p[0] - q[0]) / l * h; out.push([[q[0] + x, q[1] + y], [p[0] + x, p[1] + y], [p[0] - x, p[1] - y], [q[0] - x, q[1] - y]]);
+        })); return out;
+      };
+      const spread = rings => { const all = rings.flat(), xs = all.map(p => p[0]), ys = all.map(p => p[1]); return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; };
+      const undo = m => { const d = m[0] * m[3] - m[1] * m[2] || 1; return (x, y) => [(m[3] * (x - m[4]) - m[2] * (y - m[5])) / d, (m[0] * (y - m[5]) - m[1] * (x - m[4])) / d]; };
+      const outline = (n, m) => { // the rings of one shape, where the matrix m puts it
+        const at = (a, b) => [m[0] * a + m[2] * b + m[4], m[1] * a + m[3] * b + m[5]], v = k => +(n.at[k] || 0);
+        if (n.tag === 'path') return KIT.path(n.at.d || '', at).filter(r => r.length > 1);
+        if (n.tag === 'polygon') { const q = (n.at.points || '').trim().split(/[ ,]+/).map(Number), r = []; for (let i = 0; i + 1 < q.length; i += 2) r.push(at(q[i], q[i + 1])); return r.length > 2 ? [r.concat([r[0].slice()])] : []; }
+        if (n.tag === 'rect') return [(v('rx') ? KIT.round(v('x'), v('y'), v('width'), v('height'), v('rx')) : [[v('x'), v('y')], [v('x') + v('width'), v('y')], [v('x') + v('width'), v('y') + v('height')], [v('x'), v('y') + v('height')]]).map(p => at(p[0], p[1]))].map(r => r.concat([r[0].slice()]));
+        const rx = n.tag === 'circle' ? v('r') : v('rx'), ry = n.tag === 'circle' ? v('r') : v('ry'); return [Array.from({ length: 41 }, (_, i) => at(v('cx') + rx * Math.cos(i % 40 * Math.PI / 20), v('cy') + ry * Math.sin(i % 40 * Math.PI / 20)))];
+      };
+      function extent(text) { // the box round a drawing, without the width of its lines (as a browser's getBBox gives it)
+        const { root, ids } = parse(text), all = [];
+        const walk = (n, m) => {
+          if (['defs', 'clipPath', 'pattern', 'linearGradient', 'radialGradient'].includes(n.tag)) return; m = moved(m, n.at.transform); if (n.tag === 'g' || n.tag === 'svg') { n.kids.forEach(k => walk(k, m)); return; } if (n.tag === 'use') { const q = ids[n.at.href.slice(1)]; if (q) walk(q, m); return; }
+          const at = (a, b) => all.push([m[0] * a + m[2] * b + m[4], m[1] * a + m[3] * b + m[5]]);
+          if (n.tag === 'text') { const z = +n.at['font-size'] || 10, w = KIT.tw(n.text || '', z, +(n.at['font-weight'] || 400) >= 600), x = +(n.at.x || 0) - (n.at['text-anchor'] === 'middle' ? w / 2 : n.at['text-anchor'] === 'end' ? w : 0), y = +(n.at.y || 0); at(x, y - z * 0.9); at(x + w, y + z * 0.21); return; }
+          if (n.tag === 'image') { const v = k => +(n.at[k] || 0); at(v('x'), v('y')); at(v('x') + v('width'), v('y') + v('height')); return; }
+          outline(n, m).forEach(r => r.forEach(p => all.push(p)));
         };
+        walk(root, [1, 0, 0, 1, 0, 0]); if (!all.length) return { x: 0, y: 0, width: 0, height: 0 }; const [x0, y0, x1, y1] = spread([all]); return { x: x0, y: y0, width: x1 - x0, height: y1 - y0 };
+      }
+      function put(g, text, x, y, s) { // draws a piece with its 0,0 at x,y, s times as large
+        const { root, ids } = parse(text);
+        // a fill that is a pattern (its tile, set side by side) or a gradient (64 bands, each over the one before, so that it stays lines and shapes in a PDF)
+        const special = (rings, ref, m) => g.clipPoly(rings, () => {
+          const [x0, y0, x1, y1] = spread(rings), corners = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+          if (ref.tag === 'pattern') {
+            const pm = moved(m, ref.at.patternTransform), back = undo(pm), w = +ref.at.width, h = +ref.at.height, q = corners.map(p => back(p[0], p[1])), lo = k => Math.min(...q.map(p => p[k])), hi = k => Math.max(...q.map(p => p[k]));
+            const a0 = Math.floor(lo(0) / w), a1 = Math.floor(hi(0) / w), b0 = Math.floor(lo(1) / h), b1 = Math.floor(hi(1) / h); if ((a1 - a0 + 1) * (b1 - b0 + 1) > 6000) return;
+            for (let b = b0; b <= b1; b++) for (let a = a0; a <= a1; a++) ref.kids.forEach(k => walk(k, times(pm, [1, 0, 0, 1, a * w, b * h]), { fill: '#000000', stroke: 'none', 'stroke-width': 1, a: 1 })); return;
+          }
+          const stops = ref.kids.map(k => [+k.at.offset, rgb(k.at['stop-color'])]), tone = t => { let i = 0; while (i < stops.length - 2 && t > stops[i + 1][0]) i++; const [p, c] = stops[i], [q, d] = stops[i + 1] || stops[i], f = q > p ? Math.max(0, Math.min(1, (t - p) / (q - p))) : 0; return '#' + c.map((v, k) => Math.round(v + (d[k] - v) * f).toString(16).padStart(2, '0')).join(''); };
+          const own = ref.at.gradientUnits === 'userSpaceOnUse', gm = moved(m, ref.at.gradientTransform), spot = (a, b) => (own ? [gm[0] * a + gm[2] * b + gm[4], gm[1] * a + gm[3] * b + gm[5]] : [x0 + a * (x1 - x0), y0 + b * (y1 - y0)]), v = (k, d) => (ref.at[k] == null ? d : +ref.at[k]), many = 64;
+          if (ref.tag === 'radialGradient') { const c = spot(v('cx', .5), v('cy', .5)), r = v('r', .5) * (own ? Math.sqrt(Math.abs(gm[0] * gm[3] - gm[1] * gm[2])) : (x1 - x0)); g.shape([corners], null, tone(1)); for (let i = many - 1; i > 0; i--) g.circle(c[0], c[1], r * i / many, null, tone((i - .5) / many)); return; }
+          const a = spot(v('x1', 0), v('y1', 0)), b = spot(v('x2', 1), v('y2', 0)), dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1, ux = dx / l, uy = dy / l, far = Math.hypot(x1 - x0, y1 - y0) + l; g.shape([corners], null, tone(0));
+          for (let i = 1; i < many; i++) { const p = [a[0] + dx * i / many, a[1] + dy * i / many]; g.shape([[[p[0] - uy * far, p[1] + ux * far], [p[0] + uy * far, p[1] - ux * far], [p[0] + uy * far + ux * far, p[1] - ux * far + uy * far], [p[0] - uy * far + ux * far, p[1] + ux * far + uy * far]]], null, tone((i + .5) / many)); }
+        });
         const walk = (n, m, st) => {
-          if (n.tag === 'defs' || n.tag === 'clipPath') return; st = Object.assign({}, st); ['fill', 'stroke', 'stroke-width', 'stroke-dasharray', 'stroke-linecap', 'stroke-linejoin'].forEach(k => { if (n.at[k] != null) st[k] = n.at[k]; }); if (n.at.opacity != null) st.a = st.a * n.at.opacity;
+          if (['defs', 'clipPath', 'pattern', 'linearGradient', 'radialGradient'].includes(n.tag)) return; st = Object.assign({}, st); ['fill', 'stroke', 'stroke-width', 'stroke-dasharray', 'stroke-linecap', 'stroke-linejoin', 'fill-rule', 'fill-opacity', 'stroke-opacity'].forEach(k => { if (n.at[k] != null) st[k] = n.at[k]; }); if (n.at.opacity != null) st.a = st.a * n.at.opacity;
           m = moved(m, n.at.transform); const size = Math.sqrt(Math.abs(m[0] * m[3] - m[1] * m[2]));
           const cut = n.at['clip-path'] && ids[n.at['clip-path'].slice(5, -1)];
           if (n.tag === 'g' || n.tag === 'use') { const kids = () => (n.tag === 'use' ? [ids[n.at.href.slice(1)]] : n.kids).forEach(q => q && walk(q, m, st)); if (cut) g.clipPoly([].concat(...cut.kids.map(q => outline(q, m))), kids); else kids(); return; }
+          if (n.tag === 'image') { const pic = typeof PHOTO10 !== 'undefined' && PHOTO10.get(n.at.href), v = k => +(n.at[k] || 0); if (pic) g.picture(pic, m, v('x'), v('y'), v('width'), v('height'), /slice/.test(n.at.preserveAspectRatio || '')); return; }
           if (n.tag === 'text') { const p = [m[0] * +n.at.x + m[2] * +n.at.y + m[4], m[1] * +n.at.x + m[3] * +n.at.y + m[5]]; g.text(n.text, p[0], p[1], { size: +n.at['font-size'] * size, bold: +(n.at['font-weight'] || 400) >= 600, italic: n.at['font-style'] === 'italic', serif: n.at.face === 'serif', align: { middle: 'center', end: 'right' }[n.at['text-anchor']] || 'left', c: pale(st.fill, st.a), rot: Math.atan2(m[1], m[0]) / rad, free: true }); return; }
-          const fill = st.fill && st.fill !== 'none' ? pale(st.fill, st.a) : null, o = st.stroke && st.stroke !== 'none' && +st['stroke-width'] ? { c: pale(st.stroke, st.a), w: +st['stroke-width'] * size, cap: st['stroke-linecap'] || 'round', join: st['stroke-linejoin'] || 'round', abs: 1 } : null; if (o && st['stroke-dasharray']) { o.dash = st['stroke-dasharray'].split(/[ ,]+/).map(v => v * size); o.cap = st['stroke-linecap'] || 'butt'; }
+          const line = /^url\(/.test(st.stroke || '') && ids[st.stroke.slice(5, -1)]; if (line) { st.stroke = 'none'; const r = outline(n, m); if (r.length) special(thick(r, +st['stroke-width'] * size), line, m); }
+          const ref = /^url\(/.test(st.fill || '') && ids[st.fill.slice(5, -1)], thin = st['fill-opacity'] != null && +st['fill-opacity'] < 1; if (ref || thin || st['fill-rule'] === 'evenodd') { let r = outline(n, m); if (st['fill-rule'] === 'evenodd') r = holes(r); if (r.length && st.fill !== 'none') { if (ref) special(r, ref, m); else if (+st['fill-opacity'] !== 0) g.shape(r, thin ? { fa: +st['fill-opacity'], bare: true } : null, pale(st.fill, st.a)); } st.fill = 'none'; }
+          const fill = st.fill && st.fill !== 'none' ? pale(st.fill, st.a) : null, o = st.stroke && st.stroke !== 'none' && +st['stroke-width'] ? { c: pale(st.stroke, st.a), w: +st['stroke-width'] * size, cap: st['stroke-linecap'] || 'round', join: st['stroke-linejoin'] || 'round', abs: 1 } : null; if (o && st['stroke-opacity'] != null) o.a = +st['stroke-opacity']; if (o && st['stroke-dasharray']) { o.dash = st['stroke-dasharray'].split(/[ ,]+/).map(v => v * size); o.cap = st['stroke-linecap'] || 'butt'; }
           if (n.tag === 'circle') { const p = [m[0] * +(n.at.cx || 0) + m[2] * +(n.at.cy || 0) + m[4], m[1] * +(n.at.cx || 0) + m[3] * +(n.at.cy || 0) + m[5]]; if (o || fill) g.circle(p[0], p[1], +n.at.r * size, o, fill); return; }
           const rings = outline(n, m); if (!rings.length) return; if (fill) g.shape(rings, null, fill);
           if (o) { const open = rings.filter(r => !shut(r)); rings.filter(shut).forEach(r => g.poly(r.slice(0, -1), o, true)); if (open.length) g.polys(open, o); }
@@ -125,5 +167,5 @@
         const [from, to] = page.frame || [LEFT, RIGHT], s = Math.min(A.w / (to - from), A.h / (LOW - TOP)); put(g, page.body + (n ? say(n, MID, LOW, 3.8, 400, 'middle', '#55627a') : ''), A.x + (A.w - (to - from) * s) / 2 - from * s, A.y - TOP * s, s); return page;
       }
       const PAGE = { mt: 8.5, mb: 8.5, ml: 17.4, mr: 17.4 };
-      return { raw, INK, GREY, PALE, LEFT, RIGHT, WIDE, MID, num, widthOf, say, draw, line, box, round, dot, place, fitSize, rules, flow, Page, table, clock, starAt, chance, put, show, safe, PAGE };
+      return { raw, INK, GREY, PALE, LEFT, RIGHT, WIDE, MID, num, widthOf, say, draw, line, box, round, dot, place, fitSize, rules, flow, Page, table, clock, starAt, chance, put, extent, show, safe, PAGE };
     })();

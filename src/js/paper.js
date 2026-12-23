@@ -149,7 +149,7 @@
           c.save(); c.beginPath();
           rings.forEach(pts => { if (pts.length < 2) return; pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); });
           if (fill) { c.fillStyle = fill; c.globalAlpha = (o && o.fa != null) ? o.fa : 1; c.fill(); }
-          if (o) { g.st(o); c.stroke(); }
+          if (o && !o.bare) { g.st(o); c.stroke(); } // bare: only its see-through fill
           c.restore();
         },
         polys(list, o) { // many open polylines in one stroke
@@ -239,6 +239,10 @@
           try { fn(); } finally { if (c.endLayer) c.endLayer(); c.restore(); }
         },
         clip(x, y, w, h, fn) { c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); try { fn(); } finally { c.restore(); } },
+        picture(img, m, x, y, w, h, slice) { // a teacher's own picture, placed by the matrix m; slice: it fills the box and is cut to it
+          const k = slice ? Math.max(w / img.width, h / img.height) : 0, pw = k ? img.width * k : w, ph = k ? img.height * k : h;
+          c.save(); c.transform(m[0], m[1], m[2], m[3], m[4], m[5]); c.beginPath(); c.rect(x, y, w, h); c.clip(); c.drawImage(img, x + (w - pw) / 2, y + (h - ph) / 2, pw, ph); c.restore();
+        },
         clipPoly(rings, fn) { c.save(); c.beginPath(); rings.forEach(pts => { pts.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); }); c.clip(); try { fn(); } finally { c.restore(); } },
         clipCircle(cx, cy, r, fn) { c.save(); c.beginPath(); c.arc(cx, cy, r, 0, TAU); c.clip(); try { fn(); } finally { c.restore(); } },
         // ---- composite helpers ----

@@ -28,13 +28,33 @@
       g.poly(half(y1, m, 1).concat(half(y2, m, -1).reverse()), { c: col, w: 0.5, join: 'round' });
     }
 
+    // Clefs, drawn as shapes. One unit is the space between two staff lines, and up is positive. y is the line that the clef names: G for treble, F for bass, C for alto and tenor.
+    function clefRibbon(g, pts, k, x, y, col, flip) { // a line that swells: each point has its own width
+      const all = [], at = i => pts[Math.max(0, Math.min(pts.length - 1, i))];
+      for (let n = 0; n < pts.length - 1; n++) for (let s = 0; s < 14; s++) { const t = s / 14, a = at(n - 1), b = at(n), c = at(n + 1), d = at(n + 2); all.push([0, 1, 2].map(i => 0.5 * (2 * b[i] + (c[i] - a[i]) * t + (2 * a[i] - 5 * b[i] + 4 * c[i] - d[i]) * t * t + (3 * b[i] - a[i] - 3 * c[i] + d[i]) * t * t * t))); }
+      all.push(pts[pts.length - 1]); const L = [], R = [];
+      all.forEach((p, i) => { const a = all[Math.max(0, i - 1)], b = all[Math.min(all.length - 1, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, sx = -(b[1] - a[1]) / l * p[2] / 2, sy = (b[0] - a[0]) / l * p[2] / 2; L.push([p[0] + sx, p[1] + sy]); R.push([p[0] - sx, p[1] - sy]); });
+      const put = p => [x + p[0] * k, y - p[1] * flip * k];
+      for (let i = 1; i < L.length; i++) g.poly([L[i - 1], L[i], R[i], R[i - 1]].map(put), { c: col, w: 0.03 }, true, col); // in small pieces, since the treble clef crosses itself
+    }
+    const CLEF_LINE = { treble: 3, bass: 1, alto: 2, tenor: 1 }; // lines down from the top one
+    function drawClef(g, kind, x, top, sp, col) { // top is the highest line of the staff
+      if (!(kind in CLEF_LINE)) return 0; const y = top + CLEF_LINE[kind] * sp, dot = (a, b, r) => g.circle(x + a * sp, y - b * sp, r * sp, null, col);
+      if (kind === 'treble') { clefRibbon(g, [[.02, -.42, .1], [-.42, -.18, .16], [-.5, .3, .2], [-.12, .74, .2], [.5, .68, .3], [.93, .12, .36], [.78, -.62, .3], [.12, -1.06, .2], [-.72, -.9, .26], [-1.3, -.2, .38], [-1.28, .75, .42], [-.72, 1.72, .42], [.02, 2.5, .42], [.5, 3.3, .34], [.52, 4.02, .22], [.24, 4.52, .12], [-.08, 4.1, .14], [-.18, 3.3, .15], [-.04, 2, .15], [.2, .5, .15], [.42, -1, .15], [.54, -1.9, .16], [.3, -2.52, .17], [-.2, -2.66, .18], [-.55, -2.4, .2]], sp, x + 1.5 * sp, y, col, 1); dot(1.14, -2.2, .36); return 2.7 * sp; }
+      if (kind === 'bass') { dot(.42, 0, .4); clefRibbon(g, [[.08, .1, .14], [.16, .62, .16], [.62, 1, .14], [1.3, .92, .36], [1.72, .25, .5], [1.6, -.7, .44], [1.05, -1.55, .28], [.3, -2.15, .14], [-.1, -2.4, .06]], sp, x, y, col, 1); dot(2.5, .5, .2); dot(2.5, -.5, .2); return 2.9 * sp; }
+      g.fillRect(x, y - 2 * sp, .42 * sp, 4 * sp, col, 1); g.fillRect(x + .62 * sp, y - 2 * sp, .13 * sp, 4 * sp, col, 1);
+      [1, -1].forEach(f => { dot(1.3, f * 1.38, .27); clefRibbon(g, [[1.1, 1.5, .14], [1.3, 1.88, .14], [1.75, 1.94, .2], [2.2, 1.6, .42], [2.28, 1, .46], [1.98, .5, .26], [1.55, .42, .14], [1.2, .62, .12]], sp, x, y, col, f); g.poly([[x + 1.32 * sp, y - f * .7 * sp], [x + .78 * sp, y], [x + 1.02 * sp, y]], { c: col, w: 0.03 }, true, col); });
+      return 2.5 * sp;
+    }
+    const CLEFS_ALL = [['none', 'None'], ['treble', 'Treble'], ['bass', 'Bass'], ['alto', 'Alto'], ['tenor', 'Tenor']];
+
     defTemplate(77, 'staff-paper', 'Music manuscript (staff) paper', 'Music',
       'Five-line staves in the standard rastral sizes, with optional bar lines and staff end lines.',
-      MUSIC_COMMON.concat([pBool('ends', 'Staff end lines', false)]),
-      (g, P, A) => { const sp = staffSp(P); const tops = staffStack(g, P, A, 5, sp, sp * 4 * P.gapMul / 2, sp * 4 * P.gapMul / 2, { count: P.count, bars: P.bars, spread: P.spread, ends: P.ends }); return `${tops.length} staves, ${fmtLen(sp * 4, P)} high (line spacing ${fmtLen(sp, P)}).`; });
+      MUSIC_COMMON.concat([pBool('ends', 'Staff end lines', false), pSel('clef', 'Clef', 'treble', CLEFS_ALL)]),
+      (g, P, A) => { const sp = staffSp(P); const tops = staffStack(g, P, A, 5, sp, sp * 4 * P.gapMul / 2, sp * 4 * P.gapMul / 2, { count: P.count, bars: P.bars, spread: P.spread, ends: P.ends }); tops.forEach(t => drawClef(g, P.clef, A.x + sp * 0.6, t, sp, P.ink2)); return `${tops.length} staves, ${fmtLen(sp * 4, P)} high (line spacing ${fmtLen(sp, P)}).`; });
     defTemplate(78, 'grand-staff', 'Grand staff paper', 'Music',
       'Treble and bass staves joined by a brace and a system line, for piano, harp and organ.',
-      MUSIC_COMMON.concat([pNum('innerGap', 'Gap inside each system (× staff height)', 1.2, 0.5, 3, 0.05)]),
+      MUSIC_COMMON.concat([pNum('innerGap', 'Gap inside each system (× staff height)', 1.2, 0.5, 3, 0.05), pBool('clefs', 'Treble and bass clefs', true)]),
       (g, P, A) => {
         const sp = staffSp(P), sh = sp * 4, sys = sh * 2 + sh * P.innerGap, gap = sh * P.gapMul, unit = sys + gap;
         const n = P.count ? Math.min(P.count, Math.floor((A.h + gap) / unit)) : Math.floor((A.h + gap) / unit);
@@ -44,12 +64,13 @@
           [top, top + sh + sh * P.innerGap].forEach(t => { const segs = []; for (let i = 0; i < 5; i++) segs.push([X.x, t + i * sp, X.x + X.w, t + i * sp]); g.lines(segs, { c: P.ink2, w: 0.22 }); if (P.bars) { const b = []; for (let j = 1; j < P.bars; j++) b.push([X.x + X.w * j / P.bars, top, X.x + X.w * j / P.bars, top + sys]); g.lines(b, { c: P.ink2, w: 0.22 }); } });
           g.lines([[X.x, top, X.x, top + sys], [X.x + X.w, top, X.x + X.w, top + sys]], { c: P.ink2, w: 0.35 });
           drawBrace(g, X.x - 1.2, top, top + sys, P.ink2);
+          if (P.clefs) { drawClef(g, 'treble', X.x + sp * 0.6, top, sp, P.ink2); drawClef(g, 'bass', X.x + sp * 0.6, top + sh + sh * P.innerGap, sp, P.ink2); }
         }
         return `${n} grand-staff systems; staff ${fmtLen(sh, P)}.`;
       });
     defTemplate(79, 'lead-sheet', 'Lead sheet paper', 'Music',
       'One staff per line with a chord-symbol line above and lyric lines below, plus a title block.',
-      MUSIC_COMMON.slice(0, 1).concat([pInt('lyricLines', 'Lyric lines under each staff', 1, 0, 4), pInt('bars', 'Bars per staff', 4, 0, 8), pBool('titleBlock', 'Title, composer and key fields', true)]),
+      MUSIC_COMMON.slice(0, 1).concat([pInt('lyricLines', 'Lyric lines under each staff', 1, 0, 4), pInt('bars', 'Bars per staff', 4, 0, 8), pBool('titleBlock', 'Title, composer and key fields', true), pSel('clef', 'Clef', 'treble', CLEFS_ALL)]),
       (g, P, A) => {
         const sp = staffSp(P), sh = sp * 4; let top = A.y;
         if (P.titleBlock) { g.field(A.x, A.y + 6, A.w * 0.6, 'Title', { size: 3.4 }); g.field(A.x + A.w * 0.65, A.y + 6, A.w * 0.35, 'Key', { size: 3 }); g.field(A.x, A.y + 13, A.w * 0.6, 'Composer', { size: 3 }); g.field(A.x + A.w * 0.65, A.y + 13, A.w * 0.35, 'Tempo', { size: 3 }); top += 18; }
@@ -58,6 +79,7 @@
           g.hline(A.x, A.x + A.w, y + 4, { c: P.ink, w: 0.12, dash: [0.6, 1] });
           const t = y + 7, segs = []; for (let i = 0; i < 5; i++) segs.push([A.x, t + i * sp, A.x + A.w, t + i * sp]); g.lines(segs, { c: P.ink2, w: 0.22 });
           if (P.bars) { const b = []; for (let j = 0; j <= P.bars; j++) b.push([A.x + A.w * j / P.bars, t, A.x + A.w * j / P.bars, t + sh]); g.lines(b, { c: P.ink2, w: 0.25 }); }
+          drawClef(g, P.clef, A.x + sp * 0.6, t, sp, P.ink2);
           for (let l = 0; l < P.lyricLines; l++) g.hline(A.x, A.x + A.w, t + sh + 3 + (l + 1) * 6, { c: P.ink, w: 0.15 });
         }
         return `${n} lines: chord line, staff and ${P.lyricLines} lyric line${P.lyricLines === 1 ? '' : 's'} each.`;

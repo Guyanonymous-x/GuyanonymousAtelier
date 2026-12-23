@@ -61,7 +61,10 @@
       ['h1920-10', 'Historical, 1920: Horn-Ashbaugh speller, set 10 of 10 (Grade 3), 100 words', WL('sight, spite, washed, silver, swim, sir, things, which, sorry, gay, wonder, their, space, grave, erect, spend, golden, worked, spending, sharp, world, spoke, smell, woven, storm, smile, yesterday, sunshine, stir, above, talk, act, talking, drawn, almost, teeth, blanket, anything, feather, before, feast, fix, quilt, men, figs, rag, moon, kept, rid, mile, lamp, sauce, plant, pan, speech, bags, soul, spoon, sour, beans, spoil, steak, stain, dish, truth, straw, lead, wed, vines, hogs, roots, worms, crutch, bare, ants, prune, fought, bark, mid, smoke, blight, bend, bus, spray, led, bills, dirt, tea, comb, breath, thanks, farms, fields, choose, sea, eggs, bud, laugh, lawn, lend')],
     ];
     // V6.1: the Word Collections (wordcoll.js), after the app's other English lists, and each word's short definition
+    if (typeof WORD_PATTERNS !== 'undefined') WORD_LISTS.push(...WORD_PATTERNS); // V10: spelling patterns (spellpat.js)
     if (typeof WORD_COLL !== 'undefined') WORD_LISTS.push(...WORD_COLL);
+    // the headings of the word list menu
+    const wordListGroup = id => (/^my:/.test(id) ? 'My lists' : /^sp-/.test(id) ? 'Spelling patterns' : /^wc-/.test(id) ? 'Word collections' : 'Sight words and spellers');
     const wordCollDef = (P, w) => ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
     /**
      * V5.0: word lists for the French (Quebec) and Spanish (Latin American) versions of the word templates. These are

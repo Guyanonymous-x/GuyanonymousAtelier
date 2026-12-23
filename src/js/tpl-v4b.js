@@ -107,10 +107,10 @@
         });
       const ARABIC = { naskh: ['Naskh', 5, 3], thuluth: ['Thuluth', 8, 4], ruqah: ['Ruqʿah', 3, 2], diwani: ['Diwani', 4, 3], nastaliq: ['Nastaʿliq', 3, 3], muhaqqaq: ['Muhaqqaq', 9, 4] };
       defTemplate(215, 'arabic-proportion', 'Arabic script proportion lines (rhombic dots)', 'Calligraphy',
-        'Lines for Arabic calligraphy measured in rhombic dots (nuqta) of your pen: the alif height for the chosen script, a dot ladder at the right of every line, and the descender zone.',
-        [pSel('script', 'Script', 'naskh', Object.keys(ARABIC).map(k => [k, `${ARABIC[k][0]} (alif ${ARABIC[k][1]} dots)`])), pLen('nib', 'Pen width', 3, 1, 10), pBool('ladder', 'Dot ladder on every line', true)],
+        'Lines for Arabic calligraphy measured in rhombic dots (nuqta) of your pen: the alif height for the chosen script, a dot ladder at the right of every line, and the descender zone. Teachers and old masters differ by a dot or more, so you can set the alif height yourself.',
+        [pSel('script', 'Script', 'naskh', Object.keys(ARABIC).map(k => [k, `${ARABIC[k][0]} (alif ${ARABIC[k][1]} dots)`])), pLen('nib', 'Pen width', 3, 1, 10), pBool('ladder', 'Dot ladder on every line', true), pInt('alif', 'Alif height in dots (0 = the number beside the script)', 0, 0, 12)],
         (g, P, A) => {
-          const [nm, al, de] = ARABIC[P.script], d = P.nib, lineH = (al + de + 2) * d; let y = A.y + al * d + d, n = 0;
+          const [nm, usual, de] = ARABIC[P.script], al = P.alif || usual, d = P.nib, lineH = (al + de + 2) * d; let y = A.y + al * d + d, n = 0;
           while (y + de * d <= A.y + A.h + 1e-6) {
             g.hline(A.x, A.x + A.w, y, { c: RED, w: 0.35 }); g.hline(A.x, A.x + A.w - (P.ladder ? 3 * d : 0), y - al * d, thin(P)); g.hline(A.x, A.x + A.w - (P.ladder ? 3 * d : 0), y + de * d, { c: P.ink, w: 0.15, dash: [0.6, 1] });
             if (P.ladder) for (let k = 0; k < al; k++) { const cx = A.x + A.w - d * (k % 2 ? 0.9 : 1.6), cy = y - (k + 0.5) * d; g.poly([[cx, cy - d / 2], [cx + d / 2, cy], [cx, cy + d / 2], [cx - d / 2, cy]], null, true, P.ink2); }

@@ -260,21 +260,21 @@
       /* ---------------------------------- HANDWRITING ---------------------------------- */
       const PRE = [['Straight down', 'down'], ['Straight across', 'across'], ['Slants', 'slant'], ['Zigzags', 'zig'], ['Waves', 'wave'], ['Bumps (arches)', 'arch'], ['Cups', 'cup'], ['Loops', 'loop'], ['Castles', 'castle'], ['Circles', 'circ'], ['Spirals', 'spiral']];
       function prePath(kind, x0, x1, yc, h) {
-        const out = [], a = h / 2;
-        if (kind === 'down') { for (let x = x0 + a; x <= x1; x += a * 1.2) out.push([[x, yc - a], [x, yc + a]]); return out; }
+        const out = [], a = h / 2, spread = (from, to, step) => { const n = Math.max(1, Math.floor((to - from) / step + 1e-6)); return Array.from({ length: n + 1 }, (_, i) => from + i * (to - from) / n); }; // whole pieces only, from edge to edge
+        if (kind === 'down') return spread(x0, x1, a * 1.2).map(x => [[x, yc - a], [x, yc + a]]);
         if (kind === 'across') { out.push([[x0, yc - a * 0.5], [x1, yc - a * 0.5]], [[x0, yc + a * 0.5], [x1, yc + a * 0.5]]); return out; }
-        if (kind === 'slant') { for (let x = x0; x + a <= x1; x += a * 1.2) out.push([[x, yc + a], [x + a, yc - a]]); return out; }
-        if (kind === 'loop') { const c = a * 0.45, p = []; for (let th = 0; ; th += 0.05) { const x = x0 + a + c * th - a * Math.sin(th); if (x > x1) break; p.push([x, yc - a * Math.cos(th)]); } out.push(p); return out; }
-        if (kind === 'circ') { for (let x = x0 + a; x + a <= x1; x += a * 2.4) { const p = []; for (let i = 0; i <= 40; i++) { const t = -Math.PI / 2 - i / 40 * 2 * Math.PI; p.push([x + a * Math.cos(t), yc + a * Math.sin(t)]); } out.push(p); } return out; }
-        if (kind === 'spiral') { for (let x = x0 + a; x + a <= x1; x += a * 2.4) { const p = []; for (let i = 0; i <= 80; i++) { const t = i / 80 * 4 * Math.PI, r = a * i / 80; p.push([x + r * Math.cos(t), yc + r * Math.sin(t)]); } out.push(p); } return out; }
-        const p = [];
-        for (let x = x0; x <= x1; x += 0.4) {
-          const t = (x - x0) / (2 * a); let y;
+        if (kind === 'slant') { return spread(x0, x1 - a, a * 1.2).map(x => [[x, yc + a], [x + a, yc - a]]); }
+        if (kind === 'loop') { const n = Math.max(1, Math.floor((x1 - x0) / (a * 0.9 * Math.PI))), c = (x1 - x0) / (n * 2 * Math.PI), p = []; for (let k = 0; k <= n * 126; k++) { const th = k / 126 * 2 * Math.PI, x = x0 + c * th - a * Math.sin(th); p.push([x, yc - a * Math.cos(th)]); } out.push(p); return out; }
+        if (kind === 'circ') { for (const x of spread(x0 + a, x1 - a, a * 2.4)) { const p = []; for (let i = 0; i <= 40; i++) { const t = -Math.PI / 2 - i / 40 * 2 * Math.PI; p.push([x + a * Math.cos(t), yc + a * Math.sin(t)]); } out.push(p); } return out; }
+        if (kind === 'spiral') { for (const x of spread(x0 + a, x1 - a, a * 2.4)) { const p = []; for (let i = 0; i <= 80; i++) { const t = i / 80 * 4 * Math.PI, r = a * i / 80; p.push([x + r * Math.cos(t), yc + r * Math.sin(t)]); } out.push(p); } return out; }
+        const p = [], whole = Math.max(1, Math.floor((x1 - x0) / (2 * a) + 1e-6)), many = whole * 40;
+        for (let k = 0; k <= many; k++) {
+          const x = x0 + (x1 - x0) * k / many, t = k / 40; let y;
           if (kind === 'zig') { const f = t % 1; y = yc + a * (f < 0.5 ? 1 - 4 * f : -3 + 4 * f); }
           else if (kind === 'wave') y = yc + a * Math.sin(t * 2 * Math.PI);
           else if (kind === 'arch') y = yc + a - 2 * a * Math.abs(Math.sin(t * Math.PI));
           else if (kind === 'cup') y = yc - a + 2 * a * Math.abs(Math.sin(t * Math.PI));
-          else if (kind === 'castle') { const f = t % 1; y = f < 0.5 ? yc - a : yc + a; if (p.length && Math.abs(p[p.length - 1][1] - y) > 1e-6) p.push([x, p[p.length - 1][1]]); }
+          else if (kind === 'castle') { const f = t % 1; y = k === many ? yc + a : f < 0.5 ? yc - a : yc + a; if (p.length && Math.abs(p[p.length - 1][1] - y) > 1e-6) p.push([x, p[p.length - 1][1]]); }
           else { const ph = t * 2 * Math.PI; p.push([x + a * 0.55 * Math.sin(ph) - 0, yc - a * 0.55 * Math.cos(ph) + a * 0.2]); continue; }
           p.push([x, y]);
         }
@@ -292,16 +292,16 @@
           }
           return `${n} rows${kinds.length > n ? ` (${kinds.length - n} did not fit)` : ''}.`;
         });
-      const SHAPES = { circle: (c, r) => regPoly(c[0], c[1], r, 48, -90), square: (c, r) => regPoly(c[0], c[1], r, 4, -135).map(p => p), triangle: (c, r) => regPoly(c[0], c[1] + r * 0.2, r, 3, -90), rectangle: (c, r) => [[c[0] - r * 1.3, c[1] - r * 0.7], [c[0] + r * 1.3, c[1] - r * 0.7], [c[0] + r * 1.3, c[1] + r * 0.7], [c[0] - r * 1.3, c[1] + r * 0.7]], oval: (c, r) => Array.from({ length: 48 }, (_, i) => { const t = -Math.PI / 2 + i / 48 * 2 * Math.PI; return [c[0] + r * 0.7 * Math.cos(t), c[1] + r * Math.sin(t)]; }), diamond: (c, r) => regPoly(c[0], c[1], r, 4, -90).map(p => [c[0] + (p[0] - c[0]) * 0.7, p[1]]), star: (c, r) => Array.from({ length: 10 }, (_, i) => { const a = (-90 + i * 36) * DEG, rr = i % 2 ? r * 0.42 : r; return [c[0] + rr * Math.cos(a), c[1] + rr * Math.sin(a)]; }), heart: (c, r) => Array.from({ length: 60 }, (_, i) => { const t = i / 60 * 2 * Math.PI; return [c[0] + r * 0.06 * 16 * Math.pow(Math.sin(t), 3), c[1] - r * 0.06 * (13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) - r * 0.1]; }) };
+      const SHAPES = { circle: (c, r) => regPoly(c[0], c[1], r, 48, -90), square: (c, r) => regPoly(c[0], c[1], r, 4, -135).map(p => p), triangle: (c, r) => regPoly(c[0], c[1] + r * 0.2, r, 3, -90), rectangle: (c, r) => [[c[0] - r * 1.3, c[1] - r * 0.7], [c[0] + r * 1.3, c[1] - r * 0.7], [c[0] + r * 1.3, c[1] + r * 0.7], [c[0] - r * 1.3, c[1] + r * 0.7]], oval: (c, r) => Array.from({ length: 48 }, (_, i) => { const t = -Math.PI / 2 + i / 48 * 2 * Math.PI; return [c[0] + r * 0.7 * Math.cos(t), c[1] + r * Math.sin(t)]; }), diamond: (c, r) => regPoly(c[0], c[1], r, 4, -90).map(p => [c[0] + (p[0] - c[0]) * 0.7, p[1]]), star: (c, r) => Array.from({ length: 10 }, (_, i) => { const a = (-90 + i * 36) * DEG, rr = i % 2 ? r * 0.42 : r; return [c[0] + rr * Math.cos(a), c[1] + rr * Math.sin(a)]; }), heart: (c, r) => Array.from({ length: 60 }, (_, i) => { const t = i / 60 * 2 * Math.PI; return [c[0] + r * 0.06 * 16 * Math.pow(Math.sin(t), 3), c[1] - r * 0.06 * (13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) - r * 0.1]; }).filter((_, i) => i < 1 || (i > 2 && i < 58)) }; // without the four points in the notch, which drew a spike
       defTemplate(270, 'shape-tracing', 'Shape tracing', 'Handwriting',
         'Rows of shapes to trace (circle, square, triangle, rectangle, oval, diamond, star, heart): one solid model with a starting dot, then dashed copies.',
         [pText('shapeList', 'Shapes (commas)', 'circle, square, triangle, rectangle, oval, diamond, star, heart'), pLen('shapeSize', 'Shape height', 18, 8, 40), pBool('shapeNames', 'Shape names', true)],
         (g, P, A) => {
           const L = list(P.shapeList).filter(s => SHAPES[s]), r = P.shapeSize / 2, rowH = P.shapeSize + (P.shapeNames ? 8 : 5), n = Math.min(L.length, Math.floor(A.h / rowH));
           for (let i = 0; i < n; i++) {
-            const yc = A.y + i * rowH + (P.shapeNames ? 5 : 2) + r, fn = SHAPES[L[i]], step = (L[i] === 'rectangle' ? 3 : 2.4) * r;
+            const yc = A.y + i * rowH + (P.shapeNames ? 5 : 2) + r, fn = SHAPES[L[i]], half = (L[i] === 'rectangle' ? 1.3 : 1) * r + 1, room = A.w - 2 * half, many = Math.max(1, Math.floor(room / ((L[i] === 'rectangle' ? 3 : 2.4) * r)));
             if (P.shapeNames) g.text(L[i], A.x, yc - r - 1.5, { size: 2.8, c: '#888888' });
-            for (let x = A.x + (L[i] === 'rectangle' ? 1.3 : 1) * r + 1, k = 0; x + r * (L[i] === 'rectangle' ? 1.3 : 1) <= A.x + A.w; x += step, k++) { const pts = fn([x, yc], r); g.poly(pts, k ? { c: '#555555', w: 0.45, dash: [1.4, 1.1] } : { c: '#3d6fa8', w: 0.6 }, true); g.circle(pts[0][0], pts[0][1], 0.9, null, '#2e9e4f'); }
+            for (let k = 0; k <= many; k++) { const x = A.x + half + room * k / many, pts = fn([x, yc], r); g.poly(pts, k ? { c: '#555555', w: 0.45, dash: [1.4, 1.1] } : { c: '#3d6fa8', w: 0.6 }, true); g.circle(pts[0][0], pts[0][1], 0.9, null, '#2e9e4f'); }
           }
           return `${n} shapes.`;
         });

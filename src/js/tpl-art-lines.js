@@ -456,10 +456,11 @@
     defTemplate(59, 'tianzige', 'Tianzige (田字格)', 'Calligraphy', 'Squares for Chinese characters, each divided into quarters by dashed centre lines.', CHAR_PARAMS, (g, P, A) => drawCharSquares(g, P, A, false));
     defTemplate(60, 'mizige', 'Mi-zi-ge (米字格)', 'Calligraphy', 'Like Tianzige, with diagonal guides added so each square shows the 米 shape.', CHAR_PARAMS, (g, P, A) => drawCharSquares(g, P, A, true), { page: { gCol: '#c0504d' } });
     defTemplate(61, 'arabic-hebrew', 'Arabic / Hebrew calligraphy paper', 'Calligraphy',
-      'Guides ruled for right-to-left writing, measured with rhombic pen dots (nuqta) stacked at the right edge.',
-      [pSel('script', 'Script', 'naskh', [['naskh', 'Arabic Naskh (alif 5 dots)'], ['thuluth', 'Arabic Thuluth (alif 9 dots)'], ['ruqah', "Arabic Ruq'ah (alif 3–4 dots)"], ['hebrew', 'Hebrew square script (4 nib widths)']]), pLen('nib', 'Pen (nib) width', 3, 0.8, 12), pNum('gapNib', 'Gap between rows (dots)', 3, 0, 10, 0.5)],
+      'Guides ruled for right-to-left writing, measured with rhombic pen dots (nuqta) stacked at the right edge. Teachers and old masters differ by a dot or more, so you can set the alif height yourself.',
+      [pSel('script', 'Script', 'naskh', [['naskh', 'Arabic Naskh (alif 5 dots)'], ['thuluth', 'Arabic Thuluth (alif 8 dots)'], ['ruqah', "Arabic Ruq'ah (alif 3 dots)"], ['hebrew', 'Hebrew square script (4 nib widths)']]), pLen('nib', 'Pen (nib) width', 3, 0.8, 12), pNum('gapNib', 'Gap between rows (dots)', 3, 0, 10, 0.5), pInt('alif', 'Alif height in dots (0 = the number beside the script)', 0, 0, 12)],
       (g, P, A) => {
-        const spec = { naskh: [2, 3, 2], thuluth: [5, 4, 3], ruqah: [1.5, 2, 1.5], hebrew: [1, 4, 1] }[P.script];
+        const spec = { naskh: [2, 3, 3], thuluth: [4, 4, 4], ruqah: [1, 2, 2], hebrew: [1, 4, 1] }[P.script]; // the same heights as sheet 215
+        if (P.alif && P.script !== 'hebrew') { spec[0] = Math.max(0, P.alif - spec[1]); spec[1] = Math.min(spec[1], P.alif); }
         const rows = nibRows(g, P, A, P.nib, spec[0], spec[1], spec[2], P.gapNib, { rtl: true });
         return `${rows.length} rows; ${P.script === 'hebrew' ? 'letter body' : 'alif'} height ${spec[0] + spec[1]} dots = ${fmtLen((spec[0] + spec[1]) * P.nib, P)}. Write from the right; the dot ladder is on the right edge.`;
       }, { page: { ink: '#b6a58a', ink2: '#7a5a2a' } });

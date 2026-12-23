@@ -64,6 +64,13 @@ function collect() {
     let src = fs.readFileSync(path.join(SRC, 'js', f), 'utf8');
     // text already written in French or Spanish sits between i18n-skip markers (the defaults of the language copies)
     src = src.replace(/\/\/ i18n-skip-start[\s\S]*?\/\/ i18n-skip-end/g, x => x.replace(/[^\n]/g, ' '));
+    // a sheet converted from a working model: in its code only the words handed to TX are text, and those listed for it
+    const code = src.indexOf('// i18n-model-code');
+    if (code >= 0) {
+      const more = /\/\* i18n-words: (\[.*?\]) \*\//.exec(src); if (more) JSON.parse(more[1]).forEach(s => { if (!map.has(s)) map.set(s, { f, line: 0 }); });
+      for (const r of lexStrings(src.slice(code))) if (r.at != null && src.slice(code + r.at - 3, code + r.at) === 'TX(' && /\p{L}/u.test(r.s)) { const s = r.s.trim(); if (s && !map.has(s)) map.set(s, { f, line: r.line }); }
+      src = src.slice(0, code);
+    }
     for (const r of lexStrings(src)) {
       // HTML in a string: its text pieces count separately
       if (/<\/?[a-z][^>]*>/i.test(r.s)) { htmlStrings('>' + r.s + '<').forEach(t => add(t, f, r.line)); continue; }

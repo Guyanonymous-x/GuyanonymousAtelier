@@ -9,59 +9,70 @@
     const LIBRARY = [
       ['school', 'School', [
         ['maths', 'Maths & science', [
-          ['Number and calculation', 'work', '36 163 195 196 197 269 325 328 380 381 382 383 384 433 434 490 491 492 493'],
+          ['Number and calculation', 'work', '36 163 195 196 197 269 325 328 380 381 382 383 384 433 434 490 491 492 493 968 1010 1033'],
           ['Fractions, algebra and graphs', 'work', '198 199 201 202 203 204 427 432 435 438 460'],
-          ['Geometry and angles', 'work', '38 386 426 429 431 436 437 411 464'],
-          ['Measuring, time and money', 'work', '200 385 397 407 408 409 410 412 417 418 430 480 481 482 918'],
+          ['Geometry and angles', 'work', '38 386 426 429 431 436 437 411 464 948 972 1004'],
+          ['Measuring, time and money', 'work', '200 385 397 407 408 409 410 412 417 418 430 480 481 482 918 969 1011 1019'],
           ['Cut-out counters, blocks and spinners', 'make', '413 425 428'],
-          ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471'],
+          ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
+          ['Coding and computers', 'work', '921 925 960 965 980 999'],
         ]],
         ['reading', 'Reading, writing & languages', [
-          ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327'],
+          ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
           ['Alphabet and desk strips', 'chart', '324 326 904 308'],
           ['Spelling and word work', 'work', '160 162 313 314 315 316 317 318 319 320 321 322 323 335 336 337 338 339 406 498 919'],
-          ['Writing: planning and editing', 'work', '182 211 342 343 344 348 349 350 351 353 376 441 442 445'],
-          ['Reading', 'work', '136 334 345 374 443 444 497'],
+          ['Writing: planning and editing', 'work', '182 211 342 343 344 348 349 350 351 353 376 441 442 445 1018 1028 1029'],
+          ['Reading', 'work', '136 334 345 374 443 444 497 946 979 991 992 994 1005'],
           ['Novels, scripts, comics and poetry', 'form', '66 67 68 69 70 71 72 73 74 75 76 220 221 222 223'],
-          ['Other languages', 'work', '454 494 495 496'],
+          ['Plays and acting', 'make', '924 957 966 989 990'],
+          ['Other languages', 'work', '454 494 495 496 1015 1020'],
+          ['Pictures, boards and new learners', 'make', '933 947 967 976 984'],
         ]],
         ['maps', 'Maps, history & the world', [
           ['Maps to print and label', 'chart', '388 389 390 391 392 393 395 396 404 405'],
-          ['Map making and projections', 'blank', '123 255 256 257 299 394'],
-          ['History and families', 'work', '125 126 254 354 355 473'],
+          ['Map making and projections', 'blank', '123 255 256 257 299 394 934 975'],
+          ['History and families', 'work', '125 126 254 354 355 473 1014'],
+          ['Government and news', 'work', '931 977 1021'],
         ]],
         ['classroom', 'Classroom', [
           ['Attendance, lists and records', 'form', '300 301 302 303 304 305 306 307 309 310 311 312 329'],
-          ['Labels, jobs, charts and rewards', 'form', '330 331 332 333 371 372 449 450 451 440 401 912 913'],
-          ['Lesson plans and timetables', 'form', '261 365 366 400'],
+          ['Labels, jobs, charts and rewards', 'form', '330 331 332 333 371 372 449 450 451 440 401 912 913 926 930 940 941'],
+          ['Lesson plans and timetables', 'form', '261 365 366 400 1025'],
           ['Letters and forms for home', 'form', '368 369 370 377 903'],
-          ['Health and getting along', 'work', '906 907 908 909 910 911 914'],
+          ['Health and getting along', 'work', '906 907 908 909 910 911 914 927 944 954 961 974 987 988 1007 1024'],
           ['Organizers and study skills', 'work', '340 341 346 347 357 358 367 447 448 452 453 455 905'],
           ['Marking and feedback', 'form', '359 360 361 362 363 364 373 446'],
+        ]],
+        ['reference', 'Reference: good to have at hand', [
+          ['Health conditions and support', 'guide', '1034 1035 1036 1037 1038 1039'],
+          ['Units, formulas and methods', 'chart', '1040 1041 1042 1043'],
+          ['Games and team building', 'guide', '1044 1045 1046'],
+          ['Behaviour and life skills', 'guide', '1047 1048'],
         ]],
       ]],
       ['art', 'Art & craft', [
         ['drawing', 'Drawing, perspective & lettering', [
+          ['Figure Studio: heads, bodies, hands and feet', 'guide', '282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 17 21'],
           ['Perspective: lessons and grids', 'blank', 'L.one-point L.two-point L.three-point L.inclined-planes L.perspective-ellipses L.sightline-grid 11 187 188'],
-          ['Heads, bodies, hands and feet', 'guide', '282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 17 21'],
-          ['Colour, composition and sketch sheets', 'blank', '13 14 15 16 20 22 23 24 186 190 191 193'],
-          ['Design and layout', 'blank', '18 19 194 419 915'],
-          ['Calligraphy and scripts', 'blank', '56 57 58 59 60 61 62 63 214 215 216 217 218 219'],
+          ['Colour, composition and sketch sheets', 'blank', '13 14 15 16 20 22 23 24 186 190 191 193 932 1003'],
+          ['Art lessons and projects', 'work', '922 923 937 939 943 964 998 1000 1009 1012 1013'],
+          ['Design and layout', 'blank', '18 19 194 419 915 942'],
+          ['Calligraphy and scripts', 'blank', '56 57 58 59 60 61 62 63 214 215 216 217 218 219 970'],
         ]],
         ['colouring', 'Colouring, illusions & optical toys', [
           ['Colouring for children', 'picture', '730 731 732 733 734 735 736 737 738 739 740 741 742 743 744'],
           ['Colouring for teens and adults', 'picture', '745 746 747 748 749 750 751 752 753 754 755 756 757'],
-          ['Illusions to look at', 'picture', 'G.opart 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 813'],
+          ['Illusions to look at', 'picture', 'G.opart 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 813 956'],
           ['Illusions and moving toys to build', 'make', '804 805 806 807 808 809 810 811 812 814 815 816 817'],
         ]],
         ['crafts', 'Crafts', [
           ['Learn a craft', 'guide', '878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902'],
-          ['Knitting, crochet and stitching charts', 'blank', '88 89 91 96 97 230 232 233 234 609 610 611 707'],
-          ['Sewing and quilting', 'blank', 'G.quilt 92 93 231'],
+          ['Knitting, crochet and stitching charts', 'blank', '88 89 91 96 97 230 232 233 234 609 610 611 707 962'],
+          ['Sewing and quilting', 'blank', 'G.quilt 92 93 231 1001 1002'],
           ['Weaving', 'blank', '95 153 154 155 238 239 240 241 607'],
           ['Beading and bracelets', 'blank', '90 145 146 147 148 149 150 151 152 236 237'],
           ['Mosaic and stained glass', 'blank', '98 100 101 102 103 104 105 106 107 108 243'],
-          ['Paper craft, boxes and envelopes', 'make', '99 280 281 420 708 709 711'],
+          ['Paper craft, boxes and envelopes', 'make', '99 280 281 420 708 709 711 950 951 981'],
         ]],
       ]],
       ['patterns', 'Patterns', [
@@ -101,43 +112,44 @@
         ]],
         ['music', 'Music', [
           ['Staff, tab and chord paper', 'blank', '77 78 79 80 81 82 83 84 85 86 87 224 225 226 228'],
-          ['Charts, rhythm and practice', 'chart', '227 229 472'],
+          ['Charts, rhythm and practice', 'chart', '227 229 472 945 958 973 978 983 995 997'],
         ]],
         ['home', 'Home & planning', [
           ['Calendars, goals and lists', 'form', '127 128 129 130 131 132 133 134 135 260 262 917'],
-          ['Food and fitness', 'form', '137 259 465 466 467'],
-          ['House and garden', 'form', '120 121 122 250 251 252 253'],
+          ['Food and fitness', 'form', '137 259 465 466 467 929 935 953 986 996 1026'],
+          ['Work and careers', 'work', '928 936 959 971 982 993 1022 1023'],
+          ['House and garden', 'form', '120 121 122 250 251 252 253 955'],
         ]],
         ['games', 'Games & puzzles', [
-          ['Board, dice and pencil games', 'game', '138 139 140 141 263 264 265 267 279 258 124'],
-          ['Puzzles', 'game', '142 143 403 510 511 916'],
+          ['Board, dice and pencil games', 'game', '138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
+          ['Puzzles', 'game', '142 143 403 510 511 916 985 1027'],
           ['Mazes', 'game', 'G.mazes 144 387'],
         ]],
         ['braille', 'Braille', [
-          ['Reading and writing braille', 'work', '164 165 166 167 168 169 170 171 172 179 180 273 275'],
-          ['Tactile sheets', 'work', '173 174 175 176 177 178 274'],
+          ['Reading and writing braille', 'work', '164 165 166 167 168 169 170 171 172 179 180 273 275 949'],
+          ['Tactile sheets', 'work', '173 174 175 176 177 178 274 1016'],
         ]],
       ]],
     ];
     // the kinds: every item has exactly one. Plates and lessons are 'step', generators are 'maker', a sheet is its group's usual kind unless it is named below
     const KIND_OF = {
-      chart: '37 157 159 164 165 170 196 204 257 273 299 327 394 401 407 438 440 441 442 461 462 463 480 493 494 495 496 497 914',
-      make: '193 207 208 209 231 244 256 265 279 328 333 336 337 373 374 409 410 411 412 417 418 426 427 430 431 437 451 482 772 778 912 917',
-      work: '391 392 393 472 715 718',
-      blank: '34 35 39 51 65 68 69 70 72 73 74 75 76 109 117 121 122 140 142 143 144 182 184 185 201 202 211 242 250 274 275 429 447 455',
-      form: '40 108 136 149 210 229 239 334 367 375 453',
+      chart: '37 157 159 164 165 170 196 204 257 273 299 327 394 401 407 438 440 441 442 461 462 463 480 493 494 495 496 497 914 933 960 1018',
+      make: '193 207 208 209 231 244 256 265 279 328 333 336 337 373 374 409 410 411 412 417 418 426 427 430 431 437 451 482 772 778 912 917 938 940 947 948 966 974 975 976 983 984 985 989 992 999 1009 1013 1014 1027 1030',
+      work: '391 392 393 472 715 718 932 934 958 973 978 995 997 1002 1003',
+      blank: '34 35 39 51 65 68 69 70 72 73 74 75 76 109 117 121 122 140 142 143 144 182 184 185 201 202 211 242 250 274 275 429 447 455 939',
+      form: '40 108 136 149 210 229 239 334 367 375 453 924 936 953 959 961 971 990 991 1017 1022',
       maker: '230 607 609 610 611 707 708 709 710',
       picture: '717 719 720',
-      guide: '490 816',
-      game: '315 320 335 339 406 906',
+      guide: '490 816 962 970 1001',
+      game: '315 320 335 339 406 906 957 1016 1031',
     };
     // the other tags: none, one or several for an item (the grades come from TEMPLATE_GRADES in grades.js)
     const TAGGED = {
-      colour: '15 20 88 90 91 145 146 147 148 152 221 236 237 260 641 645 716 717 719 720 730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 757 807 809 810',
-      cut: '71 99 135 137 193 198 199 207 208 209 213 231 243 244 256 265 267 276 277 278 279 280 281 298 308 320 324 325 326 328 333 336 337 359 364 371 373 374 398 409 410 411 412 413 417 418 419 420 425 426 427 428 430 431 436 437 449 451 482 708 709 711 772 778 804 805 806 807 808 809 810 811 812 814 815 816 817 878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902 904 912 917 916',
-      trace: '51 57 63 156 158 161 268 269 270 271 272 325',
-      answers: '163 166 167 168 173 176 177 314 315 316 317 318 328 335 380 381 382 384 385 386 387 391 392 393 397 403 408 431 432 433 434 435 461 464 465 468 469 470 472 481 490 491 492 493 494 495 510 511 607 686 698 715 718 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 905 907 908 909 910 911 918 916',
-      class: '1 2 3 4 6 8 11 15 16 17 25 26 27 32 34 35 36 37 38 39 40 46 47 48 51 52 55 67 70 75 76 77 78 83 86 118 125 126 128 130 131 132 136 137 142 143 156 157 158 159 160 161 162 163 181 182 183 189 190 191 194 195 196 197 198 199 200 201 202 203 204 205 206 207 209 210 211 212 213 220 225 229 252 255 256 257 259 261 262 263 264 265 267 268 269 270 271 272 276 279 280 288 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 380 381 382 383 384 385 386 387 388 389 390 391 392 393 394 395 396 397 398 400 401 403 404 405 406 407 408 409 410 411 412 413 417 418 419 420 425 426 427 428 429 430 431 432 433 434 435 436 437 438 440 441 442 443 444 445 446 447 448 449 450 451 452 453 454 455 460 461 462 463 464 465 466 467 468 469 470 471 472 473 480 481 482 490 491 492 493 494 495 496 497 498 510 511 730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 757 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902 903 904 905 906 907 908 909 910 911 912 913 914 917 918 915 916 919',
+      colour: '15 20 88 90 91 145 146 147 148 152 221 236 237 260 641 645 716 717 719 720 730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 757 807 809 810 932 938 939 940 941 943 946 947 948 951 956 958 960 963 966 967 975 976 981 984 989 992 994 996 998 1009 1013',
+      cut: '71 99 135 137 193 198 199 207 208 209 213 231 243 244 256 265 267 276 277 278 279 280 281 298 308 320 324 325 326 328 333 336 337 359 364 371 373 374 398 409 410 411 412 413 417 418 419 420 425 426 427 428 430 431 436 437 449 451 482 708 709 711 772 778 804 805 806 807 808 809 810 811 812 814 815 816 817 878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902 904 912 917 916 925 928 929 931 933 936 937 938 939 940 941 943 944 945 946 947 948 950 951 957 958 963 966 967 975 976 978 979 980 981 983 984 985 987 988 989 992 994 995 996 998 999 1000 1003 1006 1007 1009 1011 1012 1013 1014 1015 1021 1026 1028 1029 1030 1031 1040 1041 1042 1043',
+      trace: '51 57 63 156 158 161 268 269 270 271 272 325 920 927',
+      answers: '163 166 167 168 173 176 177 314 315 316 317 318 328 335 380 381 382 384 385 386 387 391 392 393 397 403 408 431 432 433 434 435 461 464 465 468 469 470 472 481 490 491 492 493 494 495 510 511 607 686 698 715 718 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 905 907 908 909 910 911 918 916 921 925 931 932 934 938 942 944 945 948 949 952 958 963 964 965 967 968 969 971 972 975 977 978 982 983 984 987 994 995 997 998 999 1002 1004 1005 1006 1008 1010 1011 1014 1015 1019 1020 1021 1023 1027 1029 1030 1033',
+      class: '1 2 3 4 6 8 11 15 16 17 25 26 27 32 34 35 36 37 38 39 40 46 47 48 51 52 55 67 70 75 76 77 78 83 86 118 125 126 128 130 131 132 136 137 142 143 156 157 158 159 160 161 162 163 181 182 183 189 190 191 194 195 196 197 198 199 200 201 202 203 204 205 206 207 209 210 211 212 213 220 225 229 252 255 256 257 259 261 262 263 264 265 267 268 269 270 271 272 276 279 280 288 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345 346 347 348 349 350 351 352 353 354 355 356 357 358 359 360 361 362 363 364 365 366 367 368 369 370 371 372 373 374 375 376 377 380 381 382 383 384 385 386 387 388 389 390 391 392 393 394 395 396 397 398 400 401 403 404 405 406 407 408 409 410 411 412 413 417 418 419 420 425 426 427 428 429 430 431 432 433 434 435 436 437 438 440 441 442 443 444 445 446 447 448 449 450 451 452 453 454 455 460 461 462 463 464 465 466 467 468 469 470 471 472 473 480 481 482 490 491 492 493 494 495 496 497 498 510 511 730 731 732 733 734 735 736 737 738 739 740 741 742 743 744 745 746 747 748 749 750 751 752 753 754 755 756 757 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 804 805 806 807 808 809 810 811 812 813 814 815 816 817 878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902 903 904 905 906 907 908 909 910 911 912 913 914 917 918 915 916 919 920 921 922 923 924 925 926 927 928 929 930 931 932 933 934 935 937 938 939 940 941 942 943 944 945 946 947 948 949 952 954 957 958 960 961 963 964 965 966 967 968 969 971 972 973 974 975 976 977 978 979 980 982 983 984 985 986 987 988 989 990 991 992 993 994 995 996 997 998 999 1000 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1018 1019 1020 1021 1023 1024 1025 1026 1027 1028 1029 1030 1031 1033 1034 1035 1036 1037 1038 1040 1041 1042 1043 1044 1045 1046 1047 1048',
       touch: '164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 273 274 275',
       animals: '471 615 616 617 618 619 620 630 720 730 734 737 738 744 747 752 757 768 815',
       plants: '24 121 251 621 622 627 637 642 657 732 733 748 750 756',
@@ -178,7 +190,7 @@
       ['Spelling and word work', 'Puzzles'],
       ['Cut-out counters, blocks and spinners', 'Board, dice and pencil games'],
       ['Colouring for children', 'Animals and nature'],
-      ['Heads, bodies, hands and feet', 'Proportion and polygons'],
+      ['Figure Studio: heads, bodies, hands and feet', 'Proportion and polygons'],
       ['Perspective: lessons and grids', 'Colour, composition and sketch sheets'],
       ['Design and layout', 'Borders and frames'],
       ['Lissajous and drawing machines', 'Roses, spirals and curves'],
@@ -199,7 +211,7 @@
       ['form', 'Planner or form'], ['picture', 'Picture'], ['make', 'Something to make'], ['guide', 'How-to guide'], ['game', 'Game or puzzle']];
     const TAG_GROUPS = [
       ['kind', 'Kind', KINDS],
-      ['grade', 'Grade', [['K3', 'K–3'], ['46', '4–6'], ['79', '7–9'], ['1012', '10–12']]],
+      ['grade', 'Grade', [['K3', 'K–3'], ['46', '4–6'], ['79', '7–9'], ['1012', '10–12'], ['any', 'Any age']]],
       ['use', 'Use', [['colour', 'To colour in'], ['cut', 'To cut out'], ['trace', 'To trace'], ['answers', 'Has answers'], ['class', 'For the classroom'], ['touch', 'To read by touch']]],
       ['theme', 'Season or theme', [['animals', 'Animals'], ['plants', 'Plants'], ['seasons', 'Seasons and weather'], ['space', 'Space'], ['food', 'Food'], ['people', 'People and families']]]
     ];
@@ -234,7 +246,7 @@
         const kind = kindOf.get(key) || (o.type === 'plate' || o.type === 'lesson' ? 'step' : o.type === 'sheet' ? usual : 'maker');
         const it = Object.assign(o, { key, group: grp, section: grp.section, shelf: grp.section.shelf, kind, tags: new Set(['kind:' + kind]) });
         (tagsOf.get(key) || []).forEach(tag => it.tags.add((useTags.includes(tag) ? 'use:' : 'theme:') + tag));
-        if (o.type === 'sheet') { ((typeof TEMPLATE_GRADES !== 'undefined' && TEMPLATE_GRADES[o.src.id]) || []).forEach(b => it.tags.add('grade:' + b)); it.n = o.src.n; }
+        if (o.type === 'sheet') { ((typeof TEMPLATE_GRADES !== 'undefined' && TEMPLATE_GRADES[o.src.id]) || ['any']).forEach(b => it.tags.add('grade:' + b)); it.n = o.src.n; }
         const put = x => { items.push(x); byKey.set(x.key, x); grp.items.push(x); if (x.type === 'sheet') byTpl.set(x.src.id, x); };
         put(it);
         if (o.type === 'sheet') ['fr', 'es'].forEach(l => {
@@ -261,6 +273,7 @@
         if (!x || !y) { problems.push(`See also names a group that does not exist: ${x ? b : a}`); return; }
         x.also.push(y); y.also.push(x);
       });
+      const pairs = new Set(); TWINS.forEach(([a, b]) => { [a, b].forEach(n => { if (!sheetN.has(n)) problems.push(`See also (twins.js) names sheet ${n}, which does not exist`); }); const k = [a, b].sort().join(); if (a === b || pairs.has(k)) problems.push(`See also (twins.js) has ${a} and ${b} twice`); pairs.add(k); });
       used.forEach(key => { if (!byKey.has(key)) problems.push(`${key} has a kind or a tag but no home`); });
       // everything the atelier can open must have a home
       TEMPLATES.forEach(t => { if (!byTpl.has(t.id)) problems.push(`sheet ${t.n} (${t.id}) has no home`); });
@@ -336,7 +349,7 @@
         const by = new Map();
         p.options.forEach(([id, label]) => {
           if (id === 'custom' || /^my:/.test(id)) return;
-          const topic = label.replace(/^Word collection: /, '').replace(/, \d+ (words|mots|palabras)$/, '').replace(/, (set \d|all tiers|Starter|Stretch|Expert|Treasure).*$/, '');
+          const topic = label.replace(/^(Word collection|Spelling patterns): /, '').replace(/, \d+ (words|mots|palabras)$/, '').replace(/, (set \d|all tiers|Starter|Stretch|Expert|Treasure).*$/, '');
           if (!by.has(topic) || /-all$/.test(id)) by.set(topic, id);
         });
         list = [...by].map(([topic, id]) => [id, topic, libFold(topic + ' ' + id.replace(/^wc-|-all$/g, '').replace(/-/g, ' '))]); listTopics.set(key, list);

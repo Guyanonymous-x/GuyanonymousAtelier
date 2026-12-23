@@ -5,7 +5,7 @@ Release file: `Guyanonymous_Atelier_v10.html`. It is one file and works offline.
 v10 puts everything into **one library**. Before, plates, lessons, generators and templates each had their own list, and some things were in two places.
 
 ## One library
-- **Four shelves:** School, Art & craft, Patterns, and Paper & everyday, with 16 sections. Every item has one place. The buttons at the top open the shelves; the fifth button opens the Figure Studio.
+- **Four shelves:** School, Art & craft, Patterns, and Paper & everyday, with 17 sections. Every item has one place. The buttons at the top open the shelves. Figure Studio is now part of Art & craft (key 5 still opens it).
 - **The atelier opens on the library**, with every shelf and section in view.
 - **One search** looks through everything, by word or by number. Old names and numbers still work. A word list's topic works too: search for "dinosaurs" or "hockey" and the spelling and word sheets open with that list chosen.
 - **Tags** narrow the list by kind, grade, use, and season or theme. All are off at the start, each shows how many items it has, and one button clears them.

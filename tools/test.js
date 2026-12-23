@@ -123,13 +123,13 @@ if (!only || only === 'library') {
   run('LIB.problems').forEach(p => { checks++; fail('library', p); });
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 4 && count.sections === 16, `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 4 && count.sections === 17, `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {
       if (!kinds.includes(it.kind)) out.push(it.key + ' has no kind');
       if ([...it.tags].filter(t => t.startsWith('kind:')).length !== 1) out.push(it.key + ' does not have one kind');
-      if (it.type === 'sheet' && it.shelf.id === 'school' && ![...it.tags].some(t => t.startsWith('grade:'))) out.push(it.key + ' is on the School shelf without a grade');
+      if (it.type === 'sheet' && it.shelf.id === 'school' && it.section.id !== 'reference' && ![...it.tags].some(t => t.startsWith('grade:') && t !== 'grade:any')) out.push(it.key + ' is on the School shelf without a grade');
       if (!DOORS.some(d => d.id !== 'all' && d.has(it))) out.push(it.key + ' is behind no door but Everything');
     });
     return out;

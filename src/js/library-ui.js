@@ -5,7 +5,7 @@
      */
     const LIB_UI = { open: false, tags: false, shut: new Set(), opened: false, sig: '' };
     const SHELF_ICONS = { school: '🎒', art: '🎨', patterns: '✴️', paper: '📐' };
-    const FIGURE_GROUP = 'Heads, bodies, hands and feet';
+    const FIGURE_GROUP = 'Figure Studio: heads, bodies, hands and feet';
 
     const libEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (tag === 'button') e.type = 'button'; return e; };
     // a name and how many items it has: "Maths & science" 46
@@ -272,16 +272,14 @@
       const L = state.lib, cur = libCurrent(), here = LIB_UI.open ? L.shelf : (cur ? cur.shelf.id : ''), figure = LIB_UI.open ? L.group === FIGURE_GROUP : !!cur && cur.group.name === FIGURE_GROUP;
       const shown = doorShelves().map(s => s.id);
       document.querySelectorAll('[data-shelf]').forEach(b => {
-        const on = b.dataset.shelf === here && !figure;
+        const on = b.dataset.shelf === here;
         b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('door-off', !shown.includes(b.dataset.shelf));
       });
-      const f = document.getElementById('mode-figure-btn');
       if (figure && !LIB_UI.open) LIB_UI.figure = cur.key;
-      if (f) { f.classList.toggle('active', figure); f.setAttribute('aria-pressed', figure ? 'true' : 'false'); f.classList.toggle('door-off', !libCount(LIB.groups.find(g => g.name === FIGURE_GROUP).items)); }
     }
     function openShelf(id) { if (!doorShelves().some(s => s.id === id)) return; LIB_UI.open = true; document.getElementById('lib-page')?.classList.remove('hidden'); libGo({ shelf: id }); }
     function openLibrary() { state.lib.tags = doorTags(); LIB_UI.open = true; document.getElementById('lib-page')?.classList.remove('hidden'); libGo({}); }
-    // V5.0: the Figure Studio button: the figure-drawing group, with the sheet that was open there or its first
+    // V10: Figure Studio is a group of the Art & craft shelf (key 5 opens it): with the sheet that was open there or its first
     function openFigureStudio() {
       const g = LIB.groups.find(x => x.name === FIGURE_GROUP);
       if (!libCount(g.items)) return;
@@ -302,7 +300,6 @@
       on('lib-tags-btn', 'click', () => { LIB_UI.tags = !LIB_UI.tags; LIB_UI.sig = ''; renderCatalogList(); });
       on('lib-clear', 'click', libClear);
       on('lib-home-btn', 'click', openLibrary);
-      on('mode-figure-btn', 'click', openFigureStudio);
       document.querySelectorAll('[data-shelf]').forEach(b => b.addEventListener('click', () => openShelf(b.dataset.shelf)));
       document.addEventListener('keydown', e => { if (e.key === 'Escape' && LIB_UI.open && LIB_UI.opened && !document.querySelector('.modal-back, .door-home:not(.hidden)')) hideLibPage(); });
     }

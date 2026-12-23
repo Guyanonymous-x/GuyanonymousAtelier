@@ -52,12 +52,12 @@
       </button>
     </div>
 
-    <!-- V10: THE FOUR SHELVES OF THE LIBRARY, AND FIGURE STUDIO -->
+    <!-- V10: THE FOUR SHELVES OF THE LIBRARY -->
     <div class="flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
       <button data-shelf="school" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Maths, reading, languages, maps, history and the classroom (key 1)">
         <span aria-hidden="true">🎒</span> <span>School</span>
       </button>
-      <button data-shelf="art" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Drawing, perspective, lettering, colouring, illusions and crafts (key 2)">
+      <button data-shelf="art" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Figure Studio, drawing, perspective, lettering, colouring, illusions and crafts (key 2)">
         <span aria-hidden="true">🎨</span> <span>Art &amp; craft</span>
       </button>
       <button data-shelf="patterns" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="The pattern library, Islamic patterns, sacred geometry, harmonics and curves (key 3)">
@@ -65,9 +65,6 @@
       </button>
       <button data-shelf="paper" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph and lined paper, music, planning, games and braille (key 4)">
         <span aria-hidden="true">📐</span> <span>Paper &amp; everyday</span>
-      </button>
-      <button id="mode-figure-btn" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Figure-drawing sheets: heads, bodies, hands, feet and turnarounds (key 5)">
-        <span aria-hidden="true">🧍</span> <span>Figure Studio</span>
       </button>
     </div>
 
@@ -640,6 +637,25 @@
   <!-- TOAST NOTIFICATION BANNER -->
   <div id="toast-box" class="fixed top-16 left-1/2 -translate-x-1/2 bg-stone-950/95 border border-amber-400 text-amber-200 px-4 py-2 rounded-lg shadow-2xl font-mono-tech text-xs z-50 opacity-0 pointer-events-none transition-opacity duration-200">
   </div>
+
+<!-- V10: the notice to accept each time the atelier opens (notice.js). It is on screen from the start, so nothing can be used before it. -->
+<div id="notice" class="door-home notice" role="dialog" aria-modal="true" aria-labelledby="notice-title" aria-describedby="notice-text">
+  <div class="door-home-card notice-card">
+    <div id="notice-lang" class="notice-lang" role="group" aria-label="Language of this notice"></div>
+    <h2 id="notice-title">Please read this first</h2>
+    <div id="notice-text" class="notice-text">
+      <p>The pages in this app were prepared with care, and many draw on published expert sources. They have not been checked by experts. Any page may contain mistakes.</p>
+      <p>Read each page and check that it is correct before you use it, print it or give it to someone. Take extra care with:</p>
+      <ul>
+        <li><b>Physical and mental health, medicines, first aid and safety.</b> <span>These pages give general information only. They are not medical advice, and they do not replace a doctor, pharmacist, counsellor or other qualified person. In an emergency, call your local emergency number.</span></li>
+        <li><b>French and Spanish.</b> <span>The French and Spanish words have not been checked by fluent speakers.</span></li>
+        <li><b>Facts that change.</b> <span>Laws, prices, phone numbers and web addresses may be out of date.</span></li>
+      </ul>
+      <p>The app is provided as it is, with no warranty of any kind. You are responsible for how you use it and its pages. As far as the law allows, its creator is not responsible for any loss, injury or damage that comes from using them. The licence that comes with the app also applies.</p>
+    </div>
+    <button id="notice-ok" type="button" class="brass-btn notice-ok">I have read this, and I understand and agree</button>
+  </div>
+</div>
 
 <!-- V8: the home page with the four doors (v80.js) -->
 <div id="store-home" class="door-home hidden" role="dialog" aria-modal="true" aria-labelledby="store-home-title">
