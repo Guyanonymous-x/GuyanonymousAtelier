@@ -1,0 +1,235 @@
+    // V10.1, reference sheet 5 of 50: medical words and short forms in plain language. Pages opened on 2026-12-22: medlineplus.gov (word parts, appendix A; abbreviations, appendix B; acute, chronic, types of health care providers, COPD, GERD, stroke, MRI, CT scan, ECG, EEG, DNR orders, atrial fibrillation, RSV, paralysis, leukemia, neuralgia, tonsillitis, ostomy, tracheostomy, rhinoplasty, pulmonary fibrosis; the lab tests A1C, CBC, GFR, TSH, ESR, CRP, PT/INR, cholesterol, how to understand your lab results; the Spanish pages for the Spanish short forms), cancer.gov (dictionary: 70 words, English and Spanish), nhs.uk (abbreviations in medical records, heart failure, MRI scan, DNACPR), ismpcanada.ca (Do Not Use list 2025, and its bulletin), canada.ca (drug identification number), nia.nih.gov (what to tell and to ask the doctor), Wikipedia (medical roots; prescription abbreviations; abbreviations H and P; generic drug; progressive disease; fracture; syncope; triage; midwife; psychiatrist; geriatrics; the French list of medical abbreviations; the Spanish pages on heart attack and heart rate).
+    REF11.make(1113, 'ref-medical-words', 'Medical words in plain language',
+      'What doctors’ words and short forms mean, how long words are built, and a page of questions to take to a visit.',
+      { group: 'health', grades: '79 1012' },
+      [['said', 'What the words mean'], ['parts', 'How medical words are built'], ['chart', 'Short forms in a health record'], ['dose', 'Short forms on a prescription'], ['tests', 'Tests and results'], ['who', 'Who does what'], ['visit', 'My visit: a page to fill in']],
+      [],
+      K => {
+        const { INK, num, line, flow, wideOf, inLang } = K;
+        // the front of a body with the main organs; every label sits beside it with a line to its place
+        const LEFT_SIDE = [
+          ['Head: **cephal-**', -8, 8, 4], ['Ear: **ot-**', -9.4, 15, 17], ['Throat: **pharyng-**', -1.5, 27, 30], ['Lung: **pneum-**', -10, 46, 43], ['Joint: **arthr-**', -25.5, 62, 56],
+          ['Liver: **hepat-**', -9, 64, 69], ['Kidney: **nephr-**, **ren-**', -9.5, 77, 82], ['Skin: **derm-**', -29.8, 89, 95],
+        ];
+        const RIGHT_SIDE = [
+          ['Brain: **encephal-**', 3, 5, 4], ['Eye: **ophthalm-**', 3.6, 13, 17], ['Nose: **rhin-**', 0.8, 17, 30], ['Muscle: **my-**', 23, 48, 43], ['Heart: **cardi-**', 4, 51, 56],
+          ['Stomach: **gastr-**', 9, 66, 69], ['Bone: **oste-**', 27.3, 76, 82], ['Intestine: **enter-**', 7, 84, 95], ['Bladder: **cyst-**', 1.5, 96, 108],
+        ];
+        // i18n-skip-start
+        const bodyPic = (x, y, wide) => {
+          const mid = x + wide / 2, path = (d, w, fill) => `<path d="${d}" fill="${fill || 'none'}" stroke="${INK}" stroke-width="${w || 0.35}" stroke-linejoin="round" stroke-linecap="round"/>`;
+          const half = 'C-9 24-4 23-4.4 28C-5 32-18 32-21 37C-24 42-24.5 52-27 61C-29 70-30 78-31 87C-32 92-31 97-28.5 97C-26 97-26 92-25.6 88C-24 78-22.5 70-21.5 62C-20 55-18.5 52-17.6 47C-17 58-15.5 66-16 74C-17 82-19.5 88-19.5 97L-18.5 116';
+          const side = d => path('M-9.5 13' + d, 0.6);
+          const organs = path('M0 28V38M-0.2 38L-4 42M0.2 38L4 42', 0.6)
+            + path('M-3 38C-8 32-13 43-13.4 57C-9 59-5 57-3 55Z', 0.35, '#fff') + path('M3 38C8 32 13 43 13.4 57C10 59 8 58 6.5 56C4 52 3 48 3 44Z', 0.35, '#fff')
+            + path('M-1.5 47C1 44 5 45 7 48C8.5 51 7.5 55 5.5 57C2 56-2 52-1.5 47Z', 0.5, '#e4ebf4')
+            + path('M-13.6 60C-8 57 0 58 4.5 60.5C2 64-3 65-6 68C-9 71-13 70-13.6 60Z', 0.4, '#e4ebf4')
+            + path('M4.5 59C5.5 62 7 61 9.5 60.5C13 60 14 65 11.5 69C9 72.5 4 72 1.5 70.5C3 69.5 6 69 5.6 65Z', 0.4, '#fff')
+            + path('M-9.5 72.5C-12 74-12 79-9.5 80.5C-7 81-7.5 78-7.9 76.5C-7.5 75-7.5 72-9.5 72.5Z', 0.35, '#e4ebf4') + path('M9.5 72.5C12 74 12 79 9.5 80.5C7 81 7.5 78 7.9 76.5C7.5 75 7.5 72 9.5 72.5Z', 0.35, '#e4ebf4')
+            + path('M-5 77.5C-1 75.5 3 79 6 78C9.5 77.5 9.5 82 6 82C2 82-2 80-5 82C-8.5 83.5-8 87-5 86.5C-1 86 2 85 6 86.5C9 88 7 91 4 90.5C1 90-2 89-3.5 91', 0.9)
+            + path('M-3 96.5C-3 92.8 3 92.8 3 96.5C3 100.5-3 100.5-3 96.5Z', 0.45, '#e4ebf4')
+            + path('M22.2 40C25.4 44 25.2 52 23.6 57C21 52 20.4 45 22.2 40Z', 0.35, '#e4ebf4') + path('M22.8 43V54M23.8 45V53', 0.2)
+            + path('M25.4 63.5C26.8 62.6 28 63.4 27.4 65L28.6 83C29.8 84 28.6 86 27.4 85.2C26 85.8 25.6 84.4 26.4 83.4L25.8 65.6C24.6 65 24.6 64 25.4 63.5Z', 0.35, '#fff')
+            + `<circle cx="-24.3" cy="61.5" r="2.6" fill="none" stroke="${INK}" stroke-width=".35" stroke-dasharray="1 .7"/>`;
+          const face = `<ellipse cx="0" cy="13" rx="9.5" ry="12" fill="#fff" stroke="${INK}" stroke-width=".6"/>` + path('M-6.8 6.5C-6 2.5 6 2.5 6.8 6.5C5.4 9.6-5.4 9.6-6.8 6.5ZM0 3.7V8.7M-4.2 5C-3 6-4 7-2.4 7.6M4.2 5C3 6 4 7 2.4 7.6', 0.3) + '<circle cx="-3.6" cy="13" r=".8" fill="' + INK + '"/><circle cx="3.6" cy="13" r=".8" fill="' + INK + '"/>' + path('M0 13.6L-1 17.2H.8M-2.8 20.4C-1 21.6 1 21.6 2.8 20.4M-9.4 11.5C-11.6 11.5-11 17-9 16.6M9.4 11.5C11.6 11.5 11 17 9 16.6', 0.4);
+          const label = (list, away) => list.map(([words, atX, atY, row]) => {
+            const size = 4.3, long = wideOf(inLang(words).replace(/\*\*/g, ''), size, 600) + 2, from = away < 0 ? x + 2 : x + wide - 58, near = away < 0 ? from + long : from - 1.5, high = y + row + 1;
+            return flow(words, from, high + 1.4, 60, size, 400).body + line(near, high, mid + atX, y + atY, 0.28) + `<circle cx="${num(mid + atX)}" cy="${num(y + atY)}" r=".6" fill="${INK}"/>`;
+          }).join('');
+          return `<g transform="translate(${num(mid)} ${num(y)})">${side(half)}<g transform="scale(-1 1)">${side(half)}</g>${path('M0 101L-1.6 116M0 101L1.6 116', 0.6)}${face}${organs}</g>` + label(LEFT_SIDE, -1) + label(RIGHT_SIDE, 1);
+        };
+        // i18n-skip-end
+        return {
+          said: ['What the words mean',
+            ['note', 'If you do not know a word, say so. “What does that mean in everyday words?” is a good question, and people who work in health hear it every day.'],
+            ['h', 'About an illness'],
+            ['table', ['The word', 'In plain language'], [3, 8], [
+              ['Acute', 'It started suddenly. The word tells how fast, not how dangerous.'],
+              ['Chronic', 'It lasts a long time and does not go away easily or quickly.'],
+              ['Benign', 'Not cancer. A benign tumour is a lump that does not spread.'],
+              ['Malignant', 'Cancer. It can grow into the tissue around it and spread.'],
+              ['Congenital', 'There since birth.'],
+              ['Hereditary', 'Passed on from parents to children through the genes.'],
+              ['Idiopathic', 'Nobody knows the cause.'],
+              ['Progressive', 'It tends to get worse over time.'],
+              ['Remission', 'The signs of the illness have become fewer or are gone. A **relapse** means that they came back.'],
+              ['Prognosis', 'How the illness will probably go, and the chance of getting well.'],
+            ], { shade: true, size: 0.9 }],
+            ['h', 'About what you feel and what shows'],
+            ['table', ['The word', 'In plain language'], [3, 8], [
+              ['Symptom', 'Something you feel and have to tell about, such as pain.'],
+              ['Sign', 'Something others can see or measure, such as a rash or a fever.'],
+              ['Hypertension', 'High blood pressure. **Hypotension** is low blood pressure.'],
+              ['Hyperglycemia', 'Too much sugar in the blood. **Hypoglycemia** is too little.'],
+              ['Inflammation', 'The body’s answer to an injury or a germ: often red, warm, swollen and sore.'],
+              ['Edema', 'Swelling from extra fluid.'],
+              ['Lesion', 'A damaged spot: a cut, a sore or a wound, for example.'],
+              ['Syncope', 'Fainting.'],
+              ['Dyspnea', 'Trouble breathing, or shortness of breath.'],
+              ['Pruritus', 'Itching.'],
+              ['Anemia', 'Too few red blood cells.'],
+              ['Thrombosis', 'A blood clot inside a blood vessel. An **embolism** is a clot or something else that blocks one.'],
+            ], { shade: true, size: 0.9 }],
+            ['h', 'About care'],
+            ['table', ['The word', 'In plain language'], [3, 8], [
+              ['Referral', 'You are sent to another person, often a specialist.'],
+              ['Screening', 'A test to look for an illness before anything is felt.'],
+              ['Biopsy', 'A small piece of the body is taken out and looked at under a microscope.'],
+              ['Outpatient', 'You go home without staying the night. An **inpatient** stays.'],
+              ['Triage', 'Deciding who needs care first. The most urgent go first, not the ones who came first.'],
+              ['Informed consent', 'You say yes after you have been told what will be done, what could go wrong and what else is possible.'],
+              ['Palliative care', 'Care that eases pain and makes life better during a serious illness. It can start early and go along with other treatment.'],
+              ['Generic drug', 'The same active substance as a brand, under another name.'],
+              ['Contraindication', 'A reason not to use a treatment, because it could harm this person.'],
+              ['Side effect', 'Something a medicine does that is not wanted. It may be mild or serious.'],
+              ['Analgesic', 'A medicine against pain.'],
+              ['Anticoagulant', 'A medicine against blood clots, often called a blood thinner.'],
+              ['Diuretic', 'A medicine that makes you pass more urine.'],
+              ['Topical', 'Put on the skin or on the surface.'],
+            ], { shade: true, size: 0.9 }],
+          ],
+          parts: ['How medical words are built',
+            ['p', 'Most long medical words are made of short pieces, and the same pieces come back again and again. Start at the end of the word, then read from the front.'],
+            ['table', ['The word', 'Its pieces', 'So it means'], [3, 5, 4], [
+              ['Gastroenteritis', '**gastro** stomach + **enter** intestine + **itis** inflammation', 'Inflammation of the stomach and the intestine'],
+              ['Tachycardia', '**tachy** fast + **card** heart + **ia** condition', 'A fast heartbeat'],
+              ['Arthroscopy', '**arthro** joint + **scopy** looking', 'A look inside a joint'],
+              ['Hypothermia', '**hypo** under + **therm** heat + **ia** condition', 'A body that is too cold'],
+            ]],
+            ['h', 'Pieces for parts of the body'],
+            ['draw', 117, bodyPic],
+            ['small', 'Also: blood **hem-** or **hemat-**, nerve **neur-**, vein **phleb-** or **ven-**, blood vessel **angi-**, mouth **stomat-**, tooth **odont-**, chest **thorac-**, spine **spondyl-**, child **ped-**.'],
+            ['h', 'At the front of the word'],
+            ['table', ['Word part', 'Means', 'Word part', 'Means'], [2, 4, 2, 4], [
+              ['**a-**, **an-**', 'Without', '**hyper-**', 'Too much, above'],
+              ['**anti-**', 'Against', '**hypo-**', 'Too little, under'],
+              ['**brady-**', 'Slow', '**tachy-**', 'Fast'],
+              ['**dys-**', 'Difficult, not working well', '**peri-**', 'Around'],
+              ['**endo-**', 'On the inside', '**intra-**', 'Within'],
+              ['**hemi-**', 'Half', '**poly-**', 'Many, several'],
+              ['**pre-**, **ante-**', 'Before', '**post-**', 'After'],
+              ['**sub-**', 'Below', '**inter-**', 'Between'],
+            ], { shade: true, bold: false }],
+            ['h', 'At the end of the word'],
+            ['table', ['Word part', 'Means', 'Example'], [2, 5, 5], [
+              ['**-itis**', 'Inflammation', 'Tonsillitis: sore, swollen tonsils'],
+              ['**-ectomy**', 'Taking out by surgery', 'Appendectomy: taking out the appendix'],
+              ['**-otomy**', 'Cutting into', 'Tracheotomy: a cut into the windpipe'],
+              ['**-ostomy**', 'Making an opening', 'Colostomy: an opening for the large bowel'],
+              ['**-plasty**', 'Repairing or shaping', 'Rhinoplasty: reshaping the nose'],
+              ['**-scopy**', 'Looking with an instrument', 'Colonoscopy: looking into the large bowel'],
+              ['**-gram**', 'A picture or a record', 'Electrocardiogram: a record of the heart'],
+              ['**-emia**', 'In the blood', 'Leukemia: a cancer of the blood cells'],
+              ['**-algia**', 'Pain', 'Neuralgia: nerve pain'],
+              ['**-osis**', 'A condition, often not normal', 'Fibrosis: too much scar tissue'],
+              ['**-pathy**', 'Illness', 'Neuropathy: damaged nerves'],
+              ['**-plegia**', 'Paralysis', 'Hemiplegia: one side of the body cannot move'],
+            ], { shade: true }],
+          ],
+          chart: ['Short forms in a health record',
+            ['note', 'The same letters can mean two things. PT is a physiotherapist on one page and a blood clotting test on another. Ask when you are not sure.'],
+            ['h', 'Measurements'],
+            ['dots', ['**BP** Blood pressure', '**HR** Heart rate', '**BMI** Body mass index', '**Ht, Wt** Height and weight', '**Temp** Body temperature', '**O₂ sat** Oxygen in the blood'], 3],
+            ['h', 'Notes about you'],
+            ['dots', ['**Dx** Diagnosis, the name of the illness', '**Hx** History, what happened before', '**Rx** Prescription or treatment', '**Fx** Fracture, a broken bone', '**NKDA** No known allergy to medicines', '**NAD** Nothing unusual was found', '**SOB** Short of breath', '**NPO** Nothing to eat or drink', '**ED, ER** Emergency', '**ICU** Intensive care'], 2],
+            ['h', 'Illnesses'],
+            ['dots', ['**HTN** High blood pressure', '**DM** Diabetes', '**MI** Heart attack', '**CVA** Stroke', '**AF, AFib** A heartbeat that is not regular', '**CHF** Heart failure (see below)', '**COPD** A lung illness: breathing is hard', '**DVT** A clot in a deep vein, often in a leg', '**UTI** Infection of the bladder or kidneys', '**URI** A cold or a similar infection', '**GERD** Stomach acid that comes back up', '**IBS** Irritable bowel syndrome', '**RA** Rheumatoid arthritis', '**MS** Multiple sclerosis', '**TB** Tuberculosis', '**RSV** A virus of the lungs and airways'], 2],
+            ['h', 'Two that frighten people'],
+            ['p', '**Heart failure** does not mean that the heart has stopped. It means that it does not pump well enough.'],
+            ['p', '**DNR** means “do not resuscitate”: if the heart stops, the team does not try to start it again. It is decided with the patient, or with the person who speaks for the patient. Other care goes on.'],
+          ],
+          dose: ['Short forms on a prescription',
+            ['p', 'Many of them come from Latin. If you find one on your label, ask the pharmacist to write it out.'],
+            ['h', 'When and how often'],
+            ['dots', ['**bid** Twice a day', '**tid** Three times a day', '**qid** Four times a day', '**q4h** Every 4 hours', '**prn** Only when needed', '**stat** Right now', '**hs** At bedtime', '**ac** Before meals', '**pc** After meals'], 3],
+            ['h', 'How it goes in'],
+            ['dots', ['**po** By mouth', '**SL** Under the tongue', '**SC** Injected under the skin', '**IM** Injected into a muscle', '**IV** Into a vein', '**PR** Into the rectum', '**gtt** Drops', '**ud** Used as directed'], 3],
+            ['h', 'Short forms that have led to mistakes'],
+            ['p', 'ISMP Canada, a group that works for safe medicines, asks that these no longer be used. If you see one, ask for the words.'],
+            ['table', ['Short form', 'What was meant', 'Why it is risky'], [2.4, 4, 7], [
+              ['**U**', 'Units, as for insulin', 'It can look like a zero: 6 units become 60.'],
+              ['**µg**', 'Micrograms', 'It can look like mg, which is 1,000 times as much.'],
+              ['**OD, QD**', 'Once a day', 'OD can also mean the right eye.'],
+              ['**QOD, EOD**', 'Every second day', 'It can be read as every day.'],
+              ['**AS, AD, AU**', 'Left, right or both ears', 'They look like OS, OD and OU, which are the eyes.'],
+              ['**II, IV**', 'The numbers 2 and 4', 'IV can be read as “into a vein”.'],
+              ['**1.0** or **.5**', 'One, or a half', 'If the point is missed, they become 10 and 5.'],
+              ['**D/C**', 'Going home, or stopping', 'One can be taken for the other.'],
+            ], { shade: true, bold: false, size: 0.94 }],
+            ['h', 'The number on a Canadian label'],
+            ['p', 'The **DIN**, drug identification number, has eight digits and stands for one maker, name, strength and form. If a refill looks different, compare the DIN and ask the pharmacist.'],
+            ['warn', 'If a dose looks wrong, do not guess. Call the pharmacist before you take it.'],
+          ],
+          tests: ['Tests and results',
+            ['h', 'Blood tests'],
+            ['table', ['Name', 'What it tells'], [3.4, 8], [
+              ['**CBC**, complete blood count', 'Red cells carry oxygen, white cells fight infection, platelets stop bleeding.'],
+              ['**A1C**', 'The average blood sugar over the last two to three months.'],
+              ['**LDL** and **HDL**', 'Two kinds of cholesterol, called the “bad” one and the “good” one.'],
+              ['**Creatinine, GFR**', 'How well the kidneys clean the blood.'],
+              ['**TSH**', 'Whether the thyroid, a gland in the neck, works too much or too little.'],
+              ['**ESR, CRP**', 'Whether there is inflammation somewhere, but not where.'],
+              ['**INR**', 'How long blood takes to clot.'],
+            ], { shade: true, bold: false, size: 0.9 }],
+            ['h', 'Pictures and recordings'],
+            ['dots', [
+              '**X-ray** A quick picture with a small amount of radiation. Shows bones and lungs.',
+              '**CT scan** X-rays from many angles, put together by a computer.',
+              '**MRI** Pictures made with strong magnets. Tell the staff about metal in your body.',
+              '**Ultrasound** Pictures from sound waves.',
+              '**ECG, EKG** The heart’s electrical signals. An **EEG** shows the brain’s.',
+              '**Endoscopy** A thin tube with a light and a lens looks inside the body.',
+            ], 2],
+            ['h', 'Reading a result'],
+            ['dots', [
+              '**Positive** is not always good news. It means that the test found what it was looking for. **Negative** means that it did not.',
+              '**Inconclusive** means that the test gave no clear answer. It is often done again.',
+              '**Reference range:** the numbers found in most healthy people. A result a little outside it does not always mean illness, and one inside it does not always mean that all is well.',
+              'Each laboratory has its own ranges. Use the ones printed beside your result.',
+            ]],
+            ['note', 'If a result on your phone frightens you, write down your question and call the office that ordered the test.'],
+          ],
+          who: ['Who does what',
+            ['table', ['Name', 'Looks after'], [5, 7], [
+              ['Family doctor, nurse practitioner', 'Your health as a whole. Start here.'],
+              ['Pharmacist', 'Medicines, and what does not go together'],
+              ['Pediatrician', 'Babies, children and teenagers'],
+              ['Geriatrician', 'Older people'],
+              ['Obstetrician, gynecologist', 'Pregnancy and birth; the uterus and ovaries'],
+              ['Midwife', 'Pregnancy, birth and the first weeks'],
+              ['Cardiologist', 'Heart and blood vessels'],
+              ['Dermatologist', 'Skin'],
+              ['Endocrinologist', 'Hormones, diabetes, thyroid'],
+              ['Gastroenterologist', 'Stomach and bowels'],
+              ['Hematologist', 'Blood'],
+              ['Nephrologist', 'Kidneys'],
+              ['Neurologist', 'Brain and nerves'],
+              ['Oncologist', 'Cancer'],
+              ['Ophthalmologist', 'Eye illnesses and eye surgery'],
+              ['Orthopedic surgeon', 'Bones and joints'],
+              ['Psychiatrist', 'Mental illness. A doctor who can prescribe medicine.'],
+              ['Radiologist', 'Reads x-rays and scans'],
+              ['Pathologist', 'Studies cells and tissue in the laboratory'],
+              ['Anesthesiologist', 'Keeps you without pain during surgery'],
+              ['Physiotherapist', 'Moving, strength and pain'],
+              ['Occupational therapist', 'Doing everyday things again, such as dressing'],
+              ['Audiologist', 'Hearing'],
+              ['Dietitian', 'Food for health or for an illness'],
+            ], { shade: true, size: 0.94 }],
+          ],
+          visit: ['My visit',
+            ['fields', 2, ['Date:', 'With:']],
+            ['h', 'Before I go'],
+            ['lines', 2, 'What I want to talk about, the most important first:'],
+            ['fields', 1, ['When it began, and how often it happens:', 'What makes it better or worse:', 'Allergies:']],
+            ['lines', 2, 'Everything I take, with the dose. Also vitamins, herbs and medicines without a prescription:'],
+            ['h', 'Questions I can ask'],
+            ['ticks', ['What is it called? Can you write it down?', 'What does that word mean?', 'What is this test for? How do I get ready?', 'When and how do I get the results?', 'What can we do about it? What if we wait?', 'What is this medicine for? How long?', 'What side effects should I watch for?', 'Does it go with the other things I take?', 'When should I call or come back?', 'Does someone here speak my language?'], 2],
+            ['h', 'What I heard'],
+            ['p', 'Say it back in your own words: “So I take one in the morning and one at night. Is that right?” It is a good way to catch a mistake.'],
+            ['lines', 2, 'What I will do now:'],
+            ['fields', 2, ['Next visit:', 'Number to call:']],
+            ['small', 'This sheet explains words. It does not replace a doctor, a nurse or a pharmacist. In an emergency call 911.'],
+          ],
+        };
+      });

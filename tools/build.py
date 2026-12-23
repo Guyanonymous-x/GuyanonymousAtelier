@@ -93,6 +93,16 @@ JS_ORDER = [
     'mod-ref-conversions.js', 'mod-ref-formulas.js', 'mod-ref-formulas-life.js', 'mod-ref-algorithms.js', 'mod-ref-playground-games.js', 'mod-ref-quick-games.js',
     'mod-ref-team-building.js', 'mod-ref-behaviour-activities.js', 'mod-ref-life-skills.js',
     'tpl-lang.js', 'tpl-crafts.js', 'tpl-crafts2.js', 'tpl-crafts3.js', 'tpl-crafts4.js', 'tpl-crafts5.js', 'tpl-crafts6.js', 'tpl-crafts7.js', 'tpl-crafts8.js', 'tpl-crafts9.js', 'tpl-crafts9b.js', 'tpl-homeschool.js', 'tpl-lessons10.js', 'tpl-class10.js', 'tpl-feelings10.js', 'tpl-boxes10.js', 'tpl-calendar10.js', 'tpl-time10.js', 'tpl-matching10.js', 'tpl-picstrips.js',
+    'tpl-ref11.js',  # V10.1: the reference sheets written as plain content; one that is not there yet is left out
+    'mod-ref-first-aid.js', 'mod-ref-emergency-calls.js', 'mod-ref-allergens.js', 'mod-ref-childhood-illnesses.js', 'mod-ref-medical-words.js', 'mod-ref-vitamins.js',
+    'mod-ref-medicine-food.js', 'mod-ref-poisonous.js', 'mod-ref-weather-safety.js', 'mod-ref-emergency-kit.js', 'mod-ref-child-development.js', 'mod-ref-reading-levels.js',
+    'mod-ref-support-plan-terms.js', 'mod-ref-classroom-changes.js', 'mod-ref-parent-meetings.js', 'mod-ref-report-comments.js', 'mod-ref-question-starters.js', 'mod-ref-grouping.js',
+    'mod-ref-brain-breaks.js', 'mod-ref-warning-signs.js', 'mod-ref-grammar.js', 'mod-ref-confused-words.js', 'mod-ref-word-parts.js', 'mod-ref-phrases.js',
+    'mod-ref-first-signs.js', 'mod-ref-signal-codes.js', 'mod-ref-proof-marks.js', 'mod-ref-letter-phrases.js', 'mod-ref-figures-of-speech.js', 'mod-ref-citing.js',
+    'mod-ref-food-safety.js', 'mod-ref-substitutions.js', 'mod-ref-knots.js', 'mod-ref-tools.js', 'mod-ref-home-repairs.js',
+    'mod-ref-car-basics.js', 'mod-ref-seasonal-jobs.js', 'mod-ref-sewing.js', 'mod-ref-electricity.js', 'mod-ref-child-rights.js', 'mod-ref-government.js',
+    'mod-ref-paperwork.js', 'mod-ref-scams.js', 'mod-ref-holidays.js', 'mod-ref-countries.js', 'mod-ref-clouds.js', 'mod-ref-rocks.js',
+    'mod-ref-tracks.js', 'mod-ref-night-sky.js',
     'export.js',
     'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
@@ -176,7 +186,15 @@ def main():
     head.append('</head>')
 
     js = []
+    # --sheet=allergens (or a,b): of the reference sheets only these, so that one that is still being written cannot break the page
+    alone = [arg[8:].split(',') for arg in sys.argv if arg.startswith('--sheet=')]
+    sheets = JS_ORDER[JS_ORDER.index('tpl-ref11.js') + 1:]
     for item in JS_ORDER:
+        if alone and isinstance(item, str) and item.startswith('mod-ref-') and item in sheets and item[8:-3] not in alone[0]:
+            continue
+        if isinstance(item, str) and item.startswith('mod-ref-') and not os.path.exists(os.path.join(SRC, 'js', item)):
+            print('not there yet:', item) if '--say' in sys.argv else None
+            continue
         if isinstance(item, tuple):
             pre, name, post = item
             js.append(pre + read('js', name) + post)

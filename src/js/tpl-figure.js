@@ -52,7 +52,8 @@
       function guideStrip(g, P, A, steps, title) {
         if (!P.steps || !steps || !steps.length || A.h < 40) return A;
         const size = 2.5, lh = 3.3, lines = [];
-        steps.forEach((s, i) => wrapWords(g, `${i + 1}.  ${s}`, size, Math.max(20, A.w - 8)).forEach((l, j) => lines.push([l, j > 0])));
+        // the step is translated by itself, then numbered: with its number in front, a short pattern ("{1} and {2}.") would catch it
+        steps.forEach((s, i) => wrapWords(g, I18N.mark(`${i + 1}.  ${TX(s)}`), size, Math.max(20, A.w - 8)).forEach((l, j) => lines.push([l, j > 0])));
         const h = Math.min(A.h * 0.32, 6 + lines.length * lh), y0 = A.y + A.h - h;
         g.layer('Step-by-step guide', () => {
           g.hline(A.x, A.x + A.w, y0, { c: P.ink, w: 0.2 });
@@ -165,10 +166,12 @@
         (g, P, A) => {
           const S = styles(P), B = guideStrip(g, P, A, REILLY_STEPS), cells = fitCells(B, P.heads, 0.72, 8);
           cells.forEach(c => {
-            const h = Math.min(c.h * 0.92, c.w / 0.82), T = at2(c.x + c.w / 2, c.y + (c.h - h) / 2, h);
+            // the names stand to the right of the head: head and names together fill the cell, however long the words are in this language
+            const names = [[0.42, 'brow'], [0.5, 'eyes'], [0.71, 'nose'], [0.81, 'mouth']], most = Math.min(c.h * 0.92, c.w / 0.82), small = Math.max(1.8, most * 0.022), wide = P.labels ? Math.max(...names.map(n => g.textWidth(n[1], small))) : 0;
+            const h = P.labels ? Math.min(most, (c.w - wide) / 0.81) : most, T = at2(P.labels ? c.x + (c.w - wide - 0.81 * h) / 2 + 0.38 * h : c.x + c.w / 2, c.y + (c.h - h) / 2, h);
             g.poly(mapPts(T, headOutline(0.72, 0.3)), S.main);
             g.line(...T(0, -0.02), ...T(0, 1.02), S.guide);
-            [[0.42, 'brow'], [0.5, 'eyes'], [0.71, 'nose'], [0.81, 'mouth']].forEach(([y, t]) => { g.line(...T(-0.38, y), ...T(0.38, y), S.guide); if (P.labels) g.text(t, ...T(0.43, y), { size: Math.max(1.8, h * 0.022), base: 'middle', c: '#999999' }); });
+            names.forEach(([y, t]) => { g.line(...T(-0.38, y), ...T(0.38, y), S.guide); if (P.labels) g.text(t, ...T(0.43, y), { size: small, base: 'middle', c: '#999999' }); });
             [-1, 1].forEach(s => {
               if (P.rhythms) g.layer('Rhythms', () => {
                 g.poly(mapPts(T, smooth([[s * 0.03, 0.45], [s * 0.12, 0.395], [s * 0.24, 0.375], [s * 0.33, 0.33]], 6)), S.red);
@@ -636,7 +639,8 @@
             landmarkList(M, v).forEach(([t, p], k) => {
               const q = V(p), side = (v === 'side' ? 1 : (k % 2 ? 1 : -1)), tx = cx + side * colW * 0.47;
               if (P.dots) g.dots([[q[0], q[1]]], 0.6, '#c0504d');
-              if (P.labels) { g.line(q[0], q[1], tx - side * 1, q[1], { c: '#c0504d', w: 0.12, a: 0.7 }); g.text(t, tx, q[1], { size: fs, align: side > 0 ? 'right' : 'left', base: 'middle', c: P.textCol }); }
+              if (P.labels) { const end = tx - side * (g.textWidth(t, fs) + 0.8); if ((end - q[0]) * side > 0.6) g.line(q[0], q[1], end, q[1], { c: '#c0504d', w: 0.12, a: 0.7 }); // the line stops where the words begin
+                g.text(t, tx, q[1], { size: fs, align: side > 0 ? 'right' : 'left', base: 'middle', c: P.textCol }); }
             });
             g.text(v.toUpperCase(), cx, top + M.H * u + 2, { size: 2.6, bold: true, align: 'center', base: 'top', c: P.ink2 });
           });

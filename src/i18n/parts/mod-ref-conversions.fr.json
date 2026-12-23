@@ -207,7 +207,6 @@
  "A passenger jet": "Un avion de ligne",
  "Sound in air at 20 °C": "Le son dans l’air à 20 °C",
  "Multiply by 7.": "Multiplie par 7.",
- "Divide by 3, then add a little.": "Divise par 3, puis ajoute un peu.",
  "Other units in use": "Autres unités utilisées",
  "One bar is 100 kPa.": "Un bar vaut 100 kPa.",
  "About 100 kPa.": "Environ 100 kPa.",
@@ -527,8 +526,6 @@
  "Foot in inches": "Pied en pouces",
  "US and Canada, men": "États-Unis et Canada, hommes",
  "US and Canada, women": "États-Unis et Canada, femmes",
- "**How the numbers are made:** Europe [1.5 × cm + 2], UK [3 × in − 23], men in US and Canada [3 × in − 22], women [3 × in − 21], rounded to the nearest half. The letters stand for the length of the foot in centimetres or inches.": "**Comment on obtient les nombres :** Europe [1,5 × cm + 2], Royaume-Uni [3 × in − 23], hommes aux États-Unis et au Canada [3 × in − 22], femmes [3 × in − 21], arrondis à la demie la plus proche. Les lettres représentent la longueur du pied en centimètres (cm) ou en pouces (in).",
- "Many brands add half a size more for women, so that a men’s 7 is a women’s 8½. The number in centimetres, sometimes marked JP or CM, is the length of the foot. It is the safest one to compare.": "Beaucoup de marques ajoutent une demi-pointure de plus pour les femmes : un 7 pour hommes devient alors un 8½ pour femmes. Le nombre en centimètres, parfois marqué JP ou CM, est la longueur du pied. C’est le plus sûr à comparer.",
  "Measure the inside of a ring that fits, straight across the widest part. Or wrap a thin strip of paper around the finger, mark where it meets, and measure the strip: that is the distance around. Fingers are larger when they are warm, so measure at the end of the day.": "Mesure l’intérieur d’une bague qui fait bien, en ligne droite, à l’endroit le plus large. Ou enroule une mince bande de papier autour du doigt, marque l’endroit où elle se rejoint, et mesure la bande : c’est le tour du doigt. Les doigts sont plus gros quand ils sont chauds; mesure donc à la fin de la journée.",
  "Across the inside, mm": "Diamètre intérieur, mm",
  "Around the inside, mm": "Tour intérieur, mm",
@@ -538,7 +535,6 @@
  "Equal to": "Égal à",
  "In metric": "En métrique",
  "4 inches": "4 pouces",
- "The height of a horse, from the ground to the top of the shoulders. A horse of 14.2 hands is 14 hands and 2 inches.": "La hauteur d’un cheval, du sol au-dessus des épaules. Un cheval de 14.2 mains mesure 14 mains et 2 pouces.",
  "9 inches": "9 pouces",
  "From thumb to little finger, spread wide": "Du pouce au petit doigt, la main bien ouverte",
  "about 18 inches": "environ 18 pouces",
@@ -552,7 +548,6 @@
  "660 feet, or 10 chains": "660 pieds, ou 10 chaînes",
  "Horse races": "Courses de chevaux",
  "3 miles": "3 milles",
- "Old stories. Its length changed from place to place.": "Vieilles histoires. Sa longueur changeait d’un endroit à l’autre.",
  "At sea and in the air": "En mer et dans les airs",
  "1,852 metres": "1 852 mètres",
  "Ships and aircraft. It is close to one minute of angle on a north-south line of the globe.": "Navires et avions. C’est à peu près une minute d’angle sur une ligne nord-sud du globe.",
@@ -638,5 +633,9 @@
  "chain|ref-conversions": "chaîne",
  "Chest|ref-conversions": "Poitrine",
  "Unit|ref-conversions": "Unité",
- "stone|ref-conversions": "stone"
+ "stone|ref-conversions": "stone",
+ "**Where the numbers come from:** the international standard ISO/TS 19407. Roughly, Europe is [1.5 × cm + 2] and UK is [3 × in − 23]. US and Canada add 1 to the UK size for men and 2 for women, and many brands add another half size for women. The length in centimetres, sometimes marked JP or CM, is the safest number to compare.": "**D’où viennent les nombres :** de la norme internationale ISO/TS 19407. En gros, Europe vaut [1,5 × cm + 2] et Royaume-Uni [3 × in − 23]. Aux États-Unis et au Canada, on ajoute 1 à la pointure du Royaume-Uni pour les hommes et 2 pour les femmes, et beaucoup de marques ajoutent encore une demi-pointure pour les femmes. La longueur en centimètres, parfois marquée JP ou CM, est le nombre le plus sûr à comparer.",
+ "Multiply by 3, then add a little.": "Multiplie par 3, puis ajoute un peu.",
+ "The height of a horse, to the top of the shoulders. 14.2 hands means 14 hands and 2 inches.": "La hauteur d’un cheval, jusqu’au haut des épaules. 14.2 mains veut dire 14 mains et 2 pouces.",
+ "Old stories. It differed from place to place.": "Vieux récits. Elle variait selon l’endroit."
 }

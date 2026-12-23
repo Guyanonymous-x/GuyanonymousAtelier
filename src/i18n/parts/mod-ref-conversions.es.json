@@ -207,7 +207,6 @@
  "A passenger jet": "Un avión de pasajeros",
  "Sound in air at 20 °C": "El sonido en el aire a 20 °C",
  "Multiply by 7.": "Multiplica por 7.",
- "Divide by 3, then add a little.": "Divide entre 3 y luego suma un poco.",
  "Other units in use": "Otras unidades en uso",
  "One bar is 100 kPa.": "Un bar son 100 kPa.",
  "About 100 kPa.": "Unos 100 kPa.",
@@ -527,8 +526,6 @@
  "Foot in inches": "Pie en pulgadas",
  "US and Canada, men": "EE. UU. y Canadá, hombres",
  "US and Canada, women": "EE. UU. y Canadá, mujeres",
- "**How the numbers are made:** Europe [1.5 × cm + 2], UK [3 × in − 23], men in US and Canada [3 × in − 22], women [3 × in − 21], rounded to the nearest half. The letters stand for the length of the foot in centimetres or inches.": "**Cómo se obtienen los números:** Europa [1.5 × cm + 2], Reino Unido [3 × in − 23], hombres en EE. UU. y Canadá [3 × in − 22], mujeres [3 × in − 21], redondeados al medio número más cercano. Las letras representan el largo del pie en centímetros (cm) o pulgadas (in).",
- "Many brands add half a size more for women, so that a men’s 7 is a women’s 8½. The number in centimetres, sometimes marked JP or CM, is the length of the foot. It is the safest one to compare.": "Muchas marcas suman media talla más para las mujeres, de modo que un 7 de hombre es un 8½ de mujer. El número en centímetros, a veces marcado JP o CM, es el largo del pie. Es el más seguro para comparar.",
  "Measure the inside of a ring that fits, straight across the widest part. Or wrap a thin strip of paper around the finger, mark where it meets, and measure the strip: that is the distance around. Fingers are larger when they are warm, so measure at the end of the day.": "Mide el interior de un anillo que quede bien, en línea recta, por la parte más ancha. O enrolla una tira delgada de papel alrededor del dedo, marca dónde se junta y mide la tira: ese es el contorno. Los dedos son más grandes cuando están calientes, así que mide al final del día.",
  "Across the inside, mm": "Diámetro interior, mm",
  "Around the inside, mm": "Contorno interior, mm",
@@ -538,7 +535,6 @@
  "Equal to": "Igual a",
  "In metric": "En métrico",
  "4 inches": "4 pulgadas",
- "The height of a horse, from the ground to the top of the shoulders. A horse of 14.2 hands is 14 hands and 2 inches.": "La altura de un caballo, del suelo a la parte alta de los hombros. Un caballo de 14.2 manos mide 14 manos y 2 pulgadas.",
  "9 inches": "9 pulgadas",
  "From thumb to little finger, spread wide": "Del pulgar al meñique, con la mano bien abierta",
  "about 18 inches": "unas 18 pulgadas",
@@ -552,7 +548,6 @@
  "660 feet, or 10 chains": "660 pies, o 10 cadenas",
  "Horse races": "Carreras de caballos",
  "3 miles": "3 millas",
- "Old stories. Its length changed from place to place.": "Cuentos antiguos. Su longitud cambiaba de un lugar a otro.",
  "At sea and in the air": "En el mar y en el aire",
  "1,852 metres": "1,852 metros",
  "Ships and aircraft. It is close to one minute of angle on a north-south line of the globe.": "Barcos y aviones. Es casi un minuto de ángulo sobre una línea norte-sur del globo terráqueo.",
@@ -638,5 +633,9 @@
  "chain|ref-conversions": "cadena",
  "Chest|ref-conversions": "Pecho",
  "Unit|ref-conversions": "Unidad",
- "stone|ref-conversions": "stone"
+ "stone|ref-conversions": "stone",
+ "**Where the numbers come from:** the international standard ISO/TS 19407. Roughly, Europe is [1.5 × cm + 2] and UK is [3 × in − 23]. US and Canada add 1 to the UK size for men and 2 for women, and many brands add another half size for women. The length in centimetres, sometimes marked JP or CM, is the safest number to compare.": "**De dónde salen los números:** de la norma internacional ISO/TS 19407. A grandes rasgos, Europa es [1.5 × cm + 2] y Reino Unido es [3 × in − 23]. En EE. UU. y Canadá se suma 1 a la talla del Reino Unido para hombres y 2 para mujeres, y muchas marcas suman otra media talla para mujeres. El largo en centímetros, a veces marcado JP o CM, es el número más seguro para comparar.",
+ "Multiply by 3, then add a little.": "Multiplica por 3 y luego suma un poco.",
+ "The height of a horse, to the top of the shoulders. 14.2 hands means 14 hands and 2 inches.": "La altura de un caballo, hasta lo alto de los hombros. 14.2 manos quiere decir 14 manos y 2 pulgadas.",
+ "Old stories. It differed from place to place.": "Cuentos antiguos. Variaba según el lugar."
 }

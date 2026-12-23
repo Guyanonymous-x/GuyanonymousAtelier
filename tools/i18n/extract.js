@@ -13,7 +13,7 @@ const NOT_TEXT_FILES = new Set(['mapdata.js', 'mapdata-water.js', 'mapdata-extra
 function jsFiles() {
   const py = fs.readFileSync(path.join(ROOT, 'tools', 'build.py'), 'utf8');
   const block = /JS_ORDER = \[([\s\S]*?)\n\]/.exec(py)[1];
-  return [...block.matchAll(/'([\w.-]+\.js)'/g)].map(m => m[1]).filter(f => !NOT_TEXT_FILES.has(f));
+  return [...block.matchAll(/'([\w.-]+\.js)'/g)].map(m => m[1]).filter(f => !NOT_TEXT_FILES.has(f) && (!f.startsWith('mod-ref-') || fs.existsSync(path.join(SRC, 'js', f))));
 }
 const CODEY = /\b(brass-btn|px-|py-|pt-|pb-|pl-|pr-|text-(xs|sm|lg|xl|amber|stone|white)|bg-|border-|rounded|flex\b|grid-cols|w-\d|h-\d|gap-|items-|justify-|font-|hover:|mt-|mb-|ml-|mr-|p-\d|m-\d|hidden\b|absolute\b|relative\b|inset-|z-\d|opacity-)/;
 function isText(s) {
@@ -53,14 +53,15 @@ function htmlStrings(src) {
   for (const m of src.matchAll(/\b(?:title|placeholder|aria-label|alt)="([^"]*)"/g)) out.push(m[1].replace(/&amp;/g, '&').replace(/&#8217;/g, '’'));
   return out;
 }
-function collect() {
+// collect('mod-x.js'): the texts of that one file, also those that another file has too
+function collect(only) {
   const map = new Map();
   const add = (s, f, line) => {
     s = s.replace(/\s+$/, '').replace(/^\s+/, '');
     if (!s || !isText(s)) return;
     if (!map.has(s)) map.set(s, { f, line });
   };
-  for (const f of jsFiles()) {
+  for (const f of only ? [only] : jsFiles()) {
     let src = fs.readFileSync(path.join(SRC, 'js', f), 'utf8');
     // text already written in French or Spanish sits between i18n-skip markers (the defaults of the language copies)
     src = src.replace(/\/\/ i18n-skip-start[\s\S]*?\/\/ i18n-skip-end/g, x => x.replace(/[^\n]/g, ' '));
@@ -83,7 +84,7 @@ function collect() {
       add(r.s, f, r.line);
     }
   }
-  htmlStrings(fs.readFileSync(path.join(SRC, 'body.part.html'), 'utf8')).forEach(t => add(t, 'body.part.html', 0));
+  if (!only) htmlStrings(fs.readFileSync(path.join(SRC, 'body.part.html'), 'utf8')).forEach(t => add(t, 'body.part.html', 0));
   let ignore = [];
   try { ignore = JSON.parse(fs.readFileSync(path.join(SRC, 'i18n', 'ignore.json'), 'utf8')); } catch (e) { /* none */ }
   const ig = new Set(ignore);

@@ -269,10 +269,12 @@
       const STYLE = [pSel('mapStyle', 'Style', 'outline', [['outline', 'Outline (for colouring in)'], ['political', 'Political (coloured)'], ['physical', 'Land and water']]),
         pSel('palette', 'Colours (political style)', 'pastel', [['pastel', 'Pastel'], ['bright', 'Bright'], ['safe', 'Colour-blind safe'], ['grey', 'Greyscale']]),
         pSel('labels', 'Labels', 'names', [['none', 'None'], ['names', 'Names'], ['codes', 'Codes (CAN, ON …)'], ['numbers', 'Numbers with a numbered list']]),
-        pLen('labSize', 'Label size', 2.6, 1.8, 8, 0.1), pBool('a1Borders', 'Province and state borders (Canada and the US)', true), pSel('caps', 'Capitals', 'national', [['none', 'None'], ['national', 'National'], ['all', 'National, provincial and state']]), pBool('capLabels', 'Name the capitals', false),
+        pLen('labSize', 'Label size', 2.6, 1.8, 8, 0.1), pBool('a1Borders', 'Province and state borders (Canada and the US)', true), pSel('caps', 'Capitals​', 'national', [['none', 'None'], ['national', 'National'], ['all', 'National, provincial and state']]), pBool('capLabels', 'Name the capitals', false),
         pBool('lakes', 'Large lakes', true), pBool('lakeNames', 'Name the large lakes', true), pBool('rivers', 'Major rivers', false), Object.assign(pBool('riverNames', 'Name the rivers', false), { on: P => P.rivers }), pBool('grat', 'Latitude and longitude lines', false), pSel('gratStep', 'Line spacing', '30', [['10', '10°'], ['15', '15°'], ['30', '30°']]),
         pSel('scaleBar', 'Scale bar', 'auto', [['auto', 'Automatic'], ['off', 'Off'], ['km', 'Kilometres'], ['mi', 'Miles'], ['both', 'Kilometres and miles']]), pBool('north', 'North arrow (when there are no latitude lines)', true), pBool('legend', 'Legend', true)];
 
+      // the title is translated whole, before "(answer key)" is added: in pieces, "Capitals" would come out as capital letters
+      const keyTitle = (title, key) => (key ? I18N.mark(TX(title) + ' ' + TX('(answer key)')) : title);
       function header(g, P, A, title, sub) {
         let y = A.y;
         if (P.nameLine) { g.text('Name:', A.x, y + 4, { size: 3, bold: true, c: P.textCol }); g.line(A.x + 12, y + 4.6, A.x + A.w * 0.6, y + 4.6, { c: P.ink, w: 0.2 }); g.text('Date:', A.x + A.w * 0.65, y + 4, { size: 3, bold: true, c: P.textCol }); g.line(A.x + A.w * 0.65 + 11, y + 4.6, A.x + A.w, y + 4.6, { c: P.ink, w: 0.2 }); y += 7; }
@@ -765,7 +767,7 @@
        * Answer boxes, only in open space: inside their own region where nothing is drawn if they fit there; otherwise
        * in the nearest empty sea, then the nearest empty spot, with a short leader line to the place they name.
        */
-      function placeBoxes(views, items, used) {
+      function placeBoxes(views, items, used, mode) {
         const fillMask = (v, list) => rasterMask(v.rect[0], v.rect[1], v.rect[0] + v.rect[2], v.rect[1] + v.rect[3], c => list.forEach(d => { tracePath(c, d.r); c.fill(); }), x => x > 20);
         const landOf = v => v.land || (v.land = fillMask(v, (v.otherDrawn || []).concat(v.drawnT || []))), ownOf = v => v.own || (v.own = fillMask(v, v.drawnT || []));
         const pad = b => [b[0] - 0.8, b[1] - 0.8, b[2] + 1.6, b[3] + 1.6], leads = [];
@@ -782,10 +784,17 @@
           // a box that needs no line (the one region of a one-region map): inside it if it fits, else the nearest open space
           if (it.free) { const M = it.rings && regionFit(R, it.rings, v.lakeRings); b = (M && openSpot(v.space, M, R, it.a, w, h, used)) || openSpot(v.space, null, R, it.a, w, h, used) || openSpot(hardSpace(v), null, R, it.a, w, h, used); if (b) lead = false; }
           if (!b && it.rings) { const M = regionFit(R, it.rings, v.lakeRings); if (M) for (const ww of [w, w * 0.85, w * 0.72]) { b = openSpot(v.space, M, R, it.a, ww, h, used); if (b) { lead = false; break; } } }
+          if (!b && it.near) b = openSpot(null, null, R, it.near, w, h, used, 1); // a place chosen by hand for the number
           if (!b) {
             const own = ownOf(v), land = landOf(v), ids = idsOf(v), ok = bx => clearLead(it.a, bx, ids, it.rings ? null : 8);
             const tries = it.rings ? [[own, 30, ok], [land, 40, ok], [null, 40, ok]] : [[null, 10, ok], [own, 25, ok], [land, 30, ok], [null, 30, ok]].concat(v.single ? [[own, 55, ok], [null, 55, ok]] : []);
             for (const [M, d, f] of tries) { b = openSpot(v.space, M, R, it.a, w, h, used, d, f); if (b) break; }
+          }
+          // numbers with an answer list: each number is on the map once, touching its place, with a line to it (which may run over a neighbour, never through another number or line), or on the place itself
+          if (!b && mode === 'numbers') {
+            const free = bx => clearLead(it.a, bx, null);
+            for (const [S, d, f] of [[v.space, 4.6], [v.space, 30, free], [hardSpace(v), 4.6], [hardSpace(v), 30, free]]) { b = openSpot(S, null, R, it.a, w, h, used, d, f); if (b) break; }
+            if (!b) { b = [ax - w / 2, ay - h / 2, w, h]; lead = false; }
           }
           // no short, clean leader: a numbered circle on the place and the same number in its box, in open space, with no line
           if (!b) {
@@ -806,7 +815,7 @@
       }
       function drawBox(g, P, it, key, mode) {
         const [x, y, w, h] = it.box;
-        if (it.box.lead) { const a = it.lp || it.a, ex = Math.max(x, Math.min(it.a[0], x + w)), ey = Math.max(y, Math.min(it.a[1], y + h)); g.line(a[0], a[1], ex, ey, { c: '#444444', w: 0.25 }); if (!it.cap) g.circle(a[0], a[1], 0.45, { c: '#444444', w: 0.1 }, '#444444'); }
+        if (it.box.lead) { const a = it.lp || it.a; let ex = Math.max(x, Math.min(it.a[0], x + w)), ey = Math.max(y, Math.min(it.a[1], y + h)); if (mode === 'numbers') { const mx = x + w / 2, my = y + h / 2, far = Math.max(1e-6, Math.hypot(a[0] - mx, a[1] - my)); ex = mx + (a[0] - mx) * h / 2 / far; ey = my + (a[1] - my) * h / 2 / far; } /* a round number: the line ends on the circle */ g.line(a[0], a[1], ex, ey, { c: '#444444', w: 0.25 }); if (!it.cap) g.circle(a[0], a[1], 0.45, { c: '#444444', w: 0.1 }, '#444444'); }
         if (it.link) { const [cx, cy, cw] = it.link, r = cw / 2; g.circle(cx + r, cy + r, r, { c: '#222222', w: 0.3 }, '#ffffff'); g.text(String(it.num), cx + r, cy + r, { size: Math.max(PT6, r * 1.1), bold: true, align: 'center', base: 'middle', c: '#222222' }); }
         if (mode === 'numbers') { const r = h / 2; g.circle(x + w / 2, y + h / 2, r, { c: '#222222', w: 0.3 }, '#ffffff'); g.text(String(it.num), x + w / 2, y + h / 2, { size: Math.max(PT6, r * 1.1), bold: true, align: 'center', base: 'middle', c: '#222222' }); return; }
         g.rect(x, y, w, h, { c: '#222222', w: 0.3 }, '#ffffff');
@@ -831,7 +840,7 @@
 
       function worksheet(g, P, A, pageIdx, cfg) {
         const key = P.key && pageIdx === 1, Q = fixedStyle(P), id = P.proj === 'auto' ? 'lambert' : P.proj;
-        const top = header(g, P, A, (P.mapTitle || cfg.title) + (key ? ' (answer key)' : ''), P.showProj ? 'Projection: ' + PNAME[id] : '');
+        const top = header(g, P, A, keyTitle(P.mapTitle || cfg.title, key), P.showProj ? 'Projection: ' + PNAME[id] : '');
         const numbered = P.boxMode === 'numbers', side = numbered ? 62 : 0;
         cfg.views(Q, { x: A.x, y: top, w: A.w - side, h: A.h / 2 }, id); // provisional view, only to list the answers
         const words = P.wordBank ? [...new Set(cfg.items().map(i => i.ans))] : [];
@@ -841,7 +850,7 @@
         // markers
         items.filter(i => i.cap).forEach(i => { if (i.cap === 1) star(g, i.a[0], i.a[1], 1.8); else provCap(g, i.a[0], i.a[1], 1.05); used.push([i.a[0] - 2, i.a[1] - 2, 4, 4]); });
         items.forEach((it, i) => { it.num = i + 1; if (numbered) { it.w = it.h = 4.2; } });
-        placeBoxes(views, items, used).forEach(it => drawBox(g, P, it, key, P.boxMode));
+        placeBoxes(views, items, used, P.boxMode).forEach(it => drawBox(g, P, it, key, P.boxMode));
         if (Q.rivers && Q.riverNames) riverNames(g, Q, views[0], used);
         if (numbered) {
           const x = F.x + F.w + 4, lh = Math.min(7, (F.h - 6) / items.length);
@@ -867,7 +876,7 @@
             views: (Q, F, id) => (views = a1Views(Q, F, 'CAN', P.proj)),
             items: () => {
               const v = views[0], fs = A1().filter(f => f.p.a3 === 'CAN'), out = [];
-              if (P.include !== 'capitals') fs.forEach(f => { const inf = CAN_INFO[f.p.pc]; if (!inf) return; const lp = labelPt(f); out.push({ a: v.proj(lp), w: 30, h: 5.2, ans: lang(P, inf[0], inf[1]), rings: rings(v.proj, f) }); });
+              if (P.include !== 'capitals') fs.forEach(f => { const inf = CAN_INFO[f.p.pc]; if (!inf) return; const lp = f.p.pc === 'PE' ? [-64.15, 46.68] : labelPt(f); /* the west of the island, clear of its capital */ out.push({ a: v.proj(lp), w: 30, h: 5.2, ans: lang(P, inf[0], inf[1]), rings: rings(v.proj, f), near: f.p.pc === 'NB' && P.boxMode === 'numbers' ? v.proj([-65.75, 47.3]) : null }); /* inside New Brunswick, which leaves the sea to Prince Edward Island */ });
               if (P.include !== 'names') {
                 out.push({ a: v.proj([-75.7, 45.42]), w: 30, h: 5, ans: 'Ottawa', prefix: P.boxMode === 'numbers' ? '' : 'Capital:', cap: 1 });
                 Object.values(CAN_INFO).forEach(inf => out.push({ a: v.proj([inf[4], inf[5]]), w: 22, h: 4.4, ans: lang(P, inf[2], inf[3]), cap: 2 }));
@@ -911,7 +920,7 @@
           const d3 = window.d3, key = P.key && pageIdx === 1, Q = fixedStyle(P), id = P.proj === 'auto' ? 'lambert' : P.proj, fs = A1();
           const t = pickA1(P, P.a1country === 'USA' ? 'USA' : 'CAN', !P.a1country);
           const kind = t.p.a3 === 'USA' ? 'state' : /territ/i.test(t.p.t || '') ? 'territory' : 'province';
-          const top = header(g, P, A, (P.mapTitle || `Name the ${kind} and its capital`) + (key ? ' (answer key)' : ''), P.showProj ? 'Projection: ' + PNAME[id] : '');
+          const top = header(g, P, A, keyTitle(P.mapTitle || `Name the ${kind} and its capital`, key), P.showProj ? 'Projection: ' + PNAME[id] : '');
           const F = mapFrame(A, top, 12), locW = P.locator ? Math.min(F.w * 0.3, 62) : 0, locH = locW * 0.75, locR = [F.x + F.w - locW - 1, F.y + F.h - locH - 9, locW + 1, locH + 9];
           const v = oneView(Q, F, t, id, 14), proj = v.proj;
           drawA1Views(g, Q, [v], id, P.locator ? [locR] : []);

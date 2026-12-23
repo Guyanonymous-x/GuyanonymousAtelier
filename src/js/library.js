@@ -48,6 +48,12 @@
           ['Units, formulas and methods', 'chart', '1040 1041 1042 1043'],
           ['Games and team building', 'guide', '1044 1045 1046'],
           ['Behaviour and life skills', 'guide', '1047 1048'],
+          ['First aid, health and safety', 'guide', REF11.items('health')],
+          ['Children, teaching and meetings', 'guide', REF11.items('children')],
+          ['Language and letters', 'chart', REF11.items('language')],
+          ['Home and repairs', 'guide', REF11.items('home')],
+          ['Rights, money and the world', 'guide', REF11.items('world')],
+          ['Nature and sky', 'chart', REF11.items('nature')],
         ]],
       ]],
       ['art', 'Art & craft', [
@@ -229,7 +235,7 @@
       const sheetN = new Map(TEMPLATES.map(t => [t.n, t]));
       const kindOf = new Map(), tagsOf = new Map(), used = new Set();
       Object.keys(KIND_OF).forEach(kd => KIND_OF[kd].split(' ').forEach(key => { if (kindOf.has(key)) problems.push(`${key} has two kinds in KIND_OF`); kindOf.set(key, kd); used.add(key); }));
-      Object.keys(TAGGED).forEach(tag => TAGGED[tag].split(' ').forEach(key => { if (!tagsOf.has(key)) tagsOf.set(key, new Set()); tagsOf.get(key).add(tag); used.add(key); }));
+      Object.keys(TAGGED).forEach(tag => `${TAGGED[tag]} ${REF11.tagged(tag)}`.split(' ').filter(Boolean).forEach(key => { if (!tagsOf.has(key)) tagsOf.set(key, new Set()); tagsOf.get(key).add(tag); used.add(key); }));
       const useTags = TAG_GROUPS[2][2].map(x => x[0]);
       const source = key => {
         const id = key.slice(2);
@@ -261,7 +267,7 @@
           grps.forEach(([gname, usual, keys]) => {
             const grp = { name: gname, section, items: [], also: [] };
             if (!KINDS.some(x => x[0] === usual)) problems.push(`the group ${gname} has no usual kind`);
-            keys.split(' ').forEach(key => add(key, grp, usual));
+            keys.split(' ').filter(Boolean).forEach(key => add(key, grp, usual));
             section.groups.push(grp); section.items.push(...grp.items); groups.push(grp);
           });
           shelf.sections.push(section); sections.push(section);

@@ -5,7 +5,12 @@ import glob, os, re, subprocess, sys, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOT_PAGES = ('P.net', 'w3.org', 'purl.org', 'daisy.org/ns', 'inkscape.org/namespaces', 'one.net', 'sport.net')     # names of file formats, not pages to visit
-NUMBER_PAGES = ['https://poisoncenters.org/', 'https://infopoison.ca/', 'https://www2.gov.bc.ca/gov/content/safety/public-safety/protecting-children/reporting-child-abuse', 'https://www.hopeforwellness.ca/', 'https://nedic.ca/', 'https://anad.org/get-support/eating-disorders-helpline/', 'https://kidshelpphone.ca/need-help-now-text-us/', 'https://jeunessejecoute.ca/', 'https://www.childhelphotline.org/', 'https://www.loveisrespect.org/', 'https://www.crisistextline.org/', 'https://www.crisistextline.org/es/', 'https://www.childline.org.uk/', 'https://rapecrisis.org.uk/']
+NUMBER_PAGES = ['https://poisoncenters.org/', 'https://infopoison.ca/', 'https://www2.gov.bc.ca/gov/content/safety/public-safety/protecting-children/reporting-child-abuse', 'https://www.hopeforwellness.ca/', 'https://nedic.ca/', 'https://anad.org/get-support/eating-disorders-helpline/', 'https://kidshelpphone.ca/need-help-now-text-us/', 'https://jeunessejecoute.ca/', 'https://www.childhelphotline.org/', 'https://www.loveisrespect.org/', 'https://www.crisistextline.org/', 'https://www.crisistextline.org/es/', 'https://www.childline.org.uk/', 'https://rapecrisis.org.uk/',
+                'https://988.ca/', 'https://www.poison.org/battery', 'https://www.ourcommons.ca/en/contact-us', 'https://www.house.gov/', 'https://www.equifax.ca/personal/contact-us/',
+                'https://www.missingkids.org/gethelpnow/cybertipline', 'https://www.aarp.org/money/scams-fraud/helpline/', 'https://www.caa.ca/',
+                'https://www.elections.ca/content.aspx?section=cont&document=index&lang=e', 'https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm']
+# These refuse a script, so they are opened by hand in a browser before each release: dol.gov/agencies/whd/contact (1-866-487-9243), fsis.usda.gov/contact-us (1-888-674-6854),
+# nhtsa.gov/recalls (1-888-327-4236), canada.ca/en/contact/contact-1-800-o-canada.html (1-800-622-6232). The AAA number 1-800-222-4357 is CAA's too (caa.ca, above).
 # a full address is taken with whatever ending it has (.nl, .org.za, .museum); a bare name only with a common ending
 SITE = re.compile(r'https?://(?:[\w-]+\.)+[a-z]{2,}(?::\d+)?(?:/[^\s"\'`<>\\|*{}$,;]*)?|(?<![\w@.])(?:https?://)?(?:[A-Za-z0-9-]+\.)+(?:com|org|ca|net|edu|gov|io|uk)(?:/[\w./#%?=&-]*)?(?!\w|\.[a-z])')
 PHONE = re.compile(r'(?<![\d.])(?:(?:1[- ])?\d{3}[- ]\d{3}[- ]\d{4}|0\d{3} (?:\d{3} )?\d{4})(?!\d)')

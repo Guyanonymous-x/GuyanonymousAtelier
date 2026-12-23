@@ -176,7 +176,7 @@
             mer.forEach(m => { const e = pr.f(m.v, 0); if (!e) return; const q = T(e); const d = Math.round(m.v / DEG); g.text(`${Math.abs(d)}°${d > 0 ? 'E' : d < 0 ? 'W' : ''}`, q[0] + 0.6, q[1] + 2.6, { size: 1.8, c: P.ink }); });
           });
           const ly = Math.min(A.y + A.h - legendH + 5, oy - y0 * s + padB + 6), name = PROJ_OPTS.find(o => o[0] === P.proj)[1];
-          if (legendH) g.text([P.tissot ? 'Yellow: Tissot circles, all the same size on the globe.' : '', P.route ? (route.txt || '') : ''].filter(Boolean).join(' '), A.x, ly, { size: 2.4, c: P.textCol });
+          if (legendH) g.text(I18N.mark([P.tissot ? TX('Yellow: Tissot circles, all the same size on the globe.') : '', P.route ? TX(route.txt || '') : ''].filter(Boolean).join(' ')), A.x, ly, { size: 2.4, c: P.textCol });
           g.text('Red: the equator and the prime meridian (0°). Dashed: the tropics and polar circles.', A.x, ly + 4, { size: 2.2, c: P.ink, italic: true });
           return `${name}${pr.az ? `, centred on ${P.lat0}°, ${P.lon0}°` : ''}.`;
         });

@@ -2,12 +2,86 @@
 
 Release file: `Guyanonymous_Atelier_v10.html` (the same name as v10.0; download it again to update). It is one file and works offline.
 
+v10.1 adds **49 reference sheets**, with numbers from 1109 to 1158, in English, French and Spanish. It also corrects some pages that were in v10.0: help line details, a conversion table, and French and Spanish words that were left in English. If you printed one of the corrected pages from v10.0, please print it again.
+
+## Help lines
 v10.1 corrects **help line details on some French and Spanish pages**. If you printed the pages below in French or Spanish from v10.0, please print them again.
 
 - **French, Kids Help Phone (Jeunesse, J'écoute):** the word to text to 686868 is **PARLER**. Hack Your Brain (1032) and Mental health: understanding and support (1035) said CONNECT, which is the English word.
 - **Spanish, Crisis Text Line (United States):** the word to text to 741741 is **AYUDA**. Mental health: understanding and support (1035) said HOME, which is the English word.
 - **French, Hope for Wellness:** the French website is espoirpourlemieuxetre.ca.
 - Every help line number, text word and website in the atelier was looked up again on the organization's own page on December 22, 2026.
+
+## Other corrections
+- **Conversion tables** (1040): to turn inches of mercury into kilopascals, multiply by 3 and add a little. The page said divide. The shoe sizes have a new note on where the numbers come from (the standard ISO/TS 19407) and how sizes for men and women differ.
+- **Drawing guides** (283 to 288 and 290 to 297) and **map projections** (299): on the French and Spanish pages, some steps and one line under the map mixed English with French or Spanish. They are now all in one language. A few English words left on 282, 289, 295, 298 and 393 are translated too.
+- **Map sheets** in French and Spanish: "Capitals" was translated as "capital letters". It now says "capital cities" in the title of the answer page (391 and 392) and in the settings (388, 389, 390 and 405).
+- **Map of Canada** (391): the numbers 20 and 23 were on the map twice. Each number is now there once, and each line leads to its own place. The same is mended on the map of the United States (392).
+- **Head rhythms** (283): the names beside the head no longer run off the page. **Body landmarks** (294): the lines stop at the words and no longer run through them.
+
+## 49 new reference sheets
+Short, printable pages to look things up, most with a practice page or a page of your own to fill in. You find them on the School shelf, and by name or number in the search.
+
+### Health and safety
+- **First aid at a glance** (1109): what to do first in an emergency, CPR, choking, bleeding, burns and more, with pictures and practice.
+- **Emergencies: what to say when you call** (1110): the questions a 911 operator asks, an example call, and a card for beside the phone.
+- **Allergies: the main food allergens and their other names on labels** (1111): reading a label, and the signs of a reaction.
+- **Childhood illnesses: signs, how they spread, when to stay home** (1112): common infections, when to stay home and when to call a doctor.
+- **Medical words in plain language** (1113): doctors' words and short forms, and questions to take to a visit.
+- **Vitamins and minerals: what they do and where to find them** (1114): what each one does and the foods that have the most, with a matching game.
+- **Medicine and food or drink that do not mix** (1115): grapefruit, alcohol, milk, leafy greens and other well-known clashes.
+- **Poisonous plants, berries and household products** (1116): who to call, ten wild plants in pictures, hazard symbols, and a check of your home.
+- **Heat, cold, sun and air: when to stay inside** (1117): official tables, warning signs, and what to do.
+- **Home emergency kit and power cuts** (1118): what to pack, what to do when the power goes out, and a family plan.
+
+### Children and school
+- **Child development by age** (1119): what most children can do from 2 months to 17 years, sleep, play, and when to ask for help.
+- **Reading levels compared** (1120): school levels, letters and numbers side by side, and choosing a book without them.
+- **School support plans: the words explained** (1121): the words on an IEP or another plan, and how the plan is made.
+- **Classroom changes that help, by need** (1122): accommodations and modifications in plain words, with ideas for each need.
+- **Questions for parent-teacher meetings** (1123): getting ready, questions to ask, and what to tell the teacher.
+- **Report card comment bank** (1124): how to write a comment, and ready comments for learning skills and subjects.
+- **Question starters, from recall to creating** (1125): beginnings of good questions in six steps, with cards to cut out.
+- **Ways to group students quickly** (1126): pairs and groups, role cards and an appointment clock.
+- **Brain breaks and calming methods** (1127): breaks that wake a class up or calm it down, and a calm corner.
+- **Signs that a child may need help, and who to tell** (1128): signs of abuse, neglect, sadness, bullying and trouble seeing or hearing, and where to call.
+
+### Language and writing
+- **Punctuation and grammar at a glance** (1129): every punctuation mark, the parts of speech and tenses, with English next to French and Spanish.
+- **Confused and misspelled words** (1130): words that sound alike, common misspellings, and Canadian and American spelling.
+- **Word parts: prefixes, suffixes and roots** (1131): how a long English word is built, with Latin and Greek roots.
+- **Everyday phrases in 12 languages** (1132): polite phrases to greet, thank and help somebody.
+- **First signs in ASL and LSQ** (1133): thirty signs with drawings, in American and Quebec Sign Language.
+- **Signal codes: phonetic alphabet, Morse, flags and semaphore** (1134): four ways to send a message letter by letter.
+- **Proofreading marks** (1135): the marks for fixing a text on paper, the short forms for the margin, and practice.
+- **Letters and emails: openings, closings and models** (1136): first and last sentences, models, and titles for officials.
+- **Figures of speech with examples** (1137): similes, metaphors, idioms and more, with the same figures in French and Spanish.
+- **Citing sources: MLA, APA and Chicago** (1138): how each style writes a book, an article and a web page.
+
+### Home and everyday life
+- **Food: how long it keeps and how hot to cook it** (1140): safe temperatures, storage times, and the dates on packages.
+- **Cooking substitutions: what to use instead** (1141): swaps with amounts, and when a swap is not safe.
+- **Knots and what each is for** (1142): eight everyday knots, how to tie them, and what can go wrong.
+- **Hand tools, screws, nails and drill bits** (1143): sixteen tools, reading a tape measure, and what holds in a wall.
+- **Simple home repairs** (1144): shutting off water, power and gas, toilets, drains, walls and doors, and when to call somebody.
+- **Car basics and warning lights** (1145): dashboard lights, checks you can do, a flat tire and a dead battery.
+- **Seasonal jobs for the home and garden** (1146): what to look after in each season, and doing the risky jobs safely.
+- **Sewing: stitches, needles and fabrics** (1147): hand stitches with drawings, buttons and hems, and machine basics.
+- **Batteries, plugs and safe use of electricity** (1148): battery sizes drawn at real size, plugs and outlets, and safety at home.
+
+### Rights, money and the world
+- **Rights of children and students** (1149): the UN Convention on the Rights of the Child in plain words, and rights at school.
+- **How government works: who to contact for what** (1150): which government looks after what, how a law is made, and a letter to write.
+- **Reading a pay stub, bill, lease and contract** (1151): numbered examples, what a lease should say, and practice.
+- **Scams and false information: how to spot them** (1152): warning signs, a fake message taken apart, and checking news and pictures.
+- **Holidays and holy days through the year** (1153): public holidays in Canada or the United States, and faith and cultural holidays.
+- **Countries, capitals, money and time zones** (1154): the 195 countries with capital, money and time, and the clocks of Canada.
+
+### Nature and the sky
+- **Clouds** (1155): the ten main clouds drawn and described, and what they tell about the weather.
+- **Rocks, minerals and the hardness scale** (1156): the three kinds of rock, twelve common rocks, and the Mohs scale with tests.
+- **Animal tracks, birds and trees** (1157): tracks of 21 mammals and 9 birds with sizes, birds, leaves and cones, and optional life-size tracks.
+- **The night sky: star patterns, the Moon and the planets** (1158): sky maps, star patterns, the phases of the Moon, and the planets.
 
 # v10.0: changes
 

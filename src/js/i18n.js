@@ -147,7 +147,7 @@
        * names, map names, the historical word lists and the words of licence notices are never respelled. */
       let sp = 'ca';
       const SP_KEEP = /^(spectre|spectres)$/;                          // the Spectre tile is a name
-      const SP_PHRASES = ['Open Government Licence'];                   // printed word for word
+      const SP_PHRASES = ['Open Government Licence', 'Parent Training and Information Center'];                   // printed word for word
       const OUR = /(col|neighb|harb|behavi|fav|flav|hon|lab|hum|rum|vap|od|arm|parl|sav|vig|endeav|splend|clam|rig|ard|ferv)our/;
       const RE_ER = /(cent|met|lit|mit|theat|fib|calib|somb|lust|sab|meag)re(s|d|ing|line|lines)?$/;
       const LL = /^(travel|label|model|cancel|level|fuel|signal|total|channel|tunnel|petal|spiral|panel|pencil|jewel|dial|funnel|quarrel|counsel|marshal|shovel|tassel|bevel|chisel|enamel|equal|marvel|parcel|pedal|rival|stencil|swivel|towel|tinsel|duel|barrel|grovel|initial|kernel|refuel|remodel|relabel)l(ed|ing|er|ers|or|ors)$/;
