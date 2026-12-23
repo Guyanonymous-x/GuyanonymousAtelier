@@ -22,6 +22,7 @@ The lists of templates and patterns now start folded, in the list at the left an
 - **Rivers:** the names are much smaller and follow the river, about 1 mm from the line and never more than 2 mm. The French and Spanish maps no longer print English names such as "Athabasca River".
 - **English names on the English maps:** Lake Saint-Jean, Gouin Reservoir, Quebec and Quebec City, where the maps had Lac Saint-Jean, Réservoir Gouin and Québec. The French maps keep the French names.
 - **Map of Canada** (389): Newfoundland was cut off at the edge. The whole country is now on the page.
+- **Map of the United States to label** (392): with "Names and capitals", the 101 answer lines were squeezed beside the map and ran into each other. The answer lines now have a page of their own, with room to write, and the map is larger. The answer key is the third page. On the French and Spanish pages of 391 and 392, the heading of the word bank no longer runs into the first word.
 
 ## Other corrections
 - **Conversion tables** (1040): to turn inches of mercury into kilopascals, multiply by 3 and add a little. The page said divide. The shoe sizes have a new note on where the numbers come from (the standard ISO/TS 19407) and how sizes for men and women differ.

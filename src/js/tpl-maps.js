@@ -978,13 +978,14 @@
         if (key) { let s = h * 0.5; while (s > 1.6 && g.textWidth(it.ans, s) > w - 2 - px) s -= 0.1; g.text(it.ans, x + px + (w - px) / 2, y + h / 2, { size: s, bold: true, align: 'center', base: 'middle', c: KEYC }); }
         else if (mode === 'letter') g.text(it.ans[0], x + px + 1.4, y + h / 2, { size: h * 0.5, base: 'middle', c: '#9a9a9a' });
       }
+      const bankX = g => Math.max(22, g.textWidth('Word bank', 2.9) * 1.1 + 6); // the words start after the heading, which is longer in French and Spanish
       function wordBank(g, P, A, y, words, seed) {
         const r = makeRng(seed), w = words.slice(); for (let i = w.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [w[i], w[j]] = [w[j], w[i]]; }
         g.rect(A.x, y, A.w, A.y + A.h - y - 4, { c: '#888888', w: 0.25 });
         g.text('Word bank', A.x + 2, y + 3.6, { size: 2.9, bold: true, c: P.textCol });
-        let x = A.x + 22, yy = y + 3.6; w.forEach(t => { const tw = g.textWidth(t, 2.8) + 5; if (x + tw > A.x + A.w - 2) { x = A.x + 22; yy += 4.2; } g.text(t, x, yy, { size: 2.8, c: P.textCol }); x += tw; });
+        const x0 = A.x + bankX(g); let x = x0, yy = y + 3.6; w.forEach(t => { const tw = g.textWidth(t, 2.8) + 5; if (x + tw > A.x + A.w - 2) { x = x0; yy += 4.2; } g.text(t, x, yy, { size: 2.8, c: P.textCol }); x += tw; });
       }
-      const bankH = (g, words, A) => { let x = 22, rows = 1; words.forEach(t => { const tw = g.textWidth(t, 2.8) + 5; if (x + tw > A.w - 2) { x = 22; rows++; } x += tw; }); return rows * 4.2 + 6; };
+      const bankH = (g, words, A) => { const x0 = bankX(g); let x = x0, rows = 1; words.forEach(t => { const tw = g.textWidth(t, 2.8) + 5; if (x + tw > A.w - 2) { x = x0; rows++; } x += tw; }); return rows * 4.2 + 6; };
       const WS = [pSel('include', 'Label', 'both', [['both', 'Names and capitals'], ['names', 'Names only'], ['capitals', 'Capitals only']]),
         pSel('boxMode', 'Answer boxes', 'blank', [['blank', 'Blank boxes'], ['letter', 'First letter shown (hint)'], ['numbers', 'Numbers with an answer list']]),
         pBool('wordBank', 'Word bank', false), pSel('mapStyle', 'Map style', 'outline', [['outline', 'Outline'], ['political', 'Coloured'], ['physical', 'Land and water']]),
@@ -992,13 +993,33 @@
         pSel('proj', 'Projection', 'auto', PROJ), pSel('scaleBar', 'Scale bar', 'km', [['off', 'Off'], ['km', 'Kilometres'], ['mi', 'Miles'], ['both', 'Kilometres and miles']]), pBool('north', 'North arrow', true), pBool('legend', 'Legend', true), pBool('key', 'Add an answer-key page', true)];
       const fixedStyle = P => Object.assign({}, P, { labels: 'none', caps: 'none', grat: false, labSize: 3, lakeNames: false });
 
+      const longList = (P, cfg) => !!cfg.lists && P.boxMode === 'numbers' && P.include === 'both';
+      /** The numbered answer list on a page of its own: two columns for the names, two for the capitals, with room to write. */
+      function answerPage(g, P, A, top, cfg, words, key) {
+        const all = cfg.items().map((it, i) => ({ n: i + 1, ans: it.ans, cap: it.cap })), low = words.length ? bankH(g, words, A) + 3 : 0, gap = 7, cw = (A.w - 3 * gap) / 4;
+        const parts = [all.filter(it => !it.cap), all.filter(it => it.cap)], rows = Math.max(...parts.map(list => Math.ceil(list.length / 2))), y0 = top + 7, lh = Math.min(7.5, (A.y + A.h - 5 - low - y0) / rows), s = Math.max(PT6, Math.min(3.2, lh * 0.55));
+        parts.forEach((list, k) => {
+          const x0 = A.x + k * 2 * (cw + gap), half = Math.ceil(list.length / 2);
+          g.text(cfg.lists[k], x0, top + 4.5, { size: 3.6, bold: true, c: P.textCol });
+          list.forEach((it, i) => {
+            const x = x0 + (i < half ? 0 : cw + gap), yy = y0 + (i % half + 0.8) * lh;
+            g.text(`${it.n}.`, x + 6.5, yy, { size: s, align: 'right', c: P.textCol }); g.line(x + 8, yy + 0.5, x + cw, yy + 0.5, { c: P.ink, w: 0.2 });
+            if (key) g.text(it.ans, x + 9, yy - 0.4, { size: s, bold: true, c: KEYC });
+          });
+        });
+        if (words.length) wordBank(g, P, A, A.y + A.h - low + 1, words, 7);
+        return `${all.length} answers.`;
+      }
       function worksheet(g, P, A, pageIdx, cfg) {
-        const key = P.key && pageIdx === 1, Q = fixedStyle(P), id = P.proj === 'auto' ? 'lambert' : P.proj;
-        const top = header(g, P, A, keyTitle(P.mapTitle || cfg.title, key), P.showProj ? 'Projection: ' + PNAME[id] : '');
-        const numbered = P.boxMode === 'numbers', side = numbered ? 62 : 0;
+        // too many answers for the list beside the map (all states and capitals): the map has page 1 to itself, the list is page 2 and its key page 3
+        const listed = longList(P, cfg), listPage = listed && pageIdx > 0;
+        const key = P.key && pageIdx === (listed ? 2 : 1), Q = fixedStyle(P), id = P.proj === 'auto' ? 'lambert' : P.proj;
+        const top = header(g, P, A, keyTitle(P.mapTitle || cfg.title, key), P.showProj && !listPage ? 'Projection: ' + PNAME[id] : '');
+        const numbered = P.boxMode === 'numbers', side = numbered && !listed ? 62 : 0;
         cfg.views(Q, { x: A.x, y: top, w: A.w - side, h: A.h / 2 }, id); // provisional view, only to list the answers
-        const words = P.wordBank ? [...new Set(cfg.items().map(i => i.ans))] : [];
-        const bottom = 12 + (P.wordBank ? bankH(g, words, A) : 0);
+        const words = P.wordBank && (!listed || listPage) ? [...new Set(cfg.items().map(i => i.ans))] : [];
+        if (listPage) return answerPage(g, P, A, top, cfg, words, key);
+        const bottom = 12 + (words.length ? bankH(g, words, A) : 0);
         const F = { x: A.x, y: top, w: A.w - side, h: A.y + A.h - top - bottom };
         const views = cfg.views(Q, F, id); drawA1Views(g, Q, views, id); const items = cfg.items(), used = [];
         // markers
@@ -1006,7 +1027,7 @@
         items.forEach((it, i) => { it.num = i + 1; if (numbered) { it.w = it.h = 4.2; } });
         placeBoxes(views, items, used, P.boxMode).forEach(it => drawBox(g, P, it, key, P.boxMode));
         if (Q.rivers && Q.riverNames) riverNames(g, Q, views[0], used);
-        if (numbered) {
+        if (numbered && !listed) {
           const x = F.x + F.w + 4, lh = Math.min(7, (F.h - 6) / items.length);
           g.text('Answers', x, F.y + 3, { size: 3.2, bold: true, c: P.textCol });
           items.forEach((it, i) => { const yy = F.y + 6 + (i + 0.8) * lh; g.text(`${i + 1}.`, x, yy, { size: Math.max(PT6, Math.min(2.9, lh * 0.55)), c: P.textCol }); g.line(x + 6, yy + 0.5, A.x + A.w, yy + 0.5, { c: P.ink, w: 0.2 }); if (key) g.text(it.ans, x + 7, yy - 0.4, { size: Math.max(PT6, Math.min(2.9, lh * 0.55)), bold: true, c: KEYC }); });
@@ -1014,7 +1035,7 @@
         if (P.north) northArrow(g, views[0].proj, F);
         const leg = [['border', 'Coast and country border']].concat(P.a1Borders === false ? [] : [['a1', cfg.a1Label]], items.some(i => i.cap === 1) ? [['star', 'National capital']] : [], items.some(i => i.cap === 2) ? [['prov', cfg.capLabel]] : []);
         footer(g, P, A, F, views[0].proj, leg, [], P.scaleBar !== 'off');
-        if (P.wordBank) wordBank(g, P, A, A.y + A.h - bottom + 11, words, 7);
+        if (words.length) wordBank(g, P, A, A.y + A.h - bottom + 11, words, 7);
         return `${items.length} answers.`;
       }
 
@@ -1048,7 +1069,7 @@
           if (!window.d3) return 'Map library missing.';
           let views = null;
           return worksheet(g, P, A, pageIdx, {
-            title: 'United States: States and Capitals', a1Label: 'State border', capLabel: 'State capital',
+            title: 'United States: States and Capitals', a1Label: 'State border', capLabel: 'State capital', lists: ['States', 'Capital cities'],
             views: (Q, F, id) => (views = a1Views(Q, F, 'USA', P.proj)),
             items: () => {
               const out = [], viewOf = f => views.find(v => v.targets.includes(f)), fs = A1().filter(f => f.p.a3 === 'USA' && f.p.pc !== 'DC' && viewOf(f));
@@ -1056,12 +1077,12 @@
               if (P.include !== 'capitals') fs.slice().sort((a, b) => small(b) - small(a)).forEach(f => { const v = viewOf(f); out.push({ a: v.proj([f.p.lx, f.p.ly]), w: 21, h: 4, ans: f.p.n, rings: rings(v.proj, f), v }); });
               if (P.include !== 'names') {
                 out.push({ a: views[0].proj([-77.04, 38.9]), w: 30, h: 4.2, ans: 'Washington, D.C.', prefix: P.boxMode === 'numbers' ? '' : 'Capital:', cap: 1 });
-                MAPDATA.caps.filter(c => c.a3 === 'USA' && c.k === 1).forEach(c => { const f = fs.find(t => t.p.n === c.a1); if (!f) return; const v = viewOf(f); out.push({ a: v.proj([c.x, c.y]), w: 18, h: 3.8, ans: c.n, cap: 2, v }); });
+                MAPDATA.caps.filter(c => c.a3 === 'USA' && c.k === 1).forEach(c => { const f = fs.find(t => t.p.n === c.a1); if (!f) return; const v = viewOf(f); out.push({ a: v.proj([c.x, c.y]), w: 18, h: 3.8, ans: c.n.replace(/\s+/g, ' '), cap: 2, v }); });
               }
               return out;
             },
           });
-        }, { page: { orient: 'landscape', wScale: 0.75 }, pages: P => P.key ? 2 : 1 });
+        }, { page: { orient: 'landscape', wScale: 0.75 }, pages: P => (P.boxMode === 'numbers' && P.include === 'both' ? 2 : 1) + (P.key ? 1 : 0) });
 
       /* 393 one province, territory or state */
       defTemplate(393, 'province-labelling', 'Province, territory or state labelling worksheet', CAT,
