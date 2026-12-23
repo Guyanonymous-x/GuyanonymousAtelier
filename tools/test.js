@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)]
+// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)] [--part=2/8 (paper: every eighth setting of each template, from the second, so that a slow template can run in eight processes side by side; all parts together draw what one run draws)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -345,6 +345,8 @@ if (!only || only === 'paper') {
   let variants = 0;
   // V7: --range=600-679 draws only the templates numbered in that range (helpers test their own work quickly)
   const range = (process.argv.find(a => a.startsWith('--range=')) || '').slice(8).split('-').map(Number);
+  const share = (process.argv.find(a => a.startsWith('--part=')) || '--part=1/1').slice(7).split('/').map(Number);
+  if (!(share[0] >= 1 && share[0] <= share[1])) { console.error('--part must be like 2/8'); process.exit(2); }
   const drawIds = range.length === 2 ? ids.filter((id, i) => numbers[i] >= range[0] && numbers[i] <= range[1]) : ids;
   for (const id of drawIds) {
     const params = run(`TEMPLATES.find(t => t.id === ${JSON.stringify(id)}).params`);
@@ -363,7 +365,7 @@ if (!only || only === 'paper') {
       }
     }
     tries.push({ orient: 'landscape' }, { page: 'A6' }, { header: 'full', ruler: true, footer: true }, { units: 'in' });
-    for (const over of tries) {
+    for (const over of tries.filter((_, i) => i % share[1] === share[0] - 1)) {
       variants++;
       const what = `#${id} ${JSON.stringify(over)}`;
       errors.length = 0;

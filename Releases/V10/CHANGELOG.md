@@ -1,6 +1,17 @@
-# Guy's Atelier v10.0: changes
+# Guy's Atelier v10.1: changes
 
-Release file: `Guyanonymous_Atelier_v10.html`. It is one file and works offline. v9.3 stays in `Releases/V9/`.
+Release file: `Guyanonymous_Atelier_v10.html` (the same name as v10.0; download it again to update). It is one file and works offline.
+
+v10.1 corrects **help line details on some French and Spanish pages**. If you printed the pages below in French or Spanish from v10.0, please print them again.
+
+- **French, Kids Help Phone (Jeunesse, J'écoute):** the word to text to 686868 is **PARLER**. Hack Your Brain (1032) and Mental health: understanding and support (1035) said CONNECT, which is the English word.
+- **Spanish, Crisis Text Line (United States):** the word to text to 741741 is **AYUDA**. Mental health: understanding and support (1035) said HOME, which is the English word.
+- **French, Hope for Wellness:** the French website is espoirpourlemieuxetre.ca.
+- Every help line number, text word and website in the atelier was looked up again on the organization's own page on December 22, 2026.
+
+# v10.0: changes
+
+v10.0 is one file and works offline. v9.3 stays in `Releases/V9/`.
 
 v10 puts everything into **one library**. Before, plates, lessons, generators and templates each had their own list, and some things were in two places.
 

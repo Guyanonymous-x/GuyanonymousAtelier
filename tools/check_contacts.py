@@ -6,7 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOT_PAGES = ('P.net', 'w3.org', 'purl.org', 'daisy.org/ns', 'inkscape.org/namespaces', 'one.net', 'sport.net')     # names of file formats, not pages to visit
 NUMBER_PAGES = ['https://poisoncenters.org/', 'https://infopoison.ca/', 'https://www2.gov.bc.ca/gov/content/safety/public-safety/protecting-children/reporting-child-abuse', 'https://www.hopeforwellness.ca/', 'https://nedic.ca/', 'https://anad.org/get-support/eating-disorders-helpline/', 'https://kidshelpphone.ca/need-help-now-text-us/', 'https://jeunessejecoute.ca/', 'https://www.childhelphotline.org/', 'https://www.loveisrespect.org/', 'https://www.crisistextline.org/', 'https://www.crisistextline.org/es/', 'https://www.childline.org.uk/', 'https://rapecrisis.org.uk/']
-SITE = re.compile(r'(?<![\w@.])(?:https?://)?(?:[A-Za-z0-9-]+\.)+(?:com|org|ca|net|edu|gov|io|uk)(?:/[\w./#%?=&-]*)?(?!\w|\.[a-z])')
+# a full address is taken with whatever ending it has (.nl, .org.za, .museum); a bare name only with a common ending
+SITE = re.compile(r'https?://(?:[\w-]+\.)+[a-z]{2,}(?::\d+)?(?:/[^\s"\'`<>\\|*{}$,;]*)?|(?<![\w@.])(?:https?://)?(?:[A-Za-z0-9-]+\.)+(?:com|org|ca|net|edu|gov|io|uk)(?:/[\w./#%?=&-]*)?(?!\w|\.[a-z])')
 PHONE = re.compile(r'(?<![\d.])(?:(?:1[- ])?\d{3}[- ]\d{3}[- ]\d{4}|0\d{3} (?:\d{3} )?\d{4})(?!\d)')
 TEXT_NO = re.compile(r'\b([A-Z]{4,}) (?:to|au|al) (\d{5,6})\b')
 
@@ -32,6 +33,7 @@ def main():
         text, short = open(name, encoding='utf-8').read(), os.path.relpath(name, ROOT)
         for found in SITE.finditer(text):
             address = found.group(0).rstrip('.')
+            if address.endswith(')') and '(' not in address: address = address.rstrip(').')
             if not any(part in address for part in NOT_PAGES) and re.match(r'(https?://)?[\w.-]*[a-z]{3,}', address, re.I): sites.setdefault(address, set()).add(short)
         for found in PHONE.finditer('' if short.endswith('library.js') else text): numbers.setdefault(re.sub(r'\D', '', found.group(0)), set()).add(short)
         for found in TEXT_NO.finditer(text): numbers.setdefault(found.group(1) + ' ' + found.group(2), set()).add(short)
@@ -43,7 +45,7 @@ def main():
     pages = [got[1] for got in pages if not isinstance(got, Exception)]
     for number in sorted(numbers):
         if ' ' in number: word, code = number.split(' '); seen = any(word in body and code in body for body in pages)
-        else: seen = any(re.sub('^1', '', number) in re.sub(r'[^\d]', '', body) for body in pages)
+        else: seen = any(re.sub('^1', '', number) in re.sub(r'[^\d]', '', body.replace('POISON-X', '7647669')) for body in pages)     # some print their number as letters
         bad += not seen; print('OK  ' if seen else 'FAIL', number, '' if seen else 'is not on the organization’s page; in ' + ', '.join(sorted(numbers[number])))
     print('\n%d addresses and %d numbers, %s' % (len(sites), len(numbers), 'ALL VALID' if not bad else str(bad) + ' TO LOOK AT')); return 1 if bad else 0
 

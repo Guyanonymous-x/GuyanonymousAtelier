@@ -1,10 +1,10 @@
-# Guy's Atelier v10.0
+# Guy's Atelier v10.1
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v10.html` from the [v10.0 release](../../releases/latest) (or `Releases/V10/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v10.html` from the [v10.1 release](../../releases/latest) (or `Releases/V10/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
