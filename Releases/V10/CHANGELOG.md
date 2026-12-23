@@ -77,7 +77,14 @@ Links, favourites, settings files, saved pages and notes from version 9 open the
 - **Arabic, Persian and Urdu:** the full stop, “!” and “?” stand at the left end, where the sentence ends.
 - **Lab report:** the conclusion box has its full height again.
 - **Turned, mirrored and plain-line drawings** print with the right line widths, and bold words take their true width.
+- **Numbers in French and Spanish:** each number is turned into the language's form once. In v9.3 some were turned twice, so the golden ratio read "1 618:1" instead of "1,618:1", and "0.707" read "0 707".
+- **Ready examples on the organizer sheets** (350 to 375) in French and Spanish print their words. In v9.3 some printed codes such as "*1,6".
+- **Help lines and sources:** every phone number was checked against the organization's own page in December 2026, and two source links that no longer worked were replaced.
 - Pages saved from the atelier now print the right version number. Before, they said 5.0.
 
 ## Languages
 Everything new is in English, French and Spanish. Fluent speakers have not checked the French and Spanish yet.
+
+- Dates, decimals, thousands, prices and plurals follow each language: "22 décembre 2026" and "1 245,50 $" in French, "22 de diciembre de 2026" in Spanish. The new sheets write Spanish decimals with a point, as in Mexico; the older sheets still use a comma.
+- **"I can say" cards** have a line that writes each phrase in English letters, so anyone can read it aloud.
+- Sheets about English itself, such as spelling and rhymes, keep their word lists in English on purpose. The word ladders print only in English.

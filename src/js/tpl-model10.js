@@ -131,7 +131,7 @@
       const box = (x, y, w, h, fill, r) => `<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" rx="${r == null ? 2 : r}" fill="${fill || 'none'}" stroke="${INK}" stroke-width=".4"/>`;
       const round = (x, y, r, fill, w) => `<circle cx="${num(x)}" cy="${num(y)}" r="${num(r)}" fill="${fill || 'none'}" stroke="${INK}" stroke-width="${w == null ? 0.4 : w}"/>`;
       const place = (x, y, body, s, turn) => `<g transform="translate(${num(x)} ${num(y)}) rotate(${num(turn || 0)}) scale(${s == null ? 1 : s})">${body}</g>`;
-      const fitSize = (s, most, wide, w) => Math.min(most, most * wide / Math.max(0.01, wideOf(s, most, w == null ? 700 : w)));
+      const fitSize = (s, most, wide, w) => Math.min(most, most * wide / Math.max(0.01, wideOf(shown(s), most, w == null ? 700 : w))); // measured in the language it is drawn in
       const lines = (x, y, wide, many, step) => Array.from({ length: many }, (_, i) => line(x, y + i * (step || 9), x + wide, y + i * (step || 9), 0.25, GREY)).join('');
       function flow(words, x, y, wide, size, weight, lead) {
         size = size || 4.8; weight = weight || 400; lead = lead || 1.42; let heavy = false;
