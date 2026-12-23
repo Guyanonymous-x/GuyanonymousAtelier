@@ -69,6 +69,10 @@ function collect() {
     if (code >= 0) {
       const more = /\/\* i18n-words: (\[.*?\]) \*\//.exec(src); if (more) JSON.parse(more[1]).forEach(s => { if (!map.has(s)) map.set(s, { f, line: 0 }); });
       for (const r of lexStrings(src.slice(code))) if (r.at != null && src.slice(code + r.at - 3, code + r.at) === 'TX(' && /\p{L}/u.test(r.s)) { const s = r.s.trim(); if (s && !map.has(s)) map.set(s, { f, line: r.line }); }
+      // and the ones inside a drawing's own text, which the reader above passes over; also every setting's label
+      const plain = s => s.replace(/\\(n|.)/g, (m, c) => (c === 'n' ? '\n' : c)).trim();
+      for (const m of src.slice(code).matchAll(/\bTX\('((?:[^'\\\n]|\\.)*)'/g)) { if (m[1].includes('\\u')) continue; const s = plain(m[1]); if (/\p{L}/u.test(s) && !map.has(s)) map.set(s, { f, line: 0 }); }
+      for (const m of src.slice(0, code).matchAll(/\bp(?:Sel|Bool|Int|Num|Text)\('[^']*', '((?:[^'\\\n]|\\.)*)'/g)) { const s = plain(m[1]); if (/\p{L}{2}/u.test(s) && !map.has(s)) map.set(s, { f, line: 0 }); }
       src = src.slice(0, code);
     }
     for (const r of lexStrings(src)) {

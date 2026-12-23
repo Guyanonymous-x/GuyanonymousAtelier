@@ -93,15 +93,17 @@
       // ---- the models' drawing kit: the same names and pieces, measured with the letters the Atelier prints ----
       const PW = 215.9, PH = 279.4, LEFT = 20, RIGHT = 201, WIDE = RIGHT - LEFT, MID = (LEFT + RIGHT) / 2, INK = '#1b2a41', GREY = '#8a96a8', PALE = '#e4ebf4', FACE = 'Atelier', NOTE = '#55627a';
       const num = v => +(+v).toFixed(2), bold = w => (w === 'bold' || +w >= 600);
-      const safe = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+      const safe = s => String(s).replace(/\u200b/g, '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
       const wideOf = (s, size, w) => KIT.tw(String(s), size, bold(w || 400));
       const GLUE = /(:\*\* ?|\*\*[.,:;]? ?|,? (?:and|or) |, |; |: | {2,}|\s*[•·+=]\s*|[.:;,!?]$)/;
+      // a word may mean something else on one sheet (the wing of a bee, not of a stage): the translation filed under "word|sheet" comes first there
+      let mine = ''; const own10 = s => (mine && I18N.cur !== 'en' && I18N.has(s + '|' + mine) ? s + '|' + mine : s), has10 = s => I18N.has(own10(s)), say10 = (s, ...a) => TX(own10(s), ...a);
       const listed10 = s => { // words the model also uses as keys, alone or as a list of nothing but such words
-        if (typeof s !== 'string' || I18N.cur === 'en' || !/\p{L}/u.test(s)) return s; if (I18N.has(s)) return TX(s); const lead = /^\*\*([^*]+?)([.:;,]?)\*\*( *)([^*]*)$/.exec(s); if (lead) return `**${I18N.has(lead[1]) ? TX(lead[1]) : lead[1]}${lead[2]}**${lead[3]}${listed10(lead[4])}`; // a list with a bold name in front
-        const many = /^([\d.,½¼¾\s]+\s)(\p{L}.*)$/u.exec(s); if (many && I18N.has(many[2])) return many[1] + TX(many[2]); // 16 flowers
+        if (typeof s !== 'string' || I18N.cur === 'en' || !/\p{L}/u.test(s)) return s; if (has10(s)) return say10(s); const lead = /^\*\*([^*]+?)([.:;,]?)\*\*( *)([^*]*)$/.exec(s); if (lead) return `**${has10(lead[1]) ? say10(lead[1]) : lead[1]}${lead[2]}**${lead[3]}${listed10(lead[4])}`; // a list with a bold name in front
+        const many = /^([\d.,½¼¾\s]+\s)(\p{L}.*)$/u.exec(s); if (many && has10(many[2])) return many[1] + say10(many[2]); // 16 flowers
         const p = s.split(GLUE); if (p.length < 2) return s;
-        const known = x => I18N.has(x) || I18N.has(x.trim()), words = p.filter((x, i) => !(i % 2) && /\p{L}/u.test(x)); if (!words.some(known) || !words.every(x => known(x) || x.trim().split(' ').length < 5)) return s;
-        return p.map((x, i) => (i % 2 ? (/^,? (and|or) $/.test(x) ? ' ' + TX(x.replace(/[, ]/g, '')) + ' ' : x) : I18N.has(x) ? TX(x) : /\p{L}/u.test(x) ? x.replace(x.trim(), TX(x.trim())) : x)).join('');
+        const known = x => has10(x) || has10(x.trim()), words = p.filter((x, i) => !(i % 2) && /\p{L}/u.test(x)); if (!words.some(known) || !words.every(x => known(x) || x.trim().split(' ').length < 5)) return s;
+        return p.map((x, i) => (i % 2 ? (/^,? (and|or) $/.test(x) ? ' ' + say10(x.replace(/[, ]/g, '')) + ' ' : x) : has10(x) ? say10(x) : /\p{L}/u.test(x) ? x.replace(x.trim(), say10(x.trim())) : x)).join('');
       };
       // the short name of a month or a day, from its full name in the page's language: juil. and not jui, which would also be June
       const shorts = {}, short10 = s => {
@@ -112,8 +114,8 @@
       // the braille dots of a letter with an accent, in French or Spanish braille
       const DOTS = { fr: { 'é': '123456', 'è': '2346', 'ê': '126', 'ë': '1246', 'à': '12356', 'â': '16', 'ç': '12346', 'î': '146', 'ï': '12456', 'ô': '1456', 'ù': '23456', 'û': '156', 'ü': '1256', 'œ': '246', '’': '3', "'": '3', '-': '36' }, es: { 'á': '12356', 'é': '2346', 'í': '34', 'ó': '346', 'ú': '23456', 'ü': '1256', 'ñ': '12456', '-': '36' }, en: { '-': '36', '’': '3', "'": '3' } };
       const dots10 = c => (DOTS[I18N.cur] || DOTS.en)[c] || '';
-      const TX10 = (s, ...a) => TX(s, ...a.map(listed10));
-      const shown = s => { s = String(s); return I18N.cur === 'en' || !/\p{L}/u.test(s) || I18N.has(s) ? TX(s) : listed10(s); }; // the words are in the page's language already, but for those the model also uses as keys; numbers take its decimal sign
+      const TX10 = (s, ...a) => say10(s, ...a.map(listed10));
+      const shown = s => { s = String(s); return I18N.cur === 'en' || !/\p{L}/u.test(s) || has10(s) ? say10(s) : listed10(s); }; // the words are in the page's language already, but for those the model also uses as keys; numbers take its decimal sign
       const say = (s, ...rest) => raw10(shown(s), ...rest);
       const raw10 = (s, x, y, size, w, anchor, fill) => `<text x="${num(x)}" y="${num(y)}" font-size="${num(size == null ? 4.8 : size)}" font-weight="${w || 400}" text-anchor="${anchor || 'start'}" fill="${fill || INK}">${safe(s)}</text>`;
       const draw1 = (d, w, fill, extra) => `<path d="${d}" fill="${fill || 'none'}" stroke="${INK}" stroke-width="${w == null ? 0.45 : w}" stroke-linecap="round" stroke-linejoin="round" ${extra || ''}/>`;
@@ -164,7 +166,7 @@
       // ---- a model at work ----
       const MODELS = {};
       function wake(M) { // the model's code with its panel, in the language in force
-        const lang = I18N.menu || I18N.cur, key = I18N.cur + ' ' + lang; if (M.live && M.live.key === key) return M.live;
+        mine = M.id; const lang = I18N.menu || I18N.cur, key = I18N.cur + ' ' + lang; if (M.live && M.live.key === key) return M.live;
         const root = new Node10('body'); read10(root, `<div class="controls">${M.panel}<button id="print"></button><button id="go"></button><button id="fresh"></button><span id="state"></span></div><main id="pages"></main>`);
         const spare = {}, byId = id => root.all.find(n => n.at.id === id) || (spare[id] = spare[id] || new Node10('span', { id })), live = { key, root, hold: false, last: null, lastKey: '' };
         const doc = { getElementById: byId, querySelector: s => (/\.page$/.test(s) ? byId('pages').sheets[0] || null : root.querySelector(s)), querySelectorAll: s => (/\.page$/.test(s) ? byId('pages').sheets : root.querySelectorAll(s)), createElement: t => (t === 'canvas' ? { getContext: penOf } : new Node10(t)), createElementNS: (ns, t) => new Shape10(t), addEventListener() {}, head: new Node10('head'), body: root, fonts: { ready: { then: () => {} }, load: () => ({ then: () => {} }) } };

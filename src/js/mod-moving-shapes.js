@@ -31,7 +31,7 @@ const CORNERED=SHAPES.filter(shape=>shape.length<=4);
 const bounds=points=>{const across=points.map(point=>point[0]),up=points.map(point=>point[1]);return[Math.min(...across),Math.min(...up),Math.max(...across),Math.max(...up)]};
 const inside=points=>{const [left,low,right,high]=bounds(points);return left>=-HALF&&low>=-HALF&&right<=HALF&&high<=HALF};
 const apart=(one,two,gap=0)=>{const first=bounds(one),second=bounds(two);return first[2]+gap<=second[0]||second[2]+gap<=first[0]||first[3]+gap<=second[1]||second[3]+gap<=first[1]};
-const plural=(many,word)=>`${many} ${word}${many===1?'':'s'}`;
+const plural=(many,word)=>`${many} ${word}${many===1?'':/^es/.test(locale10)&&/[^aeiou]$/.test(word)?'es':'s'}`;
 function turned([atX,atY],[midX,midY],degrees){const farX=atX-midX,farY=atY-midY;return degrees===90?[midX+farY,midY-farX]:degrees===180?[midX-farX,midY-farY]:[midX-farY,midY+farX]}
 // Turns are clockwise. Returns the first shape, the new shape and the words for the move.
 function task(kind,level,luck){for(let tries=0;tries<4000;tries++){const base=luck.pick(level===3?CORNERED:SHAPES),mirror=luck.next()<.5,quarter=luck.whole(0,3);let start=base.map(point=>mirror?[-point[0],point[1]]:point).map(point=>quarter?turned(point,[0,0],quarter*90):point);const moveX=luck.whole(-HALF,HALF),moveY=luck.whole(-HALF,HALF);start=start.map(([atX,atY])=>[atX+moveX,atY+moveY]);if(!inside(start))continue;let end,words,line=null,centre=null;
