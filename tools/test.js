@@ -245,7 +245,7 @@ if (!only || only === 'i18n') {
     if (n > 1) drawPaperPage(new VectorRecorder(), tpl, P, n - 1, {});
   };
   globalThis.__i18nCut = function (l, misses) {
-    const fold = s => ' ' + String(s).toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim() + ' ', cut = s => fold(String(s).replace(/[−$]*\\d[\\d\\u00a0.,]*/g, ' ')), t = I18N.table(l), own = [], english = [], asis = ['lw,P', 'πab', 'mv,Ft', 'kx', 'ρgV', '1,tan A', 'Maple Falls']; // formulas and a made-up town
+    const fold = s => ' ' + String(s).toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim() + ' ', cut = s => fold(String(s).replace(/[−$]*\\d[\\d\\u00a0.,]*/g, ' ')), t = I18N.table(l), own = [], english = [], asis = ['πab', 'mv', 'kx', 'ρgV', 'Maple Falls']; // formulas and a made-up town
     for (const k in t) { own.push(cut(t[k])); if (t[k] !== k) english.push(cut(k)); }
     const there = own.join('|'), here = english.join('|');
     return misses.filter(s => { if (/§\\{|\\^/.test(s) || asis.includes(s)) return false; return s.split(/[.:;] /).some(one => { const f = cut(one); return !there.includes(f) || (here.includes(f) && f.trim().includes(' ')); }); });
@@ -305,7 +305,7 @@ if (!only || only === 'i18n') {
     return out;
   };`);
   const WRONG = {
-    en: /\b(maths|anticlockwise|center(s|ed|ing)?|catalog|gray|favorite|behavior|organis\w*|idealis\w*|normalis\w*|stylis\w*|summaris\w*)\b/i,
+    en: /\b(maths|anticlockwise|center(s|ed|ing)?|catalog|gray|favorite|behavior|organis(?!m)\w*|idealis\w*|normalis\w*|stylis\w*|summaris\w*)\b/i,
     'en-US': /\b(\w*colour\w*|\w*centre[sd]?|grey\w*|neighbour\w*|favourite\w*|harbour\w*|behaviour\w*|labelled|labelling|\w*metres?|catalogue|chequer\w*|practis(e|ed|ing)|maths|anticlockwise)\b/i,
     'en-GB': /\b(\w*color(?!ado)\w*|center(s|ed|ing)?|gray|favorite|behavior|organiz\w*|initializ\w*|labeled|catalog|counterclockwise)\b/i,
   };

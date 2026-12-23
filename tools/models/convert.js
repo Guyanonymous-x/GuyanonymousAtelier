@@ -1,5 +1,7 @@
 // Turns the working models (web pages that draw in millimetres) into sheets of the Atelier: src/js/mod-<name>.js
 //   node --expose-internals tools/models/convert.js <folder of the models> [name name ...]
+// Changes made in src/js/mod-*.js after a sheet was converted (dates through K.dated, own words of a sheet) are not in the models:
+// do not convert a finished sheet again; mend its mod-*.js.
 // tools/models/models.js says which models are sheets, with their number, section and grades, and the small repairs each needs.
 // The model's own drawing code is kept; its controls become settings, and its words are handed to TX for translation.
 // Each one is then drawn twice, the second time with every translated word marked: both must give the same page, and any
@@ -34,7 +36,7 @@ function runtime() {
   const marked = t => t.split(/(\{\d+\})/).map(p => (/^\{\d+\}$/.test(p) ? p : p.replace(/[\p{L}]+/gu, w => w + MARK))).join('');
   ctx.fill = (s, a) => s.replace(/\{(\d+)\}/g, (m, i) => { if (i > a.length) return m; const v = a[i - 1] == null ? '' : String(a[i - 1]); return ctx.spies.mark && ctx.spies.dual.has(v) ? marked(v) : v; });
   ctx.TX = (s, ...a) => { s = String(s); const t = !ctx.spies.mark ? s : marked(s); return a.length ? ctx.fill(t, a) : t; };
-  ctx.I18N = { get cur() { return ctx.spies.mark ? 'xx' : 'en'; }, get menu() { return ctx.spies.mark ? 'xx' : 'en'; }, has: s => ctx.spies.mark && ctx.spies.dual.has(s), mark: s => s };
+  ctx.I18N = { get cur() { return ctx.spies.mark ? 'xx' : 'en'; }, get menu() { return ctx.spies.mark ? 'xx' : 'en'; }, has: s => ctx.spies.mark && ctx.spies.dual.has(s), mark: s => s, withNumbers: (how, fn) => fn() };
   ctx.pdfTextWidth = s => { let t = 0; for (const c of String(s)) t += c === MARK ? 0 : /[ilj.,'’|!:;]/.test(c) ? 260 : /[mwMW@—]/.test(c) ? 860 : /[A-Z0-9]/.test(c) ? 640 : c === ' ' ? 278 : 530; return t; };
   ctx.METRIC = new Proxy({}, { get: () => () => '' }); ctx.pSel = ctx.pBool = ctx.pInt = ctx.pText = ctx.pNum = () => ({}); ctx.TAU = 2 * Math.PI; ctx.DEG = Math.PI / 180; ctx.SK = {}; ctx.templateDefaults = t => Object.fromEntries(t.params.map(p => [p.k, p.def])); ctx.defTemplate = (n, id, name, cat, desc, params, draw, extra) => made.push(Object.assign({ n, id, name, cat, desc, params, draw }, extra));
   const names = t => (ctx.spies.mark ? marked(t) : t), old = Date.prototype.toLocaleDateString; ctx.Intl = Object.assign(Object.create(Intl), { DateTimeFormat: class { constructor(...a) { this.f = new Intl.DateTimeFormat(...a); } format(d) { return names(this.f.format(d)); } formatToParts(d) { return this.f.formatToParts(d); } } });
@@ -134,7 +136,7 @@ function convertCode(code, name, T, words, dual, ids) {
       if (n.type === 'CallExpression' && /^toLocale(Date|Time)?String$/.test(calleeName(n.callee)) && n.arguments[0]) list.push([n.arguments[0].start, n.arguments[0].end, 'locale10']);
       if (n.type === 'CallExpression' && /^(join|replaceAll)$/.test(calleeName(n.callee)) && n.arguments.length) { const last = n.arguments[n.arguments.length - 1], m = typeof last.value === 'string' && /^(,? )(and|or) $/.exec(last.value); if (m && T.lang !== 'en') { texts.add(m[2]); list.push([last.start, last.end, `' ' + TX('${m[2]}') + ' '`]); } }
       // a helper that breaks a line of words into rows gets the words in the page's language first
-      if (/Function/.test(n.type) && n.body.type === 'BlockStatement' && n.params.some(p => p.type === 'Identifier' && p.name === 'words') && /\.split\(/.test(code.slice(n.start, n.end))) list.push([n.body.start + 1, n.body.start + 1, 'if(typeof words===\'string\')words=inLang(words);']);
+      if (/Function/.test(n.type) && n.body.type === 'BlockStatement' && n.params.some(p => p.type === 'Identifier' && p.name === 'words') && /\.split\(/.test(code.slice(n.start, n.end))) list.push([n.body.start + 1, n.body.start + 1, 'const say=typeof words===\'string\'?K.said:K.say;if(typeof words===\'string\')words=inLang(words);']);
       const flat = n.type === 'Literal' && typeof n.value === 'string' ? n.value : n.type === 'TemplateLiteral' && !n.expressions.length ? n.quasis[0].value.cooked : '';
       if (T.book && /(^|\n)@[a-z]/.test(flat)) return false; // the book's own text is cut by the model
       if (/[|\n]/.test(flat.trim()) && !MARKUP.test(flat) && !(parent && parent.type === 'TaggedTemplateExpression') && !partOf(n, parent && parent.type === 'MemberExpression' && parent.object === n ? { type: 'x' } : parent, trail)) { const made = cells(n, flat); if (made) list.push([n.start, n.end, made]); return false; }
@@ -154,7 +156,7 @@ function convertCode(code, name, T, words, dual, ids) {
   live.forEach(st => visit(st, [null], edits));
   // while the panel is being set, nothing is drawn
   live.forEach(st => { if (st.type === 'FunctionDeclaration' && st.id.name === entry) cut(st.body.start + 1, st.body.start + 1, 'if(held10())return;'); });
-  const body = apply(code, edits, 0).replace(/\n{3,}/g, '\n\n').replace(/^\s*;+\s*$/gm, '').trim();
+  const body = apply(code, edits, 0).split('split(/(\\s+)/)').join('split(/([ \\n\\t]+)/)').replace(/\n{3,}/g, '\n\n').replace(/^\s*;+\s*$/gm, '').trim();
   return { body, entry, seeded, texts, freshDoes, loose, keyish };
 }
 

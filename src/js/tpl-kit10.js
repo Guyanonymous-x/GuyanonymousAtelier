@@ -132,6 +132,57 @@
         };
         walk(root, [1, 0, 0, 1, 0, 0]); if (!all.length) return { x: 0, y: 0, width: 0, height: 0 }; const [x0, y0, x1, y1] = spread([all]); return { x: x0, y: y0, width: x1 - x0, height: y1 - y0 };
       }
+      // A page in a longer language: a label that runs into its neighbour or off the paper gets smaller letters, and a page that
+      // became too long is drawn a little smaller. Running text (data-flow) is never squeezed.
+      const nextText = (body, from) => { const k = body.slice(from).search(/<text\b/); return k < 0 ? -1 : from + k; };
+      function fit(body, W, H) {
+        const { root } = parse(body), all = [], words = [], sides = []; let deep = 0; (function number(n) { if (n.tag === 'text') { n.nth = all.length; all.push(n); } n.kids.forEach(number); })(root);
+        const boxOf = q => { const w = q.w * q.k, x = q.x - (q.by === 'middle' ? w / 2 : q.by === 'end' ? w : 0); q.x0 = x; q.x1 = x + w; q.y0 = q.y - q.z * q.k * (/[\p{Lu}\d]|[bdfhklt]/u.test(q.s) ? 0.7 : 0.5); q.y1 = q.y; return q; };
+        const walk = (n, m) => {
+          if (['defs', 'clipPath', 'pattern', 'linearGradient', 'radialGradient', 'use', 'image'].includes(n.tag) || /display:\s*none/.test(n.at.style || '') || n.at['clip-path']) return; m = moved(m, n.at.transform);
+          if (n.tag === 'g' || n.tag === 'svg') { n.kids.forEach(k => walk(k, m)); return; }
+          if (n.tag !== 'text') { if (n.at.stroke !== 'none' || n.at.fill !== 'none') outline(n, m).forEach(r => r.forEach((p, i) => { if (p[1] > deep) deep = p[1]; const o = r[i - 1]; if (o && Math.abs(o[0] - p[0]) < 0.05 && Math.abs(o[1] - p[1]) > 3 && n.at.stroke !== 'none') sides.push([p[0], Math.min(o[1], p[1]), Math.max(o[1], p[1])]); })); return; }
+          const s = (n.text || '').trim(), z = +n.at['font-size'] || 10, x = +(n.at.x || 0), y = +(n.at.y || 0), X = m[0] * x + m[2] * y + m[4], Y = m[1] * x + m[3] * y + m[5]; if (!s) return;
+          if (Math.abs(m[1]) > 1e-6 || Math.abs(m[2]) > 1e-6 || m[0] < 0 || m[3] < 0) return; // a turned word is left as it is
+          words.push(boxOf({ n, s, z: z * m[0], w: KIT.tw(s, z, +(n.at['font-weight'] || 400) >= 600) * m[0], x: X, y: Y, by: n.at['text-anchor'] || 'start', k: 1, flow: n.at['data-flow'] != null || !!n.at['paint-order'], over: !!n.at['paint-order'] }));
+        };
+        walk(root, [1, 0, 0, 1, 0, 0]);
+        // the page number or the line at the foot stays where it is: only what stands above it is drawn smaller
+        const last = Math.max(-1, ...words.filter(q => q.flow).map(q => q.n.nth)), feet = words.filter(q => !q.flow && q.y > H - 14 && q.n.nth > last && q.n.nth >= all.length - 3), foot = feet.length ? Math.min(...feet.map(q => q.y0)) : 0;
+        if (foot && words.some(q => q.flow && q.y1 > foot - 0.5 && q.y1 < H * 1.25)) {
+          const first = Math.min(...feet.map(q => q.n.nth)); let at = -1; for (let i = 0; i <= first; i++) at = nextText(body, at + 1); const over = body.slice(0, at), under = body.slice(at), many = re => (over.match(re) || []).length;
+          if (many(/<g\b/g) === many(/<\/g>/g)) { const long = Math.max(...words.filter(q => !feet.includes(q)).map(q => q.y1), deep < H * 1.25 ? deep : 0), k = Math.max(0.8, (foot - 2) / long); fit.pages = (fit.pages || 0) + 1; return fit(`<g transform="translate(${num(W * (1 - k) / 2)} 0) scale(${+k.toFixed(4)})">${over}</g>`, W, H) + under; }
+        }
+        words.sort((a, b) => a.y - b.y);
+        const least = 0.55, gap = 1, room = (q, side, edge) => { // how much of its size a label can keep when its end on this side must stay before the edge
+          if (q.flow) return 0; const w = q.x1 - q.x0; if (side > 0) return q.by === 'start' ? (edge - q.x0) / w : q.by === 'middle' ? 2 * (edge - q.x) / w : 0; return q.by === 'end' ? (q.x1 - edge) / w : q.by === 'middle' ? 2 * (q.x - edge) / w : 0;
+        };
+        const small = (q, k) => { if (k >= 1) return true; if (k * q.k < least) return false; q.k *= k; boxOf(q); return true; };
+        words.forEach(q => { if (q.x1 > W - 3) small(q, room(q, 1, W - 7)); if (q.x0 < 3) small(q, room(q, -1, 7)); });
+        // a label that runs over the side of its box or its column ends before it
+        words.forEach(q => {
+          if (q.over || !/\p{L}{3}/u.test(q.s)) return; const mid = (q.y0 + q.y1) / 2, over = [...new Set(sides.filter(v => v[0] > q.x0 + 0.4 && v[0] < q.x1 - 0.2 && v[1] < mid && v[2] > mid).map(v => Math.round(v[0] * 5) / 5))]; if (!over.length || over.length > 2) return;
+          const flow = q.flow; q.flow = false; // one long word in a narrow column too
+          const right = over.filter(x => q.by !== 'middle' || x > q.x + 0.6), left = over.filter(x => q.by !== 'middle' || x < q.x - 0.6);
+          if (q.by !== 'end' && right.length) small(q, room(q, 1, Math.min(...right) - 0.8)); if (q.by !== 'start' && left.length) small(q, room(q, -1, Math.max(...left) + 0.8)); q.flow = flow;
+        });
+        for (let turn = 0; turn < 4; turn++) {
+          let met = 0;
+          for (let i = 0; i < words.length; i++) for (let j = i + 1; j < words.length; j++) {
+            let a = words[i], b = words[j]; if (b.y - b.z > a.y + 0.1 && b.y0 > a.y1) { if (b.y - a.y > 14) break; continue; }
+            if (Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0) < 0.3 || Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) < 0.4 || a.s === b.s) continue;
+            if (a.x0 + a.x1 > b.x0 + b.x1) [a, b] = [b, a]; met++;
+            const one = room(a, 1, b.x0 - gap), two = room(b, -1, a.x1 + gap);
+            if (a.by === 'start' && b.by === 'end' && !a.flow && !b.flow) { const k = (b.x1 - a.x0 - gap) / (a.x1 - a.x0 + b.x1 - b.x0); if (k > 0) { small(a, k); small(b, k); } } else if (one >= two) small(a, one); else small(b, two);
+          }
+          if (!met) break;
+        }
+        const less = {}; words.forEach(q => { if (q.k < 0.999) less[q.n.nth] = q.k; }); fit.less = words.filter(q => q.k < 0.8).map(q => q.s + ' ' + q.k.toFixed(2)); let nth = -1, out = body;
+        if (Object.keys(less).length) out = out.replace(/<text\b[^>]*>/g, m => { nth++; return less[nth] ? m.replace(/font-size="([\d.]+)"/, (all, z) => `font-size="${+(z * less[nth]).toFixed(3)}"`) : m; });
+        const low = Math.max(0, ...words.map(q => q.y1)), end = low > H - 5 ? Math.max(low, deep < H * 1.25 ? deep : 0) : deep > H + 0.3 && deep < H * 1.25 ? deep : 0;
+        if (end) { const k = Math.max(0.8, (H - 7) / end); out = `<g transform="translate(${num(W * (1 - k) / 2)} 0) scale(${+k.toFixed(4)})">${out}</g>`; fit.pages = (fit.pages || 0) + 1; }
+        return out;
+      }
       function put(g, text, x, y, s) { // draws a piece with its 0,0 at x,y, s times as large
         const { root, ids } = parse(text);
         // a fill that is a pattern (its tile, set side by side) or a gradient (64 bands, each over the one before, so that it stays lines and shapes in a PDF)
@@ -171,5 +222,5 @@
         const [from, to] = page.frame || [LEFT, RIGHT], s = Math.min(A.w / (to - from), A.h / (LOW - TOP)); put(g, page.body + (n ? say(n, MID, LOW, 3.8, 400, 'middle', '#55627a') : ''), A.x + (A.w - (to - from) * s) / 2 - from * s, A.y - TOP * s, s); return page;
       }
       const PAGE = { mt: 8.5, mb: 8.5, ml: 17.4, mr: 17.4 };
-      return { raw, INK, GREY, PALE, LEFT, RIGHT, WIDE, MID, num, widthOf, say, draw, line, box, round, dot, place, fitSize, rules, flow, Page, table, clock, starAt, chance, put, extent, show, safe, PAGE };
+      return { raw, INK, GREY, PALE, LEFT, RIGHT, WIDE, MID, num, widthOf, say, draw, line, box, round, dot, place, fitSize, rules, flow, Page, table, clock, starAt, chance, put, extent, fit, show, safe, PAGE };
     })();

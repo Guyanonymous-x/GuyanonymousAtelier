@@ -117,7 +117,7 @@
         wrap.querySelector('input').addEventListener('input', e => paperChange(tpl, p.k, e.target.value, false));
       } else if (p.type === 'text') {
         wrap.innerHTML = `<div class="pp-label"><span>${escapeXML(p.label)}</span></div>`;
-        const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? TX(v) : v); t.setAttribute('aria-label', p.label); // an untouched default is shown in the app's language
+        const t = document.createElement(p.multi ? 'textarea' : 'input'); if (p.multi) { t.rows = 5; t.style.width = '100%'; t.style.resize = 'vertical'; } else t.type = 'text'; t.className = 'pp-text'; t.value = v == null ? '' : (v === p.def && !tpl.lang ? I18N.asTyped(v) : v); t.setAttribute('aria-label', p.label); // an untouched default is shown in the app's language
         t.addEventListener('input', () => paperChange(tpl, p.k, t.value, false));
         wrap.appendChild(t);
       } else if (p.type === 'photo') { // V10: a picture from this computer, kept only until the Atelier is closed

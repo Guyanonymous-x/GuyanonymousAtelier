@@ -410,7 +410,7 @@
           let Q = null;
           for (const p of tpl.params) {
             if (p.type !== 'text' || typeof p.def !== 'string' || !p.def || P[p.k] !== p.def) continue;
-            const t = TX(p.def);
+            const t = I18N.asTyped(p.def);
             if (t !== p.def) { Q = Q || Object.assign({}, P); Q[p.k] = t; keepTyped(t); }
           }
           if (Q) P = Q;
@@ -446,7 +446,7 @@
       let local = (pageIdx || 0) % own, Q = P;
       if (shows) {
         if (local) local--; else { // the sheet with its first settings, filled in
-          Q = Object.assign({}, P); const D = templateDefaults(tpl); tpl.params.forEach(p => { Q[p.k] = p.type === 'text' && typeof p.def === 'string' ? TX(p.def) : D[p.k]; });
+          Q = Object.assign({}, P); const D = templateDefaults(tpl); tpl.params.forEach(p => { Q[p.k] = p.type === 'text' && typeof p.def === 'string' ? I18N.asTyped(p.def) : D[p.k]; });
           g.ex = exampleTexts(tpl, P.pgExample); g.text('Example', A.x + A.w, A.y - 2, { size: 4, bold: true, italic: true, align: 'right', c: EXAMPLE_INK });
         }
       }

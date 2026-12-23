@@ -26,6 +26,7 @@
       let track = null; const overs = new Set();  // the self-test collects the strings it could not translate here
       const memo = { fr: new Map(), es: new Map() };
       const outs = { en: new Set(), fr: new Set(), es: new Set() };  // text already in the language (T's results, wrapped lines): left as it is
+      let ownNumbers = null; const memoOwn = { fr: new Map(), es: new Map() };  // a sheet that writes its own numbers says here how the rest are written
       let raw = 0;       // while above 0, T leaves text alone (code measuring text that is already translated)
       const rev = {};    // translation -> English, per language
       const pats = {};   // compiled patterns, per language
@@ -47,10 +48,17 @@
           let H = +h % 12; const pm = /^p/i.test(ap); if (pm) H += 12;
           return l === 'fr' ? `${H}${NBSP}h${NBSP}${mi}` : `${h}:${mi}${NBSP}${pm ? 'p.' : 'a.'}${NBSP}m.`;
         });
+        if (ownNumbers) return ownNumbers(s, l);
         return s.replace(NUM, (m, pre, int, dec) => {
           const i2 = int.includes(',') ? int.replace(/,/g, NBSP) : (int.length > 4 && !dec ? int : int);
           return pre + i2 + (dec ? ',' + dec.slice(1) : '');
         });
+      }
+      // A translation keeps the numbers its translator wrote (1,618 for 1.618, never 1 618). Only a number left as the English has it is turned.
+      const TOKEN = /\d+(?:[.,]\d+)+/g;
+      function fromTable(s, l) {
+        const v = table(l)[s]; if (!/\d[.,]\d/.test(v) || ownNumbers && l === 'es') return v; const there = new Set(s.match(TOKEN) || []);
+        return v.replace(TOKEN, m => (there.has(m) && (/^\d+\.\d+$/.test(m) || /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(m)) ? localNum(m, l) : m));
       }
       function fill(tr, args, l) {
         return tr.replace(/\{(\d+)\}/g, (m, i) => { const a = args[+i - 1]; return a == null ? '' : (typeof a === 'number' ? localNum(String(a), l) : look(String(a), l, 1).s); });
@@ -79,11 +87,11 @@
       // look up one string; returns {s, hit}
       function look(s, l, depth) {
         const t = table(l);
-        if (t[s] != null) return { s: t[s], hit: true };
+        if (t[s] != null) return { s: fromTable(s, l), hit: true };
         const core = s.trim();
         if (!core || !/[A-Za-z]{2}/.test(core)) return { s: localNum(s, l), hit: true };
         if (core !== s) { const r = look(core, l, depth); return { s: s.slice(0, s.indexOf(core)) + r.s + s.slice(s.indexOf(core) + core.length), hit: r.hit }; }
-        if (reverse(l).has(s) || outs[l].has(s) || kept.has(s) || keptEn.has(s)) return { s, hit: true };
+        if (reverse(l).has(s) || !ownNumbers && outs[l].has(s) || kept.has(s) || keptEn.has(s)) return { s, hit: true };
         if (/^([A-Z])([a-z])$/.test(s) && s[0].toLowerCase() === s[1]) return { s, hit: true }; // a letter pair on an alphabet strip ("Aa")
         const bm = /^(•\s+)(.+)$/s.exec(s); // a bullet in front
         if (bm) { const r = look(bm[2], l, depth + 1); return { s: bm[1] + r.s, hit: r.hit }; }
@@ -219,17 +227,17 @@
         const l = cur;
         if (l === 'en') { const p = spell(s); return args.length ? p.replace(/\{(\d+)\}/g, (m, i) => (args[+i - 1] == null ? '' : String(args[+i - 1]))) : p; }
         if (raw) return args.length ? s.replace(/\{(\d+)\}/g, (m, i) => (args[+i - 1] == null ? '' : String(args[+i - 1]))) : s;
-        if (args.length) { const t = table(l); const r = fill(t[s] != null ? t[s] : s, args, l); outs[l].add(r); return r; }
-        if (outs[l].has(s) || kept.has(s) || keptEn.has(s)) return s;
-        const mm = memo[l];
+        if (args.length) { const t = table(l); const r = fill(t[s] != null ? t[s] : s, args, l); if (!ownNumbers) outs[l].add(r); return r; }
+        if (ownNumbers ? table(l)[s] == null && (kept.has(s) || keptEn.has(s)) : outs[l].has(s) || kept.has(s) || keptEn.has(s)) return s; // a sheet with its own numbers keeps its own list of what it has translated
+        const mm = (ownNumbers ? memoOwn : memo)[l];
         let r = mm.get(s);
         if (r === undefined) {
           const o = look(s, l, 0);
           if (!o.hit && track && /[A-Za-z]{2}/.test(s) && !isKnown(s)) track.add(s);
-          r = localNum(o.s, l);
+          r = o.s;
           if (mm.size > 30000) { mm.clear(); outs[l].clear(); }
           mm.set(s, r);
-          outs[l].add(r);
+          if (!ownNumbers) outs[l].add(r);
         }
         return r;
       }
@@ -245,6 +253,9 @@
       };
       function ordinal(k, en) { return cur === 'en' || !ORD[cur] ? en(k) : mark(ORD[cur](k)); }
       // runs fn with T switched off (for measuring and splitting text that is already translated)
+      // the first text of a box the user types in: a sheet reads its numbers (Lesson: *1.6), so they stay as they are typed
+      function asTyped(s) { const v = cur !== 'en' && !raw ? table(cur)[s] : null; return v == null ? T(s) : mark(v); }
+      function withNumbers(how, fn) { const was = ownNumbers; ownNumbers = how; try { return fn(); } finally { ownNumbers = was; } }
       function rawRun(fn) { raw++; try { return fn(); } finally { raw--; } }
       // marks text (a string, or an array of strings) as already in the language in force
       function mark(x) {
@@ -372,7 +383,7 @@
         watch();
       }
       return {
-        T, has, withLang, rawRun, mark, keep, wrapper, addNames, ordinal, setLang, onChange, start, langName, num, time, date, isoDate, LANGS, typedWords,
+        T, has, withLang, withNumbers, asTyped, rawRun, mark, keep, wrapper, addNames, ordinal, setLang, onChange, start, langName, num, time, date, isoDate, LANGS, typedWords,
         get lang() { return ui; }, get cur() { return cur; }, get menu() { return menu; }, get spelling() { return sp; },
         // the self-test draws in each English spelling
         setSpelling(v) { sp = v; },

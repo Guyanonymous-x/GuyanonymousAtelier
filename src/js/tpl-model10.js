@@ -93,11 +93,18 @@
       // ---- the models' drawing kit: the same names and pieces, measured with the letters the Atelier prints ----
       const PW = 215.9, PH = 279.4, LEFT = 20, RIGHT = 201, WIDE = RIGHT - LEFT, MID = (LEFT + RIGHT) / 2, INK = '#1b2a41', GREY = '#8a96a8', PALE = '#e4ebf4', FACE = 'Atelier', NOTE = '#55627a';
       const num = v => +(+v).toFixed(2), bold = w => (w === 'bold' || +w >= 600);
-      const safe = s => String(s).replace(/\u200b/g, '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
-      const wideOf = (s, size, w) => KIT.tw(String(s), size, bold(w || 400));
+      const safe = s => String(s).replace(/[\u200b\u2060]/g, '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+      const wideOf = (s, size, w) => KIT.tw(String(s).replace(/\u2060/g, ''), size, bold(w || 400));
       const GLUE = /(:\*\* ?|\*\*[.,:;]? ?|,? (?:and|or) |, |; |: | {2,}|\s*[•·+=]\s*|[.:;,!?]$)/;
       // a word may mean something else on one sheet (the wing of a bee, not of a stage): the translation filed under "word|sheet" comes first there
-      let mine = ''; const own10 = s => (mine && I18N.cur !== 'en' && I18N.has(s + '|' + mine) ? s + '|' + mine : s), has10 = s => I18N.has(own10(s)), say10 = (s, ...a) => TX(own10(s), ...a);
+      let mine = ''; const own10 = s => (mine && I18N.cur !== 'en' && I18N.has(s + '|' + mine) ? s + '|' + mine : s), has10 = s => I18N.has(own10(s)), say10 = (s, ...a) => given(held(TX(own10(s), ...a)));
+      // what this sheet has translated already, so that a word is never translated twice (« Place » is an order in French and « Lieu » the English word place)
+      let gave = new Set(); const given = s => { if (I18N.cur !== 'en' && typeof s === 'string') gave.add(s); return s; };
+      // Numbers of these sheets. Latin American Spanish writes them as English does. French has a decimal comma, a space between the
+      // thousands and the dollar sign at the end. A number is turned once: \u2060, never drawn, follows a comma that is a decimal comma already.
+      const held = s => (I18N.cur === 'fr' && typeof s === 'string' ? s.replace(/(\d),(?=\d)/g, '$1,\u2060').replace(/\u2060\u2060+/g, '\u2060') : s);
+      const number10 = (s, l) => (l !== 'fr' ? s : s.replace(/(^|[^\w.,\u2060])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w]|\.\d)/g, (m, before, whole, part) => before + whole.replace(/,/g, '\u00a0') + (part ? ',\u2060' + part.slice(1) : '')).replace(/([+−–-]?)\$ ?(\d+(?:[,.\u00a0\u202f\u2060]+\d+)*)/g, '$1$2\u00a0$$').replace(/([\p{L}\d)»%*]):(?=[ \n]|\*\*|$)/gu, '$1\u00a0:'));
+      const own10n = fn => I18N.withNumbers(number10, () => { const was = Number.prototype.toLocaleString; if (I18N.cur === 'fr') Number.prototype.toLocaleString = function (...a) { return held(was.apply(this, a)); }; try { return fn(); } finally { Number.prototype.toLocaleString = was; } });
       const listed10 = s => { // words the model also uses as keys, alone or as a list of nothing but such words
         if (typeof s !== 'string' || I18N.cur === 'en' || !/\p{L}/u.test(s)) return s; if (has10(s)) return say10(s); const lead = /^\*\*([^*]+?)([.:;,]?)\*\*( *)([^*]*)$/.exec(s); if (lead) return `**${has10(lead[1]) ? say10(lead[1]) : lead[1]}${lead[2]}**${lead[3]}${listed10(lead[4])}`; // a list with a bold name in front
         const many = /^([\d.,½¼¾\s]+\s)(\p{L}.*)$/u.exec(s); if (many && has10(many[2])) return many[1] + say10(many[2]); // 16 flowers
@@ -115,8 +122,9 @@
       const DOTS = { fr: { 'é': '123456', 'è': '2346', 'ê': '126', 'ë': '1246', 'à': '12356', 'â': '16', 'ç': '12346', 'î': '146', 'ï': '12456', 'ô': '1456', 'ù': '23456', 'û': '156', 'ü': '1256', 'œ': '246', '’': '3', "'": '3', '-': '36' }, es: { 'á': '12356', 'é': '2346', 'í': '34', 'ó': '346', 'ú': '23456', 'ü': '1256', 'ñ': '12456', '-': '36' }, en: { '-': '36', '’': '3', "'": '3' } };
       const dots10 = c => (DOTS[I18N.cur] || DOTS.en)[c] || '';
       const TX10 = (s, ...a) => say10(s, ...a.map(listed10));
-      const shown = s => { s = String(s); return I18N.cur === 'en' || !/\p{L}/u.test(s) || has10(s) ? say10(s) : listed10(s); }; // the words are in the page's language already, but for those the model also uses as keys; numbers take its decimal sign
+      const shown = s => { s = String(s); if (I18N.cur !== 'en' && gave.has(s)) return s; return I18N.cur === 'en' || !/\p{L}/u.test(s) || has10(s) ? say10(s) : given(number10(listed10(s), I18N.cur)); }; // the words are in the page's language already, but for those the model also uses as keys; numbers take its decimal sign
       const say = (s, ...rest) => raw10(shown(s), ...rest);
+      const said = (s, ...rest) => (I18N.cur === 'en' ? say : raw10)(s, ...rest); // one word of a text that is in the page's language already: la main is not "main"
       const raw10 = (s, x, y, size, w, anchor, fill) => `<text x="${num(x)}" y="${num(y)}" font-size="${num(size == null ? 4.8 : size)}" font-weight="${w || 400}" text-anchor="${anchor || 'start'}" fill="${fill || INK}">${safe(s)}</text>`;
       const draw1 = (d, w, fill, extra) => `<path d="${d}" fill="${fill || 'none'}" stroke="${INK}" stroke-width="${w == null ? 0.45 : w}" stroke-linecap="round" stroke-linejoin="round" ${extra || ''}/>`;
       const line = (x1, y1, x2, y2, w, colour, dash) => `<path d="M${num(x1)} ${num(y1)}L${num(x2)} ${num(y2)}" stroke="${colour || INK}" stroke-width="${w == null ? 0.3 : w}" fill="none"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
@@ -130,7 +138,7 @@
         const tokens = shown(words).split(/[ \n\t]+/).filter(Boolean).map(word => { const parts = []; word.split(/(\*\*|\{[\d.]+\})/).filter(Boolean).forEach(p => { if (p === '**') heavy = !heavy; else if (/^\{[\d.]+\}$/.test(p)) parts.push({ blank: +p.slice(1, -1) }); else parts.push({ words: p.replace(/~/g, '\u00a0'), weight: heavy ? 700 : weight }); }); return parts; }).filter(p => p.length);
         const own = parts => parts.reduce((t, p) => t + (p.blank || wideOf(p.words, size, p.weight)), 0), space = wideOf('n n', size) - wideOf('nn', size), rows = [[]]; let used = 0;
         tokens.forEach(parts => { const w = own(parts); if (used && used + space + w > wide + 0.01) { rows.push([]); used = 0; } rows[rows.length - 1].push({ parts, atX: used ? used + space : 0 }); used = (used ? used + space : 0) + w; });
-        let body = ''; rows.forEach((row, i) => { const base = y + i * size * lead; row.forEach(q => { let here = x + q.atX; q.parts.forEach(p => { if (p.blank) { body += line(here, base + 0.9, here + p.blank, base + 0.9, 0.35); here += p.blank; } else { body += raw10(/\p{L}/u.test(p.words) ? p.words : TX(p.words), here, base, size, p.weight); here += wideOf(p.words, size, p.weight); } }); }); });
+        let body = ''; rows.forEach((row, i) => { const base = y + i * size * lead; row.forEach(q => { let here = x + q.atX; q.parts.forEach(p => { if (p.blank) { body += line(here, base + 0.9, here + p.blank, base + 0.9, 0.35); here += p.blank; } else { body += raw10(/\p{L}/u.test(p.words) || I18N.cur !== 'en' ? p.words : TX(p.words), here, base, size, p.weight).replace(/^<text/, m => m + (I18N.cur === 'en' ? '' : ' data-flow="1"')); here += wideOf(p.words, size, p.weight); } }); }); });
         return { body, end: y + rows.length * size * lead, rows: rows.length };
       }
       class Page {
@@ -161,14 +169,17 @@
         return { next, pick: list => list[Math.floor(next() * list.length)], some: (list, many) => { const rest = [...list], out = []; while (out.length < many && rest.length) out.push(rest.splice(Math.floor(next() * rest.length), 1)[0]); return out; }, whole: (low, high) => low + Math.floor(next() * (high - low + 1)) };
       }
       const penOf = () => { const p = { font: '400 10px x', measureText(s) { const m = /(?:^|\s)(bold|\d{3})?\s*([\d.]+)px/.exec(this.font) || [0, 400, 10]; const w = wideOf(s, +m[2], m[1] || 400), z = +m[2]; return { width: w, actualBoundingBoxAscent: z * 0.72, actualBoundingBoxDescent: z * 0.21, actualBoundingBoxLeft: 0, actualBoundingBoxRight: w }; } }; return p; };
-      const BASE = { PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, FACE, num, safe, wideOf, say, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock: (...a) => SK.clock(...a), chance };
+      // a date in the page's language: December 22, 2026; 22 décembre 2026; 22 de diciembre de 2026. Without a year: Dec 22, 22 déc., 22 dic
+      const dated = (month, date, year) => { month = shown(month); const low = month.toLowerCase(); return given(I18N.cur === 'fr' ? `${+date === 1 ? '1er' : date} ${low}${year ? ' ' + year : ''}` : I18N.cur === 'es' ? (year ? `${date} de ${low} de ${year}` : `${date} ${low}`) : `${month} ${date}${year ? ', ' + year : ''}`); };
+      const BASE = { dated, PW, PH, LEFT, RIGHT, WIDE, MID, INK, GREY, PALE, FACE, num, safe, wideOf, say, said, draw1, line, box, round, place, fitSize, lines, flow, Page, table, clock: (...a) => SK.clock(...a), chance };
 
       // ---- a model at work ----
       const MODELS = {};
-      function wake(M) { // the model's code with its panel, in the language in force
-        mine = M.id; const lang = I18N.menu || I18N.cur, key = I18N.cur + ' ' + lang; if (M.live && M.live.key === key) return M.live;
+      const wake = M => own10n(() => wake1(M)), run = (M, P) => own10n(() => run1(M, P));
+      function wake1(M) { // the model's code with its panel, in the language in force
+        mine = M.id; const lang = I18N.menu || I18N.cur, key = I18N.cur + ' ' + lang; if (M.live && M.live.key === key) { gave = M.live.gave; return M.live; } gave = new Set();
         const root = new Node10('body'); read10(root, `<div class="controls">${M.panel}<button id="print"></button><button id="go"></button><button id="fresh"></button><span id="state"></span></div><main id="pages"></main>`);
-        const spare = {}, byId = id => root.all.find(n => n.at.id === id) || (spare[id] = spare[id] || new Node10('span', { id })), live = { key, root, hold: false, last: null, lastKey: '' };
+        const spare = {}, byId = id => root.all.find(n => n.at.id === id) || (spare[id] = spare[id] || new Node10('span', { id })), live = { key, gave, root, hold: false, last: null, lastKey: '' };
         const doc = { getElementById: byId, querySelector: s => (/\.page$/.test(s) ? byId('pages').sheets[0] || null : root.querySelector(s)), querySelectorAll: s => (/\.page$/.test(s) ? byId('pages').sheets : root.querySelectorAll(s)), createElement: t => (t === 'canvas' ? { getContext: penOf } : new Node10(t)), createElementNS: (ns, t) => new Shape10(t), addEventListener() {}, head: new Node10('head'), body: root, fonts: { ready: { then: () => {} }, load: () => ({ then: () => {} }) } };
         const win = { print() {}, addEventListener() {}, document: doc };
         live.api = M.code(Object.assign({}, BASE, { find: byId, pen: penOf(), document: doc, window: win, print() {}, addEventListener() {}, inLang: shown, short10, dots10, TX: TX10, locale10: { fr: 'fr-CA', es: 'es-419' }[I18N.cur] || 'en-CA', setTimeout: f => { f(); return 0; }, clearTimeout() {}, held10: () => live.hold }));
@@ -181,29 +192,29 @@
         L.hold = true;
         try {
           M.params.forEach((p, i) => { const n = L.nodes[i]; if (p.type === 'photo') { if (L.api.photo) L.api.photo(PHOTO10.get(P[p.k]) ? P[p.k] : '', PHOTO10.get(P[p.k])); return; } if (!n || p.seed) return; const v = P[p.k], now = n.type === 'checkbox' || n.type === 'radio' ? n.checked : n.value; if (String(now) !== String(v)) { put(n, v); if (p.moves) n.fire('input'); } });
-          M.params.forEach((p, i) => { const n = L.nodes[i]; if (n && !p.seed && p.type !== 'photo') put(n, p.type === 'text' && P[p.k] === p.def ? TX(p.def) : P[p.k]); });
+          M.params.forEach((p, i) => { const n = L.nodes[i]; if (n && !p.seed && p.type !== 'photo') put(n, p.type === 'text' && P[p.k] === p.def ? I18N.asTyped(p.def) : P[p.k]); });
         } finally { L.hold = false; }
       }
-      function run(M, P) { // every page of the model with these settings: [{ w, h, body }], and what its panel says
-        const L = wake(M), key = JSON.stringify(M.params.map(p => (p.type === 'text' && P[p.k] === p.def ? TX(p.def) : P[p.k]))); if (L.last && L.lastKey === key) return L.last;
+      function run1(M, P) { // every page of the model with these settings: [{ w, h, body }], and what its panel says
+        const L = wake(M), key = JSON.stringify(M.params.map(p => (p.type === 'text' && P[p.k] === p.def ? I18N.asTyped(p.def) : P[p.k]))); if (L.last && L.lastKey === key) return L.last;
         setAll(M, L, P); const seed = M.params.find(p => p.seed); if (seed && L.api.seed) L.api.seed(Math.max(1, Math.round(+P[seed.k] || 1)));
         // each run starts from the same live panel, so a page never depends on what was shown before it
         const st = L.root.all.find(n => n.at.id === 'state'), host = L.root.all.find(n => n.at.id === 'pages'); st.textContent = ''; host.innerHTML = ''; L.api.draw();
-        const pages = [...host.innerHTML.matchAll(/<svg([^>]*)>([\s\S]*?)<\/svg>/g)].map(m => { const v = /viewBox="([^"]*)"/.exec(m[1])[1].split(' ').map(Number); return { w: v[2], h: v[3], body: m[2] }; });
-        L.lastKey = key; return (L.last = { pages, says: st.textContent });
+        const pages = [...host.innerHTML.matchAll(/<svg([^>]*)>([\s\S]*?)<\/svg>/g)].map(m => { const v = /viewBox="([^"]*)"/.exec(m[1])[1].split(' ').map(Number); return { w: v[2], h: v[3], body: I18N.cur === 'en' || M.english ? m[2] : SK.fit(m[2], v[2], v[3]) }; });
+        L.lastKey = key; return (L.last = { pages, says: st.textContent.replace(/\u2060/g, '') });
       }
       function sheet(M, g, P, A, i, X) {
         const R = run(M, P), page = R.pages[i % Math.max(1, R.pages.length)]; if (!page) return '';
         const whole = (!P.header || P.header === 'none') && !P.footer && !P.ruler, area = whole ? { x: 0, y: 0, w: X.W, h: X.H } : A, turn = page.w > page.h !== X.W > X.H && Math.abs(page.w - page.h) > 1, w = turn ? page.h : page.w, h = turn ? page.w : page.h;
         // A4 is 6 mm narrower than Letter and longer: the page keeps its true size there, as nothing is printed in its outer 3 mm
         const near = whole && area.w >= w - 6.5 && area.h >= h - 6.5 && area.w <= w + 6.5 && area.h <= h + 18, s = near ? 1 : Math.min(area.w / w, area.h / h), x = area.x + (area.w - w * s) / 2, y = area.y + (area.h - h * s) / 2;
-        const body = page.body.replace(/>([^<]+)<\/text>/g, (m, s) => { I18N.mark(plain(s)); return m; });
-        SK.put(g, turn ? `<g transform="translate(0 ${page.w}) rotate(-90)">${body}</g>` : body, x, y, s);
+        const body = I18N.cur !== 'en' ? page.body : page.body.replace(/>([^<]+)<\/text>/g, (m, s) => { I18N.mark(plain(s)); return m; });
+        (I18N.cur !== 'en' ? I18N.rawRun : fn => fn())(() => SK.put(g, turn ? `<g transform="translate(0 ${page.w}) rotate(-90)">${body}</g>` : body, x, y, s));
         const say = [R.says]; if (Math.abs(s - 1) > 0.004) say.push(TX('Drawn at {1}% of its own size.', Math.round(s * 100))); return I18N.mark(say.filter(Boolean).join(' '));
       }
       // i18n-skip-end
       function make(n, id, name, cat, desc, params, extra, panel, code) {
-        const M = MODELS[id] = { id, panel, code, params }, first = params.filter(p => p.moves);
+        const M = MODELS[id] = { id, panel, code, params, english: extra.lang === 'en' }, first = params.filter(p => p.moves);
         // a choice that changes other controls (a list of topics for each grade, a ready set) does the same to the settings here
         first.forEach(p => {
           p.rebuild = true; p.fills = (v, P) => {
