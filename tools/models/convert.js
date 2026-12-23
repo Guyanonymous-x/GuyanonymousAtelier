@@ -116,6 +116,7 @@ function convertCode(code, name, T, words, dual, ids) {
       // a helper that breaks a line of words into rows gets the words in the page's language first
       if (/Function/.test(n.type) && n.body.type === 'BlockStatement' && n.params.some(p => p.type === 'Identifier' && p.name === 'words') && /\.split\(/.test(code.slice(n.start, n.end))) list.push([n.body.start + 1, n.body.start + 1, 'if(typeof words===\'string\')words=inLang(words);']);
       const flat = n.type === 'Literal' && typeof n.value === 'string' ? n.value : n.type === 'TemplateLiteral' && !n.expressions.length ? n.quasis[0].value.cooked : '';
+      if (T.book && /(^|\n)@[a-z]/.test(flat)) return false; // the book's own text is cut by the model
       if (/[|\n]/.test(flat.trim()) && !MARKUP.test(flat) && !(parent && parent.type === 'TaggedTemplateExpression') && !partOf(n, parent && parent.type === 'MemberExpression' && parent.object === n ? { type: 'x' } : parent, trail)) { const made = cells(n, flat); if (made) list.push([n.start, n.end, made]); return false; }
       if (n.type === 'Literal' && typeof n.value === 'string') { if (!partOf(n, parent, trail) && wanted(n.value, true)) list.push([n.start, n.end, emit(n, n.value, [])]); else if (/\p{L}{2,}/u.test(n.value) && !ids.has(n.value)) loose.add(n.value.trim()); return; }
       if (n.type === 'TemplateLiteral') {
@@ -235,7 +236,7 @@ function write(name, T, B, rep) {
 
 const todo = Object.keys(TABLE).filter(k => !only.length || only.includes(k)), sum = [];
 for (const name of todo) {
-  const T = TABLE[name], began = Date.now();
+  const T = Object.assign({}, TABLE[name]), began = Date.now(); if (T.book) T.dual = (T.dual || []).concat(require('./book.js')(fs.readFileSync(path.join(dir, name + '.html'), 'utf8').replace(/\r\n/g, '\n'))); // a text in its own layout language: its pieces
   try {
     const words = new Set(T.words || []), dual = new Set(T.dual || []); let B = build(name, T, words, dual), rep; const make = d => again(B, name, T, words, d);
     const wrong = r => r.errors.length + r.differs.length;
