@@ -25,12 +25,12 @@
     function paperRecordPage(tpl, P, pageIdx, opts) {
       const [W, H] = pageDims(P);
       const rec = new VectorRecorder(opts || {});
-      if (P.forms && P.showLines && tpl.params.some(p => p.k === 'showLines')) { // V10: a box to type in needs no lines, if it is a box
+      if (P.pgForms && P.showLines && tpl.params.some(p => p.k === 'showLines')) { // V10: a box to type in needs no lines, if it is a box
         const room = Q => { const r = new VectorRecorder(opts || {}); drawPaperPage(r, tpl, Q, pageIdx, {}); return formFields(r.ops, W, H).reduce((a, f) => a + f.w * f.h, 0); }, Q = Object.assign({}, P, { showLines: false });
         if (room(Q) >= room(P) * 0.95) P = Q;
       }
       drawPaperPage(rec, tpl, P, pageIdx, {});
-      const fields = P.forms ? formFields(rec.ops, W, H) : [];
+      const fields = P.pgForms ? formFields(rec.ops, W, H) : [];
       notesIntoSave(rec, tpl.id, pageIdx);   // V8.1: the notes on top
       return { rec, W, H, fields };
     }
@@ -111,7 +111,7 @@
       triggerBlobDownload(ext === 'ai' ? new Blob([blob], { type: 'application/postscript' }) : blob, `${meta.slug}.${ext || 'pdf'}`);
       const tiled = TILE_SHEETS[P.tile] && count > pageCount(tpl, P);
       showToast(`${ext === 'ai' ? 'Saved .ai (PDF-compatible)' : 'Saved PDF'}: ${count} page${count > 1 ? 's' : ''}${tiled ? ` tiled onto ${P.tile}` : ''}, true size, layers on.`);
-      if (P.forms) { const n = pages.reduce((a, p) => a + (p.fields || []).length, 0); showToast(n ? TX('Saved a PDF to fill in on screen, with {1} blanks to type in or tick.', n) : TX('Saved the PDF. There was nothing on this sheet to fill in on screen.')); }
+      if (P.pgForms) { const n = pages.reduce((a, p) => a + (p.fields || []).length, 0); showToast(n ? TX('Saved a PDF to fill in on screen, with {1} blanks to type in or tick.', n) : TX('Saved the PDF. There was nothing on this sheet to fill in on screen.')); }
     }
 
     // V10: every sheet of the group of the sheet on screen, one page each, in the languages chosen
@@ -252,7 +252,7 @@
           const h = op.size * mmPer * 0.72;
           const hAl = op.align === 'center' ? 1 : (op.align === 'right' || op.align === 'end' ? 2 : 0);
           const vAl = op.base === 'middle' ? 2 : (op.base === 'top' || op.base === 'hanging' ? 3 : 0);
-          const str = String(op.str).replace(/[\r\n]+/g, ' ').replace(/[^\x20-\x7e -ÿ]/g, ch => (TRANSLIT[ch] || '?'));
+          const str = String(op.str).replace(/[\u202b\u202c]/g, '').replace(/[\r\n]+/g, ' ').replace(/[^\x20-\x7e -ÿ]/g, ch => (TRANSLIT[ch] || (ch.charCodeAt(0) < 32 ? ' ' : '\\U+' + ch.charCodeAt(0).toString(16).toUpperCase().padStart(4, '0'))));
           const e = ['0', 'TEXT', '8', lname, '62', aciFor(op.s), '10', X(op.x), '20', Y(op.y), '30', '0', '40', h.toFixed(4), '1', str];
           if (Math.abs(ang) > 1e-6) e.push('50', ang.toFixed(4));
           if (hAl || vAl) e.push('72', hAl, '73', vAl, '11', X(op.x), '21', Y(op.y), '31', '0');

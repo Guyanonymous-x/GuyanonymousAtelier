@@ -14,9 +14,7 @@
         draw(g, u); return u;
       }
       const wide = (g, s, size) => g.textWidth(s, size) * 1.07;      // bold letters are a little wider
-      // the widths of Helvetica Bold, space to ~; a letter with an accent is as wide as the letter
-      const HEAVY = '278 333 474 556 556 889 722 238 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 333 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584'.split(' ').map(Number);
-      const heavy = s => [...String(s)].reduce((t, c) => { const n = c.normalize('NFD').charCodeAt(0); return t + (n >= 32 && n < 127 ? HEAVY[n - 32] : '’‘'.includes(c) ? 278 : '“”'.includes(c) ? 500 : pdfTextWidth(c)); }, 0);
+      const heavy = s => pdfTextWidth(String(s), true);      // the widths of Helvetica Bold (export.js)
       const tw = (s, size, bold) => (bold ? heavy(s) : pdfTextWidth(String(s))) * size / 1000;
       const para = (g, s, x, y, w, size, o) => M.para(g, s, x, y, w, Object.assign({ size, lh: size * 1.32 }, o || {}));
       // the user's own words, not translated

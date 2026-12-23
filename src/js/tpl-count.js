@@ -44,7 +44,7 @@
       }
       // o: {size, bold, italic, align, c, bg (the colour behind it, for the picture)}
       function st(g, s, x, y, o) {
-        s = String(s == null ? '' : s); o = o || {};
+        s = readLeft(String(s == null ? '' : s)); o = o || {};
         if (!s) return;
         const size = o.size || 3;
         if (plain(s)) { g.text(s, x, y, Object.assign({}, o, { free: true })); return; }
@@ -287,7 +287,7 @@
           return '';
         }
         let y = langHead(g, P, A, T('Everyday phrases in {1}', lname(L)), L, false);
-        tFit(g, 'What friends say to each other: at school, at play and in passing.', A.x + A.w / 2, y + 2, A.w, { size: 3.2, italic: true, align: 'center', c: GREY });
+        tFit(g, 'What friends say to each other: at school, at play and in passing.', A.x + A.w / 2, y + 0.6, A.w, { size: 3.2, italic: true, align: 'center', c: GREY });
         y += 5;
         y = legend(g, P, A, y, L);
         const h = (A.y + A.h - y) / keys.length;

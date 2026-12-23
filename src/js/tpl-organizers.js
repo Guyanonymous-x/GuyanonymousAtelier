@@ -520,7 +520,7 @@
             const y0 = A.y + s * sh, h = sh - (per > 1 && s === 0 ? 4 : 0), x = A.x, w = A.w, big = per === 1 ? 1.25 : 1;
             if (s) g.line(x - 5, y0 - 2, x + w + 5, y0 - 2, { c: '#999999', w: 0.3, dash: [2, 1.5] });
             let y = y0 + 6 * big; g.text('Permission slip', x + w / 2, y, { size: 5.5 * big, bold: true, align: 'center', c: P.textCol }); y += 8 * big;
-            [['Event', P.event], ['When', P.when], ['Cost', P.cost], ['Please return by', P.returnBy]].forEach(([k, v]) => { if (!v) return; g.text(k + ':', x, y, { size: 3.4 * big, bold: true, c: P.textCol }); g.text(v, x + g.textWidth(k + ':', 3.4 * big) + 2, y, { size: 3.4 * big, c: P.textCol }); y += 5 * big; });
+            [['Event', P.event], ['When', P.when], ['Cost', P.cost], ['Please return by', P.returnBy]].forEach(([k, v]) => { if (!v) return; g.text(k + ':', x, y, { size: 3.4 * big, bold: true, c: P.textCol }); g.text(v, x + g.textWidth(k + ':', 3.4 * big) * 1.07 + 2, y, { size: 3.4 * big, c: P.textCol }); y += 5 * big; });
             y += 1; y += para(g, P, P.message, x, y, w, 3.3 * big); if (P.from) { g.text('— ' + P.from, x + w, y + 1, { size: 3.2 * big, italic: true, align: 'right', c: P.textCol }); y += 5 * big; }
             const cut = y0 + h * (per === 1 ? 0.52 : 0.5); y = Math.max(y + 2, cut);
             g.line(x - 5, y, x + w + 5, y, { c: '#777777', w: 0.35, dash: [2.2, 1.4] }); g.text('✂', x - 4, y - 0.8, { size: 4, c: '#777777' }); g.text('cut here and return', x + w / 2, y - 1.2, { size: 2.6, italic: true, align: 'center', c: '#777777' });

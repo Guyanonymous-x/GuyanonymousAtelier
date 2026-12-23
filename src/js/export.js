@@ -226,8 +226,53 @@
       }
       return out;
     }
-    function pdfTextWidth(str) {
-      return toWinAnsi(str).reduce((s, c) => s + helvW(c), 0);
+    /* V10: signs and letters the PDF's own fonts do not have (− √ π ♭ ♯ ★, Arabic, Hindi, Chinese …). A text is cut into runs: the
+     * font writes its own letters, and the rest is drawn as a sharp picture of itself, one bit deep and in the colour of the text.
+     * Their widths, in thousandths of the size, are those of the letters on the screen. */
+    const HELV_B = '278 333 474 556 556 889 722 238 333 333 389 584 278 333 278 278 556 556 556 556 556 556 556 556 556 556 333 333 584 584 584 611 975 722 722 722 722 667 611 778 722 278 556 722 611 833 722 778 667 778 722 667 611 722 667 944 667 667 611 333 278 333 584 556 333 556 611 556 611 556 333 611 611 278 278 556 278 889 611 611 611 611 389 556 333 611 556 778 556 556 500 389 280 389 584'.split(' ').map(Number);
+    const helvB = c => { if (c >= 32 && c < 127) return HELV_B[c - 32]; if (c === 0x91 || c === 0x92) return 278; if (c === 0x93 || c === 0x94) return 500; const n = c >= 0xC0 ? String.fromCharCode(c).normalize('NFD').charCodeAt(0) : 0; return n >= 65 && n < 127 ? HELV_B[n - 32] : helvW(c); };
+    const SIGN_W = { '−': 584, '≈': 549, '√': 549, 'π': 690, '→': 1000, '←': 1000, '↑': 500, '↓': 500, '≤': 549, '≥': 549, '≠': 549, '∞': 713, '★': 833, '☆': 833, '▶': 861, '◀': 861, '▲': 990, '▼': 990, '□': 604, '■': 604, '○': 604, '●': 604, '✓': 749, '✗': 817, '✂': 1000, '♯': 500, '♭': 451, '♮': 412, 'Δ': 668, 'θ': 556, 'α': 578, 'β': 575, 'γ': 500, 'δ': 557, 'λ': 500, 'μ': 576, 'σ': 617, 'φ': 648, 'ω': 781, '∠': 658, '⊥': 663, '∥': 464, '△': 835, '⋅': 282, '′': 188, '″': 354, '∑': 713, '∆': 612, '⅓': 834, '⅔': 834, '⅛': 834, '⅜': 834, '⅝': 834, '⅞': 834, 'ⁿ': 365, '₊': 338, '₋': 338, '⁻': 338, '⁺': 338, 'ₓ': 328, 'ₙ': 300 };
+    '⁰⁴⁵⁶⁷⁸⁹'.split('').forEach(ch => { SIGN_W[ch] = 333; }); '₀₁₂₃₄₅₆₇₈₉'.split('').forEach(ch => { SIGN_W[ch] = 300; });
+    const plainText = str => String(str).replace(/[\u200b\u2060\ufe0e\ufe0f]/g, '').replace(/\u2011/g, '-').replace(/\u202f/g, '\u00a0').replace(/[\u2009\u200a]/g, ' ');
+    const inFont = ch => { const c = ch.codePointAt(0); return c < 127 || (c >= 0xA0 && c <= 0xFF) || !!WIN_ANSI[ch]; };
+    const LEFTWARD = /[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufeff]/;
+    // Arabic, Persian, Urdu: a text that starts in one of them is read from the right, so its full stop goes to the left end
+    const readLeft = str => (LEFTWARD.test(str) && LEFTWARD.test((/\p{L}/u.exec(str) || [''])[0]) ? '\u202b' + str + '\u202c' : str);
+    function textRuns(str) {
+      str = plainText(str);
+      if (LEFTWARD.test(str)) return [{ s: str, own: true }]; // a text that runs to the left stays in one piece
+      const runs = [];
+      for (const ch of str) { const own = !inFont(ch), last = runs[runs.length - 1]; if (last && last.own === own) last.s += ch; else runs.push({ s: ch, own }); }
+      for (let i = runs.length - 2; i > 0; i--) if (!runs[i].own && /^[ .,!?-]+$/.test(runs[i].s) && runs[i - 1].own && runs[i + 1].own) { runs[i - 1].s += runs[i].s + runs[i + 1].s; runs.splice(i, 2); } // words of one language stay together
+      return runs;
+    }
+    let signPen; const signWide = new Map();
+    function ownWidth(s, bold) {
+      let sum = 0; for (const ch of s) { const w = SIGN_W[ch] || (ch === ' ' ? 278 : 0); if (!w) { sum = -1; break; } sum += w; }
+      if (sum >= 0) return sum;
+      const key = (bold ? 'b' : 'n') + s; if (signWide.has(key)) return signWide.get(key);
+      let w = 0;
+      try { if (!signPen) signPen = document.createElement('canvas').getContext('2d'); signPen.font = `${bold ? 'bold ' : ''}1000px Helvetica, Arial, sans-serif`; I18N.rawRun(() => { w = signPen.measureText(s).width; }); } catch (e) { w = 0; }
+      if (!(w > 0 && w < 4000 * s.length)) w = 556 * s.replace(/\p{M}/gu, '').length;
+      if (signWide.size > 5000) signWide.clear(); signWide.set(key, w); return w;
+    }
+    const runWidth = (r, bold) => (r.own ? ownWidth(r.s, bold) : toWinAnsi(r.s).reduce((s, c) => s + (bold ? helvB(c) : helvW(c)), 0));
+    function pdfTextWidth(str, bold) {
+      if (/^[ -~]*$/.test(str)) { let sum = 0; str = String(str); for (let i = 0; i < str.length; i++) sum += (bold ? HELV_B : HELV_W)[str.charCodeAt(i) - 32]; return sum; }
+      return textRuns(str).reduce((s, r) => s + runWidth(r, bold), 0);
+    }
+    // the picture of a run: { name, w, h, bytes }, with the box it fills in units of the letter size; null where nothing can be drawn (the tests)
+    function signPicture(table, s, font, wide) {
+      const face = font.replace(/[\d.]+px/, '#px'), key = face + '|' + s, all = table.masks || (table.masks = new Map()); if (all.has(key)) return all.get(key);
+      let made = null;
+      try {
+        const side = 0.3, up = 1.25, down = 0.55, em = Math.min(400, Math.floor(4000 / (wide + 2 * side))), w = Math.ceil((wide + 2 * side) * em), h = Math.ceil((up + down) * em);
+        const node = document.createElement('canvas'); node.width = w; node.height = h; const c = node.getContext('2d', { willReadFrequently: true });
+        c.font = face.replace('#px', em + 'px'); c.fillStyle = '#000'; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; I18N.rawRun(() => c.fillText(s, side * em, up * em));
+        const seen = c.getImageData(0, 0, w, h).data, row = Math.ceil(w / 8), bytes = new Uint8Array(row * h); let any = false;
+        if (seen && seen.length === w * h * 4) { for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (seen[(y * w + x) * 4 + 3] > 127) { bytes[y * row + (x >> 3)] |= 128 >> (x & 7); any = true; } if (any) made = { name: `Sg${all.size}`, w, h, bytes, box: [-side, -up, w / em, h / em] }; }
+      } catch (e) { made = null; }
+      all.set(key, made); return made;
     }
     function pdfString(codes) {
       return '(' + codes.map(c => (c === 40 || c === 41 || c === 92) ? '\\' + String.fromCharCode(c) : (c < 32 || c > 126 ? '\\' + c.toString(8).padStart(3, '0') : String.fromCharCode(c))).join('') + ')';
@@ -268,16 +313,20 @@
           const s = op.s;
           out.push(`${gs(s.a)} ${rgb(s)} RG ${f(s.lw)} w ${caps[s.cap] || 0} J ${joins[s.join] || 0} j [${s.dash.map(f).join(' ')}] 0 d\n${pathOps(op.d)}\nS`);
         } else if (op.t === 'text') {
-          const codes = toWinAnsi(op.str);
-          const w = codes.reduce((s, c) => s + helvW(c), 0) * op.size / 1000;
+          const bold = /\b(600|700|bold)\b/.test(op.font), ital = /italic/.test(op.font), runs = textRuns(op.str);
+          const w = runs.reduce((s, q) => s + (q.w = runWidth(q, bold) * op.size / 1000), 0);
           const r = op.rot || [1, 0, 0, 1];
           let dx = 0, dy = 0;
           if (op.align === 'center') dx = -w / 2; else if (op.align === 'right' || op.align === 'end') dx = -w;
           if (op.base === 'middle') dy = op.size * 0.35; else if (op.base === 'top' || op.base === 'hanging') dy = op.size * 0.75;
           const x = op.x + r[0] * dx + r[2] * dy, y = op.y + r[1] * dx + r[3] * dy;
-          const bold = /\b(600|700|bold)\b/.test(op.font), ital = /italic/.test(op.font);
-          const font = ital ? '/F2' : (bold ? '/F3' : '/F1');
-          out.push(`${gs(op.s.a)} ${rgb(op.s)} rg BT ${font} ${f(op.size)} Tf ${f(r[0])} ${f(r[1])} ${f(-r[2])} ${f(-r[3])} ${f(x)} ${f(y)} Tm ${pdfString(codes)} Tj ET`);
+          const font = ital ? '/F2' : (bold ? '/F3' : '/F1'); let along = 0;
+          runs.forEach(q => {
+            const px = x + r[0] * along, py = y + r[1] * along, pic = q.own && signPicture(gsTable, q.s, op.font, q.w / op.size); along += q.w;
+            if (!pic) { out.push(`${gs(op.s.a)} ${rgb(op.s)} rg BT ${font} ${f(op.size)} Tf ${f(r[0])} ${f(r[1])} ${f(-r[2])} ${f(-r[3])} ${f(px)} ${f(py)} Tm ${pdfString(toWinAnsi(q.s))} Tj ET`); return; }
+            const [bx, by, bw, bh] = pic.box.map(v => v * op.size), X = px + r[0] * bx + r[2] * by, Y = py + r[1] * bx + r[3] * by, code = [...q.s].map(ch => ch.length > 1 ? [ch.charCodeAt(0), ch.charCodeAt(1)] : [ch.charCodeAt(0)]).flat().map(n => n.toString(16).padStart(4, '0')).join('');
+            out.push(`/Span << /ActualText <feff${code}> >> BDC q ${gs(op.s.a)} ${rgb(op.s)} rg ${f(r[0] * bw)} ${f(r[1] * bw)} ${f(-r[2] * bh)} ${f(-r[3] * bh)} ${f(X + r[2] * bh)} ${f(Y + r[3] * bh)} cm /${pic.name} Do Q EMC`);
+          });
         }
       });
       out.push('Q');
@@ -315,6 +364,9 @@
       let xo = ''; // pictures (the night-light maps): JPEG, as they were recorded
       (gsTable.imgs || []).forEach(im => { const b64 = atob(im.url.slice(im.url.indexOf(',') + 1)), data = new Uint8Array(b64.length); for (let i = 0; i < b64.length; i++) data[i] = b64.charCodeAt(i);
         const id = add({ dict: `<< /Type /XObject /Subtype /Image /Width ${im.w} /Height ${im.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${data.length} >>`, data }); xo += `/${im.name} ${id} 0 R `; });
+      for (const pic of (gsTable.masks || new Map()).values()) if (pic) { // V10: signs and letters the fonts do not have
+        const z = await deflate(pic.bytes), data = z || pic.bytes, id = add({ dict: `<< /Type /XObject /Subtype /Image /ImageMask true /Width ${pic.w} /Height ${pic.h} /BitsPerComponent 1 /Decode [1 0]${z ? ' /Filter /FlateDecode' : ''} /Length ${data.length} >>`, data }); xo += `/${pic.name} ${id} 0 R `;
+      }
       const res = add(`<< /Font << /F1 ${fonts[0]} 0 R /F2 ${fonts[1]} 0 R /F3 ${fonts[2]} 0 R >> /ExtGState << ${gsDict}>>${xo ? ` /XObject << ${xo}>>` : ''}${ocgs.length ? ` /Properties << ${props}>>` : ''} >>`);
       const pageIds = [], form = pdfForm(pages, add, fonts[0]); // V10: the blanks to fill in, if any
       for (const p of pages) {

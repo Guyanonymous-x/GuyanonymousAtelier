@@ -73,6 +73,8 @@ Links, favourites, settings files, saved pages and notes from version 9 open the
 - **Pine cone** in the Phyllotaxis Lab: the cone fits inside its circle, and seeds at the back are hidden.
 - **Spectre and Hat tilings:** the tiles fill the whole frame. Before, some sizes left gaps at the edge.
 - **Shared links:** a link opened in the address bar now shows what was shared. Before, the last session could open instead.
+- **Saved PDFs keep every sign and script:** sharps and flats, √, π, −, arrows, check boxes, and Arabic, Hindi, Chinese and other scripts. Before, many of them became “?” or words such as “sqrt”.
+- **Arabic, Persian and Urdu:** the full stop, “!” and “?” stand at the left end, where the sentence ends.
 - **Lab report:** the conclusion box has its full height again.
 - **Turned, mirrored and plain-line drawings** print with the right line widths, and bold words take their true width.
 - Pages saved from the atelier now print the right version number. Before, they said 5.0.

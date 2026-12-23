@@ -32,15 +32,15 @@
       293: 'Draw one long line for the whole action first. Keep your pencil moving.'
     };
     const PAGE_OWN_TITLE = new Set([136]); // these print their own title
-    Object.keys(PAGE_HOW).forEach(n => { const t = TEMPLATES.find(x => x.n === +n); if (t) { t.how = PAGE_HOW[n]; t.page = Object.assign({ header: PAGE_OWN_TITLE.has(+n) ? 'nameDate' : 'full', lead: true }, t.page); } });
+    Object.keys(PAGE_HOW).forEach(n => { const t = TEMPLATES.find(x => x.n === +n); if (t) { t.how = PAGE_HOW[n]; t.page = Object.assign({ header: PAGE_OWN_TITLE.has(+n) ? 'nameDate' : 'full', pgLead: true }, t.page); } });
     // what a pattern is, from where and from when: one caption by number (about.js), each with its sources
-    Object.keys(PAGE_ABOUT).forEach(n => { const t = TEMPLATES.find(x => x.n === +n); if (t && PAGE_ABOUT[n][0]) { t.about = PAGE_ABOUT[n][0]; t.page = Object.assign({ about: true }, t.page); } });
+    Object.keys(PAGE_ABOUT).forEach(n => { const t = TEMPLATES.find(x => x.n === +n); if (t && PAGE_ABOUT[n][0]) { t.about = PAGE_ABOUT[n][0]; t.page = Object.assign({ pgAbout: true }, t.page); } });
 
     // a sheet saved before V10 looks as it did: these lines came later
     function keepOldLook(id, vals) {
       const t = TEMPLATES.find(x => x.id === id), was = {}; if (!t) return vals;
-      if (t.how) { was.header = 'none'; was.lead = false; }
-      if (t.about) was.about = false;
+      if (t.how) { was.header = 'none'; was.pgLead = false; }
+      if (t.about) was.pgAbout = false;
       return Object.assign(was, vals);
     }
 

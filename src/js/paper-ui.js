@@ -31,7 +31,7 @@
     const COMMON_GROUPS = [
       ['Page & margins', ['page', 'orient', 'cw', 'ch', 'units', 'mt', 'mb', 'ml', 'mr']],
       ['Colours & line weight', ['ink', 'ink2', 'textCol', 'wScale', 'paper', 'fillPaper']],
-      ['Header, footer & printing', ['header', 'title', 'lead', 'about', 'example', 'footer', 'least', 'enlarge', 'ruler', 'forms', 'copies', 'tile', 'overlap']]
+      ['Header, footer & printing', ['header', 'title', 'pgLead', 'pgAbout', 'pgExample', 'footer', 'least', 'pgEnlarge', 'ruler', 'pgForms', 'copies', 'tile', 'overlap']]
     ];
     function lenToShown(mm, P) { return P.units === 'in' ? mm / IN_MM : mm; }
     function shownToLen(v, P) { return P.units === 'in' ? v * IN_MM : v; }
@@ -51,7 +51,7 @@
       paperBurst = { key, t: Date.now() };
       setPaperParam(tpl, k, v);
       if (also) Object.entries(also).forEach(([q, w]) => setPaperParam(tpl, q, w)); // a ready page (V10) fills in other settings, undone in one step
-      if (also || k === 'example' || k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
+      if (also || k === 'pgExample' || k === 'copies' || k === 'page' || k === 'orient') state.paper.pageIdx = Math.min(state.paper.pageIdx, pageCount(tpl, getPaperParams(tpl)) - 1);
       if (rebuild) buildPaperControls();
       updateHUD();
     }
@@ -177,7 +177,7 @@
         d.open = open[title] != null ? open[title] : isOpen;
         const s = document.createElement('summary'); s.textContent = label || title; d.appendChild(s);
         const inner = document.createElement('div'); inner.className = 'space-y-1.5 mt-1.5';
-        params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && ((p.k === 'overlap' && P.tile === 'same') || (p.k === 'lead' && !tpl.how) || (p.k === 'about' && !tpl.about) || (p.k === 'example' && !tpl.examples))) return; inner.appendChild(makeControl(tpl, p, P)); });
+        params.forEach(p => { const common = COMMON_PARAMS.includes(p); if (common && (p.k === 'cw' || p.k === 'ch') && P.page !== 'Custom') return; if (common && ((p.k === 'overlap' && P.tile === 'same') || (p.k === 'pgLead' && !tpl.how) || (p.k === 'pgAbout' && !tpl.about) || (p.k === 'pgExample' && !tpl.examples))) return; inner.appendChild(makeControl(tpl, p, P)); });
         d.appendChild(inner); host.appendChild(d);
       };
       // V6.1: a template with play(P) (the logic puzzles) can also be played on screen, in an overlay of its own
