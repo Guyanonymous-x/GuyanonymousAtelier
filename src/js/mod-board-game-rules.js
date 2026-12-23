@@ -128,7 +128,7 @@ function drawOne(){look=inColour()?'colour':'outline';const games=find('game').v
 ['game','look','starts',...Object.keys(JOBS)].forEach(id=>find(id).addEventListener('input',draw));draw();
 // Independent check: works from the lines and pieces drawn on the page. It counts, measures, and tests every picture against the rules.
 
-function sameOnce(words){return /^How/.test(words)}
+function sameOnce(words){return [TX('How to play')].some(title=>words.replace(/\s/g,'').startsWith(title.replace(/\s/g,'')))}
 // Blackline master, colour version, or both. The page draws with drawOne(); this runs it once or twice.
 // sameOnce(words) tells which pages that are alike in both versions are printed only once. Answer pages come once, in colour, at the end.
 function draw(){if(held10())return;const palette=find('versions')&&find('palette'),own=find('versions')||find('look'),picked=own.value,kept=palette&&palette.value,lineLook=palette?'':[...own.options].map(option=>option.value).find(value=>['outline','line','plain'].includes(value));

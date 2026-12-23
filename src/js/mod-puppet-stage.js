@@ -135,7 +135,7 @@ find('cast').innerHTML=Object.entries(CAST).map(([key,one],index)=>`<label class
 document.querySelector('.controls').addEventListener('input',draw);draw();
 // Independent check: measures the printed pieces and tests that edges that meet have the same length and that every joint has a partner.
 
-function sameOnce(words){return /^(Put|Plan)/.test(words)}
+function sameOnce(words){return [TX('Put it together'),TX('Put your stage together'),TX('Plan your puppet show')].some(title=>words.replace(/\s/g,'').startsWith(title.replace(/\s/g,'')))}
 // Blackline master, colour version, or both. The page draws with drawOne(); this runs it once or twice.
 // sameOnce(words) tells which pages that are alike in both versions are printed only once. Answer pages come once, in colour, at the end.
 function draw(){if(held10())return;const palette=find('versions')&&find('palette'),own=find('versions')||find('look'),picked=own.value,kept=palette&&palette.value,lineLook=palette?'':[...own.options].map(option=>option.value).find(value=>['outline','line','plain'].includes(value));
