@@ -121,6 +121,10 @@ if (!only || only === 'library') {
   const need = (what, ok, why) => { checks++; if (!ok) fail('library ' + what, why || 'not so'); };
   run('buildPaperControls = () => {}; saveFavs = () => {}');   // (the settings panel needs a real page; the browser checks cover it)
   run('LIB.problems').forEach(p => { checks++; fail('library', p); });
+  // the notice stands in the page itself, on screen from the start, and says what it must say in all three languages
+  const notice = (/<div id="notice"[\s\S]*?<button id="notice-ok"[^>]*>([^<]*)</.exec(html) || [])[0] || '';
+  need('notice', /role="dialog" aria-modal="true"/.test(notice) && !/class="[^"]*\bhidden\b/.test(notice.slice(0, 120)), 'the opening notice is missing or hidden');
+  ['mistakes', 'medical advice', 'emergency', 'French and Spanish', 'no warranty', 'not responsible'].forEach(word => need('notice', notice.includes(word), `the opening notice no longer says “${word}”`));
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
   need('shelves', count.shelves === 4 && count.sections === 17, `${count.shelves} shelves and ${count.sections} sections`);

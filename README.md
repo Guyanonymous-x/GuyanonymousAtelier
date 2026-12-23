@@ -8,7 +8,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 ## What's inside
 
-- **One library:** every sheet, plate, lesson and pattern generator has one place on one of four shelves: **School**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 16 sections. One search box looks through all of it, by word or by number.
+- **One library:** every sheet, plate, lesson and pattern generator has one place on one of four shelves: **School**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 17 sections. One search box looks through all of it, by word or by number.
 - **Tags:** narrow the list by kind (worksheet, blank paper, something to make), by grade (K–3, 4–6, 7–9, 10–12), by use (to colour, to cut out, has answers) or by season and theme. Each tag shows how many items it has, and one button clears them all.
 - **See also:** each group links to related groups elsewhere in the library.
 - **Four doors:** **I teach**, **I make art**, **Paper, Templates, and more**, and **Everything**. A door shows the part of the library that suits you; the search still looks through everything.
@@ -19,15 +19,23 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Plates:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective:** 6 step-by-step lessons, and perspective grids.
 - **Pattern generators:** 35 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings.
-- **Sheets:** 649 printable templates: graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
+- **Sheets:** 833 printable templates (about 800 of them in French and in Spanish too): graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
 - **Learn a craft:** 25 picture sheets, one or two pages each, that teach a craft in about half an hour: knitting, crochet, finger knitting and finger crochet, spool knitting, friendship bracelets, braids, macramé, pom-poms, knots, sewing, embroidery, weaving, string art, bookbinding, the fortune teller, paper boats and hats, the water balloon, the paper snapper (banger), paper planes, mini books, pinwheels, napkin folds, pop-up cards and quick paper toys. Each lists what you need and how to make it at home, shows every step, and says what to make first and what to do if it goes wrong.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
 - **For teachers (K–8):** class lists and word lists you type once and reuse, attendance, seating charts with desks or shared tables, certificates, consent lessons, spelling and word study, alphabet and number strips with guided letters (with a picture for each letter if you like), graphic organizers, maths worksheets with answer keys, planning and home–school forms (with a daily home and school communication book), logic grid puzzles and sudoku (also playable on screen), metric and US customary units, rulers, protractors, play money and other cut-out maths tools, word collections, a child's own spelling book, and Wacky Word Stories (700 fill-in-the-blank stories on nouns, verbs, adjectives and adverbs, 100 for each grade from kindergarten to grade 6, in English, French and Spanish).
+- **Reference:** 15 sheets to keep at hand: conversion tables, formulas for school and for everyday life, step-by-step methods, common medicines, support for mental health, learning, long-term illness, body and senses, behaviour, life skills, and games for the gym, the playground and team building.
+- **Thoughts, feelings and habits:** Hack Your Brain, a course in 19 units at five levels, with single sheets on worries, breathing, the size of a problem, and solving a conflict.
+- **Ready packs:** six sets of sheets that go together, such as the first week of school or a substitute day. Any folder of favourites can be saved as one PDF with a cover, contents and page numbers.
+- **PDFs to fill in on screen:** a sheet's blanks can become real form fields, to type in and tick.
+- **Finished examples:** 20 graphic organizers can print a filled-in page first, for younger or older students.
+- **Pictures:** 188 simple drawings with their names in English, French and Spanish, as word cards, bingo, labels or the whole library on seven pages.
 - **Maps:** world, country, Canada and US maps, labelling worksheets, a population map and a rivers-and-lakes map of Canada, with a choice of projections.
 - **3D:** turn the Platonic solids, their duals, geodesic spheres and a globe.
 
 **Languages:** English (Canadian, US or UK spelling; Canadian is the default), French (Quebec) and Spanish (Latin America), from the menu at the top. The language changes the whole app and every template, plate and lesson. The templates whose contents belong to one language (letters, word lists, spelling games, long division, coins) come in an English, a French and a Spanish version. Braille stays English only.
+
+**Before you use a page:** the app opens with a notice to accept. The pages were prepared with care, but experts have not checked them, and fluent speakers have not checked the French and Spanish. Read each page first, above all those on health and safety.
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 

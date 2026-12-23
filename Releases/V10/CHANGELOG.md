@@ -13,8 +13,11 @@ v10 puts everything into **one library**. Before, plates, lessons, generators an
 - **The doors stay:** I teach, I make art, Paper, and Everything. Each shows the part of the library that suits it, and lists what the search finds behind the other doors.
 - **Grades** were added to 37 school sheets that had none, among them handwriting, spelling, word games and long division.
 
+## A notice each time the atelier opens
+The person using the atelier accepts it first: any page may have mistakes, no experts or fluent speakers have checked the pages, and health and safety pages are general information only.
+
 ## New sheets
-Fifteen new sheets, numbers 905 to 919, and two older ones that do much more:
+144 new sheets, numbers 905 to 1048, and two older ones that do much more. The first fifteen:
 
 - **Read it all first** (905): a page of instructions with a surprise in the last one, for five grade levels.
 - **People bingo** (906): an ice-breaker for the first week, with some “do it now” squares and your own. Every card in the set is different.
@@ -29,6 +32,28 @@ Fifteen new sheets, numbers 905 to 919, and two older ones that do much more:
 - **Words from many Indigenous languages of the Americas** (919): 80 words, such as moose, kayak and Saskatchewan, each with its meaning, the people whose word it was first, and their home territory. No speaker of these languages has checked the list yet, and the sheet says so. The word lists have the new title too, and their crosswords and flash cards name the people.
 - **Certificates** (372): 16 ready certificates, new borders in any colour, seals, a choice of lettering, and a different reason for each person. "Simple certificate" is the one from version 9.
 - **Seating chart** (306): shared desks and tables of 24 kinds, such as two-student desks, round, library, trapezoid, rainbow and kidney tables. The atelier places them in the room and puts a name at every seat. Rows, pairs, groups and the U-shape are as before.
+
+The other 129 (920 to 1048), by subject:
+
+- **Reference** (1034 to 1048), a section of its own: conversion tables, formulas for school and for everyday life, step-by-step methods, common medicines, support for mental health, learning, long-term illness, and body and senses, behaviour, life skills, quick games, playground games and team building.
+- **Hack Your Brain** (1032): a course on thoughts, feelings and habits, in 19 units and five levels.
+- **Reading, writing and languages:** picture cards, rhymes, first readers, short passages, novel study, letter writing, verbs, topic words, cards for new students, readers' theatre and more.
+- **Maths and science:** graphing, story problems, maths practice, a measurement booklet, habitats, cycles, moving machines, the solar system to scale, sorting keys and logic gates.
+- **Social studies and media:** who does what in government, a class election, timelines, news checks and research notes.
+- **Art, music and drama:** colour, shading and line lessons, self-portraits, masks, puppets, instruments, notes, scales and rhythm cards.
+- **Health, work and home:** healthy habits, worries, breathing, solving conflicts, an emergency card, résumés, budgets, unit prices, work logs and invoices.
+- **Games, crafts and seasons:** board game rules, puzzles, tournaments, sewing and knitting patterns, gift wrap, cards and seasonal sets.
+
+Sheets with pictures print as a blackline version to colour, in colour, or both.
+
+## For every sheet
+- **Ready packs:** six sets of sheets that go together, in the Favourites menu. Any folder of favourites can be saved as one PDF with a cover, contents and page numbers.
+- **PDF to fill in on screen:** the blanks of a sheet become form fields.
+- **A finished example first,** on 20 graphic organizers, for grades 1 to 3 or grade 4 and up.
+- **Larger print,** and clearer first lines of instruction on older sheets.
+- **What a pattern is:** the 68 world and nature patterns print a line saying what they are, where they come from and when. Eleven descriptions were corrected from museum and reference sources.
+- **See also** in a sheet's panel names a similar sheet and says when to choose it.
+- **One picture library** of 188 drawings with names in three languages, shared by all the sheets that need pictures.
 
 ## Six duplicates merged
 Nothing was lost: each one's settings are now in the one that stays.
@@ -48,7 +73,9 @@ Links, favourites, settings files, saved pages and notes from version 9 open the
 - **Pine cone** in the Phyllotaxis Lab: the cone fits inside its circle, and seeds at the back are hidden.
 - **Spectre and Hat tilings:** the tiles fill the whole frame. Before, some sizes left gaps at the edge.
 - **Shared links:** a link opened in the address bar now shows what was shared. Before, the last session could open instead.
+- **Lab report:** the conclusion box has its full height again.
+- **Turned, mirrored and plain-line drawings** print with the right line widths, and bold words take their true width.
 - Pages saved from the atelier now print the right version number. Before, they said 5.0.
 
 ## Languages
-Everything new is in English, French and Spanish.
+Everything new is in English, French and Spanish. Fluent speakers have not checked the French and Spanish yet.
