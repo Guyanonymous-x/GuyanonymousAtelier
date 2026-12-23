@@ -210,8 +210,8 @@
         (g, P, A) => { const kinds = ['ttt', 'dots', 'sos', 'hang'], R = cellsFor(A, P.pgN, 1, 8); R.forEach((c, i) => gameBox(g, P, c, P.pgKind === 'mix' ? kinds[i % 4] : P.pgKind, i)); return `${R.length} games.`; });
       function hexCell(cx, cy, r) { return regPoly(cx, cy, r, 6, 30); }
       defTemplate(264, 'game-boards', 'Traditional game boards', 'Games & puzzles',
-        'Boards for old games: Nine Men’s Morris, Alquerque, Mancala, Hnefatafl (11 × 11), Hex (11 × 11) and Fox and Geese.',
-        [pSel('board', 'Game board', 'morris', [['morris', 'Nine Men’s Morris'], ['alq', 'Alquerque'], ['mancala', 'Mancala (2 × 6 pits)'], ['tafl', 'Hnefatafl (11 × 11)'], ['hex', 'Hex (11 × 11)'], ['fox', 'Fox and Geese']])],
+        'Boards for old games: Nine Men’s Morris, Alquerque, Mancala, Hnefatafl (Viking Chess, 11 × 11), Hex (11 × 11) and Fox and Geese.',
+        [pSel('board', 'Game board', 'morris', [['morris', 'Nine Men’s Morris'], ['alq', 'Alquerque'], ['mancala', 'Mancala (2 × 6 pits)'], ['tafl', 'Hnefatafl (Viking Chess, 11 × 11)'], ['hex', 'Hex (11 × 11)'], ['fox', 'Fox and Geese']])],
         (g, P, A) => {
           const S = Math.min(A.w, A.h) - 6, x0 = A.x + (A.w - S) / 2, y0 = A.y + (A.h - S) / 2, o = { c: P.ink2, w: 0.6 }, cx = x0 + S / 2, cy = y0 + S / 2;
           if (P.board === 'morris') { const pts = []; [1, 2 / 3, 1 / 3].forEach(f => { const h = S / 2 * f; g.rect(cx - h, cy - h, 2 * h, 2 * h, o); [-1, 0, 1].forEach(a => [-1, 0, 1].forEach(b => { if (a || b) pts.push([cx + a * h, cy + b * h]); })); }); g.lines([[cx, y0, cx, cy - S / 6], [cx, cy + S / 6, cx, y0 + S], [x0, cy, cx - S / 6, cy], [cx + S / 6, cy, x0 + S, cy]], o); g.dots(pts, 1.6, P.ink2); return '24 points.'; }

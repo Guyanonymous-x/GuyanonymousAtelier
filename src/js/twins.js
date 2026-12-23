@@ -87,5 +87,12 @@
       [259, 986, 'the parts of a healthy plate', 'a week of meals and a shopping list'],
       [137, 465, 'making a recipe larger or smaller', 'a recipe to keep'],
       [355, 1029, 'notes and a list of sources on any topic', 'one person’s life'],
-      [354, 977, 'news stories and posts', 'old documents and pictures']
+      [354, 977, 'news stories and posts', 'old documents and pictures'],
+      [264, 1031, 'the rules as well, with boards and pieces', 'large boards on their own'],
+      [914, 1032, 'a whole course on thoughts, feelings and habits', 'naming a feeling'],
+      [1024, 1032, 'a whole course on thoughts, feelings and habits', 'one page for one worry'],
+      [927, 1032, 'a whole course on thoughts, feelings and habits', 'slow breathing, with a finger on the page'],
+      [988, 1032, 'a whole course on thoughts, feelings and habits', 'how big a problem is, and what helps'],
+      [1007, 1032, 'a whole course on thoughts, feelings and habits', 'steps for solving a conflict with someone'],
+      [961, 1032, 'a whole course on thoughts, feelings and habits', 'a kind act for each day']
     ];
