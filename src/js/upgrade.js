@@ -38,12 +38,14 @@
       });
       // settings that a generator got since: their first values, not whatever is on screen now
       Object.keys(ext).forEach(id => { if (GX[id] && ext[id] && typeof ext[id] === 'object') ext[id] = Object.assign(gxDefaults(id), ext[id]); });
+      Object.keys(CLASSIC_ADV).forEach(id => { ext[id] = ctlFilled(CLASSIC_ADV[id], ext[id]); });
     }
     // the whole studio's settings (a settings file, a share link, a favourite, the last session)
     function upgradeSettings(data) {
       const st = data && data.state;
       if (!st || typeof st !== 'object') return data;
       upgradeGenerators(st.generators);
+      st.adv = ctlFillAdv(st.adv);   // V11: advanced settings; from before, the standard ones
       const pp = st.paper;
       if (pp && typeof pp === 'object') {
         const vals = pp.vals && typeof pp.vals === 'object' ? pp.vals : {};

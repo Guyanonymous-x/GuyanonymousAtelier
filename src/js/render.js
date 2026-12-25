@@ -405,8 +405,9 @@
 
     // Interlaced strapwork: every band, then the "over" pieces redrawn on top at each crossing
     function drawInterlace(c, g, scale) {
-      const wpx = Math.max(2.2, g.bandMM * scale);
-      const out = Math.max(0.8, wpx * 0.2);
+      const A = state.adv.plate;
+      const wpx = Math.max(2.2, g.bandMM * scale) * A.band;
+      const out = Math.max(0.8, wpx * 0.2) * A.edge;
       const core = '#f8efd8';
       c.save();
       c.lineCap = 'round';
@@ -460,6 +461,7 @@
       const practice = state.mode === 'practice';
       const maxStep = practice ? 99 : state.currentStep;
       const palette = PALETTES[state.illumination] || null;
+      const A = state.adv.plate;
       const sandbox = practice && state.sandboxMode;
       // Guided lessons: what this step adds is drawn in the highlight colour (not on the finished last step)
       const hilite = state.mode === 'guided' && !sandbox && maxStep < pat.steps.length - 1;
@@ -572,16 +574,16 @@
             c.lineCap = 'round';
             const inkNow = hilite && stp === maxStep ? HILITE_COLOR : state.inkColor;
             if (state.strapwork && !g.rays) {
-              const wpx = Math.max(2, 1.3 * scale);
+              const wpx = Math.max(2, 1.3 * scale) * A.band;
               c.beginPath(); segs.forEach(s => tracePrim(c, s, scale));
-              c.strokeStyle = state.inkColor; c.lineWidth = wpx + 1.8; c.stroke();
+              c.strokeStyle = state.inkColor; c.lineWidth = wpx + 1.8 * A.edge; c.stroke();
               c.strokeStyle = '#f8efd8'; c.lineWidth = wpx; c.stroke();
             } else {
               const thin = segs.filter(s => !s.thick), thick = segs.filter(s => s.thick);
               c.strokeStyle = inkNow;
-              c.lineWidth = g.rays ? Math.max(1, Math.min(1.6, scale * 0.42)) : 1.5;
+              c.lineWidth = (g.rays ? Math.max(1, Math.min(1.6, scale * 0.42)) : 1.5) * A.w;
               c.beginPath(); thin.forEach(s => tracePrim(c, s, scale)); c.stroke();
-              c.lineWidth = 2.1;
+              c.lineWidth = 2.1 * A.w;
               c.beginPath(); thick.forEach(s => tracePrim(c, s, scale)); c.stroke();
             }
             c.restore();
@@ -591,11 +593,11 @@
       if (clip) {
         c.restore();
         // frame
-        if (pat.islamic) {
+        if (pat.islamic && A.frame) {
           c.save();
           c.strokeStyle = state.inkColor;
           c.globalAlpha = 0.75;
-          c.lineWidth = 1.2;
+          c.lineWidth = 1.2 * A.w;
           c.beginPath();
           if (clip.type === 'circle') c.arc(0, 0, clip.r * scale, 0, TAU);
           else c.rect(-clip.hw * scale, -clip.hh * scale, clip.hw * 2 * scale, clip.hh * 2 * scale);

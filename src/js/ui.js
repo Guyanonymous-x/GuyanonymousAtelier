@@ -16,6 +16,7 @@
       };
       const targetGroupId = GX[id] ? 'gen-params-ext' : (map[id] || 'gen-params-rose');
       if (GX[id]) gxBuildPanel();
+      ctlClassicPanel(id);
       document.querySelectorAll('.gen-param-group').forEach(el => {
         el.classList.toggle('hidden', el.id !== targetGroupId);
       });
@@ -30,6 +31,8 @@
       state.customFold = null;
       state.thetaOverride = null;
       state.deltaOverride = null;
+      state.adv.plate.tile = 100;   // V11: like the angle, these belong to one plate
+      state.adv.plate.turn = 0;
       state.currentStep = Math.max(0, ((PATTERNS[idx] && PATTERNS[idx].steps) || []).length - 1); // open on the finished pattern
       state.stepProgress = 1;
       state.userStrokes = [];
@@ -37,6 +40,7 @@
       fitPlate(true);
       renderVariationButtons();
       renderCatalogList();
+      ctlSyncFixed();
     }
 
     function renderVariationButtons() {

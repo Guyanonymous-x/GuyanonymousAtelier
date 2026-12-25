@@ -9,15 +9,17 @@
     const GX_T = {};          // running clocks for animated generators (not saved)
     let gxCodeN = 9;
 
-    // Parameter shorthands: range, select, true/false, text, buttons that set several values
+    // Parameter shorthands: range, select, true/false, text, buttons that set several values.
+    // extra: { tip: 'what it does', adv: true for the Advanced area, on: P => usable now, fmt } (see controls.js)
     const gR = (k, label, def, min, max, step, extra) => Object.assign({ k, label, t: 'range', def, min, max, step: step || 1 }, extra || {});
     const gS = (k, label, def, opts, extra) => Object.assign({ k, label, t: 'sel', def, opts }, extra || {});
     const gB = (k, label, def, extra) => Object.assign({ k, label, t: 'bool', def: !!def }, extra || {});
     const gT = (k, label, def, extra) => Object.assign({ k, label, t: 'text', def }, extra || {});
-    const gP = (label, presets) => ({ k: '_p' + label.replace(/\W+/g, ''), label, t: 'presets', presets });
+    const gP = (label, presets, extra) => Object.assign({ k: '_p' + label.replace(/\W+/g, ''), label, t: 'presets', presets }, extra || {});
 
     function defGen(def) {
       def.code = def.code || ('G' + gxCodeN++);
+      def.params = def.params.concat(lookParams());   // V11: line thickness and style, size, turn
       const P = {};
       def.params.forEach(p => { if (p.t !== 'presets') P[p.k] = p.def; });
       state.generators.ext[def.id] = P;
@@ -44,7 +46,7 @@
         guide(alpha, dash) { genGuide(c, alpha, dash); return h; },
         ink(w) { genInk(c, w); return h; },
         thin(alpha) { genInk(c, 0.9); c.globalAlpha = alpha == null ? 0.55 : alpha; return h; },
-        colour(col, w, alpha) { c.globalAlpha = alpha == null ? 1 : alpha; c.setLineDash([]); c.strokeStyle = col; c.lineWidth = w || 1.2; c.lineJoin = 'round'; c.lineCap = 'round'; return h; },
+        colour(col, w, alpha) { c.globalAlpha = alpha == null ? 1 : alpha; c.setLineDash(lookDash(w || 1.2)); c.strokeStyle = col; c.lineWidth = (w || 1.2) * GEN_LOOK.w; c.lineJoin = 'round'; c.lineCap = 'round'; return h; },
         poly(pts, closed) { if (pts.length < 2) return h; c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0] * s, p[1] * s) : c.moveTo(p[0] * s, p[1] * s)); if (closed) c.closePath(); c.stroke(); return h; },
         polys(list, closed) { c.beginPath(); list.forEach(pts => { pts.forEach((p, i) => i ? c.lineTo(p[0] * s, p[1] * s) : c.moveTo(p[0] * s, p[1] * s)); if (closed) c.closePath(); }); c.stroke(); return h; },
         fillPoly(pts, col, alpha) { if (pts.length < 3) return h; c.save(); c.globalAlpha = alpha == null ? 1 : alpha; c.fillStyle = col; c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0] * s, p[1] * s) : c.moveTo(p[0] * s, p[1] * s)); c.closePath(); c.fill(); c.restore(); return h; },
@@ -111,51 +113,7 @@
       if (!host || !def) return;
       host.innerHTML = '';
       if (def.blurb) { const b = document.createElement('p'); b.className = 'text-[11px] text-amber-100/70 leading-snug'; b.textContent = def.blurb; host.appendChild(b); }
-      const P = gxParams(id);
-      const rows = [];
-      const set = (k, v) => { state.generators.ext[id][k] = v; refresh(); updateHUD(); requestRedraw(); };
-      const refresh = () => { const Q = gxParams(id); rows.forEach(r => r.sync(Q)); };
-      def.params.forEach(p => {
-        const row = document.createElement('div');
-        let sync = () => {};
-        if (p.t === 'range') {
-          const fmt = v => (p.fmt ? p.fmt(v) : String(+(+v).toFixed(4)));
-          row.innerHTML = `<div class="flex justify-between items-center mb-0.5 gap-2"><span>${escapeXML(p.label)}</span><input type="number" class="gx-num w-20 bg-stone-950 border border-amber-500/30 rounded px-1 text-right font-mono-tech text-amber-300" step="${p.step}" min="${p.min}" max="${p.max}" aria-label="${escapeXML(p.label)}"></div><input type="range" class="w-full" min="${p.min}" max="${p.max}" step="${p.step}" aria-label="${escapeXML(p.label)}">`;
-          const num = row.querySelector('input[type=number]'), rng = row.querySelector('input[type=range]');
-          num.value = fmt(P[p.k]); rng.value = P[p.k];
-          rng.addEventListener('input', () => { num.value = fmt(+rng.value); set(p.k, +rng.value); });
-          num.addEventListener('change', () => { let v = +num.value; if (!Number.isFinite(v)) v = p.def; v = Math.max(p.min, Math.min(p.max, v)); num.value = fmt(v); rng.value = v; set(p.k, v); });
-          sync = Q => { if (document.activeElement !== num) num.value = fmt(Q[p.k]); rng.value = Q[p.k]; };
-        } else if (p.t === 'sel') {
-          row.innerHTML = `<div class="mb-0.5">${escapeXML(p.label)}</div><select class="w-full bg-stone-950 border border-amber-500/30 rounded px-1 py-0.5 text-amber-100" aria-label="${escapeXML(p.label)}">${p.opts.map(o => `<option value="${escapeXML(String(o[0]))}">${escapeXML(o[1])}</option>`).join('')}</select>`;
-          const sel = row.querySelector('select'); sel.value = String(P[p.k]);
-          sel.addEventListener('change', () => { const o = p.opts.find(o => String(o[0]) === sel.value); set(p.k, o ? o[0] : p.def); });
-          sync = Q => { sel.value = String(Q[p.k]); };
-        } else if (p.t === 'bool') {
-          row.innerHTML = `<label class="flex items-center justify-between bg-stone-950/60 px-2 py-1 rounded border border-amber-500/20 cursor-pointer"><span>${escapeXML(p.label)}</span><input type="checkbox" class="accent-amber-500 w-3.5 h-3.5"></label>`;
-          const cb = row.querySelector('input'); cb.checked = !!P[p.k];
-          cb.addEventListener('change', () => set(p.k, cb.checked));
-          sync = Q => { cb.checked = !!Q[p.k]; };
-        } else if (p.t === 'text') {
-          row.innerHTML = `<div class="mb-0.5">${escapeXML(p.label)}</div><input type="text" class="w-full bg-stone-950 border border-amber-500/30 rounded px-1 py-0.5 text-amber-100 font-mono-tech" aria-label="${escapeXML(p.label)}">`;
-          const tx = row.querySelector('input'); tx.value = P[p.k];
-          tx.addEventListener('input', () => set(p.k, tx.value));
-          sync = Q => { if (document.activeElement !== tx) tx.value = Q[p.k]; };
-        } else if (p.t === 'presets') {
-          row.innerHTML = `<div class="mb-0.5">${escapeXML(p.label)}</div><div class="grid grid-cols-2 gap-1 font-mono-tech text-[11px]"></div>`;
-          const grid = row.querySelector('div.grid');
-          p.presets.forEach(pr => {
-            const b = document.createElement('button'); b.type = 'button'; b.className = 'brass-btn py-1 px-1 rounded'; b.textContent = pr.label;
-            if (pr.title) b.title = pr.title;
-            b.addEventListener('click', () => { Object.assign(state.generators.ext[id], pr.set); refresh(); updateHUD(); requestRedraw(); });
-            grid.appendChild(b);
-          });
-        }
-        const grey = () => { if (!p.on) return; const on = !!p.on(gxParams(id)); row.style.opacity = on ? '' : '0.4'; row.querySelectorAll('input,select,button').forEach(el => { el.disabled = !on; }); };
-        rows.push({ sync: Q => { sync(Q); grey(); } });
-        grey();
-        host.appendChild(row);
-      });
+      ctlPanel(host, def.params, { get: () => gxParams(id), set: o => { Object.assign(state.generators.ext[id], o); updateHUD(); requestRedraw(); } });
       if (def.animate) {
         const note = document.createElement('p'); note.className = 'text-[11px] text-amber-100/60'; note.textContent = 'Animation runs while its box is ticked; downloads use the frame on screen.';
         host.appendChild(note);

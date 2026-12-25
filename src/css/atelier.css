@@ -359,3 +359,18 @@
         color: black !important;
       }
     }
+
+    /* V11: advanced settings, and what each setting does */
+    .ctl-name { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+    .ctl-q { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; margin-left: 5px; padding: 0; border-radius: 50%; vertical-align: middle;
+      border: 1px solid rgba(231, 201, 124, 0.55); background: transparent; color: #f2d48a; font: 700 10px/1 Georgia, serif; text-transform: none; letter-spacing: 0; cursor: help; }
+    .ctl-name .ctl-q { margin-left: 0; }
+    .ctl-q::after { content: ''; position: absolute; inset: -9px; }   /* a larger place to tap */
+    .ctl-q:hover, .ctl-q[aria-expanded="true"] { background: #e7c97c; color: #2a1b0f; }
+    .ctl-off > *:not(.ctl-q) { opacity: 0.45; }
+    .ctl-bubble { position: fixed; z-index: 90; max-width: min(17rem, 88vw); padding: 8px 11px; border-radius: 8px; border: 1px solid #e7c97c; background: #1c120a; color: #fbeecb; font-size: 13px; line-height: 1.4; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5); pointer-events: none; }
+    .ctl-bubble.hidden { display: none; }
+    .ctl-adv { margin-top: 8px; border: 1px solid rgba(212, 172, 92, 0.35); border-radius: 8px; }
+    .ctl-adv > summary { cursor: pointer; padding: 6px 9px; font: 600 11px 'Cinzel', Georgia, serif; letter-spacing: 0.06em; text-transform: uppercase; color: #f2c96a; }
+    .ctl-adv > .ctl-adv-body { padding: 4px 9px 9px; }
+    body.hc .ctl-q { color: #fff; border-color: #ffd76a; }

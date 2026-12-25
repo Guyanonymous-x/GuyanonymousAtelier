@@ -379,6 +379,7 @@
       document.querySelectorAll('.tile-btn').forEach(b => b.classList.toggle('active', parseInt(b.dataset.tile, 10) === state.tileCount));
       setStudioMode(mode === 'practice' ? 'practice' : mode);
       syncNumberBoxes();
+      ctlSyncFixed();
     }
     function saveSettingsFile() {
       const data = settingsSnapshot();
@@ -557,5 +558,6 @@
       try { if (localStorage.getItem('atelier-a11y-hc') === '1') document.body.classList.add('hc'); if (localStorage.getItem('atelier-a11y-big') === '1') document.body.classList.add('big'); } catch (e) { /* ignore */ }
       attachNumberBoxes(document);
       labelControls();
+      ctlFixedPanels();
       restoreAutosave();
     }

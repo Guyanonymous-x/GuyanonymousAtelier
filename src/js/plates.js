@@ -99,7 +99,7 @@
           const spec = Object.assign({}, this.spec);
           if (isRosette) spec.N = Math.max(7, Math.min(36, Math.round(fold || def.fold)));
           const th = this.currentTheta(varIdx), dl = this.currentDelta(varIdx);
-          const g = ISLAMIC.build(spec, R, th, dl, islamicView(R, isRosette || !!def.single));
+          const g = ISLAMIC.build(spec, R, th, dl, islamicView(R, isRosette || !!def.single), { tile: isRosette || def.single ? 100 : state.adv.plate.tile, turn: state.adv.plate.turn });
           g.theta = th; g.delta = dl;
           if (islamicLessonHook) {
             try {

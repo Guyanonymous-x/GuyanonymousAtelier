@@ -443,6 +443,59 @@ if (!only || only === 'gen') {
     }
   }
   console.log(`generators: ${gens.length} V4 generators, ${gv} settings drawn`);
+
+  // V11: every setting explains itself (the i18n test checks that the words have their French and Spanish)
+  const lists = run(`Object.keys(GX).map(id => [id, GX[id].params]).concat(Object.keys(CLASSIC_ADV).map(id => [id, CLASSIC_ADV[id]]), [['plates', PLATE_ADV], ['lissajous', LISS_ADV]])`);
+  let tips = 0;
+  for (const [id, params] of lists) {
+    const keys = params.map(p => p.k);
+    checks++;
+    if (new Set(keys).size !== keys.length) fail(`settings of ${id}`, 'two settings share a key: ' + keys.filter((k, i) => keys.indexOf(k) !== i).join(', '));
+    for (const p of params) { checks++; tips++; if (!p.tip) fail(`setting ${id}: ${p.label}`, 'has no explanation (tip)'); else if (p.tip.length > 190) fail(`setting ${id}: ${p.label}`, `its explanation is ${p.tip.length} characters long`); }
+  }
+  // the settings in body.part.html: every slider, box and list of the pattern panels is named in PAGE_TIPS
+  const page = fs.readFileSync(require('path').join(__dirname, '..', 'src', 'body.part.html'), 'utf8'), named = run('PAGE_TIPS.map(x => x[0])');
+  const right = page.slice(page.indexOf('id="perspective-controls-panel"'), page.indexOf('id="mobile-guide-slider"'));
+  for (const m of right.matchAll(/<(?:input|select)[^>]* id="([\w-]+)"/g)) { checks++; tips++; if (m[1] !== 'mobile-guide-slider' && !named.includes('#' + m[1])) fail(`setting #${m[1]}`, 'has no explanation in PAGE_TIPS'); }
+  for (const m of right.matchAll(/class="([a-z]+(?:-[a-z]+)*-btn) brass-btn/g)) { checks++; if (!named.includes('.' + m[1])) fail(`buttons .${m[1]}`, 'have no explanation in PAGE_TIPS'); }
+  // the advanced settings of the first five generators, the plates and the Lissajous Lab at both ends
+  run(`globalThis.__drawAdv = function (kind, id, over) {
+    const box = kind === 'gen' ? state.generators.ext[id] : state.adv[kind], keep = Object.assign({}, box), rec = new VectorRecorder(), G = state.generators, own = JSON.stringify([G.rose, G.celtic, G.truchet, G.penrose, state.lissajous]);
+    Object.assign(box, over);
+    try {
+      if (kind === 'gen') { G.activeId = id; G.stepIndex = 4; G.rose.loops = 3; if ('joins' in over && id === 'rose-trochoid') G.rose.kind = 'maurer'; if ('breaks' in over || 'seed' in over) G.celtic.strands = 4; if ('split' in over) G.truchet.mode = 'multiscale'; renderGeneratorsLab(rec, 400, 300, 3); }
+      else if (kind === 'liss') { state.lissajous.stepIndex = 4; state.lissajous.overtone = 0.3; state.lissajous.damping = 0.02; renderLissajousLab(rec, 400, 300, 3); }
+      else { state.mode = 'guided'; state.strapwork = !!('band' in over || 'edge' in over); rebuildGeometry(); state.currentStep = 999; state.currentStep = PATTERNS[state.patternIndex].steps.length - 1; renderPlate(rec, 400, 300, 3, { forExport: true }); }
+    } finally {
+      Object.keys(box).forEach(k => { box[k] = keep[k]; });
+      const o = JSON.parse(own); [G.rose, G.celtic, G.truchet, G.penrose, state.lissajous].forEach((x, i) => Object.assign(x, o[i])); state.strapwork = false;
+    }
+    return rec.ops;
+  };`);
+  const ends = p => (p.t === 'range' ? [p.min, p.max] : p.t === 'bool' ? [!p.def] : p.t === 'sel' ? p.opts.map(o => o[0]) : []);
+  let av = 0;
+  const tryAdv = (kind, id, params, name) => params.forEach(p => ends(p).forEach(v => { av++; errors.length = 0; let ops; const what = `advanced ${name} ${p.k} = ${v}`; try { ops = ctx.__drawAdv(kind, id, { [p.k]: v }); } catch (e) { return fail(what, e.message); } if (errors.length) return fail(what, errors[0].slice(0, 200)); checkOps(ops, what); }));
+  for (const id of run('Object.keys(CLASSIC_ADV)')) tryAdv('gen', id, run(`CLASSIC_ADV[${JSON.stringify(id)}]`), id);
+  tryAdv('liss', '', run('LISS_ADV'), 'lissajous');
+  for (const i of run(`[PATTERNS.findIndex(p => !p.islamic), PATTERNS.findIndex(p => p.islamic && !p.single), PATTERNS.length - 1]`)) { run(`selectPattern(${i})`); tryAdv('plate', '', run('PLATE_ADV'), 'plate ' + run(`PATTERNS[${i}].id`)); }
+  run('selectPattern(0)');
+  // old settings open with the standard values, whatever is on screen; a link brings the changed ones back
+  checks++;
+  const kept = run(`(() => {
+    const out = [], G = state.generators;
+    state.mode = 'generators'; G.activeId = 'celtic-knots';
+    const old = settingsSnapshot(); delete old.state.adv; Object.keys(CLASSIC_ADV).forEach(id => delete old.state.generators.ext[id]);
+    G.ext['celtic-knots'].band = 55; state.adv.plate.w = 3; state.adv.liss.wide = 40;
+    const link = '#a=' + shareLink().split('#a=')[1];
+    applySettings(old);
+    if (G.ext['celtic-knots'].band !== 38 || state.adv.plate.w !== 1 || state.adv.liss.wide !== 100) out.push('settings from before V11 keep the advanced settings on screen');
+    openLinkSettings(link);
+    if (G.ext['celtic-knots'].band !== 55 || G.activeId !== 'celtic-knots') out.push('a link loses an advanced setting');
+    G.ext['celtic-knots'].band = 38; state.mode = 'guided';
+    return out;
+  })()`);
+  kept.forEach(e => fail('advanced settings', e));
+  console.log(`settings: ${tips} explained, ${av} advanced values drawn`);
 }
 
 // Plates: every plate and every variation is built and drawn

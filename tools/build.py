@@ -10,7 +10,7 @@ import io
 import os
 import sys
 
-VERSION = '10'
+VERSION = '11'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -52,6 +52,7 @@ JS_ORDER = [
     'perspective.js',
     'generators.js',
     'lissajous.js',
+    'controls.js',  # V11: basic and advanced settings, each with its explanation
     'gen-ext.js',
     'gen-labs.js',
     'gen-patterns.js',
@@ -166,7 +167,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v10.1: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v11.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

@@ -122,9 +122,15 @@
         if (state.inkColor !== '#241f1c') o.ik = state.inkColor;
         if (state.strapwork) o.sw = 1;
         if (state.showDual) o.du = 1;
+        const adv = ctlChanged(PLATE_ADV, state.adv.plate); if (adv) o.A = { plate: adv };
       } else if (m === 'perspective') { o.P = Object.assign({}, state.perspective); delete o.P.draggingHandle; }
-      else if (m === 'lissajous') o.L = state.lissajous;
-      else if (m === 'generators') o.G = state.generators;
+      else if (m === 'lissajous') { o.L = state.lissajous; const adv = ctlChanged(LISS_ADV, state.adv.liss); if (adv) o.A = { liss: adv }; }
+      else if (m === 'generators') {
+        // V11: the generator on screen only, and of its settings what differs from the standard: a short link
+        const G = state.generators, id = G.activeId, own = { 'rose-trochoid': 'rose', 'maurer-star': 'rose', 'celtic-knots': 'celtic', 'truchet-tiles': 'truchet', 'penrose-girih': 'penrose' }[id];
+        o.G = { activeId: id, stepIndex: G.stepIndex, ext: { [id]: ctlChanged(GX[id] ? GX[id].params : CLASSIC_ADV[id], G.ext[id] || {}) || {} } };
+        if (own) o.G[own] = G[own];
+      }
       else if (m === 'paper') o.Pa = state.paper;
       return o;
     }
@@ -149,6 +155,7 @@
       }
       if (o.P) Object.assign(st.perspective, o.P);
       if (o.L) Object.assign(st.lissajous, o.L);
+      st.adv = ctlFillAdv(o.A);
       if (o.G) Object.assign(st.generators, o.G);
       if (o.Pa) Object.assign(st.paper, o.Pa);
       applySettings(data);

@@ -412,7 +412,9 @@
       /* ---------------- Plate builder ---------------- */
       // spec: {kind:'periodic', tiling, dual} | {kind:'rosette', N} | {kind:'penrose', p:'P3'|'P2'}
       // view: {type:'circle', r} or {type:'rect', hw, hh} in mm
-      function build(spec, R, thetaDeg, delta, view) {
+      // look (V11): { tile: size of the tiles in %, turn: degrees the pattern is turned inside its frame }
+      function build(spec, R, thetaDeg, delta, view, look) {
+        const tileK = ((look && look.tile) || 100) / 100, turn = ((look && look.turn) || 0) * DEG, cosT = Math.cos(turn), sinT = Math.sin(turn);
         const coverMM = view.type === 'circle' ? view.r : Math.hypot(view.hw, view.hh);
         let tiles = [], edgeMM = 0, info = {};
         const g = { guides: [], primary: [], polygons: [], dualLines: [], vertices: [], rays: [], info, clip: view, fillStep: 4 };
@@ -423,7 +425,7 @@
           let maxR = 0;
           protos.forEach(pr => { const c = centroid(pr); pr.forEach(p => { maxR = Math.max(maxR, len(sub(p, c))); }); });
           if (spec.dual) maxR *= 1.6;
-          edgeMM = Math.min(R / 2.6, 0.45 * R / maxR);
+          edgeMM = Math.min(R / 2.6, 0.45 * R / maxR) * tileK;
           const coverU = coverMM / edgeMM + 2.5 * maxR;
           let polys = latticeTiles(def, coverU + (spec.dual ? 3 : 0));
           if (spec.dual) { g._parent = polys; polys = dualTiles(polys, coverU); }
@@ -464,13 +466,13 @@
           g.guides.push({ step: 0, type: 'circle', cx: 0, cy: 0, r: (patch.innerR + 1) * edgeMM, hideAfter: 2, faint: true });
         } else if (spec.kind === 'custom') {
           // any edge-sharing tile set: spec.make(coverMM, R) gives tiles in edge units and the mm per edge
-          const made = spec.make(coverMM, R);
-          tiles = made.tiles; edgeMM = made.edgeMM;
+          const made = spec.make(coverMM / tileK, R);
+          tiles = made.tiles; edgeMM = made.edgeMM * tileK;
           info.tilingName = made.name; info.tileWords = made.words; info.step1 = made.step1;
-          (made.guides || []).forEach(gd => g.guides.push(Object.assign({ step: 0, hideAfter: 2, faint: true }, gd)));
+          if (tileK === 1) (made.guides || []).forEach(gd => g.guides.push(Object.assign({ step: 0, hideAfter: 2, faint: true }, gd)));
         } else if (spec.kind === 'penrose') {
           const Wmm = (view.type === 'circle' ? view.r * 1.3 : Math.hypot(view.hw, view.hh) * 1.12);
-          const depth = Math.max(3, Math.min(7, Math.round(Math.log(Wmm / (R / 5)) / Math.log(PHI))));
+          const depth = Math.max(3, Math.min(7, Math.round(Math.log(Wmm / (R / 5 * tileK)) / Math.log(PHI))));
           const W = Math.pow(PHI, depth);  // so the final long edge is about 1
           const all = penroseTiles(spec.p, depth, W, spec.p === 'P2');
           edgeMM = Wmm / W;
@@ -487,7 +489,8 @@
           }
         }
 
-        const S = p => V(p.x * edgeMM, p.y * edgeMM);
+        const S = turn ? p => V((p.x * cosT - p.y * sinT) * edgeMM, (p.x * sinT + p.y * cosT) * edgeMM) : p => V(p.x * edgeMM, p.y * edgeMM);
+        if (turn) g.guides.forEach(gd => [['x1', 'y1'], ['x2', 'y2'], ['cx', 'cy'], ['x', 'y']].forEach(([kx, ky]) => { if (typeof gd[kx] === 'number') { const px = gd[kx], py = gd[ky]; gd[kx] = px * cosT - py * sinT; gd[ky] = px * sinT + py * cosT; } }));
         const inView = p => view.type === 'circle' ? len(p) <= view.r + 1e-6 : (Math.abs(p.x) <= view.hw && Math.abs(p.y) <= view.hh);
         info.edgeMM = edgeMM;
         info.tileCount = 0;

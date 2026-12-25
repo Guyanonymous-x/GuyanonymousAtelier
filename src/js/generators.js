@@ -22,9 +22,9 @@
     }
     function genInk(c, w) {
       c.globalAlpha = 1;
-      c.setLineDash([]);
+      c.setLineDash(lookDash(w));
       c.strokeStyle = state.inkColor;
-      c.lineWidth = w || 1.6;
+      c.lineWidth = (w || 1.6) * GEN_LOOK.w;
       c.lineJoin = 'round';
       c.lineCap = 'round';
     }
@@ -48,12 +48,15 @@
       const id = state.generators.activeId;
       c.save();
       c.translate(cx, cy);
-      if (id === 'rose-trochoid') genRose(c, scale, false);
-      else if (id === 'maurer-star') genRose(c, scale, true);
-      else if (id === 'celtic-knots') genCeltic(c, scale);
-      else if (id === 'truchet-tiles') genTruchet(c, scale);
-      else if (id === 'penrose-girih') genPenrose(c, scale);
-      else gxDraw(c, scale);
+      withLook(c, GX[id] ? gxParams(id) : classicAdv(id), k => {
+        const s = scale * k;
+        if (id === 'rose-trochoid') genRose(c, s, false);
+        else if (id === 'maurer-star') genRose(c, s, true);
+        else if (id === 'celtic-knots') genCeltic(c, s);
+        else if (id === 'truchet-tiles') genTruchet(c, s);
+        else if (id === 'penrose-girih') genPenrose(c, s);
+        else gxDraw(c, s);
+      });
       c.restore();
     }
 
@@ -61,18 +64,20 @@
     function roseData(forceMaurer) {
       const r = state.generators.rose, R = 45;
       const kind = forceMaurer ? 'maurer' : r.kind;
-      return memo('rose', JSON.stringify([kind, r.k, r.dDeg]), () => {
+      const A = classicAdv(forceMaurer ? 'maurer-star' : 'rose-trochoid'), core = A.core || 0;
+      return memo('rose', JSON.stringify([kind, r.k, r.dDeg, core, A.joins]), () => {
         const out = { kind, pts: [], sym: 1, under: null, fixed: null, roll: null, note: '' };
         if (kind === 'rose') {
           const { p, q } = toFraction(r.k);
-          const period = (p * q) % 2 ? q * Math.PI : 2 * q * Math.PI;
+          const half = (p * q) % 2 && !core;   // an opened centre closes only after the full round
+          const period = half ? q * Math.PI : 2 * q * Math.PI;
           const n = 3000 * q;
           for (let i = 0; i <= n; i++) {
-            const th = period * i / n, rr = R * 0.95 * Math.cos(r.k * th);
+            const th = period * i / n, rr = R * 0.95 * (Math.cos(r.k * th) + core) / (1 + core);
             out.pts.push({ x: rr * Math.cos(th), y: rr * Math.sin(th) });
           }
-          out.sym = (p * q) % 2 ? p : 2 * p;
-          out.note = `k = ${p}/${q}: ${out.sym} petals, closes after ${(p * q) % 2 ? q : 2 * q}π`;
+          out.sym = core || (p * q) % 2 ? p : 2 * p;
+          out.note = `k = ${p}/${q}: ${out.sym} petals, closes after ${half ? q : 2 * q}π`;
         } else if (kind === 'hypotrochoid' || kind === 'epitrochoid') {
           const k = Math.max(1.5, r.k);
           const { p, q } = toFraction(k);
@@ -97,13 +102,13 @@
             const th = Math.PI * 2 * i / 720, rr = R * 0.95 * Math.sin(n * th);
             under.push({ x: rr * Math.cos(th), y: rr * Math.sin(th) });
           }
-          for (let i = 0; i <= 360; i++) {
+          for (let i = 0; i <= A.joins; i++) {
             const th = i * d * DEG, rr = R * 0.95 * Math.sin(n * th);
             out.pts.push({ x: rr * Math.cos(th), y: rr * Math.sin(th) });
           }
           out.under = under;
           out.sym = n % 2 ? n : 2 * n;
-          out.note = `n = ${n}, d = ${d}°: 361 points joined in order`;
+          out.note = `n = ${n}, d = ${d}°: ${A.joins + 1} points joined in order`;
         }
         return out;
       });
@@ -113,6 +118,7 @@
       const st = state.generators.stepIndex, R = 45;
       const D = roseData(forceMaurer);
       const copies = Math.max(1, state.generators.rose.loops || 1);
+      const A = classicAdv(forceMaurer ? 'maurer-star' : 'rose-trochoid');
       c.save();
       genGuide(c, 0.7);
       c.beginPath(); circlePath(c, 0, 0, R * scale); c.stroke();
@@ -148,8 +154,10 @@
         genInk(c, st >= 4 ? 1.4 : 1.2);
         for (let j = 0; j < n; j++) {
           c.save();
-          c.rotate(TAU * j / (D.sym * n));
-          c.beginPath(); polyPath(c, D.pts, scale); c.stroke();
+          c.rotate(A.spread ? j * A.spread * DEG : TAU * j / (D.sym * n));
+          const s = scale * Math.pow(1 - A.shrink / 100, j);
+          c.beginPath(); polyPath(c, D.pts, s); c.stroke();
+          if (A.keep && D.under && st >= 4) { c.beginPath(); polyPath(c, D.under, s, true); c.stroke(); }
           c.restore();
         }
       }
@@ -162,18 +170,19 @@
     function celticData() {
       const C = state.generators.celtic;
       const cols = C.cols, rows = C.rows, mode = CELTIC_BREAKS[Math.max(0, Math.min(3, C.strands - 1))];
-      return memo('celtic', JSON.stringify([cols, rows, mode]), () => {
+      const A = classicAdv('celtic-knots');
+      return memo('celtic', JSON.stringify([cols, rows, mode, A.breaks, A.seed]), () => {
         const W = 2 * cols, H = 2 * rows;
         const isCross = (x, y) => x >= 1 && x <= W - 1 && y >= 1 && y <= H - 1 && (x + y) % 2 === 1;
         const breaks = new Map();
-        const rng = makeRng(rows * 131 + cols * 17 + 5);
+        const rng = makeRng(rows * 131 + cols * 17 + A.seed);
         for (let x = 1; x < W; x++) for (let y = 1; y < H; y++) {
           if (!isCross(x, y)) continue;
           if (mode === 'frame' && (y === 1 || y === H - 1) && x % 2 === 0 && x > 1 && x < W - 1) breaks.set(`${x},${y}`, 'h');
           if (mode === 'frame' && (x === 1 || x === W - 1) && y % 2 === 0 && y > 1 && y < H - 1) breaks.set(`${x},${y}`, 'v');
           if (mode === 'cross' && x === cols && y % 4 !== rows % 4 && Math.abs(y - rows) > 1) breaks.set(`${x},${y}`, 'v');
           if (mode === 'cross' && y === rows && x % 4 !== cols % 4 && Math.abs(x - cols) > 1) breaks.set(`${x},${y}`, 'h');
-          if (mode === 'scatter' && rng() < 0.22) breaks.set(`${x},${y}`, rng() < 0.5 ? 'h' : 'v');
+          if (mode === 'scatter' && rng() < A.breaks / 100) breaks.set(`${x},${y}`, rng() < 0.5 ? 'h' : 'v');
         }
         const visited = new Set();
         const armKey = (x, y, dx, dy) => `${x},${y},${dx},${dy}`;
@@ -215,7 +224,7 @@
 
     function genCeltic(c, scale) {
       const st = state.generators.stepIndex;
-      const D = celticData();
+      const D = celticData(), A = classicAdv('celtic-knots');
       const u = 88 / Math.max(D.W, D.H);
       const ox = -D.W / 2, oy = -D.H / 2;
       const P = (x, y) => ({ x: (x + ox) * u * scale, y: (y + oy) * u * scale });
@@ -270,7 +279,7 @@
         c.beginPath(); D.strands.forEach(trace); c.stroke();
       }
       if (st >= 4 && state.generators.celtic.weave) {
-        const wpx = Math.max(3, u * scale * 0.38), out = Math.max(0.9, wpx * 0.2);
+        const wpx = Math.max(3, u * scale * (A.band / 100)), out = Math.max(0.9, wpx * (A.edge / 100)) * GEN_LOOK.w;
         const pal = PALETTES[state.illumination];
         const colours = pal ? [pal.primary, pal.secondary, pal.accent] : ['#f8efd8'];
         c.globalAlpha = 1; c.setLineDash([]); c.lineJoin = 'round'; c.lineCap = 'round';
@@ -280,11 +289,11 @@
           c.strokeStyle = colours[i % colours.length]; c.lineWidth = wpx; c.stroke();
         });
         // over pieces at every crossing
-        const L = u * scale * 0.42;
+        const L = u * scale * Math.max(0.42, A.band / 100 + 0.04);
         D.strands.forEach((s, i) => {
           s.forEach(p => {
             if (p.t !== 'X') return;
-            const famA = p.x % 2 === 1;      // family A (↘ ↖) is over when x is odd
+            const famA = (p.x % 2 === 1) !== !!A.flip;      // family A (↘ ↖) is over when x is odd
             if ((p.fam === 'A') !== famA) return;
             const q = P(p.x, p.y);
             const ux = Math.SQRT1_2, uy = p.fam === 'A' ? Math.SQRT1_2 : -Math.SQRT1_2;
@@ -307,16 +316,16 @@
     function genTruchet(c, scale) {
       const T = state.generators.truchet, st = state.generators.stepIndex;
       const n = T.grid, side = 90, cs = side / n, x0 = -side / 2, y0 = -side / 2;
-      const rng = makeRng(T.seed * 7 + 3);
+      const rng = makeRng(T.seed * 7 + 3), A = classicAdv('truchet-tiles');
       const cells = [];
       const add = (x, y, s, level) => {
-        if (T.mode === 'multiscale' && level < 2 && rng() < (level === 0 ? 0.38 : 0.3)) {
+        if (T.mode === 'multiscale' && level < 2 && rng() < (level === 0 ? A.split / 100 : 0.3 * (A.split / 38))) {
           const h = s / 2;
           add(x, y, h, level + 1); add(x + h, y, h, level + 1); add(x, y + h, h, level + 1); add(x + h, y + h, h, level + 1);
           cells.push({ x, y, s, level, parent: true, o: 0 });
           return;
         }
-        cells.push({ x, y, s, level, o: T.mode === 'diagonals' ? Math.floor(rng() * 4) : (rng() < 0.5 ? 0 : 1) });
+        cells.push({ x, y, s, level, o: T.mode === 'diagonals' ? Math.floor(rng() * 4) : (rng() < A.lean / 100 ? 0 : 1) });
       };
       for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) add(x0 + i * cs, y0 + j * cs, cs, 0);
       const S = v => v * scale;
@@ -392,7 +401,7 @@
         }
       }
       if (st >= 2 && T.mode !== 'diagonals' && !(st >= 4 && T.mode !== 'arcs')) {
-        genInk(c, st >= 3 ? Math.max(1.6, S(cs) * 0.09) : 1);
+        genInk(c, st >= 3 ? Math.max(1.6, S(cs) * (A.line / 100)) : 1);
         c.beginPath();
         leaves.forEach(t => arcsOf(t).forEach(([ax, ay, s0, s1]) => {
           c.moveTo(S(ax + t.s / 2 * Math.cos(s0)), S(ay + t.s / 2 * Math.sin(s0)));
@@ -411,7 +420,7 @@
         c.stroke();
       }
       genInk(c, 1.2);
-      c.beginPath(); c.rect(S(x0), S(y0), S(side), S(side)); c.stroke();
+      if (A.frame) { c.beginPath(); c.rect(S(x0), S(y0), S(side), S(side)); c.stroke(); }
       c.restore();
     }
 
@@ -420,11 +429,12 @@
       const Pz = state.generators.penrose, st = state.generators.stepIndex, R = 45;
       const kind = Pz.kind === 'kitedart' ? 'P2' : 'P3';
       const depth = Pz.iterations + 1, W = R * 1.3;
-      const D = memo('penrose', `${kind}${depth}`, () => {
+      const A = classicAdv('penrose-girih'), theta = A.theta || (kind === 'P3' ? 54 : 36);
+      const D = memo('penrose', `${kind}${depth} ${theta} ${A.split}`, () => {
         const tris0 = ISLAMIC.penroseTriangles(kind, 0, W);
         const tris = ISLAMIC.penroseTriangles(kind, depth, W);
         const tiles = ISLAMIC.penroseTiles(kind, depth, W, false);
-        const hk = ISLAMIC.hankin(ISLAMIC.penroseTiles(kind, depth, W, kind === 'P2'), kind === 'P3' ? 54 : 36, 0);
+        const hk = ISLAMIC.hankin(ISLAMIC.penroseTiles(kind, depth, W, kind === 'P2'), theta, A.split);
         return { tris0, tris, tiles, rays: hk.rays };
       });
       const S = v => v * scale;
@@ -444,7 +454,7 @@
           });
         }
         if (st >= 3 && Pz.girih) genGuide(c, 0.55, []); else genInk(c, 1.1);
-        c.beginPath(); D.tiles.forEach(t => polyPath(c, t.pts, scale, true)); c.stroke();
+        if (A.tiles || !Pz.girih || st < 4) { c.beginPath(); D.tiles.forEach(t => polyPath(c, t.pts, scale, true)); c.stroke(); }
         if (st >= 3 && Pz.girih) {
           genInk(c, st >= 4 ? 1.8 : 1.3);
           c.beginPath();
@@ -454,7 +464,7 @@
       }
       c.restore();
       genInk(c, 1.2);
-      c.beginPath(); c.arc(0, 0, S(R), 0, TAU); c.stroke();
+      if (A.frame) { c.beginPath(); c.arc(0, 0, S(R), 0, TAU); c.stroke(); }
     }
 
     /* ---------------- Bessel functions, for round Chladni plates (gen-labs.js) ---------------- */
