@@ -444,6 +444,13 @@ if (!only || only === 'gen') {
   }
   console.log(`generators: ${gens.length} V4 generators, ${gv} settings drawn`);
 
+  // colours written as hsl() reach the SVG and PDF writers as they are on screen
+  for (const [str, want] of [['hsl(0, 100%, 50%)', '255,0,0,1'], ['hsl(120,100%,25%)', '0,128,0,1'], ['hsl(210, 50%, 40%)', '51,102,153,1'], ['hsla(-60, 100%, 50%, 0.5)', '255,0,255,0.5'], ['hsl(48 100% 50% / 25%)', '255,204,0,0.25']]) {
+    checks++;
+    const c = run(`parseColour(${JSON.stringify(str)})`), got = [c.r, c.g, c.b, c.a].join(',');
+    if (got !== want) fail(`colour ${str}`, `read as ${got}, not ${want}`);
+  }
+
   // V11: every setting explains itself (the i18n test checks that the words have their French and Spanish)
   const lists = run(`Object.keys(GX).map(id => [id, GX[id].params]).concat(Object.keys(CLASSIC_ADV).map(id => [id, CLASSIC_ADV[id]]), [['plates', PLATE_ADV], ['lissajous', LISS_ADV]])`);
   let tips = 0;

@@ -233,7 +233,25 @@
       ctlPageTips();
       // a switch or button elsewhere in the panel can make an advanced setting usable or not
       const side = plate && plate.closest && plate.closest('aside');
+      if (side) ctlSmallScreen(side);
       if (side) ['input', 'change', 'click'].forEach(kind => side.addEventListener(kind, () => setTimeout(ctlSyncFixed, 0)));
+    }
+    // On a phone the panel with the settings is not beside the drawing: a button opens it over the page
+    function ctlSmallScreen(side) {
+      const by = document.getElementById('toggle-catalog-btn');
+      if (!by || !by.parentNode || side.__small) return;
+      side.__small = true;
+      side.classList.add('ctl-side');
+      if (!side.id) side.id = 'settings-side';
+      const open = document.createElement('button'); open.type = 'button'; open.className = 'ctl-side-open brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech'; open.textContent = '⚙ Settings';
+      open.setAttribute('aria-expanded', 'false'); open.setAttribute('aria-controls', side.id);
+      const shut = document.createElement('button'); shut.type = 'button'; shut.className = 'ctl-side-shut brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech'; shut.textContent = '✕ Close the settings';
+      const set = on => { side.classList.toggle('ctl-side-on', on); side.parentNode.classList.toggle('ctl-side-lift', on); open.setAttribute('aria-expanded', String(on)); ctlHide(); (on ? shut : open).focus(); };
+      open.addEventListener('click', () => set(!side.classList.contains('ctl-side-on')));
+      shut.addEventListener('click', () => set(false));
+      side.addEventListener('keydown', e => { if (e.key === 'Escape' && side.classList.contains('ctl-side-on')) set(false); });
+      by.after(open);
+      side.insertBefore(shut, side.firstChild);
     }
     // Values changed from elsewhere (another plate, a favourite, a settings file, a switch that greys a setting)
     function ctlSyncFixed() { Object.values(CTL_FIXED).forEach(p => { if (!p) return; p.sync(); if (p.box) p.box.open = CTL.open; }); }

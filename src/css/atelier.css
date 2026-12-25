@@ -374,3 +374,12 @@
     .ctl-adv > summary { cursor: pointer; padding: 6px 9px; font: 600 11px 'Cinzel', Georgia, serif; letter-spacing: 0.06em; text-transform: uppercase; color: #f2c96a; }
     .ctl-adv > .ctl-adv-body { padding: 4px 9px 9px; }
     body.hc .ctl-q { color: #fff; border-color: #ffd76a; }
+    /* on a phone: the settings open over the page */
+    .ctl-side-open, .ctl-side-shut { display: none; flex: none; }
+    @media (max-width: 767.98px) {
+      .ctl-side-open { display: inline-block; }
+      .ctl-side-lift { z-index: 60 !important; }   /* above the header */
+      .top-tools, .phone-bar { flex-wrap: wrap; }              /* the page is never wider than the screen */
+      .ctl-side.ctl-side-on { display: flex !important; position: fixed; top: 0; right: 0; bottom: 0; width: min(21rem, 94vw); z-index: 60; box-shadow: -8px 0 30px rgba(0, 0, 0, 0.6); }
+      .ctl-side-on > .ctl-side-shut { display: block; position: sticky; top: 0; z-index: 2; }
+    }

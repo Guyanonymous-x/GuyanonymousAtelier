@@ -23,6 +23,12 @@
         const p = m[1].split(',').map(s => parseFloat(s));
         return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
       }
+      m = /^hsla?\(\s*([-\d.]+)(?:deg)?[\s,]+([\d.]+)%[\s,]+([\d.]+)%(?:[\s,/]+([\d.]+)(%?))?\s*\)$/i.exec(str.trim());
+      if (m) {
+        const hue = ((+m[1] % 360) + 360) % 360 / 30, sat = m[2] / 100, light = m[3] / 100, amp = sat * Math.min(light, 1 - light);
+        const part = at => { const spot = (at + hue) % 12; return Math.round(255 * (light - amp * Math.max(-1, Math.min(spot - 3, 9 - spot, 1)))); };
+        return { r: part(0), g: part(8), b: part(4), a: m[4] == null ? 1 : +m[4] / (m[5] ? 100 : 1) };
+      }
       const named = { black: [0, 0, 0], white: [255, 255, 255], red: [255, 0, 0] };
       if (named[str]) return { r: named[str][0], g: named[str][1], b: named[str][2], a: 1 };
       return { r: 0, g: 0, b: 0, a: 1 };
