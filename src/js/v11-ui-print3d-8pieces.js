@@ -10,9 +10,9 @@
      * 2. fpMesh(X, Y, rings)      the piece as triangles (p3dFill), to which points and lines are added one by one. All sides are decided in whole numbers: it is a
      *                             true net of triangles at every moment, and the outline never changes. A ridge that cannot be put in is left out; nothing breaks.
      * 3. fpPiece(loops, stops, tol)   both together: { X, Y, D, tri, deep }, whole thousandths of a mm, D = the distance from the edge in mm
-     * 4. The plane net            { X, Y, tri, lab, own, Zl, Zp, W }: triangles that cover the whole drawing. lab: 0 the lines, n the piece number n - 1.
-     *                             Zl: the height of a corner as part of the lines, Zp: as part of its piece. W: it runs round, x = W is x = 0
-     *    fpSheet(flat)            makes it from the flat areas of p3dMake; fpRound in the next file for what runs round
+     * 4. The plane net            { X, Y, tri, lab, own, Zl, Zp, W }: triangles that cover the whole drawing. lab: 0 the lines, n the piece number n - 1, -1 a part that has only an outside.
+     *                             Zl: the height of a corner as part of the lines, Zp: as part of its piece. W: it runs round, x + W is the same place as x
+     *    fpSheet(flat)            makes it from the flat areas of p3dMake; frNet in the next file for what runs round
      *    fpRefine(net, far)       halves every edge that is too long for the bend, on both sides of it at once
      *    fpSkin(body, net, top, low, map)   the triangles of one body: a top and a bottom for every part, a wall at each border. top, low: (lab, corner) -> mm, or null
      * 5. fpDone(bodies, notes)    the finished bodies checked: closed, one part, no triangle without an area. A sliver that lost its area by rounding is mended (fpHeal)
@@ -170,9 +170,11 @@
 
     /* ======================== 3. One piece ======================== */
     // loops: whole thousandths of a mm, outline to the left, holes to the right round. stops as for fpWave; none: only the flat piece.
+    // cuts: lines through the piece that must be edges of the net, each a list of [x, y, distance]
     // -> { X, Y, D, tri, deep } with the corners of the loops first and in order, or null
-    function fpPiece(loops, stops, tol) {
+    function fpPiece(loops, stops, tol, cuts) {
       const X = [], Y = [], D = []; let n = 0; const ids = loops.map(ring => ring.map(p => { X.push(p[0]); Y.push(p[1]); D.push(0); return n++; })), net = fpMesh(X, Y, ids); if (!net) return null;
+      if (cuts) { const seen = new Map(X.map((x, v) => [x + ' ' + Y[v], v])); for (const cut of cuts) { let last = -1; for (const [x, y, d] of cut) { let v = seen.get(x + ' ' + y); if (v === undefined) { v = net.put(x, y, last); if (v < 0) return null; if (D[v] === undefined) D[v] = d; seen.set(x + ' ' + y, v); } if (last >= 0 && v !== last && !net.join(last, v)) return null; last = v; } } }
       if (!stops || !stops.length) return { X, Y, D, tri: net.tri, deep: 0 };
       // the ridges come from the outline with only the corners that matter
       const back = new Map(), mm = loops.map((ring, i) => p3sThin(ring.map((p, j) => { const q = [p[0] / P3D_UNIT, p[1] / P3D_UNIT]; back.set(q, ids[i][j]); return q; }), 0.75 * tol)).filter((ring, i) => ring.length > 2 || i === 0), many = mm.reduce((sum, ring) => sum + ring.length, 0); if (mm[0].length < 3) return { X, Y, D, tri: net.tri, deep: 0 };
@@ -210,19 +212,19 @@
       for (let i = 0; i < pieces.length; i++) if (!fpLay(net, pieces[i], i, pieces[i].ids.flat(), shape(pieces[i]), line(pieces[i]), tol)) return null;
       return net;
     }
-    // One piece laid into a net. own: the numbers of its outline there
+    // One piece laid into a net. own: the numbers of its outline there. form.hole(x, y): true where nothing is, form.cuts: see fpPiece
     function fpLay(net, pc, no, own, form, line, tol) {
-      const got = fpPiece(pc.loops, form.stops, tol); if (!got) return false; const ids = own.slice(), { W } = net; pc.deep = got.deep;
-      for (let v = own.length; v < got.X.length; v++) { ids.push(net.X.length); net.X.push(W ? ((got.X[v] % W) + W) % W : got.X[v]); net.Y.push(got.Y[v]); net.Zl.push(0); net.Zp.push(0); }
+      let got = fpPiece(pc.loops, form.stops, tol, form.cuts); if (!got && form.cuts) { form.hole = null; got = fpPiece(pc.loops, form.stops, tol); } if (!got) return false; const ids = own.slice(); pc.deep = got.deep;
+      for (let v = own.length; v < got.X.length; v++) { ids.push(net.X.length); net.X.push(got.X[v]); net.Y.push(got.Y[v]); net.Zl.push(0); net.Zp.push(0); }
       got.D.forEach((d, v) => { net.Zp[ids[v]] = form.high(d, got.deep); }); if (line != null) own.forEach(v => { net.Zl[v] = line; });
-      got.tri.forEach(v => net.tri.push(ids[v])); for (let i = 0; i < got.tri.length; i += 3) net.lab.push(no + 1); return true;
+      for (let i = 0; i < got.tri.length; i += 3) { const [a, b, c] = [got.tri[i], got.tri[i + 1], got.tri[i + 2]]; if (form.hole && form.hole((got.X[a] + got.X[b] + got.X[c]) / 3, (got.Y[a] + got.Y[b] + got.Y[c]) / 3)) continue; net.tri.push(ids[a], ids[b], ids[c]); net.lab.push(no + 1); } return true;
     }
     // Halves every edge for which far(corner, corner) is true, on both sides of it at once, until none is left. False: that would be too many triangles
     function fpRefine(net, far, most) {
-      const { X, Y, Zl, Zp, W } = net, dx = (a, b) => { let d = X[b] - X[a]; if (W && d > W / 2) d -= W; else if (W && d < -W / 2) d += W; return d; };
+      const { X, Y, Zl, Zp } = net, dx = (a, b) => X[b] - X[a];
       for (let round = 0; round < 14; round++) {
         const V = X.length, mids = new Map(), T = net.tri, out = [], labs = [];
-        const mid = (a, b) => { const p = Math.min(a, b), q = Math.max(a, b), key = p * 16777216 + q; let v = mids.get(key); if (v === undefined) { v = -1; if (far(p, q)) { v = X.length; const x = X[p] + Math.round(dx(p, q) / 2); X.push(W ? ((x % W) + W) % W : x); Y.push(Math.round((Y[p] + Y[q]) / 2)); Zl.push((Zl[p] + Zl[q]) / 2); Zp.push((Zp[p] + Zp[q]) / 2); } mids.set(key, v); } return v; };
+        const mid = (a, b) => { const p = Math.min(a, b), q = Math.max(a, b), key = p * 16777216 + q; let v = mids.get(key); if (v === undefined) { v = -1; if (far(p, q)) { v = X.length; X.push(Math.floor((X[p] + X[q]) / 2)); Y.push(Math.floor((Y[p] + Y[q]) / 2)); Zl.push((Zl[p] + Zl[q]) / 2); Zp.push((Zp[p] + Zp[q]) / 2); } mids.set(key, v); } return v; };
         for (let i = 0; i < T.length; i += 3) {
           const t = [T[i], T[i + 1], T[i + 2]], m = [mid(t[0], t[1]), mid(t[1], t[2]), mid(t[2], t[0])], many = m.filter(v => v >= 0).length, lab = net.lab[i / 3], add = (...list) => { for (let j = 0; j < list.length; j += 3) { out.push(list[j], list[j + 1], list[j + 2]); labs.push(lab); } };
           if (!many) add(...t); else if (many === 3) add(t[0], m[0], m[2], t[1], m[1], m[0], t[2], m[2], m[1], m[0], m[1], m[2]);
@@ -239,9 +241,9 @@
     function fpBody() { const pts = [], tri = [], pool = new Map(); return { pts, tri, at(x, y, z) { const a = Math.round(x * P3D_UNIT), b = Math.round(y * P3D_UNIT), c = Math.round(z * P3D_UNIT), key = a + ' ' + b + ' ' + c; let id = pool.get(key); if (id === undefined) { id = pts.length / 3; pool.set(key, id); pts.push(a, b, c); } return id; }, add(a, b, c) { if (a !== b && b !== c && a !== c) tri.push(a, b, c); } }; }
     // top(lab, corner) and low(lab, corner) -> mm. top null: nothing there. low null: no underside there (something else closes it), nor a wall at the end of the net
     function fpSkin(body, net, top, low, map) {
-      const { X, Y, tri, lab } = net, V = X.length, bend = map || ((x, y, z) => [x, y, z]), memo = new Map(), at = (v, z) => { const key = v + ' ' + z; let id = memo.get(key); if (id === undefined) { id = body.at(...bend(X[v] / P3D_UNIT, Y[v] / P3D_UNIT, z)); memo.set(key, id); } return id; }, edges = new Map();
+      const { X, Y, tri, lab, W } = net, V = X.length, bend = map || ((x, y, z) => [x, y, z]), memo = new Map(), at = (v, z) => { const key = v + ' ' + z; let id = memo.get(key); if (id === undefined) { id = body.at(...bend(X[v] / P3D_UNIT, Y[v] / P3D_UNIT, z)); memo.set(key, id); } return id; }, edges = new Map(), same = new Map(), place = W ? X.map((x, v) => { const key = (((x % W) + W) % W) * 16777216 + Y[v]; if (!same.has(key)) same.set(key, v); return same.get(key); }) : null;
       for (let i = 0; i < tri.length; i += 3) {
-        const l = lab[i / 3], c = [tri[i], tri[i + 1], tri[i + 2]], z = c.map(v => top(l, v)); if (z[0] == null) continue; const u = c.map(v => low(l, v));
+        const l = lab[i / 3], c = W ? [place[tri[i]], place[tri[i + 1]], place[tri[i + 2]]] : [tri[i], tri[i + 1], tri[i + 2]], z = c.map(v => top(l, v)); if (z[0] == null) continue; const u = c.map(v => low(l, v));
         body.add(at(c[0], z[0]), at(c[1], z[1]), at(c[2], z[2])); if (u[0] != null) body.add(at(c[0], u[0]), at(c[2], u[2]), at(c[1], u[1]));
         for (let k = 0; k < 3; k++) { const m = (k + 1) % 3, a = c[k], b = c[m], one = [z[k], z[m], u[k], u[m]], back = edges.get(b * V + a); if (back) { edges.delete(b * V + a); if (one[0] !== back[1] || one[1] !== back[0]) wall(a, b, one, [back[1], back[0]]); } else edges.set(a * V + b, one); }
       }
@@ -300,7 +302,7 @@
     }
 
     /* ======================== 7. The entry: shaped pieces ======================== */
-    const FP_KINDS = [['roof', 'Roofs: each piece a small pyramid'], ['pillow', 'Pillows: each piece rounded'], ['step', 'Steps'], ['tower', 'Skyline: pieces of different height'], ['terrace', 'Terraces: higher where shapes overlap']];
+    const FP_KINDS = [['roof', 'Roofs: each piece a small pyramid'], ['pillow', 'Pillows: each piece rounded'], ['step', 'Stairs: each piece in steps'], ['tower', 'Skyline: pieces of different height'], ['terrace', 'Terraces: higher where shapes overlap']];
     const FP_NONE = 'The lines of this drawing shut in no pieces that can get a form at this size. Make it larger or the lines narrower, or choose the flat relief.';
     // The mean distance of an outline from a place
     const fpMean = (ring, x, y) => ring.reduce((sum, p) => sum + Math.hypot(p[0] - x, p[1] - y), 0) / ring.length;
