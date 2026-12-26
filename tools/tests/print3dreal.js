@@ -55,12 +55,12 @@ module.exports = ({ run, need, near, print }) => {
     return m;
   };
   const slim = `const slim = d => (d.none ? { none: d.none } : { W: d.W, D: d.D, H: d.H, volume: d.volume, wall: d.wall, single: d.single, bodies: d.bodies.length > 1 ? d.bodies : d.bodies.map(b => ({ name: b.name, col: b.col })), notes: d.notes.map(n => (typeof n === 'function' ? n({ x: 1, y: 1, z: 1 }) : n)), k: d.k, level: d.level, cap: d.cap, dims: d.dims, box: d.scene && d.scene.box });`;
-  const make = (id, P, V, width, extra) => js(`${slim} return slim(P3D_REAL['${id}'].make(Object.assign(ctlDefaults(GX['${id}'].params), ${J(P)}), Object.assign(ctlDefaults(P3D_REAL['${id}'].settings), { kind: P3D_REAL['${id}'].kinds[0][0], tol: 0.02, thin: 0.8 }, ${J(V)}), ${width}${extra || ''}));`);
+  const make = (id, P, V, width, extra) => js(`${slim} return slim(P3D_REAL['${id}'].make(Object.assign(P3D_REAL['${id}'].params ? P3D_REAL['${id}'].params() : ctlDefaults(GX['${id}'].params), ${J(P)}), Object.assign(ctlDefaults(P3D_REAL['${id}'].settings), { kind: P3D_REAL['${id}'].kinds[0][0], tol: 0.02, thin: 0.8 }, ${J(V)}), ${width}${extra || ''}));`);
 
   /* ---------------- every shape there is ---------------- */
   const ids = js("return Object.keys(P3D_REAL).filter(id => !P3D_REAL[id].plate);"); let bodies = 0, slow = [0, ''], most = 0;
   for (const id of ids) {
-    const R = js(`const R = P3D_REAL['${id}']; return { size: R.size, wide: R.wide(ctlDefaults(GX['${id}'].params)), kinds: R.kinds, set: R.settings };`), keys = R.set.map(one => one.k);
+    const R = js(`const R = P3D_REAL['${id}']; return { size: R.size, wide: R.wide(R.params ? R.params() : ctlDefaults(GX['${id}'].params)), kinds: R.kinds, set: R.settings };`), keys = R.set.map(one => one.k);
     need(`${id}: what the width is called`, /\(mm\)/.test(R.size), R.size); need(`${id}: a width`, R.wide === null || R.wide > 0, R.wide); need(`${id}: settings with an own name and a tip`, new Set(keys).size === keys.length && R.set.every(one => /^[a-z]{2}_/.test(one.k) && one.tip && one.tip.length <= 190 && /[.!?]$/.test(one.tip)), keys.join());
     for (const [kind] of R.kinds) for (const fine of ['normal', 'extreme']) {
       const lvl = js(`return P3D_FINE['${fine}'];`), width = Math.max(20, Math.min(R.wide || 100, 180)), from = Date.now(), name = `${id}, ${kind}, ${fine}`, d = make(id, {}, { kind, tol: lvl.tol, thin: lvl.thin }, width), ms = Date.now() - from; if (ms > slow[0]) slow = [ms, name];
