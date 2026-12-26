@@ -1,0 +1,7 @@
+[
+ ["curved-strapwork", { "tiling": "4.8.8", "bend": -40, "ends": "loop", "round": 60, "cStar": "blue", "cGap": "cream" }],
+ ["curved-strapwork", { "tiling": "x10", "edge": 9, "bend": 30, "band": 1.2, "turn": 12, "cStar": "red", "cGap": "sand" }],
+ ["curved-strapwork", { "tiling": "d:3.3.4.3.4", "bend": -60, "motif": "star", "mix": "turns" }],
+ ["regional-styles", { "tiling": "x12", "edge": 9, "shape": "arch", "border": "steps", "mid": "far" }],
+ ["regional-styles", { "tiling": "x16", "edge": 7, "shape": "eight", "border": "checks", "band": 1 }]
+]
