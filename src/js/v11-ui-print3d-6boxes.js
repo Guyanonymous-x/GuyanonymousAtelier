@@ -132,30 +132,6 @@
       rows.slice(1).forEach(([two, manyTwo], k) => { const [one, manyOne] = rows[k]; for (let i = 0; i < n; i++) { const a = one + i % manyOne, b = one + (i + 1) % manyOne, c = two + (i + 1) % manyTwo, d = two + i % manyTwo; if (manyOne > 1) tri.push(a, b, c); if (manyTwo > 1) tri.push(a, c, d); } });
       return { pts, tri };
     }
-    // Several meshes that do not touch as one
-    function p3bJoin(list) { const pts = [], tri = []; list.forEach(one => { const from = pts.length / 3; one.pts.forEach(v => pts.push(v)); one.tri.forEach(v => tri.push(from + v)); }); return { pts, tri }; }
-
-    /* ---------------- figures as strokes, round at the ends: they print better than those of a typeface ---------------- */
-    // on a field 0.6 wide and 1 high; a list of lines each: [x, y, x, y ...], or ['o', cx, cy, rx, ry, from, to] with degrees from the right, to the left round
-    // i18n-skip-start
-    const P3B_SIGNS = {
-      0: [['o', 0.3, 0.5, 0.26, 0.45, 0, 360]], 1: [[0.12, 0.78, 0.34, 0.95, 0.34, 0.05]], 2: [['o', 0.3, 0.68, 0.24, 0.27, 165, -40], [0.484, 0.506, 0.06, 0.05, 0.56, 0.05]],
-      3: [['o', 0.28, 0.72, 0.23, 0.23, 150, -90], ['o', 0.28, 0.27, 0.27, 0.22, 90, -150]], 4: [[0.44, 0.05, 0.44, 0.95, 0.04, 0.3, 0.58, 0.3]], 5: [[0.52, 0.95, 0.13, 0.95, 0.09, 0.53], ['o', 0.28, 0.33, 0.27, 0.28, 134, -150]],
-      6: [['o', 0.3, 0.31, 0.25, 0.26, 0, 360], [0.05, 0.31, 0.09, 0.56, 0.22, 0.8, 0.42, 0.95]], 7: [[0.05, 0.95, 0.55, 0.95, 0.22, 0.05]], 8: [['o', 0.3, 0.735, 0.2, 0.215, 0, 360], ['o', 0.3, 0.285, 0.25, 0.235, 0, 360]], 9: [['o', 0.3, 0.69, 0.25, 0.26, 0, 360], [0.55, 0.69, 0.51, 0.44, 0.38, 0.2, 0.18, 0.05]],
-      '.': [[0.3, 0.05]], ',': [[0.33, 0.09, 0.24, -0.08]], '°': [['o', 0.2, 0.8, 0.14, 0.14, 0, 360]], N: [[0.06, 0.05, 0.06, 0.95, 0.54, 0.05, 0.54, 0.95]], S: [['o', 0.3, 0.72, 0.24, 0.23, 30, 270], ['o', 0.3, 0.27, 0.25, 0.22, 90, -150]]
-    };
-    // i18n-skip-end
-    const p3bWide = (text, high) => (String(text).length * 0.78 - 0.18) * high;
-    // Rings of a text of this height with its middle at (x, y); turn: radians
-    function p3bText(text, x, y, high, thick, turn, tol) {
-      const co = Math.cos(turn || 0), si = Math.sin(turn || 0), wide = p3bWide(text, high), inset = thick / 2, k = high - thick, out = [];
-      [...String(text)].forEach((sign, i) => (P3B_SIGNS[sign] || []).forEach(line => {
-        let list; if (line[0] === 'o') { const [, cx, cy, rx, ry, from, to] = line, n = Math.max(6, Math.ceil(Math.abs(to - from) * DEG / (2 * Math.acos(Math.max(0.6, 1 - tol / (ry * high)))))); list = Array.from({ length: n + 1 }, (_, j) => { const a = (from + (to - from) * j / n) * DEG; return [cx + rx * Math.cos(a), cy + ry * Math.sin(a)]; }); } else { list = []; for (let j = 0; j < line.length; j += 2) list.push([line[j], line[j + 1]]); }
-        const own = list.map(([px, py]) => { const u = i * 0.78 * high + inset + px / 0.6 * (0.6 * high - thick) - wide / 2, v = inset + (py - 0.05) / 0.9 * k - high / 2; return [x + u * co - v * si, y + u * si + v * co]; }); if (line[0] === 'o' && Math.abs(line[6] - line[5]) === 360) own[own.length - 1] = own[0];
-        out.push(...p3bStroke(own, thick, tol));
-      }));
-      return out;
-    }
 
     /**
      * A flat figure on an upright wall: sunk into it, or as a part of another colour. rings: outlines on the wall [u along it, v upwards], none crossing another
@@ -178,7 +154,7 @@
     }
 
     /* ---------------- shared by all entries ---------------- */
-    const P3B_COL = '#c9a25c', P3B_COL2 = '#5b7f9b', P3B_FAIL = { none: 'This size did not give a closed body. A slightly different size or wall often helps.' };
+    const P3B_COL = '#c9a25c', P3B_COL2 = '#5b7f9b';
     // Settings that several entries have
     const p3bWallSet = (def, tip) => ({ k: 'bx_wall', label: 'Thickness of the walls (mm)', t: 'range', def, min: 0.4, max: 6, step: 0.1, tip: tip || 'The walls lie outside the size of the paper box, so the inside keeps its measure. 1.6 mm is four lines of a usual nozzle.' });
     const p3bFloorSet = def => ({ k: 'bx_floor', label: 'Thickness of the bottom (mm)', t: 'range', def, min: 0.4, max: 6, step: 0.1, adv: true, tip: 'How thick the bottom is, and the top of the lid.' });
@@ -186,7 +162,7 @@
     // Not under the thinnest wall, with a word about it
     const p3bLeast = (V, notes) => v => { if (v >= V.thin - 1e-9) return v; notes.push(`Walls made ${p3dMm(V.thin)} mm thick, your thinnest wall.`); return V.thin; };
     // The finished answer. parts: for loose bodies, to which part each belongs, by its name
-    const p3bDone = (made, more, parts) => { if (!made) return P3B_FAIL; if (parts) made.bodies.forEach(one => { one.part = parts[one.name]; }); more.info.shift = made.shift; return Object.assign(made, more); };
+    const p3bDone = (made, more, parts) => { if (!made) return { none: P3S_FAIL }; if (parts) made.bodies.forEach(one => { one.part = parts[one.name]; }); more.info.shift = made.shift; return Object.assign(made, more); };
     const p3bPartSet = { k: 'bx_part', label: 'Which part', t: 'sel', def: 'all', opts: [['all', 'Box and lid together'], ['box', 'Only the box'], ['lid', 'Only the lid']], on: V => V.kind !== 'open', tip: 'For a box so large that it does not fit on the bed together with its lid.' };
     const P3B_NOFIT = { text: 'The box and its lid do not fit on a bed of 220 mm together. Print them one after the other: choose the part in the settings.', kind: 'warn' };
     // What is left when only one part is wanted, and a word when both together are too large
