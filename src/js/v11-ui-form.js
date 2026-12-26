@@ -419,7 +419,7 @@
 
       if (strip) {
         const mult = (z, w) => [z[0] * w[0] - z[1] * w[1], z[0] * w[1] + z[1] * w[0]];
-        const most = Math.max(1, FM_MOST / src.size), slide = [P.sx / 100, P.sy / 100], n = Math.max(1, Math.min(P.n, cell ? P.n : Math.floor(most)));
+        const most = Math.max(1, (cell ? 1 : 0.4) * FM_MOST / src.size), slide = [P.sx / 100, P.sy / 100], n = Math.max(1, Math.min(P.n, cell ? P.n : Math.floor(most)));
         if (kind === 'coil') {
           // a ribbon of the pattern along r = a + pitch x (turn / full turn); s is measured along its middle
           const r0 = R * Math.min(0.9, P.inner / 100), rounds = Math.max(1, P.arms), pitch = (R - r0) / (rounds + 1), thick = pitch * (1 - P.gap / 100), a = r0 + pitch / 2, full = rounds * TAU, len = a * full + pitch * full * full / (2 * TAU);
@@ -882,7 +882,7 @@
         gR('pX', 'Move the pattern sideways (mm)', 0, -90, 90, 0.5, { tip: 'Chooses what part of the pattern shows. The shape stays where it is.' }),
         gR('pY', 'Move the pattern up or down (mm)', 0, -90, 90, 0.5, { tip: 'Chooses what part of the pattern shows. A plus value moves it down.' }),
         gR('pTurn', 'Turn the pattern (°)', 0, -180, 180, 1, { tip: 'Turns the pattern while the shape stays as it is.' }),
-        gB('edge', 'Draw the outline', true, { tip: 'Draws a line round the shape. It also closes the pieces at the edge, for glass, wood or fabric.' }),
+        gB('edge', 'Line round the shape', true, { tip: 'Draws a line round the shape. It also closes the pieces at the edge, for glass, wood or fabric.' }),
         gR('points', 'Points, sides or petals', 5, 3, 24, 1, { adv: true, on: P => ['star', 'poly', 'flower'].includes(P.shape), tip: 'How many points the star has, or how many sides or petals.' }),
         gR('deep', 'Depth of the points or petals (%)', 50, 0, 100, 1, { adv: true, on: P => ['star', 'flower'].includes(P.shape), tip: 'How far the shape goes in between two points. 0 is nearly a polygon.' }),
         gS('font', 'Kind of letters', 'block', [['block', 'Round block letters'], ['serif', 'Serif, from this computer'], ['sans', 'Sans serif, from this computer'], ['script', 'Handwriting, from this computer'], ['mono', 'Typewriter, from this computer']], { adv: true, on: P => P.shape === 'text', tip: 'The block letters belong to this app. The others are traced from a typeface of your computer, and their outline is saved with the drawing.' }),
