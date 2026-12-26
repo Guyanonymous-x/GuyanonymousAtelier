@@ -287,8 +287,8 @@
       for (let i = 0; i < n; i++) {
         pts.push(c.pts[i]); own.push(c.own[i]); half.push(c.half[i]);
         for (; next < c.cross.length && c.cross[next].along < i + 1; next++) {
-          const k = c.cross[next];
-          if (ckdFar(k.at, pts[pts.length - 1]) > 1e-6 && k.along > i && ckdFar(k.at, ckdNext(c, i)) > 1e-6) { pts.push(k.at); own.push(c.own[i]); half.push(c.half[i] + (c.half[(i + 1) % n] - c.half[i]) * (k.along - i)); }
+          const k = c.cross[next]; if (k.along > i && ckdFar(k.at, ckdNext(c, i)) <= 1e-6 && ckdFar(k.at, c.pts[i]) > 1e-6) { k.index = i + 1 < n ? pts.length : 0; continue; }   // it is the next point
+          if (ckdFar(k.at, pts[pts.length - 1]) > 1e-6 && k.along > i) { pts.push(k.at); own.push(c.own[i]); half.push(c.half[i] + (c.half[(i + 1) % n] - c.half[i]) * (k.along - i)); }
           k.index = pts.length - 1;
         }
       }

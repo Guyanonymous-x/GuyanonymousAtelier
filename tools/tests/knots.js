@@ -4,7 +4,12 @@
 const fs = require('fs'), path = require('path');
 module.exports = ({ run, need, near, print }) => {
   const names = ['Pattern', 'Figure', 'Courses', 'Trace', 'Settle', 'Paint', 'Write', 'Read', 'Weave', 'Match', 'Resized', 'Cut', 'Lay', 'Spin', 'TurnEnd', 'Lengthen', 'Swap', 'CrossingAt', 'Lift', 'Reset', 'Remove', 'MendAll', 'Steps', 'Count', 'Extent', 'Way', 'Path', 'Chance', 'Images', 'Places', 'At', 'Woven', 'Fits', 'Other', 'Head', 'Base', 'Pack', 'Unpack', 'Make', 'Strands', 'View', 'Ends', 'Far', 'Has', 'Open'];
-  const ckd = run(`({ ${names.map(name => `${name}: ckd${name}`).join(', ')} })`), green = 0x1F8A5B, OWN = 0x1000000, patterns = run('CKD_PATTERNS'), list = JSON.parse(fs.readFileSync(path.join(__dirname, 'knots-ref.json'), 'utf8'));
+  // The page runs inside a sandbox here, where every name of the page is looked up about 20 times slower than in a browser. So the long comparisons
+  // use the same two source files outside it, and the page itself is checked with some of them (at the end).
+  const from = file => fs.readFileSync(path.join(__dirname, '..', '..', 'src', 'js', file), 'utf8'), give = `({ ${names.map(name => `${name}: ckd${name}`).join(', ')}, Copy: ckdCopy, patterns: CKD_PATTERNS, params: CKD_PARAMS })`;
+  const [gR, gS, gB, gT, gD, gP, makeRng, PALETTES] = run('[gR, gS, gB, gT, gD, gP, makeRng, PALETTES]'), state = { illumination: 'none', baseRadiusMM: 45 };
+  const ckd = new Function('gR', 'gS', 'gB', 'gT', 'gD', 'gP', 'makeRng', 'PALETTES', 'state', from('v11-gen-knots-1engine.js') + from('v11-gen-knots-2design.js') + `\nreturn ${give};`)(gR, gS, gB, gT, gD, gP, makeRng, PALETTES, state), page = run(give);
+  const green = 0x1F8A5B, OWN = 0x1000000, patterns = ckd.patterns, list = JSON.parse(fs.readFileSync(path.join(__dirname, 'knots-ref.json'), 'utf8'));
   const by = (one, two, off) => Math.abs(one - two) <= off, rows = f => f.courses.map(c => c.cross.map(k => (k.over ? 'o' : 'u')).join(''));
   const params = set => run(`(set => Object.assign(ctlDefaults(CKD_PARAMS), set))`)(set || {});
 
@@ -49,9 +54,9 @@ module.exports = ({ run, need, near, print }) => {
   for (const text of ['', '1 3', '1 99 4 0', 'hello there', '1 2 2 0 0.6 0 0 000000 none 0 -1 1 0 0']) { let ok = false; try { ckd.Read(text); } catch (e) { ok = true; } need(`damaged text is refused: "${text}"`, ok); }
 
   /* ---------------- rules that must hold for any knot ---------------- */
-  const rng = run('makeRng')(77), whole = n => Math.floor(rng() * n), P0 = params({});
+  const rng = makeRng(77), whole = n => Math.floor(rng() * n), P0 = params({});
   const anyKnot = () => {
-    const P = params({ make: whole(2) ? 'random' : 'pattern', pat: String(whole(patterns.length)), seed: whole(999) + 1, csym: String(whole(7)), cols: 2 + whole(8), rows: 2 + whole(8), weave: ['pat', '0', '1', '2', '3', '4', '5'][whole(7)], corners: String(whole(3)) }), d = ckd.Make(P).d, copy = run('ckdCopy')(d);
+    const P = params({ make: whole(2) ? 'random' : 'pattern', pat: String(whole(patterns.length)), seed: whole(999) + 1, csym: String(whole(7)), cols: 2 + whole(8), rows: 2 + whole(8), weave: ['pat', '0', '1', '2', '3', '4', '5'][whole(7)], corners: String(whole(3)) }), d = ckd.Make(P).d, copy = ckd.Copy(d);
     for (let i = whole(6); i > 0; i--) { const c = whole(copy.W), r = whole(copy.H); if (whole(2)) copy.sq[c + r * copy.W] ^= 1; ckd.Places(copy).forEach(([x, y]) => { if (rng() < 0.06) copy.me[ckd.At(copy, x, y)] = whole(3); if (rng() < 0.06) copy.ri[ckd.At(copy, x, y)] ^= 1; }); }
     for (let i = whole(4); i > 0; i--) ckd.Cut(ckd.Figure(copy), copy, [rng() * 2 * copy.W, rng() * 2 * copy.H], true);
     for (let i = whole(3); i > 0; i--) { const x = rng() * 2 * copy.W, y = rng() * 2 * copy.H, way = rng() * 6.3; ckd.Lay(ckd.Figure(copy), copy, Array.from({ length: 30 }, (_, k) => [x + Math.cos(way) * k * 0.13, y + Math.sin(way) * k * 0.13 + 0.004 * k * k]), rng() < 0.5 ? 0 : OWN + 0xC9922E); }
@@ -63,12 +68,12 @@ module.exports = ({ run, need, near, print }) => {
     const wrong = differ(write(made.d), write(d), 0.0011); if (!wrong && again === text) there++; else if (there + 3 > i) print(`    ${wrong || 'another text'} ${text.slice(0, 200)}`);
     const got = ckd.Strands(Q), sound = got.strands.every((s, no) => s.pts.length > 2 && s.half.length === s.pts.length && s.pts.every((p, k) => p.every(Number.isFinite) && (k === 0 || (ckd.Far(p, s.pts[k - 1]) < 0.126 * got.unit + 1e-9 && ckd.Far(p, s.pts[k - 1]) > 0)))
       && s.cross.every(k => { const o = got.strands[k.other]; return ckd.Far(s.pts[k.at], o.pts[k.otherAt]) < 1e-4 * got.unit && o.cross.some(q => q.at === k.otherAt && q.other === no && q.otherAt === k.at && q.over !== k.over); })); if (sound) lines++; else if (lines + 3 > i) print(`    strands of ${text.slice(0, 160)}`);
-    if (P.weave === '0' && !d.extras.length) { const plain = run('ckdCopy')(d); ckd.Weave(plain, 0); if (!rows(ckd.Figure(plain)).some((way, s) => /oo|uu/.test(way) && !d.cuts.some(v => v))) turned++; else print('    not in turns'); } else turned++;
+    if (P.weave === '0' && !d.extras.length) { const plain = ckd.Copy(d); ckd.Weave(plain, 0); if (!rows(ckd.Figure(plain)).some((way, s) => /oo|uu/.test(way) && !d.cuts.some(v => v))) turned++; else print('    not in turns'); } else turned++;
   }
   need('150 random knots with changes by hand come back from their text', there === 150, `${there}`); need('ckdStrands: points close together, and every crossing is one point on both strands, one over and one under', lines === 150, `${lines}`); need('the classic weave goes over and under in turns', turned === 150, `${turned}`); print(`  longest text of 150 random knots: ${longest} signs`);
   need('a knot without changes has no text', ckd.Pack(P0, ckd.Make(P0).d) === '');
   {   // another pattern is a new beginning, another size keeps what fits, another weave weaves again
-    const d = run('ckdCopy')(ckd.Make(P0).d); ckd.Cut(ckd.Figure(d), d, [3.2, 3.2], true); d.sq[2] = 0; const knot = ckd.Pack(P0, d), other = set => ckd.Make(Object.assign({}, P0, { knot }, set)).d;
+    const d = ckd.Copy(ckd.Make(P0).d); ckd.Cut(ckd.Figure(d), d, [3.2, 3.2], true); d.sq[2] = 0; const knot = ckd.Pack(P0, d), other = set => ckd.Make(Object.assign({}, P0, { knot }, set)).d;
     need('the changes are there', other({}).cuts.some(v => v) && other({}).sq[2] === 0); need('another pattern is a new beginning', !other({ pat: '4' }).cuts.some(v => v)); need('a larger grid keeps them', other({ cols: 12 }).cuts.some(v => v) && other({ cols: 12 }).W === 12 && other({ cols: 12 }).sq[2] === 0); need('a damaged text gives the pattern itself', other({ knot: knot + '.x9%' }).W === 8 && !other({ knot: knot + '.x9%' }).cuts.some(v => v));
   }
   /* ---------------- symmetry, and speed at the largest size ---------------- */
@@ -77,5 +82,9 @@ module.exports = ({ run, need, near, print }) => {
   }
   need('symmetry: 8 parts have 8 images, quarter turns 4', ckd.Images(6, 1, 2, 14, 14).length === 8 && ckd.Images(5, 1, 2, 14, 14).length === 4 && !ckd.Fits(6, { W: 7, H: 8 }));
   { const t0 = Date.now(); ckd.Make(params({ cols: 40, rows: 40 })); const t1 = Date.now(); ckd.Make(params({ cols: 40, rows: 40, make: 'random' })); const t2 = Date.now(); need('40 x 40 squares: under a second', t1 - t0 < 1000 && t2 - t1 < 1500, `${t1 - t0} and ${t2 - t1} ms`); print(`  40 x 40 squares: ${t1 - t0} ms, random: ${t2 - t1} ms`); }
+  {   // the same in the page
+    let same = 0; const some = [{}, { make: 'random', pat: '15', seed: 7 }, { pat: '19' }, { pat: '20', corners: '2' }, { pat: '10', cols: 9, rows: 12, weave: '3' }]; some.forEach(set => { const one = ckd.Strands(params(set)), two = page.Strands(params(set)); if (JSON.stringify(one) === JSON.stringify(two)) same++; });
+    need('ckdStrands in the page gives the same as the source files', same === some.length, `${same}`);
+  }
   print(`  ${list.length} cases of the C# app: ${JSON.stringify(count)}`);
 };
