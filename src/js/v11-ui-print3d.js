@@ -663,14 +663,20 @@
     makeTab({
       id: 'print3d', name: '3D print', order: 24.7,
       build(host, ctx) {
-        const K = P3D_KEPT, thing = p3dThing(), R = thing ? thing.R : null, sheet = !!thing && !!thing.sheet, id = thing ? thing.key : '', kindKey = 'kind_' + id, VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
-        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet && !thing.sheet.n ? 'This solid for a 3D printer, as STL or 3MF.' : sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
+        const K = P3D_KEPT, thing = p3dThing(), sheet = !!thing && !!thing.sheet, ways = sheet || state.mode === 'paper' ? [] : Object.keys(P3D_WAYS), VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
+        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet && !thing.sheet.n ? 'This solid for a 3D printer, as STL or 3MF.' : sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : thing ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or give the flat drawing depth.' : 'The drawing as a solid body for a 3D printer: in flat relief, with shaped pieces, or bent round to a lampshade, vase, ring or bowl.'; host.appendChild(intro);
         const box = document.createElement('div'); host.appendChild(box);
         let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not
           seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
-        const params = () => thing.params(), set = R ? p3dOf(R.settings, params()) : [], kinds = R ? p3dOf(R.kinds, params()) : [], kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
-        const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && (sheet || kept().shape !== 'flat'), own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing.lang });
-        if (kinds.length && kept()[kindKey] && !kinds.some(one => one[0] === kept()[kindKey])) delete kept()[kindKey];       // kept from another variation that is made in other ways
+        // what is made: the real shape, one of the ways to give the flat drawing depth, or (R null) its flat relief
+        let R = null, id = '', kindKey = '', set = [], kinds = [], params = () => ({});
+        const kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
+        const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R, own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing ? thing.lang : I18N.lang });
+        const choose = () => {
+          const { shape } = kept(), way = ways.includes(shape) ? shape : ''; R = way ? P3D_WAYS[way] : thing && (sheet || shape !== 'flat') ? thing.R : null; id = way || (thing ? thing.key : ''); kindKey = 'kind_' + id; params = way || !thing ? () => ({}) : thing.params;
+          set = R ? p3dOf(R.settings, params()) : []; kinds = R ? p3dOf(R.kinds, params()) : [];
+          if (kinds.length && kept()[kindKey] && !kinds.some(one => one[0] === kept()[kindKey])) delete kept()[kindKey];       // kept from another variation that is made in other ways
+        };
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
         const wish = () => (R && R.wide(params(), own(kept()))) || 100;
         // the width that belongs to what is made now, in all three units
@@ -682,12 +688,12 @@
           else if (mm) { P.wmm = Math.round(mm); P.wcm = +(mm / 10).toFixed(1); P.win = +(Math.round(mm / 25.4 / 0.05) * 0.05).toFixed(2); }
         };
         // the limits of the width, when the entry has its own
-        const limits = unit => { if (!R.keep && !R.span) return {}; const by = unit === 'in' ? 25.4 : unit === 'cm' ? 10 : 1, [lo, hi] = R.span || [1, 600], round = v => +v.toFixed(4); return { min: round(lo / by), max: round(Math.max(hi, wish()) / by), step: unit === 'in' ? 0.005 : unit === 'cm' ? 0.01 : 0.1, tip: 'How large it is made. Walls and bars keep their thickness. The output size below stretches the finished model instead, walls too.' }; };
+        const limits = unit => { const span = p3dOf(R.span, own(kept())); if (!R.keep && !span) return {}; const by = unit === 'in' ? 25.4 : unit === 'cm' ? 10 : 1, [lo, hi] = span || [1, 600], round = v => +v.toFixed(4); return { min: round(lo / by), max: round(Math.max(hi, wish()) / by), step: unit === 'in' ? 0.005 : unit === 'cm' ? 0.01 : 0.1, tip: 'How large it is made. Walls and bars keep their thickness. The output size below stretches the finished model instead, walls too.' }; };
         const fields = unit => {
-          const P = kept(), shape = R && !sheet ? [{ k: 'shape', label: 'Shape', t: 'sel', def: 'real', opts: [['real', 'The real 3D shape'], ['flat', 'The flat drawing']], tip: 'The real shape is what the drawing shows, in space. The flat drawing gives its lines or pieces in relief on a plate.' }] : []; let list;
+          const P = kept(), shape = !sheet && (thing || ways.length) ? [{ k: 'shape', label: 'Shape', t: 'sel', def: thing ? 'real' : 'flat', opts: (thing ? [['real', 'The real 3D shape']] : []).concat([['flat', 'Flat relief']], ways.map(way => [way, P3D_WAYS[way].name])), tip: thing ? 'The real shape is what the drawing shows, in space. The others give the flat drawing depth, each in its own way.' : 'What becomes of the flat drawing. Each choice has its own list and settings below it.' }] : []; let list;
           if (real()) list = shape.concat(
             kinds.length > 1 ? [{ k: kindKey, label: 'How it is made', t: 'sel', def: kinds[0][0], opts: kinds, tip: 'The first choice is the easiest to print.' }] : [],
-            p3dBase(unit).map(one => (WIDE.includes(one.k) ? Object.assign(one, { label: p3dOf(R.size, params()).replace(P3D_UNITS.mm, P3D_UNITS[unit]) }, limits(unit)) : one)), p3dFineFields(P.fine),
+            p3dBase(unit).map(one => (WIDE.includes(one.k) ? Object.assign(one, { label: (typeof R.size === 'function' ? R.size(params(), own(P)) : R.size).replace(P3D_UNITS.mm, P3D_UNITS[unit]) }, limits(unit)) : one)), p3dFineFields(P.fine),
             set.map(one => (one.on ? Object.assign({}, one, { on: V => one.on(own(V)) }) : one)),
             [{ k: 'view3', label: 'Preview shows', t: 'sel', def: 'slant', opts: [['slant', 'The print at an angle'], ['top', 'The print from above'], ['below', 'The print from below']], tip: 'Drag the picture sideways or up and down to turn it, also to look from below. This changes nothing in the files.' },
               { k: 'turn', label: 'Turn the preview (°)', t: 'range', def: -20, min: -180, max: 180, step: 5, adv: true, tip: 'Turns the picture of the print, the same as dragging it. This changes nothing in the files.' },
@@ -704,7 +710,7 @@
         // the model as made, before the output size; the same settings are not worked out twice
         const solve = (P, width) => {
           const lim = p3dLimits(P, K.scale), key = JSON.stringify([real(), width, lim, Object.keys(P).filter(name => ![...VIEW, ...WIDE, 'unit', 'lie'].includes(name)).sort().map(name => [name, P[name]])]);
-          if (key !== last.key) last = { key, data: real() ? R.make(params(), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width) : p3dFinest(ctx, P, width, K.scale) };
+          if (key !== last.key) last = { key, data: real() ? R.make(params(), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width, ctx) : p3dFinest(ctx, P, width, K.scale) };
           return last.data;
         };
         const stretch = mesh => { const got = p3dStretch(mesh, K.scale); if (!got) throw new Error(I18N.T(P3D_SMALL)); return got; };
@@ -740,7 +746,9 @@
         const change = keys => {
           const P = panel.vals;
           if (keys.includes('view') || keys.includes('view3') || keys.includes('turn') || keys.includes('lift')) drag = { turn: 0, lift: 0 };
-          if (keys.includes('shape')) { before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
+          if (keys.includes('shape')) { choose(); before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
+          // ways that each have a size of their own: its name and limits change too
+          if (keys.includes(kindKey) && real() && (typeof R.size === 'function' || typeof R.span === 'function')) { before = data = null; place(); K.scale.fill(1); goal = null; start(kindOf(P)); ctx.later(make); return; }
           if (keys.includes('fine')) { if (!K.thinOwn) P.thin = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; start('extreme'); ctx.later(make); return; }
           if (keys.includes('thin')) K.thinOwn = true;
           // another way to make it can have another size of its own
@@ -751,8 +759,8 @@
           ctx.later(make);
         };
         if (K.drawing !== state.mode + id + ctx.title) { K.drawing = state.mode + id + ctx.title; K.scale.fill(1); }      // another drawing starts at 100%
-        if (R && !sheet && K.forShape !== id) { K.forShape = id; kept().shape = 'real'; }
-        place(); start();
+        if (thing && !sheet && K.forShape !== thing.key) { K.forShape = thing.key; kept().shape = 'real'; } else if (!thing && !ways.includes(kept().shape)) kept().shape = 'flat';
+        choose(); place(); start();
         const sizes = p3dSizeBox(host, { size: () => (!data || data.none || data.tooMany ? before : (before = real() ? [data.W, data.D, data.H] : [data.W, data.H, data.tall])), scale: K.scale, get keep() { return K.keep; }, set keep(on) { K.keep = on; }, change(axis, mm) { goal = axis < 0 ? null : { axis, mm }; ctx.later(make); } });
         // the picture turns when it is dragged
         const grid = host.closest('.mku-grid'), cv = grid && grid.querySelector('.mku-canvas'); let wait = 0;

@@ -27,11 +27,17 @@
      *     data.loose: true        the bodies lie apart on the bed, and each is a part of its own in the 3MF. Bodies that belong together (one part in two colours) have the
      *                             same number in part. single holds all parts as one list of closed shells; p3sSet in v11-ui-print3d-0shape.js makes all of this
      *
+     *   P3D_WAYS[own name] is one more choice of "Shape" for EVERY flat drawing: ways to give it depth (v11-ui-print3d-8pieces.js, -8round.js). As above, but
+     *     name     the words in the list "Shape". The list "How it is made" (kinds) stands under it
+     *     size, span, wide, settings   may be functions too; size(P, V) and span(V) get the values of the panel, so that each kind has its own measure
+     *     make(P, V, width, ctx)       ctx.capture(opts) gives the drawing on screen. P is {}. A way that does not suit the drawing says why in none
+     *
      * Here too: what both the flat drawing and the real shapes need: precision and thinnest wall (p3dLimits), the output size (p3dStretch, p3dSizeBox),
      * and the picture of any mesh with its hidden parts hidden (p3dRaster). Names that start with p3d belong to the tab 3D print.
      * ============================================================================
      */
     const P3D_REAL = {};
+    const P3D_WAYS = {};     // ways to give any flat drawing depth, by their own name
     const P3D_SHEETS = {};   // the same for the printable sheets, by template id
 
     // tol: mm between a flattened curve and the true one; thin: mm, the usual thinnest wall
