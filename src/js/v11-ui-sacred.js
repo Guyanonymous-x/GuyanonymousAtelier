@@ -112,21 +112,22 @@
           const q = rectCorners(m), R = measure(m[2], m[3]);
           c.strokeStyle = '#1b7a3d'; c.lineWidth = 2; c.setLineDash([7, 4]); c.beginPath(); q.forEach((p, i) => (i ? c.lineTo(p[0] * s, p[1] * s) : c.moveTo(p[0] * s, p[1] * s))); c.closePath(); c.stroke(); c.setLineDash([]);
           q.forEach(p => dot(p, 4, '#dff5e4'));
-          const low = q.reduce((a, b) => (b[1] > a[1] ? b : a)), words = I18N.T('{1} : 1, nearest: {2} ({3} %)', I18N.num(R.q, 3), I18N.T(R.best.name), signed(R.best.off));
+          const low = q.reduce((a, b) => (b[1] > a[1] ? b : a)), words = I18N.T('{1} : 1, nearest: {2} ({3} %)', R.q.toFixed(3), I18N.T(R.best.name), signed(R.best.off));
           c.font = '600 13px Georgia, serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; const wide = c.measureText(words).width + 14, x = m[0] * s, y = low[1] * s + 18;
           c.fillStyle = '#ffffff'; c.globalAlpha = 0.92; c.fillRect(x - wide / 2, y - 11, wide, 22); c.globalAlpha = 1; c.fillStyle = '#14532b'; I18N.rawRun(() => c.fillText(words, x, y));
         }
         c.restore();
       }
-      const signed = v => (v >= 0.05 ? '+' : v <= -0.05 ? '−' : '') + I18N.num(Math.abs(v), 1);
-      // The result in words, in the page
+      const signed = v => (v >= 0.05 ? '+' : v <= -0.05 ? '−' : '') + Math.abs(v).toFixed(1);
+      // The result in words, in the page. The numbers go in plain: I18N.T writes them the way of the language itself,
+      // and a second time would make 1 626 out of 1,626
       function tell(host, m, photo) {
         const R = m && m.length === 5 ? measure(m[2], m[3]) : null, say = text => sacSay(host, text);
         if (!R) return;
-        const off = x => (Math.abs(x.off) < 0.05 ? I18N.T('Nearest: {1}, {2} : 1, less than 0.1 % off.', I18N.T(x.name), I18N.num(x.r, 3)) : x.off > 0 ? I18N.T('Nearest: {1}, {2} : 1. The rectangle is {3} % longer than that.', I18N.T(x.name), I18N.num(x.r, 3), I18N.num(x.off, 1)) : I18N.T('Nearest: {1}, {2} : 1. The rectangle is {3} % shorter than that.', I18N.T(x.name), I18N.num(x.r, 3), I18N.num(-x.off, 1)));
-        say(I18N.T('Measured: long side to short side = {1} : 1.', I18N.num(R.q, 3))).style.fontWeight = '600';
+        const off = x => (Math.abs(x.off) < 0.05 ? I18N.T('Nearest: {1}, {2} : 1, less than 0.1 % off.', I18N.T(x.name), x.r.toFixed(3)) : x.off > 0 ? I18N.T('Nearest: {1}, {2} : 1. The rectangle is {3} % longer than that.', I18N.T(x.name), x.r.toFixed(3), x.off.toFixed(1)) : I18N.T('Nearest: {1}, {2} : 1. The rectangle is {3} % shorter than that.', I18N.T(x.name), x.r.toFixed(3), (-x.off).toFixed(1)));
+        say(I18N.T('Measured: long side to short side = {1} : 1.', R.q.toFixed(3))).style.fontWeight = '600';
         say(off(R.best)).style.fontWeight = '600';
-        say(I18N.T('The next one is {1}, {2} : 1 ({3} %).', I18N.T(R.next.name), I18N.num(R.next.r, 3), signed(R.next.off)));
+        say(I18N.T('The next one is {1}, {2} : 1 ({3} %).', I18N.T(R.next.name), R.next.r.toFixed(3), signed(R.next.off)));
         say('A near match is no proof that anyone intended it. Eight proportions are compared here, and every rectangle between 1.41 : 1 and 2.42 : 1 lies within 8 % of one of them. A rectangle drawn by hand is not exact either.');
         if (photo) say('A photo taken at a slant, or with a wide lens, changes the proportions of what it shows.');
       }
@@ -188,6 +189,7 @@
         overlay(c, view) { const P = live(); if (!P.print) S.draw(c, P, view.scale, Math.max(1, P.thick * view.scale)); S.drawHandles(c, use, view.scale, S.live); }
       });
 
+      I18N.onChange(() => { refresh(); requestRedraw(); if (S.photoAgain) S.photoAgain(); });   // ready sentences, in the panel and beside the measured rectangle
       function refresh() {
         if (!bench) return;
         bench.innerHTML = '';
@@ -267,6 +269,7 @@
             pic.src = url;
           });
           buttons(); paint();
+          S.photoAgain = () => { if (view.isConnected) { paint(); buttons(); } else S.photoAgain = null; };
           if (typeof ResizeObserver !== 'undefined') { let was = 0; new ResizeObserver(() => { if (shown() !== was) { was = shown(); paint(); } }).observe(view); }
           setTimeout(paint, 60);
         }, 64);

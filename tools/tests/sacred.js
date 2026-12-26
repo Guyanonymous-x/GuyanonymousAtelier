@@ -136,6 +136,18 @@ module.exports = ({ run, need, near, print }) => {
   const collect = require(path.join(__dirname, '..', 'i18n', 'extract.js')).collect;
   const words = ['v11-gen-sacred.js', 'v11-ui-sacred.js'].flatMap(f => collect(f).map(x => x.s));
   for (const l of ['fr', 'es']) { const miss = words.filter(s => run(`I18N.table('${l}')[${JSON.stringify(s)}] == null`)); need(`words in ${l}`, miss.length === 0, `${miss.length} of ${words.length} missing: ${miss.slice(0, 200).map(s => JSON.stringify(s)).join('\n')}`); }
+  // the numbers of the measurement as they are really shown, in the panel and beside the rectangle: 1.626 must never become 1 626
+  for (const [l, sign] of [['en', '.'], ['fr', ','], ['es', '[.,]']]) {
+    const said = run(`(() => {
+      const was = I18N.menu, said = []; I18N.setLang('${l}', true);
+      const host = { appendChild: e => { said.push(I18N.T(e.textContent)); return e; }, append: (...all) => all.forEach(e => said.push(I18N.T(e.textContent))) };
+      const c = new Proxy({}, { get: (o, k) => (k in o ? o[k] : k === 'measureText' ? () => ({ width: 10 }) : k === 'fillText' ? words => said.push(I18N.T(words)) : () => {}), set: (o, k, v) => { o[k] = v; return true; } });
+      try { sacProp.tell(host, [0, 0, 32.52, 20, 0]); sacProp.drawHandles(c, { get: () => fxParams('proportion'), rect: () => [0, 0, 32.52, 20, 0], measuring: () => false }, 1); } finally { I18N.setLang(was, true); }
+      return said;
+    })()`);
+    const all = said.join(' | '), dot = sign === '.' ? '\\.' : sign, has = (n, d) => new RegExp(n + dot + d).test(all), times = (all.match(new RegExp('1' + dot + '626', 'g')) || []).length;
+    need(`measured numbers in ${l}`, times === 2 && has('1', '618') && has('1', '732') && has('0', '5') && !/1[\s\u00a0\u202f](626|618|732)/.test(all), all);
+  }
   // a label that is also a Spanish or French word can come out as another word in English: 'Red' became 'Lattice'
   const turned = words.filter(s => !/\{\d/.test(s) && run(`I18N.setLang ? I18N.T(${JSON.stringify(s)}) : ''`) !== s);
   need('the English words stay as they are', turned.length === 0, turned.map(s => s + ' = ' + run(`I18N.T(${JSON.stringify(s)})`)).join(', '));

@@ -335,6 +335,7 @@
         if (P.border > 1) out.push(['bands', 'The bands between the border circles', F.matching(F.code(6, [0, 0]), 'all', N, P.border)]);
         return out;
       }
+      I18N.onChange(() => refresh());   // lists and headings hold ready sentences: write them again in the new language
       function refresh() {
         if (!box) return;
         box.innerHTML = '';
@@ -747,6 +748,7 @@
         return M.ringsWrite(list);
       }
       M.byChance = byChance;
+      I18N.onChange(() => refresh());   // lists and headings hold ready sentences: write them again in the new language
       function refresh() {
         if (!box) return;
         const P = gxParams(ID), list = M.fit(M.ringsRead(P.rings)), i = cur(P), keep = document.activeElement && box.contains(document.activeElement) ? document.activeElement.dataset.sac : '';
