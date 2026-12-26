@@ -182,7 +182,7 @@
     function wvWoven(P, V, width, ctx) {
       const net = wvStrands(ctx, V, width), notes = [], warn = text => notes.push({ text, kind: 'warn' }); if (net.none || net.tooMany) return net.none ? { none: net.none } : { tooMany: true };
       const { stats } = net; if (!stats.crossings) return { none: 'The lines of this drawing do not cross each other, or they already have gaps there, so there is nothing to weave. The flat relief or the hills suit it better.' };
-      if (stats.multi) return { none: `Three or more lines cross in one spot here (${stats.multi} times), so no band can go over or under. The shaped pieces suit this drawing better.` };
+      if (stats.multi) return { none: `Three or more lines cross in one spot here (places: ${stats.multi}), so no band can go over or under. The shaped pieces suit this drawing better.` };
       const T = Math.max(+V.wv_high, V.thin), mid = mkBox(net.strands.map(st => st.pts)), rim = Math.max(+V.wv_rim, 0.05), base = Math.max(+V.wv_plate, V.thin), want = net.band || bandWidth(net), asked = +V.wv_wide, slope = Math.max(+V.wv_slope, 0.2); let plate = V.kind === 'plate', got = null;
       // the width of the print is that from edge to edge: pointed corners reach further than half a band
       const lay = less => {
@@ -240,3 +240,80 @@
       ]),
       make: wvWoven
     };
+
+    /* ======================== hills and waves: one surface ======================== */
+    // A body with an uneven top. outline: loops in mm, y up; high(x, y) -> mm above the bed; step: how close together its corners lie at least; eps: how far it may be off
+    function wvSurface(outline, high, step, eps) {
+      const segs = wvEdges(outline, []), Z = new Map(); let coarse = false;
+      for (const more of [1, 1.6, 3, 6]) {
+        const net = wvNet(segs, (x, y) => (wvIn(outline, x, y) ? 1 : null), 0.01, step * Math.sqrt(more)); if (!net || net.tooMany) return null; const { X, Y } = net; Z.clear();
+        const top = (l, v) => { let z = Z.get(v); if (z === undefined) { z = high(X[v] / P3D_UNIT, Y[v] / P3D_UNIT); Z.set(v, z); } return z; };
+        if (net.tri.length / 3 < 0.42 * FP_MOST && wvRefine(net, (l, a, b) => Math.abs(high((X[a] + X[b]) / 2 / P3D_UNIT, (Y[a] + Y[b]) / 2 / P3D_UNIT) - (top(1, a) + top(1, b)) / 2) > eps * more)) { const mesh = wvSolid(net, top); return mesh && { mesh, coarse }; } coarse = true;
+      }
+      return null;
+    }
+    // How much line there is round every place: laid on a grid, each line spread out over soft mm. lines in mm, y up; at(x, y) -> 0 to 1
+    function wvCrowd(lines, box, soft) {
+      const cell = Math.max(0.35 * soft, Math.max(box.w, box.h) / 900), W = Math.ceil(box.w / cell) + 9, H = Math.ceil(box.h / cell) + 9; let A = new Float64Array(W * H);
+      lines.forEach(ln => { const pts = ln.closed ? ln.pts.concat([ln.pts[0]]) : ln.pts; for (let i = 1; i < pts.length; i++) { const p = pts[i - 1], q = pts[i], len = Math.hypot(q[0] - p[0], q[1] - p[1]), n = Math.max(1, Math.ceil(2 * len / cell)); for (let s = 0; s < n; s++) { const t = (s + 0.5) / n, x = (p[0] + (q[0] - p[0]) * t - box.x0) / cell + 4, y = (p[1] + (q[1] - p[1]) * t - box.y0) / cell + 4, a = Math.floor(x), b = Math.floor(y), fx = x - a, fy = y - b, w = len / n; if (a < 0 || b < 0 || a > W - 2 || b > H - 2) continue; A[b * W + a] += w * (1 - fx) * (1 - fy); A[b * W + a + 1] += w * fx * (1 - fy); A[(b + 1) * W + a] += w * (1 - fx) * fy; A[(b + 1) * W + a + 1] += w * fx * fy; } } });
+      const r = Math.ceil(2.6 * soft / cell), g = Array.from({ length: 2 * r + 1 }, (_, i) => Math.exp(-0.5 * ((i - r) * cell / soft) ** 2)), sum = g.reduce((a, b) => a + b, 0);
+      [[1, W, H], [W, H, W]].forEach(([step, n, rows]) => { const out = new Float64Array(W * H), next = step === 1 ? W : 1; for (let j = 0; j < rows; j++) for (let i = 0; i < n; i++) { let v = 0; for (let k = Math.max(-r, -i); k <= r && i + k < n; k++) v += A[j * next + (i + k) * step] * g[k + r]; out[j * next + i * step] = v / sum; } A = out; });
+      const some = Array.from(A).filter(v => v > 0).sort((a, b) => a - b), most = some.length ? some[Math.floor(0.985 * (some.length - 1))] : 1;
+      return (x, y) => { const u = Math.max(0, Math.min(W - 1.001, (x - box.x0) / cell + 4)), v = Math.max(0, Math.min(H - 1.001, (y - box.y0) / cell + 4)), a = Math.floor(u), b = Math.floor(v), fx = u - a, fy = v - b, i = b * W + a; return ((A[i] * (1 - fx) + A[i + 1] * fx) * (1 - fy) + (A[i + W] * (1 - fx) + A[i + W + 1] * fx) * fy) / most; };
+    }
+    function wvHills(P, V, width, ctx) {
+      const notes = [], cap = V.tol < 0.05 ? p3dCapture(ctx, 1, width, 0.03) : null, got = cap && !cap.rich ? cap : ctx.capture({}); if (!got.lines.length && !got.fills.length) return { none: 'There is nothing in this drawing to make it from.' };
+      const lines = got.lines.length ? got.lines : got.fills.map(f => ({ pts: f.pts, closed: true })), box = mkBox(lines.map(ln => ln.pts)), cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2, edge = V.wl_edge === 'auto' ? (got.clip && got.clip.circle ? 'round' : p3dRound(got)) : V.wl_edge, rim = Math.max(0, +V.wl_rim); let far = 0; lines.forEach(ln => ln.pts.forEach(p => { far = Math.max(far, Math.hypot(p[0] - cx, p[1] - cy)); }));
+      const size = edge === 'round' ? 2 * far : box.w, k = (width - 2 * rim) / size; if (!(k > 0)) return { none: 'There is nothing in this drawing to make it from.' }; const laid = lines.map(ln => ({ pts: ln.pts.map(p => [(p[0] - cx) * k, -(p[1] - cy) * k]), closed: ln.closed })), tall = Math.max(box.h * k / 2, 0.05 * width) + rim, outline = edge === 'round' ? [p3dCircle(0, 0, width / 2, V.tol)] : [[[-width / 2, -tall], [width / 2, -tall], [width / 2, tall], [-width / 2, tall]]];
+      const base = Math.max(+V.wl_base, V.thin), high = +V.wl_high, soft = Math.max(+V.wl_soft, 0.2), crowd = wvCrowd(laid, mkBox(laid.map(ln => ln.pts)), soft), curve = 0.55 + 0.9 * (+V.wl_sharp / 100), bend = v => { const w = Math.pow(Math.max(0, v), curve); return w < 0.8 ? w : 0.8 + 0.2 * (1 - Math.exp(-(w - 0.8) / 0.2)); }, down = V.wl_way === 'down';
+      const made = wvSurface(outline, (x, y) => { const v = high * bend(crowd(x, y)); return base + (down ? high - v : v); }, Math.min(6, 1.6 * soft), Math.max(1.5 * V.tol, 0.012)); if (!made) return { none: P3S_FAIL };
+      if (made.coarse) notes.push('So much detail would make too large a file at this precision, so the surface was made a little coarser. A softer spread helps.');
+      notes.push('Every line adds a little height round it: where many lie close together, the ground rises.', 'Nothing hangs over: it prints flat on its back, without supports.', 'The slopes are smooth curves. Thin layers (0.1 mm) or variable layer height make them smooth.');
+      return fpDone([{ name: 'Hills', col: P3D_BODY, mesh: made.mesh }], made.mesh, notes);
+    }
+
+    // The formula behind the drawing: { f(x, y) (mm of the drawing, y down), outline, short: the shortest distance from crest to crest in mm }, or null
+    function wvFormula() {
+      if (state.mode !== 'generators') return null; const id = state.generators.activeId; if (id !== 'ripple-tank' && id !== 'chladni-lab') return null; const P = gxParams(id), H = (state.baseRadiusMM || 45) * 0.95, turn = (P._t || 0) * DEG, co = Math.cos(turn), si = Math.sin(turn), square = (w, h) => [[-w, -h], [w, -h], [w, h], [-w, h]]; let f = null, outline = null, short = 0;
+      if (id === 'ripple-tank') {      // as in gen-labs.js: every source sends out rings
+        const src = [], lean = P.lean * DEG, kw = TAU / P.lambda, ph = P.phase * DEG;
+        for (let i = 0; i < P.n; i++) { const x = P.layout === 'line' ? (i - (P.n - 1) / 2) * P.gap : P.n === 1 ? 0 : P.gap / 2 * Math.cos(i * TAU / P.n), y = P.layout === 'line' || P.n === 1 ? 0 : P.gap / 2 * Math.sin(i * TAU / P.n); src.push([x * Math.cos(lean) - y * Math.sin(lean), x * Math.sin(lean) + y * Math.cos(lean) + H * P.move / 100]); }
+        f = (x, y) => { let v = 0; src.forEach((s, i) => { v += Math.cos(kw * Math.hypot(x - s[0], y - s[1]) - i * ph); }); return v; }; outline = square(H, H); short = P.lambda;
+      } else {      // the plate runs from -1 to 1 both ways
+        const round = P.shape === 'circle', oct = P.shape === 'octagon', [w, h] = P.shape !== 'rect' ? [H, H] : P.aspect >= 1 ? [H, H / P.aspect] : [H * P.aspect, H], bend = P.edge === 'held' && P.shape === 'rect' ? Math.sin : Math.cos, share = P.share / 100, order = P.n - 1;
+        const zero = round ? besselZero(order, P.m) : 0, table = round ? Array.from({ length: 1001 }, (_, i) => besselJ(order, zero * i / 1000)) : null, ring = r => { const q = Math.min(999.99, r * 1000), i = Math.floor(q); return table[i] + (table[i + 1] - table[i]) * (q - i); };
+        const sq = (x, y) => { const u = (x + 1) / 2, v = (y + 1) / 2, A = bend(P.m * Math.PI * u) * bend(P.n * Math.PI * v), B = bend(P.n * Math.PI * u) * bend(P.m * Math.PI * v) * share; return P.mix === 'single' ? A : P.mix === 'plus' ? A + B : A - B; };
+        f = round ? (x, y) => ring(Math.hypot(x, y) / H) * Math.cos(order * Math.atan2(y, x)) : oct ? (x, y) => sq(x / H, y / H) + sq(Math.SQRT1_2 * (x - y) / H, Math.SQRT1_2 * (x + y) / H) : (x, y) => sq(x / w, y / h); short = round ? 2 * H / Math.max(P.m, order / 2, 1) : 4 * Math.min(w, h) / Math.max(P.m, P.n);
+        outline = round ? p3dCircle(0, 0, H, 0.01) : oct ? Array.from({ length: 8 }, (_, i) => { const a = (22.5 + 45 * i) * DEG, r = H / Math.cos(Math.PI / 8); return [r * Math.cos(a), r * Math.sin(a)]; }) : square(w, h);
+      }
+      return { f: turn ? (x, y) => f(x * co + y * si, y * co - x * si) : f, outline: turn ? outline.map(p => [p[0] * co - p[1] * si, p[0] * si + p[1] * co]) : outline, short };
+    }
+    function wvWaves(P, V, width) {
+      const wave = wvFormula(), notes = []; if (!wave) return { none: 'This drawing is not made from a wave, so there is no surface to print. The hills suit it.' };
+      const box = mkBox([wave.outline]), cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2, k = width / box.w, outline = [wave.outline.map(p => [(p[0] - cx) * k, -(p[1] - cy) * k]).reverse()], value = (x, y) => wave.f(x / k + cx, -y / k + cy); let most = 0;
+      for (let i = 0; i <= 240; i++) for (let j = 0; j <= 240; j++) { const x = (i / 120 - 1) * width / 2, y = (j / 120 - 1) * box.h * k / 2; if (wvIn(outline, x, y)) most = Math.max(most, Math.abs(value(x, y))); }
+      if (most < 1e-6) return { none: 'With these settings the two waves cancel out everywhere, so the plate stays flat. Choose two different modes or another mix.' };
+      const base = Math.max(+V.wl_base, V.thin), half = Math.max(0.2, +V.wl_tall) / 2, sign = V.wl_flip === true ? -1 : 1, ridge = V.wl_shape === 'still', high = (x, y) => { const v = Math.max(-1, Math.min(1, value(x, y) / most)); return base + (ridge ? 2 * half * (1 - Math.abs(v)) ** 2 : half * (1 + sign * v)); };
+      const made = wvSurface(outline, high, Math.max(0.5, Math.min(6, wave.short * k / 8)), Math.max(1.5 * V.tol, 0.012)); if (!made) return { none: P3S_FAIL }; if (made.coarse) notes.push('So much detail would make too large a file at this precision, so the surface was made a little coarser. A softer spread helps.');
+      notes.push(ridge ? 'The ridges are the places that stay still: there the sand gathers on a real plate.' : 'This is the surface at one moment, with its crests and troughs. Halfway up lies the level of rest.', 'Nothing hangs over: it prints flat on its back, without supports.', 'The slopes are smooth curves. Thin layers (0.1 mm) or variable layer height make them smooth.');
+      return fpDone([{ name: 'Waves', col: P3D_BODY, mesh: made.mesh }], made.mesh, notes);
+    }
+    // Two more kinds of shaped pieces. The waves are only in the list where the drawing has a formula
+    {
+      const old = P3D_WAYS.pieces, { settings, make } = old, HILL = ['hill', 'Hills: high where lines crowd'], WAVE = ['wave', 'Waves: the real moving surface'], base = { k: 'wl_base', label: 'Thickness at the lowest place (mm)', t: 'range', def: 1.6, min: 0.4, max: 20, step: 0.1, adv: true, by: ['hill', 'wave'], tip: 'How thick the print still is in its deepest hollow.' };
+      FP_KINDS.push(HILL);
+      Object.defineProperty(old, 'kinds', { get: () => (wvFormula() ? FP_KINDS.concat([WAVE]) : FP_KINDS), enumerable: true, configurable: true });
+      const own = [
+        { k: 'wl_high', label: 'Height of the hills (mm)', t: 'range', def: 6, min: 0.6, max: 60, step: 0.2, by: ['hill'], tip: 'How high the ground rises where the most lines lie together.' },
+        { k: 'wl_soft', label: 'How far a line spreads (mm)', t: 'range', def: 0.8, min: 0.2, max: 15, step: 0.1, by: ['hill'], tip: 'Small values show every line as a ridge. Large ones melt the lines into soft hills.' },
+        { k: 'wl_sharp', label: 'Difference between high and low (%)', t: 'range', def: 30, min: 0, max: 100, step: 5, by: ['hill'], tip: 'Low values also lift places with few lines. At high ones only the thickest crowds stand out.' },
+        { k: 'wl_way', label: 'Where lines crowd', t: 'sel', def: 'up', opts: [['up', 'Hills'], ['down', 'Valleys']], adv: true, by: ['hill'], tip: 'Valleys turn the same surface over: the more lines, the deeper.' },
+        { k: 'wl_edge', label: 'Outline of the print', t: 'sel', def: 'auto', opts: [['auto', 'Automatic'], ['rect', 'A rectangle round it'], ['round', 'A circle round it']], adv: true, by: ['hill'], tip: 'Round drawings get a circle by themselves, all others a rectangle.' },
+        { k: 'wl_rim', label: 'Free edge (mm)', t: 'range', def: 2, min: 0, max: 40, step: 0.5, adv: true, by: ['hill'], tip: 'How much flat ground lies between the drawing and the edge of the print.' },
+        { k: 'wl_tall', label: 'From trough to crest (mm)', t: 'range', def: 8, min: 0.4, max: 80, step: 0.2, by: ['wave'], tip: 'How far the highest and the lowest places of the wave lie apart.' },
+        { k: 'wl_shape', label: 'What stands up', t: 'sel', def: 'wave', opts: [['wave', 'The wave itself'], ['still', 'Ridges where nothing moves']], by: ['wave'], tip: 'The ridges are the lines of the drawing: there the surface stays at rest.' },
+        { k: 'wl_flip', label: 'Half a swing later', t: 'bool', def: false, adv: true, by: ['wave'], on: V => V.wl_shape !== 'still', tip: 'Every crest becomes a trough and every trough a crest.' }, base
+      ];
+      old.settings = (P, kind) => (kind === 'hill' || kind === 'wave' ? fpOwn(kind, own) : settings(P, kind).concat(kind ? [] : own));
+      old.make = (P, V, width, ctx) => (V.kind === 'hill' ? wvHills(P, V, width, ctx) : V.kind === 'wave' ? wvWaves(P, V, width) : make(P, V, width, ctx));
+    }
