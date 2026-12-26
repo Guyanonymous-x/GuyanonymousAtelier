@@ -92,6 +92,7 @@
         ],
         steps: stagesStd(['Lattice', 'Mark the lattice points and one repeat cell.'], ['Motif', 'Place one motif in the cell.'], ['Copies', 'Copy it by every rotation, mirror and glide of the group, inside one cell.'], ['Symmetry', 'Draw the mirrors, glide lines and rotation centres; repeat the cell.'], ['Ink', 'Ink the whole pattern.']),
         summary: P => `${P.group} (${WG[P.group].orb})`,
+        wall: { WG, cell: wgCell, lineFamily, rotSymbol },   // V11: the 17 groups, for the drawing tools (v11-gen-draw.js)
         // a centred cell holds two equal halves, unless every copy has its own colour
         repeat: P => { const [A, B] = wgCell(P); return { T1: A, T2: WG[P.group].centred && !P.colour ? mulP(addP(A, B), 0.5) : B, field: need => ({ R: need, set: { box: false } }) }; },
         draw(h, P, st) {
@@ -581,6 +582,8 @@
       });
 
       /* =========================== HANKIN PLAYGROUND =========================== */
+      // the shapes in a tiling, by their number of sides: only these can have an angle of their own (V11, tilHankin in v11-gen-tiling.js)
+      const hankinShapes = name => { const D = ISLAMIC.TILINGS[name]; return D ? [...new Set(D.protos().map(p => String(p.length)).concat(D.fillTri ? '3' : []))] : []; };
       defGen({
         id: 'hankin', group: PAT, name: 'Hankin Playground', subtitle: 'Any tiling, any contact angle: Islamic star patterns from polygons',
         blurb: 'E. H. Hankin’s method (1925): from the middle of every tile edge send two rays into the tile at the contact angle; stop each ray where it meets its neighbour. The rays make the star pattern; the tiling underneath can then be rubbed out.',
@@ -596,32 +599,35 @@
           gR('angle2', 'Second set of lines at (°, 0 = none)', 0, 0, 85, 1, { adv: true, tip: 'Adds thin lines that leave the tile edges at another angle, so that two patterns lie over each other. Works from 10 up.' }),
           gB('colour', 'Colour the tiles', false, { adv: true, tip: 'Colours the tiles under the pattern by their number of sides.' }),
           gR('mx', 'Move the pattern to the side (%)', 0, -150, 150, 5, { adv: true, tip: 'Slides the pattern under its frame, measured in tile edges. It puts another point in the middle.' }),
-          gR('my', 'Move the pattern down (%)', 0, -150, 150, 5, { adv: true, tip: 'Slides the pattern under its frame, measured in tile edges. It puts another point in the middle.' }),
+          gR('my', 'Move the pattern down (%)', 0, -150, 150, 5, { adv: true, tip: 'Slides the pattern under its frame, measured in tile edges. It puts another point in the middle.' })
+        ].concat(tilOwnParams([3, 4, 6, 8, 12], (P, id) => !P.dual && hankinShapes(P.tiling).length > 1 && hankinShapes(P.tiling).includes(id)), [
           gFrame()
-        ],
+        ]),
         steps: stagesStd(['Tiling', 'Draw the tiling.'], ['Midpoints', 'Mark the middle of every edge.'], ['One tile', 'Send the rays in one tile and stop them where they meet.'], ['Every tile', 'Do the same in every tile.'], ['Ink', 'Ink the pattern (as a band if chosen).']),
         summary: P => `${P.tiling}${P.dual ? ' dual' : ''}, θ ${P.angle}°, δ ${P.delta}`,
         repeat: P => { const D = ISLAMIC.TILINGS[P.tiling]; return D ? { T1: [D.T1.x * P.edge, D.T1.y * P.edge], T2: [D.T2.x * P.edge, D.T2.y * P.edge] } : null; },
         draw(h, P, st) {
           const def = ISLAMIC.TILINGS[P.tiling]; if (!def) return 'Unknown tiling.';
-          const R = h.R, e = P.edge, ox = P.mx / 100 * e, oy = P.my / 100 * e, cover = R / e + 3 + Math.ceil(Math.hypot(P.mx, P.my) / 100);
+          const R = h.R, e = P.edge, ox = P.mx / 100 * e, oy = P.my / 100 * e, own = !P.dual && tilMixed(P, hankinShapes(P.tiling)), cover = R / e + (own ? 6 : 3) + Math.ceil(Math.hypot(P.mx, P.my) / 100);   // own: every tile in sight needs all its neighbours
           let polys = ISLAMIC.latticeTiles(def, cover + (P.dual ? 3 : 0)); if (P.dual) polys = ISLAMIC.dualTiles(polys, cover);
-          const tiles = polys.map(p => ({ pts: p, cls: 0 }));
-          const hk = ISLAMIC.hankin(tiles, P.angle, P.delta);
+          const tiles = polys.map(p => ({ pts: p, cls: String(p.length) }));
+          // V11: a dual has only one shape, and it follows the main angle
+          const Q = P.dual ? Object.assign({}, P, Object.fromEntries(hankinShapes(P.tiling).concat('3', '4').flatMap(id => [['a' + id, 0], ['d' + id, 0]]))) : P, hk = tilHankin(tiles, Q);
           const XY = p => [p.x * e + ox, p.y * e + oy], ends = r => [r.s.x * e + ox, r.s.y * e + oy, r.e.x * e + ox, r.e.y * e + oy];
           const c = h.c; c.save(); h.clipCircle(R);
           if (st >= 4 && P.colour) { const kinds = [...new Set(tiles.map(t => t.pts.length))].sort((a, b) => a - b); tiles.forEach(t => h.fillPoly(t.pts.map(XY), h.fill(kinds.indexOf(t.pts.length)), 0.4)); }
           if (st <= 3 || P.tiles) { h.guide(st <= 3 ? 0.6 : 0.3, st <= 3 ? null : [2, 2]); tiles.forEach(t => h.poly(t.pts.map(XY), true)); }
           if (st === 1 || st === 2) { const mids = []; tiles.forEach(t => t.pts.forEach((p, i) => { const q = t.pts[(i + 1) % t.pts.length]; mids.push([(p.x + q.x) / 2 * e + ox, (p.y + q.y) / 2 * e + oy]); })); h.dots(mids, 0.45, '#9c2f1e'); }
           let rays = hk.rays.map(ends);
-          if (st >= 4 && P.angle2 >= 10) h.ink(0.6).lines(ISLAMIC.hankin(tiles, P.angle2, P.delta).rays.map(ends));
-          if (st === 2) { let best = null, bd = Infinity; tiles.forEach(t => { const m = cen(t.pts.map(XY)), d = Math.hypot(m[0], m[1]); if (d < bd) { bd = d; best = t; } }); const one = ISLAMIC.hankin([best], P.angle, P.delta); rays = one.rays.map(ends); }
+          if (st >= 4 && P.angle2 >= 10) h.ink(0.6).lines(tilHankin(tiles, Object.assign({}, Q, { angle: P.angle2 }, Object.fromEntries(hankinShapes(P.tiling).map(id => ['a' + id, 0])))).rays.map(ends));
+          if (st === 2) { let best = null, bd = Infinity; tiles.forEach(t => { const m = cen(t.pts.map(XY)), d = Math.hypot(m[0], m[1]); if (d < bd) { bd = d; best = t; } }); rays = hk.rays.filter(r => tiles[r.tile] === best).map(ends); }
           if (st >= 2) {
             if (st >= 4 && P.band > 0) { const edge = P.outline * GEN_LOOK.w; h.ink(P.band * h.s > 0 ? P.band + 0.6 : 1); h.c.lineWidth = (P.band + edge) * h.s; h.lines(rays); h.colour(PAPER, P.band * h.s); h.c.setLineDash([]); h.c.lineWidth = Math.max(0.5, (P.band - edge) * h.s); h.lines(rays); }
             else { if (st >= 4) h.ink(1.2); else h.colour('#1f4e8c', 1.1); h.lines(rays); }
           }
+          if (st === 3) { h.colour('#9c2f1e', 0.9); hk.bends.forEach(m => h.circle(...XY(m), Math.max(0.8, e * 0.07))); }
           c.restore(); if (P.frame || st < 4) h.frame(R);
-          return `${tiles.length} tiles, ${hk.rays.length} rays${hk.failed ? `; ${hk.failed} rays found no partner at this angle` : ''}.`;
+          return (hk.bends.length ? TX('Where two shapes with different angles meet, the lines bend by up to {1}°.', tilDegrees(hk.by).slice(0, -1)) + ' ' : '') + `${tiles.length} tiles, ${hk.rays.length} rays${hk.failed ? `; ${hk.failed} rays found no partner at this angle` : ''}.`;
         }
       });
 
