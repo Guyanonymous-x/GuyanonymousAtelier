@@ -11,8 +11,8 @@
     /* ======================== shared: sizes, colours, pages ======================== */
     const cfSize = (def, min, max, tip) => [
       gS('unit', 'Measure in', 'cm', [['cm', 'Centimetres'], ['in', 'Inches']], { tip: 'The unit for the finished size and for the sizes in the lists.' }),
-      gR('cm', 'Finished width (cm)', def, min, max, 1, { on: P => P.unit === 'cm', tip }),
-      gR('inch', 'Finished width (inches)', Math.round(def / 2.5), Math.round(min / 2.5), Math.round(max / 2.5), 1, { on: P => P.unit === 'in', tip })
+      gR('cm', 'Finished width (cm)', def, min, max, 1, { on: P => P.unit === 'cm', hide: true, tip }),
+      gR('inch', 'Finished width (inches)', Math.round(def / 2.5), Math.round(min / 2.5), Math.round(max / 2.5), 1, { on: P => P.unit === 'in', hide: true, tip })
     ];
     const cfWide = P => (P.unit === 'in' ? P.inch * 25.4 : P.cm * 10);
     // A length in words: 12.5 cm, or inches in eighths as on a quilter's ruler
@@ -413,11 +413,11 @@
     });
 
     /* ======================== 3. Mosaic ======================== */
-    const CF_MOST = 20000;         // more tiles than this are not laid
+    const CF_MOST = 10000;         // more tiles than this are not laid
     const CF_STONE = { sand: '#e9ddc3', white: '#f7f5f0', grey: '#b9bcbf', slate: '#4c555e', terra: '#c37b52' }, CF_GROUT = { light: '#cfc8ba', grey: '#8f8f8c', dark: '#3f3b38', white: '#f2f0ec' };
     const CF_MOSAIC = [
       ...cfSize(60, 10, 300, 'How wide the finished mosaic is.'),
-      gR('tile', 'Tile size (mm)', 10, 5, 20, 0.5, { tip: 'The side of a square tile. Smaller tiles follow the lines better, and you need many more of them.' }),
+      gR('tile', 'Side of a tile (mm)', 10, 5, 20, 0.5, { tip: 'The side of a square tile. Smaller tiles follow the lines better, and you need many more of them.' }),
       gR('joint', 'Joint (mm)', 1.5, 0.5, 5, 0.5, { tip: 'The space for the grout between two tiles.' }),
       gS('back', 'Tiles where the drawing has no colour', 'sand', [['sand', 'Sand'], ['white', 'White'], ['grey', 'Grey'], ['slate', 'Slate'], ['terra', 'Terracotta']], { tip: 'The colour of the background tiles.' }),
       gR('most', 'Colours at most', 8, 1, 20, 1, { tip: 'Colours that are much alike are put together until this number is reached.' }),
@@ -432,10 +432,14 @@
     function cfGrown(q, d) { const u = [q[1][0] - q[0][0], q[1][1] - q[0][1]], v = [q[3][0] - q[0][0], q[3][1] - q[0][1]], a = d / Math.hypot(...u), b = d / Math.hypot(...v); return [[-a, -b], [a, -b], [a, b], [-a, b]].map(([i, j], n) => [q[n][0] + u[0] * i + v[0] * j, q[n][1] + u[1] * i + v[1] * j]); }
     // Do two convex shapes overlap? (some straight line parts them when they do not)
     function cfHit(p, q) {
-      for (const [one, two] of [[p, q], [q, p]]) for (let i = 0; i < one.length; i++) {
-        const a = one[i], b = one[(i + 1) % one.length], nx = b[1] - a[1], ny = a[0] - b[0]; let lo = Infinity, hi = -Infinity, low = Infinity, top = -Infinity;
-        one.forEach(v => { const d = v[0] * nx + v[1] * ny; lo = Math.min(lo, d); hi = Math.max(hi, d); }); two.forEach(v => { const d = v[0] * nx + v[1] * ny; low = Math.min(low, d); top = Math.max(top, d); });
-        if (hi <= low + 1e-9 || top <= lo + 1e-9) return false;
+      for (let side = 0; side < 2; side++) {
+        const one = side ? q : p, two = side ? p : q;
+        for (let i = 0, j = one.length - 1; i < one.length; j = i++) {
+          const nx = one[i][1] - one[j][1], ny = one[j][0] - one[i][0]; let lo = Infinity, hi = -Infinity, low = Infinity, top = -Infinity;
+          for (let v = 0; v < one.length; v++) { const d = one[v][0] * nx + one[v][1] * ny; if (d < lo) lo = d; if (d > hi) hi = d; }
+          for (let v = 0; v < two.length; v++) { const d = two[v][0] * nx + two[v][1] * ny; if (d < low) low = d; if (d > top) top = d; }
+          if (hi <= low + 1e-9 || top <= lo + 1e-9) return false;
+        }
       }
       return true;
     }
@@ -459,16 +463,23 @@
       const near = pts => { const out = new Set(); keys(pts).forEach(key => (hash.get(key) || []).forEach(t => { if (Math.hypot(t.q[0][0] + t.q[2][0] - pts[0][0] - pts[2][0], t.q[0][1] + t.q[2][1] - pts[0][1] - pts[2][1]) < far) out.add(t); })); return out; };
       const square = side * side, least = P.least / 100 * square; let lost = 0, course = 0;
       const turned = b => (mkArea(b) < 0 ? b.slice().reverse() : b);
-      // What is left of a tile beside those that lie there already, and inside the edge: the largest part, or null
-      const rest = (pts, block) => {
-        // Covered at nearly all of 64 places: what is left is too small to lay (this saves the exact cut)
-        if (block.length) { const small = 32 * least / square; let open = 0; for (let i = 0; i < 64 && open <= small; i++) { const u = ((i & 7) + 0.5) / 8, v = ((i >> 3) + 0.5) / 8, x = pts[0][0] + (pts[1][0] - pts[0][0]) * u + (pts[3][0] - pts[0][0]) * v, y = pts[0][1] + (pts[1][1] - pts[0][1]) * u + (pts[3][1] - pts[0][1]) * v; if (!block.some(t => mkWind([t.wide], x, y))) open++; } if (open <= small) return null; }
-        let parts = block.length ? mkRegion([[pts], block.map(t => turned(t.wide))], (a, b) => a !== 0 && b === 0, 0.02).map(s => s.pts) : [pts];
-        if (!pts.every(p => mkWind([region], p[0], p[1]) !== 0)) parts = clip.convex ? parts.map(s => mkCutLoop(s, region)) : parts.flatMap(s => mkRegion([[s], [region]], (a, b) => a !== 0 && b !== 0, 0.02).map(o => o.pts));
+      // Covered at nearly all of 64 places: what is left is too small to lay (this saves the exact cut)
+      const covered = (pts, block) => {
+        const small = 32 * least / square; let open = 0;
+        for (let i = 0; i < 64 && open <= small; i++) { const u = ((i & 7) + 0.5) / 8, v = ((i >> 3) + 0.5) / 8, x = pts[0][0] + (pts[1][0] - pts[0][0]) * u + (pts[3][0] - pts[0][0]) * v, y = pts[0][1] + (pts[1][1] - pts[0][1]) * u + (pts[3][1] - pts[0][1]) * v; if (!block.some(t => mkWind([t.wide], x, y))) open++; }
+        return open <= small;
+      };
+      // Tiles without those that lie there already: free parts of all of them
+      const free = (list, block) => mkRegion([list, block.map(t => turned(t.wide))], (a, b) => a !== 0 && b === 0, 0.02).map(s => s.pts);
+      // The largest of the parts, inside the edge, or null when it is too small
+      const largest = (parts, whole) => {
+        if (!whole) parts = clip.convex ? parts.map(s => mkCutLoop(s, region)) : parts.flatMap(s => mkRegion([[s], [region]], (a, b) => a !== 0 && b !== 0, 0.02).map(o => o.pts));
         let best = null, most = 0; parts.forEach(s => { const size = s.length > 2 ? Math.abs(mkArea(s)) : 0; if (size > most) { most = size; best = s; } });
         if (!best || most < least) return null;
         const big = mkBiggest([best]); return big.r < side * 0.12 ? null : { pts: best, size: most, x: big.p[0], y: big.p[1] };
       };
+      const within = pts => pts.every(p => mkWind([region], p[0], p[1]) !== 0);
+      const rest = (pts, block) => (block.length && covered(pts, block) ? null : largest(block.length ? free([pts], block) : [pts], within(pts)));
       const lay = (x, y, ang, a, b, col, soft) => {        // a, b: half its length along the line, half its width
         const q = cfQuad(x, y, ang, a, b), tight = cfQuad(x, y, ang, a + gap * 0.3, b + gap * 0.3), block = []; near(tight).forEach(t => { if (cfHit(tight, t.q)) block.push(t); });
         const inside = q.every(p => mkWind([region], p[0], p[1]) !== 0 || region.some((v, i) => { const r = region[(i + 1) % region.length]; return mkSegDist(p[0], p[1], v[0], v[1], r[0], r[1]) < side * 0.1; }));
@@ -511,13 +522,23 @@
       [...net.strands].sort((p, q) => q.len - p.len).forEach(st => run(st, colOf(st), false));
       /* the rest on a grid */
       const co = Math.cos(P.turn * DEG), si = Math.sin(P.turn * DEG), cx = w / 2, cy = h / 2, reach = Math.ceil((Math.hypot(w, h) / 2 + side) / pitch), paint = mkPaint(cap.fills);
+      const grid = new Map(), mixed = [], beside = new Set();
       for (let r = -reach; r <= reach; r++) for (let q = -reach; q <= reach; q++) {
         const gx = q * pitch, gy = r * pitch, x = cx + gx * co - gy * si, y = cy + gx * si + gy * co; if (x < -side || y < -side || x > w + side || y > h + side) continue;
         const pts = cfQuad(x, y, P.turn * DEG, half, half), block = []; near(pts).forEach(t => { if (cfHit(pts, cfGrown(t.q, gap))) block.push(t); });
-        const inside = pts.every(p => mkWind([region], p[0], p[1]) !== 0), left = inside && !block.length ? { pts, size: square, x, y } : rest(pts, block); if (!left) continue;
+        if (block.length && covered(pts, block)) continue;
+        const one = { pts, x, y, parts: block.length ? [] : [pts] }; grid.set(q + ',' + r, one); if (block.length) { mixed.push(pts); block.forEach(t => beside.add(t)); }
+      }
+      // all of them are cut in one go, which is much faster; each part then goes to its own place in the grid
+      if (mixed.length) free(mixed, [...beside]).forEach(s => {
+        let x = -cx, y = -cy; s.forEach(p => { x += p[0] / s.length; y += p[1] / s.length; });
+        const one = grid.get(Math.round((x * co + y * si) / pitch) + ',' + Math.round((y * co - x * si) / pitch)); if (one) one.parts.push(s);
+      });
+      grid.forEach(one => {
+        const whole = within(one.pts), left = whole && one.parts[0] === one.pts ? { pts: one.pts, size: square, x: one.x, y: one.y } : largest(one.parts, whole); if (!left) return;
         const col = paint([(left.x - off) / k + box.x0, (left.y - off) / k + box.y0], half * 0.7 / k) || CF_STONE[P.back] || CF_STONE.sand;
         tiles.push({ pts: left.pts, x: left.x, y: left.y, line: false, cut: left.size < square * 0.985, col });
-      }
+      });
       const many = new Map(); tiles.forEach(t => many.set(t.col, (many.get(t.col) || 0) + 1));
       const { list, of } = cfColours([...many].map(([col, n]) => ({ col, n })), P.most), colours = list.map(e => ({ col: e.col, whole: 0, cut: 0 }));
       tiles.forEach(t => { t.c = of.get(t.col); colours[t.c][t.cut ? 'cut' : 'whole']++; delete t.wide; delete t.q; });
