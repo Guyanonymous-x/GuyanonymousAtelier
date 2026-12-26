@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)] [--part=2/8 (paper: every eighth setting of each template, from the second, so that a slow template can run in eight processes side by side; all parts together draw what one run draws)]
+// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|make|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)] [--part=2/8 (paper: every eighth setting of each template, from the second, so that a slow template can run in eight processes side by side; all parts together draw what one run draws)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -503,6 +503,222 @@ if (!only || only === 'gen') {
   })()`);
   kept.forEach(e => fail('advanced settings', e));
   console.log(`settings: ${tips} explained, ${av} advanced values drawn`);
+}
+
+// V11: the base for real things (src/js/make.js): shapes with known answers, then every design taken apart into faces.
+// --detail prints a line for each design
+if (!only || only === 'make') {
+  const { makeCapture, makeFaces, makeOffset, makeGroups, makeReplay, mkArea, VectorRecorder, state } = run('({ makeCapture, makeFaces, makeOffset, makeGroups, makeReplay, mkArea, VectorRecorder, state })');
+  const need = (what, ok, why) => { checks++; if (!ok) fail('make ' + what, why === undefined ? 'not so' : why); };
+  const near = (what, got, want, tol) => need(what, Math.abs(got - want) <= tol, `${got}, should be ${want} (within ${tol})`);
+  const sum = list => list.reduce((s, v) => s + v, 0), line = (...pts) => ({ pts, closed: false }), ring = (...pts) => ({ pts, closed: true });
+  const box = (x0, y0, x1, y1) => ring([x0, y0], [x1, y0], [x1, y1], [x0, y1]);
+  // a circle as the drawing code makes it: recorded with arc(), then read as lines
+  const drawn = fn => { const rec = run('new MakeRecorder()'); rec.strokeStyle = '#000000'; fn(rec); return run('mkRead')(rec.ops, 0.05).lines; };
+  const circle = (x, y, r) => drawn(c => { c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.stroke(); })[0];
+  const own = pts => { let s = 0; pts.forEach((p, i) => { const q = pts[(i + 1) % pts.length]; s += p[0] * q[1] - q[0] * p[1]; }); return s / 2; };
+  const inPoly = (p, pts) => { let inside = false; pts.forEach((a, i) => { const b = pts[(i + 1) % pts.length]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < a[0] + (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1])) inside = !inside; }); return inside; };
+
+  // The outer outlines and Euler's formula, worked out here from the bare net, without the code that makes the faces
+  function audit(faces) {
+    const { X, Y, A, B, alive } = faces.net, at = new Map(), comp = new Map(); let E = 0, C = 0;
+    A.forEach((a, e) => { if (!alive[e]) return; E++; [[a, B[e]], [B[e], a]].forEach(([p, q]) => { if (!at.has(p)) at.set(p, []); at.get(p).push(q); }); });
+    const outlines = [];
+    for (const first of at.keys()) {
+      if (comp.has(first)) continue;
+      C++; const todo = [first]; comp.set(first, C); let left = first;
+      while (todo.length) { const n = todo.pop(); if (X[n] < X[left] || (X[n] === X[left] && Y[n] < Y[left])) left = n; at.get(n).forEach(m => { if (!comp.has(m)) { comp.set(m, C); todo.push(m); } }); }
+      // round the outside: at every node the first line, turning from the way back
+      const pts = []; let n = left, from = Math.PI, first2 = null, guard = 0;
+      while (guard++ < 1e6) {
+        let best = null, turn = Infinity;
+        at.get(n).forEach(m => { let t = (Math.atan2(Y[m] - Y[n], X[m] - X[n]) - from) % (2 * Math.PI); if (t <= 1e-12) t += 2 * Math.PI; if (t < turn) { turn = t; best = m; } });
+        if (n === left && first2 === best) break; if (first2 === null) first2 = best;
+        pts.push([X[n], Y[n]]); from = Math.atan2(Y[n] - Y[best], X[n] - X[best]); n = best;
+      }
+      outlines.push({ pts, area: Math.abs(own(pts)) });
+    }
+    const tops = outlines.filter(o => !outlines.some(k => k !== o && k.area > o.area && inPoly(o.pts[0], k.pts)));
+    return { V: at.size, E, C, area: sum(tops.map(o => o.area)), tops };
+  }
+  // what must hold for every net of lines
+  function sound(what, faces, points) {
+    if (faces.tooMany) { need(what, false, `too many lines: ${faces.count}`); return null; }
+    const a = audit(faces), F = faces.length + faces.stats.small, all = sum(faces.map(f => f.area));
+    need(what + ': V - E + F = 1 + C', a.V - a.E + (F + 1) === 1 + a.C, `V ${a.V}, E ${a.E}, F ${F} and the outside, C ${a.C}`);
+    need(what + ': areas', !faces.stats.small && Math.abs(all - a.area) <= 1e-6 * Math.max(1, a.area), `the faces have ${all.toFixed(4)} mm², the outlines ${a.area.toFixed(4)}, ${faces.stats.small} left out`);
+    let wrong = 0, seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, xs = a.tops.flatMap(o => o.pts.map(p => p[0])), ys = a.tops.flatMap(o => o.pts.map(p => p[1])), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const boxes = faces.map(f => [Math.min(...f.pts.map(p => p[0])), Math.max(...f.pts.map(p => p[0])), Math.min(...f.pts.map(p => p[1])), Math.max(...f.pts.map(p => p[1]))]);
+    for (let i = 0; i < points; i++) {
+      const p = [x0 + (x1 - x0) * rnd(), y0 + (y1 - y0) * rnd()], inside = a.tops.some(o => inPoly(p, o.pts));
+      const hits = faces.filter((f, k) => p[0] >= boxes[k][0] && p[0] <= boxes[k][1] && p[1] >= boxes[k][2] && p[1] <= boxes[k][3] && inPoly(p, f.pts) && !f.holes.some(h => inPoly(p, h))).length;
+      if (hits !== (inside ? 1 : 0)) wrong++;
+    }
+    // (a point within 0.002 mm of a line may fall on the wrong side, since straight points are left out of the outlines)
+    need(what + ': each place in one face', wrong <= points / 500, `${wrong} of ${points} places are in no face or in two`);
+    faces.forEach((f, i) => { if (!(f.inR > 0) || !inPoly(f.centre, f.pts) || f.holes.some(h => inPoly(f.centre, h)) || Math.PI * f.inR * f.inR > f.area * 1.0001 || !(f.minAngle >= 0 && f.minAngle <= 180)) need(`${what}: face ${i}`, false, `inR ${f.inR}, area ${f.area}, corner ${f.minAngle}`); });
+    return a;
+  }
+  const facesOf = (lines, opts) => makeFaces(lines, Object.assign({ net: true, minArea: 0 }, opts));
+
+  /* ---- known answers ---- */
+  let f = facesOf([box(-10, -10, 10, 10), line([-10, -10], [10, 10]), line([-10, 10], [10, -10])]);
+  sound('square with diagonals', f, 200); need('square with diagonals', f.length === 4 && f.every(k => Math.abs(k.area - 100) < 1e-9 && Math.abs(k.minAngle - 45) < 1e-6 && !k.curved && k.pts.length === 3), `${f.length} faces`);
+  near('square with diagonals: inner circle', f[0].inR, 10 / (1 + Math.SQRT2), 0.03);
+  let g = makeGroups(f); need('square with diagonals: groups', g.length === 1 && g[0].count === 4 && g[0].name === 'A' && f.every(k => k.group === 'A'), JSON.stringify(g.map(k => k.count)));
+
+  // two circles of radius 20, their middles 20 apart: the lens has an exact formula. Flattened circles lose at most 2/3 of 0.05 mm along the edge
+  f = facesOf([circle(-10, 0, 20), circle(10, 0, 20)]); sound('two circles', f, 300);
+  const lens = 2 * 400 * Math.acos(0.5) - 10 * Math.sqrt(1600 - 400), whole = Math.PI * 400, lose = r => 2 * Math.PI * r * 0.05 * 2 / 3;
+  need('two circles', f.length === 3 && f.every(k => k.curved && !k.holes.length), `${f.length} faces`);
+  const byArea = f.slice().sort((p, q) => p.area - q.area);
+  near('two circles: lens', byArea.find(k => k.inR < 10.1 && Math.abs(k.centre[0]) < 0.1).area, lens, lose(20)); near('two circles: lens corner', byArea.find(k => Math.abs(k.centre[0]) < 0.1).minAngle, 120, 0.5);
+  f.filter(k => Math.abs(k.centre[0]) > 1).forEach(k => { near('two circles: moon', k.area, whole - lens, lose(20)); near('two circles: moon corner', k.minAngle, 60, 0.5); });
+  const fine = run('mkRead')((() => { const rec = run('new MakeRecorder()'); rec.strokeStyle = '#000'; [-10, 10].forEach(x => { rec.beginPath(); rec.arc(x, 0, 20, 0, 2 * Math.PI); rec.stroke(); }); return rec.ops; })(), 0.001).lines;
+  near('two circles, finer curves', facesOf(fine, { snap: 0.002 }).find(k => Math.abs(k.centre[0]) < 0.1).area, lens, 0.12);
+
+  f = facesOf([box(-20, -20, 20, 20), circle(0, 0, 10)]); sound('circle in a square', f, 200);
+  const outer = f.find(k => k.holes.length === 1), disc = f.find(k => !k.holes.length);
+  need('circle in a square', f.length === 2 && outer && disc && disc.curved && disc.minAngle === 180 && Math.abs(outer.minAngle - 90) < 1e-6 && outer.curved, `${f.length} faces, corners ${f.map(k => k.minAngle)}`);
+  near('circle in a square: disc', disc.area, Math.PI * 100, lose(10)); near('circle in a square: rest', outer.area + disc.area, 1600, 1e-6); near('circle in a square: disc radius', disc.inR, 10, 0.06);
+  near('circle in a square: place for a number', outer.inR, (20 * Math.SQRT2 - 10) / (1 + Math.SQRT2), 0.08);
+  need('circle with corners: 180 only without corners', facesOf([circle(0, 0, 0.8)])[0].minAngle === 180);
+
+  // squares inside squares, three deep, and two islands in one hole
+  f = facesOf([box(-30, -30, 30, 30), box(-20, -20, 20, 20), box(-15, -5, -5, 5), box(5, -5, 15, 5), box(-12, -2, -8, 2)]); sound('nested islands', f, 300);
+  need('nested islands', f.length === 5 && f.map(k => k.holes.length).sort().join() === '0,0,1,1,2' && f.map(k => Math.round(k.area)).sort((p, q) => p - q).join() === '16,84,100,1400,2000', f.map(k => `${k.area.toFixed(1)}/${k.holes.length}`).join(' '));
+
+  // a grid of 5 x 5 drawn square by square (each inner line twice), with long lines over it in other pieces
+  const grid = []; for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) grid.push(box(i * 7, j * 7, i * 7 + 7, j * 7 + 7));
+  grid.push(line([3, 7], [29, 7]), line([35, 14], [-0, 14]), line([14, 1], [14, 33.3]));
+  f = facesOf(grid); sound('grid with overlaps', f, 300); need('grid with overlaps', f.length === 25 && f.every(k => Math.abs(k.area - 49) < 1e-6 && k.pts.length === 4) && f.stats.edges === 60 + 4, `${f.length} faces, ${f.stats.edges} edges`);
+  need('grid: one group', makeGroups(f).length === 1);
+
+  f = facesOf([box(0, 0, 20, 10), line([10, 0], [10, 10]), line([10, 5], [20, 5]), line([0, 5.02], [9.98, 5.02])]); sound('T-junctions', f, 200);
+  need('T-junctions', f.length === 4 && f.every(k => Math.abs(k.area - 50) < 0.6 && k.pts.length === 4), f.map(k => k.area.toFixed(2) + '/' + k.pts.length).join(' '));
+
+  f = facesOf([box(0, 0, 20, 20), line([10, -5], [10, 12]), line([5, 5], [15, 5]), line([-8, 3], [-3, 3])]); sound('loose ends', f, 200);
+  need('loose ends', f.length === 1 && Math.abs(f[0].area - 400) < 1e-9 && f[0].pts.length === 4 && !f[0].holes.length, f.map(k => k.area).join(' '));
+  f = facesOf([box(0, 0, 20, 20), box(8, 8, 12, 12), line([0, 10], [8, 10]), box(30, 0, 40, 10), line([20, 5], [30, 5])]); sound('lines between outlines', f, 200);
+  need('lines between outlines', f.length === 3 && f.some(k => k.holes.length === 1 && Math.abs(k.area - 384) < 1e-9), f.map(k => `${k.area}/${k.holes.length}`).join(' '));
+
+  // many lines through nearly one point
+  const star = []; for (let i = 0; i < 24; i++) { const a = Math.PI * i / 24, e = 0.002 * Math.sin(i * 5); star.push(line([30 * Math.cos(a) - e, 30 * Math.sin(a) + e], [-30 * Math.cos(a) - e, -30 * Math.sin(a) + e])); }
+  star.push(circle(0, 0, 25)); f = facesOf(star); sound('lines through one point', f, 300); need('lines through one point', f.length === 48 && makeGroups(f).length === 1, `${f.length} faces, ${makeGroups(f).length} groups`);
+
+  f = makeFaces([line([-50, 0], [50, 0]), line([0, -50], [0, 50])], { frame: { pts: circle(0, 0, 20).pts } }); need('frame', f.length === 4 && f.every(k => Math.abs(k.area - whole / 4) < lose(20)), `${f.length} faces`);
+  f = makeFaces([line([-5, 0], [5, 0])], { frame: [[-5, -5], [5, -5], [5, 5], [-5, 5]], fills: [{ pts: [[-9, -9], [9, -9], [9, 9], [-9, 9]], col: '#ff0000', a: 1 }, { pts: [[-9, 0], [9, 0], [9, 9], [-9, 9]], col: '#0000ff', a: 0.5 }] });
+  need('colours', f.length === 2 && f.map(k => k.col).sort().join() === '#800080,#ff0000', f.map(k => k.col).join());
+  f = makeFaces([], { fills: [{ pts: [[0, 0], [4, 0], [4, 4], [0, 4]], col: '#112233', a: 1 }], fillEdges: true }); need('edges of fills', f.length === 1 && f[0].col === '#112233' && Math.abs(f[0].area - 16) < 1e-9);
+
+  // circles that touch from inside: the crescent has a cusp (0 degrees, less the last bit that is thinner than snap)
+  f = facesOf([circle(0, 0, 20), circle(10, 0, 10)]); sound('touching circles', f, 200); need('touching circles', f.length === 2 && f.some(k => k.minAngle === 180) && f.some(k => k.minAngle < 5), f.map(k => k.minAngle).join());
+
+  /* ---- offsets ---- */
+  const loopArea = loops => sum(loops.map(own)), sq = [[0, 0], [20, 0], [20, 20], [0, 20]];
+  let o = makeOffset(sq, 2); need('inset of a square', o.length === 1 && Math.abs(own(o[0]) - 256) < 1e-9 && o[0].length === 4, JSON.stringify(o));
+  o = makeOffset(sq.slice().reverse(), 2); near('inset of a square the other way round', loopArea(o), 256, 1e-9);
+  near('outset of a square', loopArea(makeOffset(sq, -2)), 576, 1e-9); near('rounded outset of a square', loopArea(makeOffset(sq, -2, { round: true })), 400 + 160 + 4 * Math.PI, 0.3);
+  o = makeOffset([[0, 0], [40, -2], [40, 2]], -3); need('outset of a needle', o.length === 1 && Math.abs(Math.min(...o[0].map(p => p[0])) + 3) < 0.01, JSON.stringify(o));
+  need('inset to nothing', makeOffset(sq, 10.01).length === 0 && makeOffset(sq, 30).length === 0);
+  const bell = [[0, 0], [20, 0], [20, 8], [30, 8], [30, 0], [50, 0], [50, 20], [30, 20], [30, 12], [20, 12], [20, 20], [0, 20]];
+  o = makeOffset(bell, 1); need('inset of a dumbbell', o.length === 1); near('inset of a dumbbell', loopArea(o), 2 * 18 * 18 + 12 * 2, 0.05);
+  o = makeOffset(bell, 3); need('inset that splits in two', o.length === 2 && o.every(k => Math.abs(own(k) - 196) < 0.05), o.map(own).join(' '));
+  // the teeth of a wall come off one by one; their feet stand at the same height but for rounding
+  const wall = [[32.4, 32.4], [-32.4, 32.4], [-32.4, 33.48]]; for (let i = 0; i < 8; i++) { const x = -28.35 + 8.1 * i; wall.push([x, 33.48], [x, 40.32], [x + 4.05, 40.32], ...(i < 7 ? [[x + 4.05, 33.48]] : [])); }
+  o = makeOffset(wall, 0.6); need('inset of a wall with teeth', o.length === 8 && o.every(k => !k.hole && Math.abs(own(k) - 2.85 * 6.72) < 0.02), o.map(k => own(k).toFixed(2)).join(' '));
+  const cee = [[0, 0], [30, 0], [30, 13], [26, 13], [26, 4], [4, 4], [4, 26], [26, 26], [26, 17], [30, 17], [30, 30], [0, 30]];
+  o = makeOffset(cee, -3); need('outset that closes a ring', o.length === 2 && !!o[1].hole && own(o[1]) < 0, o.map(own).join(' ')); near('outset that closes a ring', loopArea(o), 36 * 36 - 16 * 16, 0.1);
+  o = makeOffset(sq, 2, { holes: [[[8, 8], [12, 8], [12, 12], [8, 12]]] }); near('inset with a hole', loopArea(o), 256 - 64, 0.02); need('inset with a hole', o.length === 2 && !!o[1].hole);
+  o = makeOffset(sq, 3, { holes: [[[5, 5], [15, 5], [15, 15], [5, 15]]] }); need('inset with a hole that eats everything', o.length === 0, o.map(own).join(' '));
+  near('inset of a circle', loopArea(makeOffset(circle(0, 0, 10).pts, 4)), Math.PI * 36, 1.6);
+  const starPts = Array.from({ length: 10 }, (_, i) => { const r = i % 2 ? 8 : 20, a = Math.PI * i / 5; return [r * Math.cos(a), r * Math.sin(a)]; });
+  o = makeOffset(starPts, 1.5); need('inset of a star', o.length === 1 && o[0].length === 10);
+  // every point of an inset lies the right distance from the edge, never closer
+  const distTo = (p, pts) => Math.min(...pts.map((a, i) => { const b = pts[(i + 1) % pts.length], dx = b[0] - a[0], dy = b[1] - a[1], t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy))); return Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy); }));
+  [[bell, 3], [cee, 1.2], [starPts, 1.5], [starPts, 4]].forEach(([pts, d], i) => makeOffset(pts, d).forEach(lp => lp.forEach(p => { if (!inPoly(p, pts) || distTo(p, pts) < d - 0.01) need(`inset ${i} keeps its distance`, false, `${distTo(p, pts)} instead of ${d}`); })));
+
+  // a square painted as four squares that meet in its middle
+  f = makeFaces([box(0, 0, 10, 10)], { fills: [[0, 0], [5, 0], [0, 5], [5, 5]].map(([x, y]) => ({ pts: [[x, y], [x + 5, y], [x + 5, y + 5], [x, y + 5]], col: '#204060', a: 0.5 })) }); need('a piece painted in parts', f.length === 1 && f[0].col === '#90a0b0', f[0] && f[0].col);
+
+  /* ---- groups ---- */
+  const move = (pts, a, dx, dy, mir) => pts.map(([x, y]) => { const y2 = mir ? -y : y; return [Math.cos(a) * x - Math.sin(a) * y2 + dx, Math.sin(a) * x + Math.cos(a) * y2 + dy]; });
+  const ell = [[0, 0], [9, 0], [9, 3], [3, 3], [3, 6], [0, 6]], tri = [[0, 0], [8, 0], [0, 6]];
+  f = facesOf([ring(...ell), ring(...move(ell, 1, 30, 0)), ring(...move(ell, 2.3, 60, 0, true)), ring(...tri), ring(...move(tri, 4, 90, 0, true)), ring(...move(tri, 0.4, 120, 0)), ring(...move(tri.map(([x, y]) => [x * 1.05, y * 1.05]), 0.4, 150, 0)), circle(0, 60, 5), circle(33.3, 60, 5), box(200, 0, 206, 4)].map((l, i) => (i === 3 ? ring(...move(tri, 0, 0, 30)) : l)));
+  g = makeGroups(f); need('groups', g.map(k => k.count).sort().join() === '1,1,2,3,3' && g.map(k => k.name).join('') === 'ABCDE', g.map(k => `${k.name} ${k.count} ${k.area.toFixed(1)}`).join(', '));
+  need('groups: mirrored', g.filter(k => k.count === 3).every(k => k.mirrored.filter(Boolean).length >= 1) && g.find(k => k.curved).mirrored.every(v => !v), JSON.stringify(g.map(k => k.mirrored)));
+  need('groups by colour', makeGroups([{ ...f[0], col: '#ff0000' }, { ...f[0], col: '#00ff00' }], { byColour: true }).length === 2);
+
+  /* ---- recording and drawing again ---- */
+  let lines = drawn(c => { c.save(); c.translate(3, 4); c.rotate(0.5); c.scale(-2, 2); c.lineWidth = 0.5; c.beginPath(); c.arc(1, 0, 5, 0.2, 1.4); c.stroke(); c.setLineDash([1, 2]); c.beginPath(); c.moveTo(0, 0); c.lineTo(5, 0); c.lineTo(5, 5); c.closePath(); c.stroke(); c.restore(); c.beginPath(); c.moveTo(0, 0); c.lineTo(1, 0); c.stroke(); });
+  need('reading: transforms', lines.length === 3 && lines[0].kind === 'arc' && Math.abs(lines[0].arc.r - 10) < 1e-9 && Math.abs(lines[0].w - 1) < 1e-9 && lines[0].pts.every(p => Math.abs(Math.hypot(p[0] - lines[0].arc.cx, p[1] - lines[0].arc.cy) - 10) < 1e-9), JSON.stringify(lines[0]).slice(0, 300));
+  const ar = lines[0].arc, last = lines[0].pts[lines[0].pts.length - 1]; near('reading: end of an arc', Math.hypot(ar.cx + ar.r * Math.cos(ar.a1) - last[0], ar.cy + ar.r * Math.sin(ar.a1) - last[1]), 0, 1e-6);
+  need('reading: dashes and closed paths', lines[1].closed && lines[1].pts.length === 3 && lines[1].dash.join() === '2,4' && lines[2].dash === null && !lines[2].closed && lines[2].w === 1, JSON.stringify(lines.slice(1)));
+  lines = drawn(c => { c.save(); c.beginPath(); c.arc(0, 0, 10, 0, 2 * Math.PI); c.clip(); c.beginPath(); c.moveTo(-20, 0); c.lineTo(20, 0); c.stroke(); c.save(); c.beginPath(); c.rect(0, -20, 40, 40); c.clip(); c.beginPath(); c.arc(0, 0, 5, 0, 2 * Math.PI); c.stroke(); c.restore(); c.beginPath(); c.arc(0, 0, 5, 0, 2 * Math.PI); c.stroke(); c.restore(); c.beginPath(); c.moveTo(-20, 1); c.lineTo(20, 1); c.stroke(); });
+  need('reading: clips', lines.length === 4 && Math.abs(lines[0].pts[0][0] + 10) < 1e-6 && lines[0].pts.length === 2 && !lines[1].closed && Math.abs(Math.abs(lines[1].arc.a1 - lines[1].arc.a0) - Math.PI) < 1e-3 && lines[1].pts.every(p => p[0] > -1e-6) && lines[2].closed && lines[3].pts[0][0] === -20, JSON.stringify(lines.map(l => [l.pts.length, l.arc])));
+  const fillsOf = fn => { const rec = run('new MakeRecorder()'); rec.fillStyle = '#336699'; fn(rec); return run('mkRead')(rec.ops, 0.05).fills; };
+  let fl = fillsOf(c => { c.beginPath(); c.arc(0, 0, 10, 0, 2 * Math.PI); c.moveTo(5, 0); c.arc(0, 0, 5, 2 * Math.PI, 0, true); c.rect(20, 0, 5, 5); c.fill(); c.beginPath(); c.arc(0, 0, 10, 0, 2 * Math.PI); c.moveTo(5, 0); c.arc(0, 0, 5, 0, 2 * Math.PI); c.fill(); });
+  need('reading: fills with holes', fl.length === 3 && fl[0].holes.length === 1 && !fl[1].holes.length && !fl[2].holes.length && fl[2].col === '#336699', JSON.stringify(fl.map(k => [k.pts.length, k.holes.length])));
+  // a clip that is not convex cuts a fill exactly
+  fl = fillsOf(c => { c.beginPath(); ell.forEach((p, i) => (i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.clip(); c.fillRect(1, 1, 7, 4); }); near('reading: a clip with a notch', sum(fl.map(k => Math.abs(own(k.pts)))), 7 * 2 + 2 * 2, 0.02);
+
+  const fresh = () => { run("selectPattern(0); state.mode = 'guided'; rebuildGeometry();"); };
+  fresh();
+  const same = (p, q) => { if (p.length !== q.length) return `${p.length} and ${q.length} ops`; const ofOp = op => (op.t === 'fill' || op.t === 'text' ? Object.assign({}, op, { s: [op.s.r, op.s.g, op.s.b, op.s.a], font: String(op.font).replace(/[\d.]+(e-?\d+)?px/, 'px') }) : op), flat = v => (typeof v === 'number' ? [v] : Array.isArray(v) ? v.flatMap(flat) : v && typeof v === 'object' ? Object.keys(v).sort().flatMap(key => [key, ...flat(v[key])]) : [String(v)]); for (let i = 0; i < p.length; i++) { const a = flat(ofOp(p[i])), b = flat(ofOp(q[i])); if (a.length !== b.length || a.some((v, k) => (typeof v === 'number' ? Math.abs(v - b[k]) > 1e-6 * Math.max(1, Math.abs(v)) : v !== b[k]))) return `op ${i} (${p[i].t}) differs`; } return ''; };
+  const again = (ops, what) => {
+    const one = new VectorRecorder(); makeReplay(ops, one, 1, 0, 0); let why = same(one.ops.slice(1, -1), ops); need(`${what}: drawn again`, !why, why);
+    const two = new VectorRecorder(), three = new VectorRecorder(); makeReplay(ops, two, 4, 30, -20); makeReplay(two.ops.slice(1, -1), three, 0.25, -7.5, 5); why = same(three.ops.slice(1, -1), ops); need(`${what}: larger, moved and back`, !why, why);
+    checkOps(one.ops, what + ' drawn again');
+  };
+  const thin = new VectorRecorder(); thin.lineWidth = 2; thin.strokeStyle = '#00ff00'; makeReplay(makeCapture().ops, thin, 10, 0, 0, { lineScale: 0.1, only: op => op.t === 'stroke', ink: '#ff0000' });
+  need('replay options', thin.ops.filter(k => k.t === 'stroke').every(k => k.s.r === 255 && k.s.lw < 1.5) && !thin.ops.some(k => k.t === 'fill' || k.t === 'text') && thin.lineWidth === 2 && thin.strokeStyle === '#00ff00');
+
+  /* ---- every design ---- */
+  const print = () => JSON.stringify(run(`(() => { const r = new VectorRecorder(); drawScene(r, 900, 600, { forExport: true }); return [state, r.ops, GEN_CACHE.gxNote, currentPattern()._steps, currentPattern().subtitle, currentPattern().ratioText, currentPattern().angleText, currentPattern().defaultFold, perspHandles]; })()`));
+  const geom = () => run('currentGeom'), detail = process.argv.includes('--detail'), over = [], none = []; let designs = 0, count = 0, slow = [0, ''];
+  function design(what, opts) {
+    designs++; errors.length = 0; const before = print(), was = geom(); let cap;
+    try { cap = makeCapture(opts); } catch (e) { need(what, false, e.stack.slice(0, 300)); return null; }
+    need(what + ': the screen as it was', print() === before && geom() === was, 'the state or the drawing on screen has changed');
+    if (errors.length) need(what, false, errors[0].slice(0, 200));
+    if (!cap) { need(what, false, 'nothing captured'); return null; }
+    const flat = JSON.stringify([cap.ops, cap.lines, cap.fills, cap.clip, cap.box]); need(what + ': numbers', !/null,null|NaN/.test(flat) && cap.lines.every(l => l.pts.length > 1 && l.pts.every(p => Number.isFinite(p[0]) && Number.isFinite(p[1]))));
+    need(what + ': something in it', cap.lines.length + cap.fills.length > 0); need(what + ': title', !!cap.title);
+    if (cap.clip) { const lim = run('mkBox')([cap.clip.pts]); need(what + ': within its clip', cap.box.x0 > lim.x0 - 0.05 && cap.box.x1 < lim.x1 + 0.05 && cap.box.y0 > lim.y0 - 0.05 && cap.box.y1 < lim.y1 + 0.05, JSON.stringify([cap.box, lim])); }
+    again(cap.ops, what);
+    const t = Date.now(), faces = facesOf(cap.lines, { frame: cap.clip, fills: cap.fills }), ms = Date.now() - t;
+    if (faces.tooMany) { over.push(`${what} (${faces.count})`); return cap; }
+    if (faces.length) sound(what, faces, 400); else none.push(what);
+    const t2 = Date.now(), groups = makeGroups(faces.filter(k => k.area >= 0.05)), ms2 = Date.now() - t2; count += faces.length;
+    if (ms + ms2 > slow[0]) slow = [ms + ms2, what];
+    if (detail) console.log(`  ${what}: ${cap.lines.length} lines, ${cap.fills.length} fills, ${faces.stats.segs} short lines, ${faces.stats.nodes} nodes, ${faces.length} faces in ${ms} ms, ${groups.tooMany ? 'too many' : groups.length} groups in ${ms2} ms${cap.clip ? ', clip' : ''}`);
+    return cap;
+  }
+  for (let i = 0, n = run('PATTERNS.length'); i < n; i++) { run(`selectPattern(${i}); state.mode = 'guided'; state.illumination = 'lapis'; rebuildGeometry();`); design('plate ' + run(`PATTERNS[${i}].id`)); }
+  for (const id of run('GENERATORS_LIST.map(k => k.id)')) { run(`state.mode = 'generators'; state.generators.activeId = '${id}'; state.generators.stepIndex = 2;`); design('generator ' + id); }
+  // settings with many islands whose edges meet at one height
+  for (const [id, set] of [['aperiodic', { inside: 'small' }], ['apollonian', { inside: 'rings' }], ['lissajous-table', { phase: 0 }], ['truchet-tiles', { _t: 17 }]]) { run(`state.mode = 'generators'; state.generators.activeId = '${id}'; globalThis.__keepExt = Object.assign({}, state.generators.ext['${id}']); Object.assign(state.generators.ext['${id}'], ${JSON.stringify(set)})`); design(`generator ${id} ${JSON.stringify(set)}`); run(`state.generators.ext['${id}'] = globalThis.__keepExt`); }
+  run(`state.illumination = 'none'; state.mode = 'lissajous'; state.lissajous.stepIndex = 1;`); design('lissajous');
+  run(`state.mode = 'perspective'`); for (let i = 0, n = run('PERSPECTIVE_LESSONS.length'); i < n; i++) { run(`state.perspective.lessonIndex = ${i}`); design(`perspective ${i + 1}`); }
+  run('state.perspective.lessonIndex = 0');
+  // an odd screen: practice mode, another step, bands, dual lines, comparison, instruments, ink in the colour of the guides, 3 x 3 tiles
+  const tiling = run('PATTERNS.findIndex(p => p.islamic && !p.single)');
+  run(`selectPattern(${tiling}); Object.assign(state, { mode: 'guided', currentStep: 1, stepProgress: 0.4, strapwork: true, showDual: true, inkColor: GUIDE_COLOR, tileCount: 3 }); state.compare.on = true; rebuildGeometry();`);
+  const odd = design('odd screen'); need('odd screen', odd && odd.lines.length > 50 && odd.lines.every(l => l.col === '#8b6c42') && odd.tileCount === 1 && !!odd.clip.circle && Math.abs(odd.clip.circle.r - 45) < 1e-6, odd && JSON.stringify([odd.lines.length, odd.lines[0] && odd.lines[0].col, odd.clip && odd.clip.circle]));
+  const wide = design('three tiles wide', { tileCount: 3 }); need('three tiles wide', wide && wide.tileCount === 3 && Math.abs(wide.box.w - 270) < 0.01 && Math.abs(wide.box.h - 270) < 0.01, wide && JSON.stringify(wide.box));
+  const woven = design('woven bands', { strapwork: true }); need('woven bands', woven && woven.lines.some(l => l.w > 0.6));
+  run(`Object.assign(state, { currentStep: 4, stepProgress: 1, strapwork: false, showDual: false, inkColor: '#241f1c', tileCount: 1, mode: 'practice', userStrokes: [{ type: 'line', x1: 0, y1: 0, x2: 9, y2: 9 }] }); state.compare.on = false; rebuildGeometry();`); design('practice');
+  // a drawing that fails leaves nothing behind
+  run(`state.userStrokes = []; state.mode = 'lissajous'; state.lissajous.stepIndex = 2; globalThis.__keepLiss = drawLissajousLab; drawLissajousLab = () => { throw new Error('broken'); };`);
+  const was = run('JSON.stringify([state, GEN_LOOK])'); let thrown = false; try { makeCapture(); } catch (e) { thrown = /broken/.test(e.message); }
+  run('drawLissajousLab = globalThis.__keepLiss'); need('a drawing that fails', thrown && run('JSON.stringify([state, GEN_LOOK])') === was, thrown ? 'the state has changed' : 'the error was lost');
+  run(`state.mode = 'paper'`); need('paper', makeCapture() === null); fresh();
+
+  /* ---- speed and the limit ---- */
+  const many = []; for (let i = 0; i < 100; i++) for (let k = 0; k < 200; k++) { const x = i - 50, y = k / 2 - 50; many.push(line([x + 0.3 * Math.sin(k), y], [x + 0.3 * Math.sin(k + 1), y + 0.5]), line([y, x + 0.3 * Math.sin(k)], [y + 0.5, x + 0.3 * Math.sin(k + 1)])); }
+  let t = Date.now(); f = facesOf(many); const long = Date.now() - t; sound('40000 short lines', f, 300); need('40000 short lines: time', long < 8000, `${long} ms`);
+  const extra = many.concat(many.map(l => line(...l.pts.map(p => [p[0] + 0.21, p[1] + 0.17])))); t = Date.now(); f = makeFaces(extra); need('over the limit', f.tooMany === true && f.count === 80000 && Date.now() - t < 1000, JSON.stringify(f).slice(0, 80));
+  console.log(`make: ${designs} designs taken apart into ${count} faces; slowest ${slow[1]} (${slow[0]} ms); 40000 short lines in ${long} ms${none.length ? '; without a closed piece: ' + none.join(', ') : ''}${over.length ? '; over the limit: ' + over.join(', ') : ''}`);
 }
 
 // Plates: every plate and every variation is built and drawn

@@ -105,6 +105,7 @@ JS_ORDER = [
     'mod-ref-paperwork.js', 'mod-ref-scams.js', 'mod-ref-holidays.js', 'mod-ref-countries.js', 'mod-ref-clouds.js', 'mod-ref-rocks.js',
     'mod-ref-tracks.js', 'mod-ref-night-sky.js',
     'export.js',
+    'make.js',  # V11: the drawing as lines, faces and offsets in mm, for everything that is made from it
     'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
     'braille-export.js',
