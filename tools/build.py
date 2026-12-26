@@ -8,6 +8,7 @@ Concatenation order matters: later files use names defined by earlier ones.
 """
 import io
 import os
+import re
 import sys
 
 VERSION = '11'
@@ -160,6 +161,13 @@ def i18n_data():
 
 def main():
     dev = '--dev' in sys.argv
+    # The version number stands in five places: they must agree (v11.2 was nearly published with v11.1 in its heading)
+    seen = {}
+    for name, pattern in ((('src', 'js', 'core.js'), r"APP_VERSION = '([\d.]+)'"), (('src', 'body.part.html'), r'tracking-normal">v([\d.]+)</span>'), (('tools', 'build.py'), r'<title>Guy&#8217;s Atelier v([\d.]+):'), (('index.html',), r"Guy's Atelier v([\d.]+)(?=[<…])"), (('README.md',), r"\A# Guy's Atelier v([\d.]+)")):
+        with io.open(os.path.join(ROOT, *name), encoding='utf-8') as f:
+            seen['/'.join(name)] = sorted(set(re.findall(pattern, f.read()))) or ['none found']
+    if len({tuple(found) for found in seen.values()}) > 1 or any(len(found) > 1 for found in seen.values()):
+        sys.exit('The version numbers do not agree: ' + ', '.join('%s %s' % (name, ' and '.join(found)) for name, found in seen.items()))
     out_dir = os.path.join(ROOT, 'Releases', 'V' + VERSION)
     base = 'Guyanonymous_Atelier_v' + VERSION
     out_name = base + ('-dev.html' if dev else '.html')
