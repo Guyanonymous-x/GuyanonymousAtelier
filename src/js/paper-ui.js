@@ -281,7 +281,7 @@
       const ids = ['paper-controls-panel', 'btn-braille'];
       ids.forEach(id => document.getElementById(id)?.classList.toggle('hidden', !on));
       ['drafting-panel', 'ink-panel', 'tessellation-panel'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
-      ['btn-play-pause', 'btn-complete-all'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
+      ['btn-play-pause', 'btn-complete-all', 'btn-make'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
       if (canvas) canvas.style.cursor = on ? 'grab' : '';
       syncNotesBars();   // V8.1: the notes toolbar shows in Paper & Templates only
       if (!on) { setText('hud-l1', 'Scale:'); setText('hud-l2', 'Angle/δ:'); setText('hud-l3', 'Metric/Ratio:'); setText('hud-l4', 'Mode Info:'); return; }

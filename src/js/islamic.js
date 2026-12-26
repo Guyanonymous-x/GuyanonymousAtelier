@@ -435,6 +435,9 @@
           tiles = polys.map(p => ({ pts: p, cls: spec.dual ? 0 : (p.length === top ? 0 : (p.length === 3 ? 2 : 1)) }));
           // repeat-cell guide lines (step 0)
           const T1 = mul(def.T1, edgeMM), T2 = mul(def.T2, edgeMM);
+          // V11: the two shifts in mm that bring the pattern onto itself, turned with it (the dual has the same ones). Also in info,
+          // since a lesson makes its own plate and takes info along
+          g.lattice = info.lattice = [T1, T2].map(p => [p.x * cosT - p.y * sinT, p.x * sinT + p.y * cosT]);
           const lim = coverMM;
           const lines = (A, B) => {
             const nB = Math.ceil(lim / (Math.abs(cross(A, B)) / len(A))) + 1;

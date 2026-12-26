@@ -1,5 +1,5 @@
 // Atelier self-test (recommendation R10).
-// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|make|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)] [--part=2/8 (paper: every eighth setting of each template, from the second, so that a slow template can run in eight processes side by side; all parts together draw what one run draws)]
+// Usage: node tools/test.js <built.html> [--only=library|v41|i18n|paper|gen|make|maketile|plates] [--range=600-679 (paper and i18n: only those template numbers; i18n draws the plates in the range from 0)] [--lang=fr|es|spelling (i18n: only that part, so the three can run side by side)] [--part=2/8 (paper: every eighth setting of each template, from the second, so that a slow template can run in eight processes side by side; all parts together draw what one run draws)]
 // Loads the app's script into a sandbox with a stub DOM, then draws every
 // template (with every value of each choice control) and every plate through
 // the VectorRecorder, and checks the SVG, PDF and DXF writers' output.
@@ -719,6 +719,133 @@ if (!only || only === 'make') {
   let t = Date.now(); f = facesOf(many); const long = Date.now() - t; sound('40000 short lines', f, 300); need('40000 short lines: time', long < 8000, `${long} ms`);
   const extra = many.concat(many.map(l => line(...l.pts.map(p => [p[0] + 0.21, p[1] + 0.17])))); t = Date.now(); f = makeFaces(extra); need('over the limit', f.tooMany === true && f.count === 80000 && Date.now() - t < 1000, JSON.stringify(f).slice(0, 80));
   console.log(`make: ${designs} designs taken apart into ${count} faces; slowest ${slow[1]} (${slow[0]} ms); 40000 short lines in ${long} ms${none.length ? '; without a closed piece: ' + none.join(', ') : ''}${over.length ? '; over the limit: ' + over.join(', ') : ''}`);
+}
+
+// Repeat tiles (idea 22): every drawing that repeats gives a tile whose edges match, a wrong shift is noticed, and the other ways fit too
+if (!only || only === 'maketile') {
+  const tool = run('({ mtRepeat, mtRect, mtPlan, mtCheck, mtField, mtSVG, mtPixels, mtCut })'), std = run('ctlDefaults(MT_SETTINGS(true, false))');
+  const need = (what, ok, why) => { checks++; if (!ok) fail('maketile ' + what, why === undefined ? 'not so' : why); }, plans = { own: 0, laid: 0 }; let slow = [0, ''];
+  const inPoly = (at, pts) => { let inside = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const p = pts[j], q = pts[i]; if ((p[1] > at[1]) !== (q[1] > at[1]) && at[0] < p[0] + (q[0] - p[0]) * (at[1] - p[1]) / (q[1] - p[1])) inside = !inside; } return inside; };
+  const words = check => `sides ${check.sides.bad.toFixed(2)} mm, top and bottom ${check.ends.bad.toFixed(2)} mm are different`;
+  const everything = () => run('JSON.stringify([state, linkPayload(), settingsSnapshot().state, GEN_LOOK])');
+  const wish = set => Object.assign({}, std, set);
+  // the edges of the tile, and that nothing of the screen has changed
+  function judge(what, set, kind) {
+    const before = everything(), start = Date.now(), plan = tool.mtPlan(wish(set)); plans[kind]++;
+    if (plan.why) { need(what, false, 'no tile, ' + plan.why); return null; }
+    const check = tool.mtCheck(plan), ms = Date.now() - start; if (ms > slow[0]) slow = [ms, what];
+    need(what + ', edges', check.ok, words(check)); need(what + ', the screen', everything() === before, 'the settings have changed');
+    return plan;
+  }
+  const own = (what, set) => judge(what, Object.assign({ way: 'own' }, set), 'own'), lay = (what, set) => judge(what, set, 'laid');
+  // Checked without the code of the tile: the drawing moved by each shift must fall on itself in the middle of the field, line on line and colour on colour
+  function moved(what, bands) {
+    const rep = tool.mtRepeat(), long = v => Math.hypot(v[0], v[1]), far = Math.max(long(rep.T1), long(rep.T2)), mid = rep.origin, reach = Math.min(40, far * 1.2), edge = reach + far + 1;
+    const cap = tool.mtField(rep, reach + 2 * far + long(mid) + 4, [[mid[0] + edge, mid[1]], [mid[0], mid[1] + edge]], bands), grid = new Map(), size = 4;
+    const cell = v => Math.floor(v / size), limit = edge + long(mid) + 8;
+    cap.lines.forEach(line => {
+      const pts = line.closed ? line.pts.concat([line.pts[0]]) : line.pts;
+      for (let i = 1; i < pts.length; i++) {
+        const p = pts[i - 1], q = pts[i], x0 = Math.max(-limit, Math.min(p[0], q[0]) - 0.1), x1 = Math.min(limit, Math.max(p[0], q[0]) + 0.1), y0 = Math.max(-limit, Math.min(p[1], q[1]) - 0.1), y1 = Math.min(limit, Math.max(p[1], q[1]) + 0.1);
+        for (let x = cell(x0); x <= cell(x1); x++) for (let y = cell(y0); y <= cell(y1); y++) { const key = x + ',' + y; if (!grid.has(key)) grid.set(key, []); grid.get(key).push({ p, q, line }); }
+      }
+    });
+    const off = (at, p, q) => { const dx = q[0] - p[0], dy = q[1] - p[1], sq = dx * dx + dy * dy, part = sq ? Math.max(0, Math.min(1, ((at[0] - p[0]) * dx + (at[1] - p[1]) * dy) / sq)) : 0; return Math.hypot(at[0] - p[0] - part * dx, at[1] - p[1] - part * dy); };
+    const shifts = [rep.T1, rep.T2, rep.T1.map(v => -v), rep.T2.map(v => -v)], points = [];
+    grid.forEach(list => list.forEach(({ p, q, line }) => { const n = Math.min(200, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 3) || 1); for (let i = 0; i < n; i++) { const part = (i + 0.37) / n, at = [p[0] + (q[0] - p[0]) * part, p[1] + (q[1] - p[1]) * part]; if (Math.hypot(at[0] - mid[0], at[1] - mid[1]) <= reach) points.push([at, line]); } }));
+    const step = Math.max(1, Math.floor(points.length / 1200)); let bad = 0, asked = 0;
+    for (let i = 0; i < points.length; i += step) shifts.forEach(v => { const [at, line] = points[i], to = [at[0] + v[0], at[1] + v[1]]; asked++; if (!(grid.get(cell(to[0]) + ',' + cell(to[1])) || []).some(seg => seg.line.col === line.col && Math.abs(seg.line.w - line.w) < 1e-6 && off(to, seg.p, seg.q) < 0.03)) bad++; });
+    const colour = at => { for (let i = cap.fills.length - 1; i >= 0; i--) { const f = cap.fills[i]; if (inPoly(at, f.pts) && !f.holes.some(h => inPoly(at, h))) return f.col + f.a; } return ''; };
+    let seed = 11, wrong = 0; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    if (cap.fills.length) for (let i = 0; i < 60; i++) { const at = [mid[0] + (rnd() * 2 - 1) * reach * 0.7, mid[1] + (rnd() * 2 - 1) * reach * 0.7], first = colour(at); shifts.forEach(v => { if (colour([at[0] + v[0], at[1] + v[1]]) !== first) wrong++; }); }
+    need(what + ', moved on itself', (asked > 0 || cap.fills.length > 0) && bad === 0 && wrong <= 1, `${bad} of ${asked} points of lines and ${wrong} of 240 colours do not fall on themselves`);
+  }
+
+  /* ---- the smallest rectangle, against numbers worked out by hand ---- */
+  const r3 = Math.sqrt(3), rect = (one, two) => { const f = tool.mtRect(one, two); return f && [f.w, f.h, f.angle * 180 / Math.PI, f.count].map(v => +v.toFixed(6)).join(' '); };
+  const same = (what, one, two, want) => { const got = rect(one, two); need('rectangle, ' + what, got === want, got + ', should be ' + want); };
+  same('hexagonal', [10, 0], [5, 5 * r3], `10 ${+(10 * r3).toFixed(6)} 0 2`);
+  same('other sides of the same lattice', [25, 5 * r3], [-15, -5 * r3], `10 ${+(10 * r3).toFixed(6)} 0 2`);
+  same('turned square', [8, 6], [-6, 8], '10 10 36.869898 1');
+  same('lies straight when it can', [5, 5], [5, -5], '10 10 0 2');
+  same('slanted by a quarter', [8, 0], [2, 9], '8 36 0 4');
+  same('none', [10, 0], [Math.PI, 9], null); same('no lattice', [10, 0], [10.001, 0], null);
+
+  /* ---- plates ---- */
+  const plain = "Object.assign(state, { mode: 'guided', illumination: 'none', strapwork: false, tileCount: 1, customFold: null, thetaOverride: null, deltaOverride: null, inkColor: '#241f1c' }); Object.assign(state.adv.plate, ctlDefaults(PLATE_ADV)); state.compare.on = false;";
+  const tilings = run("PATTERNS.map((p, i) => (p.islamic && p.spec.kind === 'periodic' ? i : -1)).filter(i => i >= 0)"), others = run("PATTERNS.map((p, i) => (p.spec && p.spec.kind === 'periodic' ? -1 : i)).filter(i => i >= 0)");
+  for (const i of tilings) {
+    const name = 'plate ' + run(`PATTERNS[${i}].id`); run(`${plain} selectPattern(${i}); state.mode = 'guided'; state.illumination = 'lapis'; rebuildGeometry();`);
+    own(name); moved(name);
+    run('state.variationIndex = currentPattern().variations.length - 1; state.adv.plate.turn = 17; state.adv.plate.tile = 70; rebuildGeometry();'); own(name + ', turned, offset', { sx: 31, sy: -12 }); moved(name + ', turned, offset');
+    run('state.strapwork = true; state.adv.plate.turn = 0; state.variationIndex = 0; rebuildGeometry();'); const band = own(name + ', woven', { bands: true }); need(name + ', woven, bands kept', band && band.tile.some(op => op.t === 'stroke' && op.s.lw > 0.6));
+  }
+  run(plain); for (const i of others) { run(`selectPattern(${i}); rebuildGeometry();`); need('plate without a repeat ' + run(`PATTERNS[${i}].id`), tool.mtRepeat() === null && tool.mtPlan(wish({ way: 'own' })).why === 'none'); }
+
+  /* ---- generators ---- */
+  const open = (id, set, extra) => run(`state.mode = 'generators'; state.generators.activeId = '${id}'; state.generators.stepIndex = 4; state.generators.ext['${id}'] = Object.assign(ctlDefaults(GX['${id}'] ? GX['${id}'].params : CLASSIC_ADV['${id}']), ${JSON.stringify(set || {})}); ${extra || ''}`);
+  const both = (id, set, extra, how) => { const name = `${id} ${JSON.stringify(set || {})}${extra ? ' ' + extra : ''}`; open(id, set, extra); if (!tool.mtRepeat()) { need(name, false, 'no repeat'); return; } own(name, how); moved(name, !!(how && how.bands)); };
+  const lapis = "state.illumination = 'lapis';", bare = () => run("state.illumination = 'none'");
+  for (const group of run('GX.wallpaper.params[0].opts.map(o => o[0])')) { both('wallpaper', { group }); both('wallpaper', { group, colour: false, msize: 45, spin: 40, motif: 'leaf', tall: 120, slant: 25, cell: 15, _t: 23, _s: 130 }); }
+  for (const tiling of run('Object.keys(ISLAMIC.TILINGS)')) for (const dual of [false, true]) both('hankin', { tiling, dual, band: dual ? 1.5 : 0, colour: !dual, angle2: dual ? 0 : 35, delta: dual ? 0.1 : 0, edge: 9, mx: 40 });
+  for (const type of ['square', 'hex', 'rot4', 'glide']) { both('escher', { type }); both('escher', { type, mouth: true, _t: 30 }, lapis); bare(); both('escher', { type, colour: false, size: 14 }); }
+  for (const motif of ['curves', 'petals', 'dots', 'classic', 'custom']) both('kaleido-studio', { mode: 'wallpaper', motif, fill: motif !== 'classic', lines: true, cell: 22 });
+  for (const block of run('GX.quilt.params[0].opts.map(o => o[0])')) both('quilt', { block, repeat: '2' });
+  for (const set of [{ repeat: '1', turn: 'four', swap: true, sash: 20 }, { repeat: '3', turn: 'quarter' }, { repeat: '3', turn: 'half', sash: 15, border: 12 }, { repeat: '2', turn: 'four', stitch: 'cross' }, { repeat: '4', swap: true, stitch: 'rings', sash: 8 }, { repeat: '4', stitch: 'cross', _d: 'dash', _t: 12 }]) both('quilt', Object.assign({ block: 'logcabin' }, set));
+  for (const density of [0, 100]) { both('kolam', { density }); both('kolam', { density, shape: 'rect', n: 4, mirrors: true, style: 'sona', oneLine: false }); }
+  for (const unit of run('GX.borders.params[0].opts.map(o => o[0])')) both('borders', { layout: 'band', unit });
+  both('borders', { layout: 'band', rows: 1, alt: true, flip: true, colour: true }); both('borders', { layout: 'band', rows: 6, width: 17, gap: 200, colour: true, rules: false }, lapis); bare();
+  for (const set of [{ kind: 'bulge', bulge: 0 }, { kind: 'bulge', bulge: 0, disc: true, colour: true, squares: 9 }, { kind: 'lines', angle: 90 }, { kind: 'lines', angle: 60, third: true, colour: true }, { kind: 'lines', angle: 0 }]) both('opart', set);
+  for (const lean of [0, 100]) for (const mode of ['arcs', 'smith', 'multiscale']) both('truchet-tiles', { lean, split: 0 }, `state.generators.truchet.mode = '${mode}';`);
+  run("state.generators.truchet.mode = 'arcs'");
+  both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: false });'); both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: true, rows: 4 });', { bands: true });
+  // a generator with a repeat that is not in this list would go untested
+  need('every generator with a repeat is tested', run('Object.keys(GX).filter(id => GX[id].repeat).sort().join()') === 'borders,escher,hankin,kaleido-studio,kolam,opart,quilt,wallpaper' && run('Object.keys(MT_CLASSIC).sort().join()') === 'celtic-knots,truchet-tiles');
+  for (const [id, set] of [['kolam', { density: 30 }], ['borders', { layout: 'ring' }], ['opart', { kind: 'circles' }], ['kaleido-studio', {}], ['aperiodic', {}], ['spirals', {}], ['truchet-tiles', { lean: 50 }]]) { open(id, set); need('no repeat claimed, ' + id, tool.mtRepeat() === null); }
+  open('wallpaper', { group: 'p1', slant: 33, tall: 100 }); need('no rectangle fits', tool.mtPlan(wish({ way: 'own' })).why === 'far');
+
+  // the number of lines that run on, counted by hand in the drawing: two at each star tip and two at the squares; p4g has two mirrors and two glide lines
+  run(`${plain} selectPattern(PATTERNS.findIndex(p => p.id === 'islamic-periodic-4.8.8')); rebuildGeometry();`); const four = tool.mtCheck(tool.mtPlan(wish({ way: 'own' }))); need('lines counted, 4.8.8', four.sides.lines === 4 && four.ends.lines === 4, `${four.sides.lines} and ${four.ends.lines}`);
+  open('wallpaper', { group: 'p4g' }); const glide = tool.mtCheck(tool.mtPlan(wish({ way: 'own' }))); need('lines counted, p4g', glide.sides.lines === 4 && glide.ends.lines === 4, `${glide.sides.lines} and ${glide.ends.lines}`);
+
+  /* ---- a wrong shift must be noticed ---- */
+  run('globalThis.__keepRepeat = mtRepeat;');
+  const wrong = (what, how) => { run(`mtRepeat = () => { const rep = __keepRepeat(); rep.T1 = rep.T1.slice(); rep.T2 = rep.T2.slice(); (${how})(rep); return rep; }`); const plan = tool.mtPlan(wish({ way: 'own' })), check = plan.why ? null : tool.mtCheck(plan); run('mtRepeat = __keepRepeat'); need('noticed, ' + what, !!check && !check.ok, plan.why || 'the check says the edges match'); };
+  const errorsMade = [['everything 1 % too large', 'rep => { rep.T1 = rep.T1.map(v => v * 1.01); rep.T2 = rep.T2.map(v => v * 1.01); }'], ['0.2 mm too tall', 'rep => { const part = 1 + 0.2 / Math.abs(rep.T2[1]); rep.T1[1] *= part; rep.T2[1] *= part; }'], ['half of T1', 'rep => { rep.T1 = rep.T1.map(v => v / 2); }']];
+  for (const name of ['4.8.8', '3.12.12', '4.6.12']) { run(`${plain} selectPattern(PATTERNS.findIndex(p => p.id === 'islamic-periodic-${name}')); rebuildGeometry();`); for (const [what, how] of errorsMade) wrong(`${name}, ${what}`, how); }
+  for (const group of ['pm', 'p4g', 'p31m']) { open('wallpaper', { group }); for (const [what, how] of errorsMade) wrong(`${group}, ${what}`, how); }
+  open('escher', { type: 'square' }); wrong('colours that repeat only after two tiles', errorsMade[2][1]);
+
+  /* ---- the other ways, from any drawing ---- */
+  const scenes = [['rosette', () => run(`${plain} ${lapis} selectPattern(PATTERNS.findIndex(p => p.islamic && p.spec.kind === 'rosette' && p.spec.N === 8)); rebuildGeometry();`)], ['tiling in its circle', () => run(`${plain} selectPattern(${tilings[7]}); rebuildGeometry();`)], ['harmonograph', () => open('harmonograph')], ['border ring', () => open('borders', { layout: 'ring', _d: 'dash' })], ['quilt', () => open('quilt')], ['apollonian with words', () => open('apollonian')], ['wide kolam', () => open('kolam', { shape: 'rect', n: 4, extra: 5 })], ['lissajous', () => run("state.mode = 'lissajous'")]];
+  for (const [name, show] of scenes) {
+    show();
+    for (const way of ['grid', 'brick', 'drop', 'hex']) for (const set of [{}, { gap: -25, alt: 'half', shift: '3', sx: 21, sy: 13 }, { gap: 15, alt: 'quarter', spin: 20, frame: false }, { gap: -10, alt: 'mirror', shift: '4' }]) lay(`${name}, ${way} ${JSON.stringify(set)}`, Object.assign({ way }, set));
+    for (const set of [{}, { part: 60, mx: 25, my: -15, only: 'lines' }]) lay(`${name}, mirrored ${JSON.stringify(set)}`, Object.assign({ way: 'mirror' }, set));
+  }
+  scenes[0][1](); const grid2 = lay('sizes', { way: 'grid' }), hex2 = lay('sizes', { way: 'hex' }), brick2 = lay('sizes', { way: 'brick', gap: 10 }), dia = grid2 ? grid2.w : 0;
+  if (grid2 && hex2 && brick2) {
+    need('sizes, grid', Math.abs(grid2.w - grid2.h) < 0.05 && dia > 90 && dia < 91.5 && grid2.count === 1, `${grid2.w} x ${grid2.h}, ${grid2.count}`); need('sizes, hexagonal', Math.abs(hex2.w - dia) < 0.05 && Math.abs(hex2.h - hex2.w * r3) < 1e-6 && hex2.count === 2, `${hex2.w} x ${hex2.h}`); need('sizes, brick', Math.abs(brick2.w - dia * 1.1) < 1e-6 && Math.abs(brick2.h - grid2.h * 2.2) < 1e-6, `${brick2.w} x ${brick2.h}`);
+  }
+
+  /* ---- the files ---- */
+  open('wallpaper', { group: 'p31m', _d: 'dash' }); const plan = own('files');
+  if (plan) {
+    const svg = tool.mtSVG(plan, 1.5, 'paper', 'A & B'), px = tool.mtPixels(plan, 2048), head = /width="([\d.]+)mm" height="([\d.]+)mm" viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(svg);
+    need('SVG, size', head && Math.abs(head[1] - 33) < 1e-3 && Math.abs(head[2] - 33 * r3) < 1e-3 && Math.abs(head[3] / head[1] - 10) < 1e-3 && Math.abs(head[4] / head[2] - 10) < 1e-3, head && head[0]); need('SVG, sound', !/NaN|undefined|Infinity/.test(svg) && svg.includes('A &amp; B') && (svg.match(/<g/g) || []).length === (svg.match(/<\/g>/g) || []).length);
+    need('PNG, whole pixels', px.H === 2048 && px.W === Math.round(2048 / r3), JSON.stringify(px));
+    // nothing is left outside the tile but the thickness of a line, and the edge of the drawing itself is gone
+    const out = plan.tile.flatMap(op => op.d || []).filter(seg => seg.length > 1).map(seg => { const end = seg.slice(-2); return Math.max(-end[0], end[0] - plan.w, -end[1], end[1] - plan.h); }); need('cut to the tile', Math.max(...out) <= 2.5, `something lies ${Math.max(...out)} mm outside`);
+    need('no clip left', !plan.tile.some(op => op.t === 'clip'));
+  }
+  const evenPx = tool.mtPixels({ w: 90, h: 37.3, way: 'mirror' }, 1023); need('PNG, even with mirrors', evenPx.W % 2 === 0 && evenPx.H % 2 === 0, JSON.stringify(evenPx));
+  // dashed lines get half a dash on each side of the edge
+  const style = { r: 0, g: 0, b: 0, a: 1, lw: 1, cap: 'butt', join: 'round', dash: [2, 1] }, cutLine = tool.mtCut([{ t: 'stroke', d: [['M', -20, 5], ['L', 30, 5]], s: style }], [-2, -2, 12, 12], { cell: [0, 0, 10, 10] }), ds = cutLine[0].d.map(seg => seg[1]), dash = 10 / 3 * 2 / 3;
+  need('dashes join at the edge', cutLine.length === 1 && !cutLine[0].s.dash.length && Math.abs(ds[0] + 1) < 1e-6 && Math.abs(ds[1] - dash / 2) < 1e-6 && Math.abs(ds[ds.length - 1] - 11) < 1e-6 && Math.abs(ds[ds.length - 2] - (10 - dash / 2)) < 1e-6, ds.map(v => v.toFixed(3)).join(' '));
+  // the new fields stay out of links and saved settings
+  run(`${plain} selectPattern(${tilings[0]}); rebuildGeometry();`); need('links and saved settings', !/lattice/i.test(run('JSON.stringify([linkPayload(), settingsSnapshot()])')) && run('!!currentGeom.info.lattice'));
+  run(`${plain} Object.keys(GX).forEach(id => { state.generators.ext[id] = ctlDefaults(GX[id].params); }); Object.keys(CLASSIC_ADV).forEach(id => { state.generators.ext[id] = ctlDefaults(CLASSIC_ADV[id]); }); selectPattern(0); rebuildGeometry();`);
+  console.log(`maketile: ${plans.own} tiles cut from their own repeat and ${plans.laid} laid from copies, all edges checked; slowest ${slow[1]} (${slow[0]} ms)`);
 }
 
 // Plates: every plate and every variation is built and drawn

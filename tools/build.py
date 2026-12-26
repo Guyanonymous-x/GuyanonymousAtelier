@@ -106,6 +106,7 @@ JS_ORDER = [
     'mod-ref-tracks.js', 'mod-ref-night-sky.js',
     'export.js',
     'make.js',  # V11: the drawing as lines, faces and offsets in mm, for everything that is made from it
+    'make-ui.js', 'make-tile.js',  # V11: the dialog Make real things and its tabs
     'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
     'braille-export.js',

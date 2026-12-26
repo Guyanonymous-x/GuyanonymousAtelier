@@ -67,6 +67,11 @@
         comma: () => { const a = []; for (let i = 0; i <= 30; i++) { const t = i / 30, r = 0.42 * (1 - 0.7 * t), th = 5 * t; a.push([0.45 + r * Math.cos(th), 0.5 + r * Math.sin(th)]); } a.push([0.75, 0.05]); return [a]; },
         leaf: () => { const a = [], b = []; for (let i = 0; i <= 20; i++) { const t = i / 20; a.push([t, 0.32 * Math.sin(Math.PI * t) * (1 - 0.4 * t)]); b.push([t, -0.12 * Math.sin(Math.PI * t)]); } return [a, b.reverse(), [[0.1, 0], [0.55, 0.12]]]; }
       };
+      // the two sides of the repeat cell
+      const wgCell = P => {
+        const S = P.cell, tall = P.tall / 100, lat = WG[P.group].lat;
+        return [[S, 0], lat === 'obl' ? [P.slant / 100 * S, 0.86 * S * tall] : lat === 'rect' ? [0, 0.72 * S * tall] : lat === 'crect' ? [0, 1.25 * S * tall] : lat === 'sq' ? [0, S] : [S / 2, S * SQ3 / 2]];
+      };
       defGen({
         id: 'wallpaper', group: PAT, name: 'Wallpaper Groups (all 17)', subtitle: 'One motif, every way a flat pattern can repeat',
         blurb: 'Every repeating flat pattern belongs to one of exactly 17 symmetry groups. Pick a group: the motif is copied by its rotations, mirrors (solid red) and glide reflections (dashed red), then repeated across the lattice. Rotation centres: lens 2-fold, triangle 3-fold, square 4-fold, hexagon 6-fold.',
@@ -87,15 +92,11 @@
         ],
         steps: stagesStd(['Lattice', 'Mark the lattice points and one repeat cell.'], ['Motif', 'Place one motif in the cell.'], ['Copies', 'Copy it by every rotation, mirror and glide of the group, inside one cell.'], ['Symmetry', 'Draw the mirrors, glide lines and rotation centres; repeat the cell.'], ['Ink', 'Ink the whole pattern.']),
         summary: P => `${P.group} (${WG[P.group].orb})`,
+        // a centred cell holds two equal halves, unless every copy has its own colour
+        repeat: P => { const [A, B] = wgCell(P); return { T1: A, T2: WG[P.group].centred && !P.colour ? mulP(addP(A, B), 0.5) : B, field: need => ({ R: need, set: { box: false } }) }; },
         draw(h, P, st) {
           const G = WG[P.group], H = h.R, S = P.cell, c = h.c;
-          let A, B;
-          const tall = P.tall / 100;
-          if (G.lat === 'obl') { A = [S, 0]; B = [P.slant / 100 * S, 0.86 * S * tall]; }
-          else if (G.lat === 'rect') { A = [S, 0]; B = [0, 0.72 * S * tall]; }
-          else if (G.lat === 'crect') { A = [S, 0]; B = [0, 1.25 * S * tall]; }
-          else if (G.lat === 'sq') { A = [S, 0]; B = [0, S]; }
-          else { A = [S, 0]; B = [S / 2, S * SQ3 / 2]; }
+          const [A, B] = wgCell(P);
           const W = A[0], Hc = G.lat === 'hex' ? S * SQ3 / 2 : B[1];
           const det = A[0] * B[1] - A[1] * B[0];
           const toC = (u, v) => [u * A[0] + v * B[0], u * A[1] + v * B[1]];
@@ -600,6 +601,7 @@
         ],
         steps: stagesStd(['Tiling', 'Draw the tiling.'], ['Midpoints', 'Mark the middle of every edge.'], ['One tile', 'Send the rays in one tile and stop them where they meet.'], ['Every tile', 'Do the same in every tile.'], ['Ink', 'Ink the pattern (as a band if chosen).']),
         summary: P => `${P.tiling}${P.dual ? ' dual' : ''}, θ ${P.angle}°, δ ${P.delta}`,
+        repeat: P => { const D = ISLAMIC.TILINGS[P.tiling]; return D ? { T1: [D.T1.x * P.edge, D.T1.y * P.edge], T2: [D.T2.x * P.edge, D.T2.y * P.edge] } : null; },
         draw(h, P, st) {
           const def = ISLAMIC.TILINGS[P.tiling]; if (!def) return 'Unknown tiling.';
           const R = h.R, e = P.edge, ox = P.mx / 100 * e, oy = P.my / 100 * e, cover = R / e + 3 + Math.ceil(Math.hypot(P.mx, P.my) / 100);
@@ -667,6 +669,12 @@
         ],
         steps: stagesStd(['Dots', 'Lay out the dots (pulli).'], ['Mirrors', 'Place the mirrors between dots.'], ['First line', 'Draw one line, bouncing off every mirror and the border.'], ['All lines', 'Draw the remaining lines.'], ['Ink', 'Ink the finished drawing.']),
         summary: P => `${P.shape} ${P.n} dots, ${P.density}% mirrors, seed ${P.seed}`,
+        // only the plain net and the net with a mirror in every place repeat; the dots are 2u apart, and more dots need more room
+        repeat(P, R) {
+          if ((P.density > 0 && P.density < 100) || P.colours) return null;
+          const most = P.shape === 'rect' ? P.n + P.extra : P.n, step = 2 * R * 0.9 / most;
+          return { T1: [step, 0], T2: [0, step], field: need => { const n = P.n + 2 * Math.max(0, Math.ceil(need / step + 2 - P.n / 2)); return { R: R * n / most, set: { shape: 'square', n, oneLine: false } }; } };
+        },
         draw(h, P, st) {
           const nx = P.shape === 'rect' ? P.n + P.extra : P.n, ny = P.n, c0 = (P.n - 1) / 2;
           const active = P.shape === 'diamond' ? (i, j) => Math.abs(i - c0) + Math.abs(j - c0) <= c0 + 0.01 : () => true;
@@ -724,6 +732,13 @@
         ],
         steps: stagesStd(['Grid', 'Draw the plain tiling of squares or hexagons.'], ['Pairs', 'Mark the edges in partner pairs.'], ['Bend', 'Bend one edge of each pair; copy the bend to its partner.'], ['Tile', 'Fill the plane with the new tile.'], ['Ink', 'Colour and ink.']),
         summary: P => `${ESC[P.type].split(',')[0]} tile, seed ${P.seed}`,
+        // with colours the repeat is larger than one tile: every second or third tile has the same colour
+        repeat(P) {
+          const S = P.size, two = P.colour ? 2 * S : S;
+          if (P.type === 'hex') { const A = [-S / 2, -S * SQ3 / 2], B = [S / 2, -S * SQ3 / 2]; return P.colour ? { T1: addP(A, B), T2: subP(mulP(A, 2), B) } : { T1: A, T2: B }; }
+          if (P.type === 'rot4') return { T1: [2 * S, 0], T2: [0, 2 * S] };
+          return { T1: [two, 0], T2: [0, P.type === 'glide' ? 2 * S : two] };
+        },
         draw(h, P, st) {
           const S = P.size, rng = h.rng(P.seed * 7 + 3), amp = st >= 2 ? P.amp / 100 : 0;
           const coef = [0, 1, 2, 3, 4, 5].map(() => [0, 1, 2].map(k => (rng() * 2 - 1) / (k + 1)));
@@ -808,6 +823,15 @@
         ],
         steps: stagesStd(['Band', 'Rule the band.'], ['Grid', 'Divide it into equal units.'], ['One unit', 'Draw one unit.'], ['Repeat', 'Repeat it all along.'], ['Ink', 'Ink the border.']),
         summary: P => `${BORDERS[P.unit].name}, ${P.layout}, ${P.repeats} repeats`,
+        // straight bands: along the band by its units, and down to the next band (which may have another colour)
+        repeat(P, R) {
+          if (P.layout !== 'band') return null;
+          const bw = P.width, gap = Math.max(0, Math.min(bw * (P.gap / 100), (2 * R - P.rows * bw) / Math.max(1, P.rows))), per = 2 * R * P.reach / 100 / P.repeats * (P.alt ? 2 : 1), cols = !P.colour ? 1 : PALETTES[state.illumination] ? 3 : 4, down = bw + gap;
+          return { T1: [per, 0], T2: [0, down * cols], field: need => {
+            const rows = P.rows + 12 * Math.ceil((2 * need / down + 2) / 12), times = 2 * Math.ceil(Math.max(need / (R * P.reach / 100), rows * down / (2 * R)) / 2) + 1;
+            return { R: R * times, set: { repeats: P.repeats * times, rows, gap: gap / bw * 100 } };
+          } };
+        },
         draw(h, P, st) {
           const U = BORDERS[P.unit], unit = U.unit(), R = h.R, bw = P.width, pad = bw * (P.pad / 100), out = P.reach / 100;
           const wide = P.reach < 92 ? Math.max(R * out, bw * 1.5) : R * out;   // outer edge of a ring or a frame, never narrower than its band
@@ -866,6 +890,16 @@
           gFrame()
         ],
         steps: stagesStd(['Frame', 'Draw the frame.'], ['First set', 'Draw the first set of lines.'], ['Second set', 'Lay the second set over it.'], ['Whole', 'Finish both sets.'], ['Ink', 'Ink (fill the black squares).']),
+        // a flat board repeats, and so do two gratings (their ghost lines too); a third one only if it falls in with the other two
+        repeat(P, R) {
+          if (P.kind === 'bulge' && !P.bulge) { const s = 2 * R / P.squares; return { T1: [s, s], T2: [s, -s], field: need => { const times = 2 * Math.ceil((need / R - 1) / 2) + 1; return { R: R * times, set: { squares: P.squares * times } }; } }; }
+          if (P.kind !== 'lines') return null;
+          const wide = P.spacing, second = wide * P.ratio / 100, a = P.angle * DEG;
+          if (!P.angle) return P.ratio === 100 ? { T1: [wide, 0], T2: [0, wide] } : null;
+          // the lines of the first set stand at x = m wide; the second set is turned by a
+          const T1 = [0, second / Math.sin(a)], T2 = [wide, -wide / Math.tan(a)], third = p => { const q = (p[0] * Math.cos(a) - p[1] * Math.sin(a)) / wide; return Math.abs(q - Math.round(q)) < 1e-9; };
+          return P.third && !(third(T1) && third(T2)) ? null : { T1, T2 };
+        },
         summary: P => ({ circles: 'Moiré circles', lines: 'Moiré gratings', rays: 'Moiré rays', bulge: 'Bulging chequerboard', waves: 'Riley waves' })[P.kind],
         draw(h, P, st) {
           const R = h.R, c = h.c, sp = P.spacing;
@@ -935,6 +969,7 @@
           gFrame()
         ],
         steps: stagesStd(['Wedges', 'Divide the circle into wedges.'], ['Motif', 'Draw the motif in one wedge.'], ['Second wedge', 'Mirror it (or turn it) into the next wedge.'], ['All wedges', 'Copy it round the circle.'], ['Ink', 'Ink and colour.']),
+        repeat: P => (P.mode === 'wallpaper' ? { T1: [Math.max(10, P.cell), 0], T2: [0, Math.max(10, P.cell)] } : null),
         summary: P => (P.mode === 'wallpaper' ? `p4m, ${P.motif} motif` : `${P.mode === 'dihedral' ? 'D' : 'C'}${P.n}, ${P.motif} motif`),
         draw(h, P, st) {
           const R = h.R, c = h.c, n = P.n, wall = P.mode === 'wallpaper', mir = P.mode === 'dihedral', wedge = TAU / n, half = mir ? wedge / 2 : wedge, rng = h.rng(P.seed * 97 + n), cell = Math.max(10, P.cell);
@@ -1036,6 +1071,15 @@
         ],
         steps: stagesStd(['Grid', 'Rule the block grid.'], ['Units', 'Mark the squares and units.'], ['Pieces', 'Divide the units into pieces.'], ['Fabric', 'Colour the fabrics.'], ['Ink', 'Repeat the blocks and ink.']),
         summary: P => `${QUILTS[P.block]}, ${P.repeat} × ${P.repeat}, ${P.inches} in`,
+        // the blocks with the strips between them, without the border; turned or swapped blocks make the repeat larger
+        repeat(P, R) {
+          const one = P.repeat === '1', rep = +P.repeat, sash = one ? 0 : P.sash / 100, room = 1 - P.border / 100, size = 2 * R * 0.94 * room / (rep + (rep - 1) * sash), step = size * (1 + sash);
+          const pairs = !one && (P.swap || P.turn === 'quarter' || P.turn === 'half'), four = !one && P.turn === 'four', mid = rep % 2 ? 0 : step / 2;
+          return { T1: four ? [2 * step, 0] : pairs ? [step, step] : [step, 0], T2: four ? [0, 2 * step] : pairs ? [step, -step] : [0, step], origin: [mid, mid], field: need => {
+            const more = rep + 4 * Math.max(1, Math.ceil((need / step + 1 - rep / 2) / 2));
+            return { R: R * room * (more + (more - 1) * sash) / (rep + (rep - 1) * sash), set: Object.assign({ repeat: String(more), border: 0 }, one ? { turn: 'none', swap: false, sash: 0 } : {}) };
+          } };
+        },
         draw(h, P, st) {
           const B = quiltBlock(P.block), rep = st >= 4 ? +P.repeat : 1, cols = QUILT_SCHEMES[P.scheme], R = h.R;
           const sash = rep > 1 ? P.sash / 100 : 0, room = 1 - (st >= 4 ? P.border / 100 : 0);

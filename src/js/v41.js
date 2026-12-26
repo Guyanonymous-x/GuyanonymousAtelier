@@ -171,13 +171,15 @@
     }
 
     /* ---------------- small modal dialogs ---------------- */
-    function atelierDialog(title, build) {
+    // wide (optional): the width of a larger dialog in rem
+    function atelierDialog(title, build, wide) {
       const back = document.createElement('div');
       back.className = 'fixed inset-0 z-50 flex items-center justify-center pointer-events-auto';
       back.style.background = 'rgba(0,0,0,0.6)';
       const box = document.createElement('div');
       box.className = 'wood-panel rounded-xl border border-amber-400/50 p-4 text-amber-100 shadow-2xl';
       box.style.cssText = 'max-width:min(30rem,94vw);max-height:92vh;overflow:auto';
+      if (wide) { box.style.width = '100%'; box.style.maxWidth = wide + 'rem'; }
       box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', title);
       const h = document.createElement('div'); h.className = 'flex items-center justify-between mb-3 gap-4';
       h.innerHTML = `<h2 class="font-display text-sm tracking-wider uppercase text-amber-300"></h2><button type="button" class="brass-btn px-2 py-0.5 rounded text-xs" aria-label="Close">✕</button>`;
@@ -503,6 +505,7 @@
       const on = (id, fn) => document.getElementById(id)?.addEventListener('click', fn);
       on('btn-colouring', openColouringDialog);
       on('btn-step-sheets', openStepSheetDialog);
+      on('btn-make', openMakeDialog);
       on('btn-share', openShareDialog);
       on('btn-compare', () => { if (!isPlateMode()) { showToast('Comparison works on the plates.'); return; } toggleCompare(); });
       syncComparePanel(true);

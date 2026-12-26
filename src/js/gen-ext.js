@@ -17,6 +17,11 @@
     const gT = (k, label, def, extra) => Object.assign({ k, label, t: 'text', def }, extra || {});
     const gP = (label, presets, extra) => Object.assign({ k: '_p' + label.replace(/\W+/g, ''), label, t: 'presets', presets }, extra || {});
 
+    // def.repeat(P, R), optional (V11): for a drawing that really repeats, the two shifts that bring it onto itself, in mm before the
+    // size and turn that every generator has: { T1: [x, y], T2: [x, y], origin: [x, y] (the middle of a tile, standard the centre),
+    // field: need => ({ R, set, gen }) }, or null when these settings do not repeat. field says how to draw at least need mm to
+    // every side of the centre: the radius to use, settings to change for it (set), and for the older generators other state (gen).
+    // Without field the radius alone is enough. A setting called frame is always switched off. See make-tile.js.
     function defGen(def) {
       def.code = def.code || ('G' + gxCodeN++);
       def.params = def.params.concat(lookParams());   // V11: line thickness and style, size, turn
