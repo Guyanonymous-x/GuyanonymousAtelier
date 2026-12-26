@@ -664,12 +664,13 @@
       id: 'print3d', name: '3D print', order: 24.7,
       build(host, ctx) {
         const K = P3D_KEPT, thing = p3dThing(), R = thing ? thing.R : null, sheet = !!thing && !!thing.sheet, id = thing ? thing.key : '', kindKey = 'kind_' + id, VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
-        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
+        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet && !thing.sheet.n ? 'This solid for a 3D printer, as STL or 3MF.' : sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
         const box = document.createElement('div'); host.appendChild(box);
         let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not
           seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
         const params = () => thing.params(), set = R ? p3dOf(R.settings, params()) : [], kinds = R ? p3dOf(R.kinds, params()) : [], kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
         const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && (sheet || kept().shape !== 'flat'), own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing.lang });
+        if (kinds.length && kept()[kindKey] && !kinds.some(one => one[0] === kept()[kindKey])) delete kept()[kindKey];       // kept from another variation that is made in other ways
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
         const wish = () => (R && R.wide(params(), own(kept()))) || 100;
         // the width that belongs to what is made now, in all three units

@@ -6,6 +6,7 @@
      * Heads and bodies are small 3D models projected by viewer(), so any view (front, ¾, side, back) works.
      */
     const FIGURE_CAT = 'Figure drawing';
+    let figureHeadPlanes = null;       // the planes of sheet 286, also for the tab 3D print
     (() => {
       const pSteps = () => pBool('steps', 'Step-by-step guide on the page', true);
       const pExample = d => pBool('example', 'Faint example drawing', !!d);
@@ -286,6 +287,7 @@
         M: [0.2, 1.02, 0.9], M0: [0, 0.9, 1.06], M1: [0, 1.12, 1.0], K0: [0, 1.44, 0.9], K1: [0.2, 1.41, 0.8], Q: [0.68, 0.45, -0.2] };
       const PLANES = [['F0', 'F1', 'B1', 'B0'], ['F1', 'T', 'B1'], ['B0', 'B1', 'E1', 'E0'], ['E0', 'E1', 'E2'], ['N0', 'E0', 'N2', 'N1'], ['N1', 'N2', 'N3'], ['E0', 'E2', 'C2', 'N2'], ['E2', 'E1', 'C', 'C2'],
         ['E1', 'T', 'C'], ['T', 'Q', 'J', 'C'], ['C', 'J', 'J2', 'C2'], ['N2', 'C2', 'M', 'M0', 'N3'], ['C2', 'J2', 'K1', 'M'], ['M', 'K1', 'K0', 'M1'], ['M0', 'M', 'M1']];
+      figureHeadPlanes = () => ({ PL, PLANES });
       function planesHead(g, P, S, cx, cy, r, yaw, pitch, o) {
         const V = viewer(cx, cy, r, yaw, pitch, 0);
         g.circle(cx, cy, r, S.main);
