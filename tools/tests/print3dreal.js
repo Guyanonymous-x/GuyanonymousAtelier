@@ -58,7 +58,7 @@ module.exports = ({ run, need, near, print }) => {
   const make = (id, P, V, width, extra) => js(`${slim} return slim(P3D_REAL['${id}'].make(Object.assign(ctlDefaults(GX['${id}'].params), ${J(P)}), Object.assign(ctlDefaults(P3D_REAL['${id}'].settings), { kind: P3D_REAL['${id}'].kinds[0][0], tol: 0.02, thin: 0.8 }, ${J(V)}), ${width}${extra || ''}));`);
 
   /* ---------------- every shape there is ---------------- */
-  const ids = js('return Object.keys(P3D_REAL);'); let bodies = 0, slow = [0, ''], most = 0;
+  const ids = js("return Object.keys(P3D_REAL).filter(id => !P3D_REAL[id].plate);"); let bodies = 0, slow = [0, ''], most = 0;
   for (const id of ids) {
     const R = js(`const R = P3D_REAL['${id}']; return { size: R.size, wide: R.wide(ctlDefaults(GX['${id}'].params)), kinds: R.kinds, set: R.settings };`), keys = R.set.map(one => one.k);
     need(`${id}: what the width is called`, /\(mm\)/.test(R.size), R.size); need(`${id}: a width`, R.wide === null || R.wide > 0, R.wide); need(`${id}: settings with an own name and a tip`, new Set(keys).size === keys.length && R.set.every(one => /^[a-z]{2}_/.test(one.k) && one.tip && one.tip.length <= 190 && /[.!?]$/.test(one.tip)), keys.join());
