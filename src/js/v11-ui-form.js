@@ -191,6 +191,8 @@
           return;
         }
         if (op.t !== 'fill' && op.t !== 'stroke') { out.push(op); return; }
+        // pieces of different thickness join without a gap only with round ends
+        if (op.t === 'stroke' && o.wide && op.s.cap === 'butt' && !(op.s.dash && op.s.dash.length) && !fmBands()) op = Object.assign({}, op, { s: Object.assign({}, op.s, { cap: 'round', join: 'round' }) });
         const subs = op.subs || mtSubs(op.d);
         if (op.t === 'fill') {
           const done = [];
@@ -204,7 +206,7 @@
           return;
         }
         // broad bands are cut by the clip alone, for a round end just at the edge would show; the short pieces that lie over a crossing keep one thickness
-        const pots = new Map(), dashed = (op.s.dash && op.s.dash.length > 0) || op.s.cap === 'butt', broad = op.s.lw > 1.3, rim = broad ? op.s.lw : 0;
+        const pots = new Map(), dashed = (op.s.dash && op.s.dash.length > 0) || (op.s.cap === 'butt' && fmBands()), broad = op.s.lw > 1.3, rim = broad ? op.s.lw : 0;
         shifts.forEach(sh => subs.forEach(sub => {
           let list = run(sub, sh, o.wide, fmStep(op.s.lw)); if (!list.length) return;
           if (dashed && o.wide) { const lev = list[list.length >> 1].lev; list = list.map(x => ({ seg: x.seg, lev })); }
@@ -377,17 +379,21 @@
 
     // More of a plate that never repeats (Penrose), without its frame; or the ops themselves, trimmed
     const fmStateKey = extra => JSON.stringify(state, (k, v) => (TRANSIENT_KEYS.has(k) || k === 'paper' || k === 'fx' || k === 'perspective' ? undefined : v)) + extra;
+    // All of a drawing larger or smaller; the lines keep their thickness, but for woven bands
+    const fmScaled = (ops, k, bands) => (Math.abs(k - 1) < 1e-6 ? ops : ops.map(op => (op.d ? Object.assign({}, op, { d: fmAff(op.d, [k, 0, 0, k, 0, 0]) }, bands && op.t === 'stroke' ? { s: Object.assign({}, op.s, { lw: op.s.lw * k }) } : {}) : op)));
     function fmWide(info, ops, need, keepFrame) {
       const pat = state.mode === 'guided' ? currentPattern() : null, R = info.R;
       if (info.last && pat && pat.islamic && !pat.single && !fmTouched() && need > R * 1.01) {
-        const was = state.adv.plate, bands = !!state.strapwork, want = fmLines(ops), many = need > R * 1.45 ? 5 : 3, take = ppm => makeCapture(Object.assign(ppm ? { ppm } : {}, { tileCount: many, strapwork: bands }));
+        const was = state.adv.plate, bands = !!state.strapwork, want = fmLines(ops), many = need > R * 2.9 ? 5 : 3, own = Object.getOwnPropertyDescriptor(pat, 'build'), build = pat.build, plain = currentGeom.info ? currentGeom.info.edgeMM : 0, take = ppm => makeCapture(Object.assign(ppm ? { ppm } : {}, { tileCount: many, strapwork: bands }));
         const key = fmStateKey(want + ' ' + many); if (FM.wide && FM.wide.key === key && FM.wide.geom === currentGeom) return FM.wide.ops;
         try {
           state.adv.plate = Object.assign({}, was, { frame: false });
+          // a Penrose tiling is divided in whole steps, so its large field comes with tiles of another size: listen what size, and scale it back
+          let edge = 0; pat.build = function (...args) { const made = build.apply(this, args); edge = made.info ? made.info.edgeMM : 0; return made; };
           let cap = take(0); const have = cap ? fmLines(cap.ops) : 0;
           if (have > 0 && want > 0 && Math.abs(want / have - 1) > 0.01) cap = take(state.pxPerMM * have / want);
-          if (cap) { FM.wide = { key, geom: currentGeom, ops: fmTrim(cap.ops, false).map(op => (op.d && op.t !== 'clip' ? Object.assign({}, op, { subs: mtSubs(op.d) }) : op)) }; return FM.wide.ops; }
-        } finally { state.adv.plate = was; }
+          if (cap) { FM.wide = { key, geom: currentGeom, ops: fmTrim(fmScaled(cap.ops, edge > 0 && plain > 0 ? plain / edge : 1, bands), false).map(op => (op.d && op.t !== 'clip' ? Object.assign({}, op, { subs: mtSubs(op.d) }) : op)) }; return FM.wide.ops; }
+        } finally { state.adv.plate = was; if (own) Object.defineProperty(pat, 'build', own); else delete pat.build; }
       }
       return fmTrim(ops.filter(op => !info.isGuide(op)), keepFrame);
     }

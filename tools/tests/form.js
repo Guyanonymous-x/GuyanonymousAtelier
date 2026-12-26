@@ -92,6 +92,18 @@ module.exports = ({ run, need, near, print }) => {
   const w = run(`(() => { FT.off(); FT.plate('islamic-periodic-4.8.8'); const ops = FT.ops(), P = Object.assign(ctlDefaults(FX.stages.find(s => s.id === 'formVary').params), { w0: 0.5, w1: 3 }), one = fmLines(ops.filter(op => op.t === 'stroke').slice(0, 1)), out = fmVary(ops, P, FT.info()).filter(op => op.t === 'stroke'), side = x => out.filter(op => op.d.some(o => o[0] !== 'Z' && Math.abs(o[o.length - 2] - x) < 6)).map(op => op.s.lw / one); return { left: Math.min(...side(-38)), right: Math.max(...side(38)), count: out.length }; })()`);
   need('lines grow from left to right', w.left < 0.75 && w.right > 2.3 && w.count > 8, js(w));
 
+  for (const [name, set] of [['a Lissajous figure', `state.mode = 'lissajous'; state.lissajous.stepIndex = 4; state.lissajous.drift = false`], ['a spiral', `FT.gen('spirals')`]]) {
+    const got = run(`(() => { FT.off(); ${set}; const count = () => new Set(FT.ops().filter(op => op.t === 'stroke').map(op => op.s.lw.toFixed(3))).size, plain = count(); FT.set('formVary', { w0: 0.4, w1: 5 }); return [plain, count()]; })()`);
+    need(`${name}: one curve gets many thicknesses`, got[1] > got[0] + 5, js(got));
+  }
+
+  /* a larger field of a pattern that never repeats has the same size as the drawing */
+  for (const id of run(`PATTERNS.filter(p => p.islamic && !p.single && !/periodic/.test(p.id)).map(p => p.id)`)) {
+    const got = run(`(() => { FT.off(); FT.plate(${js(id)}); const ops = FT.ops(), mean = list => { let sum = 0, n = 0; list.forEach(op => { if (op.t === 'stroke') mtSubs(op.d).forEach(sub => sub.segs.forEach(s => { if (s.length > 4 || Math.hypot(s[0], s[1]) > 38 || Math.hypot(s[2], s[3]) > 38) return; const len = Math.hypot(s[2] - s[0], s[3] - s[1]); if (len > 0.3) { sum += len; n++; } })); }); return sum / n; };
+      if (fmCell(FT.info(), ops)) return null; return [mean(ops), mean(fmWide(FT.info(), ops, 60, false)), mean(fmWide(FT.info(), ops, 150, false))]; })()`);
+    if (!got) continue; near(`${id}: size of the field of 3`, got[1] / got[0], 1, 0.06); near(`${id}: size of the field of 5`, got[2] / got[0], 1, 0.06);
+  }
+
   /* links bring everything back, and steps on the way stay plain */
   const back = run(`(() => { FT.off(); FT.plate('islamic-periodic-4.8.8'); FT.set('formFit', { shape: 'own', own: '-300,-200 0,-350 280,-180', pX: 7.5, glyph: 'serif|A|1,2 3,4 5,6', out: true }); FT.set('formBend', { how: 'spiral', arms: 4 }); FT.set('formVary', { sizeTo: 250, ease: 'soft' }); const was = JSON.stringify([state.fx.formFit, state.fx.formBend, state.fx.formVary]), link = '#a=' + shareLink().split('#a=')[1]; FT.off(); openLinkSettings(link); const now = JSON.stringify([state.fx.formFit, state.fx.formBend, state.fx.formVary]); return [was === now, link.length]; })()`);
   need('a link brings the three effects back', back[0]); need('and stays short', back[1] < 900, back[1]);
