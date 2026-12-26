@@ -66,7 +66,7 @@
 
     // A printable sheet has only the tab 3D print, and only when its things can be printed (P3D_SHEETS)
     function openMakeDialog() {
-      const thing = state.mode === 'paper' ? p3dThing() : null, sheet = thing && thing.sheet, tabsOf = MAKE_UI.tabs.filter(def => !sheet || def.id === 'print3d'); let first = null;
+      const thing = p3dAsked || state.mode === 'paper' ? p3dThing() : null, sheet = thing && thing.sheet, tabsOf = MAKE_UI.tabs.filter(def => !sheet || def.id === 'print3d'); let first = null;
       if (sheet) first = { title: sheet.name, ops: [sheet] };
       else if (state.mode !== 'paper') { try { first = makeCapture(); } catch (err) { console.error(err); } }
       if (!first || !first.ops.length) { showToast('Open a plate, a generator or another drawing first: this makes real things from it.'); return null; }
@@ -76,7 +76,7 @@
       const el = (tag, cls, text) => { const node = document.createElement(tag); if (cls) node.className = cls; if (text) node.textContent = text; return node; };
       let ends = null;   // what the tab on screen wants done when it is left
       return atelierDialog(sheet ? '3D print' : 'Make real things', (body, close) => {
-        const intro = el('p', 'text-xs text-amber-100/85', sheet ? I18N.mark(TX('No. {1}: {2}', sheet.n, TX(sheet.name))) : 'From the drawing on screen, always the finished one, whatever step it shows.');
+        const intro = el('p', 'text-xs text-amber-100/85', sheet ? I18N.mark(sheet.n ? TX('No. {1}: {2}', sheet.n, TX(sheet.name)) : TX(sheet.name)) : 'From the drawing on screen, always the finished one, whatever step it shows.');
         const tabs = el('div', 'mku-tabs'), grid = el('div', 'mku-grid'), side = el('div', 'mku-side'), view = el('div', 'mku-view'), foot = el('div', 'mku-foot');
         const cv = el('canvas', 'mku-canvas'), busy = el('div', 'mku-busy', 'Working…'), result = el('div', 'mku-result'), saves = el('div', 'mku-saves');
         tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'What to make');
@@ -97,7 +97,7 @@
           c.save(); c.translate(place.x, place.y); c.scale(k, k);
           try { paint(c, k, place); } finally { c.restore(); }
         };
-        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); if (sheet && (!document.activeElement || document.activeElement === document.body)) document.getElementById('paper-print3d')?.focus(); return; } draw(); }) : null;   // the dialog was closed
+        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); p3dAsked = null; if (sheet && (!document.activeElement || document.activeElement === document.body)) document.getElementById('paper-print3d')?.focus(); return; } draw(); }) : null;   // the dialog was closed
         if (watch) watch.observe(cv);
 
         const setResult = what => {

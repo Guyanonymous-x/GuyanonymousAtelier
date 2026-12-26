@@ -90,7 +90,7 @@
           <label class="text-xs flex items-center gap-1"><input type="checkbox" data-k="spin"> Spin</label></div>
           <canvas tabindex="0" style="width:100%;aspect-ratio:1;border-radius:6px;touch-action:none;cursor:grab" aria-label="The solid in 3D. Drag, or use the arrow keys, to turn it."></canvas>
           <p class="text-xs text-amber-100/80" data-info></p>
-          <div class="flex flex-wrap gap-2"><button type="button" class="brass-btn px-3 py-1 rounded text-xs" data-net>Print its net</button><button type="button" class="brass-btn px-3 py-1 rounded text-xs" data-png>Save PNG</button>
+          <div class="flex flex-wrap gap-2"><button type="button" class="brass-btn px-3 py-1 rounded text-xs" data-net>Print its net</button><button type="button" class="brass-btn px-3 py-1 rounded text-xs" data-print3d>3D print</button><button type="button" class="brass-btn px-3 py-1 rounded text-xs" data-png>Save PNG</button>
           <span class="text-[11px] text-amber-100/60 self-center">Drag or use the arrow keys to turn it.</span></div>`;
         const sel = body.querySelector('select'), cv = body.querySelector('canvas'), info = body.querySelector('[data-info]'), netBtn = body.querySelector('[data-net]');
         sel.value = st.key;
@@ -108,6 +108,7 @@
           const tpl = TEMPLATES.find(t => t.id === 'platonic-nets'); if (!tpl) return;
           setPaperParam(tpl, 'plat', st.key); openLibItem(LIB.byTpl.get(tpl.id).key); libReveal();
         });
+        body.querySelector('[data-print3d]').addEventListener('click', () => { close(); p3dAsked = p5View(st.key, SOLID3D.find(one => one[0] === st.key)[1]); openMakeDialog(); });
         body.querySelector('[data-png]').addEventListener('click', () => {
           cv.toBlob(b => { if (!b) return; const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `atelier-3d-${st.key}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); });
         });

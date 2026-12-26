@@ -41,7 +41,9 @@
      * What the drawing, plate or sheet on screen is as a real thing, or null: { R: its entry, key: its own name in the memory of the tab, sheet: the template or null,
      *   lang: the language of the sheet, params(): its settings }
      */
+    let p3dAsked = null;       // a solid that another window asked for (the 3D viewer), while the window is open
     function p3dThing() {
+      if (p3dAsked) return p3dAsked;
       const { mode } = state;
       if (mode === 'generators') { const id = state.generators.activeId, R = P3D_REAL[id]; return R && !R.plate ? { R, key: id, sheet: null, lang: I18N.lang, params: () => gxParams(id) } : null; }
       if (mode === 'guided' || mode === 'practice') {
@@ -143,7 +145,7 @@
      * k: pixels in a mm; turn, lift in degrees as in p3dView, lift -90 (from straight below) to 90; line: how many pixels wide the edges are
      */
     function p3dRaster(look, W, H, k, turn, lift, line) {
-      const { P, T, N, own, sharp, cols } = look, co = Math.cos(turn * DEG), si = Math.sin(turn * DEG), se = Math.sin(lift * DEG), ce = Math.cos(lift * DEG), nV = P.length / 3, X = new Float32Array(nV), Y = new Float32Array(nV), Z = new Float32Array(nV), deep = new Float32Array(W * H).fill(-1e9), out = new Uint8ClampedArray(4 * W * H);
+      const { P, T, N, own, sharp, cols } = look, co = Math.cos(turn * DEG), si = Math.sin(turn * DEG), se = Math.sin(lift * DEG), ce = Math.cos(lift * DEG), nV = P.length / 3, X = new Float32Array(nV), Y = new Float32Array(nV), Z = new Float32Array(nV), deep = new Float32Array(W * H).fill(-1e9), who = new Int32Array(W * H), out = new Uint8ClampedArray(4 * W * H);
       for (let v = 0; v < nV; v++) { const x = P[3 * v], y = P[3 * v + 1], z = P[3 * v + 2], far = x * si + y * co; X[v] = W / 2 + (x * co - y * si) * k; Y[v] = H / 2 - (far * se + z * ce) * k; Z[v] = (z * se - far * ce) * k; }
       const front = t => N[t + 2] * se - (N[t] * si + N[t + 1] * co) * ce;       // above 0: it is turned to the eye
       for (let t = 0; t < T.length; t += 3) {
@@ -162,11 +164,11 @@
             const at = px + (qx - px) * (yy - py) / dy - 0.5; if (dy > 0) { const v = Math.ceil(at); if (v > from) from = v; } else { const v = Math.floor(at); if (v < to) to = v; }
           }
           let z = Z[a] + gx * (from + 0.5 - xa) + gy * (yy - ya), i = y * W + from;
-          for (let x = from; x <= to; x++, i++, z += gx) if (z > deep[i]) { deep[i] = z; const j = 4 * i; out[j] = r; out[j + 1] = g; out[j + 2] = bl; out[j + 3] = 255; }
+          for (let x = from; x <= to; x++, i++, z += gx) if (z > deep[i]) { deep[i] = z; who[i] = t; const j = 4 * i; out[j] = r; out[j + 1] = g; out[j + 2] = bl; out[j + 3] = 255; }
         }
       }
       // the edges: a little darker, where nothing lies in front of them
-      const slack = 0.8 + 0.004 * Math.hypot(W, H);
+      const slack = 0.8 + 0.004 * Math.hypot(W, H), same = (t, f) => t === f || (own[t / 3] === own[f / 3] && N[t] * N[f] + N[t + 1] * N[f + 1] + N[t + 2] * N[f + 2] > 0.9);
       for (let s = 0; s < sharp.length; s += 4) {
         const one = front(sharp[s + 2]), two = front(sharp[s + 3]); if (one <= 1e-6 && two <= 1e-6) continue;
         const a = sharp[s] / 3, b = sharp[s + 1] / 3, dx = X[b] - X[a], dy = Y[b] - Y[a], n = Math.max(1, Math.ceil(Math.max(Math.abs(dx), Math.abs(dy)))), flat = Math.abs(dx) > Math.abs(dy), rim = one <= 1e-6 || two <= 1e-6; if (n > 20000) continue;
@@ -175,6 +177,8 @@
           for (let w = 0; w < line; w++) {
             const px = flat ? x : x + w, py = flat ? y + w : y; if (px < 0 || py < 0 || px >= W || py >= H) continue;
             const i = py * W + px, j = 4 * i; if (z < deep[i]) continue;
+            // well below what is seen there: only when that is the face of this edge itself, else edges under a thin layer would shine through
+            if (z - slack + 0.4 < deep[i] && !same(who[i], sharp[s + 2]) && !same(who[i], sharp[s + 3])) continue;
             if (!out[j + 3]) { if (rim) { const col = cols[own[sharp[s + 2] / 3]]; out[j] = col[0] * 0.35; out[j + 1] = col[1] * 0.35; out[j + 2] = col[2] * 0.35; out[j + 3] = 255; } continue; }
             if (out[j + 3] === 254) continue;
             out[j] *= 0.5; out[j + 1] *= 0.5; out[j + 2] *= 0.5; out[j + 3] = 254;
