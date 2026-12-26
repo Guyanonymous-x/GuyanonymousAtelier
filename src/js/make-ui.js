@@ -64,24 +64,26 @@
         .mku-canvas { height: 34vh; }
       }`;
 
+    // A printable sheet has only the tab 3D print, and only when its things can be printed (P3D_SHEETS)
     function openMakeDialog() {
-      let first = null;
-      if (state.mode !== 'paper') { try { first = makeCapture(); } catch (err) { console.error(err); } }
+      const thing = state.mode === 'paper' ? p3dThing() : null, sheet = thing && thing.sheet, tabsOf = MAKE_UI.tabs.filter(def => !sheet || def.id === 'print3d'); let first = null;
+      if (sheet) first = { title: sheet.name, ops: [sheet] };
+      else if (state.mode !== 'paper') { try { first = makeCapture(); } catch (err) { console.error(err); } }
       if (!first || !first.ops.length) { showToast('Open a plate, a generator or another drawing first: this makes real things from it.'); return null; }
       if (!document.getElementById('mku-css')) { const css = document.createElement('style'); css.id = 'mku-css'; css.textContent = MAKE_CSS; document.head.appendChild(css); }
       const kept = new Map([['[0,{}]', first]]);
       const once = (kind, opts, fn) => { const key = JSON.stringify([kind, opts || {}]); if (!kept.has(key)) kept.set(key, fn()); return kept.get(key); };
       const el = (tag, cls, text) => { const node = document.createElement(tag); if (cls) node.className = cls; if (text) node.textContent = text; return node; };
       let ends = null;   // what the tab on screen wants done when it is left
-      return atelierDialog('Make real things', (body, close) => {
-        const intro = el('p', 'text-xs text-amber-100/85', 'From the drawing on screen, always the finished one, whatever step it shows.');
+      return atelierDialog(sheet ? '3D print' : 'Make real things', (body, close) => {
+        const intro = el('p', 'text-xs text-amber-100/85', sheet ? I18N.mark(TX('No. {1}: {2}', sheet.n, TX(sheet.name))) : 'From the drawing on screen, always the finished one, whatever step it shows.');
         const tabs = el('div', 'mku-tabs'), grid = el('div', 'mku-grid'), side = el('div', 'mku-side'), view = el('div', 'mku-view'), foot = el('div', 'mku-foot');
         const cv = el('canvas', 'mku-canvas'), busy = el('div', 'mku-busy', 'Working…'), result = el('div', 'mku-result'), saves = el('div', 'mku-saves');
         tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'What to make');
         side.id = 'mku-panel'; side.setAttribute('role', 'tabpanel');
         cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', 'Preview');
         busy.hidden = true; result.setAttribute('role', 'status');
-        view.append(cv, busy); foot.append(result, saves); grid.append(side, view, foot); body.append(intro, tabs, grid);
+        view.append(cv, busy); foot.append(result, saves); grid.append(side, view, foot); body.append(...(sheet ? [intro, grid] : [intro, tabs, grid]));
 
         let turn = 0, shown = null, timer = 0;   // turn: grows with every tab that is chosen
         const draw = () => {
@@ -95,7 +97,7 @@
           c.save(); c.translate(place.x, place.y); c.scale(k, k);
           try { paint(c, k, place); } finally { c.restore(); }
         };
-        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); return; } draw(); }) : null;   // the dialog was closed
+        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); if (sheet && (!document.activeElement || document.activeElement === document.body)) document.getElementById('paper-print3d')?.focus(); return; } draw(); }) : null;   // the dialog was closed
         if (watch) watch.observe(cv);
 
         const setResult = what => {
@@ -153,7 +155,7 @@
         const leave = () => { if (ends) { const fn = ends; ends = null; try { fn(); } catch (err) { console.error(err); } } };
         const choose = (def, focus) => {
           leave(); ctlHide(); clearTimeout(timer);
-          MAKE_UI.chosen = def.id; shown = null; side.innerHTML = ''; saves.innerHTML = ''; setResult(''); busy.hidden = true;
+          if (!sheet) MAKE_UI.chosen = def.id; shown = null; side.innerHTML = ''; saves.innerHTML = ''; setResult(''); busy.hidden = true;
           [...tabs.children].forEach(b => { const on = b.__tab === def; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; if (on) { side.setAttribute('aria-labelledby', b.id); if (focus) b.focus(); } });
           const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
           const ctx = context(def), needs = def.needs || [], start = () => { const fn = def.build(side, ctx); ends = typeof fn === 'function' ? fn : null; };
@@ -166,7 +168,7 @@
             start();
           });
         };
-        MAKE_UI.tabs.forEach(def => {
+        tabsOf.forEach(def => {
           const b = el('button', 'brass-btn px-3 py-1.5 rounded text-xs font-mono-tech', def.name); b.type = 'button'; b.id = 'mku-tab-' + def.id; b.__tab = def;
           b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', side.id);
           b.addEventListener('click', () => choose(def));
@@ -177,6 +179,6 @@
           if (at < 0 || to === undefined) return;
           e.preventDefault(); e.stopPropagation(); choose(list[(to + list.length) % list.length].__tab, true);
         });
-        choose(MAKE_UI.tabs.find(def => def.id === MAKE_UI.chosen) || MAKE_UI.tabs[0]);
+        choose(tabsOf.find(def => def.id === MAKE_UI.chosen) || tabsOf[0]);
       }, 60);
     }
