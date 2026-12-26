@@ -118,9 +118,9 @@
  "Without the cones for red": "Sin los conos del rojo",
  "Without the cones for green": "Sin los conos del verde",
  "Printed in grey": "Impreso en gris",
- "Checked: the {1} pairs of colours that touch in this drawing.": "Comprobado: los {1} pares de colores que se tocan en este dibujo.",
- "Checked: all {1} pairs of this palette.": "Comprobado: los {1} pares de esta paleta.",
- "{1} of them are too much alike.": "{1} de ellos se parecen demasiado.",
+ "Pairs of colours that touch in this drawing: {1}.": "Pares de colores que se tocan en este dibujo: {1}.",
+ "Pairs of colours in this palette: {1}.": "Pares de colores en esta paleta: {1}.",
+ "Too much alike: {1}.": "Demasiado parecidos: {1}.",
  "They all differ enough. The least contrast is {1} to 1.": "Todos se diferencian lo suficiente. El contraste más bajo es de {1} a 1.",
  "They look nearly the same to everybody.": "Casi todo el mundo los ve iguales.",
  "Hard to tell apart for people who confuse red and green.": "Difíciles de distinguir para quienes confunden el rojo y el verde.",
@@ -165,6 +165,8 @@
  "Clear all": "Borrar todo",
  "Close the bar": "Cerrar la barra",
  "What one click colours": "Qué colorea un clic",
+ "Arrangement number": "Número de disposición",
+ "Zigzag lines": "Líneas en zigzag",
  "One shape": "Una forma",
  "Colours only the shape you click": "Colorea solo la forma en la que haces clic",
  "Matching shapes": "Formas iguales",
@@ -241,5 +243,6 @@
  "Texture for {1}": "Textura para {1}",
  "Texture {1}": "Textura {1}",
  "Back to the row of textures": "Volver a la fila de texturas",
- "Forgets the textures you exchanged in this list": "Olvida las texturas que cambiaste en esta lista"
+ "Forgets the textures you exchanged in this list": "Olvida las texturas que cambiaste en esta lista",
+ "GIMP Palette\nName: {1}\nColumns: {2}\n#": "GIMP Palette\nName: {1}\nColumns: {2}\n#"
 }

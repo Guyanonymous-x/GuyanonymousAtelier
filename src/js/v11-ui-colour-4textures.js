@@ -7,20 +7,20 @@
      *   clkTexOps(got, specs, ink, col)   specs: for each shape { kind, gap, w, ang, turn, edge } or null -> { ops, wide: true when set wider apart }
      * ============================================================================
      */
-    const CLK_TEX = [['hatch', 'Hatching'], ['cross', 'Cross-hatching'], ['tri', 'Three-way hatching'], ['dash', 'Broken lines'], ['stripe', 'Stripes'], ['wave', 'Waves'], ['zig', 'Zigzag'], ['dots', 'Dots'], ['sand', 'Sand'], ['ring', 'Small circles'], ['plus', 'Small crosses'], ['brick', 'Bricks'], ['weave', 'Basket weave'], ['scale', 'Fish scales'], ['hex', 'Honeycomb'], ['echo', 'Outlines inside'], ['ray', 'Rays'], ['solid', 'Filled in'], ['none', 'Plain']];
+    const CLK_TEX = [['hatch', 'Hatching'], ['cross', 'Cross-hatching'], ['tri', 'Three-way hatching'], ['dash', 'Broken lines'], ['stripe', 'Stripes'], ['wave', 'Waves'], ['zig', 'Zigzag lines'], ['dots', 'Dots'], ['sand', 'Sand'], ['ring', 'Small circles'], ['plus', 'Small crosses'], ['brick', 'Bricks'], ['weave', 'Basket weave'], ['scale', 'Fish scales'], ['hex', 'Honeycomb'], ['echo', 'Outlines inside'], ['ray', 'Rays'], ['solid', 'Filled in'], ['none', 'Plain']];
     // Rows of textures: kind, turned by so many degrees, distance times so much
     const CLK_TEX_SETS = {
       mixed: ['hatch', 'dots', 'cross', 'wave', 'brick', 'plus', 'stripe', 'scale', 'hex', 'sand', 'zig', 'tri'],
-      lines: ['hatch', 'hatch/90', 'cross/0/1.3', 'hatch/45/0.6', 'dash/-45', 'tri', 'hatch/0/2', 'cross/45/0.7'],
-      dots: ['dots', 'sand', 'ring', 'dots/0/0.6', 'plus', 'dots/45/1.7', 'sand/0/0.6', 'ring/45/0.7'],
+      lines: ['hatch', 'hatch,90', 'cross,0,1.3', 'hatch,45,0.6', 'dash,-45', 'tri', 'hatch,0,2', 'cross,45,0.7'],
+      dots: ['dots', 'sand', 'ring', 'dots,0,0.6', 'plus', 'dots,45,1.7', 'sand,0,0.6', 'ring,45,0.7'],
       cloth: ['brick', 'weave', 'scale', 'hex', 'zig', 'stripe', 'wave', 'cross'],
-      tone: ['hatch/0/2.2', 'hatch/0/1.2', 'cross/0/1.5', 'cross/0/0.8', 'cross/0/0.45', 'solid', 'none', 'hatch/0/3.5']
+      tone: ['hatch,0,2.2', 'hatch,0,1.2', 'cross,0,1.5', 'cross,0,0.8', 'cross,0,0.45', 'solid', 'none', 'hatch,0,3.5']
     };
     const CLK_TEX_MOST = 60000;     // pieces of line in one drawing
 
     const clkTexLook = kind => { const P = fxParams('texture'); return `*${kind},${P.gap},${P.w},${P.ang}`; };
     function clkTexRead(look) { if (!look) return null; const [kind, gap, w, ang] = look.slice(1).split(','), P = fxParams('texture'); return { kind: CLK_TEX.some(t => t[0] === kind) ? kind : 'none', gap: Math.max(0.5, Math.min(12, +gap || 2.2)), w: Math.max(0.05, Math.min(3, +w || 0.3)), ang: +ang || 0, turn: P.turn, edge: P.edge }; }
-    function clkTexNamed(name, P) { const [kind, turn, far] = String(name).split('/'); return { kind, gap: P.gap * (+far || 1), w: P.w, ang: P.ang + (+turn || 0), turn: P.turn, edge: P.edge }; }
+    function clkTexNamed(name, P) { const [kind, turn, far] = String(name).split(','); return { kind, gap: P.gap * (+far || 1), w: P.w, ang: P.ang + (+turn || 0), turn: P.turn, edge: P.edge }; }
     // A number from 0 to 1 that belongs to a place in a grid: always the same
     const clkDice = (i, j, n) => { let h = Math.imul(i | 0, 374761393) ^ Math.imul(j | 0, 668265263) ^ Math.imul(n, 2147483647); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
 
@@ -137,14 +137,14 @@
       const few = clkFew(got, { alike: 'place', seed: 1, least: 1 }); return { of: few.of, list: Array.from({ length: few.shown }, () => ({})), few: true };
     }
     // The darker the colour, the closer the lines
-    function clkTexTone(hex) { const L = clkLab(hex)[0]; return L > 0.94 ? 'none' : L > 0.55 ? 'hatch/0/' + (0.6 + 5.5 * (L - 0.55)).toFixed(2) : L > 0.28 ? 'cross/0/' + (0.4 + 3.4 * (L - 0.28)).toFixed(2) : 'solid'; }
+    function clkTexTone(hex) { const L = clkLab(hex)[0]; return L > 0.94 ? 'none' : L > 0.55 ? ['hatch', 0, (0.6 + 5.5 * (L - 0.55)).toFixed(2)].join() : L > 0.28 ? ['cross', 0, (0.4 + 3.4 * (L - 0.28)).toFixed(2)].join() : 'solid'; }
     fxStage({
       id: 'texture', name: 'Textures', order: 70,
       tip: 'Fills the shapes with hatching, dots, bricks and other textures, cut exactly to their edges.',
       params: [
         gS('by', 'Which shapes get the same texture', 'col', [['col', 'Shapes of one colour'], ['few', 'Neighbours always differ'], ['kind', 'Matching shapes'], ['place', 'Same place in the symmetry'], ['tone', 'Darker colours, closer lines'], ['one', 'One texture everywhere']], { tip: 'How the textures are shared out. A drawing without colours gets textures that differ between neighbours.' }),
-        gS('set', 'Row of textures', 'mixed', [['mixed', 'Mixed'], ['lines', 'Lines only'], ['dots', 'Dots and small marks'], ['cloth', 'Walls and cloth'], ['tone', 'From light to dark']], { on: P => P.by !== 'one' && P.by !== 'tone', tip: 'The textures that are used, in this order. Each one can be exchanged in the list below.' }),
-        gS('one', 'Texture', 'hatch', CLK_TEX.filter(t => t[0] !== 'none'), { on: clkHas('one'), tip: 'The texture for every shape.' }),
+        gS('set', 'Row of textures', 'mixed', [['mixed', 'Mixed'], ['lines', 'Lines only'], ['dots', 'Dots and small marks'], ['cloth', 'Walls and cloth'], ['tone', 'From light to dark']], { hide: true, on: P => P.by !== 'one' && P.by !== 'tone', tip: 'The textures that are used, in this order. Each one can be exchanged in the list below.' }),
+        gS('one', 'Texture', 'hatch', CLK_TEX.filter(t => t[0] !== 'none'), { hide: true, on: clkHas('one'), tip: 'The texture for every shape.' }),
         gR('gap', 'Distance between the lines (mm)', 2.2, 0.6, 8, 0.1, { tip: 'How far apart the lines, dots and bricks stand.' }),
         gR('w', 'Thickness of the lines (mm)', 0.3, 0.1, 1.5, 0.05, { tip: 'How thick the lines of the textures are. It also sets the smallest dots.' }),
         gR('ang', 'Direction (°)', 45, -90, 90, 5, { tip: 'The direction in which the lines of the textures run.' }),
@@ -160,7 +160,7 @@
         const names = rows.list.map((row, i) => (P.by === 'one' ? P.one : own[i] && P.by !== 'tone' ? own[i] : P.by === 'tone' ? (row.hex ? clkTexTone(row.hex) : CLK_TEX_SETS.tone[i % 8]) : set[i % set.length])), specs = names.map(name => clkTexNamed(name, P));
         const list = got.faces.map((f, i) => (C.tex && C.tex[i] ? clkTexRead(C.tex[i]) : rows.of[i] >= 0 ? specs[rows.of[i]] : null));
         const made = clkTexOps(got, list, P.strip && P.ink !== 'dark' ? 'ink' : P.ink, col), cut = clkUnder(ops, got);
-        info.texRows = rows.list.map((row, i) => ({ hex: row.hex || '', kind: names[i].split('/')[0] }));
+        info.texRows = rows.list.map((row, i) => ({ hex: row.hex || '', kind: names[i].split(',')[0] }));
         clkNote(info, 'texture', made.wide ? 'So many lines would be too heavy: the textures were set wider apart.' : rows.few && P.by !== 'few' ? 'This drawing has no colours: neighbours get different textures.' : clkT('{1} textures in {2} shapes.', new Set(names.filter(name => name !== 'none')).size, got.faces.length), made.wide ? 'warn' : '');
         return [...(P.strip ? [] : cut.under), ...made.ops, ...cut.over];
       },
@@ -170,7 +170,7 @@
           const P = fxParams('texture'), rows = state.fx.texture.on && P.by !== 'one' && P.by !== 'tone' && CLK.texRows ? CLK.texRows : [], key = JSON.stringify(rows); if (key === shown) return; shown = key; list.innerHTML = '';
           rows.slice(0, 12).forEach((row, i) => {
             const line = document.createElement('label'); line.style.cssText = 'display:flex;align-items:center;gap:6px';
-            const mark = document.createElement('span'); mark.style.cssText = `flex:none;width:22px;height:18px;border-radius:4px;border:1px solid rgba(231,201,124,0.6);text-align:center;font-size:11px;background:${row.hex || 'transparent'}`; if (!row.hex) mark.textContent = String(i + 1); else mark.title = clkName(row.hex);
+            const mark = document.createElement('span'); mark.style.cssText = `flex:none;width:22px;height:18px;border-radius:4px;background:${row.hex || 'transparent'};border:1px solid rgba(231,201,124,0.6);text-align:center;font-size:11px`; if (!row.hex) mark.textContent = String(i + 1); else mark.title = clkName(row.hex);
             const pick = document.createElement('select'); pick.className = 'w-full bg-stone-950 border border-amber-500/30 rounded px-1 py-0.5 text-amber-100'; pick.title = 'The texture for these shapes'; pick.setAttribute('aria-label', row.hex ? clkT('Texture for {1}', clkName(row.hex)) : clkT('Texture {1}', i + 1));
             CLK_TEX.forEach(([id, label]) => { const o = document.createElement('option'); o.value = id; o.textContent = label; pick.appendChild(o); }); pick.value = row.kind;
             pick.addEventListener('change', () => { const own = String(fxParams('texture').own || '').split(','); while (own.length <= i) own.push(''); own[i] = pick.value; fxSet('texture', { own: own.join(',').replace(/,+$/, '') }); });

@@ -14,7 +14,7 @@
      * ============================================================================
      */
     const CLK = { memo: [], timer: 0, slow: new Map(), notes: {}, noteEls: {}, last: null };
-    const CLK_COLS = '1f4e79e3b23cb5452c2f7d6bf0e2c0';   // the standard palette: five colours, six signs each
+    const CLK_COLS = '#1f4e79 #e3b23c #b5452c #2f7d6b #f0e2c0'.replace(/[# ]/g, '');   // the standard palette: five colours, six signs each
 
     /* ---------------- words for the panels ---------------- */
     // A line of words under an effect; kind: '' | 'warn' | 'busy'
@@ -33,7 +33,7 @@
     // The colour a shape has on the screen now, or null
     const clkColAt = i => (CLK.last.clk.col ? CLK.last.clk.col[i] || null : CLK.last.got.faces[i].col);
     function clkShowNote(el, who) { const note = CLK.notes[who] || { text: '', kind: '' }; el.textContent = note.text; el.style.color = note.kind === 'warn' ? '#ffb4a2' : note.kind === 'busy' ? '#f3d58a' : 'rgba(253, 236, 200, 0.8)'; el.hidden = !note.text; }
-    function clkNoteEl(who) { const el = document.createElement('p'); el.className = 'text-[11px] leading-snug'; el.setAttribute('role', 'status'); (CLK.noteEls[who] = CLK.noteEls[who] || []).push(el); clkShowNote(el, who); return el; }
+    function clkNoteEl(who) { const el = document.createElement('p'); el.className = 'text-xs leading-snug'; el.setAttribute('role', 'status'); (CLK.noteEls[who] = CLK.noteEls[who] || []).push(el); clkShowNote(el, who); return el; }
     const clkButton = (label, title, run) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'brass-btn px-2.5 py-1 rounded text-xs font-mono-tech'; b.textContent = label; b.title = title; b.addEventListener('click', () => run(b)); return b; };
 
     /* ---------------- the shapes ---------------- */
@@ -419,13 +419,13 @@
       tip: 'Finds the closed shapes between the lines and colours them. The lines stay on top.',
       params: [
         gS('by', 'How the colours are shared out', 'few', [['few', 'Few colours, neighbours differ'], ['kind', 'Each kind of shape its colour'], ['place', 'By place in the symmetry'], ['ring', 'From the middle outwards'], ['round', 'Round the drawing'], ['size', 'From small to large shapes'], ['mix', 'Scattered'], ['own', 'Exchange the drawing’s own colours']], { tip: 'The rule that gives every shape its colour from the palette.' }),
-        gS('alike', 'Which shapes must be alike', 'place', [['each', 'Each shape for itself (fewest colours)'], ['kind', 'Matching shapes alike'], ['place', 'Same place in the symmetry alike']], { on: clkHas('few'), tip: 'Keeps matching shapes, or shapes in the same place of the symmetry, in one colour. This can need more colours.' }),
-        gR('arr', 'Arrangement', 1, 1, 60, 1, { on: clkHas('few', 'kind', 'place', 'mix'), tip: 'Another number shares the same colours out in another way. At 1 the largest area gets the first colour of the palette.' }),
-        gB('smooth', 'Soft change from colour to colour', true, { on: clkHas('ring', 'round', 'size'), tip: 'Mixes the colours in between. Without it every shape has one of the colours of the palette itself.' }),
-        gR('times', 'How often the palette is run through', 1, 1, 12, 1, { on: clkHas('ring', 'round', 'size'), tip: 'Repeats the row of colours this many times from start to end.' }),
-        gR('least', 'Use at least this many colours', 1, 1, 8, 1, { adv: true, on: clkHas('few'), tip: 'Shows more colours than are needed. At 1 as few as can be found are used.' }),
+        gS('alike', 'Which shapes must be alike', 'place', [['each', 'Each shape for itself (fewest colours)'], ['kind', 'Matching shapes alike'], ['place', 'Same place in the symmetry alike']], { hide: true, on: clkHas('few'), tip: 'Keeps matching shapes, or shapes in the same place of the symmetry, in one colour. This can need more colours.' }),
+        gR('arr', 'Arrangement number', 1, 1, 60, 1, { hide: true, on: clkHas('few', 'kind', 'place', 'mix'), tip: 'Another number shares the same colours out in another way. At 1 the largest area gets the first colour of the palette.' }),
+        gB('smooth', 'Soft change from colour to colour', true, { hide: true, on: clkHas('ring', 'round', 'size'), tip: 'Mixes the colours in between. Without it every shape has one of the colours of the palette itself.' }),
+        gR('times', 'How often the palette is run through', 1, 1, 12, 1, { hide: true, on: clkHas('ring', 'round', 'size'), tip: 'Repeats the row of colours this many times from start to end.' }),
+        gR('least', 'Use at least this many colours', 1, 1, 8, 1, { adv: true, hide: true, on: clkHas('few'), tip: 'Shows more colours than are needed. At 1 as few as can be found are used.' }),
         gR('first', 'Start with colour number', 1, 1, 12, 1, { adv: true, tip: 'Moves the colours of the palette on by this many places.' }),
-        gB('back', 'Other way round', false, { adv: true, on: clkHas('ring', 'round', 'size'), tip: 'Runs through the palette from its last colour to its first.' }),
+        gB('back', 'Other way round', false, { adv: true, hide: true, on: clkHas('ring', 'round', 'size'), tip: 'Runs through the palette from its last colour to its first.' }),
         gR('empty', 'Shapes left empty (%)', 0, 0, 90, 5, { adv: true, tip: 'Leaves about this share of the places in the symmetry without colour.' }),
         gR('tiny', 'Leave shapes empty up to (mm²)', 0, 0, 100, 0.5, { adv: true, tip: 'Shapes smaller than this get no colour.' }),
         gR('edge', 'Bare edge along the lines (mm)', 0, 0, 3, 0.1, { adv: true, tip: 'Keeps the colour this far away from the lines, as in some hand-painted work. Shapes that are too narrow stay empty.' }),

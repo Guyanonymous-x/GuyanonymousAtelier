@@ -159,6 +159,7 @@
       CLK_PAINT.open = on; CLK_PAINT.pick = false; CLK_PAINT.hover = CLK_PAINT.focus = -1; CLK_PAINT.keys = false;
       const card = document.getElementById('step-guide-card'), button = document.getElementById('btn-colour');
       if (card) card.style.display = on ? 'none' : '';
+      const hud = document.getElementById('hud-radius'), stage = document.getElementById('canvas-wrapper'), top = hud && stage && stage.parentElement && [...stage.parentElement.children].find(el => el !== stage && el.contains(hud)); if (top) top.style.display = on && clkSmall() ? 'none' : '';      // a small screen needs its height for the drawing
       if (button) { button.classList.toggle('active', on); button.setAttribute('aria-pressed', String(on)); }
       if (canvas) { canvas.tabIndex = on ? 0 : -1; if (on) canvas.setAttribute('aria-label', 'The drawing. Arrow keys choose a shape, Enter colours it.'); else canvas.removeAttribute('aria-label'); canvas.style.cursor = ''; canvas.style.touchAction = ''; }
       if (!on) { if (CLK_PAINT.bar) CLK_PAINT.bar.remove(); CLK_PAINT.bar = null; CLK_PAINT.sync = []; CLK.noteEls.bar = []; if (!state.fx.paint.marks) fxSet('paint', { on: false }); requestRedraw(); return; }
@@ -167,14 +168,15 @@
       clkTell('bar', clkMoving() ? 'Stop the movement first: a moving drawing cannot be coloured.' : (state.tileCount !== 1 && state.mode !== 'guided') || (state.compare && state.compare.on) ? 'Set “Repeat Grid” to one copy and close the comparison: only a single drawing can be coloured by clicking.' : 'Click or tap a shape. With the keyboard: arrow keys and Enter.');
       clkBuildBar(); fxSet('paint', { on: true }); clkSwap(); if (canvas && canvas.focus) canvas.focus({ preventScroll: true });
     }
+    const clkSmall = () => window.innerWidth < 640;
     function clkBuildBar() {
       const bar = document.createElement('div'), B = CLK_PAINT.brush; CLK_PAINT.bar = bar; CLK_PAINT.sync = []; CLK.noteEls.bar = [];
       bar.id = 'clk-bar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Click to colour'); bar.className = 'wood-panel rounded-xl border border-amber-400/50 shadow-2xl pointer-events-auto text-amber-100 text-xs';
       bar.style.cssText = 'flex:none;margin-top:8px;padding:7px 10px;max-height:38vh;overflow:auto';      // under the drawing, which gets smaller: nothing of it is covered
-      const row = () => { const r = document.createElement('div'); r.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px'; bar.appendChild(r); return r; };
+      const row = () => { const r = document.createElement('div'); r.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px'; if (clkSmall()) r.style.cssText += ';flex-wrap:nowrap;overflow-x:auto;padding:3px'; bar.appendChild(r); return r; };
       const first = row(), chips = document.createElement('div'); chips.style.cssText = 'display:flex;flex-wrap:wrap;gap:4px;align-items:center'; first.appendChild(chips);
       const setBrush = what => { B.what = what; CLK_PAINT.pick = false; clkBarSync(); };
-      const chip = (hex, n) => { const b = document.createElement('button'), on = B.what === hex; b.type = 'button'; b.style.cssText = `width:28px;height:28px;min-width:0;padding:0;border-radius:6px;background:${hex};border:2px solid ${on ? '#fff' : 'rgba(0,0,0,0.5)'};box-shadow:${on ? '0 0 0 2px #e7a93c' : 'none'}`; b.title = clkName(hex) + ' ' + hex; b.setAttribute('aria-label', (n ? n + ': ' : '') + clkName(hex)); b.setAttribute('aria-pressed', String(on)); b.addEventListener('click', () => setBrush(hex)); return b; };
+      const chip = (hex, n) => { const b = document.createElement('button'), on = B.what === hex; b.type = 'button'; b.style.cssText = `width:28px;height:28px;min-width:0;padding:0;background:${hex};border:2px solid ${on ? '#fff' : 'rgba(0,0,0,0.5)'};box-shadow:0 0 0 2px ${on ? '#e7a93c' : 'transparent'};border-radius:6px`; b.title = clkName(hex) + ' ' + hex; b.setAttribute('aria-label', (n ? n + ': ' : '') + clkName(hex)); b.setAttribute('aria-pressed', String(on)); b.addEventListener('click', () => setBrush(hex)); return b; };
       const free = document.createElement('input'); free.type = 'color'; free.title = 'Any other colour'; free.setAttribute('aria-label', 'Any other colour'); free.style.cssText = 'width:34px;height:28px;padding:1px;border-radius:6px;background:#2a1b0f;border:1px solid #c79b4b;cursor:pointer';
       free.addEventListener('input', () => setBrush(free.value));
       const none = clkButton('No colour', 'The next shapes you click lose their colour', () => setBrush(B.what[0] === '*' ? '*' : '-')), pick = clkButton('Pick up', 'Takes the colour or texture of the shape you click next (key P)', () => { CLK_PAINT.pick = !CLK_PAINT.pick; clkBarSync(); });
@@ -188,12 +190,14 @@
       second.append(undo, redo, clkButton('Clear all', 'Take away every colour and texture you placed on this drawing. Undo brings them back.', clkClear), clkButton('Palettes…', 'Choose, make and change palettes', () => clkPaletteDialog()), clkButton('Close the bar', 'Close this bar. The colours stay.', () => { clkOpen(false); const b = document.getElementById('btn-colour'); if (b) b.focus(); }));
       bar.append(clkNoteEl('bar'), clkNoteEl('paint'));
       const show = () => {
-        const cols = clkSplit(state.fx.colour.cols), extra = B.what[0] === '#' && !cols.includes(B.what) ? [B.what] : [], isTex = B.what[0] === '*'; chips.innerHTML = ''; cols.concat(extra).forEach((hex, i) => chips.appendChild(chip(hex, i < 9 ? i + 1 : 0)));
+        const cols = clkSplit(state.fx.colour.cols), extra = B.what[0] === '#' && !cols.includes(B.what) ? [B.what] : [], isTex = B.what[0] === '*'; held = [...chips.children].indexOf(document.activeElement); chips.innerHTML = ''; cols.concat(extra).forEach((hex, i) => chips.appendChild(chip(hex, i < 9 ? i + 1 : 0))); if (held >= 0 && chips.children[held]) chips.children[held].focus({ preventScroll: true });
         if (B.what[0] === '#') free.value = B.what; if (!isTex) what.value = ''; else if (B.what.length > 1) what.value = B.what.slice(1).split(',')[0];
         none.classList.toggle('active', B.what === '-' || B.what === '*'); none.textContent = isTex ? 'No texture' : 'No colour'; pick.classList.toggle('active', CLK_PAINT.pick); pick.setAttribute('aria-pressed', String(CLK_PAINT.pick));
         mode.value = B.mode;
         undo.disabled = !CLK_PAINT.undo.length; redo.disabled = !CLK_PAINT.redo.length; [undo, redo].forEach(b => { b.style.opacity = b.disabled ? 0.45 : 1; });
       };
+      if (clkSmall()) [first, second].forEach(r => [...r.children].forEach(el => { el.style.flexShrink = '0'; el.style.whiteSpace = 'nowrap'; }));
+      if (clkSmall()) chips.style.flexWrap = 'nowrap';
       CLK_PAINT.sync.push(show); show(); const stage = document.getElementById('canvas-wrapper'); if (stage) stage.after(bar); else document.body.appendChild(bar);
     }
 
@@ -226,7 +230,7 @@
       active() { if (CLK_PAINT.open && !FX.modes.includes(state.mode)) setTimeout(() => { if (CLK_PAINT.open && !FX.modes.includes(state.mode)) clkOpen(false); }, 0); return CLK_PAINT.open && FX.modes.includes(state.mode); },
       down(p, ev, view) {
         const got = clkHere(); if (!got) return false;
-        const i = clkAt(got, clkPlace(p, view)); CLK_PAINT.keys = false; if (i < 0) return false;
+        const i = clkAt(got, clkPlace(p, view)); CLK_PAINT.keys = false; if (canvas.focus) canvas.focus({ preventScroll: true }); if (i < 0) return false;
         CLK_PAINT.focus = i; const picked = CLK_PAINT.pick, gave = clkUse(i, false); CLK_PAINT.stroke = picked ? null : { gave, seen: new Set([i]) }; return true;
       },
       move(p, ev, view) { const S = CLK_PAINT.stroke, got = clkHere(); if (!S || !got) return; const i = clkAt(got, clkPlace(p, view)); if (i < 0 || S.seen.has(i)) return; S.seen.add(i); CLK_PAINT.focus = i; if (ev.pointerType !== 'touch') CLK_PAINT.hover = i; if (clkUse(i, S.gave)) S.gave = true; },
@@ -253,7 +257,7 @@
     function clkKey(ev) {
       if (!CLK_PAINT.open || LIB_UI.open || !FX.modes.includes(state.mode)) return;
       const at = ev.target, tag = (at && at.tagName) || '', typing = /INPUT|SELECT|TEXTAREA/.test(tag), take = () => { ev.preventDefault(); ev.stopImmediatePropagation(); }, key = ev.key;
-      if (at && at.closest && at.closest('[aria-modal="true"]')) return;      // a dialog has its own keys
+      if ([...document.querySelectorAll('[aria-modal="true"]')].some(el => !el.classList.contains('hidden') && el.getClientRects().length)) return;      // an open window has its own keys
       if ((ev.ctrlKey || ev.metaKey) && !ev.altKey) { const low = key.toLowerCase(); if ((low === 'z' || low === 'y') && !typing) { take(); clkUndo(low === 'z' && !ev.shiftKey); } return; }
       if (ev.altKey || typing) return;
       if (key === 'Escape') { take(); clkOpen(false); const b = document.getElementById('btn-colour'); if (b) b.focus(); return; }
