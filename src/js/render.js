@@ -265,10 +265,11 @@
         setText('delta-val', `${(+currentGeom.delta).toFixed(2)}`);
       }
 
+      const help = praHelp();   // the tools of v11-ui-steps-practice.js
       if (fbEl) {
         if (state.mode === 'practice') {
           fbEl.classList.remove('hidden');
-          fbEl.textContent = `Practice (${state.practiceTool === 'compass' ? 'compass: drag from centre to radius' : 'straightedge: drag from point to point'}). ${state.sandboxMode ? 'Sandbox: blank parchment, snapping only to your own marks.' : 'Points snap to the plate’s construction points.'}${practiceFeedbackText()}`;
+          fbEl.textContent = help || `Practice (${state.practiceTool === 'compass' ? 'compass: drag from centre to radius' : 'straightedge: drag from point to point'}). ${state.sandboxMode ? 'Sandbox: blank parchment, snapping only to your own marks.' : 'Points snap to the plate’s construction points.'}${practiceFeedbackText()}`;
         } else {
           fbEl.classList.add('hidden');
         }

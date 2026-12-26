@@ -1,0 +1,23 @@
+[
+ ["draw-motif", {"group": "p1"}],
+ ["draw-motif", {"group": "p2"}],
+ ["draw-motif", {"group": "pm"}],
+ ["draw-motif", {"group": "pg"}],
+ ["draw-motif", {"group": "cm"}],
+ ["draw-motif", {"group": "pmm"}],
+ ["draw-motif", {"group": "pmg"}],
+ ["draw-motif", {"group": "pgg"}],
+ ["draw-motif", {"group": "cmm"}],
+ ["draw-motif", {"group": "p4"}],
+ ["draw-motif", {"group": "p4m"}],
+ ["draw-motif", {"group": "p4g"}],
+ ["draw-motif", {"group": "p3"}],
+ ["draw-motif", {"group": "p3m1"}],
+ ["draw-motif", {"group": "p31m"}],
+ ["draw-motif", {"group": "p6"}],
+ ["draw-motif", {"group": "p6m"}],
+ ["draw-motif", {"group": "pmg", "tall": 140, "cell": 18, "mx": 20, "my": -15, "mturn": 25, "_t": 20}],
+ ["draw-motif", {"group": "p6", "msize": 130, "tint": "copy", "alpha": 60}],
+ ["draw-motif", {"group": "p4g"}, "state.generators.ext['draw-motif'].ink = DRW_MOTIFS.wave"],
+ ["draw-motif", {"group": "p4m"}, "state.generators.ext['draw-motif'].ink = DRW_MOTIFS.steps"]
+]
