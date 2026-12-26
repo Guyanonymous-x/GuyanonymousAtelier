@@ -788,6 +788,8 @@ if (!only || only === 'maketile') {
   const lapis = "state.illumination = 'lapis';", bare = () => run("state.illumination = 'none'");
   for (const group of run('GX.wallpaper.params[0].opts.map(o => o[0])')) { both('wallpaper', { group }); both('wallpaper', { group, colour: false, msize: 45, spin: 40, motif: 'leaf', tall: 120, slant: 25, cell: 15, _t: 23, _s: 130 }); }
   for (const tiling of run('Object.keys(ISLAMIC.TILINGS)')) for (const dual of [false, true]) both('hankin', { tiling, dual, band: dual ? 1.5 : 0, colour: !dual, angle2: dual ? 0 : 35, delta: dual ? 0.1 : 0, edge: 9, mx: 40 });
+  for (const set of run('TIL_STARTS').map(o => o.set).concat({ a12: 75, a4: 45, band: 1.5, weave: true }, { a12: 75, a4: 45, meet: 'straight', a3: 50, edge: 7 }, { tiles: '8,4.0.1', delta: 0.1, d8: 0.15, edge: 8 }, { tiles: '10', fill: 'tiles', _t: 25 })) both('build-tiling', set);
+  both('hankin', { a8: 75, a4: 45, d8: 0.1, delta: 0.05, meet: 'straight', colour: true });
   for (const type of ['square', 'hex', 'rot4', 'glide']) { both('escher', { type }); both('escher', { type, mouth: true, _t: 30 }, lapis); bare(); both('escher', { type, colour: false, size: 14 }); }
   for (const motif of ['curves', 'petals', 'dots', 'classic', 'custom']) both('kaleido-studio', { mode: 'wallpaper', motif, fill: motif !== 'classic', lines: true, cell: 22 });
   for (const block of run('GX.quilt.params[0].opts.map(o => o[0])')) both('quilt', { block, repeat: '2' });
@@ -800,7 +802,7 @@ if (!only || only === 'maketile') {
   run("state.generators.truchet.mode = 'arcs'");
   both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: false });'); both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: true, rows: 4 });', { bands: true });
   // a generator with a repeat that is not in this list would go untested
-  need('every generator with a repeat is tested', run('Object.keys(GX).filter(id => GX[id].repeat).sort().join()') === 'borders,escher,hankin,kaleido-studio,kolam,opart,quilt,wallpaper' && run('Object.keys(MT_CLASSIC).sort().join()') === 'celtic-knots,truchet-tiles');
+  need('every generator with a repeat is tested', run('Object.keys(GX).filter(id => GX[id].repeat).sort().join()') === 'borders,build-tiling,escher,hankin,kaleido-studio,kolam,opart,quilt,wallpaper' && run('Object.keys(MT_CLASSIC).sort().join()') === 'celtic-knots,truchet-tiles');
   for (const [id, set] of [['kolam', { density: 30 }], ['borders', { layout: 'ring' }], ['opart', { kind: 'circles' }], ['kaleido-studio', {}], ['aperiodic', {}], ['spirals', {}], ['truchet-tiles', { lean: 50 }]]) { open(id, set); need('no repeat claimed, ' + id, tool.mtRepeat() === null); }
   open('wallpaper', { group: 'p1', slant: 33, tall: 100 }); need('no rectangle fits', tool.mtPlan(wish({ way: 'own' })).why === 'far');
 
