@@ -70,7 +70,7 @@ module.exports = async ({ run, need, near, print }) => {
   /* ---------------- plates and generators ---------------- */
   const P = `{ method: '5', edge: 'own', room: 25, gap: 0, thin: 10, sharp: 20, cuts: true, colours: 'shape', unit: 'cm', show: 'glass', label: 'both', line: 0.35, waste: 30, shapes: true }`, B = `{ bar: 3, kerf: 0.2, rim: 8, room: 0, edge: 'own', least: 1.5, round: 0, ties: 4, thick: 3, unit: 'cm' }`;
   const plates = js(`return PATTERNS.map((p, i) => i);`).filter(i => i % 4 === 1 || [0, 2, 8, 9, 12, 27, 45, 57, 58].includes(i)), todo = plates.map(i => [`state.mode = 'guided'; selectPattern(${i});`, js(`return PATTERNS[${i}].id;`)]);
-  js(`return Object.keys(GX);`).filter(id => id !== 'planet-dance').forEach((id, i) => { if (i % 3 === 0) todo.push([`state.mode = 'generators'; state.generators.activeId = '${id}';`, id]); });
+  js(`return Object.keys(GX);`).filter(id => id !== 'planet-dance').forEach((id, i) => { if (i % 3 === 0 || id === 'panel') todo.push([`state.mode = 'generators'; state.generators.activeId = '${id}';`, id]); });
   todo.push([`state.mode = 'lissajous';`, 'lissajous']);
   let slow = [0, ''], pieces = 0, holes = 0, none = 0;
   for (const [set, name] of todo) {
