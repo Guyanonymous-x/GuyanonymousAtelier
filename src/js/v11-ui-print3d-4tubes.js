@@ -63,8 +63,14 @@
         });
         return least;
       };
-      let flatBend = 0; for (let i = 0; i < N; i++) { const u = d1[i], w = d2[i]; flatBend = Math.max(flatBend, Math.abs(u[0] * w[1] - u[1] * w[0]) / Math.max(1e-12, Math.hypot(u[0], u[1]) ** 3)); }
-      const out = { key, curve, M, box: [bx, by, bz], far, rho: bend(1), rhoFlat: 0.985 / Math.max(1e-9, flatBend), near, whole: near(1) };
+      // the tightest bend, seen from above (high = 0) or in space (1): looked for between the samples too, since strands side by side can fold over in a very short piece
+      const tightest = high => {
+        const turn = (u, w) => { const uz = u[2] * high, wz = w[2] * high; return Math.hypot(u[1] * wz - uz * w[1], uz * w[0] - u[0] * wz, u[0] * w[1] - u[1] * w[0]) / Math.max(1e-12, Math.hypot(u[0], u[1], uz) ** 3); };
+        const here = (at, t) => { const p = at(t), a = at(t - eps), b = at(t + eps); return turn([0, 1, 2].map(j => (b[j] - a[j]) / 2 / eps), [0, 1, 2].map(j => (b[j] - 2 * p[j] + a[j]) / eps / eps)); }, all = d1.map((u, i) => turn(u, d2[i])); let most = 1e-9;
+        curve.loops.forEach((at, L) => { for (let i = 0; i < M; i++) { let best = all[L * M + i]; if (best < all[L * M + (i + 1) % M] || best < all[L * M + (i + M - 1) % M]) continue; let mid = i / M; for (let h = 1 / M / 4; h > 2e-6; h /= 4) { const from = mid; for (let j = -4; j <= 4; j++) { const v = j ? here(at, from + j * h) : 0; if (v > best) { best = v; mid = from + j * h; } } } most = Math.max(most, best); } });
+        return 0.985 / most;
+      };
+      const out = { key, curve, M, box: [bx, by, bz], far, rho: few ? bend(1) : tightest(1), rhoFlat: few ? 0 : tightest(0), near, whole: near(1) };
       if (!few) { TU3_KEEP.unshift(out); TU3_KEEP.length = Math.min(TU3_KEEP.length, 4); }
       return out;
     }
@@ -134,7 +140,13 @@
      * longest: mm between two places on a strand at most, wide: half the thickness (of the corners), deep: how high the middle of the lowest strand lies, room: free space between strands
      */
     function tu3Flat(curve, put, wide, n, tol, room, deep, longest) {
-      const strands = curve.loops.map(at => { const ts = tu3Steps(at, put, wide, tol, longest); return { at, ts, P: ts.map(t => put(at(t))) }; });
+      const strands = curve.loops.map(at => {
+        // on the inside of a tight bend the edge of a very thin strand hardly moves on: a place where it moves less than 0.004 mm is left out, or corners would fall together
+        const all = tu3Steps(at, put, wide, tol, longest).map(t => { const p = put(at(t)), d = tu3Way(at, put, t), flat = Math.hypot(d[0], d[1]) || 1, x = d[0] / flat, y = d[1] / flat; return { t, p, x, y }; });
+        const on = (a, b) => [-wide, wide].every(c => (b.p[0] - b.y * c - a.p[0] + a.y * c) * b.x + (b.p[1] + b.x * c - a.p[1] - a.x * c) * b.y > 0.004) || Math.hypot(b.p[0] - a.p[0], b.p[1] - a.p[1]) > wide, keep = [];
+        all.forEach(one => { if (!keep.length || on(keep[keep.length - 1], one)) keep.push(one); }); while (keep.length > 24 && !on(keep[keep.length - 1], keep[0])) keep.pop();
+        return { at, ts: keep.map(one => one.t), P: keep.map(one => one.p) };
+      });
       const reach = 2 * wide + room, cells = new Map(), cell = (x, y) => Math.floor(x / reach) * 100003 + Math.floor(y / reach); let low = Infinity;
       strands.forEach((one, L) => { one.run = [0]; one.P.forEach((p, i) => { low = Math.min(low, p[2]); const q = one.P[(i + 1) % one.P.length], key = cell(p[0], p[1]); one.run.push(one.run[i] + Math.hypot(q[0] - p[0], q[1] - p[1])); if (!cells.has(key)) cells.set(key, []); cells.get(key).push([L, i]); }); });
       const own = Math.min(2 * reach, 5.5 * wide); let bridge = 0;
@@ -176,6 +188,7 @@
       const sides = kind === 'flat' || !V.tu_form || V.tu_form === 'round' ? 0 : V.tu_form === 'six' ? 6 : 4, round = sides ? Math.cos(Math.PI / sides) : 1, plate = kind === 'base', more = plate ? 2 : 0;      // round: the thickness over the flats, in parts of that over the corners
       const span = plate && curve.round ? 2 * study.far : Math.max(study.box[0][1] - study.box[0][0], study.box[1][1] - study.box[1][0]), near = study.whole / span, bends = [study.rho].concat(kind === 'flat' ? [study.rhoFlat] : []).map(v => 1.9 * v / span);
       const cut = kind === 'foot' || plate ? Math.max(0.05, Math.min(0.5, (+V.tu_foot || 25) / 100)) : 0, least = kind === 'foot' ? thin / (1 - cut) : thin, wants = [(least / round * (1 + near) + gap) / near + more].concat(bends.map(v => least / round * (1 + v) / v + more)), needs = Math.max(...wants);
+      if (P.strands > 1 && id === 'torus-knots' && Math.min(...bends) < 0.002) return { none: 'The strands side by side fold over in the tight bends. Put them closer together, or take one strand.' };
       if (near < TU3_MEET || needs > 3000) return { none: id === 'lissajous-3d' ? 'Seen from this side the curve comes too close to itself, or bends too sharply. Turn it a little, or change the phases.' : 'With these numbers the strands run into each other. Fewer turns or a thicker ring make room between them.' };
       if (width < needs) return { none: `At this size the strands would touch when they are as thick as the thinnest wall. It works from a width of ${so3Up(needs)} mm, or with a smaller thinnest wall.` };
       const room = width - more, most = Math.min((near * room - gap) / (1 + near), ...bends.map(v => v * room / (1 + v))) * round, asked = +V.tu_d > 0 ? +V.tu_d : Math.max(least, Math.min(0.8 * most, 0.09 * width)), thick = Math.max(least, Math.min(asked, most));
