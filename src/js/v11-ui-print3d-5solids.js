@@ -139,7 +139,7 @@
     }
     const P5_STAR_WAYS = [['halves', 'Two halves to glue together'], ['parts', 'A core and single points to glue on'], ['whole', 'In one piece, with supports']];
     const P5_STAR_SET = [{ k: 'p5_tip', label: 'Blunt ends of the points (mm)', t: 'range', def: 0.8, min: 0, max: 5, step: 0.1, tip: 'How wide the ends of the points are. At 0 they are as sharp as the printer can make them.' },
-      { k: 'p5_pin', label: 'Holes for pins of filament', t: 'bool', def: true, on: V => V.kind === 'halves', tip: 'Two small holes in each half. Short pieces of 1.75 mm filament in them hold the halves in place while the glue dries.' }];
+      { k: 'p5_pin', label: 'Holes for pins of filament', t: 'bool', def: true, on: V => V.kind === 'halves', tip: 'Small holes in each half. Short pieces of 1.75 mm filament in them hold the halves in place while the glue dries.' }];
     P3D_SHEETS['kepler-nets'] = p5Own('kn', {
       size: 'Length of the edges of the core (mm)', keep: true, span: [6, 80], wide: P => p5Edge('kepler-nets', P), kinds: P5_STAR_WAYS,
       settings: [P5_SET('The star chosen on the sheet', [['edge', 'Both stars of the sheet']])].concat(P5_STAR_SET),
@@ -338,8 +338,8 @@
       // rows: [latitude, is the strip above it a line?]
       const upTo = (from, to, high) => { const parts = Math.max(1, Math.ceil((to - from) / fine)); for (let i = 1; i <= parts; i++) rows.push([from + (to - from) * i / parts, high]); rows[rows.length - parts - 1][1] = high; };
       let at = half; upTo(0, half, true); for (let k = 1; k * turn - half < last; k++) { upTo(at, k * turn - half, false); const end = Math.min(k * turn + half, Math.PI / 2 - 0.01); upTo(k * turn - half, end, true); at = end; } if (at < last) upTo(at, last, false); at = Math.max(at, last); if (Math.PI / 2 - at > 1.5 * fine) upTo(at, Math.PI / 2 - fine, true);
-      const inner = Math.max(1, Math.ceil(turn / fine)), cols = 2 + inner - 1 + 0, pts = [], tri = [], ids = new Map();       // for each meridian: its two sides, and places in the field after it
-      const node = (row, col, high) => { const key = row + '_' + col + '_' + high; if (ids.has(key)) return ids.get(key); const [lat] = rows[row], k = Math.floor(col / (cols + 0)), j = col % cols, side = Math.min(0.45 * turn, half / Math.cos(lat)), lon = k * turn + (j === 0 ? -side : side + (turn - 2 * side) * (j - 1) / inner), r = high ? R : R - deep; pts.push(p3sWhole(r * Math.cos(lat) * Math.cos(lon)), p3sWhole(r * Math.cos(lat) * Math.sin(lon)), p3sWhole(row ? r * Math.sin(lat) : 0)); ids.set(key, pts.length / 3 - 1); return pts.length / 3 - 1; };
+      const inner = Math.max(1, Math.ceil(turn / fine)), cols = inner + 1, pts = [], tri = [], ids = new Map();       // for each meridian: its two sides, and places in the field after it
+      const node = (row, col, high) => { const key = row + '_' + col + '_' + high; if (ids.has(key)) return ids.get(key); const [lat] = rows[row], k = Math.floor(col / cols), j = col % cols, side = Math.min(0.45 * turn, half / Math.cos(lat)), lon = k * turn + (j === 0 ? -side : side + (turn - 2 * side) * (j - 1) / inner), r = high ? R : R - deep; pts.push(p3sWhole(r * Math.cos(lat) * Math.cos(lon)), p3sWhole(r * Math.cos(lat) * Math.sin(lon)), p3sWhole(row ? r * Math.sin(lat) : 0)); ids.set(key, pts.length / 3 - 1); return pts.length / 3 - 1; };
       const M = n * cols, high = (row, col) => row < 0 || row >= rows.length - 1 || rows[row][1] || col % cols === 0, quad = (a, b, c, d) => tri.push(a, b, c, a, c, d);
       for (let row = 0; row < rows.length - 1; row++) for (let col = 0; col < M; col++) {
         const next = (col + 1) % M, up = high(row, col); quad(node(row, col, up), node(row, next, up), node(row + 1, next, up), node(row + 1, col, up)); if (up) continue;
@@ -367,7 +367,7 @@
       size: 'Size of the ball, from side to side (mm)', keep: true, span: [40, 200], wide: P => (P.shape === 'big' ? 100 : 75), kinds: [['names', 'Ball with the names of the months, sunk'], ['inlay', 'Names in a second colour, for two filaments']],
       settings: [{ k: 'p5_deep', label: 'Depth of the names (mm)', t: 'range', def: 0.6, min: 0.2, max: 3, step: 0.05, tip: 'How deep the letters lie. For two filaments this is the thickness of the second colour.' }],
       make(P, V, size) {
-        const first = +P.first || 0, words = Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat({ fr: 'fr-CA', es: 'es-419' }[V.lang] || 'en-CA', { month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2023, (first + i) % 12, 15))).replace(/\./g, '')).map(word => word.charAt(0).toUpperCase() + word.slice(1));
+        const first = +P.first || 0, words = Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat({ fr: 'fr-CA', es: 'es-419' }[V.lang] || 'en-CA', { month: 'short' }).format(new Date(2023, (first + i) % 12, 15)).replace(/\./g, '')).map(word => word.charAt(0).toUpperCase() + word.slice(1));
         const got = p5Die('d12', size, { words, inlay: V.kind === 'inlay', round: 0.025, big: 1, deep: +V.p5_deep || 0.6, tol: so3Tol(V), thin: so3Limit(V) }); if (!got) return { none: P3S_FAIL }; got.bodies[0].name = 'Ball with 12 sides'; if (got.bodies[1]) got.bodies[1].name = 'Names of the months';
         const notes = ['The days would be too small to print, so each side has the name of its month only. Two sides across from each other hold the first and the last month, the second and the last but one, and so on.']; if (P.shape === 'stand') notes.push('The desk stand works better in paper. This is the ball of the same sheet.'); if (got.small) notes.push({ text: 'Some letters are too small for the thinnest wall, so holes in them are filled. Make the ball larger, or the thinnest wall smaller.', kind: 'warn' });
         return p3sDone(got.bodies, notes, got.single);
@@ -448,6 +448,6 @@
     // One solid of the window "Turn the solid in 3D", as the thing that the window 3D print shows
     const P5_VIEW = p5Own('sv', { size: 'Largest measure (mm)', wide: () => null, kinds: P5_WAYS, settings: P5_HOW, make: (P, V, width) => p5Solids([{ name: 'The solid', own: P.own, width }], V) });
     function p5View(key, name) {
-      const freq = +(/^geo(\d)$/.exec(key) || [])[1] || 0, R = freq ? P3D_SHEETS['geodesic-dome'] : P5_VIEW; if (key === 'globe') return { R: P3D_SHEETS['globe-gores'], key: 'solid globe', sheet: { name }, lang: I18N.lang, params: () => Object.assign(templateDefaults(TEMPLATES.find(one => one.id === 'globe-gores')), { globeD: 80 }) };
-      return { R, key: 'solid ' + key, sheet: { name }, lang: I18N.lang, params: () => (freq ? { freq, shape: 'sphere' } : { own: p5Hull(key) }) };
+      const freq = +(/^geo(\d)$/.exec(key) || [])[1] || 0, R = freq ? P3D_SHEETS['geodesic-dome'] : P5_VIEW; if (key === 'globe') return { R: P3D_SHEETS['globe-gores'], key: 'solid-' + key, sheet: { name }, lang: I18N.lang, params: () => Object.assign(templateDefaults(TEMPLATES.find(one => one.id === 'globe-gores')), { globeD: 80 }) };
+      return { R, key: 'solid-' + key, sheet: { name }, lang: I18N.lang, params: () => (freq ? { freq, shape: 'sphere' } : { own: p5Hull(key) }) };
     }

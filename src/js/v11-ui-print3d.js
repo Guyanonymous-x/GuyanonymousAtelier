@@ -670,6 +670,7 @@
           seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
         const params = () => thing.params(), set = R ? p3dOf(R.settings, params()) : [], kinds = R ? p3dOf(R.kinds, params()) : [], kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
         const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && (sheet || kept().shape !== 'flat'), own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing.lang });
+        if (kinds.length && kept()[kindKey] && !kinds.some(one => one[0] === kept()[kindKey])) delete kept()[kindKey];       // kept from another variation that is made in other ways
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
         const wish = () => (R && R.wide(params(), own(kept()))) || 100;
         // the width that belongs to what is made now, in all three units
