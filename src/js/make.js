@@ -355,8 +355,9 @@
 
     // Reads the recording (in mm): lines, fills, the common clip and the box
     function mkRead(ops, tol) {
-      const lines = [], fills = [], stack = []; let clips = [], path = 0, common;
+      const lines = [], fills = [], stack = []; let clips = [], path = 0, common, decor = 0;
       ops.forEach(op => {
+        if (op.t === 'layer' && (decor || op.name === 'Textures')) decor++; else if (op.t === 'endlayer' && decor) decor--; else if (decor) return;   // V11: hatching is printed, but does not divide the shapes
         if (op.t === 'save') stack.push(clips);
         else if (op.t === 'restore') { if (stack.length) clips = stack.pop(); }
         else if (op.t === 'clip') { const loops = mkLoops(op.d, tol); clips = clips.concat([loops.length ? mkClip(loops) : { loops: [], box: { x0: 0, y0: 0, x1: -1, y1: -1 }, c: [0, 0], safe: 0, convex: false }]); }
