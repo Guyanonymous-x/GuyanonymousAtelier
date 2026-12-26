@@ -309,7 +309,7 @@
      *           sides  the two long edges as open lines [[x, y] ...] (closed: true on a list that runs round)
      *           ends   the short edges to draw as well: loose ends, and the cuts when there is a gap. Without a gap a cut lies exactly on
      *                  the edge of the upper band, so that edge closes the piece already
-     *           mid    the middle line of the piece
+     *           mid    the middle line of the piece; from, to: how far along the strand it begins and ends (mm)
      * tight     how many pieces had no room left: the bands are too wide there
      */
     function bandPieces(net, opts) {
@@ -352,7 +352,7 @@
         cuts.sort((p, q) => p.a - q.a);
         if (st.closed && !cuts.length) {
           const one = Object.assign(xy(L), { closed: true }), two = Object.assign(xy(R), { closed: true }), line = Object.assign(st.pts.slice(), { closed: true });
-          pieces.push({ strand: st, loops: [one.slice(), two.slice().reverse()], sides: [one, two], ends: [], mid: line }); return;
+          pieces.push({ strand: st, loops: [one.slice(), two.slice().reverse()], sides: [one, two], ends: [], mid: line, from: 0, to: st.len }); return;
         }
         // from one place to the next: { L, R } the points on both sides, or a plain end
         const stops = [];
@@ -377,7 +377,7 @@
           if (capB || (gap > 0 && to[0].over)) ends.push([run[0][run[0].length - 1], ...head, run[1][run[1].length - 1]]);
           if (capA || (gap > 0 && from[0].over)) ends.push([run[1][0], ...tail, run[0][0]]);
           const a = (from[0].s + from[1].s) / 2, b = (to[0].s + to[1].s) / 2;
-          pieces.push({ strand: st, loops: [[...run[0], ...head, ...run[1].slice().reverse(), ...tail]], sides: run.filter(one => one.length > 1), ends, mid: b > a ? xy(bnSlice(mid, st, a, b)) : [] });
+          pieces.push({ strand: st, loops: [[...run[0], ...head, ...run[1].slice().reverse(), ...tail]], sides: run.filter(one => one.length > 1), ends, mid: b > a ? xy(bnSlice(mid, st, a, b)) : [], from: a, to: b });
         });
       });
       return { pieces, tight };

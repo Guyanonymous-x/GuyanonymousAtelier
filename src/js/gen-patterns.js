@@ -305,6 +305,24 @@
         }
         return { seed, dots, walls };
       }
+      // The maze for these settings, in cells: which walls are open (open: 'i,j'), the start, the goal, the doors and the steps from the start to every cell
+      function mazeOf(P) {
+        const rng = gxRng(P.seed * 7919 + P.size);
+        const cells = P.kind === 'circle' ? mazeCellsCircle(Math.max(2, Math.round(P.size / 2))) : mazeCellsGrid(P.kind, P.size);
+        const open = carve(cells, rng, P.branch / 100);
+        if (P.loops) openEnds(cells, open, rng, P.loops / 100);
+        const all = []; cells.forEach(cl => cl.edges.forEach(e => all.push(...e.pts)));
+        let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; all.forEach(p => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+        // way in: a boundary edge of the first cell (outer ring for circles); goal: the farthest cell
+        let start = 0, goal;
+        if (P.kind === 'circle') { start = cells.length - 1; goal = 0; }
+        else if (P.middle) { const m = [(x0 + x1) / 2, (y0 + y1) / 2]; goal = 0; cells.forEach((cl, i) => { if (Math.hypot(cl.c[0] - m[0], cl.c[1] - m[1]) < Math.hypot(cells[goal].c[0] - m[0], cells[goal].c[1] - m[1]) - 1e-9) goal = i; }); }
+        const dist = new Int32Array(cells.length).fill(-1), q = [start]; dist[start] = 0;
+        while (q.length) { const i = q.shift(); cells[i].edges.forEach(e => { if (e.n >= 0 && dist[e.n] < 0 && open.has(Math.min(i, e.n) + ',' + Math.max(i, e.n))) { dist[e.n] = dist[i] + 1; q.push(e.n); } }); }
+        if (goal === undefined) { goal = 0; cells.forEach((cl, i) => { if (cl.edges.some(e => e.n < 0) && dist[i] > dist[goal]) goal = i; }); }
+        const doorIn = cells[start].edges.find(e => e.n < 0), doorOut = P.kind === 'circle' || P.middle ? null : cells[goal].edges.find(e => e.n < 0);
+        return { cells, open, start, goal, dist, doorIn, doorOut, box: [x0, y0, x1, y1] };
+      }
       defGen({
         id: 'mazes', group: PAT, name: 'Mazes & Labyrinths', subtitle: 'Square, circular, hexagonal and triangular mazes; the classical labyrinth from its seed',
         blurb: 'A maze has choices and dead ends: it is carved here as a random spanning tree, so there is exactly one route between any two cells. A labyrinth has one path and no choices: the classical one is drawn from a seed (a cross, nested corners and four dots) by joining the ends in arcs over the top.',
@@ -335,22 +353,9 @@
             if (st >= 2) { if (st >= 4) h.ink(1.6); else h.thin(0.8); lab.walls.forEach(l => h.poly(l.map(T))); }
             return `${4 * g - 1} circuits, ${4 * g} walls drawn from ${4 * g * 2} seed ends; one path, no choices, from the gap at the bottom to the centre.`;
           }
-          const rng = h.rng(P.seed * 7919 + P.size);
-          const cells = P.kind === 'circle' ? mazeCellsCircle(Math.max(2, Math.round(P.size / 2))) : mazeCellsGrid(P.kind, P.size);
-          const open = carve(cells, rng, P.branch / 100);
-          if (P.loops) openEnds(cells, open, rng, P.loops / 100);
+          const { cells, open, start, goal, dist, doorIn, doorOut, box: [x0, y0, x1, y1] } = mazeOf(P);
           // fit to the frame
-          const all = []; cells.forEach(cl => cl.edges.forEach(e => all.push(...e.pts)));
-          let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; all.forEach(p => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
           const k = 2 * h.R * 0.93 / Math.max(x1 - x0, y1 - y0), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, T = p => [(p[0] - cx) * k, (p[1] - cy) * k];
-          // way in: a boundary edge of the first cell (outer ring for circles); goal: the farthest cell
-          let start = 0, goal;
-          if (P.kind === 'circle') { start = cells.length - 1; goal = 0; }
-          else if (P.middle) { const m = [(x0 + x1) / 2, (y0 + y1) / 2]; goal = 0; cells.forEach((cl, i) => { if (Math.hypot(cl.c[0] - m[0], cl.c[1] - m[1]) < Math.hypot(cells[goal].c[0] - m[0], cells[goal].c[1] - m[1]) - 1e-9) goal = i; }); }
-          const dist = new Int32Array(cells.length).fill(-1), q = [start]; dist[start] = 0;
-          while (q.length) { const i = q.shift(); cells[i].edges.forEach(e => { if (e.n >= 0 && dist[e.n] < 0 && open.has(Math.min(i, e.n) + ',' + Math.max(i, e.n))) { dist[e.n] = dist[i] + 1; q.push(e.n); } }); }
-          if (goal === undefined) { goal = 0; cells.forEach((cl, i) => { if (cl.edges.some(e => e.n < 0) && dist[i] > dist[goal]) goal = i; }); }
-          const doorIn = cells[start].edges.find(e => e.n < 0), doorOut = P.kind === 'circle' || P.middle ? null : cells[goal].edges.find(e => e.n < 0);
           if (st <= 2) { h.guide(0.4, [2, 2]); cells.forEach(cl => cl.edges.forEach(e => h.poly(e.pts.map(T)))); }
           if (st >= 1) { h.ink(st >= 4 ? 1.3 : 1); cells.forEach(cl => cl.edges.forEach(e => { if (e.n < 0 && e !== doorIn && e !== doorOut) h.poly(e.pts.map(T)); })); if (P.marks || st < 4) { h.fillCircle(...T(cells[goal].c), 0.9, '#9c2f1e'); h.fillCircle(...T(cells[start].c), 0.9, '#2f6b3a'); } }
           if (st >= 2) {
@@ -512,7 +517,7 @@
         return { at, room: S.rim.reduce((m, p) => { const q = zToXY(p, a, b); return Math.min(m, Math.hypot(q[0] - at[0], q[1] - at[1])); }, Infinity) - Math.max(a, b) / 2 };
       }
       // shared with the plates (plates-ext.js)
-      globalThis.GP_TILES = { multigrid, spectreTiles, spectreMiddle, zToXY, classicalLabyrinth };
+      globalThis.GP_TILES = { multigrid, spectreTiles, spectreMiddle, zToXY, classicalLabyrinth, mazeOf };
       defGen({
         id: 'aperiodic', group: PAT, name: 'Aperiodic Tilings', subtitle: 'Ammann–Beenker, Penrose and n-fold rhombs (de Bruijn); the Hat and the Spectre',
         blurb: 'These tilings never repeat. The rhomb tilings come from de Bruijn’s multigrid: n families of parallel lines, each crossing becoming one rhombus (n = 4 is Ammann–Beenker, n = 5 Penrose). The Spectre (2023) tiles the plane only aperiodically by itself; the Hat is the same tiling with edges of two lengths, 1 and √3, so some hats come out mirrored.',
