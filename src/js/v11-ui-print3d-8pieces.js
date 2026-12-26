@@ -221,34 +221,34 @@
     }
     // Halves every edge for which far(corner, corner) is true, on both sides of it at once, until none is left. False: that would be too many triangles
     function fpRefine(net, far, most) {
-      const { X, Y, Zl, Zp } = net, dx = (a, b) => X[b] - X[a];
+      const { X, Y, Zl, Zp } = net, dx = (a, b) => X[b] - X[a], done = [], tags = [];       // a triangle with only short sides stays as it is
       for (let round = 0; round < 14; round++) {
         const V = X.length, mids = new Map(), T = net.tri, out = [], labs = [];
-        const mid = (a, b) => { const p = Math.min(a, b), q = Math.max(a, b), key = p * 16777216 + q; let v = mids.get(key); if (v === undefined) { v = -1; if (far(p, q)) { v = X.length; X.push(Math.floor((X[p] + X[q]) / 2)); Y.push(Math.floor((Y[p] + Y[q]) / 2)); Zl.push((Zl[p] + Zl[q]) / 2); Zp.push((Zp[p] + Zp[q]) / 2); } mids.set(key, v); } return v; };
+        const mid = (a, b) => { const p = Math.min(a, b), q = Math.max(a, b); if (!far(p, q)) return -1; const key = p * 16777216 + q; let v = mids.get(key); if (v === undefined) { v = X.length; X.push(Math.floor((X[p] + X[q]) / 2)); Y.push(Math.floor((Y[p] + Y[q]) / 2)); Zl.push((Zl[p] + Zl[q]) / 2); Zp.push((Zp[p] + Zp[q]) / 2); mids.set(key, v); } return v; };
         for (let i = 0; i < T.length; i += 3) {
           const t = [T[i], T[i + 1], T[i + 2]], m = [mid(t[0], t[1]), mid(t[1], t[2]), mid(t[2], t[0])], many = m.filter(v => v >= 0).length, lab = net.lab[i / 3], add = (...list) => { for (let j = 0; j < list.length; j += 3) { out.push(list[j], list[j + 1], list[j + 2]); labs.push(lab); } };
-          if (!many) add(...t); else if (many === 3) add(t[0], m[0], m[2], t[1], m[1], m[0], t[2], m[2], m[1], m[0], m[1], m[2]);
+          if (!many) { done.push(t[0], t[1], t[2]); tags.push(lab); } else if (many === 3) add(t[0], m[0], m[2], t[1], m[1], m[0], t[2], m[2], m[1], m[0], m[1], m[2]);
           else if (many === 1) { const s = m.findIndex(v => v >= 0), [a, b, c] = [t[s], t[(s + 1) % 3], t[(s + 2) % 3]]; add(a, m[s], c, m[s], b, c); }
           else { const s = m.findIndex(v => v < 0), [a, b, c] = [t[s], t[(s + 1) % 3], t[(s + 2) % 3]], bc = m[(s + 1) % 3], ca = m[(s + 2) % 3]; if (Math.hypot(dx(a, bc), Y[bc] - Y[a]) < Math.hypot(dx(b, ca), Y[ca] - Y[b])) add(bc, c, ca, a, b, bc, a, bc, ca); else add(bc, c, ca, a, b, ca, b, bc, ca); }
         }
-        net.tri = out; net.lab = labs; if (out.length / 3 > (most || FP_MOST)) return false; if (X.length === V) break;
+        net.tri = out; net.lab = labs; if ((out.length + done.length) / 3 > (most || FP_MOST)) return false; if (X.length === V) break;
       }
-      return true;
+      for (let i = 0; i < net.tri.length; i++) done.push(net.tri[i]); net.lab.forEach(lab => tags.push(lab)); net.tri = done; net.lab = tags; return true;
     }
 
     /* ======================== 5. Bodies ======================== */
     // A body that is put together piece by piece: corners in one place are one corner
-    function fpBody() { const pts = [], tri = [], pool = new Map(); return { pts, tri, at(x, y, z) { const a = Math.round(x * P3D_UNIT), b = Math.round(y * P3D_UNIT), c = Math.round(z * P3D_UNIT), key = a + ' ' + b + ' ' + c; let id = pool.get(key); if (id === undefined) { id = pts.length / 3; pool.set(key, id); pts.push(a, b, c); } return id; }, add(a, b, c) { if (a !== b && b !== c && a !== c) tri.push(a, b, c); } }; }
+    function fpBody() { const pts = [], tri = [], pool = new Map(), next = []; return { pts, tri, at(x, y, z) { const a = Math.round(x * P3D_UNIT), b = Math.round(y * P3D_UNIT), c = Math.round(z * P3D_UNIT), key = a * 67108864 + b, first = pool.get(key); for (let id = first === undefined ? -1 : first; id >= 0; id = next[id]) if (pts[3 * id + 2] === c) return id; const id = pts.length / 3; next.push(first === undefined ? -1 : first); pool.set(key, id); pts.push(a, b, c); return id; }, add(a, b, c) { if (a !== b && b !== c && a !== c) tri.push(a, b, c); } }; }
     // top(lab, corner) and low(lab, corner) -> mm. top null: nothing there. low null: no underside there (something else closes it), nor a wall at the end of the net
     function fpSkin(body, net, top, low, map) {
-      const { X, Y, tri, lab, W } = net, V = X.length, bend = map || ((x, y, z) => [x, y, z]), memo = new Map(), at = (v, z) => { const key = v + ' ' + z; let id = memo.get(key); if (id === undefined) { id = body.at(...bend(X[v] / P3D_UNIT, Y[v] / P3D_UNIT, z)); memo.set(key, id); } return id; }, edges = new Map(), same = new Map(), place = W ? X.map((x, v) => { const key = (((x % W) + W) % W) * 16777216 + Y[v]; if (!same.has(key)) same.set(key, v); return same.get(key); }) : null;
+      const { X, Y, tri, lab, W } = net, V = X.length, bend = map || ((x, y, z) => [x, y, z]), memo = new Array(V), at = (v, z) => { const list = memo[v] || (memo[v] = []); for (let i = 0; i < list.length; i += 2) if (list[i] === z) return list[i + 1]; const p = bend(X[v] / P3D_UNIT, Y[v] / P3D_UNIT, z), id = body.at(p[0], p[1], p[2]); list.push(z, id); return id; }, edges = new Array(V), same = new Map(), place = W ? X.map((x, v) => { const key = (((x % W) + W) % W) * 16777216 + Y[v]; if (!same.has(key)) same.set(key, v); return same.get(key); }) : null;
       for (let i = 0; i < tri.length; i += 3) {
         const l = lab[i / 3], c = W ? [place[tri[i]], place[tri[i + 1]], place[tri[i + 2]]] : [tri[i], tri[i + 1], tri[i + 2]], z = c.map(v => top(l, v)); if (z[0] == null) continue; const u = c.map(v => low(l, v));
         body.add(at(c[0], z[0]), at(c[1], z[1]), at(c[2], z[2])); if (u[0] != null) body.add(at(c[0], u[0]), at(c[2], u[2]), at(c[1], u[1]));
-        for (let k = 0; k < 3; k++) { const m = (k + 1) % 3, a = c[k], b = c[m], one = [z[k], z[m], u[k], u[m]], back = edges.get(b * V + a); if (back) { edges.delete(b * V + a); if (one[0] !== back[1] || one[1] !== back[0]) wall(a, b, one, [back[1], back[0]]); } else edges.set(a * V + b, one); }
+        for (let k = 0; k < 3; k++) { const m = (k + 1) % 3, a = c[k], b = c[m], one = [z[k], z[m], u[k], u[m]], there = edges[b], i2 = there ? there.findIndex((q, j) => !(j & 1) && q === a) : -1; if (i2 >= 0) { const back = there.splice(i2, 2)[1]; if (one[0] !== back[1] || one[1] !== back[0]) wall(a, b, one, [back[1], back[0]]); } else (edges[a] || (edges[a] = [])).push(b, one); }
       }
       // what is left has nothing beside it
-      edges.forEach((one, key) => { if (one[2] != null) wall(Math.floor(key / V), key % V, one, [one[2], one[3]]); });
+      edges.forEach((list, a) => { for (let i = 0; i < list.length; i += 2) { const one = list[i + 1]; if (one[2] != null) wall(a, list[i], one, [one[2], one[3]]); } });
       function wall(a, b, one, two) {
         let [za, zb] = one, [la, lb] = two; if (za < la || zb < lb) { [a, b] = [b, a]; [za, zb, la, lb] = [two[1], two[0], one[1], one[0]]; }
         const p = at(a, la), q = at(b, lb), r = at(b, zb), s = at(a, za); body.add(p, q, r); body.add(p, r, s);
@@ -288,7 +288,7 @@
     // One body for the lines and what is under them, and one for each colour. top, low as in fpSkin; base(lab, corner): the top of the first body under a piece, null: it has a hole there
     function fpColours(net, pieces, o) {
       const whole = fpBody(); fpSkin(whole, net, o.top, o.low, o.map); if (o.close) o.close(whole); const tones = [...new Set(pieces.map(pc => pc.tone))].sort((one, two) => one - two), cols = tones.map(tone => pieces.find(pc => pc.tone === tone).col);
-      if (!o.apart || !tones.length || (tones.length === 1 && cols[0] === P3D_BARE)) return { whole, bodies: [{ name: o.name, col: o.apart && o.col ? o.col : P3D_BODY, mesh: whole }] };
+      if (!o.apart || !tones.length || (tones.length === 1 && cols[0] === P3D_BARE)) return { whole, bodies: [{ name: o.name, col: P3D_BODY, mesh: whole }] };
       const first = fpBody(); fpSkin(first, net, (l, v) => (l ? o.base(l, v) : o.top(l, v)), o.low, o.map); if (o.close) o.close(first); const bodies = [{ name: o.name, col: o.col || P3D_BODY, mesh: first }];
       tones.forEach((tone, i) => { const mesh = fpBody(); fpSkin(mesh, net, (l, v) => (l && pieces[l - 1].tone === tone ? o.top(l, v) : null), (l, v) => { const z = o.base(l, v); return z == null ? o.low(l, v) : z; }, o.map); bodies.push({ name: `Filament ${i + 2}, pieces`, col: cols[i], mesh }); });
       return { whole, bodies };
@@ -304,6 +304,8 @@
     /* ======================== 7. The entry: shaped pieces ======================== */
     const FP_KINDS = [['roof', 'Roofs: each piece a small pyramid'], ['pillow', 'Pillows: each piece rounded'], ['step', 'Stairs: each piece in steps'], ['tower', 'Skyline: pieces of different height'], ['terrace', 'Terraces: higher where shapes overlap']];
     const FP_NONE = 'The lines of this drawing shut in no pieces that can get a form at this size. Make it larger or the lines narrower, or choose the flat relief.';
+    // Of a list of settings only those for this kind (by: the kinds a setting is for; without it: all). No kind: the whole list
+    const fpOwn = (kind, list) => list.filter(f => !kind || !f.by || f.by.includes(kind));
     // The mean distance of an outline from a place
     const fpMean = (ring, x, y) => ring.reduce((sum, p) => sum + Math.hypot(p[0] - x, p[1] - y), 0) / ring.length;
     // The closed curves of a drawing, each once, in thousandths of a mm of the print
@@ -362,27 +364,27 @@
     }
     P3D_WAYS.pieces = {
       name: 'Shaped pieces', size: 'Finished width (mm)', wide: () => null, kinds: FP_KINDS,
-      settings: () => [
-        { k: 'fp_steep', label: 'Steepness of the roofs (°)', t: 'range', def: 38, min: 10, max: 65, step: 1, on: V => V.kind === 'roof', tip: 'How steep the sides of the pyramids are. Large pieces become higher than small ones.' },
-        { k: 'fp_full', label: 'Fullness (%)', t: 'range', def: 60, min: 10, max: 100, step: 5, on: V => V.kind === 'pillow', tip: 'How round the pillows are: at 100 each one is as high as half its width.' },
-        { k: 'fp_tread', label: 'Width of a step (mm)', t: 'range', def: 1.3, min: 0.4, max: 6, step: 0.1, on: V => V.kind === 'step', tip: 'How far each step lies further in than the one below it. Small pieces get only one step.' },
-        { k: 'fp_by', label: 'What decides the height', t: 'sel', def: 'middle', opts: [['middle', 'High in the middle'], ['edge', 'High at the edge'], ['size', 'Large pieces high'], ['colour', 'Each colour its own height']], on: V => V.kind === 'tower', tip: 'Which pieces become high towers and which stay low.' },
-        { k: 'fp_rise', label: 'Height of a step (mm)', t: 'range', def: 1.4, min: 0.2, max: 6, step: 0.1, on: V => V.kind === 'step' || V.kind === 'terrace', tip: 'How much higher each step or terrace is than the one before.' },
-        { k: 'fp_high', label: 'Highest above the plate (mm)', t: 'range', def: 6, min: 0.6, max: 40, step: 0.2, on: V => ['roof', 'pillow', 'step'].includes(V.kind), tip: 'No piece rises higher than this. A roof that would becomes flat on top.' },
-        { k: 'fp_tall', label: 'Highest tower (mm)', t: 'range', def: 24, min: 2, max: 120, step: 1, on: V => V.kind === 'tower', tip: 'The height of the highest pieces, from the bed.' },
-        { k: 'fp_low', label: 'Lowest tower (mm)', t: 'range', def: 4, min: 1, max: 60, step: 0.5, on: V => V.kind === 'tower', tip: 'The height of the lowest pieces, from the bed.' },
+      settings: (P, kind) => fpOwn(kind, [
+        { k: 'fp_steep', label: 'Steepness of the roofs (°)', t: 'range', def: 38, min: 10, max: 65, step: 1, by: ['roof'], tip: 'How steep the sides of the pyramids are. Large pieces become higher than small ones.' },
+        { k: 'fp_full', label: 'Fullness (%)', t: 'range', def: 60, min: 10, max: 100, step: 5, by: ['pillow'], tip: 'How round the pillows are: at 100 each one is as high as half its width.' },
+        { k: 'fp_tread', label: 'Width of a step (mm)', t: 'range', def: 1.3, min: 0.4, max: 6, step: 0.1, by: ['step'], tip: 'How far each step lies further in than the one below it. Small pieces get only one step.' },
+        { k: 'fp_by', label: 'What decides the height', t: 'sel', def: 'middle', opts: [['middle', 'High in the middle'], ['edge', 'High at the edge'], ['size', 'Large pieces high'], ['colour', 'Each colour its own height']], by: ['tower'], tip: 'Which pieces become high towers and which stay low.' },
+        { k: 'fp_rise', label: 'Height of a step (mm)', t: 'range', def: 1.4, min: 0.2, max: 6, step: 0.1, by: ['step', 'terrace'], tip: 'How much higher each step or terrace is than the one before.' },
+        { k: 'fp_high', label: 'Highest above the plate (mm)', t: 'range', def: 6, min: 0.6, max: 40, step: 0.2, by: ['roof', 'pillow', 'step'], tip: 'No piece rises higher than this. A roof that would becomes flat on top.' },
+        { k: 'fp_tall', label: 'Highest tower (mm)', t: 'range', def: 24, min: 2, max: 120, step: 1, by: ['tower'], tip: 'The height of the highest pieces, from the bed.' },
+        { k: 'fp_low', label: 'Lowest tower (mm)', t: 'range', def: 4, min: 1, max: 60, step: 0.5, by: ['tower'], tip: 'The height of the lowest pieces, from the bed.' },
         { k: 'fp_line', label: 'Width of the lines (mm)', t: 'range', def: 1.2, min: 0.1, max: 8, step: 0.1, tip: 'How wide the low lines between the pieces are.' },
         { k: 'fp_colour', label: 'Colours', t: 'sel', def: 'own', opts: [['own', 'As in the drawing'], ['one', 'All in one colour']], tip: 'With the colours of the drawing each colour is a part of its own in the 3MF, for its own filament.' },
-        { k: 'fp_way', label: 'The pieces stand', t: 'sel', def: 'up', opts: [['up', 'Up from the plate'], ['down', 'Sunk into the plate']], adv: true, on: V => ['roof', 'pillow', 'step'].includes(V.kind), tip: 'Sunk, every piece becomes a hollow of the same form, and the lines are the highest places.' },
-        { k: 'fp_levels', label: 'Terraces at most', t: 'range', def: 8, min: 2, max: 30, step: 1, adv: true, on: V => V.kind === 'terrace', tip: 'Where more shapes overlap than this, it does not rise any further.' },
-        { k: 'fp_groove', label: 'Depth of the grooves (mm)', t: 'range', def: 0.8, min: 0.2, max: 6, step: 0.1, adv: true, on: V => V.kind === 'tower' || V.kind === 'terrace', tip: 'How far the lines lie below the piece beside them.' },
-        { k: 'fp_bevel', label: 'Slanting edges (mm)', t: 'range', def: 0.3, min: 0, max: 3, step: 0.1, adv: true, on: V => V.kind === 'tower' || V.kind === 'terrace', tip: 'Breaks the sharp upper edges of the pieces. 0 leaves them sharp.' },
+        { k: 'fp_way', label: 'The pieces stand', t: 'sel', def: 'up', opts: [['up', 'Up from the plate'], ['down', 'Sunk into the plate']], adv: true, by: ['roof', 'pillow', 'step'], tip: 'Sunk, every piece becomes a hollow of the same form, and the lines are the highest places.' },
+        { k: 'fp_levels', label: 'Terraces at most', t: 'range', def: 8, min: 2, max: 30, step: 1, adv: true, by: ['terrace'], tip: 'Where more shapes overlap than this, it does not rise any further.' },
+        { k: 'fp_groove', label: 'Depth of the grooves (mm)', t: 'range', def: 0.8, min: 0.2, max: 6, step: 0.1, adv: true, by: ['tower', 'terrace'], tip: 'How far the lines lie below the piece beside them.' },
+        { k: 'fp_bevel', label: 'Slanting edges (mm)', t: 'range', def: 0.3, min: 0, max: 3, step: 0.1, adv: true, by: ['tower', 'terrace'], tip: 'Breaks the sharp upper edges of the pieces. 0 leaves them sharp.' },
         { k: 'fp_plate', label: 'Thickness of the plate (mm)', t: 'range', def: 1.6, min: 0.4, max: 12, step: 0.1, adv: true, tip: 'How thick the plate under the lines or pieces is.' },
         { k: 'fp_edge', label: 'Outer shape', t: 'sel', def: 'own', opts: [['own', 'As the drawing ends'], ['rect', 'A rectangle round it'], ['round', 'A circle round it']], adv: true, tip: 'The outline of the print. A drawing that does not hold together by itself gets a circle or a rectangle.' },
         { k: 'fp_rim', label: 'Width of the outer frame (mm)', t: 'range', def: 3, min: 0, max: 40, step: 0.5, adv: true, tip: 'The low edge round the whole print. It is never narrower than the lines.' },
         { k: 'fp_reels', label: 'Filaments at most', t: 'range', def: 8, min: 2, max: 16, step: 1, adv: true, on: V => V.fp_colour !== 'one', tip: 'How many filaments your printer can hold. The plate with its lines takes one, each colour of the pieces another. The colours that look most alike become one.' },
         { k: 'fp_hole', label: 'Hole for hanging (mm, 0 = none)', t: 'range', def: 0, min: 0, max: 12, step: 0.5, adv: true, tip: 'A round hole at the top. When the frame is too narrow for it, a small round tab is added.' },
         ...(lpMore() ? [lpMoreField({ k: 'fp_tiles', adv: true })] : [])
-      ],
+      ]),
       make: fpShaped
     };

@@ -29,7 +29,8 @@
      *
      *   P3D_WAYS[own name] is one more choice of "Shape" for EVERY flat drawing: ways to give it depth (v11-ui-print3d-8pieces.js, -8round.js). As above, but
      *     name     the words in the list "Shape". The list "How it is made" (kinds) stands under it
-     *     size, span, wide, settings   may be functions too; size(P, V) and span(V) get the values of the panel, so that each kind has its own measure
+     *     settings(P, kind)            only the settings of that kind; without a kind all of them (a setting is for the kinds in its list by, see fpOwn)
+     *     size, span, wide             may be functions too; size(P, V) and span(V) get the values of the panel, so that each kind has its own measure
      *     make(P, V, width, ctx)       ctx.capture(opts) gives the drawing on screen. P is {}. A way that does not suit the drawing says why in none
      *
      * Here too: what both the flat drawing and the real shapes need: precision and thinnest wall (p3dLimits), the output size (p3dStretch, p3dSizeBox),

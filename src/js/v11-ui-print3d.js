@@ -674,7 +674,7 @@
         const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R, own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing ? thing.lang : I18N.lang });
         const choose = () => {
           const { shape } = kept(), way = ways.includes(shape) ? shape : ''; R = way ? P3D_WAYS[way] : thing && (sheet || shape !== 'flat') ? thing.R : null; id = way || (thing ? thing.key : ''); kindKey = 'kind_' + id; params = way || !thing ? () => ({}) : thing.params;
-          set = R ? p3dOf(R.settings, params()) : []; kinds = R ? p3dOf(R.kinds, params()) : [];
+          kinds = R ? p3dOf(R.kinds, params()) : []; set = !R ? [] : way ? R.settings(params(), kindOf(kept())) : p3dOf(R.settings, params());
           if (kinds.length && kept()[kindKey] && !kinds.some(one => one[0] === kept()[kindKey])) delete kept()[kindKey];       // kept from another variation that is made in other ways
         };
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
@@ -682,7 +682,7 @@
         // the width that belongs to what is made now, in all three units
         const place = () => {
           const P = kept(); let mm = 0;
-          if (real()) { const want = wish(); let one = K.widths[id]; if (!one || Math.abs(one.want - want) > 0.01) one = K.widths[id] = { want, mm: R.keep ? want : Math.max(20, Math.min(want, P3D_MOST)) }; mm = one.mm; K.real = true; }
+          if (real()) { const want = wish(); let one = K.widths[id]; if (!one || Math.abs(one.want - want) > 0.01) one = K.widths[id] = { want, mm: R.keep ? want : Math.max(Math.min(20, (p3dOf(R.span, own(kept())) || [20])[0]), Math.min(want, P3D_MOST)) }; mm = one.mm; K.real = true; }
           else if (K.widths.flat) mm = K.widths.flat.mm; else if (K.real) mm = 100;
           if (mm && real() && R.keep) { P.wmm = +mm.toFixed(2); P.wcm = +(mm / 10).toFixed(3); P.win = +(mm / 25.4).toFixed(4); }
           else if (mm) { P.wmm = Math.round(mm); P.wcm = +(mm / 10).toFixed(1); P.win = +(Math.round(mm / 25.4 / 0.05) * 0.05).toFixed(2); }
@@ -747,8 +747,8 @@
           const P = panel.vals;
           if (keys.includes('view') || keys.includes('view3') || keys.includes('turn') || keys.includes('lift')) drag = { turn: 0, lift: 0 };
           if (keys.includes('shape')) { choose(); before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
-          // ways that each have a size of their own: its name and limits change too
-          if (keys.includes(kindKey) && real() && (typeof R.size === 'function' || typeof R.span === 'function')) { before = data = null; place(); K.scale.fill(1); goal = null; start(kindOf(P)); ctx.later(make); return; }
+          // each kind of a way has settings and a size of its own
+          if (keys.includes(kindKey) && ways.includes(id)) { choose(); before = data = null; place(); K.scale.fill(1); goal = null; start(kindOf(P)); ctx.later(make); return; }
           if (keys.includes('fine')) { if (!K.thinOwn) P.thin = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; start('extreme'); ctx.later(make); return; }
           if (keys.includes('thin')) K.thinOwn = true;
           // another way to make it can have another size of its own
