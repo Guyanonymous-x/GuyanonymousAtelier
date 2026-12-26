@@ -189,7 +189,7 @@
         });
       }
       ctlTip(row, p.tip, row.querySelector('.ctl-name'));
-      const grey = () => { if (!p.on) return; const on = !!p.on(api.get()); row.classList.toggle('ctl-off', !on); row.querySelectorAll('input,select,button:not(.ctl-q)').forEach(el => { el.disabled = !on; }); };
+      const grey = () => { if (!p.on) return; const on = !!p.on(api.get()); row.classList.toggle('ctl-off', !on); if (p.hide) row.classList.toggle('hidden', !on); row.querySelectorAll('input,select,button:not(.ctl-q)').forEach(el => { el.disabled = !on; }); };
       grey();
       return { el: row, sync: Q => { sync(Q); grey(); } };
     }
