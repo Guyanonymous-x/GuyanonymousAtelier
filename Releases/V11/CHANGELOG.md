@@ -1,3 +1,24 @@
+# Guy's Atelier v11.2: changes
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## French and Spanish braille
+- The braille and tactile sheets, the braille labels, the BRF and PEF files and the 3D prints can now be in **French** or **Spanish** braille, not only English. The setting is called "Braille of". It starts with the language of the app.
+- Letters with accents, ñ, capitals, numbers, punctuation and the common signs. Every letter is spelled out: contractions are there for English only.
+- French follows the *Code braille français uniformisé* (Quebec, 2008). Numbers have dot 6, as in books, or the number sign, as on signs and packages. Spanish follows the *Documento técnico B 2* of ONCE (2026).
+- In French and Spanish, these sheets now have their words in that language too. Before, they were always in English. The sheets about English contractions and the Nemeth code stay English.
+- New: a chart of the letters with accents, and word lists in all three languages on every braille sheet.
+- When a sign has no braille, the line under the page says so.
+- English braille has not changed.
+
+## Mended
+- A link to a source that no longer exists was taken out (No. 634).
+
+## Good to know, and not checked
+- The dots were compared with the examples in the two books. No blind reader and no braille teacher has checked them yet. For a sign in a public place, ask one first.
+
+---
+
 # Guy's Atelier v11.1: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.

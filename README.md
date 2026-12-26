@@ -1,10 +1,10 @@
-# Guy's Atelier v11.1
+# Guy's Atelier v11.2
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.1 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.2 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -21,6 +21,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Pattern generators:** 62 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. They include your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
 - **Effects for any drawing:** colours and palettes, click to colour, textures, bands that go over and under, layers, mixing two designs, bending, changing across the page, filling a shape, and a proportion overlay.
 - **Make real things:** a repeat tile without a seam, large prints over several pages, stained glass, laser cutting, quilt, cross-stitch and mosaic patterns, paper models, and a labyrinth to lay out on the ground.
+- **French and Spanish braille (new in v11.2):** the braille and tactile sheets, the braille labels, the files for embossers and the 3D prints, in English, French or Spanish braille.
 - **3D printing (new in v11.1):** almost any drawing, and 76 of the sheets, as an STL or 3MF file for a 3D printer, with a filament number for each colour and sizes in millimetres. Domes, muqarnas, solids and knots are printed as real shapes; flat drawings can become relief, vases, rings, stamps, mosaic tiles or a ball run. No model has been printed on a real printer yet.
 - **Celtic Knot Designer (new in v11.1):** draw and pull knots by hand, with colours, borders and loops, as flat bands or as a 3D rope.
 - **Helpers for patterns:** an explanation on every setting, undo and redo, Surprise me, a sheet of variations, points to drag on the drawing, "Exact?" for compass and ruler, short cards on where patterns come from, and finding the grid in a photo.
@@ -38,7 +39,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Maps:** world, country, Canada and US maps, labelling worksheets, a population map and a rivers-and-lakes map of Canada, with a choice of projections.
 - **3D:** turn the Platonic solids, their duals, geodesic spheres and a globe.
 
-**Languages:** English (Canadian, US or UK spelling; Canadian is the default), French (Quebec) and Spanish (Latin America), from the menu at the top. The language changes the whole app and every template, plate and lesson. The templates whose contents belong to one language (letters, word lists, spelling games, long division, coins) come in an English, a French and a Spanish version. Braille stays English only.
+**Languages:** English (Canadian, US or UK spelling; Canadian is the default), French (Quebec) and Spanish (Latin America), from the menu at the top. The language changes the whole app and every template, plate and lesson. The templates whose contents belong to one language (letters, word lists, spelling games, long division, coins) come in an English, a French and a Spanish version. Braille can be English (UEB), French (code of Quebec, 2008) or Spanish (ONCE), whatever the language of the app; the contractions and the Nemeth code are English only.
 
 **Before you use a page:** the app opens with a notice to accept. The pages were prepared with care, but experts have not checked them, and fluent speakers have not checked the French and Spanish. Read each page first, above all those on health and safety.
 
