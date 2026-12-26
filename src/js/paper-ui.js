@@ -188,6 +188,14 @@
         b.addEventListener('click', () => { try { tpl.play(getPaperParams(tpl)); } catch (e) { console.error(e); } });
         host.appendChild(b);
       }
+      // V11.1: what the sheet shows as a real thing for a 3D printer (P3D_SHEETS)
+      if (P3D_SHEETS[p3dSheetId(tpl)]) {
+        const b = document.createElement('button');
+        b.type = 'button'; b.id = 'paper-print3d'; b.className = 'brass-btn w-full px-3 py-1.5 mb-2 rounded font-mono-tech text-xs';
+        b.textContent = '3D print'; b.title = 'What this sheet shows as a solid body for a 3D printer, with the settings chosen here';
+        b.addEventListener('click', openMakeDialog);
+        host.appendChild(b);
+      }
       host.appendChild(favPanelRow(tpl));
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
