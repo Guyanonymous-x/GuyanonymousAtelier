@@ -37,15 +37,19 @@
     const so3Limit = V => Math.max(0.1, +V.thin || 0.8), so3Tol = V => Math.max(0.001, +V.tol || 0.02), so3Num = v => I18N.num(+v.toFixed(2)), so3Up = v => Math.ceil(v - 1e-6);
 
     /* ======================== the solid, standing on a face ======================== */
-    // { V, F, N, dist, edges, base, rmin, ... } in mm. reach: how far the bars stand out from the edges
+    // { V, F, N, dist, edges, base, rmin, ... } in mm. reach: how far the bars stand out from the edges. P.own: { V, F, base } instead of a solid of the generator
     function so3Stand(P, width, reach) {
-      const own = P.cut > 0 && SLD.PLATONIC.includes(P.solid) ? SLD.cut(P.solid, P.cut) : SLD.solid(P.solid, !!P.mirror && P.solid.startsWith('snub')), F = own.F;
-      const area = f => { let sum = [0, 0, 0]; f.forEach((v, i) => { sum = SLD.add(sum, SLD.cross(own.V[v], own.V[f[(i + 1) % f.length]])); }); return SLD.len(sum) / 2; }, big = F.map(area), most = Math.max(...big), base = big.findIndex(v => v > most * (1 - 1e-6));
+      const own = P.own || (P.cut > 0 && SLD.PLATONIC.includes(P.solid) ? SLD.cut(P.solid, P.cut) : SLD.solid(P.solid, !!P.mirror && P.solid.startsWith('snub'))), F = own.F;
+      const area = f => { let sum = [0, 0, 0]; f.forEach((v, i) => { sum = SLD.add(sum, SLD.cross(own.V[v], own.V[f[(i + 1) % f.length]])); }); return SLD.len(sum) / 2; }, big = F.map(area), most = Math.max(...big), base = own.base == null ? big.findIndex(v => v > most * (1 - 1e-6)) : own.base;
       const down = SLD.normal(F[base].map(v => own.V[v])), ez = SLD.mul(down, -1), side = SLD.sub(own.V[F[base][1]], own.V[F[base][0]]), ex = SLD.unit(SLD.sub(side, SLD.mul(ez, SLD.dot(side, ez)))), ey = SLD.cross(ez, ex), turned = own.V.map(p => [SLD.dot(ex, p), SLD.dot(ey, p), SLD.dot(ez, p)]);
       const span = i => Math.max(...turned.map(p => p[i])) - Math.min(...turned.map(p => p[i])), k = (width - 2 * reach) / Math.max(span(0), span(1)), V = turned.map(p => SLD.mul(p, k)), floor = V[F[base][0]][2]; F[base].forEach(v => { V[v][2] = floor; });
-      const N = F.map(f => SLD.normal(f.map(v => V[v]))), dist = F.map((f, i) => SLD.dot(N[i], V[f[0]])), at = new Map(), edges = []; N[base] = [0, 0, -1];
+      return Object.assign(so3Shape(V, F, base), { k });
+    }
+    // What the bars and fields need of a solid that stands already. base: the face on the bed, or -1 when it floats
+    function so3Shape(V, F, base) {
+      const N = F.map(f => SLD.normal(f.map(v => V[v]))), dist = F.map((f, i) => SLD.dot(N[i], V[f[0]])), at = new Map(), edges = []; if (base >= 0) N[base] = [0, 0, -1];
       F.forEach((f, i) => f.forEach((v, j) => { const w = f[(j + 1) % f.length], other = at.get(w + '_' + v); if (other === undefined) at.set(v + '_' + w, i); else edges.push({ a: w, b: v, f: other, g: i, len: SLD.len(SLD.sub(V[v], V[w])), half: (Math.PI - Math.acos(Math.max(-1, Math.min(1, SLD.dot(N[i], N[other]))))) / 2 }); }));
-      return { V, F, N, dist, edges, base, k, rmin: Math.min(...dist), sharp: Math.min(...edges.map(e => e.half)), short: Math.min(...edges.map(e => e.len)) };
+      return { V, F, N, dist, edges, base, rmin: Math.min(...dist), sharp: Math.min(...edges.map(e => e.half)), short: Math.min(...edges.map(e => e.len)) };
     }
     // How steep the faces are that look down: the sine of the angle by which they lean out (0 = upright, 1 = lies flat)
     const so3Lean = S => Math.max(0, ...S.N.map((n, i) => (i === S.base ? 0 : -n[2])));
@@ -165,7 +169,7 @@
     // Bars of the thickness 2 r along all edges, flat below. { pts, tri } in whole thousandths, or null
     const SO3_FOOT = 0.7;      // the bars on the bed are cut off this far below their middle, in parts of r
     function so3Bars(S, r, tol) {
-      const cut = -SO3_FOOT * r, around = Math.max(8, Math.ceil(Math.PI / Math.acos(Math.max(0.5, 1 - tol / r)))), wide = r / Math.cos(Math.PI / around), low = S.V[S.F[S.base][0]][2], onBed = new Set(S.F[S.base]), pts = [], tri = [];
+      const cut = -SO3_FOOT * r, around = Math.max(8, Math.ceil(Math.PI / Math.acos(Math.max(0.5, 1 - tol / r)))), wide = r / Math.cos(Math.PI / around), low = S.base < 0 ? 0 : S.V[S.F[S.base][0]][2], onBed = new Set(S.F[S.base] || []), pts = [], tri = [];
       const put = p => { pts.push(p.map(v => Math.round(v * P3D_UNIT))); return pts.length - 1; }, ends = S.V.map(() => []), reach = so3Reach(S), angle = 1.15 * Math.sqrt(2 * tol / r);
       S.edges.forEach((e, i) => { const d = SLD.unit(SLD.sub(S.V[e.b], S.V[e.a])); ends[e.a].push({ e, d, i }); ends[e.b].push({ e, d: SLD.mul(d, -1), i }); });
       const rings = S.edges.map(e => {
@@ -192,7 +196,7 @@
     }
     // For each corner how far from it the bars begin, in parts of r: far enough that no bar runs into the end of another
     function so3Reach(S) {
-      const ways = S.V.map(() => []), onBed = new Set(S.F[S.base]); S.edges.forEach(e => { const d = SLD.unit(SLD.sub(S.V[e.b], S.V[e.a])); ways[e.a].push(d); ways[e.b].push(SLD.mul(d, -1)); });
+      const ways = S.V.map(() => []), onBed = new Set(S.F[S.base] || []); S.edges.forEach(e => { const d = SLD.unit(SLD.sub(S.V[e.b], S.V[e.a])); ways[e.a].push(d); ways[e.b].push(SLD.mul(d, -1)); });
       return ways.map((list, v) => {
         let far = 1.1; list.forEach((d, i) => list.slice(i + 1).forEach(w => { const c = Math.max(-1, Math.min(1, SLD.dot(d, w))); if (c > -0.999) far = Math.max(far, 1.12 * Math.sqrt((1 + c) / (1 - c))); }));
         if (onBed.has(v)) list.forEach(d => { if (d[2] > 1e-6) far = Math.max(far, 1.05 * (Math.sqrt(1 - d[2] * d[2]) * 1.01 - SO3_FOOT) / d[2]); });
@@ -269,7 +273,4 @@
       ],
       make: so3Make
     };
-    // The plates that show one solid. They have no settings of their own: P is what params gives. The tab must look them up by the plate
-    [['platonic-dodecahedron', ['dodeca']], ['platonic-icosahedron', ['icosa']], ['archimedean-solids', ['cubocta', 'tocta', 'icosidodeca']]].forEach(([id, list]) => {
-      P3D_REAL[id] = Object.assign({}, P3D_REAL['solids'], { plate: true, wide: () => null, params: v => ({ solid: list[v] || list[0], cut: 0, pat: 'none', colour: 'both', edge: 30 }) });
-    });
+    // The plates that show one solid have their entries in v11-ui-print3d-5solids.js
