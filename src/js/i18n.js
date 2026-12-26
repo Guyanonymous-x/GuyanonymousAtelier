@@ -318,7 +318,10 @@
         }
         return false;
       }
-      function srcOf(s) { return english(s) || s; }
+      // An English text can also be the French or Spanish of another one ("Red" is Spanish for "Lattice"): it stays itself,
+      // unless T has given it out as a translation
+      const isEnglish = s => { const k = s.trim(); return (table('fr')[k] != null || table('es')[k] != null) && !outs.fr.has(k) && !outs.es.has(k); };
+      function srcOf(s) { return isEnglish(s) ? s : english(s) || s; }
       function trText(node) {
         const now = node.nodeValue;
         let r = textRec.get(node);
