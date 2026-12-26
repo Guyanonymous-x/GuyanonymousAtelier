@@ -170,6 +170,16 @@
         return out;
       }
     };
+    const CWR_FREELINES = 'The strokes of the motif are free lines. There is nothing to construct: any line will do, as long as every copy is the same.';
+    cwrKnown(['draw-motif'], P => (P.layout === 'ring' ? [cwrN(P.reps, 'The pattern is repeated {1} times round the centre.')] : [cwrOk('The cells are squares, rectangles, slanted boxes, equilateral triangles or hexagons.')]).concat(cwrDunno(CWR_FREELINES)));
+    cwrKnown(['draw-sym'], P => [cwrN(P.n, 'The pattern is repeated {1} times round the centre.'), cwrDunno(CWR_FREELINES)]);
+    cwrKnown(['girih-table', 'girih-two'], () => [cwrN(10, 'The tiles are made from {1} equal parts of a circle.'), cwrA(54, 'The star lines leave the edges at an angle of {1}°.')]);
+    cwrKnown(['zellij'], P => { const n = parseInt(P.star, 10); return [cwrN(n === 8 || n === 16 ? 16 : n === 10 ? 20 : 24, 'The sides of the tiles are equally long and point in {1} equally spaced directions.')]; });
+    cwrKnown(['lattice-screen'], P => (P.net === 'ogee' ? [cwrCurve('The bars follow sine curves. Arcs of circles come close.')] : P.net === 'flower' ? [cwrOk('Circles of one size, each through the centres of its neighbours.')] : P.net === 'khatam' ? [cwrN(8, 'The stars have {1} equally spaced points.')] :
+      [cwrOk('The tiling is made of regular polygons with 3, 4, 6, 8 or 12 sides, or joins their centres. All of these are exact.')].concat(P.net === 'stars' ? [cwrA(P.angle, 'The star lines leave the edges at an angle of {1}°.')] : [])).concat(P.turn ? [cwrA(P.turn, 'The pattern is turned by {1}° in its frame.')] : []));
+    cwrKnown(['curved-strapwork', 'regional-styles'], P => (P.tiling === 'ros' ? [cwrN(P.points, 'The pattern is repeated {1} times round the centre.')] : [cwrOk('The tiling is made of regular polygons with 3, 4, 6, 8, 10, 12 or 16 sides and the gaps between them, or joins their centres. All of these are exact.')])
+      .concat(cwrA(P.angle, 'The star lines leave the edges at an angle of {1}°.'), P.turn ? [cwrA(P.turn, 'The pattern is turned by {1}° in its frame.')] : [], P.motif === 'rosette' ? [cwrFree('How wide the petals are, and how large the star in the rosette is, is a free choice.')] : [],
+        P.bend ? [cwrFree('How far the lines bend is a free choice.')] : [], P.ends === 'loop' ? [cwrCurve('The loops are soft curves, not arcs of circles.')] : []));
     cwrKnown(['harmonograph', 'guilloche', 'superformula', 'farris-wheels', 'spirals', 'torus-knots', 'ripple-tank', 'pintograph', 'chladni-lab', 'lissajous-table', 'lissajous-3d'], () => [cwrCurve(CWR_LINE)]);
     cwrKnown(['attractors'], () => [cwrCurve('Thousands of points are worked out one from another. No construction gives the whole figure.')]);
     cwrKnown(['rose-trochoid', 'maurer-star'], () => {
