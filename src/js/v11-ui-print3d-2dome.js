@@ -17,7 +17,7 @@
      * ============================================================================
      */
     const P3DDOME = (() => {
-      const GRID = 8000, IN = -1, BARE = '#f2ead8', BODY = '#d9b46c', TABLE = 4096, TOLS = [0.002, 0.005, 0.01, 0.02, 0.04, 0.08];
+      const GRID = 8000, IN = -1, BARE = '#f2ead8', BODY = '#d9b46c', TABLE = 4096;
 
       /* ======================== the curve ======================== */
       function curveOf(P) {
@@ -162,10 +162,10 @@
         const near = new Array(tri.length).fill(-1), seen = new Map(), V0 = 67108864;
         for (let e = 0; e < tri.length; e++) { const t = e - e % 3, p = tri[t + (e + 1) % 3], q = tri[t + (e + 2) % 3], o = seen.get(q * V0 + p); if (o === undefined) seen.set(p * V0 + q, e); else { near[e] = o; near[o] = e; seen.delete(q * V0 + p); } }
         const side = (i, j, m) => (X[j] - X[i]) * (Y[m] - Y[i]) - (Y[j] - Y[i]) * (X[m] - X[i]), dot = (i, j, m) => (X[j] - X[i]) * (X[m] - X[i]) + (Y[j] - Y[i]) * (Y[m] - Y[i]), link = (e, o) => { near[e] = o; if (o >= 0) near[o] = e; };
-        const turn = [], split = [];
+        const turn = [], split = [], asked = new Array(tri.length).fill(-1);      // asked: the edge that was last found near enough at this place in tri
         const divide = (e, x, y) => {
           const o = near[e], t = e - e % 3, u = o - o % 3, e1 = t + (e + 1) % 3, e2 = t + (e + 2) % 3, o1 = u + (o + 1) % 3, o2 = u + (o + 2) % 3, a = tri[e], b = tri[e1], c = tri[e2], d = tri[o], ab = near[e2], ca = near[e1], bd = near[o1], dc = near[o2], m = X.length, n = tri.length; X.push(x); Y.push(y);
-          tri[t] = a; tri[t + 1] = b; tri[t + 2] = m; tri[u] = d; tri[u + 1] = c; tri[u + 2] = m; tri.push(a, m, c, d, m, b); near.push(-1, -1, -1, -1, -1, -1);
+          tri[t] = a; tri[t + 1] = b; tri[t + 2] = m; tri[u] = d; tri[u + 1] = c; tri[u + 2] = m; tri.push(a, m, c, d, m, b); near.push(-1, -1, -1, -1, -1, -1); asked.push(-1, -1, -1, -1, -1, -1);
           link(t + 2, ab); link(n + 1, ca); link(u + 2, dc); link(n + 4, bd); link(t, n + 3); link(n, u); link(t + 1, n + 2); link(u + 1, n + 5);
           turn.push(t, t + 1, t + 2, u, u + 1, u + 2, n + 1, n + 4);
         };
@@ -173,7 +173,7 @@
           const c = [0, 1, 2].map(i => { const p = tri[t + (i + 1) % 3], q = tri[t + (i + 2) % 3]; return X[p] * Y[q] - X[q] * Y[p]; }); if (c.some(v => v < 0)) continue;
           const zero = [0, 1, 2].filter(i => c[i] === 0); if (zero.length > 1) break;
           if (zero.length) { if (near[t + zero[0]] >= 0) divide(t + zero[0], 0, 0); break; }
-          const [p, q, w] = [tri[t], tri[t + 1], tri[t + 2]], n = tri.length, m = X.length, o0 = near[t], o1 = near[t + 1], o2 = near[t + 2]; X.push(0); Y.push(0); tri[t + 2] = m; tri.push(q, w, m, w, p, m); near.push(-1, -1, -1, -1, -1, -1); link(t + 2, o2); link(n + 2, o0); link(n + 5, o1); link(t, n + 1); link(n, n + 4); link(n + 3, t + 1); turn.push(t, t + 1, t + 2, n, n + 2, n + 5); break;
+          const [p, q, w] = [tri[t], tri[t + 1], tri[t + 2]], n = tri.length, m = X.length, o0 = near[t], o1 = near[t + 1], o2 = near[t + 2]; X.push(0); Y.push(0); tri[t + 2] = m; tri.push(q, w, m, w, p, m); near.push(-1, -1, -1, -1, -1, -1); asked.push(-1, -1, -1, -1, -1, -1); link(t + 2, o2); link(n + 2, o0); link(n + 5, o1); link(t, n + 1); link(n, n + 4); link(n + 3, t + 1); turn.push(t, t + 1, t + 2, n, n + 2, n + 5); break;
         }
         for (let e = 0; e < tri.length; e++) if (near[e] > e) turn.push(e);
         for (let head = 0; ;) {
@@ -185,10 +185,11 @@
           }
           if (head >= split.length) break;
           const e = split[head++]; if (head > 1e6) { split.splice(0, head); head = 0; }
-          if (near[e] < 0) continue; const t = e - e % 3, p = tri[t + (e + 1) % 3], q = tri[t + (e + 2) % 3]; if (!(far(p, q) > limit)) continue;
+          if (near[e] < 0) continue; const t = e - e % 3, p = tri[t + (e + 1) % 3], q = tri[t + (e + 2) % 3]; const key = p < q ? p * V0 + q : q * V0 + p; if (asked[e] === key || asked[near[e]] === key) continue; if (!(far(p, q, limit) > limit)) { asked[e] = key; continue; }
           // between corners in nearly one straight line (areas under a thousandth of a mm wide) more corners change nothing; it is asked again when an area beside it changes
           if (Math.max(side(p, q, tri[e]), side(q, p, tri[near[e]])) < GRID / 1000 * Math.hypot(X[q] - X[p], Y[q] - Y[p])) continue;
-          divide(e, (X[p] + X[q]) / 2, (Y[p] + Y[q]) / 2); if (tri.length > 3 * most) return null;
+          let t2 = 0.5; const mx = (X[p] + X[q]) / 2, my = (Y[p] + Y[q]) / 2, a = tri[e], d = tri[near[e]], room = 0.01 * ((X[q] - X[p]) ** 2 + (Y[q] - Y[p]) ** 2); if ((X[a] - mx) ** 2 + (Y[a] - my) ** 2 < room || (X[d] - mx) ** 2 + (Y[d] - my) ** 2 < room) t2 = 0.35;      // (not on top of a corner that is there already)
+          divide(e, X[p] + (X[q] - X[p]) * t2, Y[p] + (Y[q] - Y[p]) * t2); if (tri.length > 3 * most) return null;
         }
         return tri;
       }
@@ -211,7 +212,20 @@
           return most;
         };
         // the same for corners of a plate by their numbers; each corner's place is worked out once
-        const byNumber = (X, Y) => { const known = []; const place = i => { let v = known[i]; if (!v) { v = known[i] = new Float64Array(3); at(X[i] / GRID, Y[i] / GRID, v); } return v; }; return (i, j) => apart(place(i), place(j), X[i] / GRID, Y[i] / GRID, X[j] / GRID, Y[j] / GRID); };
+// Most edges are answered without a look at the surface: over an edge of length l where the profile turns by u and the way round by w, it is at most l * u / 4 + r * w * w / 8 off
+        const bent = new Float64Array(TABLE + 2); for (let i = 1; i < TABLE; i++) { const r1 = rz[2 * i] - rz[2 * i - 2], z1 = rz[2 * i + 1] - rz[2 * i - 1], r2 = rz[2 * i + 2] - rz[2 * i], z2 = rz[2 * i + 3] - rz[2 * i + 1]; bent[i + 1] = bent[i] + Math.abs(Math.atan2(r1 * z2 - z1 * r2, r1 * r2 + z1 * z2)); } bent[TABLE + 1] = bent[TABLE];
+        const byNumber = (X, Y) => {
+          let known = new Float64Array(4 * Math.max(1024, X.length)).fill(-1); const u = new Float64Array(6), v = new Float64Array(6);
+          const place = i => { if (4 * i + 4 > known.length) { const more = new Float64Array(Math.max(4 * i + 4, 2 * known.length)).fill(-1); more.set(known); known = more; } const at4 = 4 * i; if (known[at4 + 3] < 0) { const x = X[i] / GRID, y = Y[i] / GRID; at(x, y, u); known[at4] = u[0]; known[at4 + 1] = u[1]; known[at4 + 2] = u[2]; known[at4 + 3] = Math.sqrt(x * x + y * y); } return at4; };
+          return (i, j, limit) => {
+            const a = place(i), b = place(j), d1 = known[a + 3], d2 = known[b + 3], x0 = X[i] / GRID, y0 = Y[i] / GRID, x1 = X[j] / GRID, y1 = Y[j] / GRID, turn = Math.abs(x0 * y1 - y0 * x1) / (d1 * d2);
+            if (turn < 0.4 && x0 * x1 + y0 * y1 > 0) {
+              const far = d1 > d2 ? d1 : d2, less = (d1 > d2 ? d2 : d1) - far * turn * turn / 6, from = Math.max(0, Math.floor((rho - far) / end * TABLE)), to = Math.min(TABLE + 1, Math.ceil((rho - less) / end * TABLE) + 1), dx = known[b] - known[a], dy = known[b + 1] - known[a + 1], dz = known[b + 2] - known[a + 2], r = Math.sqrt(Math.max(known[a] * known[a] + known[a + 1] * known[a + 1], known[b] * known[b] + known[b + 1] * known[b + 1]));
+              if (Math.sqrt(dx * dx + dy * dy + dz * dz) * (bent[to] - bent[from]) / 4 + r * turn * turn / 7.5 <= limit) return 0;
+            }
+            for (let k = 0; k < 3; k++) { u[k] = known[a + k]; v[k] = known[b + k]; } return apart(u, v, x0, y0, x1, y1);
+          };
+        };
         return { at, far, byNumber };
       }
       // The hollow inside that prints without supports: from the top down the wall draws back no faster than 1 to 1. Gives the points from the base to the top
@@ -226,6 +240,11 @@
         const end = len[len.length - 1], rz = new Float64Array(2 * TABLE + 2); for (let i = 0, j = 0; i <= TABLE; i++) { const x = end * i / TABLE; while (j < len.length - 2 && len[j + 1] < x) j++; const t = Math.max(0, Math.min(1, (x - len[j]) / (len[j + 1] - len[j] || 1))); rz[2 * i] = pts[j][0] + (pts[j + 1][0] - pts[j][0]) * t; rz[2 * i + 1] = pts[j][1] + (pts[j + 1][1] - pts[j][1]) * t; }
         return { rz, end, ok: true };
       }
+      // The stronger of the two bends of a round surface, summed over its area, in mm: what the number of triangles for a given precision depends on
+      function bendOf({ rz }) {
+        let sum = 0, old = null; for (let i = 1; i <= TABLE; i++) { const dr = rz[2 * i] - rz[2 * i - 2], dz = rz[2 * i + 1] - rz[2 * i - 1], len = Math.hypot(dr, dz), r = (rz[2 * i] + rz[2 * i - 2]) / 2; if (!(len > 1e-9)) continue; const way = Math.atan2(dr, dz), turn = old === null ? 0 : Math.abs(way - old); old = way; sum += TAU * Math.max(r * Math.min(turn, 1), len * Math.abs(dz) / len); }
+        return sum;
+      }
       // From which heights on the surface is flatter than 45 degrees: [[from, to] ...] in mm. way 1: as seen from inside (the ceiling), -1: outside, below a bulge
       function flatParts(tab, way) {
         const { rz } = tab, out = []; let now = null; const step = 8;
@@ -234,30 +253,44 @@
       }
       // Is every edge used once each way, and has every triangle an area?
       function whole(mesh) {
-        const { pts, tri } = mesh, n = tri.length, V = pts.length / 3; if (!n) return false; let size = 1; while (size < 2 * n) size *= 2;
-        const keys = new Float64Array(size).fill(-1), count = new Int8Array(size), slot = key => { let h = (key * 0.6180339887498949) % 1; h = Math.floor(h * size); while (keys[h] !== -1 && keys[h] !== key) h = (h + 1) & (size - 1); keys[h] = key; return h; };
+        const { pts, tri } = mesh, n = tri.length, V = pts.length / 3; if (!n) return false;
+        // the edges of each corner to corners with a higher number, as a short list: other end, and which ways the edge was used (1 up, 2 down)
+        const first = new Int32Array(V).fill(-1), next = new Int32Array(n), other = new Int32Array(n), ways = new Uint8Array(n); let count = 0;
         for (let t = 0; t < n; t += 3) {
-          const c = [tri[t], tri[t + 1], tri[t + 2]]; if (c[0] === c[1] || c[1] === c[2] || c[0] === c[2] || flatTri(pts, c[0], c[1], c[2])) return false;
-          for (let j = 0; j < 3; j++) { const p = c[j], q = c[(j + 1) % 3], way = p < q ? 1 : 16, h = slot(p < q ? p * V + q : q * V + p); if (count[h] & way) return false; count[h] |= way; }
+          const a = tri[t], b = tri[t + 1], c = tri[t + 2]; if (a === b || b === c || a === c || flatTri(pts, a, b, c)) return false;
+          for (let j = 0; j < 3; j++) {
+            const p = j === 0 ? a : j === 1 ? b : c, q = j === 0 ? b : j === 1 ? c : a, up = p < q, lo = up ? p : q, hi = up ? q : p, way = up ? 1 : 2; let e = first[lo]; while (e >= 0 && other[e] !== hi) e = next[e];
+            if (e < 0) { e = count++; other[e] = hi; ways[e] = way; next[e] = first[lo]; first[lo] = e; } else { if (ways[e] & way) return false; ways[e] |= way; }
+          }
         }
-        for (let h = 0; h < size; h++) if (count[h] !== 0 && count[h] !== 17) return false;
+        for (let e = 0; e < count; e++) if (ways[e] !== 3) return false;
         return true;
       }
       const flatTri = (pts, i, j, m) => { const a = 3 * i, b = 3 * j, c = 3 * m, ux = pts[b] - pts[a], uy = pts[b + 1] - pts[a + 1], uz = pts[b + 2] - pts[a + 2], vx = pts[c] - pts[a], vy = pts[c + 1] - pts[a + 1], vz = pts[c + 2] - pts[a + 2]; return ux * vy === uy * vx && uz * vx === ux * vz && uy * vz === uz * vy; };
+      // Three corners that fall in one straight line on the whole thousandths: the middle one goes into the edge of the triangle beside it. The shape stays exactly the same
+      function mend(mesh) {
+        const { pts, tri } = mesh, long = (i, j) => (pts[3 * i] - pts[3 * j]) ** 2 + (pts[3 * i + 1] - pts[3 * j + 1]) ** 2 + (pts[3 * i + 2] - pts[3 * j + 2]) ** 2;
+        for (let round = 0; round < 4; round++) {
+          const flat = new Map(), V = pts.length / 3; for (let t = 0; t < tri.length; t += 3) if (flatTri(pts, tri[t], tri[t + 1], tri[t + 2])) { const len = [0, 1, 2].map(i => long(tri[t + (i + 1) % 3], tri[t + (i + 2) % 3])), i = len.indexOf(Math.max(...len)); flat.set(tri[t + (i + 2) % 3] * V + tri[t + (i + 1) % 3], [t, i]); }
+          if (!flat.size) return; const done = new Set();
+          for (let u = 0; u < tri.length; u += 3) for (let j = 0; j < 3; j++) { const hit = flat.get(tri[u + (j + 1) % 3] * V + tri[u + (j + 2) % 3]); if (!hit || done.has(u) || done.has(hit[0]) || hit[0] === u) continue; const [t, i] = hit, a = tri[t + i], b = tri[t + (i + 1) % 3], c = tri[t + (i + 2) % 3], d = tri[u + j]; if (a === d) continue; tri[t] = a; tri[t + 1] = b; tri[t + 2] = d; tri[u] = a; tri[u + 1] = d; tri[u + 2] = c; done.add(u); done.add(t); }
+        }
+      }
       const volumeOf = ({ pts, tri }) => { let sum = 0; for (let t = 0; t < tri.length; t += 3) { const a = 3 * tri[t], b = 3 * tri[t + 1], c = 3 * tri[t + 2]; sum += pts[a] * (pts[b + 1] * pts[c + 2] - pts[c + 1] * pts[b + 2]) - pts[a + 1] * (pts[b] * pts[c + 2] - pts[c] * pts[b + 2]) + pts[a + 2] * (pts[b] * pts[c + 1] - pts[c] * pts[b + 1]); } return sum / 6 / P3D_UNIT ** 3; };
 
+      const neat = v => (v < 0.01 ? Math.ceil(v * 2000 - 1e-6) / 2000 : Math.ceil(v * 200 - 1e-6) / 200);      // 0.0025, 0.003 ... 0.015, 0.02
       function make(P, V, width) {
-        const asked = V.tol > 0 ? +V.tol : 0.02, rest = TOLS.filter(one => one > asked * 1.01), tries = [[asked, asked < 0.004 ? 2e6 : asked < 0.012 ? 1e6 : 4e5], ...rest.map(one => [one, one < 0.012 ? 1e6 : 4e5]), [Math.max(asked, 0.02), 2e6]]; const keep = {}; let last = null;
-        for (const [tol, most] of tries) {
-          const got = build(P, V, width, tol, most, keep); if (got.again) { last = got; continue; }
-          if (tol > asked * 1.01 && !got.none) got.notes.push(`This precision is too fine for this drawing. The curves are now at most ${I18N.num(tol)} mm off.`);
-          return got;
-        }
+        // About a million triangles (in colours, with a body for each, seven tenths of it) take ten seconds and are what a browser and a slicer still handle well. How many there will be is known before they are made (see `load`),
+        // so that a precision that is too fine gives way to the finest one that fits. A pattern so dense that its outlines alone are too many gets the usual precision
+        const asked = V.tol > 0 ? +V.tol : 0.02, goal = asked >= 0.012 ? 4e5 : V.kind === 'colours' ? 7e5 : 1e6, worst = Math.max(asked, 0.02), top = asked < 0.012 ? worst : 2 * asked, keep = {}; let last = null, tol = asked;
+        const tries = (tol, most, goal) => { const got = build(P, V, width, tol, most, goal, keep); if (got.again) { last = got; return null; } if (tol > asked * 1.01 && !got.none) got.notes.push(s => `This precision is too fine for this drawing. The curves are now at most ${I18N.num(+(tol * Math.max(s.x, s.y, s.z)).toFixed(4))} mm off.`); return got; };
+        for (let i = 0; i < 6 && tol <= top * 1.001; i++) { const got = tries(tol, 1.5 * goal, goal); if (got) return got; tol = neat(last.tol || 1.5 * tol); }
+        for (const tol of [worst, 2 * worst, 4 * worst]) { const got = tries(tol, 2e6, Infinity); if (got) return got; }
         return { none: last && last.lines ? 'This pattern has too many lines for this size. Fewer repeats in each section help.' : 'This drawing did not give a closed body. A slightly different size or line width often helps.' };
       }
 
-      function build(P, V, width, tol, most, keep) {
-        const num = v => I18N.num(+v.toFixed(1)), exact = v => I18N.num(+v.toFixed(2)), kind = V.kind || 'lines', open = kind === 'open', tiles = kind === 'tiles', colour = kind === 'colours', part = V.do_part === 'part', limit = V.thin > 0 ? +V.thin : 0.8, thin = limit + 0.7 * tol, notes = [], warn = text => notes.push({ text, kind: 'warn' }), raised = [];
+      function build(P, V, width, tol, most, goal, keep) {
+        const num = v => I18N.num(+v.toFixed(1)), exact = v => I18N.num(+v.toFixed(2)), kind = V.kind || 'lines', open = kind === 'open', tiles = kind === 'tiles', colour = kind === 'colours', part = V.do_part === 'part', limit = V.thin > 0 ? +V.thin : 0.8, thin = limit + 0.7 * tol, notes = [], warn = text => notes.push(typeof text === 'function' ? s => ({ text: text(s), kind: 'warn' }) : { text, kind: 'warn' }), raised = [], least3 = s => Math.min(s.x, s.y, s.z);      // (notes with a measure in them follow the output size s)
         // what is asked thinner than the limit gets the limit, and a hair more, so that it also holds after the curves have become straight edges
         const least = (key, name) => { const v = +V[key]; if (v < limit - 1e-9) raised.push(name); return Math.max(v, thin); };
         const C = curveOf(P), line = least('do_line', 'lines'), lower = Math.min(line, Math.max(thin, +V.do_low || 0)), rise = open ? 0 : Math.max(0.05, +V.do_rise), fill = colour ? Math.max(0.05, +V.do_fill) : 0, D = Math.max(rise, fill), foot = Math.max(0, +V.do_foot || 0), way = open ? 'shell' : part && V.do_in === 'solid' ? 'tent' : V.do_in || 'tent';
@@ -267,7 +300,7 @@
         const Z = VLTDOME.sizes(P), hole = P.top === 'none' || (open && P.top === 'plain'), round = P.n * P.k, span = P.k * Z.unit * a, end = (hole && way !== 'solid' ? Z.sTop : C.L) * a, shut = hole && way === 'solid';
         const topOpen = hole && !shut; let outer = null, inner = null, base = moved(C, a, 0, end, topOpen);
         if (D > 0) { outer = moved(C, a, D, end, topOpen); if (!outer.ok) return { none: 'The relief is too high for the bend of this dome. Make it lower or the print larger.' }; } else outer = base;
-        if (way !== 'solid') { const wish = wall; for (let i = 0; i < 60; i++) { inner = wall < 0.7 * a ? moved(C, a, -wall, end, topOpen) : { ok: false }; if (inner.ok && inner.rz[0] > 0.3 * wall && (!topOpen || inner.rz[2 * TABLE] > 0.3 * outer.rz[2 * TABLE])) break; inner.ok = false; wall *= 0.93; } if (!inner.ok || wall < limit) return { none: 'This is too small for walls and lines this thick. Make the print larger.' }; if (wall < wish - 1e-9) warn(`The wall is ${exact(wall)} mm thick: a thicker one would not fit inside this dome.`); }
+        if (way !== 'solid') { const wish = wall; for (let i = 0; i < 60; i++) { inner = wall < 0.7 * a ? moved(C, a, -wall, end, topOpen) : { ok: false }; if (inner.ok && inner.rz[0] > 0.3 * wall && (!topOpen || inner.rz[2 * TABLE] > 0.3 * outer.rz[2 * TABLE])) break; inner.ok = false; wall *= 0.93; } if (!inner.ok || wall < limit) return { none: 'This is too small for walls and lines this thick. Make the print larger.' }; if (wall < wish - 1e-9) { const made = wall; warn(s => `The wall is ${exact(made * least3(s))} mm thick: a thicker one would not fit inside this dome.`); } }
         if (way === 'tent') inner = tableOf(tent(inner, topOpen));
         const edge = tol * 0.55, rho = C.L * a, top3 = surface(outer, rho), turn = part ? 0 : P.yaw * DEG - Math.PI / 2, angle = TAU / P.n;
 
@@ -281,7 +314,7 @@
         else { frame1 = star ? Z.sTop + (tiles ? w1 / 2 / a : -w1 / 2 / a) : null; high = Z.sTop; }
         if (high <= low) return { none: 'This is too small for walls and lines this thick. Make the print larger.' };
         const g = { C, a, half, kind, span, part, low, high, tol, gap: Math.max(+V.do_gap || 0, tiles || colour ? thin : 0), thin, smooth: 0.05, side: s => (tiles ? rim(s) + half(s) : rim(s) - half(s)), colour };
-        const made = keep.made || (keep.made = pieces(P, g));      // (the same for every try)
+        if (tol > 2.5 * keep.tol) keep.made = null; if (!keep.made) { keep.made = pieces(P, g); keep.tol = tol; keep.cut = false; } const made = keep.made;      // (the same for every try with about this precision)
         if (made.tooMany) return { again: true, lines: true }; if (made.none) return made;
         if (part && !keep.cut) made.list.forEach(one => { one.loops.forEach(ring => ring.forEach(p => { p[0] = Math.max(1e-6, Math.min(span - 1e-6, p[0])); })); });
 
@@ -296,15 +329,26 @@
         const areas = new Map(), roleCol = new Map(), pal = PALETTES[state.illumination] || null, tint = colour ? VLTDOME.tintOf(P, pal) : null, colOf = role => { if (!roleCol.has(role)) roleCol.set(role, role >= 0 && tint ? VLT.hexOf(tint(role)) : BARE); return roleCol.get(role); };
         const flat = []; made.list.forEach(one => { const rings = one.loops.map(settle); if (!rings[0]) return; const area = rings.reduce((sum, ring) => sum + (ring ? mkArea(ring) : 0), 0), col = colOf(one.role); if (area <= 0.002) return; areas.set(col, (areas.get(col) || 0) + area); flat.push({ rings: rings.filter(Boolean), col }); });
         // rings round the whole dome have their corners at the same angles, four of them on the axes of the box
-        const steps = r => { let n = 8; while (r * (1 - Math.cos(Math.PI / n)) > edge) n += 4; return n; }, big = steps(Math.max(outer.rz[0], base.rz[0])), circle = (d, n) => [...Array(part ? n + 1 : n)].map((_, i) => { const t = part ? angle * i / n : TAU * i / n; return put(d * Math.cos(t), d * Math.sin(t)); });
+        const steps = (r, off) => { let n = 8; while (r * (1 - Math.cos(Math.PI / n)) > (off || edge)) n += 4; return n; }, big = steps(Math.max(outer.rz[0], base.rz[0])), circle = (d, n) => [...Array(part ? n + 1 : n)].map((_, i) => { const t = part ? angle * i / n : TAU * i / n; return put(d * Math.cos(t), d * Math.sin(t)); });
         const nBase = part ? Math.max(3, Math.ceil(big / P.n)) : big, nTop = topOpen ? (part ? Math.max(3, Math.ceil(steps(outer.rz[2 * TABLE]) / P.n)) : steps(outer.rz[2 * TABLE])) : 0;
         // a side of a section: lengths from the base to the top, near enough together for the curve in this table
-        const along = (tab, scale) => { const q = i => [tab.rz[2 * i], tab.rz[2 * i + 1]], out = [], add = (i, j) => { const p = q(i), w = q(j); let far = 0; for (let m = 1; m < 4; m++) { const o = q(Math.round(i + (j - i) * m / 4)); far = Math.max(far, mkSegDist(o[0], o[1], p[0], p[1], w[0], w[1])); } if (j - i > 4 && (far > edge || j - i > TABLE / 4)) { const mid = (i + j) >> 1; add(i, mid); add(mid, j); } else out.push(i); }; add(0, TABLE); out.push(TABLE); return out.map(i => scale - tab.end * i / TABLE); };
-        const rings = {}, border = (tab, scale) => {      // the edge of the plate: { base, top, one, two: corners along both sides, from the base to the top, edge: loops }
+        const along = (tab, scale, off) => { const q = i => [tab.rz[2 * i], tab.rz[2 * i + 1]], out = [], add = (i, j) => { const p = q(i), w = q(j); let far = 0; for (let m = 1; m < 4; m++) { const o = q(Math.round(i + (j - i) * m / 4)); far = Math.max(far, mkSegDist(o[0], o[1], p[0], p[1], w[0], w[1])); } if (j - i > 4 && (far > off || j - i > TABLE / 4)) { const mid = (i + j) >> 1; add(i, mid); add(mid, j); } else out.push(i); }; add(0, TABLE); out.push(TABLE); return out.map(i => scale - tab.end * i / TABLE); };
+        const rings = {}, border = (tab, scale, off) => {      // the edge of the plate: { base, top, one, two: corners along both sides, from the base to the top, edge: loops }
           const b = circle(scale, nBase), t = nTop ? circle(scale - tab.end, nTop) : []; if (!part) return { base: b, top: t, edge: nTop ? [b, t.slice().reverse()] : [b] };
-          const list = along(tab, scale).slice(1, -1), one = list.map(d => put(d, 0)), two = list.map(d => put(d * Math.cos(angle), d * Math.sin(angle))), tip = nTop ? null : put(0, 0); return { base: b, top: nTop ? t : [tip], one: [b[0], ...one, nTop ? t[0] : tip], two: [b[nBase], ...two, nTop ? t[nTop] : tip], edge: [[...b, ...two, ...(nTop ? t.slice().reverse() : [tip]), ...one.slice().reverse()]] };
+          const list = along(tab, scale, off || edge).slice(1, -1), one = list.map(d => put(d, 0)), two = list.map(d => put(d * Math.cos(angle), d * Math.sin(angle))), tip = nTop ? null : put(0, 0); return { base: b, top: nTop ? t : [tip], one: [b[0], ...one, nTop ? t[0] : tip], two: [b[nBase], ...two, nTop ? t[nTop] : tip], edge: [[...b, ...two, ...(nTop ? t.slice().reverse() : [tip]), ...one.slice().reverse()]] };
         };
         rings.out = border(outer, rho);
+        // the inside has no pattern: rings with triangles between them, from the base to the top
+        const hoops = (tab, scale, sides) => {
+          const off = tol * 0.45, own = surface(tab, scale), list = along(tab, scale, off), last = list.length - 1, tri = [], o = new Float64Array(3); let from = part ? sides.base : [...sides.base, sides.base[0]];
+          for (let i = 1; i <= last; i++) {
+            let to; if (i === last) to = part ? (nTop ? sides.top : [sides.one[i]]) : nTop ? [...sides.top, sides.top[0]] : [put(0, 0)];
+            else { own.at(list[i], 0, o); let n = steps(o[0], off); if (part) { n = Math.max(1, Math.ceil(n / P.n)); to = [sides.one[i]]; for (let k = 1; k < n; k++) to.push(put(list[i] * Math.cos(angle * k / n), list[i] * Math.sin(angle * k / n))); to.push(sides.two[i]); } else { to = circle(list[i], n); to.push(to[0]); } }
+            const n = from.length - 1, m = to.length - 1; for (let j = 0, k = 0; j < n || k < m;) { if (j < n && (k >= m || (j + 1) * m <= (k + 1) * n)) { tri.push(from[j], from[j + 1], to[k]); j++; } else { tri.push(from[j], to[k + 1], to[k]); k++; } }
+            from = to;
+          }
+          return tri;
+        };
         // what is raised without being a piece: the ring at the base, the middle of the crown, the sides of a section
         const frame = []; let lineEdge = rings.out.edge;
         if (tiles) {
@@ -323,12 +367,16 @@
         /* ---- triangles ---- */
         const x2 = i => X[i] / GRID, y2 = i => Y[i] / GRID, farTop = top3.byNumber(X, Y); let count = 2 * X.length;       // (the walls are two triangles for each corner)
         const area = loops => { let tri = p3dFill(X, Y, loops); if (!tri) return null; tri = fine(X, Y, tri, farTop, edge, !part && !topOpen, most - count); if (tri) count += tri.length / 3; return tri; }, back = ids => ids.slice().reverse();
+        // how many triangles this will be, before they are made: four for each corner of an outline, and more the stronger the surface bends
+        // (0.55, 2 and 0.45 were found from many domes: the count is right to about a quarter)
+        const load = { rims: X.length, bend: bendOf(outer) / (part ? P.n : 1) }, guess = t => { const rims = 4 * load.rims * (tol / t) ** 0.4, bend = load.bend / t / 0.55; return rims + (open ? 0.45 : 1) * 0.55 * bend * bend / (bend + 2 * rims); }; load.guess = guess(tol);
+        if (load.guess > goal) { let t = tol; while (t < 0.5 && guess(t) > goal) t *= 1.04; keep.cut = true; return { again: true, tol: Math.max(t, tol * 1.02) }; }
         keep.cut = true; if (4 * X.length > most) return { again: true };
         const lineTri = area(lineEdge.concat(todo.flatMap(one => one.ids.map(back)))); if (!lineTri) return { again: true };
         const frameTri = tiles ? area(rings.out.edge.concat(lineEdge.map(back))) : null; if (tiles && !frameTri) return { again: true };
         const toneTri = open ? [] : names.map((_, tone) => { const own = todo.filter(one => one.tone === tone).flatMap(one => one.ids); return own.length ? area(own) : []; }); if (toneTri.some(one => !one)) return { again: true };
         let inTri = null; const rhoIn = inner && !open ? inner.end + (topOpen ? Math.max(0.5, inner.rz[2 * TABLE]) : 0) : rho, in3 = inner ? surface(inner, rhoIn) : null;
-        if (inner && !open) { rings.in = border(inner, rhoIn); inTri = p3dFill(X, Y, rings.in.edge); if (inTri) inTri = fine(X, Y, inTri, in3.byNumber(X, Y), edge, !part && !topOpen, most - count); if (!inTri) return { again: true }; } else rings.in = rings.out;
+        if (inner && !open) { rings.in = border(inner, rhoIn, tol * 0.45); inTri = hoops(inner, rhoIn, rings.in); } else rings.in = rings.out;
 
         /* ---- the body ---- */
         const base3 = surface(base, rho), s0 = new Float64Array(3), s1 = new Float64Array(3), lift = Math.round(foot * P3D_UNIT);
@@ -370,7 +418,7 @@
         const single = shell(open ? null : pieceLevel, null); if (!single) return { again: true };
         const bodies = colour ? [{ name: 'Dome with raised lines', col: BODY, mesh: shell(0, [fill]) }] : [{ name: open ? 'Open dome' : 'Dome', col: BODY, mesh: single }];
         if (colour) names.forEach((col, tone) => { if (toneTri[tone].length) bodies.push({ name: 'Coloured pieces', col, mesh: colourBody(tone) }); });
-        const all = [...new Set([single, ...bodies.map(one => one.mesh)])]; if (all.some(one => !one || !whole(one))) return { again: true, open: true };
+        const all = [...new Set([single, ...bodies.map(one => one.mesh)])]; all.forEach(one => { if (one) mend(one); }); if (all.some(one => !one || !whole(one))) return { again: true, open: true };
         // a section lies on its flat side: the axis along the bed, the way round the dome upwards
         if (part) all.forEach(({ pts }) => { for (let i = 0; i < pts.length; i += 3) { const x = pts[i], y = pts[i + 1]; pts[i] = pts[i + 2]; pts[i + 1] = x; pts[i + 2] = y; } });
         const lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity]; for (let i = 0; i < single.pts.length; i++) { const v = single.pts[i], j = i % 3; if (v < lo[j]) lo[j] = v; if (v > hi[j]) hi[j] = v; }
@@ -378,20 +426,20 @@
         const size = hi.map((v, i) => (v - lo[i]) / P3D_UNIT);
 
         /* ---- the words ---- */
-        if (part) { notes.unshift(`Print this section ${P.n} times and glue the sides together: the dome becomes ${num(width)} mm wide and ${num(outer.rz[2 * TABLE + 1] + foot)} mm high.`); if (P.n < 8) warn('The section lies on one of its flat sides. With fewer than 8 sections its upper part leans over more than 45 degrees and needs supports.'); else notes.push('The section lies on one of its flat sides and needs no supports.'); }
+        if (part) { const high = outer.rz[2 * TABLE + 1] + foot; notes.unshift(s => (Math.abs(s.y / s.z - 1) > 0.002 ? { text: 'Stretched more one way than the other, the sides of the sections no longer meet. Keep the proportions.', kind: 'warn' } : `Print this section ${P.n} times and glue the sides together: the dome becomes ${num(width * s.y)} mm wide and ${num(high * s.x)} mm high.`)); if (P.n < 8) warn('The section lies on one of its flat sides. With fewer than 8 sections its upper part leans over more than 45 degrees and needs supports.'); else notes.push('The section lies on one of its flat sides and needs no supports.'); }
         else if (way === 'solid') notes.push('Solid inside, so the inside needs no supports. In the slicer, 10 to 15% infill is enough.');
-        else if (way === 'tent') notes.push('The wall becomes thicker towards the top, so that the inside needs no supports. In the slicer, 10 to 15% infill is enough.');
-        else { const hang = flatParts(inner, 1); hang.forEach(one => { if (one[0] < 0.6) warn('This dome is flatter than 45 degrees all over: it needs supports inside, from the bed up.'); else if (one[1] > inner.rz[2 * TABLE + 1] - 1) warn(`From a height of ${num(one[0] + foot)} mm up the inside is flatter than 45 degrees. Switch on supports for it.`); else warn(`Between ${num(one[0] + foot)} and ${num(one[1] + foot)} mm the inside is flatter than 45 degrees. Switch on supports for it.`); }); if (!hang.length) notes.push('The inside is steep enough everywhere: no supports are needed.'); }
-        if (!part && C.wide > 1.0001) { const under = flatParts(outer, -1); if (under.length) warn(`Below its widest place the outside leans out by more than 45 degrees, up to a height of ${num(under[under.length - 1][1] + foot)} mm. It needs supports there.`); else notes.push('Below its widest place the outside leans out, but not so much that it needs supports.'); }
-        if (raised.includes('lines')) warn(`The lines are made ${exact(limit)} mm wide, the thinnest wall you allow.`);
-        if (raised.includes('wall')) warn(`The wall is made ${exact(limit)} mm thick, the thinnest wall you allow.`);
-        if (lower < line - 1e-9 && line * C.at(Z.sTop)[0] / C.wide < lower) notes.push(`Towards the top the lines become narrower with the pattern, down to ${exact(lower)} mm.`);
+        else if (way === 'tent') notes.push(s => (s.z < 0.98 * Math.max(s.x, s.y) ? { text: 'Made lower in proportion, the inside is now flatter than 45 degrees and may need supports.', kind: 'warn' } : 'The wall becomes thicker towards the top, so that the inside needs no supports. In the slicer, 10 to 15% infill is enough.'));
+        else { const hang = flatParts(inner, 1); hang.forEach(one => { if (one[0] < 0.6) warn('This dome is flatter than 45 degrees all over: it needs supports inside, from the bed up.'); else if (one[1] > inner.rz[2 * TABLE + 1] - 1) warn(s => `From a height of ${num((one[0] + foot) * s.z)} mm up the inside is flatter than 45 degrees. Switch on supports for it.`); else warn(s => `Between ${num((one[0] + foot) * s.z)} and ${num((one[1] + foot) * s.z)} mm the inside is flatter than 45 degrees. Switch on supports for it.`); }); if (!hang.length) notes.push('The inside is steep enough everywhere: no supports are needed.'); }
+        if (!part && C.wide > 1.0001) { const under = flatParts(outer, -1); if (under.length) warn(s => `Below its widest place the outside leans out by more than 45 degrees, up to a height of ${num((under[under.length - 1][1] + foot) * s.z)} mm. It needs supports there.`); else notes.push('Below its widest place the outside leans out, but not so much that it needs supports.'); }
+        if (raised.includes('lines')) warn(s => `The lines are made ${exact(limit * least3(s))} mm wide, the thinnest wall you allow.`);
+        if (raised.includes('wall')) warn(s => `The wall is made ${exact(limit * least3(s))} mm thick, the thinnest wall you allow.`);
+        if (lower < line - 1e-9 && line * C.at(Z.sTop)[0] / C.wide < lower) notes.push(s => `Towards the top the lines become narrower with the pattern, down to ${exact(lower * least3(s))} mm.`);
         const times = part ? 1 : P.n; if (made.drops) notes.push(open ? `Openings too narrow to stay open, now filled: ${made.drops * times}` : tiles || colour ? `Pieces too narrow to print, left out: ${made.drops * times}` : `Spaces too narrow to stay open, now filled: ${made.drops * times}`);
         if (!todo.length) warn('With lines this wide no space is left between them. Make the print larger or the lines narrower.');
         if (made.ties) notes.push(`Bars added so that no part falls out: ${made.ties * times}`); if (made.loose) warn(`Small parts that touch nothing, left out: ${made.loose * times}`);
         if (topOpen) notes.push('The crown is left open: a round opening with a ring round it.');
         if (colour) notes.push(`Filaments needed: ${bodies.length}. One is for the dome with its lines, the others for the colours of the pieces.`);
-        return { W: size[0], D: size[1], H: size[2], volume: volumeOf(single), bodies, single, notes, info: { a, tol, wall, foot, lower, line, rise, fill, D, C, pieces: todo.length, times, outer, inner, base, way, topOpen, lineTri: lineTri.length / 3, turn, angle, thin: limit, axis: part ? null : [-lo[0] / P3D_UNIT, -lo[1] / P3D_UNIT], X, Y, todo, rho } };
+        return { W: size[0], D: size[1], H: size[2], volume: volumeOf(single), bodies, single, notes, info: { load, a, tol, wall, foot, lower, line, rise, fill, D, C, pieces: todo.length, times, outer, inner, base, way, topOpen, lineTri: lineTri.length / 3, turn, angle, thin: limit, axis: part ? null : [-lo[0] / P3D_UNIT, -lo[1] / P3D_UNIT], X, Y, todo, rho } };
       }
       return { make, curveOf, moved, whole, volumeOf };
     })();
