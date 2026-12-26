@@ -73,6 +73,17 @@ module.exports = ({ run, need, near, print }) => {
     need(`${shape}: one outline, in the page`, f.loops === 1 && f.far < 45.01 && f.far > 44.5, js(f)); near(`${shape}: filled with closed pieces`, f.area / f.want, 1, 0.004);
     meet(`cut to ${shape}`, 'formFit', { shape, points: 7, pSize: 70, pTurn: 11, pX: 3 });
   }
+  /* change and fit together: colour reaches every corner of the shape */
+  for (const plate of ['islamic-penrose-P3', 'islamic-ammann-beenker', 'islamic-hat', 'islamic-periodic-4.8.8']) for (const [vary, fit] of [[{ sizeTo: 300 }, { shape: 'heart' }], [{ dir: 'out', sizeTo: 40, turn: 60 }, { shape: 'square', wide: 130 }], [null, { shape: 'star', pSize: 50, pX: 10 }]]) {
+    const got = run(`(() => { FT.off(); FT.plate(${js(plate)}); ${vary ? `FT.set('formVary', ${js(vary)});` : ''} FT.set('formFit', ${js(fit)}); const fills = FT.ops().filter(op => op.t === 'fill').map(op => mkLoops(op.d, 0.02)).map(loops => ({ loops, box: mkBox(loops) })), shape = mkLoops(fmFitShape(fxParams('formFit'), 45).d, 0.02); let spots = 0, bare = 0;
+      for (let x = -70; x <= 70; x += 1.7) for (let y = -70; y <= 70; y += 1.7) { if (!mkWind(shape, x, y)) continue; spots++; if (!fills.some(f => x >= f.box.x0 && x <= f.box.x1 && y >= f.box.y0 && y <= f.box.y1 && mkWind(f.loops, x, y))) bare++; } return [spots, bare]; })()`);
+    need(`${plate} ${js(vary)} ${js(fit)}: no bare place in the shape`, got[0] > 300 && got[1] <= got[0] * 0.004, js(got));
+  }
+  /* and a shape that needs more of the pattern keeps what the other effects did */
+  for (const plate of ['islamic-penrose-P3', 'islamic-periodic-4.8.8']) for (const [other, vals] of [['formVary', { dir: 'out', sizeTo: 40, turn: 60 }], ['formBend', { how: 'wave' }], ['formBend', { how: 'ring' }]]) for (const fit of [{ shape: 'square', wide: 130 }, { shape: 'heart', pSize: 50 }]) {
+    const curved = run(`(() => { FT.off(); FT.plate(${js(plate)}); FT.set(${js(other)}, ${js(vals)}); FT.set('formFit', Object.assign({ edge: false }, ${js(fit)})); return FT.ops().filter(op => op.t === 'stroke').reduce((sum, op) => sum + op.d.filter(o => o[0] === 'C').length, 0); })()`);
+    need(`${plate} ${js(vals)} ${js(fit)}: its lines are still bent`, curved > 50, curved);
+  }
   /* letters, drawn and read outlines */
   for (const [text, loops] of [['A', 2], ['8', 3], ['Guy', 3], ['Ñé', 5]]) {
     const f = run(`(() => { FT.off(); FT.plate('islamic-periodic-4.8.8'); FT.set('formFit', { shape: 'text', text: ${js(text)}, pSize: 60 }); const made = fmFitShape(fxParams('formFit'), 45), all = mkLoops(made.d, 0.01); return Object.assign(FT.faces(), { loops: all.length, want: all.reduce((s, pts) => s + Math.max(0, mkArea(pts)), 0) }); })()`);   // with the holes, which are closed pieces too

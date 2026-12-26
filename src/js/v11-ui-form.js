@@ -559,10 +559,10 @@
       if (!info.last) return ops;
       const made = fmVaryMap(P, info.R), { map, moves } = made, wide = !fmBands() ? made.wide : moves ? fmGrow(map) : null, bent = state.fx.formBend && state.fx.formBend.on, fit = state.fx.formFit && state.fx.formFit.on;
       if (!moves) return wide ? ops.flatMap(op => (op.t === 'stroke' && !info.isGuide(op) ? fmApply([op], { map, wide }) : [op])) : ops;
-      const cell = !bent && (P.keep || fit) ? fmCell(info, ops) : null, edge = P.keep && !bent && !fit;
+      const cell = !bent && (P.keep || fit) ? fmCell(info, ops) : null, edge = (P.keep || fit) && !bent;
       if (cell || (edge && state.mode === 'guided' && (currentPattern() || {}).islamic && !currentPattern().single)) {
         const outline = fmOutline(ops), region = fit ? null : fmRegion(outline), reach = fit ? fmFitReach(fxParams('formFit'), info.R) : Math.max(...region.loops.flat().map(p => Math.hypot(p[0], p[1])));
-        const out = cell ? fmApply(cell.ops, { shifts: fmPlaces(cell, map, 0, 0, reach), map, wide, region }) : fmApply(fmWide(info, ops, Math.max(info.R * 1.02, fmNeed(map, info.R)), false), { map, wide, region });
+        const out = cell ? fmApply(cell.ops, { shifts: fmPlaces(cell, map, 0, 0, reach), map, wide, region }) : fmApply(fmWide(info, ops, Math.max(info.R * 1.02, fmNeed(map, reach)), false), { map, wide, region });
         return P.edge && !fit ? out.concat(fmInk(outline, P.edgeW)) : out;
       }
       const out = fmApply(fmTrim(ops.filter(op => !info.isGuide(op)), P.edge), { map, wide });
@@ -719,7 +719,7 @@
         cut = net.flatMap(s => [s.pts, ...s.holes]).flatMap(pts => fmPoly(pts)); if (!cut.length) return [];
       }
       const region = fmRegion(cut); if (!region) return ops;
-      const src = cell ? null : fmWide(info, ops, P.cover ? reach : 0, false), out = fmApply(cell ? cell.ops : src, { shifts: cell ? fmPlaces(cell, map, 0, 0, P.out ? info.R * 1.5 : Math.max(...region.loops.flat().map(p => Math.hypot(p[0], p[1])))) : null, map: still ? null : map, wide: grow, region });
+      const src = cell ? null : fmWide(info, ops, P.cover && !before ? reach : 0, false), out = fmApply(cell ? cell.ops : src, { shifts: cell ? fmPlaces(cell, map, 0, 0, P.out ? info.R * 1.5 : Math.max(...region.loops.flat().map(p => Math.hypot(p[0], p[1])))) : null, map: still ? null : map, wide: grow, region });
       if (P.edge) {
         out.push(fmInk(shape.d, P.edgeW));
         if (P.out) out.push(fmInk(outline, P.edgeW));
