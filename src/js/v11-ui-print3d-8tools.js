@@ -143,3 +143,4 @@
       ]),
       make: tlMosaic
     };
+    ptWays();      // the twisted vase and the ball run, from -8paths, which is read before the files they build on

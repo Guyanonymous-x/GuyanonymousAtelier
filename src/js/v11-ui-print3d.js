@@ -663,7 +663,7 @@
     makeTab({
       id: 'print3d', name: '3D print', order: 24.7,
       build(host, ctx) {
-        const K = P3D_KEPT, thing = p3dThing(), sheet = !!thing && !!thing.sheet, ways = sheet || state.mode === 'paper' ? [] : Object.keys(P3D_WAYS), VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
+        const K = P3D_KEPT, thing = p3dThing(), sheet = !!thing && !!thing.sheet, ways = sheet || state.mode === 'paper' ? [] : Object.keys(P3D_WAYS).filter(way => !P3D_WAYS[way].suits || P3D_WAYS[way].suits()), VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
         const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet && !thing.sheet.n ? 'This solid for a 3D printer, as STL or 3MF.' : sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : thing ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or give the flat drawing depth.' : 'The drawing as a solid body for a 3D printer: in flat relief, with shaped pieces, or bent round to a lampshade, vase, ring or bowl.'; host.appendChild(intro);
         const box = document.createElement('div'); host.appendChild(box);
         let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not

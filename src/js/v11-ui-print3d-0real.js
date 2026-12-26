@@ -40,6 +40,7 @@
      *     name     the words in the list "Shape". The list "How it is made" (kinds) stands under it
      *     settings(P, kind)            only the settings of that kind; without a kind all of them (a setting is for the kinds in its list by, see fpOwn)
      *     size, span, wide             may be functions too; size(P, V) and span(V) get the values of the panel, so that each kind has its own measure
+     *     suits()                      optional: only offered for a drawing for which it is true. kinds may be a getter for the same reason
      *     make(P, V, width, ctx)       ctx.capture(opts) gives the drawing on screen. P is {}. A way that does not suit the drawing says why in none
      *
      * Here too: what both the flat drawing and the real shapes need: precision and thinnest wall (p3dLimits), the output size (p3dStretch, p3dSizeBox),
