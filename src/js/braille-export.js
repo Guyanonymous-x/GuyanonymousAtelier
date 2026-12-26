@@ -27,7 +27,7 @@
       else if (tpl.id === 'braille-checklist') words = brCheckRows(P2).filter(r => r.e).flatMap(r => [{ print: r.e[0], cells: r.e[1] }, { br: true }]);
       else if (tpl.id === 'braille-cell') words = 'abcdefghij'.split('').map(l => ({ print: l, cells: [BR_LET[l]] }));
       if (!words) return null;
-      const title = (P.heading && P.heading.trim()) || tpl.name.replace(/\s*\(.*\)$/, '');
+      const title = (P.heading && P.heading.trim()) || brSay(P2, tpl.name).replace(/\s*\(.*\)$/, '');
       const pages = tacPages(P2, title, tacWrap(words, cols), null);
       return { title, cols, rows, pages: tacBraillePages(P2, pages) };
     }
@@ -67,10 +67,12 @@
         <div id="brfmt-desc" class="text-xs bg-amber-950/40 border border-amber-500/30 rounded p-2 my-2"></div>
         ${hasText ? '' : '<div class="text-xs text-amber-300/80 mb-2">This sheet is a picture (lines, shapes, grids or cells drawn for touch). BRF and PEF hold braille text only, so raise it with the tactile graphics PDF or SVG.</div>'}
         <div id="brfmt-opts-text" class="space-y-1.5 text-xs">
-          <label class="flex items-center gap-2">Braille code
+          <div class="text-amber-100/80">${escapeXML(TX(brLangOf(P) === 'fr' ? 'French braille' : brLangOf(P) === 'es' ? 'Spanish braille' : 'English braille'))}</div>
+          <label class="${brLangOf(P) === 'en' ? 'flex' : 'hidden'} items-center gap-2">Braille code
             <select id="br-x-grade" class="pp-select" style="width:auto"><option value="g1">UEB grade 1 (every letter spelled out)</option><option value="g2">UEB grade 2 (with contractions)</option></select></label>
           <label class="flex items-center gap-2">Cells per line <input id="br-x-cols" type="number" class="num-box" min="10" max="44" value="40"> Lines per page <input id="br-x-rows" type="number" class="num-box" min="5" max="30" value="25"></label>
-          <div class="text-amber-100/60">40 cells × 25 lines suits most embossers on 11 × 11.5 inch braille paper. Layout follows BANA (braille page number at the bottom right). The built-in grade 2 covers the common contractions; check long texts with braille translation software.</div>
+          <div class="text-amber-100/60">40 cells × 25 lines suits most embossers on 11 × 11.5 inch braille paper. Layout follows BANA (braille page number at the bottom right).</div>
+          <div class="text-amber-100/60">${brLangOf(P) === 'en' ? 'The built-in grade 2 covers the common contractions; check long texts with braille translation software.' : 'A BRF file holds the same dots in every language: only its letters look strange when you open it as text.'}</div>
         </div>
         <div id="brfmt-opts-tac" class="space-y-1 text-xs">
           <label class="flex items-center gap-2"><input type="radio" name="brtac" value="pdf" checked> PDF, every page</label>

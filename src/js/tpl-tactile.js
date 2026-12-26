@@ -40,18 +40,18 @@
       });
       push(); return out;
     }
-    const tacNum = n => [BR.num].concat(String(n).split('').map(d => BR_LET['jabcdefghi'[+d]]));
+    const tacNum = (P, n) => brNumber(P, n);
     const tacCentre = (cells, cols) => new Array(Math.max(0, Math.floor((cols - cells.length) / 2))).fill(0).concat(cells);
     /* Pages of a text sheet: { kind: 'br', rows: [{ cells, print }], title, no } or { kind: 'print', lines, title }
        main: lines for the sheet; key: { br: lines, print: strings } or null */
     function tacPages(P, title, main, key) {
-      const G = tacGrid(P), g2 = P.grade === 'g2', out = [];
+      const G = tacGrid(P), g2 = brTwo(P), out = [];
       const usable = G.rows - (P.tPageNum ? 1 : 0);
       const flow = (ttl, lines) => {
         let rows = [];
         const start = () => { rows = []; out.push({ kind: 'br', rows, title: ttl }); };
         start();
-        tacWrap(brTranslate(ttl, g2), G.cols).forEach(l => rows.push({ cells: tacCentre(l.cells, G.cols), print: l.print, head: true }));
+        tacWrap(brTranslate(brSay(P, ttl), g2, brHow(P)), G.cols).forEach(l => rows.push({ cells: tacCentre(l.cells, G.cols), print: l.print, head: true }));
         rows.push({ cells: [] });
         lines.forEach((l, i) => {
           const gap = P.tDouble && i > 0 ? 1 : 0;
@@ -73,7 +73,7 @@
       const G = tacGrid(P);
       return pages.filter(p => p.kind === 'br').map(p => {
         const lines = p.rows.map(r => r.cells.slice(0, G.cols));
-        if (P.tPageNum) { while (lines.length < G.rows - 1) lines.push([]); const n = tacNum(p.no); lines.push(new Array(G.cols - n.length).fill(0).concat(n)); }
+        if (P.tPageNum) { while (lines.length < G.rows - 1) lines.push([]); const n = tacNum(P, p.no); lines.push(new Array(G.cols - n.length).fill(0).concat(n)); }
         return lines;
       });
     }
@@ -92,7 +92,7 @@
         if (P.tPrint && r.print && !r.head) g.text(r.print, A.x, Y - 0.4, { size: 2.1, c: '#a6a6a6' });
         if (r.cells.length) brCells(g, A.x, Y, r.cells.slice(0, G.cols), G.s, dot);
       });
-      if (P.tPageNum) { const n = tacNum(p.no); brCells(g, A.x + (G.cols - n.length) * q.cell, y0 + (G.rows - 1) * q.line, n, G.s, dot); }
+      if (P.tPageNum) { const n = tacNum(P, p.no); brCells(g, A.x + (G.cols - n.length) * q.cell, y0 + (G.rows - 1) * q.line, n, G.s, dot); }
       return `Real-size braille (NLS Specification 800): ${G.cols} cells × ${G.rows} lines${G.s > 1 ? ', jumbo' : ''}. ${BR_INFO(P)}. Emboss it from a BRF or PEF file, or print on swell paper and heat.`;
     }
     // a text sheet: drawing, page count and braille lines all come from the same pages
@@ -103,10 +103,11 @@
         { pages: P => pagesOf(P).pages.length, braille: P => { const { b, pages } = pagesOf(P), G = tacGrid(P); return { title: b.title, cols: G.cols, rows: G.rows, pages: tacBraillePages(P, pages) }; } });
     }
     const TAC_SETS = { aj: 'abcdefghij', kt: 'klmnopqrst', uz: 'uvwxyz', az: 'abcdefghijklmnopqrstuvwxyz' };
-    const tacSet = P => P.tGroup === 'own' ? (String(P.tLetters || '').toLowerCase().replace(/[^a-z]/g, '').split('').filter((c, i, a) => a.indexOf(c) === i).join('') || 'abc') : TAC_SETS[P.tGroup];
-    const TAC_GROUP = [pSel('tGroup', 'Letters', 'aj', [['aj', 'a to j (top two rows of dots)'], ['kt', 'k to t (a to j + dot 3)'], ['uz', 'u to z (k to t + dot 6, and w)'], ['az', 'a to z'], ['own', 'My own letters (below)']]), pText('tLetters', 'My own letters', 'abc')];
+    const tacSet = P => P.tGroup === 'az' ? brAbc(P) : P.tGroup === 'ac' ? (brLangOf(P) === 'en' ? TAC_SETS.az : brAcc(P)) : P.tGroup === 'own' ? ([...String(P.tLetters || '').toLowerCase().normalize('NFC')].filter(c => brLetter(P, c).length === 1).filter((c, i, a) => a.indexOf(c) === i).join('') || 'abc') : TAC_SETS[P.tGroup];
+    const TAC_GROUP = [...BR_CODE, pSel('tGroup', 'Letters', 'aj', [['aj', 'a to j (top two rows of dots)'], ['kt', 'k to t (a to j + dot 3)'], ['uz', 'u to z (k to t + dot 6, and w)'], ['az', 'a to z'], ['ac', 'Letters with accents (French and Spanish braille)'], ['own', 'My own letters (below)']]), pText('tLetters', 'My own letters', 'abc')];
+    const tacLet = (P, set) => Object.fromEntries([...set].map(l => [l, brLetter(P, l)[0]])); // the cells of these letters
     const popc = m => [0, 1, 2, 3, 4, 5].reduce((s, d) => s + ((m >> d) & 1), 0);
-    const letterHelp = l => `${l} (dots ${brDotsText(BR_LET[l])})`;
+    const letterHelp = (P, l) => `${l} (dots ${brDotsText(brLetter(P, l)[0])})`;
     const tacHead = (g, P, A, text) => { if (!P.tPrintHead) return A; g.text(text, A.x, A.y + 4, { size: 3.4, bold: true, c: '#8a8a8a' }); return { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 }; };
 
     // ---------- 173: pre-braille tracking ----------
@@ -189,8 +190,8 @@
     tacDef(175, 'tactile-letters', 'Tactile letter lines (a to j, k to t, u to z)', 'Each letter repeated along a line with a space between, in the classic groups: a to j, then k to t (the same with dot 3 added), then u to z (dots 3 and 6 added, and w). Then lines mixing the letters.',
       TAC_GROUP.concat([pBool('tMixed', 'Add mixed lines after the single-letter lines', true), pInt('tSeed', 'Set number', 1, 1, 9999)]),
       P => {
-        const G = tacGrid(P), set = tacSet(P), rng = makeRng(P.tSeed), per = Math.floor((G.cols + 1) / 2), main = [];
-        set.split('').forEach(l => main.push({ cells: new Array(per).fill(0).map(() => [BR_LET[l], 0]).flat().slice(0, G.cols), print: letterHelp(l) }));
+        const G = tacGrid(P), set = tacSet(P), BR_LET = tacLet(P, set), rng = makeRng(P.tSeed), per = Math.floor((G.cols + 1) / 2), main = [];
+        set.split('').forEach(l => main.push({ cells: new Array(per).fill(0).map(() => [BR_LET[l], 0]).flat().slice(0, G.cols), print: letterHelp(P, l) }));
         if (P.tMixed) for (let r = 0; r < Math.min(6, set.length); r++) { const ls = new Array(per).fill(0).map(() => set[Math.floor(rng() * set.length)]); main.push({ cells: ls.map(l => [BR_LET[l], 0]).flat().slice(0, G.cols), print: ls.join(' ') }); }
         return { title: `Letters ${set[0]} to ${set[set.length - 1]}`, main, key: null, how: 'Read each line left to right; the small print above each line names the letter.' };
       });
@@ -199,14 +200,14 @@
     tacDef(176, 'tactile-odd-one-out', 'Tactile odd one out (find the different letter)', 'Lines of one letter repeated, with one different letter hidden in each line, chosen to differ by as few dots as possible. The answer key gives the line and the place, in braille and in print.',
       TAC_GROUP.concat([pInt('tLen', 'Letters in each line (0 = fill the line)', 8, 0, 22), pInt('tLines', 'Lines', 10, 1, 40), pInt('tSeed', 'Set number', 1, 1, 9999), TAC_KEY]),
       P => {
-        const G = tacGrid(P), set = tacSet(P).length > 1 ? tacSet(P) : 'abcdefghij', rng = makeRng(P.tSeed), n = Math.max(3, Math.min(P.tLen || 99, Math.floor((G.cols + 1) / 2) - 2));
+        const G = tacGrid(P), set = tacSet(P).length > 1 ? tacSet(P) : 'abcdefghij', BR_LET = tacLet(P, set), rng = makeRng(P.tSeed), n = Math.max(3, Math.min(P.tLen || 99, Math.floor((G.cols + 1) / 2) - 2));
         const main = [], kb = [], kp = [];
         for (let r = 0; r < P.tLines; r++) {
           const l = set[Math.floor(rng() * set.length)], m = BR_LET[l], others = set.split('').filter(c => c !== l);
           const best = Math.min(...others.map(c => popc(BR_LET[c] ^ m))), pool = others.filter(c => popc(BR_LET[c] ^ m) === best), o = pool[Math.floor(rng() * pool.length)], at = Math.floor(rng() * n);
           const ls = new Array(n).fill(l); ls[at] = o;
-          main.push({ cells: tacNum(r + 1).concat([0, 0], ls.map(c => [BR_LET[c], 0]).flat()).slice(0, G.cols), print: `${r + 1}.  ${ls.join(' ')}` });
-          kb.push({ cells: tacNum(r + 1).concat([0, 0], tacNum(at + 1), [0], [BR_LET[o]]), print: `${r + 1}: letter ${at + 1} is ${o}` });
+          main.push({ cells: tacNum(P, r + 1).concat([0, 0], ls.map(c => [BR_LET[c], 0]).flat()).slice(0, G.cols), print: `${r + 1}.  ${ls.join(' ')}` });
+          kb.push({ cells: tacNum(P, r + 1).concat([0, 0], tacNum(P, at + 1), [0], [BR_LET[o]]), print: `${r + 1}: letter ${at + 1} is ${o}` });
           kp.push(`Line ${r + 1}: letter ${at + 1} is ${o} (dots ${brDotsText(BR_LET[o])}); the others are ${l} (dots ${brDotsText(m)}).`);
         }
         return { title: 'Find the odd one out', main, key: { br: kb, print: kp }, how: 'Each line starts with its number. Find the letter that is different and say where it is.' };
@@ -217,14 +218,21 @@
       sentences: 'I can see a cat.\nThe dog ran to the park.\nWe like to read and write.\nMy hat is red and blue.\nIs it time to go home?\nShe has a big box of books.',
       numbers: 'I have 3 cats and 2 dogs.\nThe bus comes at 8 o\'clock.\nWe need 12 eggs, not 6!\nThe book costs $4.50.\n"Can you count to 100?" she asked.\nRoom 21 is on floor 2.',
     };
+    // French and Spanish sentences of their own, as easy as the English ones and with the signs of their language
+    const TAC_TEXTS_OF = {
+      // i18n-skip-start
+      fr: { sentences: 'Je vois un chat.\nLe chien court au parc.\nNous aimons lire et écrire.\nMa tuque est rouge et bleue.\nEst-ce l’heure de rentrer ?\nElle a une boîte pleine de livres.', numbers: 'J’ai 3 chats et 2 chiens.\nL’autobus passe à 8 h 15.\nIl faut 12 œufs, pas 6 !\nLe livre coûte 4,50 $.\n« Sais-tu compter jusqu’à 100 ? » dit-elle.\nLe village a 36 000 habitants.' },
+      es: { sentences: 'Veo un gato.\nEl perro corre en el parque.\nNos gusta leer y escribir.\nMi gorro es rojo y azul.\n¿Ya es hora de ir a casa?\nElla tiene una caja con muchos libros.', numbers: 'Tengo 3 gatos y 2 perros.\nEl autobús pasa a las 8:15.\n¡Necesitamos 12 huevos, no 6!\nEl libro cuesta $4.50.\n«¿Sabes contar hasta 100?», preguntó ella.\nEl pueblo tiene 36 000 habitantes.' },
+      // i18n-skip-end
+    };
+    const tacText = P => (P.tStage === 'words' ? brWordsFor(P).join('\n') : P.tStage === 'text' ? brFirst(P, 'brText', 'The sun is hot.\nWe swim in the sea.') : (TAC_TEXTS_OF[brLangOf(P)] || TAC_TEXTS)[P.tStage]);
     tacDef(177, 'tactile-reading', 'Tactile reading: words, sentences, numbers and punctuation', 'Reading practice in steps: single words, then sentences, then numbers and punctuation, or your own text. The print key gives the text for the helper.',
       [pSel('tStage', 'Practise', 'words', [['words', 'Words (from the word list below)'], ['sentences', 'Sentences'], ['numbers', 'Numbers and punctuation'], ['text', 'My own text (below)']]),
         pText('brText', 'My own text (new line = new line)', 'The sun is hot.\nWe swim in the sea.'),
-        BR_LOOK[0], TAC_KEY].concat(WORD_PARAMS),
+        ...BR_CODE, BR_GRADE, TAC_KEY].concat(BR_WORDS),
       P => {
-        const G = tacGrid(P), g2 = P.grade === 'g2';
-        const text = P.tStage === 'words' ? wordsFor(P).join('\n') : P.tStage === 'text' ? (P.brText || '') : TAC_TEXTS[P.tStage];
-        const main = tacWrap(brTranslate(text, g2), G.cols);
+        const G = tacGrid(P), g2 = brTwo(P), text = tacText(P);
+        const main = tacWrap(brKeep(P, brTranslate(text, g2, brHow(P))), G.cols); if (langNow() !== 'en' || brLangOf(P) !== 'en') { main.forEach(l => I18N.mark(l.print)); String(text).split('\n').forEach(l => I18N.mark(l)); }
         return { title: { words: 'Words', sentences: 'Sentences', numbers: 'Numbers and punctuation', text: 'Reading' }[P.tStage], main, key: { br: [], print: String(text).split('\n').filter(Boolean) }, how: 'Read each line, then check with the print key.' };
       });
 
@@ -247,7 +255,7 @@
       P => {
         const G = tacGrid(P), per = Math.floor((G.cols + 1) / 2), main = [], rep = m => new Array(per).fill(0).map(() => [m, 0]).flat().slice(0, G.cols);
         if (P.tKeys) { for (let d = 0; d < 6; d++) main.push({ cells: rep(1 << d), print: `dot ${d + 1}: ${FINGERS[d]} finger` }); main.push({ cells: rep(63), print: 'all six keys together' }); }
-        tacSet(P).split('').forEach(l => { const m = BR_LET[l]; main.push({ cells: rep(m), print: `${l}: ${[0, 1, 2, 3, 4, 5].filter(d => m & (1 << d)).map(d => FINGERS[d]).join(' + ')}` }); });
+        tacSet(P).split('').forEach(l => { const m = brLetter(P, l)[0]; main.push({ cells: rep(m), print: I18N.mark(`${l}: ${[0, 1, 2, 3, 4, 5].filter(d => m & (1 << d)).map(d => TX(FINGERS[d])).join(' + ')}`) }); });
         return { title: 'Perkins drills', main, key: null, how: 'Copy each line on the Perkins: press the keys for each cell together, then the space bar.' };
       });
 
@@ -255,11 +263,11 @@
     defTemplate(180, 'tactile-slate-guide', 'Slate and stylus guide (mirrored cells, right to left)', 'Braille',
       'A real-size slate guide: rows of cell windows with the dot places in the order they are punched from the back (1-2-3 on the right), writing from right to left. A word can be shown written in the first row.',
       [pText('slWord', 'Word shown written in the first row (blank = none)', 'cat'), pBool('slNums', 'Print the dot numbers in each window', true), pBool('slRaise', 'Raised window outlines (for swell paper)', true),
-        pBool('tPrintHead', 'Print heading and instructions at the top, for a sighted helper', true), BR_LOOK[0]],
+        pBool('tPrintHead', 'Print heading and instructions at the top, for a sighted helper', true), ...BR_CODE, BR_GRADE],
       (g, P, A0) => {
         const A = tacHead(g, P, A0, 'Slate guide: write from right to left; dots 1-2-3 are on the right'), ink = '#000000';
         const q = brDims(1), cw = q.p + 2 * q.r + 1.6, chh = 2 * q.p + 2 * q.r + 1.6, cols = Math.floor(A.w / q.cell), rows = Math.floor(A.h / q.line);
-        const word = brTranslate(P.slWord || '', P.grade === 'g2').flatMap((w, i) => (i ? [0] : []).concat(w.cells));
+        const word = brTranslate(brFirst(P, 'slWord', 'cat'), brTwo(P), brHow(P)).flatMap((w, i) => (i ? [0] : []).concat(w.cells));
         for (let r = 0; r < rows; r++) {
           const Y = A.y + r * q.line;
           for (let c = 0; c < cols; c++) {

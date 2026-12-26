@@ -379,27 +379,28 @@
         });
       defTemplate(274, 'tactile-grid', 'Tactile drawing grid (for swell paper)', 'Braille',
         'A bold grid with thick lines for raised-line drawing on swell (microcapsule) paper or a drawing film, with braille letters and numbers on the edges so a blind student can find each square.',
-        [pLen('tgSq', 'Square size', 20, 12, 40), pNum('tgLine', 'Line weight', 1, 0.4, 2, 0.1, 'mm'), pBool('tgBraille', 'Braille labels on the edges', true)],
+        [pLen('tgSq', 'Square size', 20, 12, 40), pNum('tgLine', 'Line weight', 1, 0.4, 2, 0.1, 'mm'), pBool('tgBraille', 'Braille labels on the edges', true), ...BR_CODE],
         (g, P, A) => {
           const m = P.tgBraille ? 12 : 0, s = P.tgSq, ny = Math.floor((A.h - m) / s), side = m && ny > 9 ? 18 : m, nx = Math.floor((A.w - side) / s), x0 = A.x + side, y0 = A.y + m, o = { ink: '#000000', p: 2.5, r: 0.72 };
           g.grid({ x: x0, y: y0, w: nx * s, h: ny * s }, s, s, { minor: { c: '#000000', w: P.tgLine }, align: 'start', border: true });
-          if (m) { for (let i = 0; i < nx; i++) brTranslate(String.fromCharCode(97 + (i % 26)), false)[0].cells.forEach((c, k) => brCell(g, x0 + i * s + s / 2 - 1.25 + k * 6.2, A.y + 2, c, o)); for (let j = 0; j < ny; j++) brTranslate(String(j + 1), false)[0].cells.forEach((c, k) => brCell(g, x0 - 17 + (side > 12 ? 0 : 6) + k * 6.2, y0 + j * s + s / 2 - 2.5, c, o)); }
+          if (m) { for (let i = 0; i < nx; i++) brTranslate(String.fromCharCode(97 + (i % 26)), false)[0].cells.forEach((c, k) => brCell(g, x0 + i * s + s / 2 - 1.25 + k * 6.2, A.y + 2, c, o)); for (let j = 0; j < ny; j++) brNumber(P, j + 1).forEach((c, k) => brCell(g, x0 - 17 + (side > 12 ? 0 : 6) + k * 6.2, y0 + j * s + s / 2 - 2.5, c, o)); }
           return `${nx} × ${ny} squares of ${fmtLen(s, P)}.`;
         });
       const LABELS = { l1: ['Label 63.5 × 38.1 (21 per A4)', 63.5, 38.1], l2: ['Label 99.1 × 38.1 (14 per A4)', 99.1, 38.1], l3: ['Label 2 × 1 in', 50.8, 25.4], l4: ['Label 4 × 1.33 in', 101.6, 33.8], strip: ['Strip 100 × 15', 100, 15] };
+      const LABEL_FIRST = 'Salt, Pepper, Sugar, Flour, Rice, Tea, Coffee, Pasta', brLabelWords = P => { const all = list(brFirst(P, 'labelWords', LABEL_FIRST)); brKeep(P, all.map(print => ({ print }))); return all; };
       defTemplate(275, 'braille-labels', 'Braille label sheets', 'Braille',
         'Labels with your words in real-size braille and in print, for jars, files and shelves: print onto clear sticker sheets as a guide for a slate or brailler, or onto swell paper.',
-        [pText('labelWords', 'Labels (commas or new lines)', 'Salt, Pepper, Sugar, Flour, Rice, Tea, Coffee, Pasta'), pSel('labelSize', 'Label size', 'l1', Object.keys(LABELS).map(k => [k, LABELS[k][0]])), pBool('labelG2', 'UEB grade 2 (contractions)', false), pBool('labelPrint', 'Print the word under the braille', true)],
+        [pText('labelWords', 'Labels (commas or new lines)', LABEL_FIRST), pSel('labelSize', 'Label size', 'l1', Object.keys(LABELS).map(k => [k, LABELS[k][0]])), ...BR_CODE, Object.assign(pBool('labelG2', 'UEB grade 2 (contractions)', false), { on: P => brLangOf(P) === 'en' }), pBool('labelPrint', 'Print the word under the braille', true)],
         (g, P, A) => {
-          const [, w, h] = LABELS[P.labelSize], nx = Math.max(1, Math.floor(A.w / w)), ny = Math.max(1, Math.floor(A.h / h)), words = list(P.labelWords), x0 = A.x + (A.w - nx * w) / 2, y0 = A.y + (A.h - ny * h) / 2, o = { ink: '#000000', p: 2.5, r: 0.72, empty: false };
+          const [, w, h] = LABELS[P.labelSize], nx = Math.max(1, Math.floor(A.w / w)), ny = Math.max(1, Math.floor(A.h / h)), words = brLabelWords(P), x0 = A.x + (A.w - nx * w) / 2, y0 = A.y + (A.h - ny * h) / 2, o = { ink: '#000000', p: 2.5, r: 0.72, empty: false };
           let k = 0;
           for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++, k++) {
             const x = x0 + i * w, y = y0 + j * h; g.rect(x, y, w, h, { c: '#aaaaaa', w: 0.15, dash: [1, 1] });
-            if (!words.length) continue; const word = words[k % words.length], cells = brTranslate(word, P.labelG2).flatMap((wd, wi) => (wi ? [0] : []).concat(wd.cells)), cw = cells.length * 6.2, sx = x + Math.max(2, (w - cw) / 2);
+            if (!words.length) continue; const word = words[k % words.length], cells = brTranslate(word, P.labelG2 && brLangOf(P) === 'en', brHow(P)).flatMap((wd, wi) => (wi ? [0] : []).concat(wd.cells)), cw = cells.length * 6.2, sx = x + Math.max(2, (w - cw) / 2);
             cells.forEach((m, c) => { if (sx + (c + 1) * 6.2 <= x + w - 1) brCell(g, sx + 1.25 + c * 6.2, y + h / 2 - (P.labelPrint ? 5 : 2.5), m, o); });
             if (P.labelPrint) g.text(word, x + w / 2, y + h / 2 + 7, { size: Math.min(4, h * 0.18), align: 'center' });
           }
-          return `${nx * ny} labels; real-size braille (2.5 mm dot spacing).`;
+          return `${nx * ny} labels; real-size braille (2.5 mm dot spacing).` + brLacks(P, words.map(print => ({ print })));
         });
 
       /* ----------------------------- PAPER MODELS & NETS ----------------------------- */

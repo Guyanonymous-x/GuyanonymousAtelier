@@ -1,24 +1,10 @@
     /**
      * ============================================================================
-     * BRAILLE (164-172): Unified English Braille (UEB) cells, a built-in translator
+     * BRAILLE (164-172): Unified English Braille (UEB) cells (French and Spanish: tpl-braille-lang.js), a built-in translator
      * (grade 1 in full; grade 2 with the common contractions taught on these sheets)
      * and worksheets read by eye, for sighted learners, teachers and parents.
-     * Real-size cells follow the Library of Congress NLS Specification 800:
-     * 2.5 mm between dots in a cell, 6.2 mm from cell to cell, 10 mm from line to line.
      * ============================================================================
      */
-    const BR_REAL = { p: 2.5, cell: 6.2, line: 10, r: 0.72 };
-    const brMask = s => String(s).split('').reduce((m, d) => m | (1 << (+d - 1)), 0);
-    const brDotsText = m => [1, 2, 3, 4, 5, 6].filter(d => m & (1 << (d - 1))).join('-') || 'none';
-    const brMirror = m => ((m & 7) << 3) | ((m >> 3) & 7); // dots 1-2-3 swap with 4-5-6: the back of the page on a slate
-    const brUni = m => String.fromCharCode(0x2800 + m);
-    const BR_LET = {};
-    'a1 b12 c14 d145 e15 f124 g1245 h125 i24 j245'.split(' ').forEach((t, i) => {
-      const m = brMask(t.slice(1)); BR_LET[t[0]] = m; BR_LET['klmnopqrst'[i]] = m | 4;
-      if (i < 5) BR_LET['uvxyz'[i]] = m | 4 | 32;
-    });
-    BR_LET.w = brMask('2456');
-    const BR = { cap: 32, num: brMask('3456'), g1: brMask('56') };
     // UEB punctuation and signs (two cells where UEB uses two)
     const BR_PUNCT = {
       ',': ['2'], ';': ['23'], ':': ['25'], '.': ['256'], '!': ['235'], '?': ['236'], "'": ['3'], '-': ['36'],
@@ -43,7 +29,7 @@
       ['Lower signs', [['en', '26', 'tent'], ['in', '35', 'pin'], ['ea', '2', 'bead'], ['bb', '23', 'rabbit'], ['cc', '25', 'soccer'], ['ff', '235', 'muffin'], ['gg', '2356', 'egg'], ['be', '23', 'be'], ['enough', '26', 'enough'], ['were', '2356', 'were'], ['his', '236', 'his'], ['was', '356', 'was']]],
     ];
     // Letters with accents: a sign for the accent stands before its letter (Rules of Unified English Braille, 2024, 4.2), and oe or ae printed as one
-    // letter have a sign between their parts (4.3). These are the signs for words in English text: French and Spanish braille have letters of their own
+    // letter have a sign between their parts (4.3). These are the signs for words in English text: French and Spanish braille have letters of their own (tpl-braille-lang.js)
     const BR_ACCENT = { '\u0300': ['45', '16'], '\u0301': ['45', '34'], '\u0302': ['45', '146'], '\u0303': ['45', '12456'], '\u0304': ['4', '36'], '\u0306': ['4', '346'], '\u0308': ['45', '25'], '\u030a': ['45', '1246'], '\u030c': ['45', '346'], '\u0327': ['45', '12346'] };
     const BR_THROUGH = { ø: ['o', ['4', '16']], ł: ['l', ['4', '16']], đ: ['d', ['4', '25']], ħ: ['h', ['4', '25']] }, BR_JOINED = { æ: 'ae', œ: 'oe' }, BR_JOIN = ['45', '235'];
     // { low, up, signs } of a letter with one accent, { low, up, joined } of two letters in one, or null
@@ -52,7 +38,7 @@
       const [low, mark, more] = small.normalize('NFD'); return /^[a-z]$/.test(low || '') && BR_ACCENT[mark] && !more ? { low, up, signs: BR_ACCENT[mark] } : null;
     }
     // Can the braille of the sheets write this sign?
-    const brKnown = sign => /[\sA-Za-z0-9"“”]/.test(sign) || !!BR_PUNCT[sign] || !!brAccented(sign);
+    const brKnown = (sign, how) => (how && how !== 'en' ? BR_LANGS.knows(sign, how) : /[\sA-Za-z0-9"“”]/.test(sign) || !!BR_PUNCT[sign] || !!brAccented(sign));
     // Translates one word core (letters, digits, apostrophes) to cells
     function brCore(core, grade2) {
       const out = [], letters = [...core].filter(ch => /[A-Za-z]/.test(ch) || brAccented(ch)).join(''), allCaps = letters.length > 1 && letters === letters.toUpperCase();
@@ -94,11 +80,12 @@
       }
       return out;
     }
-    // Text to words of cells: [{ print, cells }], with '\n' kept as a line break marker
-    function brTranslate(text, grade2) {
+    // Text to words of cells: [{ print, cells }], with '\n' kept as a line break marker. how: brHow(P), English when it is left out
+    function brTranslate(text, grade2, how) {
       const words = [];
       String(text).normalize('NFC').replace(/\r/g, '').split('\n').forEach((line, li) => {
         if (li) words.push({ print: '\n', cells: [], br: true });
+        if (how && how !== 'en') { words.push(...BR_LANGS.words(line, how)); return; }
         line.split(/\s+/).filter(Boolean).forEach(w => {
           const m = w.match(/^([^A-Za-z0-9À-ÖØ-öø-ɏ]*)(.*?)([^A-Za-z0-9À-ÖØ-öø-ɏ]*)$/), cells = [];
           const pun = (s, open) => s.split('').forEach(c => {
@@ -129,7 +116,7 @@
     const brDims = s => ({ p: BR_REAL.p * s, cell: BR_REAL.cell * s, line: BR_REAL.line * s, r: BR_REAL.r * s, h: (BR_REAL.p * 2 + BR_REAL.r * 2 + BR_REAL.p * 0.4) * s });
     const brCol = P => ({ ink: P.mono ? '#000000' : P.brInk, emptyCol: P.mono ? '#808080' : P.brEmptyCol, ans: P.mono ? '#000000' : P.ansCol });
     const BR_LOOK = [
-      pSel('grade', 'Braille code', 'g1', [['g1', 'UEB grade 1: every letter spelled out (for beginners)'], ['g2', 'UEB grade 2: with contractions, as most books use']]),
+      ...BR_CODE, BR_GRADE,
       pNum('brScale', 'Braille size (1 = real size)', 2, 1, 6, 0.1, '×'),
       pBool('brEmpty', 'Show the empty dot positions', true),
       pBool('mono', 'Black and white (for monochrome printers)', false),
@@ -137,22 +124,22 @@
       pBool('nameLine', 'Name and date line', true), pText('heading', 'Heading (blank = the sheet\'s own)', ''),
     ];
     const BR_SRC = [
-      pSel('brSrc', 'Practise with', 'list', [['list', 'A word list (below)'], ['text', 'My own text (below)'], ['aj', 'Letters a to j'], ['kt', 'Letters k to t'], ['uz', 'Letters u to z'], ['az', 'Letters a to z']]),
+      pSel('brSrc', 'Practise with', 'list', [['list', 'A word list (below)'], ['text', 'My own text (below)'], ['aj', 'Letters a to j'], ['kt', 'Letters k to t'], ['uz', 'Letters u to z'], ['az', 'Letters a to z'], ['ac', 'Letters with accents']]),
       pText('brText', 'My own text (new line = new row)', 'The cat sat on the mat.\nI can see a big red bus.'),
-    ].concat(WORD_PARAMS);
+    ].concat(BR_WORDS);
     function brItems(P) {
-      const g2 = P.grade === 'g2';
-      if (P.brSrc === 'text') return brTranslate(P.brText || '', g2);
-      const set = { aj: 'abcdefghij', kt: 'klmnopqrst', uz: 'uvwxyz', az: 'abcdefghijklmnopqrstuvwxyz' }[P.brSrc];
-      if (set) return set.split('').map(c => ({ print: c, cells: [BR_LET[c]] }));
-      return brTranslate(wordsFor(P).join(' '), g2);
+      const g2 = brTwo(P), how = brHow(P);
+      if (P.brSrc === 'text') return brKeep(P, brTranslate(brFirst(P, 'brText', BR_SRC[1].def), g2, how));
+      const set = { aj: 'abcdefghij', kt: 'klmnopqrst', uz: 'uvwxyz', az: brAbc(P), ac: brAcc(P) }[P.brSrc];
+      if (set) return [...set].map(c => ({ print: c, cells: brLetter(P, c) }));
+      return brKeep(P, brTranslate(brWordsFor(P).join(' '), g2, how));
     }
     // Usable area (same in draw and page count)
     const brAreaW = P => pageDims(P)[0] - P.ml - P.mr;
     const brAreaH = P => hwAreaH(P) - 9;
     function brTop(g, P, A0, title, key) {
-      const A = hwNameLine(g, P, A0), c = brCol(P);
-      g.text(key ? `ANSWER KEY: ${P.heading || title}` : (P.heading || title), A.x, A.y + 5, { size: 4.6, bold: true, c: key ? c.ans : P.textCol });
+      const A = hwNameLine(g, P, A0), c = brCol(P), head = P.heading || (brLangOf(P) !== langNow() && P.brCode ? TX(title) + ' (' + TX({ en: 'English braille', fr: 'French braille', es: 'Spanish braille' }[brLangOf(P)]) + ')' : title);
+      g.text(key ? `ANSWER KEY: ${head}` : head, A.x, A.y + 5, { size: 4.6, bold: true, c: key ? c.ans : P.textCol });
       return { x: A.x, y: A.y + 9, w: A.w, h: A.h - 9 };
     }
     // Flows items into rows of fixed height; returns pages of [{ it, x, y, w }]
@@ -168,12 +155,12 @@
       return pages;
     }
     const brKeyPages = (P, n) => n * (P.answers ? 2 : 1);
-    const BR_INFO = P => P.grade === 'g2' ? 'UEB grade 2 (built-in: the common contractions shown on the contractions chart; check long texts with translation software)' : 'UEB grade 1 (uncontracted)';
+    const BR_INFO = P => brLangOf(P) === 'fr' ? 'French braille, every letter spelled out (Code braille français uniformisé, Quebec, 2008)' : brLangOf(P) === 'es' ? 'Spanish braille, every letter spelled out (ONCE, documento técnico B 2, 2026)' : P.grade === 'g2' ? 'UEB grade 2 (built-in: the common contractions shown on the contractions chart; check long texts with translation software)' : 'UEB grade 1 (uncontracted)';
 
     // ---------- 164: the braille cell ----------
     defTemplate(164, 'braille-cell', 'Braille cell: dots numbered 1 to 6', 'Braille',
       'A big six-dot braille cell with the dots numbered 1 to 6 (1-2-3 down the left, 4-5-6 down the right), an example letter, the same cells at real size, and rows of "colour in these dots" practice.',
-      [pText('cellEx', 'Example letter', 'g'), pInt('drillRows', 'Practice rows', 5, 0, 12), pInt('dseed', 'Practice set number', 1, 1, 9999)].concat(BR_LOOK.filter(p => p.k !== 'grade' && p.k !== 'brScale')),
+      [pText('cellEx', 'Example letter', 'g'), pInt('drillRows', 'Practice rows', 5, 0, 12), pInt('dseed', 'Practice set number', 1, 1, 9999)].concat(BR_LOOK.filter(p => p.k !== 'grade' && p.k !== 'brDigits' && p.k !== 'brScale')),
       (g, P, A0) => {
         const A = brTop(g, P, A0, 'The braille cell'), c = brCol(P), big = 6;
         const q = brDims(big), x0 = A.x + 14, y0 = A.y + 12;
@@ -185,7 +172,7 @@
         const tx = x0 + q.p + q.r + 10;
         g.text('Left column, top to bottom: dots 1, 2, 3', tx, y0 + 2, { size: 3.6, c: P.textCol });
         g.text('Right column, top to bottom: dots 4, 5, 6', tx, y0 + 8, { size: 3.6, c: P.textCol });
-        const ex = String(P.cellEx || 'g').trim().toLowerCase()[0] || 'g', em = BR_LET[ex] || 0;
+        const ex = String(P.cellEx || 'g').trim().toLowerCase()[0] || 'g', one = brLetter(P, ex), em = one.length === 1 ? one[0] : 0;
         g.text(`Example: the letter ${ex} is dots ${brDotsText(em)}`, tx, y0 + 18, { size: 3.6, bold: true, c: P.textCol });
         brCell(g, tx + 6, y0 + 25, em, { p: 2.5 * 3, r: 0.72 * 3, ink: c.ink, empty: true, emptyCol: c.emptyCol });
         g.text('Real size:', tx + 30, y0 + 30, { size: 3.2, c: P.textCol });
@@ -196,10 +183,10 @@
         y += 18;
         if (P.drillRows) {
           g.text('Colour in the dots for each letter:', A.x, y, { size: 3.4, bold: true, c: P.textCol }); y += 6;
-          const rng = makeRng(P.dseed || 1), per = 4, cw = A.w / per, s = 2.2, dq = brDims(s);
+          const abc = brLangOf(P) === 'en' ? brAbc(P) : [...new Set(brAbc(P) + brAcc(P))].join(''), rng = makeRng(P.dseed || 1), per = 4, cw = A.w / per, s = 2.2, dq = brDims(s);
           for (let r = 0; r < P.drillRows && y + dq.h + 6 < A.y + A.h; r++) {
             for (let k = 0; k < per; k++) {
-              const l = 'abcdefghijklmnopqrstuvwxyz'[Math.floor(rng() * 26)], m = BR_LET[l], x = A.x + k * cw;
+              const l = abc[Math.floor(rng() * abc.length)], m = brLetter(P, l)[0], x = A.x + k * cw;
               g.text(`${l}: dots ${brDotsText(m)}`, x, y + 3, { size: 3, c: P.textCol });
               brCells(g, x + 2, y + 6, [m], s, { open: true, emptyCol: c.ink });
             }
@@ -210,8 +197,17 @@
       });
 
     // ---------- 165: alphabet chart ----------
+    const brPair = (code, text) => text.split(' ').flatMap((sign, i) => (i ? [0] : []).concat(code.punct[sign])); // two signs that belong together, with a space between them
     function brChartItems(P) {
-      const L = [];
+      const L = [], dots = cells => cells.map(m => (m ? brDotsText(m) : '')).filter(Boolean).join(', '), add = (sign, cells) => L.push([sign, cells, dots(cells)]), code = BR_LANGS[brLangOf(P)];
+      if (P.chartSet === 'accents') { [...brAcc(P)].forEach(l => add(l, brLetter(P, l))); return L; }
+      if (code) { // French and Spanish
+        if (P.chartSet === 'letters' || P.chartSet === 'all') [...brAbc(P), ...brAcc(P)].forEach(l => add(l, brLetter(P, l)));
+        if (P.chartSet === 'capitals') [...brAbc(P), ...brAcc(P)].forEach(l => add(l.toUpperCase(), [...code.cap, ...brLetter(P, l)]));
+        if (P.chartSet === 'numbers' || P.chartSet === 'all') { add('number sign', brNumSign(P)); '1234567890'.split('').forEach(n => add(n, brNumber(P, n))); }
+        if (P.chartSet === 'punct' || P.chartSet === 'all') { code.chart.forEach(k => add(k, brPair(code, k))); add('capital', code.cap); }
+        return L;
+      }
       if (P.chartSet === 'letters' || P.chartSet === 'all') 'abcdefghijklmnopqrstuvwxyz'.split('').forEach(l => L.push([l, [BR_LET[l]], brDotsText(BR_LET[l])]));
       if (P.chartSet === 'capitals') 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(l => L.push([l, [BR.cap, BR_LET[l.toLowerCase()]], '6, ' + brDotsText(BR_LET[l.toLowerCase()])]));
       if (P.chartSet === 'numbers' || P.chartSet === 'all') { L.push(['number sign', [BR.num], '3-4-5-6']); '1234567890'.split('').forEach(n => L.push([n, [BR.num, BR_LET['jabcdefghi'[+n]]], '3456, ' + brDotsText(BR_LET['jabcdefghi'[+n]])])); }
@@ -221,7 +217,7 @@
     const brChartBox = P => { const q = brDims(P.brScale); return { h: 9 + q.h + (P.dotNums ? 5 : 1) + 3 }; };
     defTemplate(165, 'braille-alphabet', 'Braille alphabet chart (print beside dots)', 'Braille',
       'Each print letter, number or sign with its braille cell drawn as shaded dots, and its dot numbers. Letters, capitals, numbers, punctuation, or all on one chart.',
-      [pSel('chartSet', 'Show', 'letters', [['letters', 'Letters a to z'], ['capitals', 'Capitals (capital sign + letter)'], ['numbers', 'Numbers (number sign + a to j)'], ['punct', 'Punctuation and signs'], ['all', 'Everything']]),
+      [pSel('chartSet', 'Show', 'letters', [['letters', 'Letters a to z'], ['accents', 'Letters with accents'], ['capitals', 'Capitals (capital sign + letter)'], ['numbers', 'Numbers with their sign'], ['punct', 'Punctuation and signs'], ['all', 'Everything']]),
         pInt('chartCols', 'Boxes across', 6, 2, 10), pBool('dotNums', 'Write the dot numbers', true)].concat(BR_LOOK.filter(p => p.k !== 'grade')),
       (g, P, A0, lp, { pageIdx }) => {
         const A = brTop(g, P, A0, 'Braille alphabet'), c = brCol(P), L = brChartItems(P), cw = A.w / P.chartCols, bh = brChartBox(P).h, per = P.chartCols * Math.max(1, Math.floor(A.h / bh));
@@ -260,7 +256,7 @@
           brCells(g, X, Y + 6, it.cells, P.brScale, key ? { ink: c.ans, empty: true, emptyCol: c.emptyCol } : { open: true, emptyCol: c.emptyCol });
         }
       });
-      return `${BR_INFO(P)}. ${pg.length} items on this page${key ? ' (answer key)' : P.answers ? `; the answer key follows on page ${n + 1}` : ''}.`;
+      return `${BR_INFO(P)}. ${pg.length} items on this page${key ? ' (answer key)' : P.answers ? `; the answer key follows on page ${n + 1}` : ''}.` + brLacks(P, brItems(P));
     }
     const BR_WORK_EXTRA = [pBool('answers', 'Add answer-key pages', true)];
     defTemplate(166, 'braille-read', 'Shaded-dot braille reading sheet', 'Braille',
@@ -316,7 +312,7 @@
     }
     defTemplate(170, 'braille-contractions', 'Braille contractions chart (grade 2) with examples', 'Braille',
       'The common UEB grade 2 contractions in small groups: the sign, what it stands for, and an example word in print and in braille.',
-      [pSel('contrGroup', 'Group', 'all', [['all', 'All groups']].concat(BR_CONTR_GROUPS.map((gr, i) => [String(i), gr[0]])))].concat(BR_LOOK.filter(p => p.k !== 'grade')),
+      [pSel('contrGroup', 'Group', 'all', [['all', 'All groups']].concat(BR_CONTR_GROUPS.map((gr, i) => [String(i), gr[0]])))].concat(BR_LOOK.filter(p => !['grade', 'brCode', 'brDigits'].includes(p.k))),
       (g, P, A0, lp, { pageIdx }) => {
         const A = brTop(g, P, A0, 'Braille contractions (UEB grade 2)'), c = brCol(P), s = Math.min(P.brScale, 2), q = brDims(s), rowH = q.h + 3, rows = brContrRows(P);
         const per = Math.max(1, Math.floor(A.h / rowH)), pg = rows.slice(pageIdx * per, (pageIdx + 1) * per);
@@ -349,21 +345,28 @@
           brCells(g, X, Y + 7, it.cells, P.brScale, { ink: c.ink, empty: P.brEmpty, emptyCol: c.emptyCol });
           brCells(g, X, Y + 7 + q.h + 3, it.cells, 1, { ink: c.ink });
         });
-        return `${BR_INFO(P)}. The bottom row of each word is real braille size.`;
+        return `${BR_INFO(P)}. The bottom row of each word is real braille size.` + brLacks(P, brItems(P));
       }, { pages: P => brSidePages(P).length });
 
     // ---------- 172: progress checklist ----------
+    const BR_PAIR_NAMES = { '« »': 'quotation marks', '¿ ?': 'question marks', '¡ !': 'exclamation marks', '’': 'apostrophe' };
     function brCheckRows(P) {
-      const rows = [], add = (h, list) => { rows.push({ head: h }); list.forEach(e => rows.push({ e })); };
+      const rows = [], add = (h, list) => { rows.push({ head: h }); list.forEach(e => rows.push({ e })); }, code = BR_LANGS[brLangOf(P)];
+      if (code) { // French and Spanish
+        if (P.ckLetters) { add('Letters', [...brAbc(P)].map(l => [l, brLetter(P, l)])); add('Letters with accents', [...brAcc(P)].map(l => [l, brLetter(P, l)])); }
+        if (P.ckNumbers) add('Numbers', '1234567890'.split('').map(n => [n, brNumber(P, n)]));
+        if (P.ckPunct) add('Punctuation and signs', code.check.map(k => [I18N.mark(`${k}  ${TX(BR_PAIR_NAMES[k] || BR_PUNCT_NAMES[k])}`), brPair(code, k)]).concat([['capital sign', code.cap], ['number sign', brNumSign(P)]]));
+        return rows;
+      }
       if (P.ckLetters) add('Letters', 'abcdefghijklmnopqrstuvwxyz'.split('').map(l => [l, [BR_LET[l]]]));
       if (P.ckNumbers) add('Numbers', '1234567890'.split('').map(n => [n, [BR.num, BR_LET['jabcdefghi'[+n]]]]));
-      if (P.ckPunct) add('Punctuation and signs', ['.', ',', '?', '!', "'", '-', ':', ';'].map(k => [`${k}  ${BR_PUNCT_NAMES[k]}`, BR_PUNCT[k].map(brMask)]).concat([['capital sign', [BR.cap]], ['number sign', [BR.num]]]));
+      if (P.ckPunct) add('Punctuation and signs', ['.', ',', '?', '!', "'", '-', ':', ';'].map(k => [langNow() === 'en' ? `${k}  ${BR_PUNCT_NAMES[k]}` : I18N.mark(`${k}  ${TX(BR_PUNCT_NAMES[k])}`), BR_PUNCT[k].map(brMask)]).concat([['capital sign', [BR.cap]], ['number sign', [BR.num]]]));
       if (P.ckContr) BR_CONTR_GROUPS.forEach(([h, list]) => add(h, list.map(([w, d]) => [w, [brMask(d)]])));
       return rows;
     }
     defTemplate(172, 'braille-checklist', 'Braille progress checklist', 'Braille',
       'A record of progress: each letter, number, sign and contraction with its cell, and boxes for "knows it by sight", "reads it by touch", "writes it" and the date.',
-      [pBool('ckLetters', 'Letters', true), pBool('ckNumbers', 'Numbers', true), pBool('ckPunct', 'Punctuation and signs', true), pBool('ckContr', 'Contractions', false),
+      [pBool('ckLetters', 'Letters', true), pBool('ckNumbers', 'Numbers', true), pBool('ckPunct', 'Punctuation and signs', true), Object.assign(pBool('ckContr', 'Contractions', false), { on: P => brLangOf(P) === 'en' }),
         pText('ckCols', 'Tick columns (commas)', 'By sight, By touch, Writes, Date')].concat(BR_LOOK.filter(p => p.k !== 'grade')),
       (g, P, A0, lp, { pageIdx }) => {
         const A = brTop(g, P, A0, 'Braille progress checklist'), c = brCol(P), s = Math.min(P.brScale, 1.4), q = brDims(s), rowH = Math.max(7, q.h + 2);

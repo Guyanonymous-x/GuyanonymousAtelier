@@ -6,7 +6,8 @@
      * and the shared code picks the language's word lists, alphabet (Spanish ñ), accented letters, sort order,
      * picture words, number words, coins and long-division layout from langNow().
      * In the template list each category's English versions come first, then the French ones, then the Spanish ones.
-     * Braille stays English only. No official Quebec or Latin American handwriting model is claimed: the letters are
+     * The braille sheets are in the language of the app, and their braille in the language of the setting "Braille of" (tpl-braille-lang.js); only the sheets about the English
+     * contractions and the Nemeth code (maths in English braille) stay English. No official Quebec or Latin American handwriting model is claimed: the letters are
      * the same printing and cursive methods, with accents and ñ added.
      */
     (() => {
@@ -78,8 +79,8 @@
           made[l].push(c);
         });
       });
-      // Braille stays English only: the braille and tactile sheets always draw in English (UEB is English braille)
-      const braille = TEMPLATES.filter(t => t.cat === 'Braille' && !t.lang); braille.forEach(t => { t.lang = 'en'; });
+      // These braille sheets are about English braille: they always draw in English
+      const braille = TEMPLATES.filter(t => ['braille-contractions', 'tactile-contractions', 'nemeth-chart'].includes(t.id)); braille.forEach(t => { t.lang = 'en'; });
       I18N.keep(made.fr.concat(made.es).map(t => t.name));
       I18N.keep(made.en.concat(braille).map(t => t.name), true); // English names: not translated, but they take the English spelling chosen
       // the list: in each category, the English versions together, then the French, then the Spanish, where the first English one was
