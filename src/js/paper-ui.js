@@ -418,8 +418,8 @@
 
     /* ---------------- practice: redo and the step checker (R2) ---------------- */
     let strokeRedo = [];
-    function practiceUndo() { const s = state.userStrokes.pop(); if (s) strokeRedo.push(s); updateHUD(); }
-    function practiceRedo() { const s = strokeRedo.pop(); if (s) state.userStrokes.push(s); updateHUD(); }
+    function practiceUndo() { praUndo(); }   // V11: v11-ui-steps-practice.js
+    function practiceRedo() { praRedo(); }
     document.getElementById('tool-redo')?.addEventListener('click', practiceRedo);
     // Compares the user's strokes with the lines and circles of the current step (tolerance in mm)
     function checkPracticeStep(tol) {

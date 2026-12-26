@@ -7,7 +7,7 @@
      *    that are switched on, in order, and is then put on the screen, the PDF, the SVG, a tile, a craft version...: they all see it.
      *    - run gets the recorded ops (as makeCapture has them, see make.js) and gives back new ops. It never changes the ops it got.
      *    - P: the settings, declared with gR, gS, gB, gT, gD as for a generator, each with a tip. They are saved, shared and restored.
-     *    - info: { mode, last (the finished drawing, not a step on the way), exporting, clip, isGuide(op), R }
+     *    - info: { mode, last (the finished drawing, not a step on the way), exporting, clip, isGuide(op), R, scale (px per mm at which it was recorded) }
      *    - info.screen: true for the page itself. An effect that sets info.wait = true is not ready: it draws again later
      *    - FX.shown.push(fn): fn(info) runs each time the page shows a drawing with effects, also when it was remembered
      *    - state.fx[id] = { on, ...settings }; fxSet(id, { key: value }) changes them and draws again
@@ -61,7 +61,7 @@
         fxWithout(() => draw(rec, scale));
         const isGuide = op => !!op.s && (op.t === 'stroke' || op.t === 'fill') && guides.some(g => Math.abs(g.r - op.s.r) < 0.5 && Math.abs(g.g - op.s.g) < 0.5 && Math.abs(g.b - op.s.b) < 0.5);
         const plate = state.mode === 'guided', step = plate ? state.currentStep : state.mode === 'generators' ? state.generators.stepIndex : state.lissajous.stepIndex;
-        const info = { mode: state.mode, last: step >= (plate ? (currentPattern().steps || []).length - 1 : 4), exporting: !!exporting, clip: plate && currentGeom ? currentGeom.clip : null, isGuide, R: state.baseRadiusMM || 45, screen: c === ctx };
+        const info = { mode: state.mode, last: step >= (plate ? (currentPattern().steps || []).length - 1 : 4), exporting: !!exporting, clip: plate && currentGeom ? currentGeom.clip : null, isGuide, R: state.baseRadiusMM || 45, scale, screen: c === ctx };
         let ops = rec.ops.map(op => mkMoveOp(op, 1 / scale, 0, 0));
         FX.stages.forEach(s => {
           if (!state.fx[s.id] || !state.fx[s.id].on) return;

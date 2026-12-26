@@ -229,8 +229,9 @@
       id: 'paint',
       active() { if (CLK_PAINT.open && !FX.modes.includes(state.mode)) setTimeout(() => { if (CLK_PAINT.open && !FX.modes.includes(state.mode)) clkOpen(false); }, 0); return CLK_PAINT.open && FX.modes.includes(state.mode); },
       down(p, ev, view) {
-        const got = clkHere(); if (!got) return false;
-        const i = clkAt(got, clkPlace(p, view)); CLK_PAINT.keys = false; if (canvas.focus) canvas.focus({ preventScroll: true }); if (i < 0) return false;
+        // beside the shapes the drawing can be moved; but a generator in which one draws must not take a click meant for colouring
+        const got = clkHere(), others = FX.tools.some(tool => tool.id !== 'paint' && tool.down && tool.active()); if (!got) return others;
+        const i = clkAt(got, clkPlace(p, view)); CLK_PAINT.keys = false; if (canvas.focus) canvas.focus({ preventScroll: true }); if (i < 0) return others;
         CLK_PAINT.focus = i; const picked = CLK_PAINT.pick, gave = clkUse(i, false); CLK_PAINT.stroke = picked ? null : { gave, seen: new Set([i]) }; return true;
       },
       move(p, ev, view) { const S = CLK_PAINT.stroke, got = clkHere(); if (!S || !got) return; const i = clkAt(got, clkPlace(p, view)); if (i < 0 || S.seen.has(i)) return; S.seen.add(i); CLK_PAINT.focus = i; if (ev.pointerType !== 'touch') CLK_PAINT.hover = i; if (clkUse(i, S.gave)) S.gave = true; },
@@ -247,6 +248,7 @@
         if (CLK_PAINT.keys) { trace([i]); line('#ffffff', 7); line('#b5202a', 4); }
       }
     });
+    FX.tools.unshift(FX.tools.pop());          // while the bar is open, the click is for colouring before anything else
     // The next shape in a direction: near, and rather straight ahead than aside
     function clkStep(got, i, dx, dy) {
       const from = got.faces[i].centre; let best = -1, least = Infinity;
