@@ -368,7 +368,6 @@
       showToast(which === 'a' ? 'This drawing is A now.' : 'This drawing is B now.');
     }
     function mxPanel(body) {
-      lyOneBox(body);
       lyStyle();
       const box = lyEl('div', 'lyr-box'); body.insertBefore(box, body.firstChild ? body.firstChild.nextSibling : null);
       const row = (which, letter, take, takeTip) => {
