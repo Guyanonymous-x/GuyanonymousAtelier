@@ -121,6 +121,7 @@
       host.innerHTML = '';
       if (def.blurb) { const b = document.createElement('p'); b.className = 'text-[11px] text-amber-100/70 leading-snug'; b.textContent = def.blurb; host.appendChild(b); }
       ctlPanel(host, def.params, { get: () => gxParams(id), set: o => { Object.assign(state.generators.ext[id], o); updateHUD(); requestRedraw(); } });
+      if (def.panel) def.panel(host);   // V11: more than settings, such as a list or buttons
       if (def.animate) {
         const note = document.createElement('p'); note.className = 'text-[11px] text-amber-100/60'; note.textContent = 'Animation runs while its box is ticked; downloads use the frame on screen.';
         host.appendChild(note);
