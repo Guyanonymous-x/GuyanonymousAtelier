@@ -180,6 +180,7 @@
       return [[[all.x0 - grow, all.y0 - grow], [all.x1 + grow, all.y0 - grow], [all.x1 + grow, all.y1 + grow], [all.x0 - grow, all.y1 + grow]]];
     }
     function wvWoven(P, V, width, ctx) {
+      V = Object.assign(ctlDefaults(P3D_WAYS.woven.settings()), V);      // bands that do not hang together get a plate: its settings are not in the list then
       const net = wvStrands(ctx, V, width), notes = [], warn = text => notes.push({ text, kind: 'warn' }); if (net.none || net.tooMany) return net.none ? { none: net.none } : { tooMany: true };
       const { stats } = net; if (!stats.crossings) return { none: 'The lines of this drawing do not cross each other, or they already have gaps there, so there is nothing to weave. The flat relief or the hills suit it better.' };
       if (stats.multi) return { none: `Three or more lines cross in one spot here (places: ${stats.multi}), so no band can go over or under. The shaped pieces suit this drawing better.` };

@@ -82,12 +82,14 @@
 
     /* ======================== mosaic tiles in a tray ======================== */
     function tlMosaic(P, V, width, ctx) {
+      V = Object.assign(ctlDefaults(P3D_WAYS.mosaic.settings()), V);
       const notes = [], play = Math.max(0.05, +V.tm_play), high = Math.max(+V.tm_high, 1), wall = Math.max(+V.tm_wall, V.thin, 0.8), floor = Math.max(+V.tm_floor, V.thin), lip = Math.max(0, +V.tm_lip), least = Math.max(+V.tm_least, V.thin), bevel = Math.min(+V.tm_bevel, 0.4 * high, 0.3 * least), tray = V.kind !== 'tiles', side = tray ? wall + play : 0;
       // the lines of the drawing become the play between the tiles
       const data = fpFlat(ctx, { kind: 'colours', line: play, rim: play, plate: 1, rise: 0, fill: 0.4, edge: V.tm_edge, room: 0, least: 0.2, round: 0, reels: Math.max(2, +V.tm_reels), hole: 0, tiles: V.tm_tiles, ink: true }, Object.assign({}, V, { thin: Math.min(V.thin, play) }), Math.max(5, width - 2 * side)); if (data.tooMany || data.none) return data.tooMany ? { tooMany: true } : { none: typeof data.none === 'string' ? data.none : TL_NONE };
       const all = fpPieces(data).map(pc => Object.assign(pc, { mm: pc.loops.map(ring => ring.map(p => [p[0] / P3D_UNIT, p[1] / P3D_UNIT])) })); all.forEach(pc => { const big = mkBiggest(pc.mm); pc.r = big.r; pc.mid = big.p; }); // what lies between the drawing and a frame that was only put round it to hold it together is no tile
       const frame = data.alone && V.tm_edge === 'own' ? data.flat.loops.filter(lp => lp.b === 0).map(lp => tlLoops(data.flat, lp.ids)) : [], beside = pc => frame.some(ring => pc.mm[0].some(p => ring.some((q, i) => { const r = ring[(i + 1) % ring.length]; return mkSegDist(p[0], p[1], q[0], q[1], r[0], r[1]) < 1.4 * play + 0.02; }))); if (frame.length) for (let i = all.length - 1; i >= 0; i--) if (beside(all[i])) all.splice(i, 1);
-      const good = all.filter(pc => 2 * pc.r >= least), tiny = all.length - good.length; if (good.length < 2) return { none: TL_NONE };
+      // a narrow piece with other tiles in its holes (tracery) holds them best as part of the tray
+      const large = all.filter(pc => 2 * pc.r >= least), nets = tray && V.tm_tiny !== 'out' ? large.filter(pc => pc.mm.length > 1 && 2 * pc.r < 10 && large.some(two => two !== pc && pc.mm.slice(1).some(hole => wvIn([hole], two.mid[0], two.mid[1])))) : [], good = large.filter(pc => !nets.includes(pc)), tiny = all.length - large.length; if (good.length < 2) return { none: TL_NONE };
       if (good.length > 900) return { none: `That would be ${good.length} tiles. Make the smallest tile larger or choose a drawing with fewer pieces.` };
       const tones = [...new Set(good.map(pc => pc.tone))].sort((one, two) => one - two), sum = good.reduce((v, pc) => v + pc.loops.reduce((many, ring) => many + ring.length, 0), 0), bent = bevel > 0.05 && sum < 60000;
       const tile = pc => {
@@ -120,6 +122,7 @@
         const by = tones.map((tone, i) => colourBody(tone, i, moved.filter((_, k) => good[k].tone === tone))); parts.push({ name: 'Tiles', bodies: by, single: p3sJoin(by.map(one => one.mesh)) });
       }
       notes.push(`Tiles: ${good.length}, colours: ${tones.length}`); if (tiny) notes.push(V.tm_tiny === 'out' || !tray ? `Pieces too small for a tile, left out: ${tiny}` : `Pieces too small for a tile, now part of the tray: ${tiny}`);
+      if (nets.length) notes.push(`Pieces with tiles in their openings, now part of the tray: ${nets.length}`);
       notes.push(`Between the tiles and along the wall there are ${p3dMm(play)} mm of play. If they are too tight on your printer, make the play larger.`, 'For true colours, give each colour of tiles its own filament, or print the colours one after another.'); if (data.followed) notes.push(`Too much detail for this precision: here curves are followed to about ${p3dMm(data.followed)} mm.`);
       const small = Math.min(...good.map(pc => 2 * pc.r)); if (small < 5) notes.push('The smallest tiles are tiny. Keep them away from small children, and use a brim if they come off the bed.');
       set = p3sSet(parts, { gap: 5, notes }); if (!set.none) { set.info2 = done; set.wall = Math.min(wall, small); } return set;
