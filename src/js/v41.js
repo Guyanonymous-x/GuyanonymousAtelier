@@ -132,6 +132,11 @@
         if (own) o.G[own] = G[own];
       }
       else if (m === 'paper') o.Pa = state.paper;
+      if (m === 'lissajous' || m === 'generators') {   // V11: these too take the ink, the colouring and the number of copies along
+        if (state.tileCount !== 1) o.tc = state.tileCount;
+        if (state.illumination !== 'none') o.il = state.illumination;
+        if (state.inkColor !== '#241f1c') o.ik = state.inkColor;
+      }
       if (FX.modes.includes(m)) { const fx = fxChanged(); if (fx) o.X = fx; }
       return o;
     }
@@ -156,6 +161,7 @@
       }
       if (o.P) Object.assign(st.perspective, o.P);
       if (o.L) Object.assign(st.lissajous, o.L);
+      if (o.L || o.G) Object.assign(st, { tileCount: o.tc || 1, illumination: o.il || 'none', inkColor: o.ik || '#241f1c' });
       st.adv = ctlFillAdv(o.A);
       st.fx = fxFill(o.X);
       if (o.G) Object.assign(st.generators, o.G);
