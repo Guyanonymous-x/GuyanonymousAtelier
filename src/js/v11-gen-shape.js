@@ -36,8 +36,8 @@
         CCCC: { name: 'Any four-sided shape: every side turned half way round', use: 'abc', v: (a, b, c) => [[-0.5 + b, -a / 2], [0.5 + b, -a / 2 - c * 0.6], [0.5 - b, a / 2], [-0.5 - b, a / 2 + c * 0.6]], ops: [C(0), C(1), C(2), C(3)] },
         R4: { name: 'Square: sides turned a quarter about two corners', use: '', v: box, ops: [P(0, 3, 'R'), P(1, 2, 'R')] },
         TGTG: { name: 'Square: two sides slid across, two flipped and slid', use: 'ab', v: par, ops: [P(0, 2, 'G'), P(1, 3, 'T')] },
-        GGo: { name: 'Rectangle: both pairs of sides flipped and slid', use: 'a', v: a => par(a, 0), ops: [P(0, 2, 'G'), P(1, 3, 'G')] },
-        GGn: { name: 'Diamond: sides next to each other flipped and slid', use: 'ac', v: (a, b, c) => kite(a, 0, c), ops: [P(0, 1, 'G'), P(2, 3, 'G')] },
+        GG1: { name: 'Rectangle: both pairs of sides flipped and slid', use: 'a', v: a => par(a, 0), ops: [P(0, 2, 'G'), P(1, 3, 'G')] },
+        GG2: { name: 'Diamond: sides next to each other flipped and slid', use: 'ac', v: (a, b, c) => kite(a, 0, c), ops: [P(0, 1, 'G'), P(2, 3, 'G')] },
         CGCG: { name: 'Square: two sides turned half way round, two flipped and slid', use: 'ab', v: (a, b) => [[-0.5 + b, -a / 2], [0.5 - b, -a / 2], [0.5 + b, a / 2], [-0.5 - b, a / 2]], ops: [C(0), P(1, 3, 'G'), C(2)] },
         CCGG: { name: 'Diamond: two sides turned half way round, two flipped and slid', use: 'abc', v: kite, ops: [C(0), C(1), P(2, 3, 'G')] },
         R3: { name: 'Rhomb: sides turned a third about two corners', use: '', v: () => [[0, -0.5], [r3, 0], [0, 0.5], [-r3, 0]], ops: [P(0, 3, 'R'), P(1, 2, 'R')] },
@@ -259,7 +259,7 @@
     /* ======================== The generator ======================== */
     const shpFig = (label, type, tall, slant, lean, edges, inside) => ({ label, set: { type, tall, slant, lean, edges, inside, soft: 'own', bend: 100 } });
     const SHP_FIGURES = [
-      shpFig('Fish', 'GGn', 80, 0, 0, '150,90 400,190 680,130 880,-70/120,70 320,-130 600,-190 850,-90', 'e -300,-30,42;l -160,-150 -110,0 -160,150;l 60,-60 130,0 60,60;l 330,-40 460,-20;l 330,40 460,20'),
+      shpFig('Fish', 'GG2', 80, 0, 0, '150,90 400,190 680,130 880,-70/120,70 320,-130 600,-190 850,-90', 'e -300,-30,42;l -160,-150 -110,0 -160,150;l 60,-60 130,0 60,60;l 330,-40 460,-20;l 330,40 460,20'),
       shpFig('Cat', 'TTTT', 100, 0, 0, '60,60 150,300c 300,120 500,90 700,120 850,300c 940,60/250,60 500,90 750,40', 'e -170,20,75;e 170,20,75;l -40,150 0,185 40,150;l 0,185 0,225;l -100,240 -50,265 0,225 50,265 100,240;l -200,180 -420,140;l -200,215 -420,235;l 200,180 420,140;l 200,215 420,235'),
       shpFig('Bird', 'TTTT', 100, 0, 0, '60,200c 300,-60 520,-20 740,210 930,140/80,60 170,280c 270,60 500,130 780,30', 'e 280,-560,45;l 230,-150 -60,-120 -330,60 -60,150 200,50'),
       shpFig('Leaves', 'CR6', 100, 0, 0, '500,120/250,150 600,170 850,90', 'l -40,-560 -20,0 60,300'),
