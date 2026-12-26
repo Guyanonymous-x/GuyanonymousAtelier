@@ -45,6 +45,7 @@
         ]],
         ['reference', 'Reference: good to have at hand', [
           ['Health conditions and support', 'guide', '1034 1035 1036 1037 1038 1039'],
+          ['LGBTQ+ students: support and safety', 'guide', REF11.items('identity')],
           ['Units, formulas and methods', 'chart', '1040 1041 1042 1043'],
           ['Games and team building', 'guide', '1044 1045 1046'],
           ['Behaviour and life skills', 'guide', '1047 1048'],

@@ -94,5 +94,10 @@
       [927, 1032, 'a whole course on thoughts, feelings and habits', 'slow breathing, with a finger on the page'],
       [988, 1032, 'a whole course on thoughts, feelings and habits', 'how big a problem is, and what helps'],
       [1007, 1032, 'a whole course on thoughts, feelings and habits', 'steps for solving a conflict with someone'],
-      [961, 1032, 'a whole course on thoughts, feelings and habits', 'a kind act for each day']
+      [961, 1032, 'a whole course on thoughts, feelings and habits', 'a kind act for each day'],
+      [1159, 1161, 'rules on names and on telling parents, by place', 'what to say when a student confides in you'],
+      [1159, 1162, 'signs of danger, and help lines', 'what to say when a student confides in you'],
+      [1159, 1160, 'habits that protect every student in the class', 'what to say when a student confides in you'],
+      [1035, 1162, 'signs that a student needs help today, and whom to call', 'what mental illnesses are and how to support somebody'],
+      [1161, 1163, 'pages by other organizations', 'what to look up before you act']
     ];

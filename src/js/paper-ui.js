@@ -164,6 +164,20 @@
       });
       return box;
     }
+    // V11.3: the links of a reference sheet (links in REF11.make), to click; those of the country chosen, or all of them
+    function linkPanel(tpl) {
+      const sheet = REF11.made.find(m => m.id === tpl.id); if (!sheet || !sheet.links) return null;
+      const box = document.createElement('div'), where = getPaperParams(tpl).country, HEADS = { teachers: 'For teachers', heads: 'For principals and heads', families: 'For families', students: 'For students' }; box.className = 'twins';
+      Object.keys(HEADS).forEach(who => {
+        const list = sheet.links.filter(link => link[0] === who && (where === 'all' || link[1] === where)); if (!list.length) return;
+        const head = document.createElement('div'); head.className = 'twins-head'; head.textContent = HEADS[who]; box.appendChild(head);
+        list.forEach(([, , group, title, address]) => {
+          const a = document.createElement('a'), name = document.createElement('b'), text = document.createElement('span'); a.className = 'twins-btn'; a.href = address; a.target = '_blank'; a.rel = 'noopener noreferrer';
+          I18N.keep([title, group]); name.textContent = title; text.textContent = group; a.append(name, text); box.appendChild(a);
+        });
+      });
+      return box;
+    }
     function buildPaperControls() {
       const host = document.getElementById('paper-params');
       if (!host) return;
@@ -199,6 +213,7 @@
       host.appendChild(favPanelRow(tpl));
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
+      let links = linkPanel(tpl); if (links) { host.appendChild(links); host.querySelectorAll('select').forEach(s => s.addEventListener('change', () => { const now = linkPanel(tpl); if (links.isConnected) links.replaceWith(now); links = now; })); }
       const twins = twinPanel(tpl); if (twins) host.appendChild(twins);
       // custom size and tile overlap appear only when they apply: rebuild on those choices
       host.querySelectorAll('select').forEach(s => s.addEventListener('change', () => { if (/^(Custom|same|A4|Letter)$/.test(s.value) || s.value === 'portrait' || s.value === 'landscape') buildPaperControls(); }));
