@@ -28,7 +28,7 @@
     function lp3Set(what, def, min, max) {
       const own = more => Object.assign(more, def === undefined ? {} : { def }, min === undefined ? {} : { min, max });
       if (what === 'high') return own({ k: 'lp_high', label: 'Thickness (mm)', t: 'range', def: 4, min: 1.2, max: 15, step: 0.2, tip: 'How thick the pieces are. Thicker ones are easier to pick up, thinner ones print faster.' });
-      if (what === 'edge') return own({ k: 'lp_edge', label: 'Upper edge', t: 'sel', def: 'bevel', opts: [['bevel', 'Small bevel'], ['round', 'Rounded'], ['sharp', 'Sharp']], tip: 'A bevel or a round edge feels better in the hand. A sharp edge shows the exact shape.' });
+      if (what === 'edge') return own({ k: 'lp_edge', label: 'Upper edge', t: 'sel', def: 'bevel', opts: [['bevel', 'Small bevel'], ['round', 'Rounded'], ['sharp', 'Sharp edge']], tip: 'A bevel or a round edge feels better in the hand. A sharp edge shows the exact shape.' });
       if (what === 'mark') return own({ k: 'lp_mark', label: 'Letters and numbers', t: 'sel', def: 'sunk', opts: [['sunk', 'Sunk into the top'], ['raised', 'Raised'], ['two', 'Level with the top, in a second colour'], ['none', 'None']], tip: 'Sunk ones need one filament. Raised ones can have a second colour, from the 3MF or with a pause.' });
       if (what === 'deep') return own({ k: 'lp_deep', label: 'Depth or height of the letters (mm)', t: 'range', def: 0.6, min: 0.2, max: 1.6, step: 0.1, adv: true, on: V => V.lp_mark !== 'none', tip: 'How far the letters go into the top or stand above it. A second colour needs at least two layers.' });
       if (what === 'play') return own({ k: 'lp_play', label: 'Play between parts (mm)', t: 'range', def: 0.3, min: 0, max: 1, step: 0.05, tip: 'The gap between parts that fit together. 0.3 mm suits most printers. Less is tighter, more is looser.' });
@@ -56,14 +56,16 @@
       const segs = rings.flatMap(ring => ring.map((p, i) => [p, ring[(i + 1) % ring.length]])), least = (0.985 * d - 2) ** 2;
       return inner.every(ring => ring.every(p => segs.every(([a, b]) => { const ux = b[0] - a[0], uy = b[1] - a[1], t = Math.max(0, Math.min(1, ((p[0] - a[0]) * ux + (p[1] - a[1]) * uy) / (ux * ux + uy * uy))); return (p[0] - a[0] - t * ux) ** 2 + (p[1] - a[1] - t * uy) ** 2 >= least; })));
     }
-    function lp3Slab(rings, o) {
+    // With a true slope where every corner allows one, else with steps, else with a sharp edge: narrow places between two strokes of a letter can need that
+    const lp3Slab = (rings, o) => lp3SlabOnce(rings, o, 0) || (o.edge === 'sharp' ? null : lp3SlabOnce(rings, o, 1) || lp3SlabOnce(rings, Object.assign({}, o, { edge: 'sharp' }), 0));
+    function lp3SlabOnce(rings, o, plain) {
       const U = P3D_UNIT, base = rings.map(p3sRing); if (!base[0]) return null; const outer = base.filter(Boolean), high = o.high, tol = o.tol || 0.02, want = o.edge === 'sharp' ? 0 : Math.min(o.edge === 'round' ? 1.2 : 0.6, high / 3), size = mkBox(outer), mm = Math.min(size.w, size.h) / U, b = Math.min(want, mm / 12);
       // the levels of the upper edge: [loops, height, sloping from the level before]
       let levels = [[outer, 0], [outer, high - b, true], [outer, high, true]];
       if (b < 0.1) levels = [[outer, 0], [outer, high, true]];
       else {
         const steps = o.edge === 'round' ? [15, 35, 60, 90].map(a => [b * (1 - Math.cos(a * DEG)), high - b + b * Math.sin(a * DEG)]) : [[b, high]], all = steps.map(([d]) => outer.map(ring => lp3Inset(ring, d * U)));
-        if (all.every(list => list.every(Boolean)) && lp3Clear(outer, all[all.length - 1], b * U)) levels = [[outer, 0], [outer, high - b, true], ...steps.map(([, z], i) => [all[i].map(ring => ring.map(p => p.map(Math.round))), z, true])];
+        if (!plain && all.every(list => list.every(Boolean)) && lp3Clear(outer, all[all.length - 1], b * U)) levels = [[outer, 0], [outer, high - b, true], ...steps.map(([, z], i) => [all[i].map(ring => ring.map(p => p.map(Math.round))), z, true])];
         else {          // steps of about one layer: what a printer makes of a slope anyway
           const n = Math.max(2, Math.round(b / 0.2)), flat = outer.map(ring => ring.map(p => [p[0] / U, p[1] / U])); levels = [[outer, 0], [outer, high - b, true]];
           for (let i = 1; i <= n; i++) { const d = o.edge === 'round' ? b * (1 - Math.cos(Math.PI / 2 * i / n)) : b * i / n, z = high - b + b * (o.edge === 'round' ? Math.sin(Math.PI / 2 * i / n) : i / n), loops = makeOffset(flat[0], d, { holes: flat.slice(1), minArea: 0.2, tol }).map(p3sRing).filter(Boolean); if (!loops.length) break; levels.push([loops, z, false]); }
@@ -91,7 +93,7 @@
         face(top, true); return ok ? p3sGood({ pts, tri }) : null;
       };
       const flat = (loops, z0, z1) => { const pts = [], tri = []; let ok = true; const ids = [z0, z1].map(z => loops.map(ring => { const at = pts.length / 3; ring.forEach(p => pts.push(p[0], p[1], Math.round(z * U))); return ring.map((_, i) => at + i); })); if (!p3sFill(pts, ids[1], [0, 0, 1], tri) || !p3sFill(pts, ids[0].map(ring => ring.slice().reverse()), [0, 0, -1], tri)) ok = false; ids[0].forEach((ring, k) => ring.forEach((v, i) => { const j = (i + 1) % ring.length; tri.push(v, ring[j], ids[1][k][j], v, ids[1][k][j], ids[1][k][i]); })); return ok ? p3sGood({ pts, tri }) : null; };
-      const zs = o.under ? o.under.high : 0, inks = marks.filter(one => one.mode !== 'sunk'), bodies = [{ name: o.name || 'Piece', col: o.col || P3D_BODY, mesh: build(zs, one => (one.mode === 'raised' ? '' : 'pit')) }];
+      const zs = o.under ? o.under.high : 0, inks = marks.filter(one => one.mode !== 'sunk'), bodies = [{ name: o.name || 'Pieces', col: o.col || P3D_BODY, mesh: build(zs, one => (one.mode === 'raised' ? '' : 'pit')) }];
       inks.forEach(one => bodies.push({ name: one.name || 'Letters', col: one.col || lp3Ink(o.col), mesh: one.mode === 'raised' ? flat(one.rings, high, high + one.deep) : flat(one.rings, high - one.deep, high) }));
       if (o.under) bodies.push({ name: o.under.name || 'Underside', col: o.under.col, mesh: flat(outer, 0, zs) });
       const single = bodies.length > 1 ? build(0, one => (one.mode === 'raised' ? 'up' : one.mode === 'two' ? '' : 'pit')) : bodies[0].mesh; if (!single || bodies.some(one => !one.mesh)) return null;
@@ -356,7 +358,7 @@
         const same = P.kind === 'same', [across, down] = same ? [1, 1] : this.cut(P), cw = same ? width : width / across, ch = same ? width : P.kind === 'whole' ? width * 253.4 / 189.9 / down : cw, tab = Math.min(cw, ch) * 0.2, play = V.lp_play, high = Math.max(V.lp_high, V.thin), parts = [], tol = Math.max(V.tol, 0.01);
         if (tab < 3) return { none: 'The knobs of the pieces would be too small. Make the puzzle larger, or choose fewer pieces on the sheet.' };
         if (V.kind === 'tray') { if (same) return { none: 'These pieces go on in every direction, so they have no tray. Print the pieces.' }; const w = cw * across, d = ch * down; parts.push(lp3Tray(p3bRect(0, 0, w + play, d + play), V, { deep: V.lp_deep2, notch: [p3bRect(w / 2 - 9, -20, 18, 20.1)] })); return lp3Lay(parts, { notes }); }
-        if (same) { parts.push(...lp3Many(lp3Slab([lp3Less(lp3Up([lp3Piece(0, 0, cw, ch, [-1, 1, -1, 1], tab, tol)])[0], play / 2, V.tol)], { high, edge: V.lp_edge, tol: V.tol, name: 'Piece', col: '#5b93c7' }), V.lp_many)); notes.push('All pieces are the same. Turn every second one by a quarter, and they go on in every direction.'); return lp3Lay(parts, { notes, which: V.lp_bed }); }
+        if (same) { parts.push(...lp3Many(lp3Slab([lp3Less(lp3Up([lp3Piece(0, 0, cw, ch, [-1, 1, -1, 1], tab, tol)])[0], play / 2, V.tol)], { high, edge: V.lp_edge, tol: V.tol, name: 'Pieces', col: '#5b93c7' }), V.lp_many)); notes.push('All pieces are the same. Turn every second one by a quarter, and they go on in every direction.'); return lp3Lay(parts, { notes, which: V.lp_bed }); }
         const luck = lp3Luck(+P.seed || 1), flip = () => (luck() < 0.5 ? 1 : -1), uprights = Array.from({ length: down }, () => Array.from({ length: across - 1 }, flip)), levels = Array.from({ length: down - 1 }, () => Array.from({ length: across }, flip)), tints = ['#8fb8de', '#f2c66d', '#9ccf9f', '#eba79e', '#bba6dd', '#8fd0cd'];
         for (let row = 0; row < down; row++) for (let col = 0; col < across; col++) {
           const knobs = [row ? -levels[row - 1][col] : 0, col < across - 1 ? uprights[row][col] : 0, row < down - 1 ? levels[row][col] : 0, col ? -uprights[row][col - 1] : 0], ring = lp3Less(lp3Up([lp3Piece(col * cw, row * ch, cw, ch, knobs, tab, tol)])[0], play / 2, V.tol), no = row * across + col + 1; let part = lp3Slab([ring], { high, edge: V.lp_edge, tol: V.tol, name: `Piece ${no}`, col: tints[(col + row * 2) % 6] });
