@@ -314,6 +314,6 @@
         { k: 'wl_shape', label: 'What stands up', t: 'sel', def: 'wave', opts: [['wave', 'The wave itself'], ['still', 'Ridges where nothing moves']], by: ['wave'], tip: 'The ridges are the lines of the drawing: there the surface stays at rest.' },
         { k: 'wl_flip', label: 'Half a swing later', t: 'bool', def: false, adv: true, by: ['wave'], on: V => V.wl_shape !== 'still', tip: 'Every crest becomes a trough and every trough a crest.' }, base
       ];
-      old.settings = (P, kind) => (kind === 'hill' || kind === 'wave' ? fpOwn(kind, own) : settings(P, kind).concat(kind ? [] : own));
+      old.settings = (P, kind) => (kind === 'hill' || kind === 'wave' ? fpOwn(kind, own) : settings(P, kind).concat(kind ? [] : wvFormula() ? own : own.filter(one => one.by.includes('hill'))));
       old.make = (P, V, width, ctx) => (V.kind === 'hill' ? wvHills(P, V, width, ctx) : V.kind === 'wave' ? wvWaves(P, V, width) : make(P, V, width, ctx));
     }
