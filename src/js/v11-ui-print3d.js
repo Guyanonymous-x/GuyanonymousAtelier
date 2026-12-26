@@ -501,7 +501,7 @@
     const P3D_NAMES = { lines: 'Lines raised on a plate', tiles: 'Pieces raised like tiles', colours: 'Coloured pieces between raised lines', open: 'Open screen, without a plate' };
     const P3D_SETTINGS = (unit, more) => [
       { k: 'kind', label: 'What stands up', t: 'sel', def: 'lines', opts: Object.entries(P3D_NAMES), tip: 'Raised lines work for every drawing. The other three need lines that shut in pieces. Coloured pieces are for printers with several colours.' },
-      ...lpSizeFields(unit, { cm: 10, max: 60, tip: 'How wide the finished print is, over everything. The other side follows from the drawing.' }).map(one => (one.k === 'wcm' ? Object.assign(one, { min: 2, step: 0.5 }) : one.k === 'win' ? Object.assign(one, { min: 1, step: 0.25 }) : one)),
+      ...lpSizeFields(unit, { mm: true, cm: 10, max: 60, tip: 'How wide the finished print is, over everything. The other side follows from the drawing.' }).map(one => (one.k === 'wcm' ? Object.assign(one, { min: 2, step: 0.1 }) : one.k === 'win' ? Object.assign(one, { min: 1, step: 0.05 }) : one)),
       { k: 'line', label: 'Width of the lines (mm)', t: 'range', def: 1.6, min: 0.4, max: 12, step: 0.1, tip: 'How wide the raised lines, the grooves or the bars are. A usual nozzle lays about 0.4 mm at a time.' },
       { k: 'plate', label: 'Thickness of the plate (mm)', t: 'range', def: 2, min: 0.4, max: 20, step: 0.2, on: P => P.kind !== 'open', tip: 'How thick the plate under the lines or pieces is.' },
       { k: 'thick', label: 'Thickness of the screen (mm)', t: 'range', def: 3, min: 0.6, max: 30, step: 0.2, on: P => P.kind === 'open', tip: 'How thick the bars are, from the bed upwards.' },
@@ -572,7 +572,7 @@
           if (data && keys.every(key => key === 'view' || key === 'turn')) { picture(); return; }
           if (data && keys.every(key => key === 'lie')) { picture(); ctx.setResult(p3dWords(data, panel.vals)); return; }
           ctx.later(make);
-        });
+        }, 'mm');
         // the picture turns when it is dragged
         const grid = host.closest('.mku-grid'), cv = grid && grid.querySelector('.mku-canvas'); let wait = 0;
         const down = e => { if (!data) return; held = { x: e.clientX, y: e.clientY, turn: drag.turn, lift: drag.lift }; try { cv.setPointerCapture(e.pointerId); } catch (err) { /* not everywhere */ } };

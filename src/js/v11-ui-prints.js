@@ -187,7 +187,7 @@
       rec.fillStyle = '#111111'; rec.textAlign = 'left'; rec.textBaseline = 'alphabetic';
       const text = TX('This line must be {1} mm long.', long); rec.font = lpFont(3); rec.fillText(text, x, y + 5.3);
     }
-    const lpSizeWords = (w, h, unit) => (unit === 'in' ? TX('{1} × {2} in', I18N.num(+(w / 25.4).toFixed(1)), I18N.num(+(h / 25.4).toFixed(1))) : TX('{1} × {2} cm', I18N.num(+(w / 10).toFixed(1)), I18N.num(+(h / 10).toFixed(1))));
+    const lpSizeWords = (w, h, unit) => (unit === 'mm' ? TX('{1} × {2} mm', I18N.num(+w.toFixed(1)), I18N.num(+h.toFixed(1))) : unit === 'in' ? TX('{1} × {2} in', I18N.num(+(w / 25.4).toFixed(1)), I18N.num(+(h / 25.4).toFixed(1))) : TX('{1} × {2} cm', I18N.num(+(w / 10).toFixed(1)), I18N.num(+(h / 10).toFixed(1))));
     function lpAssembly(ops, plan, paper, opts) {
       const { W, H } = plan, m = Math.max(10, plan.margin), rec = new VectorRecorder(), side = W > H;
       const words = (str, x, y, size, font) => { rec.font = lpFont(size, font); rec.fillText(str, x, y); };
@@ -233,35 +233,36 @@
     }
 
     /* ======================== 4. Settings that several tabs share ======================== */
-    const lpUnit = id => { const kept = MAKE_UI.vals[id]; return kept && kept.unit ? kept.unit : defaultPaper() === 'letter' ? 'in' : 'cm'; };
+    const lpUnit = (id, first) => { const kept = MAKE_UI.vals[id]; return kept && kept.unit ? kept.unit : first ? first : defaultPaper() === 'letter' ? 'in' : 'cm'; };
     /**
      * lpSizeFields(unit, o): the settings for a finished width. o = { cm: standard, max, pages: true (may be given in pages), of: words, tip }
-     * The width is in vals.wcm, vals.win or vals.wpages, by vals.unit; lpWidth(vals) gives mm (0 for pages).
+     * The width is in vals.wmm (only with o.mm), vals.wcm, vals.win or vals.wpages, by vals.unit; lpWidth(vals) gives mm (0 for pages).
      */
     function lpSizeFields(unit, o) {
       const most = o.max || 500, inch = Math.round(o.cm / 2.54), tip = o.tip || 'How wide the finished work is. Its height follows from the drawing.';
-      const list = [{ k: 'unit', label: 'Measure in', t: 'sel', def: unit, opts: [['cm', 'Centimetres'], ['in', 'Inches']].concat(o.pages ? [['pages', 'Pages side by side']] : []), tip: o.pages ? 'Give the finished width in centimetres or inches, or say how many pages lie side by side.' : 'Centimetres or inches, for the settings and for the lists.' }];
+      const list = [{ k: 'unit', label: 'Measure in', t: 'sel', def: unit, opts: (o.mm ? [['mm', 'Millimetres']] : []).concat([['cm', 'Centimetres'], ['in', 'Inches']], o.pages ? [['pages', 'Pages side by side']] : []), tip: o.pages ? 'Give the finished width in centimetres or inches, or say how many pages lie side by side.' : o.mm ? 'Millimetres, centimetres or inches, for the finished width and size. The files are always in millimetres.' : 'Centimetres or inches, for the settings and for the lists.' }];
       if (unit === 'pages') list.push({ k: 'wpages', label: 'Pages side by side', t: 'range', def: 3, min: 1, max: 12, step: 1, tip: 'The drawing is made exactly wide enough to fill this many pages side by side.' });
+      else if (unit === 'mm') list.push({ k: 'wmm', label: 'Finished width (mm)', t: 'range', def: o.cm * 10, min: 20, max: most * 10, step: 1, tip });
       else if (unit === 'in') list.push({ k: 'win', label: 'Finished width (in)', t: 'range', def: inch, min: 2, max: Math.floor(most / 2.54), step: 0.5, tip });
       else list.push({ k: 'wcm', label: 'Finished width (cm)', t: 'range', def: o.cm, min: 5, max: most, step: 1, tip });
       return list;
     }
-    const lpWidth = P => (P.unit === 'in' ? P.win * 25.4 : P.unit === 'pages' ? 0 : P.wcm * 10);
+    const lpWidth = P => (P.unit === 'mm' ? +P.wmm : P.unit === 'in' ? P.win * 25.4 : P.unit === 'pages' ? 0 : P.wcm * 10);
     /**
-     * lpPanel(ctx, host, id, make, change): ctx.panel for settings that depend on the unit. make(unit) gives the settings; they are built
+     * lpPanel(ctx, host, id, make, change, first): ctx.panel for settings that depend on the unit. make(unit) gives the settings; they are built
      * again when the unit changes, and the width goes along. Gives an object whose .vals always holds the values of now.
      */
-    function lpPanel(ctx, host, id, make, change) {
+    function lpPanel(ctx, host, id, make, change, first) {
       const box = document.createElement('div'), out = { vals: null }; box.className = 'space-y-2'; host.appendChild(box);
-      let unit = lpUnit(id);
+      let unit = lpUnit(id, first);
       const build = () => {
         box.innerHTML = '';
         out.vals = ctx.panel(make(unit), keys => {
           if (keys.includes('unit') && out.vals.unit !== unit) {
             const was = unit, P = out.vals; unit = P.unit;
             // the limits and steps are those of this tab's own field
-            const go = (key, v) => { const f = make(unit).find(one => one.k === key); if (f) P[key] = Math.min(f.max, Math.max(f.min, +(Math.round(v / f.step) * f.step).toFixed(4))); };
-            if (was === 'cm' && unit === 'in') go('win', P.wcm / 2.54); if (was === 'in' && unit === 'cm') go('wcm', P.win * 2.54);
+            const LONG = { mm: ['wmm', 1], cm: ['wcm', 10], in: ['win', 25.4] }, from = LONG[was], to = LONG[unit], f = from && to && make(unit).find(one => one.k === to[0]);
+            if (f) P[f.k] = Math.min(f.max, Math.max(f.min, +(Math.round(P[from[0]] * from[1] / to[1] / f.step) * f.step).toFixed(4)));
             build(); const sel = box.querySelector('select'); if (sel) sel.focus();
           }
           change(keys);
