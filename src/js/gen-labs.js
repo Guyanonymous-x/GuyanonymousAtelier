@@ -495,8 +495,8 @@
         const g = gcdI(P.p, P.q);
         const k = R / (Rc + r);
         const strands = [];
-        // a link of g loops: each loop is a (p/g, q/g) knot, the next one turned 2π/g further round the tube
-        for (let c = 0; c < g; c++) { const s = []; for (let i = 0; i < N; i++) { const sv = i / N * TAU / g, phi = P.q * sv - Math.PI / 2, th = P.p * sv + c * TAU / g; const rr = Rc + r * (q3 ? (1 - q3) * Math.cos(th) + q3 * Math.cos(3 * th) : Math.cos(th)); s.push([k * rr * Math.cos(phi), k * rr * Math.sin(phi), (P.flip ? -r : r) * Math.sin(th)]); } strands.push(s); }
+        // a link of g loops: each loop is a (p/g, q/g) knot, the next one turned 2π/q further round the tube, so that it lies between the turns of the first
+        for (let c = 0; c < g; c++) { const s = []; for (let i = 0; i < N; i++) { const sv = i / N * TAU / g, phi = P.q * sv - Math.PI / 2, th = P.p * sv + c * TAU / P.q; const rr = Rc + r * (q3 ? (1 - q3) * Math.cos(th) + q3 * Math.cos(3 * th) : Math.cos(th)); s.push([k * rr * Math.cos(phi), k * rr * Math.sin(phi), (P.flip ? -r : r) * Math.sin(th)]); } strands.push(s); }
         // two or three strands side by side: the path moved sideways, and all of it a little smaller so that it stays in the frame
         const many = P.strands, half = (many - 1) / 2 * P.beside, small = 1 - half / R, cords = many < 2 ? strands : [];
         if (many > 1) strands.forEach(s => { for (let j = 0; j < many; j++) { const off = j * P.beside - half; cords.push(s.map((p, i) => { const a = s[(i + N - 1) % N], b = s[(i + 1) % N], tx = b[0] - a[0], ty = b[1] - a[1], L = Math.hypot(tx, ty) || 1; return [p[0] * small - ty / L * off, p[1] * small + tx / L * off, p[2]]; })); } });
