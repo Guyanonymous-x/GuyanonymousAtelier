@@ -129,9 +129,9 @@
       else notes.push({ text: 'This braille is larger than the real size. It is good for learning the dots, but not for reading with a finger.', kind: 'warn' });
       notes.push(LU3_FEEL, stands ? 'The plate stands on its lower edge: use a brim. In a study of 2024, people read dots that were printed standing up faster, and liked them better than dots printed flat.' : 'Dots that are printed standing up are smoother and were read faster in a study of 2024. There is a choice for that above.');
     }
-    // Signs that the braille of the sheet leaves out, such as letters with accents
+    // Signs that the braille of the sheet leaves out
     function lu3Missing(text, notes) {
-      const known = sign => /[\sA-Za-z0-9"“”]/.test(sign) || !!BR_PUNCT[sign], lost = [...new Set(Array.from(String(text)).filter(sign => !known(sign)))]; if (lost.length) notes.push({ text: `The braille of this sheet has no dots for: ${lost.join(' ')}. They are missing on the print too. Write the word another way, or ask someone who reads braille.`, kind: 'warn' });
+      const lost = [...new Set(Array.from(String(text).normalize('NFC')).filter(sign => !brKnown(sign)))]; if (lost.length) notes.push({ text: `The braille of this sheet has no dots for: ${lost.join(' ')}. They are missing on the print too. Write the word another way, or ask someone who reads braille.`, kind: 'warn' });
     }
 
     /* ---------------- what is on a page of a sheet ---------------- */
@@ -305,7 +305,7 @@
     });
 
     const lu3GridFits = (P, width) => { const m = P.tgBraille ? [22, 11] : [5, 5]; return [Math.max(1, Math.floor((210 - m[0]) / width)), Math.max(1, Math.floor((210 - m[1]) / width))]; };
-    const lu3GridOwn = P => { const s = +P.tgSq || 20, m = P.tgBraille ? 12 : 0, [w, h] = pageDims(P); return [Math.floor((w - P.ml - P.mr - m) / s + 1e-6), Math.floor((h - P.mt - P.mb - m) / s + 1e-6)]; };
+    const lu3GridOwn = P => { const s = +P.tgSq || 20, m = P.tgBraille ? 12 : 0, [w, h] = pageDims(P), down = Math.floor((h - P.mt - P.mb - m) / s + 1e-6); return [Math.floor((w - P.ml - P.mr - (m && down > 9 ? 18 : m)) / s + 1e-6), down]; };
     lu3Own('tactile-grid', {
       size: 'Side of one square (mm)', span: [12, 60], kinds: [['plate', 'One plate']], wide: P => +P.tgSq || 20,
       settings(P) { const own = lu3GridOwn(P), most = lu3GridFits(P, +P.tgSq || 20); return [{ k: 'lu_nx', label: 'Squares across', t: 'range', def: Math.min(own[0], most[0], 26), min: 1, max: 17, step: 1, tip: 'As many as fit on a bed of 220 mm.' }, { k: 'lu_ny', label: 'Squares down', t: 'range', def: Math.min(own[1], most[1]), min: 1, max: 17, step: 1, tip: 'As many as fit on a bed of 220 mm.' }, lu3LineSet, lu3Set('dots'), lu3Set('high')]; },
@@ -388,7 +388,7 @@
       codes: true,
       size: 'Height of a shape (mm)', span: [15, 180], kinds: lu3GrooveKinds, settings: lu3GrooveSet(), wide: (P, V) => (V.kind === 'stylus' ? Math.max(30, +P.shapeSize || 18) : 70),
       make(P, V, width, notes) {
-        const names = lu3Words(P.shapeList), items = names.map(name => { const cap = lu3Read('shape-tracing', Object.assign({}, P, { shapeList: name, shapeSize: 30, shapeNames: false, page: 'Letter', orient: 'portrait' }), 0), one = cap.lines.find(line => line.closed && !line.dash && line.pts.length > 2); return one && { name: name[0].toUpperCase() + name.slice(1), lines: [lu3TurnUp(lu3Shut(one))] }; }).filter(Boolean); if (!items.length) return { none: 'There are no shapes in the list of the sheet.' };
+        const names = codeWords('shape-tracing', 'shapeList', P.shapeList), items = names.map(name => { const cap = lu3Read('shape-tracing', Object.assign({}, P, { shapeList: name, shapeSize: 30, shapeNames: false, page: 'Letter', orient: 'portrait' }), 0), one = cap.lines.find(line => line.closed && !line.dash && line.pts.length > 2); return one && { name: name[0].toUpperCase() + name.slice(1), lines: [lu3TurnUp(lu3Shut(one))] }; }).filter(Boolean); if (!items.length) return { none: 'There are no shapes in the list of the sheet.' };
         return lu3Boards(items, { by: width / 30, mark: false }, V, notes);
       }
     });
@@ -397,7 +397,7 @@
       codes: true,
       size: 'Width of a board (mm)', span: [80, 214], kinds: lu3GrooveKinds, wide: () => 200, settings: lu3GrooveSet([{ k: 'lu_tall', label: 'Height of the pattern (mm)', t: 'range', def: 45, min: 25, max: 90, step: 1, on: V => V.kind === 'finger', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }, { k: 'lu_tall2', label: 'Height of the pattern (mm)', t: 'range', def: 20, min: 8, max: 60, step: 1, on: V => V.kind === 'stylus', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }]),
       make(P, V, width, notes) {
-        const kinds = lu3Words(P.preKinds).filter(kind => LU3_PATTERNS[kind]), w = V.kind === 'finger' ? V.lu_wide : V.lu_thin, tall = V.kind === 'finger' ? V.lu_tall : V.lu_tall2, m = w / 2 + (V.lu_start === 'none' ? 4 : V.kind === 'finger' ? 8 : 7), long = width - 2 * m; if (!kinds.length) return { none: 'There are no patterns in the list of the sheet.' };
+        const kinds = [...new Set(codeWords('pre-writing', 'preKinds', P.preKinds))], w = V.kind === 'finger' ? V.lu_wide : V.lu_thin, tall = V.kind === 'finger' ? V.lu_tall : V.lu_tall2, m = w / 2 + (V.lu_start === 'none' ? 4 : V.kind === 'finger' ? 8 : 7), long = width - 2 * m; if (!kinds.length) return { none: 'There are no patterns in the list of the sheet.' };
         // the sheet draws the pattern for a row of this shape: its rows are 8 mm shorter than the page inside its margins
         const items = kinds.map(kind => { const cap = lu3Read('pre-writing', Object.assign({}, P, { preKinds: kind, preH: tall, preNames: false, preDots: false, page: 'Custom', cw: long + 8 + +P.ml + +P.mr, ch: 400, orient: 'landscape', pgEnlarge: 1 }), 0), P2 = cap.lines.length ? cap : lu3Read('pre-writing', Object.assign({}, P, { preKinds: kind, preH: tall, preNames: false, preDots: false, page: 'Custom', cw: long + 8 + +P.ml + +P.mr, ch: 400, orient: 'portrait', pgEnlarge: 1 }), 0); return { name: LU3_PATTERNS[kind], lines: P2.lines.filter(one => one.col === '#555555').map(one => lu3TurnUp(lu3Shut(one))) }; }).filter(one => one.lines.length);
         return lu3Boards(items, { by: 1, mark: false, wide: width }, V, notes);

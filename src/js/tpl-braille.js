@@ -42,9 +42,20 @@
       ['Strong wordsigns (alone stand for a word)', [['child', '16', 'child'], ['shall', '146', 'shall'], ['this', '1456', 'this'], ['which', '156', 'which'], ['out', '1256', 'out'], ['still', '34', 'still']]],
       ['Lower signs', [['en', '26', 'tent'], ['in', '35', 'pin'], ['ea', '2', 'bead'], ['bb', '23', 'rabbit'], ['cc', '25', 'soccer'], ['ff', '235', 'muffin'], ['gg', '2356', 'egg'], ['be', '23', 'be'], ['enough', '26', 'enough'], ['were', '2356', 'were'], ['his', '236', 'his'], ['was', '356', 'was']]],
     ];
+    // Letters with accents: a sign for the accent stands before its letter (Rules of Unified English Braille, 2024, 4.2), and oe or ae printed as one
+    // letter have a sign between their parts (4.3). These are the signs for words in English text: French and Spanish braille have letters of their own
+    const BR_ACCENT = { '\u0300': ['45', '16'], '\u0301': ['45', '34'], '\u0302': ['45', '146'], '\u0303': ['45', '12456'], '\u0304': ['4', '36'], '\u0306': ['4', '346'], '\u0308': ['45', '25'], '\u030a': ['45', '1246'], '\u030c': ['45', '346'], '\u0327': ['45', '12346'] };
+    const BR_THROUGH = { ø: ['o', ['4', '16']], ł: ['l', ['4', '16']], đ: ['d', ['4', '25']], ħ: ['h', ['4', '25']] }, BR_JOINED = { æ: 'ae', œ: 'oe' }, BR_JOIN = ['45', '235'];
+    // { low, up, signs } of a letter with one accent, { low, up, joined } of two letters in one, or null
+    function brAccented(ch) {
+      const small = ch.toLowerCase(), up = ch !== small; if (BR_JOINED[small]) return { low: BR_JOINED[small], up, joined: true }; if (BR_THROUGH[small]) return { low: BR_THROUGH[small][0], up, signs: BR_THROUGH[small][1] };
+      const [low, mark, more] = small.normalize('NFD'); return /^[a-z]$/.test(low || '') && BR_ACCENT[mark] && !more ? { low, up, signs: BR_ACCENT[mark] } : null;
+    }
+    // Can the braille of the sheets write this sign?
+    const brKnown = sign => /[\sA-Za-z0-9"“”]/.test(sign) || !!BR_PUNCT[sign] || !!brAccented(sign);
     // Translates one word core (letters, digits, apostrophes) to cells
     function brCore(core, grade2) {
-      const out = [], letters = core.replace(/[^A-Za-z]/g, ''), allCaps = letters.length > 1 && letters === letters.toUpperCase();
+      const out = [], letters = [...core].filter(ch => /[A-Za-z]/.test(ch) || brAccented(ch)).join(''), allCaps = letters.length > 1 && letters === letters.toUpperCase();
       const lc = core.toLowerCase();
       if (allCaps) out.push(BR.cap, BR.cap);
       // whole-word signs (grade 2)
@@ -75,7 +86,10 @@
           }
           out.push(BR_LET[low]); i++; continue;
         }
-        if (BR_PUNCT[ch]) BR_PUNCT[ch].forEach(s => out.push(brMask(s)));
+        const own = brAccented(ch), cap = own && own.up && !allCaps ? [BR.cap] : [];
+        if (own && own.joined) out.push(...cap, BR_LET[own.low[0]], ...cap, ...BR_JOIN.map(brMask), BR_LET[own.low[1]]);
+        else if (own) out.push(...cap, ...own.signs.map(brMask), BR_LET[own.low]);
+        else if (BR_PUNCT[ch]) BR_PUNCT[ch].forEach(s => out.push(brMask(s)));
         i++;
       }
       return out;
@@ -83,10 +97,10 @@
     // Text to words of cells: [{ print, cells }], with '\n' kept as a line break marker
     function brTranslate(text, grade2) {
       const words = [];
-      String(text).replace(/\r/g, '').split('\n').forEach((line, li) => {
+      String(text).normalize('NFC').replace(/\r/g, '').split('\n').forEach((line, li) => {
         if (li) words.push({ print: '\n', cells: [], br: true });
         line.split(/\s+/).filter(Boolean).forEach(w => {
-          const m = w.match(/^([^A-Za-z0-9]*)(.*?)([^A-Za-z0-9]*)$/), cells = [];
+          const m = w.match(/^([^A-Za-z0-9À-ÖØ-öø-ɏ]*)(.*?)([^A-Za-z0-9À-ÖØ-öø-ɏ]*)$/), cells = [];
           const pun = (s, open) => s.split('').forEach(c => {
             if (c === '"' || c === '“' || c === '”') cells.push(brMask(open || c === '“' ? '236' : '356'));
             else if (BR_PUNCT[c]) BR_PUNCT[c].forEach(x => cells.push(brMask(x)));

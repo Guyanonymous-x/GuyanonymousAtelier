@@ -2,6 +2,13 @@
      * V4 TEMPLATES (part C): building & home, maps, planning, games, handwriting, braille,
      * and paper models & nets (with an automatic net unfolder). Numbers 250–281.
      */
+    // A list of code words (circle, zig) as the sheet knows them. They may be typed in any language of the app: the page shows the first list translated
+    const plainWord = s => String(s).normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]/gu, '');
+    const codeWords = (id, key, text) => {
+      const { def } = TEMPLATES.find(one => one.id === id).params.find(one => one.k === key), list = s => String(s || '').split(/\s*[,\n]\s*/).filter(Boolean), codes = list(def), known = new Map();
+      ['es', 'fr', 'en'].forEach(lang => { const own = lang === 'en' ? codes : I18N.withLang(lang, () => list(I18N.asTyped(def))); if (own.length === codes.length) own.forEach((word, i) => known.set(plainWord(word), codes[i])); });
+      return list(text).map(word => known.get(plainWord(word))).filter(Boolean);
+    };
     {
       const thin = P => ({ c: P.ink, w: 0.15 }), heavy = P => ({ c: P.ink2, w: 0.3 }), grey = { c: '#bbbbbb', w: 0.12 }, RED = '#c0504d';
       const PHI = (1 + Math.sqrt(5)) / 2;
@@ -284,7 +291,7 @@
         'Rows of dashed lines, zigzags, waves, bumps, cups, loops, castles, circles and spirals to trace before letters, each with a green starting dot.',
         [pText('preKinds', 'Patterns (commas, from: down, across, slant, zig, wave, arch, cup, loop, castle, circ, spiral)', 'down, across, slant, zig, wave, arch, cup, loop, castle, circ, spiral'), pLen('preH', 'Pattern height', 12, 6, 30), pBool('preNames', 'Name of each pattern', true), pBool('preDots', 'Green starting dots', true)],
         (g, P, A) => {
-          const kinds = list(P.preKinds).filter(k => PRE.some(p => p[1] === k)), rowH = P.preH * 1.8, n = Math.min(kinds.length, Math.floor(A.h / rowH)), o = { c: '#555555', w: 0.5, dash: [1.4, 1.1], cap: 'round' };
+          const kinds = codeWords('pre-writing', 'preKinds', P.preKinds), rowH = P.preH * 1.8, n = Math.min(kinds.length, Math.floor(A.h / rowH)), o = { c: '#555555', w: 0.5, dash: [1.4, 1.1], cap: 'round' };
           for (let i = 0; i < n; i++) {
             const yc = A.y + (i + 0.5) * rowH + (P.preNames ? 1.5 : 0), x0 = A.x + 4;
             if (P.preNames) g.text(PRE.find(p => p[1] === kinds[i])[0], A.x, yc - P.preH * 0.75, { size: 2.6, c: '#888888' });
@@ -297,7 +304,7 @@
         'Rows of shapes to trace (circle, square, triangle, rectangle, oval, diamond, star, heart): one solid model with a starting dot, then dashed copies.',
         [pText('shapeList', 'Shapes (commas)', 'circle, square, triangle, rectangle, oval, diamond, star, heart'), pLen('shapeSize', 'Shape height', 18, 8, 40), pBool('shapeNames', 'Shape names', true)],
         (g, P, A) => {
-          const L = list(P.shapeList).filter(s => SHAPES[s]), r = P.shapeSize / 2, rowH = P.shapeSize + (P.shapeNames ? 8 : 5), n = Math.min(L.length, Math.floor(A.h / rowH));
+          const L = codeWords('shape-tracing', 'shapeList', P.shapeList), r = P.shapeSize / 2, rowH = P.shapeSize + (P.shapeNames ? 8 : 5), n = Math.min(L.length, Math.floor(A.h / rowH));
           for (let i = 0; i < n; i++) {
             const yc = A.y + i * rowH + (P.shapeNames ? 5 : 2) + r, fn = SHAPES[L[i]], half = (L[i] === 'rectangle' ? 1.3 : 1) * r + 1, room = A.w - 2 * half, many = Math.max(1, Math.floor(room / ((L[i] === 'rectangle' ? 3 : 2.4) * r)));
             if (P.shapeNames) g.text(L[i], A.x, yc - r - 1.5, { size: 2.8, c: '#888888' });
@@ -374,9 +381,9 @@
         'A bold grid with thick lines for raised-line drawing on swell (microcapsule) paper or a drawing film, with braille letters and numbers on the edges so a blind student can find each square.',
         [pLen('tgSq', 'Square size', 20, 12, 40), pNum('tgLine', 'Line weight', 1, 0.4, 2, 0.1, 'mm'), pBool('tgBraille', 'Braille labels on the edges', true)],
         (g, P, A) => {
-          const m = P.tgBraille ? 12 : 0, s = P.tgSq, nx = Math.floor((A.w - m) / s), ny = Math.floor((A.h - m) / s), x0 = A.x + m, y0 = A.y + m, o = { ink: '#000000', p: 2.5, r: 0.72 };
+          const m = P.tgBraille ? 12 : 0, s = P.tgSq, ny = Math.floor((A.h - m) / s), side = m && ny > 9 ? 18 : m, nx = Math.floor((A.w - side) / s), x0 = A.x + side, y0 = A.y + m, o = { ink: '#000000', p: 2.5, r: 0.72 };
           g.grid({ x: x0, y: y0, w: nx * s, h: ny * s }, s, s, { minor: { c: '#000000', w: P.tgLine }, align: 'start', border: true });
-          if (m) { for (let i = 0; i < nx; i++) brTranslate(String.fromCharCode(97 + (i % 26)), false)[0].cells.forEach((c, k) => brCell(g, x0 + i * s + s / 2 - 1.25 + k * 6.2, A.y + 2, c, o)); for (let j = 0; j < ny; j++) brTranslate(String(j + 1), false)[0].cells.forEach((c, k) => brCell(g, A.x + 1 + k * 6.2 * 0 + (k ? 5 : 0), y0 + j * s + s / 2 - 2.5, c, o)); }
+          if (m) { for (let i = 0; i < nx; i++) brTranslate(String.fromCharCode(97 + (i % 26)), false)[0].cells.forEach((c, k) => brCell(g, x0 + i * s + s / 2 - 1.25 + k * 6.2, A.y + 2, c, o)); for (let j = 0; j < ny; j++) brTranslate(String(j + 1), false)[0].cells.forEach((c, k) => brCell(g, x0 - 17 + (side > 12 ? 0 : 6) + k * 6.2, y0 + j * s + s / 2 - 2.5, c, o)); }
           return `${nx} × ${ny} squares of ${fmtLen(s, P)}.`;
         });
       const LABELS = { l1: ['Label 63.5 × 38.1 (21 per A4)', 63.5, 38.1], l2: ['Label 99.1 × 38.1 (14 per A4)', 99.1, 38.1], l3: ['Label 2 × 1 in', 50.8, 25.4], l4: ['Label 4 × 1.33 in', 101.6, 33.8], strip: ['Strip 100 × 15', 100, 15] };
