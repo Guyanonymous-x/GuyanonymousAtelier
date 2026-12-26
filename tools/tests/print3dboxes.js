@@ -2,7 +2,7 @@
 // the numbers of the paper sheet), lids and tabs that fit, a sundial that tells the time (against the position of the sun), an Ames room that looks square from its peep hole
 module.exports = async ({ run, need, near, print }) => {
   const DEG = Math.PI / 180, TAU = 2 * Math.PI, IDS = ['box-nets', 'gift-wrap-bag', 'metric-tools', 'base-ten-blocks', 'number-rods', 'sundial', 'ames-room', 'zoetrope', 'hollow-dragon', 'puppet-stage', 'learn-spool-knitting'];
-  const make = (id, over, how, width) => run(`(() => { const R = P3D_SHEETS['${id}'], P = Object.assign(templateDefaults(TEMPLATES.find(t => t.id === '${id}')), ${JSON.stringify(over || {})}), V = { tol: 0.02, thin: 0.8, kind: R.kinds[0][0] }; R.settings.forEach(s => { V[s.k] = s.def; }); Object.assign(V, ${JSON.stringify(how || {})}); return R.make(P, V, ${width || 0} || R.wide(P, V)); })()`);
+  const make = (id, over, how, width) => run(`(() => { const R = P3D_SHEETS['${id}'], P = Object.assign(templateDefaults(TEMPLATES.find(t => t.id === '${id}')), ${JSON.stringify(over || {})}), V = { tol: 0.02, thin: 0.8, kind: R.kinds[0][0] }; R.settings.forEach(s => { V[s.k] = s.def; }); Object.entries(${JSON.stringify(how || {})}).forEach(([k, v]) => { V[k.startsWith('bx_') && !k.endsWith('_${id}') ? k + '_${id}' : k] = v; }); return R.make(P, V, ${width || 0} || R.wide(P, V)); })()`);
   let bodies = 0, triangles = 0, slow = [0, ''];
 
   /* ---------------- one mesh: closed, clean, its parts ---------------- */
@@ -49,6 +49,9 @@ module.exports = async ({ run, need, near, print }) => {
     sets.filter(s => s.t === 'range').forEach(s => [s.min, s.max].forEach(v => check(`${id}, ${s.k} ${v}`, id, {}, { [s.k]: v, kind: kinds[0] })));
     const got = make(id, {}, {}); need(`${id}: can be stretched`, !!run(`(() => { const R = P3D_SHEETS['${id}'], P = templateDefaults(TEMPLATES.find(t => t.id === '${id}')), V = { tol: 0.02, thin: 0.8, kind: R.kinds[0][0] }; R.settings.forEach(s => { V[s.k] = s.def; }); return !!p3dStretch(R.make(P, V, R.wide(P, V)).single, [1.31, 0.77, 1.1]); })()`)); need(`${id}: fits a bed of 220 mm as it opens`, got.W <= 220 && got.D <= 220, `${got.W} x ${got.D}`);
   });
+
+  { // the window keeps settings by their key: no two of these sheets share one
+    const keys = IDS.flatMap(id => run(`P3D_SHEETS['${id}'].settings.map(s => s.k)`)); need('every sheet has setting keys of its own', new Set(keys).size === keys.length, keys.join()); }
 
   /* ---------------- boxes: the inside is that of the paper box, the lid fits ---------------- */
   const boxOf = (name, got, want) => {

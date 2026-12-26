@@ -11,7 +11,7 @@
  "For a box so large that it does not fit on the bed together with its lid.": "Para una caja tan grande que no cabe en la cama junto con su tapa.",
  "The box and its lid do not fit on a bed of 220 mm together. Print them one after the other: choose the part in the settings.": "La caja y su tapa no caben juntas en una cama de 220 mm. Imprímelas una después de la otra: elige la pieza en los ajustes.",
  "Prints without supports: the box stands open, the lid lies on its top.": "Se imprime sin soportes: la caja va de pie y abierta, la tapa va boca abajo.",
- "Prints without supports: it stands on its bottom, open at the top.": "Se imprime sin soportes: se apoya en su fondo, abierta por arriba.",
+ "Prints without supports: it stands on its bottom, open at the top.": "Se imprime sin soportes: se apoya en su fondo, con la parte de arriba abierta.",
  "The lid has {1} mm of play on each side.": "La tapa tiene {1} mm de holgura a cada lado.",
  "Width inside (mm)": "Ancho interior (mm)",
  "As on the sheet: tuck-end box with a lid, or open tray": "Como en la hoja: caja de solapas con tapa, o bandeja abierta",
@@ -49,7 +49,6 @@
  "Small cubes smaller by (mm)": "Reducir los cubos pequeños en (mm)",
  "Plastic swells a little. Made this much smaller, ten cubes in a row measure 10 centimetres.": "El plástico se hincha un poco. Con esta reducción, diez cubos en fila miden 10 centímetros.",
  "Set the length of 1 decimetre to 100 mm for the true size.": "Pon el largo de 1 decímetro en 100 mm para el tamaño real.",
- "Each cube is {1} mm along each edge, less {2} mm of play: {3} cubic centimetres.": "Cada cubo tiene aristas de {1} mm, menos {2} mm de holgura: {3} centímetros cúbicos.",
  "The walls are too thin for the lines.": "Las paredes son demasiado delgadas para las líneas.",
  "Inside: {1} × {2} × {3} mm. Full to the brim it holds {4} litre.": "Interior: {1} × {2} × {3} mm. Lleno hasta el borde contiene {4} litro.",
  "The lines inside stand at every 100 millilitres, the wide one at 500.": "Las líneas de adentro están cada 100 mililitros, la ancha en 500.",
@@ -158,5 +157,6 @@
  "Prints standing, without supports. The pegs hold best with 4 walls and a slow print.": "Se imprime de pie, sin soportes. Las clavijas aguantan mejor con 4 paredes y una impresión lenta.",
  "The groove on the outside of each peg lets the needle under the loop. The small lip keeps the loops on.": "La ranura por fuera de cada clavija deja pasar la aguja bajo el punto. El pequeño reborde sujeta los puntos.",
  "Follow the pictures of the sheet: the pegs are its craft sticks.": "Sigue los dibujos de la hoja: las clavijas son sus palitos.",
- "Only {1} pegs have room.": "Solo caben {1} clavijas."
+ "Only {1} pegs have room.": "Solo caben {1} clavijas.",
+ "Each cube is {1} mm along each edge, less {2} mm of play. Its volume: {3} cm³.": "Cada cubo tiene aristas de {1} mm, menos {2} mm de holgura. Su volumen: {3} cm³."
 }

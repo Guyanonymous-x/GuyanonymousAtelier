@@ -34,7 +34,7 @@
         if (!exact) notes.push({ text: 'Set the length of 1 decimetre to 100 mm for the true size.', kind: 'warn' });
         if (this.isCubes(P, V)) {
           const unit = (+P.mCube === 2 ? 20 : 10) * k, less = +V.bx_less, many = Math.round(+V.bx_many), across = Math.min(many, Math.max(Math.ceil(Math.sqrt(many)), 1)), shapes = []; for (let i = 0; i < many; i++) shapes.push(...p3bBlock((i % across) * (unit + 4), Math.floor(i / across) * (unit + 4), 1, 1, 1, unit, less, false, 0).shapes.map(one => Object.assign(one, { fill: p3bFill([0, unit - less, 0]) })));
-          const mL = (unit / 10) ** 3; notes.unshift(`Each cube is ${p3dMm(unit)} mm along each edge, less ${p3dMm(less)} mm of play: ${p3dMm(mL)} cubic centimetres.`); if (p3bIsSmall(unit, unit, unit)) notes.push(P3B_SMALL);
+          const mL = (unit / 10) ** 3; notes.unshift(`Each cube is ${p3dMm(unit)} mm along each edge, less ${p3dMm(less)} mm of play. Its volume: ${p3dMm(mL)} cm³.`); if (p3bIsSmall(unit, unit, unit)) notes.push(P3B_SMALL);
           return p3bDone(p3bBuild(shapes, [['Centimetre cubes', P3B_COL2]], V.tol), { notes, loose: true, wall: unit - less, info: { unit, less, many } });
         }
         const inner = 100 * k, wall = p3bLeast(V, notes)(+V.bx_wall), floor = Math.max(V.thin, +V.bx_floor), high = floor + inner, deep = Math.min(0.4, (wall - V.thin) / 2, (floor - V.thin)), full = inner + 2 * wall, line = 0.6, shapes = [{ rings: [p3bRect(-wall, -wall, full, full)], fill: p3bFill([0, high, 0]) }, { rings: [p3bRect(0, 0, inner, inner)], fill: p3bFill([0, floor, 0]) }], grid = V.bx_grid && deep >= 0.15;
@@ -187,7 +187,7 @@
           for (let i = 0; i < n; i++) { const a = i * TAU / n, co = Math.cos(a), si = Math.sin(a), at = (u, v) => [u * co - v * si, u * si + v * co], out = R + w + 1, inn = R * 0.97; shapes.push({ rings: [[at(inn, -slit / 2), at(out, -slit / 2), at(out, slit / 2), at(inn, slit / 2)]], fill: p3bCut(low, top - 3 * k) }); }
         }
         const x = drum ? R + w + foot + 4 : 0, no = names.length, column = 14; if (stand) { names.push(['Stand with its pin', P3B_COL]); [[foot, 3.2], [step, column], [pin, column + boss + 6]].forEach(([r, z]) => shapes.push({ rings: [p3dCircle(x, 0, r, V.tol)], fill: p3bFill([0, z, no]) })); }
-        if (drum) notes.push(s => `The drum measures ${p3dMm(C * s.x)} mm round the inside, as long as the picture strip, and has ${n} slits.`, 'Prints without supports. Each slit is closed at the top by a short bridge.'); if (drum && stand) notes.push('Put the drum on the pin of the stand and spin it with a finger. A drop of oil helps.');
+        if (drum) notes.push(s => `The drum measures ${p3dMm(Math.round(10 * C * s.x) / 10)} mm round the inside, as long as the picture strip, and has ${n} slits.`, 'Prints without supports. Each slit is closed at the top by a short bridge.'); if (drum && stand) notes.push('Put the drum on the pin of the stand and spin it with a finger. A drop of oil helps.');
         if (drum) notes.push('Print the strip of page 2 on paper and lay it inside, at the bottom, pictures inwards. Black filament makes the pictures clearest.');
         return p3bDone(p3bBuild(shapes, names, V.tol), { notes, loose: true, wall: w, info: { R, w, F, high, low, top, slit, n, pin, bore, boss, column, C, x } });
       }
@@ -278,3 +278,9 @@
         return p3bDone(p3bBuild(shapes, [['Knitting spool', P3B_COL]], V.tol), { notes, wall: Math.min(w - deep, across), info: { R, w, n, tube, top, across, lip, groove, deep } });
       }
     };
+
+    // The window keeps every setting by its key, also when another sheet is opened. So each of these sheets has keys of its own: a thin wall chosen for a box does not make the pegs of the spool thin
+    ['box-nets', 'gift-wrap-bag', 'metric-tools', 'base-ten-blocks', 'number-rods', 'sundial', 'ames-room', 'zoetrope', 'hollow-dragon', 'puppet-stage', 'learn-spool-knitting'].forEach(id => {
+      const R = P3D_SHEETS[id], own = key => `${key}_${id}`, plain = V => { const out = Object.assign({}, V); R.settings.forEach(one => { out[one.k] = V[own(one.k)]; }); return out; };
+      P3D_SHEETS[id] = Object.assign({}, R, { settings: R.settings.map(one => Object.assign({}, one, { k: own(one.k) }, one.on ? { on: V => one.on(plain(V)) } : {})), wide: (P, V) => R.wide(P, V && plain(V)), make: (P, V, width) => R.make(P, plain(V), width) });
+    });
