@@ -77,8 +77,9 @@
       return level && level.w * level.h <= best.w * best.h * 4.001 ? level : best;
     }
 
-    // Records the repeating drawing at least need mm to every side of the centre, whatever the screen shows. corners: those of the tile in it
-    function mtField(rep, need, corners, bands, take) {
+    // Records the repeating drawing at least need mm to every side of the centre, whatever the screen shows. corners: those of the tile in it.
+    // tol: how far a curve of a generator may be off, mm (a plate: say it in take)
+    function mtField(rep, need, corners, bands, take, tol) {
       take = take || makeCapture;
       if (!rep.field) { const three = take({ tileCount: 3, strapwork: bands }); return mtCovers(three, corners) ? three : take({ tileCount: 5, strapwork: bands }); }
       const G = state.generators, id = G.activeId, want = rep.field(need), was = { R: state.baseRadiusMM, ext: G.ext[id], gen: {} };
@@ -86,7 +87,7 @@
       try {
         state.baseRadiusMM = want.R; G.ext[id] = Object.assign({}, G.ext[id], want.set);
         Object.keys(want.gen).forEach(key => { G[key] = Object.assign({}, G[key], want.gen[key]); });
-        return makeCapture({ strapwork: bands });
+        return makeCapture(tol ? { strapwork: bands, tol } : { strapwork: bands });
       } finally { state.baseRadiusMM = was.R; G.ext[id] = was.ext; Object.assign(G, was.gen); }
     }
     const mtCovers = (cap, corners) => !!cap && (!cap.clip || corners.every(p => mkWind([cap.clip.pts], p[0], p[1]) !== 0));
