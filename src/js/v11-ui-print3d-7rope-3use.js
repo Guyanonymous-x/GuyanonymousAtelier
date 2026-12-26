@@ -13,7 +13,7 @@
      */
     const RP_KINDS = [['rope', 'Rope that has settled'], ['base', 'Rope on the shape underneath'], ['band', 'Flat bands, over and under'], ['bandbase', 'Flat bands on the shape underneath']];
     const RP_ROPES = ['Smooth cord or wire', 'Thread or string (2 strands)', 'Classic rope (3 strands)', 'Rope (4 strands)', 'Cable (6 strands)', 'Fine cord (12 strands)'];
-    const RP_GROUNDS = ['Flat', 'Dome (part of a ball)', 'Oval dome', 'Cushion', 'Arch (part of a cylinder)', 'Cone', 'Bell', 'Ring', 'Waves'];
+    const RP_GROUNDS = ['Flat surface', 'Dome (part of a ball)', 'Oval dome', 'Cushion', 'Arch (part of a cylinder)', 'Cone', 'Bell', 'Ring', 'Waves'];
     const RP_MOST = [400000, 1200000, 2000000];      // triangles at most: at the usual precision, at a finer one, when the pieces were set by hand
     const rpIsRope = V => V.kind !== 'band' && V.kind !== 'bandbase', rpHasBase = V => V.kind === 'base' || V.kind === 'bandbase';
     function rpSettings(pre) {
