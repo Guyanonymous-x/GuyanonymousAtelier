@@ -289,7 +289,7 @@
 
       /* ---------------- the pattern on a face, in the plane of the face (corners anticlockwise, y up) ---------------- */
       function motif(pts, P) {
-        const n = pts.length, m = [0, 1].map(i => pts.reduce((s, p) => s + p[i], 0) / n), mid = pts.map((p, i) => mix(p, pts[(i + 1) % n], 0.5)), kind = P.pat, lines = [], fills = [], size = P.core / 100;
+        const n = pts.length, m = [0, 1].map(i => pts.reduce((s, p) => s + p[i], 0) / n), mid = pts.map((p, i) => mix(p, pts[(i + 1) % n], 0.5)), kind = P.pat, lines = [], fills = [], size = P.core / 100, fine = P.fine || 12;     // fine: pieces of an arc
         if (kind === 'none') return { lines, fills };
         // from the middle of two neighbouring sides, both lines at the same angle to their side: where they meet
         const meet = i => {
@@ -306,7 +306,7 @@
         if (kind === 'arcs') {                                           // an arc round each corner, from the middle of one side to the middle of the next
           pts.forEach((p, i) => {
             const a = mid[(i + n - 1) % n], b = mid[i], ea = [a[0] - p[0], a[1] - p[1]], eb = [b[0] - p[0], b[1] - p[1]], w = Math.acos(Math.max(-1, Math.min(1, (ea[0] * eb[0] + ea[1] * eb[1]) / (Math.hypot(...ea) * Math.hypot(...eb))))), arc = [];
-            for (let s = 0; s <= 12; s++) { const x = Math.sin((1 - s / 12) * w) / Math.sin(w), y = Math.sin(s / 12 * w) / Math.sin(w); arc.push(s === 0 ? a : s === 12 ? b : [p[0] + ea[0] * x + eb[0] * y, p[1] + ea[1] * x + eb[1] * y]); }
+            for (let s = 0; s <= fine; s++) { const x = Math.sin((1 - s / fine) * w) / Math.sin(w), y = Math.sin(s / fine * w) / Math.sin(w); arc.push(s === 0 ? a : s === fine ? b : [p[0] + ea[0] * x + eb[0] * y, p[1] + ea[1] * x + eb[1] * y]); }
             lines.push({ pts: arc }); fills.push({ pts: arc.concat([p]), c: 0 });
           });
           return { lines, fills };

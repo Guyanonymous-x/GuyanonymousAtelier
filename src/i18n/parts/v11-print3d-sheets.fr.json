@@ -1,0 +1,10 @@
+{
+ "This did not give a closed body. A slightly different size or thickness often helps.": "Cela n’a pas donné un solide fermé. Une taille ou une épaisseur un peu différente aide souvent.",
+ "What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.": "Ce que cette feuille montre, en solide pour une imprimante 3D. Les réglages de la feuille comptent aussi ici : ferme cette fenêtre pour les changer.",
+ "What this sheet shows as a solid body for a 3D printer, with the settings chosen here": "Ce que cette feuille montre, en solide pour une imprimante 3D, avec les réglages choisis ici",
+ "No. {1}: {2}": "Nº {1} : {2}",
+ "How large it is made. Walls and bars keep their thickness. The output size below stretches the finished model instead, walls too.": "La taille de l’objet. Les parois et les barres gardent leur épaisseur. La taille finale plus bas étire plutôt le modèle fini, parois comprises.",
+ "Parts on the bed: {1}. In the 3MF each is an object of its own; in an STL your slicer can split them.": "Pièces sur le plateau : {1}. Dans le 3MF, chacune est un objet à part; dans un STL, ton trancheur peut les séparer.",
+ "In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL has no colours.": "Dans Bambu Studio et OrcaSlicer, le 3MF donne à chaque couleur son propre numéro de filament. Le STL n’a pas de couleurs.",
+ "All parts in one file in millimetres, for every slicer": "Toutes les pièces dans un seul fichier en millimètres, pour tous les trancheurs"
+}

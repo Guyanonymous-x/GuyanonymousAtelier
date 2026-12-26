@@ -14,17 +14,45 @@
      *     mesh    { pts: [x, y, z ...] in whole thousandths of a mm, tri: [a, b, c ...] }: closed, standing on 0, not mirrored, normals outwards
      *     notes   as a function they get the factors of the output size { x, y, z } (1 = as made), for heights and thicknesses in the text
      *     wall    optional: the thinnest wall that was made, in mm
+     *   A plate has its entry as P3D_REAL[id of the plate] with plate: true; P is then what the entry's params(number of the variation) gives, or { variation: number }.
+     *
+     *   P3D_SHEETS[id of the printable sheet] is the same for the sheets, and P = getPaperParams(sheet). The French and Spanish twins of a sheet have the same entry.
+     *   More for all of them, mostly for sheets:
+     *     size, kinds, settings   may also be functions of P: P => ...
+     *     wide(P, V)              V: the settings of the tab, V.kind too. It may look at lists and boxes, not at sliders: the width follows when they change
+     *     keep: true              the tab opens at exactly that size, also under 20 and over 180 mm (else it is kept between them). size may then be the measure of
+     *                             one part, like 'Edge of a die (mm)': the framework measures the finished print itself
+     *     span: [least, most]     mm, the limits of that size
+     *     V.lang                  'en', 'fr' or 'es': the language of the sheet, for words that stand on the print (I18N.withLang(V.lang, () => ...))
+     *     data.loose: true        the bodies lie apart on the bed, and each is a part of its own in the 3MF. Bodies that belong together (one part in two colours) have the
+     *                             same number in part. single holds all parts as one list of closed shells; p3sSet in v11-ui-print3d-0shape.js makes all of this
      *
      * Here too: what both the flat drawing and the real shapes need: precision and thinnest wall (p3dLimits), the output size (p3dStretch, p3dSizeBox),
      * and the picture of any mesh with its hidden parts hidden (p3dRaster). Names that start with p3d belong to the tab 3D print.
      * ============================================================================
      */
     const P3D_REAL = {};
+    const P3D_SHEETS = {};   // the same for the printable sheets, by template id
 
     // tol: mm between a flattened curve and the true one; thin: mm, the usual thinnest wall
     const P3D_FINE = { normal: { tol: 0.02, thin: 0.8 }, fine: { tol: 0.005, thin: 0.4 }, extreme: { tol: 0.002, thin: 0.2 } };
     const P3D_MOST = 180;            // mm: a drawing that asks for more gets this width at first
-    const p3dRealOf = () => (state.mode === 'generators' && P3D_REAL[state.generators.activeId]) || null;
+    /**
+     * What the drawing, plate or sheet on screen is as a real thing, or null: { R: its entry, key: its own name in the memory of the tab, sheet: the template or null,
+     *   lang: the language of the sheet, params(): its settings }
+     */
+    function p3dThing() {
+      const { mode } = state;
+      if (mode === 'generators') { const id = state.generators.activeId, R = P3D_REAL[id]; return R && !R.plate ? { R, key: id, sheet: null, lang: I18N.lang, params: () => gxParams(id) } : null; }
+      if (mode === 'guided' || mode === 'practice') {
+        const { id } = currentPattern() || {}, R = P3D_REAL[id], v = state.variationIndex;
+        return R && R.plate ? { R, key: 'plate' + ':' + id, sheet: null, lang: I18N.lang, params: () => (R.params ? R.params(v) : { variation: v }) } : null;
+      }
+      if (mode === 'paper') { const sheet = currentTemplate(), id = p3dSheetId(sheet), R = P3D_SHEETS[id]; return R ? { R, key: 'sheet' + ':' + id, sheet, lang: sheet.lang || I18N.lang, params: () => getPaperParams(sheet) } : null; }
+      return null;
+    }
+    const p3dSheetId = tpl => (tpl.lang ? tpl.id.replace(new RegExp(`-${tpl.lang}$`), '') : tpl.id);
+    const p3dOf = (what, P) => (typeof what === 'function' ? what(P) : what);
 
     /**
      * What the finished print must keep to, turned back to the size before the output size box stretches it. scale: [x, y, z], 1 = as made

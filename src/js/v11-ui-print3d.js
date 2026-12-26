@@ -97,7 +97,12 @@
         const i = todo.pop(), w = wind[i]; inside[i].forEach(j => { if (!wind[j]) { wind[j] = w; todo.push(j); } });
         loops[i].hs.forEach(h => { const j = loopOf[h ^ 1], sg = h & 1 ? -1 : 1, e = h >> 1; if (!wind[j]) { wind[j] = [w[0] - sg * net.WA[e], w[1] - sg * net.WB[e]]; todo.push(j); } });
       }
-      const kind = wind.map(w => (!w || w[1] <= 0 ? 0 : w[0] > 0 ? 2 : 1)), ok = new Uint8Array(nE); let any = false;
+      const kind = wind.map(w => (!w || w[1] <= 0 ? 0 : w[0] > 0 ? 2 : 1));
+      return p3dRings(net, alive, loopOf, kind, hs => { const from = hs.map(h => own[net.S[h >> 1]]).find(id => id >= 0); return 2 + (from >= 0 ? pieces[from].tone || 0 : 0); });
+    }
+    // The borders between the areas of a net. kind: the class of each loop of loopOf; tone: gives an area of class 2 its own class from its edges
+    function p3dRings(net, alive, loopOf, kind, tone) {
+      const nE = net.A.length, ok = new Uint8Array(nE); let any = false;
       for (let e = 0; e < nE; e++) if (alive[e] && kind[loopOf[2 * e]] !== kind[loopOf[2 * e + 1]]) { ok[e] = 1; any = true; }
       if (!any) return null;
       const rings = [], same = new Map(), org = h => (h & 1 ? net.B[h >> 1] : net.A[h >> 1]);
@@ -107,8 +112,7 @@
         let pts = lp.hs.map(h => [Math.round(net.X[org(h)] * P3D_UNIT), Math.round(net.Y[org(h)] * P3D_UNIT)]);
         for (let n = 0; n !== pts.length && pts.length > 2;) { n = pts.length; const out = []; pts.forEach((p, i) => { const q = out.length ? out[out.length - 1] : pts[n - 1], r = pts[(i + 1) % n]; if ((p[0] - q[0]) * (r[1] - p[1]) !== (p[1] - q[1]) * (r[0] - p[0]) || (p[0] - q[0]) * (r[0] - p[0]) + (p[1] - q[1]) * (r[1] - p[1]) < 0) out.push(p); }); pts = out; }
         if (pts.length < 3 || Math.abs(mkArea(pts)) < 0.02 * P3D_UNIT * P3D_UNIT) continue;
-        const from = a === 2 ? lp.hs.map(h => own[net.S[h >> 1]]).find(id => id >= 0) : -1;
-        rings.push({ pts, a: a === 2 ? 2 + (from >= 0 ? pieces[from].tone || 0 : 0) : a, b });
+        rings.push({ pts, a: a === 2 && tone ? tone(lp.hs) : a, b });
       }
       // a corner where two borders touch would be an edge of four walls: each moves a hair into its own area
       rings.forEach(ring => ring.pts.forEach((p, i) => { const key = p[0] * 16777216 + p[1]; if (!same.has(key)) same.set(key, []); same.get(key).push([ring, i]); }));
@@ -482,8 +486,11 @@
       v3.setUint32(0, 0x06054b50, true); v3.setUint16(8, list.length, true); v3.setUint16(10, list.length, true); v3.setUint32(12, size, true); v3.setUint32(16, at, true);
       const all = [...parts, ...heads, end], out = new Uint8Array(all.reduce((sum, one) => sum + one.length, 0)); let pos = 0; all.forEach(one => { out.set(one, pos); pos += one.length; }); return out;
     }
-    // The model file of a 3MF: several bodies are the parts of one object
-    function p3dModel(bodies, title) {
+    // Which bodies are one object: all of them, or, when they lie apart on the bed, each for itself (those with the same number in part together)
+    function p3dGroups(bodies, apart) { if (!apart) return [bodies.map((_, i) => i)]; const list = new Map(); bodies.forEach((one, i) => { const key = one.part == null ? 'own' + i : one.part; if (!list.has(key)) list.set(key, []); list.get(key).push(i); }); return [...list.values()]; }
+    const p3dObject = (bodies, group, title, apart) => (apart ? bodies[group[0]].group || bodies[group[0]].name : title);
+    // The model file of a 3MF: several bodies are the parts of one object, or of several objects (apart)
+    function p3dModel(bodies, title, apart) {
       const out = ['<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">\n'];
       out.push(`<metadata name="Title">${escapeXML(title)}</metadata>\n<metadata name="Application">Guy's Atelier</metadata>\n<resources>\n<basematerials id="1">\n${bodies.map(one => `<base name="${escapeXML(one.name)}" displaycolor="${one.col.toUpperCase()}"/>`).join('\n')}\n</basematerials>\n`);
       bodies.forEach((one, i) => {
@@ -493,18 +500,21 @@
         for (let t = 0; t < tri.length; t += 3) rows.push(`<triangle v1="${tri[t]}" v2="${tri[t + 1]}" v3="${tri[t + 2]}"/>`);
         out.push(rows.join('\n'), '\n</triangles>\n</mesh>\n</object>\n');
       });
-      const top = bodies.length > 1 ? bodies.length + 2 : 2;
-      if (bodies.length > 1) out.push(`<object id="${top}" type="model" name="${escapeXML(title)}">\n<components>\n${bodies.map((_, i) => `<component objectid="${i + 2}"/>`).join('\n')}\n</components>\n</object>\n`);
-      out.push(`</resources>\n<build>\n<item objectid="${top}"/>\n</build>\n</model>\n`); return out.join('');
+      const groups = p3dGroups(bodies, apart), top = i => (bodies.length > 1 ? bodies.length + 2 + i : 2);
+      if (bodies.length > 1) groups.forEach((group, no) => out.push(`<object id="${top(no)}" type="model" name="${escapeXML(p3dObject(bodies, group, title, apart))}">\n<components>\n${group.map(i => `<component objectid="${i + 2}"/>`).join('\n')}\n</components>\n</object>\n`));
+      out.push(`</resources>\n<build>\n${groups.map((_, no) => `<item objectid="${top(no)}"/>`).join('\n')}\n</build>\n</model>\n`); return out.join('');
     }
     // Which filament each part gets. This file is not in the 3MF standard: Bambu Studio and OrcaSlicer read it (without it they print every
-    // part with filament 1), other programs pass over it. The numbers of the parts are those of p3dModel.
-    const p3dReels = (bodies, title) => `<?xml version="1.0" encoding="UTF-8"?>\n<config>\n<object id="${bodies.length + 2}">\n<metadata key="name" value="${escapeXML(title)}"/>\n<metadata key="extruder" value="1"/>\n${bodies.map((one, i) => `<part id="${i + 2}" subtype="normal_part">\n<metadata key="name" value="${escapeXML(one.name)}"/>\n<metadata key="extruder" value="${i + 1}"/>\n</part>`).join('\n')}\n</object>\n</config>\n`;
-    const p3d3MF = (bodies, title) => p3dZip([
+    // part with filament 1), other programs pass over it. The numbers of the parts are those of p3dModel. Parts that lie apart share a filament when they have the same colour.
+    function p3dReels(bodies, title, apart) {
+      const cols = [...new Set(bodies.map(one => one.col.toLowerCase()))], reel = i => (apart ? cols.indexOf(bodies[i].col.toLowerCase()) : i) + 1;
+      return `<?xml version="1.0" encoding="UTF-8"?>\n<config>\n${p3dGroups(bodies, apart).map((group, no) => `<object id="${bodies.length + 2 + no}">\n<metadata key="name" value="${escapeXML(p3dObject(bodies, group, title, apart))}"/>\n<metadata key="extruder" value="${reel(group[0])}"/>\n${group.map(i => `<part id="${i + 2}" subtype="normal_part">\n<metadata key="name" value="${escapeXML(bodies[i].name)}"/>\n<metadata key="extruder" value="${reel(i)}"/>\n</part>`).join('\n')}\n</object>`).join('\n')}\n</config>\n`;
+    }
+    const p3d3MF = (bodies, title, apart) => p3dZip([
       { name: '[Content_Types].xml', text: '<?xml version="1.0" encoding="UTF-8"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/>' + (bodies.length > 1 ? '<Default Extension="config" ContentType="application/xml"/>' : '') + '</Types>' },
       { name: P3D_FILES.rels, text: '<?xml version="1.0" encoding="UTF-8"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel" Target="/3D/3dmodel.model"/></Relationships>' },
-      { name: P3D_FILES.model, text: p3dModel(bodies, title) }
-    ].concat(bodies.length > 1 ? [{ name: P3D_FILES.parts, text: p3dReels(bodies, title) }] : []));
+      { name: P3D_FILES.model, text: p3dModel(bodies, title, apart) }
+    ].concat(bodies.length > 1 ? [{ name: P3D_FILES.parts, text: p3dReels(bodies, title, apart) }] : []));
     // The flat shapes in true size, as the drawing lies: the whole plate, and on it what stands higher. Each piece is a path of its own
     function p3dSVG(data, title) {
       const { X, Y, loops } = data.flat, W = data.W, H = data.H, num = v => String(+v.toFixed(3)), trace = ids => 'M' + ids.map(v => num(X[v] / P3D_UNIT) + ' ' + num(H - Y[v] / P3D_UNIT)).join('L') + 'Z';
@@ -635,7 +645,10 @@
       const [W, D, H] = [data.W * size.x, data.D * size.y, data.H * size.z], cm3 = data.volume * size.x * size.y * size.z / 1000, num = v => I18N.num(+v.toFixed(1)), say = [`Finished size: ${p3dMm(W)} × ${p3dMm(D)} × ${p3dMm(H)} mm (width, depth, height)`], warn = text => say.push({ text, kind: 'warn' });
       say.push(`Volume: ${num(cm3)} cm³. In PLA that is at most about ${num(cm3 * P3D_PLA)} g; printed partly hollow it is less.`);
       (data.notes || []).forEach(note => say.push(typeof note === 'function' ? note(size) : note));
-      if (data.bodies.length > 1) say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.');
+      if (data.loose) {
+        const parts = p3dGroups(data.bodies, true).length; if (parts > 1) say.push(`Parts on the bed: ${parts}. In the 3MF each is an object of its own; in an STL your slicer can split them.`);
+        if (new Set(data.bodies.map(one => one.col)).size > 1) say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL has no colours.');
+      } else if (data.bodies.length > 1) say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.');
       if (data.wall && data.wall * Math.min(size.x, size.y, size.z) < +P.thin - 1e-3) warn(`The thinnest wall is ${p3dMm(data.wall * Math.min(size.x, size.y, size.z))} mm. Make the print larger or the walls thicker.`);
       p3dThinWords(P).forEach(warn);
       if (W > P3D_BED || D > P3D_BED) warn(`This is larger than the bed of many printers (about ${P3D_BED} mm). Look up the size of yours.`);
@@ -650,27 +663,31 @@
     makeTab({
       id: 'print3d', name: '3D print', order: 24.7,
       build(host, ctx) {
-        const K = P3D_KEPT, R = p3dRealOf(), id = R ? state.generators.activeId : '', kindKey = 'kind_' + id, VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
-        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
+        const K = P3D_KEPT, thing = p3dThing(), R = thing ? thing.R : null, sheet = !!thing && !!thing.sheet, id = thing ? thing.key : '', kindKey = 'kind_' + id, VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
+        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
         const box = document.createElement('div'); host.appendChild(box);
         let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not
           seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
-        const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && kept().shape !== 'flat', own = P => Object.assign({}, P, { kind: P[kindKey] });
+        const params = () => thing.params(), set = R ? p3dOf(R.settings, params()) : [], kinds = R ? p3dOf(R.kinds, params()) : [], kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
+        const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && (sheet || kept().shape !== 'flat'), own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing.lang });
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
-        const wish = () => (R && R.wide(gxParams(id))) || 100;
+        const wish = () => (R && R.wide(params(), own(kept()))) || 100;
         // the width that belongs to what is made now, in all three units
         const place = () => {
           const P = kept(); let mm = 0;
-          if (real()) { const want = wish(); let one = K.widths[id]; if (!one || Math.abs(one.want - want) > 0.01) one = K.widths[id] = { want, mm: Math.max(20, Math.min(want, P3D_MOST)) }; mm = one.mm; K.real = true; }
+          if (real()) { const want = wish(); let one = K.widths[id]; if (!one || Math.abs(one.want - want) > 0.01) one = K.widths[id] = { want, mm: R.keep ? want : Math.max(20, Math.min(want, P3D_MOST)) }; mm = one.mm; K.real = true; }
           else if (K.widths.flat) mm = K.widths.flat.mm; else if (K.real) mm = 100;
-          if (mm) { P.wmm = Math.round(mm); P.wcm = +(mm / 10).toFixed(1); P.win = +(Math.round(mm / 25.4 / 0.05) * 0.05).toFixed(2); }
+          if (mm && real() && R.keep) { P.wmm = +mm.toFixed(2); P.wcm = +(mm / 10).toFixed(3); P.win = +(mm / 25.4).toFixed(4); }
+          else if (mm) { P.wmm = Math.round(mm); P.wcm = +(mm / 10).toFixed(1); P.win = +(Math.round(mm / 25.4 / 0.05) * 0.05).toFixed(2); }
         };
+        // the limits of the width, when the entry has its own
+        const limits = unit => { if (!R.keep && !R.span) return {}; const by = unit === 'in' ? 25.4 : unit === 'cm' ? 10 : 1, [lo, hi] = R.span || [1, 600], round = v => +v.toFixed(4); return { min: round(lo / by), max: round(Math.max(hi, wish()) / by), step: unit === 'in' ? 0.005 : unit === 'cm' ? 0.01 : 0.1, tip: 'How large it is made. Walls and bars keep their thickness. The output size below stretches the finished model instead, walls too.' }; };
         const fields = unit => {
-          const P = kept(), shape = R ? [{ k: 'shape', label: 'Shape', t: 'sel', def: 'real', opts: [['real', 'The real 3D shape'], ['flat', 'The flat drawing']], tip: 'The real shape is what the drawing shows, in space. The flat drawing gives its lines or pieces in relief on a plate.' }] : []; let list;
+          const P = kept(), shape = R && !sheet ? [{ k: 'shape', label: 'Shape', t: 'sel', def: 'real', opts: [['real', 'The real 3D shape'], ['flat', 'The flat drawing']], tip: 'The real shape is what the drawing shows, in space. The flat drawing gives its lines or pieces in relief on a plate.' }] : []; let list;
           if (real()) list = shape.concat(
-            R.kinds.length > 1 ? [{ k: kindKey, label: 'How it is made', t: 'sel', def: R.kinds[0][0], opts: R.kinds, tip: 'The first choice is the easiest to print.' }] : [],
-            p3dBase(unit).map(one => (WIDE.includes(one.k) ? Object.assign(one, { label: R.size.replace(P3D_UNITS.mm, P3D_UNITS[unit]) }) : one)), p3dFineFields(P.fine),
-            R.settings.map(one => (one.on ? Object.assign({}, one, { on: V => one.on(own(V)) }) : one)),
+            kinds.length > 1 ? [{ k: kindKey, label: 'How it is made', t: 'sel', def: kinds[0][0], opts: kinds, tip: 'The first choice is the easiest to print.' }] : [],
+            p3dBase(unit).map(one => (WIDE.includes(one.k) ? Object.assign(one, { label: p3dOf(R.size, params()).replace(P3D_UNITS.mm, P3D_UNITS[unit]) }, limits(unit)) : one)), p3dFineFields(P.fine),
+            set.map(one => (one.on ? Object.assign({}, one, { on: V => one.on(own(V)) }) : one)),
             [{ k: 'view3', label: 'Preview shows', t: 'sel', def: 'slant', opts: [['slant', 'The print at an angle'], ['top', 'The print from above'], ['below', 'The print from below']], tip: 'Drag the picture sideways or up and down to turn it, also to look from below. This changes nothing in the files.' },
               { k: 'turn', label: 'Turn the preview (°)', t: 'range', def: -20, min: -180, max: 180, step: 5, adv: true, tip: 'Turns the picture of the print, the same as dragging it. This changes nothing in the files.' },
               { k: 'lift', label: 'Look from below or above (°)', t: 'range', def: 40, min: -90, max: 90, step: 5, adv: true, on: V => V.view3 === 'slant', tip: 'How high the eye stands: 90 is straight above, below 0 you look from underneath. This changes nothing in the files.' }]);
@@ -686,7 +703,7 @@
         // the model as made, before the output size; the same settings are not worked out twice
         const solve = (P, width) => {
           const lim = p3dLimits(P, K.scale), key = JSON.stringify([real(), width, lim, Object.keys(P).filter(name => ![...VIEW, ...WIDE, 'unit', 'lie'].includes(name)).sort().map(name => [name, P[name]])]);
-          if (key !== last.key) last = { key, data: real() ? R.make(gxParams(id), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width) : p3dFinest(ctx, P, width, K.scale) };
+          if (key !== last.key) last = { key, data: real() ? R.make(params(), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width) : p3dFinest(ctx, P, width, K.scale) };
           return last.data;
         };
         const stretch = mesh => { const got = p3dStretch(mesh, K.scale); if (!got) throw new Error(I18N.T(P3D_SMALL)); return got; };
@@ -704,13 +721,13 @@
           seen = solid ? data : p3dScaled(data, K.scale); look = solid ? p3dLook(data.bodies, K.scale) : null; sizes.sync(); picture();
           const small = K.scale.some(v => v < 1) && !p3dStretch(solid ? data.single : p3dBodies(data, P, false)[0].mesh, K.scale); if (small) { ctx.setResult({ text: P3D_SMALL, kind: 'warn' }); ctx.saves([]); return; }
           const say = solid ? p3dSay(data, size3(), P) : p3dWords(seen, P), one = K.widths[id];
-          if (solid && one && one.want > P3D_MOST + 1 && width < one.want - 1) say.splice(1, 0, `The drawing asks for a width of ${p3dMm(one.want)} mm. This one is smaller, so that it fits most printers.`);
+          if (solid && !R.keep && one && one.want > P3D_MOST + 1 && width < one.want - 1) say.splice(1, 0, `The drawing asks for a width of ${p3dMm(one.want)} mm. This one is smaller, so that it fits most printers.`);
           if (K.scale.some(v => v !== 1)) say.splice(1, 0, `Stretched to ${K.scale.map(p3dPer).join(' × ')} of the size it was made in.`);
           ctx.setResult(say);
-          const name = ctx.fileName('3d'), title = I18N.T(ctx.title), made = data, flat = seen, bodies = apart => (solid ? (apart ? made.bodies.map(part => ({ name: I18N.T(part.name), col: part.col, mesh: part.mesh })) : [{ mesh: made.single }]) : p3dBodies(made, panel.vals, apart)).map(part => Object.assign({}, part, { mesh: stretch(part.mesh) }));
+          const name = ctx.fileName('3d'), title = I18N.T(ctx.title), made = data, flat = seen, bodies = apart => (solid ? (apart ? made.bodies.map(part => ({ name: I18N.T(part.name), col: part.col, part: part.part, group: part.group && I18N.T(part.group), mesh: part.mesh })) : [{ mesh: made.single }]) : p3dBodies(made, panel.vals, apart)).map(part => Object.assign({}, part, { mesh: stretch(part.mesh) }));
           ctx.saves([
-            { label: 'Save STL', title: 'One closed body in millimetres, for every slicer', run: () => ctx.work(() => { triggerBlobDownload(new Blob([p3dSTL(bodies(false)[0].mesh)], { type: P3D_FILES.stl }), name + '.stl'); showToast('Saved the body as STL.'); }) },
-            { label: 'Save 3MF', title: 'In millimetres, with colours; coloured pieces are parts of their own', run: () => ctx.work(async () => { triggerBlobDownload(new Blob([await p3d3MF(bodies(true), title)], { type: P3D_FILES.mf }), name + '.3mf'); showToast('Saved the body as 3MF.'); }) }
+            { label: 'Save STL', title: made.loose ? 'All parts in one file in millimetres, for every slicer' : 'One closed body in millimetres, for every slicer', run: () => ctx.work(() => { triggerBlobDownload(new Blob([p3dSTL(bodies(false)[0].mesh)], { type: P3D_FILES.stl }), name + '.stl'); showToast('Saved the body as STL.'); }) },
+            { label: 'Save 3MF', title: 'In millimetres, with colours; coloured pieces are parts of their own', run: () => ctx.work(async () => { triggerBlobDownload(new Blob([await p3d3MF(bodies(true), title, !!made.loose)], { type: P3D_FILES.mf }), name + '.3mf'); showToast('Saved the body as 3MF.'); }) }
           ].concat(solid ? [] : [
             { label: 'Save SVG', title: 'The flat shapes in true size, one group for each height, to give them a height in a CAD program', run() { triggerBlobDownload(new Blob([p3dSVG(flat, title)], { type: 'image/svg+xml' }), name + '.svg'); showToast('Saved the flat shapes as SVG.'); } }
           ]));
@@ -725,13 +742,15 @@
           if (keys.includes('shape')) { before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
           if (keys.includes('fine')) { if (!K.thinOwn) P.thin = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; start('extreme'); ctx.later(make); return; }
           if (keys.includes('thin')) K.thinOwn = true;
+          // another way to make it can have another size of its own
+          if (real() && !keys.includes('unit') && !keys.some(key => WIDE.includes(key)) && K.widths[id] && Math.abs(K.widths[id].want - wish()) > 0.01) { place(); K.scale.fill(1); goal = null; sizes.sync(); }
           if (!keys.includes('unit') && keys.some(key => WIDE.includes(key))) { K.scale.fill(1); goal = null; sizes.sync(); }
           if (data && keys.every(key => VIEW.includes(key))) { picture(); return; }
           if (data && keys.every(key => key === 'lie')) { picture(); ctx.setResult(p3dWords(seen, P)); return; }
           ctx.later(make);
         };
         if (K.drawing !== state.mode + id + ctx.title) { K.drawing = state.mode + id + ctx.title; K.scale.fill(1); }      // another drawing starts at 100%
-        if (R && K.forShape !== id) { K.forShape = id; kept().shape = 'real'; }
+        if (R && !sheet && K.forShape !== id) { K.forShape = id; kept().shape = 'real'; }
         place(); start();
         const sizes = p3dSizeBox(host, { size: () => (!data || data.none || data.tooMany ? before : (before = real() ? [data.W, data.D, data.H] : [data.W, data.H, data.tall])), scale: K.scale, get keep() { return K.keep; }, set keep(on) { K.keep = on; }, change(axis, mm) { goal = axis < 0 ? null : { axis, mm }; ctx.later(make); } });
         // the picture turns when it is dragged
