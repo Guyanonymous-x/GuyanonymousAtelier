@@ -14,6 +14,15 @@
      *     mesh    { pts: [x, y, z ...] in whole thousandths of a mm, tri: [a, b, c ...] }: closed, standing on 0, not mirrored, normals outwards
      *     notes   as a function they get the factors of the output size { x, y, z } (1 = as made), for heights and thicknesses in the text
      *     wall    optional: the thinnest wall that was made, in mm
+     *   Not needed, for shapes that take longer or are kept with their drawing (see v11-ui-print3d-7rope-3use.js):
+     *     begin(P, V, width)      the same as make, in small pieces: { step(ms) -> data, or null when more is to do, part: 0 to 1, look() -> bodies on their way, or null }.
+     *                             The tab shows them as they come, and stays usable. make then does all of it at once
+     *     load(P, vals, kindKey)  when the tab is opened: may set the values of its own settings in vals; save(P, V) after each change
+     *     params()                for a generator without gxParams: what P is
+     *     soft: true              in a body: a finely rounded skin, drawn without lines along its edges
+     *     data.show               bodies that only the picture shows, not the files
+     *     data.shells: true       single, and each body, is a list of closed shells that run a hair into each other where they touch: slicers join these.
+     *                             Only for things that cannot be cut exactly, and only when it was proved in OrcaSlicer and Bambu Studio
      *   A plate has its entry as P3D_REAL[id of the plate] with plate: true; P is then what the entry's params(number of the variation) gives, or { variation: number }.
      *
      *   P3D_SHEETS[id of the printable sheet] is the same for the sheets, and P = getPaperParams(sheet). The French and Spanish twins of a sheet have the same entry.
@@ -43,7 +52,7 @@
      */
     function p3dThing() {
       const { mode } = state;
-      if (mode === 'generators') { const id = state.generators.activeId, R = P3D_REAL[id]; return R && !R.plate ? { R, key: id, sheet: null, lang: I18N.lang, params: () => gxParams(id) } : null; }
+      if (mode === 'generators') { const id = state.generators.activeId, R = P3D_REAL[id]; return R && !R.plate ? { R, key: id, sheet: null, lang: I18N.lang, params: () => (R.params ? R.params() : gxParams(id)) } : null; }
       if (mode === 'guided' || mode === 'practice') {
         const { id } = currentPattern() || {}, R = P3D_REAL[id], v = state.variationIndex;
         return R && R.plate ? { R, key: 'plate' + ':' + id, sheet: null, lang: I18N.lang, params: () => (R.params ? R.params(v) : { variation: v }) } : null;
@@ -119,13 +128,13 @@
       let nV = 0, nT = 0; bodies.forEach(({ mesh }) => { nV += mesh.pts.length; nT += mesh.tri.length; });
       const P = new Float32Array(nV), T = new Int32Array(nT), N = new Float32Array(nT), own = new Uint8Array(nT / 3), lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity], sharp = []; let v0 = 0, t0 = 0;
       const least = Math.cos(25 * DEG);
-      bodies.forEach(({ mesh }, no) => {
+      bodies.forEach(({ mesh, soft }, no) => {
         const { pts, tri } = mesh, k = scale.map(v => v / (mesh.unit || P3D_UNIT)), V = pts.length / 3, ways = new Map();
         for (let i = 0; i < pts.length; i++) { const a = i % 3, v = pts[i] * k[a]; P[v0 + i] = v; if (v < lo[a]) lo[a] = v; if (v > hi[a]) hi[a] = v; }
         for (let t = 0; t < tri.length; t += 3) {
           const a = v0 + 3 * tri[t], b = v0 + 3 * tri[t + 1], c = v0 + 3 * tri[t + 2], ux = P[b] - P[a], uy = P[b + 1] - P[a + 1], uz = P[b + 2] - P[a + 2], vx = P[c] - P[a], vy = P[c + 1] - P[a + 1], vz = P[c + 2] - P[a + 2];
           const x = uy * vz - uz * vy, y = uz * vx - ux * vz, z = ux * vy - uy * vx, len = Math.hypot(x, y, z) || 1, at = t0 + t; T[at] = a; T[at + 1] = b; T[at + 2] = c; N[at] = x / len; N[at + 1] = y / len; N[at + 2] = z / len; own[at / 3] = no;
-          for (let j = 0; j < 3; j++) {
+          if (!soft) for (let j = 0; j < 3; j++) {
             const p = tri[t + j], q = tri[t + (j + 1) % 3], other = ways.get(q * V + p);
             if (other === undefined) { ways.set(p * V + q, at); continue; }
             ways.delete(q * V + p); if (N[at] * N[other] + N[at + 1] * N[other + 1] + N[at + 2] * N[other + 2] < least) sharp.push(v0 + 3 * p, v0 + 3 * q, at, other);

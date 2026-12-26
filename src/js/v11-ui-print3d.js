@@ -667,7 +667,7 @@
         const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = sheet ? 'What this sheet shows as a solid body for a 3D printer. The settings of the sheet count here too: close this window to change them.' : R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
         const box = document.createElement('div'); host.appendChild(box);
         let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not
-          seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
+          seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' }, asked = 0;
         const params = () => thing.params(), set = R ? p3dOf(R.settings, params()) : [], kinds = R ? p3dOf(R.kinds, params()) : [], kindOf = P => (kinds.some(one => one[0] === P[kindKey]) ? P[kindKey] : kinds[0][0]);
         const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && (sheet || kept().shape !== 'flat'), own = P => Object.assign(ctlDefaults(set), P, { kind: kindOf(P), lang: thing.lang });
         const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
@@ -696,29 +696,41 @@
           return list;
         };
         const picture = quick => {
-          if (!data) return; const P = panel.vals;
+          if (!data && !look) return; const P = panel.vals;
           if (look) { const [turn, lift] = P.view3 === 'top' ? [0, 90] : P.view3 === 'below' ? [0, -90] : [+P.turn, +P.lift]; p3dPicture(ctx, look, turn + drag.turn, Math.max(-90, Math.min(90, lift + drag.lift)), quick); return; }
           const top = P.view === 'top', shown = p3dView(seen, (top ? 0 : +P.turn) + drag.turn, Math.max(12, Math.min(90, (top ? 90 : 44) + drag.lift)), P.lie === 'mirror'); ctx.show(shown.w, shown.h, shown.paint, { back: 'white' });
         };
         // the model as made, before the output size; the same settings are not worked out twice
-        const solve = (P, width) => {
+        const solve = (P, width, mine) => {
           const lim = p3dLimits(P, K.scale), key = JSON.stringify([real(), width, lim, Object.keys(P).filter(name => ![...VIEW, ...WIDE, 'unit', 'lie'].includes(name)).sort().map(name => [name, P[name]])]);
-          if (key !== last.key) last = { key, data: real() ? R.make(params(), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width) : p3dFinest(ctx, P, width, K.scale) };
-          return last.data;
+          if (key === last.key) return last.data;
+          const V = real() ? Object.assign(own(P), { tol: lim.tol, thin: lim.all }) : null; if (V && R.begin) return watched(R.begin(params(), V, width), mine).then(got => { if (got) last = { key, data: got }; return got; });
+          last = { key, data: V ? R.make(params(), V, width) : p3dFinest(ctx, P, width, K.scale) }; return last.data;
+        };
+        // A shape that takes its time is shown as it comes: in pieces of 60 ms, with a picture now and then. null when something newer was asked for meanwhile
+        const watched = async (job, mine) => {
+          const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; let told = -1, drawn = Date.now() - 60, got = job.step(60);
+          while (!got) {
+            if (!ctx.alive() || mine !== asked) return null;
+            if (told < 0) { data = null; ctx.saves([]); } const share = Math.floor(job.part * 5) * 20; if (share > told) { told = share; ctx.setResult(`It is being made: ${share}%`); }
+            if (!still && Date.now() - drawn > 160) { const bodies = job.look(); if (bodies) { look = p3dLook(bodies, K.scale); picture(true); } drawn = Date.now(); }
+            ctx.setBusy(true); await new Promise(done => setTimeout(done, 0)); got = ctx.alive() && mine === asked ? job.step(60) : null; if (!got && (!ctx.alive() || mine !== asked)) return null;
+          }
+          return got;
         };
         const stretch = mesh => { const got = p3dStretch(mesh, K.scale); if (!got) throw new Error(I18N.T(P3D_SMALL)); return got; };
         const fail = text => { data = seen = look = null; ctx.setResult({ text, kind: 'warn' }); ctx.show(1, 1, () => {}, { back: 'white' }); ctx.saves([]); sizes.sync(); };
-        const make = () => ctx.work(() => {
-          const P = panel.vals, width = lpWidth(P), solid = real(); K.widths[solid ? id : 'flat'] = { want: solid ? wish() : 0, mm: width };
+        const make = () => ctx.work(async () => {
+          const mine = ++asked, P = panel.vals, width = lpWidth(P), solid = real(); K.widths[solid ? id : 'flat'] = { want: solid ? wish() : 0, mm: width };
           // thinner walls would come out of a smaller output size: then the model is made again with thicker ones, and the size that was typed is met again
           for (let pass = 0; pass < 4; pass++) {
-            data = solve(P, width); if (data.none || data.tooMany || !goal) break;
+            const now = solve(P, width, mine), got = now && now.then ? await now : now; if (!got || mine !== asked) return; data = got; if (data.none || data.tooMany || !goal) break;
             const made = solid ? [data.W, data.D, data.H] : [data.W, data.H, data.tall], by = goal.mm / (made[goal.axis] * K.scale[goal.axis]); if (Math.abs(by - 1) < 1e-6) break;
             if (K.keep) K.scale.forEach((v, i) => { K.scale[i] = v * by; }); else K.scale[goal.axis] *= by;
           }
           goal = null;
           if (data.tooMany || data.none) { fail(typeof data.none === 'string' ? data.none : data.tooMany ? 'This drawing has too many lines to be taken apart. Larger tiles or fewer repeats in its settings help.' : P.kind === 'open' ? 'The lines of this drawing shut in no pieces, so they would not hold together. Choose raised lines on a plate.' : 'This could not be made from this drawing.'); return; }
-          seen = solid ? data : p3dScaled(data, K.scale); look = solid ? p3dLook(data.bodies, K.scale) : null; sizes.sync(); picture();
+          seen = solid ? data : p3dScaled(data, K.scale); look = solid ? p3dLook(data.show ? data.bodies.concat(data.show) : data.bodies, K.scale) : null; sizes.sync(); picture();
           const small = K.scale.some(v => v < 1) && !p3dStretch(solid ? data.single : p3dBodies(data, P, false)[0].mesh, K.scale); if (small) { ctx.setResult({ text: P3D_SMALL, kind: 'warn' }); ctx.saves([]); return; }
           const say = solid ? p3dSay(data, size3(), P) : p3dWords(seen, P), one = K.widths[id];
           if (solid && !R.keep && one && one.want > P3D_MOST + 1 && width < one.want - 1) say.splice(1, 0, `The drawing asks for a width of ${p3dMm(one.want)} mm. This one is smaller, so that it fits most printers.`);
@@ -737,7 +749,7 @@
           const sel = focus && [...box.querySelectorAll('select')].find(one => [...one.options].some(o => o.value === focus)); if (sel) sel.focus();
         };
         const change = keys => {
-          const P = panel.vals;
+          const P = panel.vals; if (R && R.save && real()) R.save(params(), own(P));
           if (keys.includes('view') || keys.includes('view3') || keys.includes('turn') || keys.includes('lift')) drag = { turn: 0, lift: 0 };
           if (keys.includes('shape')) { before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
           if (keys.includes('fine')) { if (!K.thinOwn) P.thin = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; start('extreme'); ctx.later(make); return; }
@@ -745,12 +757,13 @@
           // another way to make it can have another size of its own
           if (real() && !keys.includes('unit') && !keys.some(key => WIDE.includes(key)) && K.widths[id] && Math.abs(K.widths[id].want - wish()) > 0.01) { place(); K.scale.fill(1); goal = null; sizes.sync(); }
           if (!keys.includes('unit') && keys.some(key => WIDE.includes(key))) { K.scale.fill(1); goal = null; sizes.sync(); }
-          if (data && keys.every(key => VIEW.includes(key))) { picture(); return; }
+          if ((data || look) && keys.every(key => VIEW.includes(key))) { picture(); return; }
           if (data && keys.every(key => key === 'lie')) { picture(); ctx.setResult(p3dWords(seen, P)); return; }
           ctx.later(make);
         };
         if (K.drawing !== state.mode + id + ctx.title) { K.drawing = state.mode + id + ctx.title; K.scale.fill(1); }      // another drawing starts at 100%
         if (R && !sheet && K.forShape !== id) { K.forShape = id; kept().shape = 'real'; }
+        if (R && R.load) R.load(params(), kept(), kindKey);
         place(); start();
         const sizes = p3dSizeBox(host, { size: () => (!data || data.none || data.tooMany ? before : (before = real() ? [data.W, data.D, data.H] : [data.W, data.H, data.tall])), scale: K.scale, get keep() { return K.keep; }, set keep(on) { K.keep = on; }, change(axis, mm) { goal = axis < 0 ? null : { axis, mm }; ctx.later(make); } });
         // the picture turns when it is dragged
