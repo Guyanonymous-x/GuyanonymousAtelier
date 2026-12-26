@@ -28,7 +28,9 @@ module.exports = ({ run, need, near, print, VectorRecorder }) => {
     step(() => { __open('G truchet-tiles'); state.generators.truchet.mode = 'smith'; state.generators.truchet.seed = 77; });
     out.steps = XPL.list.length; out.bad = [];
     for (let i = seen.length - 2; i >= 0; i--) { if (!xplUndo()) out.bad.push('no undo to ' + i); if (!xplSame(xplTake(), seen[i])) out.bad.push('undo to ' + i + ' differs: ' + Object.keys(seen[i]).filter(k => seen[i][k] !== xplTake()[k])); if (xplNote()) out.bad.push('a step appeared after undo to ' + i); }
-    out.first = xplUndo(); out.back = __all() === start;
+    out.first = xplUndo();
+    // the library list goes along to the drawing on purpose; all else is as at first
+    const then = JSON.parse(start), now = JSON.parse(__all()); out.back = Object.keys(Object.assign({}, then, now)).filter(key => key !== 'lib' && JSON.stringify(then[key]) !== JSON.stringify(now[key]));
     for (let i = 1; i < seen.length; i++) { xplRedo(); if (!xplSame(xplTake(), seen[i])) out.bad.push('redo to ' + i + ' differs'); }
     out.last = xplRedo();
     out.theta = (() => { while (XPL.at > 4) xplUndo(); return [currentPattern().id, currentGeom.theta, state.strapwork]; })();
@@ -39,7 +41,7 @@ module.exports = ({ run, need, near, print, VectorRecorder }) => {
   need('undo: every change is one step', hist.added === 7 && hist.steps === 8, JSON.stringify([hist.added, hist.steps]));
   need('undo and redo bring back exactly what was there', !hist.bad.length, hist.bad.join('; '));
   need('undo stops at the start, redo at the end', hist.first === false && hist.last === false);
-  need('back at the start everything is as at first', hist.back);
+  need('back at the start everything is as at first', !hist.back.length, hist.back.join(', '));
   need('undo builds the plate again', hist.theta[0] === 'islamic-periodic-4.8.8' && hist.theta[1] === 48 && hist.theta[2] === true, hist.theta.join(', '));
   need('a change after an undo drops what was undone', hist.branch[0] === 6 && hist.branch[1] === 5, hist.branch.join(', '));
 
@@ -123,6 +125,9 @@ module.exports = ({ run, need, near, print, VectorRecorder }) => {
   }
   const others = run(`(() => { __open('G spirals'); const base = xplTake(), rnd = makeRng(5), out = new Set(); let none = 0; for (let i = 0; i < 25; i++) { const { got } = __hunt(base, { wild: 0.5, other: i % 2 ? 'any' : 'group', rnd }); if (got) out.add(xplWhich(got.parts)); else none++; } return { n: out.size, none, own: out.has(xplWhich(base)) }; })()`);
   need('another drawing as well', others.n > 8 && !others.none && !others.own, JSON.stringify(others));
+
+  const fills = run(`(() => { __open('G guilloche'); const base = xplTake(), rnd = makeRng(6); let named = 0; for (let i = 0; i < 12; i++) { const { got } = __hunt(base, { wild: 0.9, rnd }); if (got && got.parts.illumination !== base.illumination) named++; } return named; })()`);
+  need('fill colours are left alone where nothing is filled', fills === 0, `${fills} of 12 changed them`);
 
   // ---- effects that are on are varied too; with "try an effect" one is switched on
   const fx = run(`(() => {

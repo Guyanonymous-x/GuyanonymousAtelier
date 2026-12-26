@@ -23,7 +23,7 @@
     const XPL_SKIP = new Set(['paper', 'lib', 'isPlaying', 'currentStep', 'stepProgress', 'practiceTool', 'showLoupe', 'sandboxMode', 'userStrokes', 'generators__stepIndex', 'lissajous__stepIndex', 'perspective__stepIndex']);
     const XPL_MOST = 80;            // steps kept
     const XPL_MOST_TEXT = 6e6;      // and at most about this many characters in them
-    const XPL = { list: [], at: -1, hold: 0, down: false, wait: null, still: 0, own: [], built: null, locks: new Map(), wild: 45, other: 'same', withFx: false, far: 35, rnd: Math.random, panel: null, job: 0, sheet: null, keyBefore: null };
+    const XPL = { list: [], at: -1, hold: 0, down: false, wait: null, still: 0, own: [], built: null, locks: new Map(), wild: 45, other: 'same', withFx: false, far: 35, rnd: Math.random, panel: null, job: 0, sheet: null, keyBefore: null, keyAt: -1e9 };
 
     /* ======================== 1. The settings as parts ======================== */
     function xplTake() {
@@ -142,6 +142,7 @@
         if (state.mode === 'guided') {
           if (same && view[3]) { [state.plateZoom, state.platePanX, state.platePanY, plateUserZoomed] = view; updatePlateZoomLabel(); } else fitPlate(true);
         }
+        if (!same && libCurrent()) libReveal(); else hideLibPage();       // the list goes to the drawing; the library page gives way to it
         syncComparePanel(true); fxSync(); updateHUD(); requestRedraw();
       } finally { XPL.hold--; }
       if (side) {
@@ -192,14 +193,15 @@
       const now = xplTake();
       if (xplSame(now, XPL.list[XPL.at].parts)) { XPL.wait = null; XPL.list[XPL.at].steps = xplSteps(); return; }
       if (!XPL.wait || !xplSame(now, XPL.wait)) { XPL.wait = now; XPL.still = 0; return; }
-      if (++XPL.still >= (xplTyping(document.activeElement) ? 4 : 1)) xplNote();
+      XPL.still++;
+      if (!(xplTyping(document.activeElement) && performance.now() - XPL.keyAt < 1400)) xplNote();   // a number that is still being typed is not cut in two
     }
     const xplTyping = el => !!el && (el.isContentEditable === true || el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !/^(checkbox|radio|range|button|submit|color|file)$/.test(el.type)));
     const xplModal = () => [...document.querySelectorAll('[aria-modal="true"]')].filter(el => el.getClientRects().length);
 
     function xplKeys() {
       const wanted = ev => { const key = String(ev.key).toLowerCase(); return (ev.ctrlKey || ev.metaKey) && !ev.altKey && (key === 'z' || (key === 'y' && !ev.shiftKey)) ? (key === 'y' || ev.shiftKey ? 'redo' : 'undo') : ''; };
-      window.addEventListener('keydown', ev => { if (!wanted(ev) || !xplCan()) { XPL.keyBefore = null; return; } xplNote(); XPL.keyBefore = xplTake(); }, true);
+      window.addEventListener('keydown', ev => { XPL.keyAt = performance.now(); if (!wanted(ev) || !xplCan()) { XPL.keyBefore = null; return; } xplNote(); XPL.keyBefore = xplTake(); }, true);
       window.addEventListener('keydown', ev => {
         const what = wanted(ev), before = XPL.keyBefore; XPL.keyBefore = null;
         if (!what || !before || xplTyping(ev.target)) return;
@@ -243,7 +245,7 @@
     const XPL_NEVER = /^(play|anim\w*|speed)$/i;
     // hints for single settings, by generator and key. rest: begins locked; from, easy, step: what chance keeps to; jump: smaller than this, but not 0, only makes
     // the line thicker. Settings without a hint are treated by the general rules, so a new generator needs none
-    const XPL_HINT = { 'lsystems__wild': { rest: true }, 'lsystems__bend': { rest: true }, 'lsystems__wind': { rest: true }, 'superformula__m': { step: 1, from: 1 }, 'ripple-tank__n': { from: 2 }, 'liss__damping': { jump: 0.01 }, 'maurer-star__k': { step: 1, from: 2 }, 'harmonic-series__first': { rest: true } };
+    const XPL_HINT = { 'lsystems__wild': { rest: true }, 'lsystems__bend': { rest: true }, 'lsystems__wind': { rest: true }, 'superformula__m': { step: 1, from: 1 }, 'ripple-tank__n': { from: 2 }, 'liss__damping': { jump: 0.01 }, 'plate__deltaOverride': { jump: 0.06 }, 'maurer-star__k': { step: 1, from: 2 }, 'harmonic-series__first': { rest: true } };
     // settings that go together badly: nothing but one flat colour, or a seam
     const XPL_BAD = { 'chladni-lab': P => P.m === P.n && P.mix !== 'single', 'superformula': P => P.m % 1 !== 0 && P.turns < 2 };
 
@@ -301,6 +303,9 @@
     // A setting's name for a caption: without what stands in brackets or behind a colon
     const xplShort = label => { const text = TX(label), cut = text.split(/ \(|\s?: | = /)[0].trim(); return cut.length > 1 ? cut : text; };
 
+    // A value for a caption: a long choice without what stands in brackets
+    const xplBrief = (p, val) => { const text = xplSayFmt(p, val), cut = p.t === 'sel' ? text.split(' (')[0].trim() : text; return cut.length > 1 ? cut : text; };
+
     // What is on screen besides, for the words of the history
     const XPL_WORDS = {
       tileCount: 'Repeat view', guideOpacity: 'Guide lines', showDual: 'Second tiling', showInstruments: 'Compass and ruler', animSpeed: 'Speed of the steps', compare: 'Side by side', baseRadiusMM: 'Size',
@@ -316,7 +321,9 @@
         if (!changed.includes(it.path)) return;
         done.add(it.path);
         const was = val(old, it), now = val(parts, it);
-        if (JSON.stringify(was) !== JSON.stringify(now)) out.push({ label: xplShort(it.p.label), was: was === null ? '' : xplSayFmt(it.p, was), now: now === null ? TX('standard') : xplSayFmt(it.p, now) });
+        if (JSON.stringify(was) === JSON.stringify(now)) return;
+        const say = was !== null && now !== null && xplBrief(it.p, was) === xplBrief(it.p, now) ? xplSayFmt : xplBrief;
+        out.push({ label: xplShort(it.p.label), was: was === null ? '' : say(it.p, was), now: now === null ? TX('standard') : say(it.p, now) });
       });
       changed.forEach(path => {
         if (XPL_WORDS[path]) { const now = xplRead(parts, path); out.push({ label: TX(XPL_WORDS[path]), was: '', now: typeof now === 'boolean' ? TX(now ? 'Yes' : 'No') : typeof now === 'number' ? I18N.num(+now.toFixed(3)) : '' }); return; }
@@ -546,7 +553,14 @@
         yield i;
       }
       good.sort((one, two) => xplScore(two.look) - xplScore(one.look));
-      return good[0] || null;
+      const best = good[0];
+      if (!best) return null;
+      // other fill colours in a drawing without fills change nothing: then they are not changed, nor named
+      if (best.parts.illumination !== base.illumination && xplWhich(best.parts) === xplWhich(base)) {
+        const plain = Object.assign({}, best.parts, { illumination: base.illumination }), look = xplWith(plain, xplLook);
+        if (look && xplApart(look, best.look) < 0.002) best.parts = plain;
+      }
+      return best;
     }
     // Runs a hunt to its end, with a pause for the page between two tries. alive(): false stops it
     function xplRun(hunt, alive) {
@@ -559,6 +573,7 @@
     /* ======================== 5. The panels ======================== */
     const XPL_CSS = `
       .xpl-panel { position: fixed; z-index: 45; display: flex; flex-direction: column; gap: 8px; padding: 12px; overflow-y: auto; border-radius: 10px; border: 1px solid rgba(251, 191, 36, 0.55); background: #261910; color: #f6e8c8; font-size: 12px; box-shadow: 0 10px 34px rgba(0, 0, 0, 0.6); pointer-events: auto; }
+      .xpl-panel > * { flex: none; }
       .xpl-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: sticky; top: -12px; margin: -12px -12px 0; padding: 10px 12px 6px; background: #261910; z-index: 2; }
       .xpl-row { display: flex; flex-wrap: wrap; gap: 6px; }
       .xpl-row > button { flex: 1 1 auto; }
@@ -582,6 +597,7 @@
       .xpl-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; }
       .xpl-cell:disabled { cursor: default; }
       .xpl-small { font-size: 11px; line-height: 1.4; color: #e5d3a8; }
+      #btn-xpl-undo:disabled, #btn-xpl-redo:disabled, .xpl-panel button:disabled, .xpl-side button:disabled { opacity: 0.45; cursor: default; }
       body.hc .xpl-panel, body.hc .xpl-top { background: #000; color: #fff; }
       @media (max-width: 1023px) { .xpl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
       @media (max-width: 767px) { .xpl-sheet { grid-template-columns: minmax(0, 1fr); } .xpl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .xpl-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }`;
@@ -606,6 +622,7 @@
     // The words of a change on the page: every name and value on its own
     function xplWords(host, list, most) {
       host.textContent = '';
+      if (list.length === most + 1) most++;                      // one more fits as well as the words for it
       list.slice(0, most).forEach((one, i) => {
         if (i) host.append(' · ');
         host.append(xplEl('span', '', I18N.mark(one.label)));
@@ -625,7 +642,8 @@
       function sync() {
         const at = [...list.querySelectorAll('.xpl-lock')].indexOf(document.activeElement); let group = '';
         list.textContent = '';
-        xplItems().filter(it => it.on()).forEach(it => {
+        const items = xplItems().filter(it => it.on()), groups = [...new Set(items.map(it => it.group))];
+        groups.flatMap(name => items.filter(it => it.group === name)).forEach(it => {
           if (it.group !== group) { group = it.group; list.appendChild(xplEl('div', 'xpl-head', group)); }
           const shut = xplLocked(it), b = xplEl('button', 'xpl-lock'), sign = xplEl('span', '', shut ? '🔒' : '🔓'); sign.setAttribute('aria-hidden', 'true');
           b.setAttribute('aria-pressed', String(shut)); b.title = shut ? 'Locked: this setting stays as it is.' : 'Open: this setting may change.';
@@ -640,16 +658,17 @@
     }
 
     /* ---------------- the panel beside the drawing: history, Surprise me ---------------- */
-    // Over the list at the left where that is on screen, else at the foot of the screen: the drawing stays in sight
+    // Over the list at the left where that is on screen, else over the buttons above the drawing (a phone), else at the foot: the drawing stays in sight
     function xplPlace() {
       const el = XPL.panel && XPL.panel.el; if (!el) return;
-      const list = document.getElementById('catalog-sidebar'), box = list && list.getBoundingClientRect(), beside = box && box.right > 200 && innerWidth >= 1024;
+      const list = document.getElementById('catalog-sidebar'), box = list && list.getBoundingClientRect(), beside = box && box.right > 200 && innerWidth >= 1024, page = document.getElementById('canvas-wrapper'), above = page ? page.getBoundingClientRect().top - 10 : 0;
       if (beside) Object.assign(el.style, { left: box.left + 4 + 'px', top: box.top + 4 + 'px', width: box.width - 8 + 'px', right: 'auto', bottom: 'auto', maxHeight: 'none', height: box.height - 8 + 'px' });
+      else if (above > 240) Object.assign(el.style, { left: 6 + 'px', right: 6 + 'px', top: 6 + 'px', bottom: 'auto', width: 'auto', height: 'auto', maxHeight: above - 6 + 'px' });
       else Object.assign(el.style, { left: 6 + 'px', right: 6 + 'px', bottom: 6 + 'px', top: 'auto', width: 'auto', height: 'auto', maxHeight: '42vh' });
     }
     function xplClose() { const was = XPL.panel; if (!was) return; XPL.panel = null; XPL.job++; ctlHide(); const inside = was.el.contains(document.activeElement); was.el.remove(); if (inside && was.from && was.from.isConnected) was.from.focus(); xplButtons(); }
     function xplOpen(kind, title, from, build) {
-      xplClose(); xplStyle();
+      xplClose(); hideLibPage();
       const el = xplEl('section', 'xpl-panel'), top = xplEl('div', 'xpl-top'), shut = xplBtn('✕', '', xplClose);
       el.setAttribute('role', 'region'); el.setAttribute('aria-label', title); shut.setAttribute('aria-label', 'Close');
       top.append(xplEl('h2', 'font-display text-sm tracking-wider uppercase text-amber-300', title), shut); el.appendChild(top);
@@ -728,7 +747,7 @@
           if (!got) { say.textContent = xplItems().some(it => it.on() && !xplLocked(it)) ? 'Nothing good was found this time. Try again, or open more locks.' : 'Every setting is locked. Open at least one lock.'; return; }
           const same = xplWhich(base.parts) === xplWhich(got.parts);
           xplApply(got.parts); xplNote();
-          if (same) xplWords(say, xplDiff(base.parts, got.parts), 6); else { say.textContent = ''; say.appendChild(xplEl('b', '', xplName(got.parts))); if (libCurrent()) libReveal(); }
+          if (same) xplWords(say, xplDiff(base.parts, got.parts), 6); else { say.textContent = ''; say.appendChild(xplEl('b', '', xplName(got.parts))); }
         }
         setTimeout(() => { if (XPL.panel && XPL.panel.el === el) { XPL.panel.again = again; again(); } }, 0);
         return sync;
@@ -740,7 +759,7 @@
     function xplVariations() {
       xplNote();
       if (!XPL.list[XPL.at]) return null;
-      xplClose(); xplStyle();
+      xplClose(); hideLibPage();
       return atelierDialog('Variation sheet', (body, close) => {
         const wrap = xplEl('div', 'xpl-sheet'), side = xplEl('div', 'xpl-side'), main = xplEl('div'), grid = xplEl('div', 'xpl-grid'), now = xplEl('div', 'xpl-now'), nowPic = xplEl('canvas'), say = xplEl('p', 'xpl-say');
         const trail = [];                                         // the sheets before this one, to go back to
@@ -840,7 +859,7 @@
         text(String(n + 1), x, y + 3.4, `bold ${3.4 * ppm}px Georgia`);
         lines(join(item.words), cw, 4).forEach((ln, i) => text(ln, x, y + pic + 2.9 + i * 2.75, `${size}px Georgia`));
       });
-      const all = xplWith(sheet.parts, () => xplItems().filter(it => it.on()).map(it => ({ label: xplShort(it.p.label), now: xplSayFmt(it.p, xplGet(it)) })));
+      const all = xplWith(sheet.parts, () => xplItems().filter(it => it.on()).map(it => ({ label: xplShort(it.p.label), now: xplBrief(it.p, xplGet(it)) })));
       rec.fillStyle = '#000000';
       text('The drawing it began with:', edge, H - foot - 1.5 + 3, `bold ${size}px Georgia`);
       lines(join(all), W - 2 * edge, 4).forEach((ln, i) => text(ln, edge, H - foot + 4.6 + i * 2.8, `${size}px Georgia`));
@@ -863,6 +882,7 @@
     toolButton({ id: 'btn-xpl-surprise', label: 'Surprise me', title: 'Other settings by chance for this drawing. You can lock what must stay', run: xplSurprise });
     toolButton({ id: 'btn-xpl-variations', label: 'Variations', title: 'Twelve small versions of this drawing: click the best and go on from there', run: xplVariations });
 
+    xplStyle();
     xplKeys();
     window.addEventListener('resize', xplPlace);
     // the history begins when the last session is back; a mode without it closes the panel
