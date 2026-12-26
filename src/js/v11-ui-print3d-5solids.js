@@ -127,7 +127,7 @@
         else if (V.kind === 'parts') {
           const core = so3Stand({ own: p5Hull(star.core) }, p5Wide(p5Hull(star.core), edge), 0), face = H.faces[0], n = face.idx.length, ring = p5Ring(n, edge * SLD.len(SLD.sub(H.V[face.idx[0]], SLD.mean(face.idx.map(v => H.V[v]))))), high = edge * SLD.dot(face.n, SLD.sub(p5Tip(H, face, star.long), H.V[face.idx[0]])), cut = Math.min(0.4, blunt / edge);
           const spike = cut > 0.001 ? p3sFaces([...ring.map(p => [...p, 0]), ...ring.map(p => [p[0] * cut, p[1] * cut, high * (1 - cut)])], [ring.map((_, i) => n - 1 - i), ring.map((_, i) => n + i), ...ring.map((_, i) => [i, (i + 1) % n, n + (i + 1) % n, n + i])]) : p3sFaces([...ring.map(p => [...p, 0]), [0, 0, high]], [ring.map((_, i) => n - 1 - i), ...ring.map((_, i) => [i, (i + 1) % n, n])]);
-          parts.push({ name: 'Core', mesh: p3sFaces(core.V, core.F) }, ...H.faces.map(() => ({ name: 'Point', col: '#c98f5a', mesh: spike }))); notes.push(`As on the sheet: a core and ${H.faces.length} points, one to glue on each face.`, 'No part needs supports.');
+          parts.push({ name: 'Core', mesh: p3sFaces(core.V, core.F) }, ...H.faces.map(() => ({ name: 'Point of the star', col: '#c98f5a', mesh: spike }))); notes.push(`As on the sheet: a core and ${H.faces.length} points, one to glue on each face.`, 'No part needs supports.');
         } else {
           // standing on the tips round a corner of the core, with a little cut off so that they hold
           const solid = p5Star(star, edge, blunt), mesh = p3sFaces(p5Turn(solid.V, SLD.mul(H.V[0], -1)), solid.F); if (!mesh) return { none: P3S_FAIL }; const low = p3sBox([mesh]).lo[2] / P3D_UNIT;
@@ -288,7 +288,7 @@
       }
     };
     // km across, as on the sheet, and a colour near that of the planet
-    const P5_PLANETS = [['Mercury', 4879, '#9b9188'], ['Venus', 12104, '#d9b777'], ['Earth', 12756, '#4f7fb0'], ['Mars', 6792, '#b8583a'], ['Jupiter', 142984, '#c9a27a'], ['Saturn', 120536, '#d8c48c'], ['Uranus', 51118, '#9fcfd2'], ['Neptune', 49528, '#4766b5']];
+    const P5_PLANETS = [['Mercury', 4879, '#9b9188'], ['Venus', 12104, '#d9b777'], ['Earth', 12756, '#4f7fb0'], ['Mars (planet)', 6792, '#b8583a'], ['Jupiter', 142984, '#c9a27a'], ['Saturn', 120536, '#d8c48c'], ['Uranus', 51118, '#9fcfd2'], ['Neptune', 49528, '#4766b5']];
     P3D_SHEETS['solar-scale'] = {
       size: 'Diameter of Jupiter (mm)', wide: () => 86, keep: true, span: [30, 210], kinds: [['halves', 'Half balls, flat below'], ['balls', 'Whole balls with a small flat place']], settings: [],
       make(P, V, wide) {
@@ -412,16 +412,16 @@
       const deep = 5, holes = V.p5_pin && r > 12 ? [[1, 1], [-1, 1], [-1, -1]].map(p => p3dCircle(p[0] * side * r, p[1] * side * r, 1.05)) : [], half = p3sCut(body, 0, { holes, deep }), back = p3sCut(body, 0, { under: true, holes, deep }); if (holes.length) notes.push(`Three holes in each half take pins of 1.75 mm filament, ${2 * deep - 1} mm long.`);
       return p3sSet([half, back].map(mesh => ({ name: 'Four of the eight balls', col: P3D_BODY, mesh })), { notes: notes.concat('Two halves, cut through the middle. Glue the flat sides together.', 'The halves need no supports.') });
     }
-    // A ring in the measures of the plate (0.72 to 0.48) with n waves each way round it, crossing in lozenges
+    // A ring in the measures of the plate (0.72 to 0.48) with its n circles as raised lines: from above each runs from the hole to the outer edge and back, as drawn
     function p5TorusMake(P, V, wide) {
-      const R = wide / 2 * 0.6, r = wide / 2 * 0.4, deep = Math.min(+V.p5_wave || 1.5, 0.3 * r), tol = so3Tol(V), n = P.waves, around = n * Math.max(10, Math.min(24, Math.ceil(TAU * (R + r) / n / Math.max(0.5, Math.sqrt(8 * tol * 4))))), over = n * Math.max(8, Math.min(16, Math.ceil(TAU * r / n / Math.max(0.5, Math.sqrt(8 * tol * 4))))), pts = [], tri = [];
-      const half = Math.round(over / 2) * 2; for (let i = 0; i < around; i++) for (let j = 0; j < half; j++) { const u = TAU * i / around, v = TAU * j / half, k = Math.round(n / 3), q = r - deep * (0.5 - 0.25 * (Math.cos(n * u + k * v) + Math.cos(n * u - k * v))), flat = R + q * Math.cos(v); pts.push(p3sWhole(flat * Math.cos(u)), p3sWhole(flat * Math.sin(u)), j % (half / 2) ? p3sWhole(q * Math.sin(v)) : 0); }
+      const R = wide / 2 * 0.6, r = wide / 2 * 0.4, deep = Math.min(+V.p5_wave || 1.5, 0.25 * r), tol = so3Tol(V), n = P.waves, around = n * Math.max(10, Math.min(24, Math.ceil(TAU * (R + r) / n / Math.max(0.5, Math.sqrt(8 * tol * 4))))), over = n * Math.max(8, Math.min(16, Math.ceil(TAU * r / n / Math.max(0.5, Math.sqrt(8 * tol * 4))))), pts = [], tri = [];
+      const half = Math.round(over / 2) * 2, line = a => (0.5 + 0.5 * Math.cos(n * a)) ** 3, shift = Array.from({ length: half }, (_, j) => { const far = R + r * Math.cos(TAU * j / half); return Math.acos(Math.max(-1, Math.min(1, (far * far + R * R - r * r) / (2 * far * R)))); }); for (let i = 0; i < around; i++) for (let j = 0; j < half; j++) { const u = TAU * i / around, v = TAU * j / half, q = r - deep * (1 - Math.max(line(u - TAU / 4 + shift[j]), line(u - TAU / 4 - shift[j]))), flat = R + q * Math.cos(v); pts.push(p3sWhole(flat * Math.cos(u)), p3sWhole(flat * Math.sin(u)), j % (half / 2) ? p3sWhole(q * Math.sin(v)) : 0); }
       for (let i = 0; i < around; i++) for (let j = 0; j < half; j++) { const a = i * half + j, b = (i + 1) % around * half + j, c = (i + 1) % around * half + (j + 1) % half, d = i * half + (j + 1) % half; tri.push(a, b, c, a, c, d); }
-      const body = p3sGood({ pts, tri }), notes = [`Around the ring run ${n} waves each way. Where they cross they make the lozenges of the plate.`]; if (!body) return { none: P3S_FAIL };
-      if (V.kind === 'whole') return p3sDone([{ name: 'Ring with crossing waves', col: P3D_BODY, mesh: p3sCut(body, -r + 0.1 * r + deep, {}) }], notes.concat('A little is cut off below, so that it stands. Below the middle it leans out far: turn on supports in the slicer.'));
+      const body = p3sGood({ pts, tri }), notes = [`The ${n} circles of the plate run over the ring as raised lines. Seen from above they are the circles that you draw.`]; if (!body) return { none: P3S_FAIL };
+      if (V.kind === 'whole') return p3sDone([{ name: 'Ring with raised circles', col: P3D_BODY, mesh: p3sCut(body, -r + 0.1 * r + deep, {}) }], notes.concat('A little is cut off below, so that it stands. Below the middle it leans out far: turn on supports in the slicer.'));
       const part = p3sCut(body, 0, {}); return p3sSet([0, 1].map(() => ({ name: 'Half of the ring', col: P3D_BODY, mesh: part })), { notes: notes.concat('Two equal halves, cut level through the middle. Glue the flat sides together.', 'The halves need no supports.') });
     }
-    const P5_WAVE = [{ k: 'p5_wave', label: 'Depth of the waves (mm)', t: 'range', def: 1.5, min: 0.2, max: 10, step: 0.1, tip: 'How deep the hollows between the waves are.' }], P5_WHOLE = [['halves', 'Two halves to glue together'], ['whole', 'In one piece, with supports']];
+    const P5_WAVE = [{ k: 'p5_wave', label: 'How far the lines stand out (mm)', t: 'range', def: 1.5, min: 0.2, max: 10, step: 0.1, tip: 'How far the circles stand out above the fields between them.' }], P5_WHOLE = [['halves', 'Two halves to glue together'], ['whole', 'In one piece, with supports']];
 
     // The plates: what each variation shows. solid: a solid for so3Make; star: of P5_STARS; nest: frames inside each other
     const p5Plate = list => p5Own('pt', {

@@ -41,7 +41,7 @@
      * What the drawing, plate or sheet on screen is as a real thing, or null: { R: its entry, key: its own name in the memory of the tab, sheet: the template or null,
      *   lang: the language of the sheet, params(): its settings }
      */
-    let p3dAsked = null;       // a solid that another window asked for (the 3D viewer), while the window is open
+    let p3dAsked = null;       // a solid that another window asked for (the 3D viewer), only while the window is being opened
     function p3dThing() {
       if (p3dAsked) return p3dAsked;
       const { mode } = state;

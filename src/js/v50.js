@@ -108,7 +108,7 @@
           const tpl = TEMPLATES.find(t => t.id === 'platonic-nets'); if (!tpl) return;
           setPaperParam(tpl, 'plat', st.key); openLibItem(LIB.byTpl.get(tpl.id).key); libReveal();
         });
-        body.querySelector('[data-print3d]').addEventListener('click', () => { close(); p3dAsked = p5View(st.key, SOLID3D.find(one => one[0] === st.key)[1]); openMakeDialog(); });
+        body.querySelector('[data-print3d]').addEventListener('click', () => { close(); p3dAsked = p5View(st.key, SOLID3D.find(one => one[0] === st.key)[1]); try { openMakeDialog(); } finally { p3dAsked = null; } });
         body.querySelector('[data-png]').addEventListener('click', () => {
           cv.toBlob(b => { if (!b) return; const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `atelier-3d-${st.key}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); });
         });

@@ -97,7 +97,7 @@
           c.save(); c.translate(place.x, place.y); c.scale(k, k);
           try { paint(c, k, place); } finally { c.restore(); }
         };
-        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); p3dAsked = null; if (sheet && (!document.activeElement || document.activeElement === document.body)) document.getElementById('paper-print3d')?.focus(); return; } draw(); }) : null;   // the dialog was closed
+        const watch = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!body.isConnected) { watch.disconnect(); leave(); ctlHide(); if (sheet && (!document.activeElement || document.activeElement === document.body)) document.getElementById('paper-print3d')?.focus(); return; } draw(); }) : null;   // the dialog was closed
         if (watch) watch.observe(cv);
 
         const setResult = what => {
