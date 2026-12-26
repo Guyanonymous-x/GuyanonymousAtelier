@@ -101,11 +101,16 @@ module.exports = async ({ run, need, near, print }) => {
     }
     if (kind === 'colours' || id === 'plate 27') {
       const bytes = Buffer.from(await run(`p3d3MF(p3dBodies(_d, ${P}, true), 'A & <b>')`)), files = readZip(bytes, (what, ok) => need(`${name}: ${what}`, ok)), xml = files['3D/3dmodel.model'];
-      need(`${name}: files in the 3MF`, Object.keys(files).join() === '[Content_Types].xml,_rels/.rels,3D/3dmodel.model', Object.keys(files).join());
+      need(`${name}: files in the 3MF`, Object.keys(files).join() === '[Content_Types].xml,_rels/.rels,3D/3dmodel.model' + (kind === 'colours' ? ',Metadata/model_settings.config' : ''), Object.keys(files).join());
       need(`${name}: unit and title`, /<model unit="millimeter"/.test(xml) && xml.includes('<metadata name="Title">A &amp; &lt;b&gt;</metadata>') && (xml.match(/<metadata/g) || []).length === 2);
       const parts = [...xml.matchAll(/<object id="(\d+)" type="model" name="([^"]*)" pid="1" pindex="(\d+)">([\s\S]*?)<\/object>/g)], cols = [...xml.matchAll(/displaycolor="(#[0-9A-F]{6})"/g)].map(one => one[1]);
       need(`${name}: a part for each colour`, parts.length === cols.length && parts.every((one, i) => +one[3] === i) && (kind === 'colours' ? parts.length === 1 + used.length && cols.slice(1).join() === used.join().toUpperCase() : parts.length === 1), `${parts.length} parts, ${cols.length} colours, ${used.length} used`);
       const links = [...xml.matchAll(/<component objectid="(\d+)"/g)].map(one => one[1]), item = /<item objectid="(\d+)"/.exec(xml)[1]; need(`${name}: all parts are one object`, parts.length === 1 ? item === parts[0][1] : links.join() === parts.map(one => one[1]).join() && xml.includes(`<object id="${item}" type="model" name="A &amp; &lt;b&gt;">\n<components>`));
+      // every part has a filament of its own, under the same number and name as in the model
+      if (kind === 'colours') {
+        const conf = files['Metadata/model_settings.config'], given = [...conf.matchAll(/<part id="(\d+)" subtype="normal_part">\s*<metadata key="name" value="([^"]*)"\/>\s*<metadata key="extruder" value="(\d+)"\/>/g)];
+        need(`${name}: a filament for each part`, given.length === parts.length && given.every((one, i) => one[1] === parts[i][1] && one[2] === parts[i][2] && +one[3] === i + 1) && conf.includes(`<object id="${item}">`) && files['[Content_Types].xml'].includes('Extension="config"'), conf.slice(0, 400));
+      }
       let total = 0; parts.forEach((one, i) => {
         const pts = [...one[4].matchAll(/<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"/g)].flatMap(v => [v[1], v[2], v[3]].map(s => Math.round(Number(s) * 1000))), tri = [...one[4].matchAll(/<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"/g)].flatMap(v => [+v[1], +v[2], +v[3]]);
         const part = measure(`${name}, part ${i + 1} of the 3MF`, pts, tri); total += part.volume; if (kind === 'colours' && i) near(`${name}, part ${i + 1}: lies on the plate`, part.lo[2], 2, 1e-9);

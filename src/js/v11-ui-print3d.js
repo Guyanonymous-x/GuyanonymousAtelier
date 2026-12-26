@@ -23,9 +23,9 @@
     const P3D_BODY = '#d9b46c';      // a body of one colour, in the preview and in the 3MF
     const P3D_BARE = '#f2ead8';      // pieces that have no colour in the drawing
     // i18n-skip-start
-    const P3D_FILES = { head: "Binary STL in millimetres, made with Guy's Atelier", rels: '_rels/.rels', model: '3D/3dmodel.model', stl: 'model/stl', mf: 'model/3mf' };
+    const P3D_FILES = { head: "Binary STL in millimetres, made with Guy's Atelier", rels: '_rels/.rels', model: '3D/3dmodel.model', stl: 'model/stl', mf: 'model/3mf', parts: 'Metadata/model_settings.config' };
     // i18n-skip-end
-    const P3D_MITRE = 100 * DEG;     // lines that turn more than this get a round corner instead of a pointed one
+    const P3D_MITRE = 101 * DEG;     // lines that turn more than this get a round corner instead of a pointed one (not 100: some patterns turn by exactly that)
 
     /* ======================== 1. The drawing as flat areas with heights ======================== */
 
@@ -187,7 +187,7 @@
           });
           if (!any && !(raise && paint && inky(ringOf(lp)))) small++;
         });
-        if (kind === 'colours') { const to = p3dTones(tones, Math.max(1, +P.tones || 8)), names = [...new Set(to.values())]; pieces.forEach(pc => { pc.tone = names.indexOf(to.get(pc.col)); }); pieces.names = names; pieces.bare = tones.size === 1 && tones.has(P3D_BARE); }
+        if (kind === 'colours') { const to = p3dTones(tones, Math.max(1, (+P.reels || 8) - 1)), names = [...new Set(to.values())]; pieces.forEach(pc => { pc.tone = names.indexOf(to.get(pc.col)); }); pieces.names = names; pieces.bare = tones.size === 1 && tones.has(P3D_BARE); }
       }
       const names = pieces.names || [], bare = !!pieces.bare; let hang = null;
       if (+P.hole > 0) { hang = p3dHang(outer, +P.hole, rim); outer = hang.outer; }
@@ -368,7 +368,7 @@
       const fail = mesh => { if (!mesh) throw new Error(I18N.T('This drawing did not give a closed body. A slightly different size or line width often helps.')); return p3dLay(mesh, data, P.lie); };
       if (!apart || data.kind !== 'colours') return [{ name: I18N.T(P3D_NAMES[data.kind]), col: data.kind === 'colours' ? data.cols[1] : P3D_BODY, mesh: fail(p3dSolid(data.flat, data.high, 0)) }];
       const list = [{ name: I18N.T('Plate with raised lines'), col: data.cols[1], mesh: fail(p3dSolid(data.flat, data.high.map((h, c) => (c > 1 ? data.base : h)), 0)) }];
-      for (let c = 2; c < data.high.length; c++) if (data.areas[c] > 0) list.push({ name: I18N.T(`Pieces in colour ${c - 1}`) + ' ' + data.cols[c], col: data.cols[c], mesh: fail(p3dSolid(data.flat, data.high.map((h, i) => (i === c ? h : 0)), data.base)) });
+      for (let c = 2; c < data.high.length; c++) if (data.areas[c] > 0) list.push({ name: I18N.T(`Filament ${list.length + 1}, pieces`) + ' ' + data.cols[c], col: data.cols[c], mesh: fail(p3dSolid(data.flat, data.high.map((h, i) => (i === c ? h : 0)), data.base)) });
       return list;
     }
 
@@ -426,11 +426,14 @@
       if (bodies.length > 1) out.push(`<object id="${top}" type="model" name="${escapeXML(title)}">\n<components>\n${bodies.map((_, i) => `<component objectid="${i + 2}"/>`).join('\n')}\n</components>\n</object>\n`);
       out.push(`</resources>\n<build>\n<item objectid="${top}"/>\n</build>\n</model>\n`); return out.join('');
     }
+    // Which filament each part gets. This file is not in the 3MF standard: Bambu Studio and OrcaSlicer read it (without it they print every
+    // part with filament 1), other programs pass over it. The numbers of the parts are those of p3dModel.
+    const p3dReels = (bodies, title) => `<?xml version="1.0" encoding="UTF-8"?>\n<config>\n<object id="${bodies.length + 2}">\n<metadata key="name" value="${escapeXML(title)}"/>\n<metadata key="extruder" value="1"/>\n${bodies.map((one, i) => `<part id="${i + 2}" subtype="normal_part">\n<metadata key="name" value="${escapeXML(one.name)}"/>\n<metadata key="extruder" value="${i + 1}"/>\n</part>`).join('\n')}\n</object>\n</config>\n`;
     const p3d3MF = (bodies, title) => p3dZip([
-      { name: '[Content_Types].xml', text: '<?xml version="1.0" encoding="UTF-8"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>' },
+      { name: '[Content_Types].xml', text: '<?xml version="1.0" encoding="UTF-8"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/>' + (bodies.length > 1 ? '<Default Extension="config" ContentType="application/xml"/>' : '') + '</Types>' },
       { name: P3D_FILES.rels, text: '<?xml version="1.0" encoding="UTF-8"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel" Target="/3D/3dmodel.model"/></Relationships>' },
       { name: P3D_FILES.model, text: p3dModel(bodies, title) }
-    ]);
+    ].concat(bodies.length > 1 ? [{ name: P3D_FILES.parts, text: p3dReels(bodies, title) }] : []));
     // The flat shapes in true size, as the drawing lies: the whole plate, and on it what stands higher. Each piece is a path of its own
     function p3dSVG(data, title) {
       const { X, Y, loops } = data.flat, W = data.W, H = data.H, num = v => String(+v.toFixed(3)), trace = ids => 'M' + ids.map(v => num(X[v] / P3D_UNIT) + ' ' + num(H - Y[v] / P3D_UNIT)).join('L') + 'Z';
@@ -512,7 +515,7 @@
       { k: 'least', label: 'Smallest space that stays open (mm)', t: 'range', def: 0.4, min: 0, max: 6, step: 0.1, adv: true, tip: 'Spaces between the lines that are narrower than this are filled, narrow corners too. For tiles: narrower pieces are left out.' },
       { k: 'round', label: 'Round the corners (mm)', t: 'range', def: 0, min: 0, max: 8, step: 0.1, adv: true, tip: 'Rounds the corners of the spaces between the lines. Spaces too small for the rounding disappear.' },
       { k: 'ink', label: 'Raise solid dark shapes too', t: 'bool', def: true, adv: true, on: P => P.kind === 'lines', tip: 'Dots, letters and other shapes that are filled with the colour of the ink stand up together with the lines.' },
-      { k: 'tones', label: 'Colours at most', t: 'range', def: 8, min: 1, max: 16, step: 1, adv: true, on: P => P.kind === 'colours', tip: 'How many colours your printer can use for the pieces. The colours that look most alike become one.' },
+      { k: 'reels', label: 'Filaments at most', t: 'range', def: 8, min: 2, max: 16, step: 1, adv: true, on: P => P.kind === 'colours', tip: 'How many filaments your printer can hold. The plate with its lines takes one, each colour of the pieces another. The colours that look most alike become one.' },
       { k: 'ties', label: 'Bars for each loose part', t: 'range', def: 4, min: 2, max: 12, step: 1, adv: true, on: P => P.kind === 'open', tip: 'A part that touches nothing would fall out. It gets at least this many bars to what is round it.' },
       { k: 'hole', label: 'Hole for hanging (mm, 0 = none)', t: 'range', def: 0, min: 0, max: 12, step: 0.5, adv: true, tip: 'A round hole at the top. When the frame is too narrow for it, a small round tab is added.' },
       { k: 'lie', label: 'How it lies on the printer', t: 'sel', def: 'base', opts: [['base', 'Base down, as you see it'], ['down', 'Turned over, face down'], ['mirror', 'Mirror image, for a stamp']], adv: true, tip: 'Face down gives flat work a smooth face. A mirror image is right for stamps and cookie presses. The SVG always stays as the drawing.' },
@@ -521,7 +524,7 @@
     function p3dWords(data, P) {
       const num = v => I18N.num(+v.toFixed(1)), cm3 = data.volume / 1000, say = [`Finished size: ${lpSizeWords(data.W, data.H, P.unit)}`, `Height: ${num(data.tall)} mm`], warn = text => say.push({ text, kind: 'warn' }), body = data.high[1] - data.base;
       say.push(`Volume: ${num(cm3)} cm³. In PLA that is at most about ${num(cm3 * P3D_PLA)} g; printed partly hollow it is less.`);
-      if (data.kind === 'colours') { say.push(`Colours of the pieces: ${data.tones}`); say.push('The 3MF has one part for the plate with its lines and one for each colour. The STL is one body without colours.'); if (data.bare) say.push('The pieces have no colours in this drawing, so they all get the same one.'); }
+      if (data.kind === 'colours') { say.push(`Filaments needed: ${data.tones + 1}. One is for the plate with its lines, the others for the colours of the pieces.`); say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.'); if (data.bare) say.push('The pieces have no colours in this drawing, so they all get the same one.'); }
       if (data.kind === 'lines' || data.kind === 'tiles') say.push(`For a second colour, let the printer pause at a height of ${num(data.base)} mm and change the filament.`);
       if (data.alone) say.push(data.alone === 'round' ? 'By itself this drawing does not hold together as one piece, so a circle was put round it.' : 'By itself this drawing does not hold together as one piece, so a rectangle was put round it.');
       if (data.ties) say.push(`Bars added so that no part falls out: ${data.ties}`);

@@ -259,7 +259,9 @@
         out.vals = ctx.panel(make(unit), keys => {
           if (keys.includes('unit') && out.vals.unit !== unit) {
             const was = unit, P = out.vals; unit = P.unit;
-            if (was === 'cm' && unit === 'in') P.win = Math.max(2, Math.round(P.wcm / 2.54 * 2) / 2); if (was === 'in' && unit === 'cm') P.wcm = Math.max(5, Math.round(P.win * 2.54));
+            // the limits and steps are those of this tab's own field
+            const go = (key, v) => { const f = make(unit).find(one => one.k === key); if (f) P[key] = Math.min(f.max, Math.max(f.min, +(Math.round(v / f.step) * f.step).toFixed(4))); };
+            if (was === 'cm' && unit === 'in') go('win', P.wcm / 2.54); if (was === 'in' && unit === 'cm') go('wcm', P.win * 2.54);
             build(); const sel = box.querySelector('select'); if (sel) sel.focus();
           }
           change(keys);

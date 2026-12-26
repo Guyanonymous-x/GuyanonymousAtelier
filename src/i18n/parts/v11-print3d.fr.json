@@ -1,7 +1,6 @@
 {
  "This drawing did not give a closed body. A slightly different size or line width often helps.": "Ce dessin n’a pas donné un solide fermé. Une taille ou une largeur de ligne un peu différente aide souvent.",
  "Plate with raised lines": "Plaque avec lignes en relief",
- "Pieces in colour {1}": "Pièces de la couleur {1}",
  "Lines raised on a plate": "Lignes en relief sur une plaque",
  "Pieces raised like tiles": "Pièces en relief, comme des tuiles",
  "Coloured pieces between raised lines": "Pièces de couleur entre des lignes en relief",
@@ -30,7 +29,6 @@
  "Rounds the corners of the spaces between the lines. Spaces too small for the rounding disappear.": "Arrondit les coins des espaces entre les lignes. Les espaces trop petits pour l’arrondi disparaissent.",
  "Raise solid dark shapes too": "Aussi en relief : les formes pleines foncées",
  "Dots, letters and other shapes that are filled with the colour of the ink stand up together with the lines.": "Les points, les lettres et les autres formes remplies de la couleur de l’encre sont en relief avec les lignes.",
- "How many colours your printer can use for the pieces. The colours that look most alike become one.": "Combien de couleurs ton imprimante peut utiliser pour les pièces. Les couleurs les plus semblables n’en font plus qu’une.",
  "Hole for hanging (mm, 0 = none)": "Trou pour accrocher (mm, 0 = aucun)",
  "A round hole at the top. When the frame is too narrow for it, a small round tab is added.": "Un trou rond en haut. Si le cadre est trop étroit, une petite patte ronde est ajoutée.",
  "How it lies on the printer": "Position sur l’imprimante",
@@ -42,8 +40,6 @@
  "Turns the picture of the print, the same as dragging it. This changes nothing in the files.": "Tourne l’image de l’objet, comme quand tu la glisses. Cela ne change rien aux fichiers.",
  "Height: {1} mm": "Hauteur : {1} mm",
  "Volume: {1} cm³. In PLA that is at most about {2} g; printed partly hollow it is less.": "Volume : {1} cm³. En PLA, cela fait au plus environ {2} g; imprimé en partie creux, c’est moins.",
- "Colours of the pieces: {1}": "Couleurs des pièces : {1}",
- "The 3MF has one part for the plate with its lines and one for each colour. The STL is one body without colours.": "Le 3MF a une partie pour la plaque avec ses lignes et une pour chaque couleur. Le STL est un seul solide sans couleurs.",
  "The pieces have no colours in this drawing, so they all get the same one.": "Les pièces n’ont pas de couleurs dans ce dessin; elles ont donc toutes la même.",
  "For a second colour, let the printer pause at a height of {1} mm and change the filament.": "Pour une deuxième couleur, fais une pause à une hauteur de {1} mm et change le filament.",
  "By itself this drawing does not hold together as one piece, so a circle was put round it.": "Tout seul, ce dessin ne tient pas en un morceau; un cercle a donc été ajouté autour.",
@@ -75,5 +71,10 @@
  "In millimetres, with colours; coloured pieces are parts of their own": "En millimètres, avec les couleurs; les pièces de couleur sont des parties à part",
  "Saved the body as 3MF.": "Solide enregistré en 3MF.",
  "The flat shapes in true size, one group for each height, to give them a height in a CAD program": "Les formes à plat en taille réelle, un groupe par hauteur, pour leur donner une hauteur dans un logiciel de CAO",
- "Saved the flat shapes as SVG.": "Formes à plat enregistrées en SVG."
+ "Saved the flat shapes as SVG.": "Formes à plat enregistrées en SVG.",
+ "Filament {1}, pieces": "Filament {1}, pièces",
+ "Filaments at most": "Filaments au maximum",
+ "How many filaments your printer can hold. The plate with its lines takes one, each colour of the pieces another. The colours that look most alike become one.": "Combien de filaments ton imprimante peut recevoir. La plaque avec ses lignes en prend un, chaque couleur des pièces un autre. Les couleurs les plus semblables n’en font plus qu’une.",
+ "Filaments needed: {1}. One is for the plate with its lines, the others for the colours of the pieces.": "Filaments nécessaires : {1}. Un pour la plaque avec ses lignes, les autres pour les couleurs des pièces.",
+ "In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.": "Dans Bambu Studio et OrcaSlicer, le 3MF donne à chaque couleur son propre numéro de filament. Le STL est un seul solide sans couleurs."
 }
