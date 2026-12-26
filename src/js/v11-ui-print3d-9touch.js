@@ -66,8 +66,13 @@
     }
     // Where round ends of lines meet, two corners can fall on one place of the grid of 0.001 mm. A line that is a few hundredths of a millimetre wider or narrower gets past it
     const lu3Firm = make => [0, 0.013, -0.017, 0.029, -0.031, 0.043].reduce((got, more) => got || make(more), null);
+    // Letters whose parts just touch, such as an e and its accent, are made a few hundredths of a millimetre fatter until they are clean
+    function lu3Safe(loops) {
+      const clean = list => { const pts = [], rings = list.map(ring => lu3Tidy(p3sRing(ring))).filter(Boolean).map(ring => ring.map(p => { pts.push(p[0], p[1], 0); return pts.length / 3 - 1; })); const seen = new Set(); for (let v = 0; v < pts.length; v += 3) seen.add(pts[v] + ' ' + pts[v + 1]); return !rings.length || (seen.size === pts.length / 3 && p3sFill(pts, rings, [0, 0, 1], [])); };
+      for (const more of [0, 0.013, 0.029, 0.05, 0.08]) { const list = more ? lp3Union(lp3Union(loops, 0.01).flatMap(area => makeOffset(area[0], -more, { holes: area.slice(1), tol: 0.01 })), 0.01).flat() : loops; if (clean(list)) return list; } return loops;
+    }
     // Letters or signs on the plate or in it: upright walls. Nothing when there are none
-    const lu3Sunk = (loops, high, deep) => (loops.length ? [{ levels: [[loops, high], [loops, high - deep]] }] : []), lu3Up = (loops, high, tall, name, col) => (loops.length ? [{ levels: [[loops, high], [loops, high + tall]], name, col }] : []);
+    const lu3Sunk = (raw, high, deep) => { const loops = lu3Safe(raw); return loops.length ? [{ levels: [[loops, high], [loops, high - deep]] }] : []; }, lu3Up = (raw, high, tall, name, col) => { const loops = lu3Safe(raw); return loops.length ? [{ levels: [[loops, high], [loops, high + tall]], name, col }] : []; };
     // The print beside the braille, as the setting says
     const lu3Ink = (loops, high, V) => { const d = V.lu_print === 'raised' ? 0.8 : Math.min(0.6, high - V.thin); return V.lu_print === 'raised' ? lu3Up(loops, high, d, 'Print letters', '#222222') : V.lu_print === 'none' || d < 0.15 ? [] : lu3Sunk(loops, high, d); };
     // A closed or open line of width w with round ends and corners
