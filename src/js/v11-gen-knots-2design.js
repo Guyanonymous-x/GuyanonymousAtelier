@@ -32,7 +32,7 @@
       gR('cols', 'Squares across', 8, 2, 40, 1, { tip: 'How many squares the grid has from side to side. A changed knot keeps what fits; the grid grows and shrinks at the right.' }),
       gR('rows', 'Squares down', 8, 2, 40, 1, { tip: 'How many squares the grid has from top to bottom. The grid grows and shrinks at the bottom.' }),
       gR('band', 'Width of the rope (%)', 62, 20, 90, 1, { tip: 'How wide the rope is, compared with half a square. At high numbers the ropes nearly touch.' }),
-      gS('corners', 'Corners', '0', [['0', 'Round'], ['1', 'Square'], ['2', 'Angular']], { tip: 'How the rope turns. Square: sharp at the rim and at turns. Angular: straight lines only.' }),
+      gS('corners', 'Corners', '0', [['0', 'Rounded'], ['1', 'Square'], ['2', 'Angular']], { tip: 'How the rope turns. Square: sharp at the rim and at turns. Angular: straight lines only.' }),
       gS('colour', 'Colour of the rope', 'one', [['one', 'The same for all'], ['each', 'Another one for each strand'], ['none', 'No colour']], { tip: 'A strand that you coloured by hand keeps its own colour.' }),
       gS('weave', 'Weave', 'pat', [['pat', 'As the pattern has it']].concat(ckdOpts(CKD_WEAVES)), { adv: true, tip: 'The rule for which rope goes over. Another weave weaves the whole knot again, also the crossings that you changed.' }),
       gS('csym', 'Symmetry of the random knot', '3', ckdOpts(CKD_SYMMETRY), { adv: true, on: P => P.make === 'random', tip: 'How the random knot repeats itself. Quarter turns and 8 parts need as many squares across as down.' }),
