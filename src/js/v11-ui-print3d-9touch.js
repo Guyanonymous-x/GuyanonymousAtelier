@@ -31,9 +31,14 @@
       lp3Own(id, Object.assign({}, R, { settings: wrap(R.settings), wide: wrap(R.wide), make: (P, V, width, notes) => said(V, () => R.make(typed(P), V, width, notes)) }));
     }
     /* ======================== the plate ======================== */
+    // A ring of whole numbers without spikes: places where it runs back over itself
+    function lu3Tidy(ring) {
+      const out = ring ? ring.slice() : []; for (let i = 0; i < out.length && out.length > 2;) { const n = out.length, a = out[(i + n - 1) % n], b = out[i], c = out[(i + 1) % n], x = b[0] - a[0], y = b[1] - a[1], u = c[0] - b[0], v = c[1] - b[1]; if ((!u && !v) || (x * v === y * u && x * u + y * v < 0)) { out.splice(i, 1); i = Math.max(0, i - 2); } else i++; }
+      return out.length > 2 ? out : null;
+    }
     function lu3Relief(o) {
       const U = P3D_UNIT, { high, tol, domes = [] } = o, base = o.outline.map(p3sRing); if (!base.length || base.some(ring => !ring)) return null;
-      const rings = base.map((ring, i) => ((mkArea(ring) > 0) === (i === 0) ? ring : ring.slice().reverse())), whole = loops => loops.map(p3sRing).filter(Boolean);
+      const rings = base.map((ring, i) => ((mkArea(ring) > 0) === (i === 0) ? ring : ring.slice().reverse())), whole = loops => loops.map(ring => lu3Tidy(p3sRing(ring))).filter(Boolean);
       const inner = d => { if (!(d > 0.05)) return null; const got = rings.map(ring => lp3Inset(ring, d * U)); return got.every(Boolean) ? got.map(ring => ring.map(p => p.map(Math.round))) : null; };
       const b = Math.min(o.edge || 0, high / 3), f = Math.min(o.foot || 0, high / 4), top = inner(b), low = inner(f), steps = (o.steps || []).map(one => ({ name: one.name, col: one.col, levels: one.levels.reduce((list, [loops, z], i) => { const same = i && loops === one.levels[i - 1][0] ? list[list.length - 1][0] : whole(loops); if (same.length) list.push([same, z]); return list; }, []) })).filter(one => one.levels.length > 1);
       // so many sides that the dome is true to tol, but never so many that a page full of dots is too much for a slicer
@@ -59,6 +64,8 @@
       const bodies = own.length ? [{ name: o.name, col: o.col, mesh: build('base') }, ...own.map(i => ({ name: steps[i].name, col: steps[i].col, mesh: build(i) }))] : [{ name: o.name, col: o.col, mesh: single }]; if (bodies.some(one => !one.mesh)) return null;
       return { name: o.name, bodies, single, dots: domes, sides, many };
     }
+    // Where round ends of lines meet, two corners can fall on one place of the grid of 0.001 mm. A line that is a few hundredths of a millimetre wider or narrower gets past it
+    const lu3Firm = make => [0, 0.013, -0.017, 0.029, -0.031, 0.043].reduce((got, more) => got || make(more), null);
     // Letters or signs on the plate or in it: upright walls. Nothing when there are none
     const lu3Sunk = (loops, high, deep) => (loops.length ? [{ levels: [[loops, high], [loops, high - deep]] }] : []), lu3Up = (loops, high, tall, name, col) => (loops.length ? [{ levels: [[loops, high], [loops, high + tall]], name, col }] : []);
     // The print beside the braille, as the setting says
@@ -145,7 +152,7 @@
     const lu3Of = (word, two) => brTranslate(word, two).flatMap((part, i) => (i ? [0] : []).concat(part.cells));
     lu3Own('braille-labels', {
       size: 'Width of a label (mm)', span: [20, 214], kinds: [['flat', 'Labels, printed lying down'], ['stand', 'Labels, printed standing up: smoother dots']], wide: P => (LU3_LABELS[P.labelSize] || LU3_LABELS.l1)[0],
-      settings: P => [lu3Set('dots'), lu3Set('print', { def: P.labelPrint === false ? 'none' : 'sunk' }), lu3Set('high'), { k: 'lu_hole', label: 'Holes', t: 'sel', def: 'none', opts: [['none', 'None'], ['one', 'One, for a ring or a nail'], ['two', 'One at each end, for screws']], tip: 'A hole makes the label 9 mm longer, so that it stays clear of the braille.' }, { k: 'lu_bore', label: 'Width of the holes (mm)', t: 'range', def: 4, min: 2, max: 6, step: 0.2, on: V => V.lu_hole !== 'none', tip: 'For a key ring 4 mm, for a screw 0.3 mm more than the screw.' }, lp3Set('many', 1), lp3Set('bed')],
+      settings: P => [lu3Set('dots'), lu3Set('print', { def: P.labelPrint === false ? 'none' : 'sunk' }), lu3Set('high'), { k: 'lu_hole', label: 'Holes', t: 'sel', def: 'none', opts: [['none', 'None'], ['one', 'One, for a ring or a nail'], ['two', 'One at each end, for screws']], tip: 'A hole makes the label 9 mm longer, so that it stays clear of the braille.' }, { k: 'lu_bore', label: 'Width of the holes (mm)', t: 'range', def: 4, min: 2, max: 6, step: 0.2, on: V => V.lu_hole !== 'none', tip: 'For a key ring 4 mm, for a screw 0.3 mm more than the screw.' }, lp3Set('many', 1, 1, 12), lp3Set('bed')],
       make(P, V, width, notes) {
         const words = lu3Words(P.labelWords), depth = (LU3_LABELS[P.labelSize] || LU3_LABELS.l1)[1], high = Math.max(V.lp_high, V.thin), parts = [], info = [], more = V.lu_hole === 'none' ? 0 : 9, both = V.lu_hole === 'two', T = V.tol; let long = 0, flat = 0; if (!words.length) return { none: 'There are no words. Write some in the settings of the sheet.' };
         words.forEach(word => {
@@ -222,7 +229,7 @@
       make(P, V, width, notes) {
         const book = lu3Lines(id, P, V), { s } = book, page = book.pages[Math.min(book.pages.length, Math.max(1, V.lu_page || 1)) - 1], print = V.lu_print === 'sunk', high = Math.max(V.lp_high, V.thin), T = V.tol, m = V.lu_space, line = BR_REAL.line * s, five = 5 * s, all = page.rows, parts = [], places = [], plate = V.kind === 'plate';
         const most = Math.max(1, ...all.map(row => row.cells.length)), W = Math.max(width, lu3Long(most, s) + 2 * m), head = 4 + 2.2, filled = all.map((row, i) => i).filter(i => all[i].cells.length); if (!filled.length) return { none: 'There is no braille on this page.' };
-        const add = (list, D, places2) => { const domes = [], ink = []; list.forEach(({ row, y }) => { domes.push(...lu3Row(row.cells, m, y, s, V)); places2.push({ cells: row.cells, x: m, y, plate: parts.length }); if (print && row.print) ink.push(...lp3Word(row.print, m - 0.8, y + 0.8 * s + 1.8 + 2, W - 2 * m, 4, V, { align: 'left' })); }); const part = lu3Relief({ outline: [lu3Rect(W, D, V.kind === 'stand' ? 0.8 : 2.5, T, plate ? 6 : 0)], high, edge: 0.4, foot: V.kind === 'stand' ? 0.3 : 0, tol: T, name: plate ? 'Braille plate' : 'Braille strip', col: '#f4f1e8', domes, steps: lu3Ink(ink, high, Object.assign({}, V, { lu_print: print ? 'sunk' : 'none' })) }); parts.push(V.kind === 'stand' ? lu3Stand(part) : part); };
+        const add = (list, D, places2) => { const domes = [], ink = []; list.forEach(({ row, y }) => { domes.push(...lu3Row(row.cells, m, y, s, V)); places2.push({ cells: row.cells, x: m, y, plate: parts.length }); if (print && row.print) ink.push(...lp3Word(row.print, m - 0.8, y + 0.8 * s + 1.8 + 2, W - 2 * m, 4, V, { align: 'left' })); }); const part = lu3Relief({ outline: [lu3Rect(W, D, V.kind === 'stand' ? 0.8 : 2.5, T, plate ? Math.min(6, m + 1) : 0)], high, edge: 0.4, foot: V.kind === 'stand' ? 0.3 : 0, tol: T, name: plate ? 'Braille plate' : 'Braille strip', col: '#f4f1e8', domes, steps: lu3Ink(ink, high, Object.assign({}, V, { lu_print: print ? 'sunk' : 'none' })) }); parts.push(V.kind === 'stand' ? lu3Stand(part) : part); };
         if (plate) {
           // as far apart as on the sheet; print above a line needs 6 mm more when the line before it is not empty
           const ys = []; let y = 0; all.forEach((row, i) => { if (i) y += line; if (print && row.print && (!i || all[i - 1].cells.length)) y += head; ys.push(y); }); let from = 0; const last = filled[filled.length - 1];
@@ -271,7 +278,7 @@
     // A plate round what was drawn, with an edge m. Every line keeps its place to the others
     function lu3Plate(got, V, o) {
       const box = mkBox([...got.strokes.map(one => one.pts), ...got.areas.flat(), ...got.domes.map(one => [[one.x, one.y]])]), half = Math.max(0, ...got.strokes.map(one => one.w / 2)), m = o.edge, x0 = box.x0 - half - m, y0 = box.y0 - half - m, W = box.w + 2 * half + 2 * m, D = box.h + 2 * half + 2 * m, go = pts => pts.map(p => [p[0] - x0, p[1] - y0]), high = Math.max(V.lp_high, V.thin), shapes = { strokes: got.strokes.map(one => ({ pts: mkThin(go(one.pts), V.tol / 2), w: one.w })), areas: got.areas.map(area => area.map(go)) }, domes = got.domes.map(one => Object.assign({}, one, { x: one.x - x0, y: one.y - y0 }));
-      const part = lu3Relief({ outline: [lu3Rect(W, D, 3, V.tol, o.cut === false ? 0 : 7)], high, edge: 0.5, tol: V.tol, name: o.name, col: '#f4f1e8', domes, steps: shapes.strokes.length || shapes.areas.length ? [lu3Ridge(shapes, high, V.lu_line, V.tol)] : [] }); return part && Object.assign(part, { W, D, shapes, at: [x0, y0] });
+      const part = lu3Firm(more => lu3Relief({ outline: [lu3Rect(W, D, 3, V.tol, 1.2 * m)], high, edge: 0.5, tol: V.tol, name: o.name, col: '#f4f1e8', domes, steps: shapes.strokes.length || shapes.areas.length ? [lu3Ridge(Object.assign({}, shapes, { strokes: shapes.strokes.map(one => ({ pts: one.pts, w: one.w + more })) }), high, V.lu_line, V.tol)] : [] })); return part && Object.assign(part, { W, D, shapes, at: [x0, y0] });
     }
     const lu3LineSet = { k: 'lu_line', label: 'Height of the raised lines (mm)', t: 'range', def: 1, min: 0.4, max: 2, step: 0.1, tip: 'One millimetre is easy to follow with a finger. Lines and braille should not have the same height.' };
 
@@ -358,8 +365,8 @@
           if (V.lu_start === 'num') ink.push(...lt3Num(String(many), 5, V, { x: p[0], y: p[1] })); else for (let j = 0; j < many; j++) domes.push({ x: p[0] + (j % 3 - (Math.min(3, many - 3 * Math.floor(j / 3)) - 1) / 2) * 3.4, y: p[1] - (Math.floor(j / 3) - (down - 1) / 2) * 3.4, r: 1.2, h: 1 });
         });
         for (let j = 0; j < count; j++) domes.push({ x: W / 2 + (j % 10 - (Math.min(10, count - 10 * Math.floor(j / 10)) - 1) / 2) * 5, y: 5 + (rows - 1 - Math.floor(j / 10)) * 5.5, r, h: 1.2 });
-        const groove = lu3Groove(here, w, deep, high, T), full = lu3Inside({ strokes: here.map(pts => ({ pts, w })) }, 0, T), wall = full.filter(ring => mkArea(ring) < 0); if (wall.some(ring => { const b = mkBox([ring]); return Math.min(b.w, b.h) < 1.6; })) close = true;
-        const part = lu3Relief({ outline: [lu3Rect(W, D, 6, T, 0)], high, edge: 1, tol: T, name: item.name, col: '#8fb8a0', steps: [groove, ...lu3Sunk(ink, high, 0.6)], domes }); parts.push(part); info.push({ name: item.name, lines: here, W, D, domes, w, deep, high });
+        const full = lu3Inside({ strokes: here.map(pts => ({ pts, w })) }, 0, T), wall = full.filter(ring => mkArea(ring) < 0); if (wall.some(ring => { const b = mkBox([ring]); return Math.min(b.w, b.h) < 1.6; })) close = true;
+        const part = lu3Firm(more => lu3Relief({ outline: [lu3Rect(W, D, 6, T, 0)], high, edge: 1, tol: T, name: item.name, col: '#8fb8a0', steps: [lu3Groove(here, w + more, deep, high, T), ...lu3Sunk(ink, high, 0.6)], domes })); parts.push(part); info.push({ name: item.name, lines: here, W, D, domes, w, deep, high });
       });
       if (close) notes.push({ text: 'Some lines lie so close together that hardly any wall is left between them. A larger size or a narrower groove is better.', kind: 'warn' }); if (deep < V.lu_deep - 1e-6) notes.push(`The groove is ${p3dMm(deep)} mm deep, so that its floor stays round and the board strong.`);
       notes.push(finger ? 'Go along the groove with a fingertip. Say the name aloud.' : 'Go along the groove with a pencil, a blunt stick or a stylus. A pencil leaves marks that can be wiped off with a damp cloth.', 'Sand the board lightly if you feel the layers: the top is what the finger touches.'); return Object.assign(lp3Lay(parts, { notes, which: V.lp_bed }), { info2: { boards: info, w, deep, high } });
@@ -377,7 +384,7 @@
     const LU3_PATTERNS = { down: 'Down', across: 'Across', slant: 'Slanting lines', zig: 'Zigzag', wave: 'Waves', arch: 'Bumps', cup: 'Cups', loop: 'Loops', castle: 'Castle', circ: 'Circles', spiral: 'Spirals' };
     lu3Own('pre-writing', {
       codes: true,
-      size: 'Width of a board (mm)', span: [80, 214], kinds: lu3GrooveKinds, wide: () => 200, settings: lu3GrooveSet([{ k: 'lu_tall', label: 'Height of the pattern (mm)', t: 'range', def: 45, min: 15, max: 90, step: 1, on: V => V.kind === 'finger', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }, { k: 'lu_tall2', label: 'Height of the pattern (mm)', t: 'range', def: 20, min: 8, max: 60, step: 1, on: V => V.kind === 'stylus', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }]),
+      size: 'Width of a board (mm)', span: [80, 214], kinds: lu3GrooveKinds, wide: () => 200, settings: lu3GrooveSet([{ k: 'lu_tall', label: 'Height of the pattern (mm)', t: 'range', def: 45, min: 25, max: 90, step: 1, on: V => V.kind === 'finger', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }, { k: 'lu_tall2', label: 'Height of the pattern (mm)', t: 'range', def: 20, min: 8, max: 60, step: 1, on: V => V.kind === 'stylus', tip: 'The larger the pattern, the fewer turns fit on a board, and the easier it is.' }]),
       make(P, V, width, notes) {
         const kinds = lu3Words(P.preKinds).filter(kind => LU3_PATTERNS[kind]), w = V.kind === 'finger' ? V.lu_wide : V.lu_thin, tall = V.kind === 'finger' ? V.lu_tall : V.lu_tall2, m = w / 2 + (V.lu_start === 'none' ? 4 : V.kind === 'finger' ? 8 : 7), long = width - 2 * m; if (!kinds.length) return { none: 'There are no patterns in the list of the sheet.' };
         // the sheet draws the pattern for a row of this shape: its rows are 8 mm shorter than the page inside its margins
