@@ -470,7 +470,7 @@
         params: [
           gS('plan', 'Plan of the vault', 'star', PLAN_OPTS, { tip: 'The first six use squares and 45° rhombi. Two use 30° and 60° rhombi with squares, one uses 36° and 72° rhombi.' }),
           gS('view', 'What to show', 'space', [['plan', 'Plan, from above'], ['space', 'In space'], ['pieces', 'Pieces to fold']], { tip: 'The plan with its tiers, the vault in space, or one net of every different piece with the number you need.' }),
-          gR('tiers', 'Tiers', 4, 2, 6, 1, { tip: 'How many tiers there are. New ones are added at the bottom, outside the others. Some plans stop earlier.' }),
+          gR('tiers', 'Number of tiers', 4, 2, 6, 1, { tip: 'How many tiers there are. New ones are added at the bottom, outside the others. Some plans stop earlier.' }),
           gS('part', 'How much of the vault', 'whole', [['whole', 'Whole vault'], ['half', 'Half, for a doorway or niche'], ['quarter', 'Quarter, for a corner']], { tip: 'A half is open at the front, as over a doorway. A quarter fits in the corner of a box or a shelf. Pieces on the cut are halved.' }),
           gR('yaw', 'Turn (°)', 20, -180, 180, 1, { on: is3, tip: 'Turns the vault round its middle. You can also drag the drawing.' }),
           gR('tilt', 'Look from below or above (°)', -52, -90, 90, 1, { on: is3, tip: 'Below 0 you look up into the vault, above 0 you look down on its outside. You can also drag the drawing.' }),
@@ -495,7 +495,7 @@
           ['Ring by Ring', 'In every notch of the star stands a square or a rhombus: a cell, one tier lower. Other squares and rhombi fill what is left between the cells, and a new outline with new notches comes out.'],
           ['The Whole Plan', 'Repeat this for every tier. At each corner the angles must add up to a full turn, so only some choices fit.'],
           ['Heights', 'The heavy lines lie level: they are the edges between the tiers. Every other line rises by one tier towards the middle. In space all the edges are shown at first, also those at the back.'],
-          ['The Finished View', 'The plan, the vault with its hidden parts hidden, or the pieces. Cut on the solid lines. Fold the dashed lines away from you and the dotted lines towards you. The printed side comes on the outside.']
+          ['The Finished View', 'The plan, the vault with its hidden parts hidden, or the pieces to fold.']
         ],
         summary: P => { const M = VLT.model(P); return TX('{1} tiers, {2} pieces of {3} kinds, side {4} mm', M.count, M.tiles.length, M.groups.length, mm(P.side)); },
         draw(h, P, st) {
@@ -509,7 +509,7 @@
           let k = 0;
           if (P.view === 'plan' || st < 3) drawPlan(h, P, M, st, fitOf(h, P, M)); else if (P.view === 'space') drawSpace(h, P, M, st); else k = drawNets(h, P, M, st);
           const cells = M.tiles.filter(t => t.kind === 'C').length, say = [TX('{1} cells and {2} between-pieces, {3} different pieces.', cells, M.tiles.length - cells, M.groups.length), TX('Built with a side of {1} mm: {2} × {3} mm wide, {4} mm high.', mm(P.side), mm(M.box[0][1] - M.box[0][0]), mm(M.box[1][1] - M.box[1][0]), mm(M.top - M.level[0]))];
-          if (k) say.push(TX('Shown at {1}% of the true size.', Math.round(k * 100)));
+          if (k) say.push(TX('Shown at {1}% of the true size.', Math.round(k * 100)), TX('Solid lines are cut. Dashed lines are folded away from you, dotted lines towards you. The printed side comes on the outside.'));
           if (M.ended) say.push(TX('This plan ends after {1} tiers.', M.count));
           if (P.mark > 0) { const g = M.groups[P.mark - 1]; say.push(g ? TX('No. {1}: {2}, {3} of them, {4}.', g.no, pieceName(g), g.count, tierWords(g)) : TX('There is no piece number {1}.', P.mark)); }
           return say.join(' ');

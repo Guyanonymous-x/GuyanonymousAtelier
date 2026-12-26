@@ -46,9 +46,11 @@
       const W = paper.w - 2 * V.margin, H = paper.h - 2 * V.margin - VU_FOOT, all = [], pages = [], lap = V.lap;
       items.forEach(it => { for (let i = 0; i < (V.what === 'all' && !it.once ? it.copies : 1); i++) all.push(it); });
       const fit = [], large = [];
-      all.forEach(it => { const stands = it.w <= W && it.h + VU_CAP <= H, lies = it.h <= W && it.w + VU_CAP <= H; if (stands || lies) fit.push({ it, turn: !stands, w: stands ? it.w : it.h, h: (stands ? it.h : it.w) + VU_CAP }); else large.push(it); });
-      const laid = VLT.pack(fit, W, H, 3);
-      laid.pages.forEach(p => pages.push({ items: p.map(({ i, x, y }) => ({ it: fit[i].it, turn: fit[i].turn, x, y, w: fit[i].w, h: fit[i].h - VU_CAP })) }));
+      all.forEach(it => { const stands = it.w <= W && it.h + VU_CAP <= H, lies = it.h <= W && it.w + VU_CAP <= H; if (stands || lies) fit.push({ it, stands, lies }); else large.push(it); });
+      // upright, or a quarter turn where more of the same piece then go on a page: whichever takes the fewer pages
+      const grid = (w, h) => Math.floor((W + 3) / (w + 3)) * Math.floor((H + 3) / (h + VU_CAP + 3)), way = (o, best) => { const turn = !o.stands || (best && o.lies && grid(o.it.h, o.it.w) > grid(o.it.w, o.it.h)); return { it: o.it, turn, w: turn ? o.it.h : o.it.w, h: (turn ? o.it.w : o.it.h) + VU_CAP }; };
+      const tries = [false, true].map(best => { const list = fit.map(o => way(o, best)); return { list, laid: VLT.pack(list, W, H, 3) }; }), use = tries[1].laid.pages.length < tries[0].laid.pages.length ? tries[1] : tries[0], laid = use.laid;
+      laid.pages.forEach(p => pages.push({ items: p.map(({ i, x, y }) => ({ it: use.list[i].it, turn: use.list[i].turn, x, y, w: use.list[i].w, h: use.list[i].h - VU_CAP })) }));
       large.forEach(it => {
         const need = (w, h) => [Math.max(1, Math.ceil((w - lap) / (W - lap) - 1e-9)), Math.max(1, Math.ceil((h - lap) / (H - VU_CAP - lap) - 1e-9))], up = need(it.w, it.h), flat = need(it.h, it.w), turn = flat[0] * flat[1] < up[0] * up[1], [cols, rows] = turn ? flat : up, w = turn ? it.h : it.w, h = turn ? it.w : it.h;
         for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) {
@@ -107,10 +109,10 @@
         if (!dome && id !== 'muqarnas') { intro.textContent = 'This tab prints pieces to fold for two generators: the Muqarnas Planner and Dome Patterns & Sections. Open one of them first; both are in the library under Solids: plates, nets and domes.'; ctx.show(1, 1, () => {}, {}); ctx.setResult('Nothing to fold in this drawing.'); return; }
         intro.textContent = dome ? 'The sections of the dome at their true size, with tabs. Thin card is best for a small dome, stiff card for a large one.' : 'The numbered pieces at their true size, with tabs. Card of 160 to 220 g/m² folds well. Build from the top down, or tier by tier.';
         const key = dome ? 'dia' : 'side';
-        MAKE_UI.vals.fold = Object.assign({}, MAKE_UI.vals.fold, { size: gxParams(id)[key], page: 1 });
+        const last = MAKE_UI.vals.fold || {}; MAKE_UI.vals.fold = Object.assign({}, last, { size: gxParams(id)[key], page: 1 }, last.own === id ? {} : { own: id, colour: dome });   // (the other generator has its own usual colours)
         let pages = [], P = null;
-        const picture = () => { const paper = ctx.paper(), no = Math.max(1, Math.min(pages.length, vals.page)); ctx.show(paper.w, paper.h, (c, k) => { c.save(); c.scale(1 / k, 1 / k); vuPaint(c, k, pages[no - 1], no, pages.length, paper, vals, ctx.title); c.restore(); }, { back: 'white' }); };
-        const record = (page, no) => { const paper = ctx.paper(), k = state.pxPerMM, rec = new VectorRecorder(); vuPaint(rec, k, page, no, pages.length, paper, vals, ctx.title); return { rec, wPx: paper.w * k, hPx: paper.h * k }; };
+        const picture = () => { const paper = ctx.paper(), no = Math.max(1, Math.min(pages.length, vals.page)); ctx.show(paper.w, paper.h, (c, k) => { c.save(); c.scale(1 / k, 1 / k); vuPaint(c, k, pages[no - 1], no, pages.length, paper, vals, GX[id].name); c.restore(); }, { back: 'white' }); };
+        const record = (page, no) => { const paper = ctx.paper(), k = state.pxPerMM, rec = new VectorRecorder(); vuPaint(rec, k, page, no, pages.length, paper, vals, GX[id].name); return { rec, wPx: paper.w * k, hPx: paper.h * k }; };
         const make = () => ctx.work(() => {
           P = Object.assign(gxParams(id), { [key]: vals.size }); const paper = ctx.paper(), items = vuItems(id, P, vals); pages = vuPages(items, paper, vals);
           const parts = pages.filter(p => p.items[0].win).length, many = pages.length > 150, name = ctx.fileName('fold');

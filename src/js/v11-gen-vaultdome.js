@@ -346,7 +346,7 @@
           ['The Sections', 'Divide the base into equal parts and draw a line from every point to the top. All the sections are the same.'],
           ['Rows That Shrink', 'Lay rows of cells round the dome. Every cell keeps its shape: a row is as much lower as it is shorter than the one below. A crown closes the top.'],
           ['The Pattern', 'Draw the same piece of the pattern in every cell. Because all the cells have the same shape, the lines run on from cell to cell and across the seams.'],
-          ['The Finished View', 'The dome in colour, or its flat section. The middle line of a section has the true length of the curve. Fold the tabs back and glue each one behind the next section.']
+          ['The Finished View', 'The dome in colour, or its flat section. The middle line of a section has the true length of the curve.']
         ],
         summary: P => { const E = VLTDOME.error(P); return TX('{1} sections, {2} mm wide, {3} mm high', P.n, mm(P.dia), mm(E.high)); },
         draw(h, P, st) {
@@ -357,6 +357,7 @@
           say.push(P.fit === 'flat' ? TX('The sections meet exactly. The finished dome has {1} flat sides: its corners stand up to {2} mm outside the round shape ({3}%).', P.n, mm(E.out), (100 * E.out / (VLTDOME.profile(P).wide * P.dia / 2)).toFixed(1)) : TX('The sides of a flat section are {1} mm ({2}%) longer than the curve they should follow: that much has to be eased in.', mm(E.more), (100 * E.part).toFixed(1)));
           if (P.pat === 'plate' && !VLTDOME.plateCell(P)) say.push(TX('The repeat of this plate is too wide for a dome; the stars are shown instead.'));
           if (k) say.push(TX('Shown at {1}% of the true size.', Math.round(k * 100)));
+          if (P.view === 'gore') say.push(TX('Fold the tabs back and glue each one behind the next section.'));
           return say.join(' ');
         },
         pointer: {
