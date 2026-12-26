@@ -292,8 +292,8 @@
       if (hit) return hit;
       const patch = new ZJ.Patch(P.star, P.fine), laid = ZJ.lay(patch, P.tiles), lost = P.tiles.length / 4 - laid;
       if (P.grow > 0 && !lost) patch.grow(P.grow, gxHelpers(null, 1, 0).rng(P.seed), P.wild / 100, 700);
-      patch.look();
-      hit = { key, patch, laid, lost, spots: patch.spots(), fits: [] };
+      // the outline is taken now: trying tiles (fits) puts the sides back in another order, and the path would start at another corner
+      hit = { key, patch, laid, lost, outline: patch.look().loops.map(l => l.pts), spots: patch.spots(), fits: [] };
       ZJ_KEEP.unshift(hit); ZJ_KEEP.length = Math.min(ZJ_KEEP.length, 4);
       return hit;
     }
@@ -472,7 +472,7 @@
         const cols = zjColours(P, S, h), inset = Math.min(P.joint / 2, V.u * 0.12), frame = V.norm ? zjFrame(P.cut, V.half) : null, kinds = new Map(); let whole = 0, part = 0;
         c.save();
         if (V.norm) { if (frame) { c.beginPath(); frame.forEach((p, i) => (i ? c.lineTo(p[0] * h.s, p[1] * h.s) : c.moveTo(p[0] * h.s, p[1] * h.s))); c.closePath(); c.clip(); } else h.clipCircle(V.half); }
-        if (P.fill && inset > 0) { c.fillStyle = ZJ_GROUT[P.grout]; c.beginPath(); patch.look().loops.forEach(l => { l.pts.forEach((q, i) => { const p = V.to(q); if (i) c.lineTo(p[0] * h.s, p[1] * h.s); else c.moveTo(p[0] * h.s, p[1] * h.s); }); c.closePath(); }); c.fill(); }
+        if (P.fill && inset > 0) { c.fillStyle = ZJ_GROUT[P.grout]; c.beginPath(); S.outline.forEach(line => { line.forEach((q, i) => { const p = V.to(q); if (i) c.lineTo(p[0] * h.s, p[1] * h.s); else c.moveTo(p[0] * h.s, p[1] * h.s); }); c.closePath(); }); c.fill(); }
         patch.orbits.forEach((o, i) => o.set.forEach((t, k) => {
           const far = V.norm ? pts[i][k].map(p => V.norm(p[0], p[1])) : null;
           if (far && Math.min(...far) > V.half + V.u) return;

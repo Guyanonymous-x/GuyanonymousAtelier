@@ -84,6 +84,7 @@
         part.append(sum, body); box.appendChild(part);
         const params = [gB('on', 'Use this effect', false, { tip: s.tip || 'Switches this effect on or off.' })].concat(s.params || []);
         const panel = ctlPanel(body, params, { get: () => fxParams(s.id), set: o => { state.fx[s.id] = Object.assign({}, state.fx[s.id], o); updateHUD(); requestRedraw(); } });
+        body.querySelectorAll('input[type="range"]').forEach(r => { r.dataset.nb = '1'; });   // they have a number box: attachNumberBoxes must not add a second one
         if (s.panel) s.panel(body);          // more than settings: a list, buttons. It may use FX.sync to follow changes from elsewhere
         const show = () => { panel.sync(); part.classList.toggle('fx-on', !!state.fx[s.id].on); };
         FX.sync.push(show); body.addEventListener('change', show); show();
