@@ -222,6 +222,11 @@
     /* V8: the lesson card in a narrow middle column: its text above its buttons (the sm: classes go by the window, not the column) */
     #step-guide-card.card-narrow { flex-direction: column !important; align-items: stretch !important; }
     #step-guide-card.card-narrow > :last-child { align-self: flex-end !important; }
+    /* V11: the card folded to one or two low rows, so that it does not cover the drawing */
+    #step-fold { flex: none; margin-left: auto; min-width: 28px; padding: 3px 8px; font-size: 12px; line-height: 1.2; }
+    #step-guide-card.card-folded { padding: 5px 8px !important; gap: 4px !important; }
+    #step-guide-card.card-folded #step-desc { display: none; }
+    #step-guide-card.card-folded .brass-btn { padding-top: 3px !important; padding-bottom: 3px !important; }
     /* V8.1: notes on the page */
     .notes-wrap { position: absolute; top: 10px; left: 10px; z-index: 21; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; max-width: calc(100% - 20px); }
     .notes-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; background: rgba(38, 25, 16, 0.9); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 8px; padding: 4px 6px; }

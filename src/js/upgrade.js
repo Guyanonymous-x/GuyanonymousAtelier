@@ -28,6 +28,8 @@
     function upgradeGenerators(G) {
       if (!G || typeof G !== 'object') return;
       const ext = G.ext && typeof G.ext === 'object' ? G.ext : (G.ext = {});
+      // V11: a generator that this version does not have (a file or link from a newer one): the one on screen stays
+      if (G.activeId != null && !Object.hasOwn(MERGED_GENS, G.activeId) && !GENERATORS_LIST.some(g => g.id === G.activeId)) delete G.activeId;
       const same = (a, b) => Object.keys(b).every(k => a[k] === undefined || a[k] === b[k]);
       Object.keys(MERGED_GENS).forEach(id => {
         const M = MERGED_GENS[id], own = G[M.key], on = G.activeId === id;

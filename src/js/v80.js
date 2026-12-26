@@ -135,6 +135,21 @@
       I18N.onChange(() => { syncLangChips(); const t = document.querySelector('#lang-chips [data-tl]'); if (t) document.querySelectorAll('#lang-chips [data-tl]').forEach(x => { x.title = TX('Show the handwriting, spelling and word sheets in these languages (choose one or more)'); }); });
     }
 
+    // V11: the card covers the lower part of the drawing. A click folds it; it starts folded on a phone or in a low window
+    function foldStepCard() {
+      const card = document.getElementById('step-guide-card'), button = document.getElementById('step-fold');
+      if (!card || !button) return;
+      const small = () => window.innerWidth < 768 || window.innerHeight < 640;
+      let own = null;                                                  // the user's choice, until the page is closed
+      const show = () => {
+        const folded = own == null ? small() : own, was = card.classList.contains('card-folded');
+        card.classList.toggle('card-folded', folded); button.textContent = folded ? '▴' : '▾'; button.setAttribute('aria-expanded', String(!folded));
+        if (folded !== was && typeof fitPlate === 'function' && !plateUserZoomed) { fitPlate(true); requestRedraw(); }
+      };
+      button.addEventListener('click', () => { own = !card.classList.contains('card-folded'); show(); });
+      window.addEventListener('resize', show);
+      show();
+    }
     function startDoors() {
       buildLangChips();
       startNotes();
@@ -145,6 +160,7 @@
       // the lesson card stacks when the middle column is too narrow for its text and buttons side by side
       const card = document.getElementById('step-guide-card');
       if (card && typeof ResizeObserver !== 'undefined') new ResizeObserver(() => card.classList.toggle('card-narrow', card.offsetWidth < 560)).observe(card);
+      foldStepCard();
       document.getElementById('door-btn')?.addEventListener('click', showDoorHome);
       document.getElementById('door-home-close')?.addEventListener('click', hideDoorHome);
       document.getElementById('door-home')?.addEventListener('keydown', e => { if (e.key === 'Escape' && DOOR) { e.stopPropagation(); hideDoorHome(); } });
