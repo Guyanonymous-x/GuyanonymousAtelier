@@ -267,7 +267,7 @@
           grps.forEach(([gname, usual, keys]) => {
             const grp = { name: gname, section, items: [], also: [] };
             if (!KINDS.some(x => x[0] === usual)) problems.push(`the group ${gname} has no usual kind`);
-            keys.split(' ').filter(Boolean).forEach(key => add(key, grp, usual));
+            keys.split(' ').filter(Boolean).concat(GENERATORS_LIST.filter(g => GX[g.id] && GX[g.id].lib === gname).map(g => 'G.' + g.id)).forEach(key => add(key, grp, usual));
             section.groups.push(grp); section.items.push(...grp.items); groups.push(grp);
           });
           shelf.sections.push(section); sections.push(section);

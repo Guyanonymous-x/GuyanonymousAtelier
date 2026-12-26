@@ -457,6 +457,7 @@
       opts = opts || {};
       const g = currentGeom;
       if (!g) return;
+      if (fxWanted()) return fxRender(c, cx, cy, scale, opts.forExport, (rec, k) => renderPlate(rec, 0, 0, k, opts));
       const pat = currentPattern();
       const practice = state.mode === 'practice';
       const maxStep = practice ? 99 : state.currentStep;

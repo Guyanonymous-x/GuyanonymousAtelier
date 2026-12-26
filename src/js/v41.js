@@ -132,6 +132,7 @@
         if (own) o.G[own] = G[own];
       }
       else if (m === 'paper') o.Pa = state.paper;
+      if (FX.modes.includes(m)) { const fx = fxChanged(); if (fx) o.X = fx; }
       return o;
     }
     function shareBase() {
@@ -156,6 +157,7 @@
       if (o.P) Object.assign(st.perspective, o.P);
       if (o.L) Object.assign(st.lissajous, o.L);
       st.adv = ctlFillAdv(o.A);
+      st.fx = fxFill(o.X);
       if (o.G) Object.assign(st.generators, o.G);
       if (o.Pa) Object.assign(st.paper, o.Pa);
       applySettings(data);
@@ -506,6 +508,7 @@
       on('btn-colouring', openColouringDialog);
       on('btn-step-sheets', openStepSheetDialog);
       on('btn-make', openMakeDialog);
+      v11Start();
       on('btn-share', openShareDialog);
       on('btn-compare', () => { if (!isPlateMode()) { showToast('Comparison works on the plates.'); return; } toggleCompare(); });
       syncComparePanel(true);

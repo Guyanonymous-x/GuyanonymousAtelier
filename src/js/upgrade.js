@@ -46,6 +46,7 @@
       if (!st || typeof st !== 'object') return data;
       upgradeGenerators(st.generators);
       st.adv = ctlFillAdv(st.adv);   // V11: advanced settings; from before, the standard ones
+      st.fx = fxFill(st.fx);         // V11: effects; from before, all off
       const pp = st.paper;
       if (pp && typeof pp === 'object') {
         const vals = pp.vals && typeof pp.vals === 'object' ? pp.vals : {};

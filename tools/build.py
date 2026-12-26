@@ -56,6 +56,8 @@ JS_ORDER = [
     'gen-ext.js',
     'gen-labs.js',
     'gen-patterns.js',
+    'v11-base.js',  # V11: effects, the pointer on the drawing, tool buttons: where the new tools plug in
+    '@v11-gen-',  # every src/js/v11-gen-*.js: generators, one file per tool
     'plates-ext.js',
     'lessons.js',
     'paper.js',
@@ -107,6 +109,7 @@ JS_ORDER = [
     'export.js',
     'make.js',  # V11: the drawing as lines, faces and offsets in mm, for everything that is made from it
     'make-ui.js', 'make-tile.js',  # V11: the dialog Make real things and its tabs
+    '@v11-ui-',  # every src/js/v11-ui-*.js: effects, tabs of the Make window, dialogs, one file per tool
     'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
     'braille-export.js',
@@ -192,7 +195,13 @@ def main():
     # --sheet=allergens (or a,b): of the reference sheets only these, so that one that is still being written cannot break the page
     alone = [arg[8:].split(',') for arg in sys.argv if arg.startswith('--sheet=')]
     sheets = JS_ORDER[JS_ORDER.index('tpl-ref11.js') + 1:]
+    order = []
     for item in JS_ORDER:
+        if isinstance(item, str) and item.startswith('@'):
+            order += sorted(name for name in os.listdir(os.path.join(SRC, 'js')) if name.startswith(item[1:]) and name.endswith('.js'))
+        else:
+            order.append(item)
+    for item in order:
         if alone and isinstance(item, str) and item.startswith('mod-ref-') and item in sheets and item[8:-3] not in alone[0]:
             continue
         if isinstance(item, str) and item.startswith('mod-ref-') and not os.path.exists(os.path.join(SRC, 'js', item)):

@@ -15,6 +15,8 @@
     const gS = (k, label, def, opts, extra) => Object.assign({ k, label, t: 'sel', def, opts }, extra || {});
     const gB = (k, label, def, extra) => Object.assign({ k, label, t: 'bool', def: !!def }, extra || {});
     const gT = (k, label, def, extra) => Object.assign({ k, label, t: 'text', def }, extra || {});
+    // V11: a setting without a control of its own, such as drawn strokes: a string or an array (see v11-base.js)
+    const gD = (k, def, extra) => Object.assign({ k, label: k, t: 'data', def }, extra || {});
     const gP = (label, presets, extra) => Object.assign({ k: '_p' + label.replace(/\W+/g, ''), label, t: 'presets', presets }, extra || {});
 
     // def.repeat(P, R), optional (V11): for a drawing that really repeats, the two shifts that bring it onto itself, in mm before the

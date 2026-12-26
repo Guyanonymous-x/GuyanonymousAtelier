@@ -11,6 +11,7 @@
     }
 
     function renderLissajousLab(c, cx, cy, scale) {
+      if (fxWanted()) return fxRender(c, cx, cy, scale, false, (rec, k) => renderLissajousLab(rec, 0, 0, k));
       c.save();
       c.translate(cx, cy);
       withLook(c, state.adv.liss, k => drawLissajousLab(c, scale * k));

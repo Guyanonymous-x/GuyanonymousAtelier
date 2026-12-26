@@ -45,6 +45,7 @@
     }
 
     function renderGeneratorsLab(c, cx, cy, scale) {
+      if (fxWanted()) return fxRender(c, cx, cy, scale, false, (rec, k) => renderGeneratorsLab(rec, 0, 0, k));
       const id = state.generators.activeId;
       c.save();
       c.translate(cx, cy);

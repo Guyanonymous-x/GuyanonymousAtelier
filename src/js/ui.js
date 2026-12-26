@@ -93,6 +93,7 @@
       document.getElementById('lissajous-controls-panel')?.classList.toggle('hidden', newMode !== 'lissajous');
 
       if (newMode === 'generators') syncGeneratorGroupVisibility();
+      v11Mode();
       renderCatalogList();
       updateHUD();
     }

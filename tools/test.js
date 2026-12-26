@@ -452,13 +452,13 @@ if (!only || only === 'gen') {
   }
 
   // V11: every setting explains itself (the i18n test checks that the words have their French and Spanish)
-  const lists = run(`Object.keys(GX).map(id => [id, GX[id].params]).concat(Object.keys(CLASSIC_ADV).map(id => [id, CLASSIC_ADV[id]]), [['plates', PLATE_ADV], ['lissajous', LISS_ADV]])`);
+  const lists = run(`Object.keys(GX).map(id => [id, GX[id].params]).concat(Object.keys(CLASSIC_ADV).map(id => [id, CLASSIC_ADV[id]]), [['plates', PLATE_ADV], ['lissajous', LISS_ADV]], FX.stages.map(s => ['effect ' + s.id, s.params || []]))`);
   let tips = 0;
   for (const [id, params] of lists) {
     const keys = params.map(p => p.k);
     checks++;
     if (new Set(keys).size !== keys.length) fail(`settings of ${id}`, 'two settings share a key: ' + keys.filter((k, i) => keys.indexOf(k) !== i).join(', '));
-    for (const p of params) { checks++; tips++; if (!p.tip) fail(`setting ${id}: ${p.label}`, 'has no explanation (tip)'); else if (p.tip.length > 190) fail(`setting ${id}: ${p.label}`, `its explanation is ${p.tip.length} characters long`); }
+    for (const p of params) { if (p.t === 'data') continue; checks++; tips++; if (!p.tip) fail(`setting ${id}: ${p.label}`, 'has no explanation (tip)'); else if (p.tip.length > 190) fail(`setting ${id}: ${p.label}`, `its explanation is ${p.tip.length} characters long`); }
   }
   // the settings in body.part.html: every slider, box and list of the pattern panels is named in PAGE_TIPS
   const page = fs.readFileSync(require('path').join(__dirname, '..', 'src', 'body.part.html'), 'utf8'), named = run('PAGE_TIPS.map(x => x[0])');
@@ -901,6 +901,16 @@ if (!only || only === 'plates') {
     if (w.pdfCount !== w.tiles) fail('tiles', 'PDF page count differs from tile count');
     console.log(`dxf: ${w.dxfEnt} entities; tiling: A2 onto A4 = ${w.tiles} sheets`);
     console.log(`writers: SVG ${w.svg.length} chars, PDF content ${c.length} chars, ${w.layers.length} layers`);
+  }
+  // V11: one file per new tool in tools/tests/<name>.js, run by --only=<name>: module.exports = ({ run, need, near, fail, print }) => { ... }
+  {
+    const dir = require('path').join(__dirname, 'tests');
+    const need = (what, ok, why) => { checks++; if (!ok) fail(what, why === undefined ? 'not so' : why); };
+    const near = (what, got, want, tol) => need(what, Math.abs(got - want) <= tol, `${got}, should be ${want} (within ${tol})`);
+    for (const name of fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWith('.js')).sort() : []) {
+      if (only && only !== name.slice(0, -3)) continue;
+      await require(require('path').join(dir, name))({ run, need, near, fail, print: line => console.log(line), VectorRecorder: run('VectorRecorder') });
+    }
   }
   console.log(fails ? `\n${fails} FAILED (${checks} checks)` : `\nALL PASS (${checks} checks)`);
   process.exit(fails ? 1 : 0);

@@ -98,7 +98,7 @@
     function ctlDefaults(params) { const P = {}; params.forEach(p => { if (p.t !== 'presets') P[p.k] = p.def; }); return P; }
     function ctlFilled(params, vals) { return Object.assign(ctlDefaults(params), vals && typeof vals === 'object' ? vals : {}); }
     // Only what differs from the standard, or null (for share links)
-    function ctlChanged(params, vals) { const out = {}; params.forEach(p => { if (p.t !== 'presets' && vals[p.k] !== undefined && vals[p.k] !== p.def) out[p.k] = vals[p.k]; }); return Object.keys(out).length ? out : null; }
+    function ctlChanged(params, vals) { const out = {}; params.forEach(p => { if (p.t !== 'presets' && vals[p.k] !== undefined && (p.t === 'data' ? JSON.stringify(vals[p.k]) !== JSON.stringify(p.def) : vals[p.k] !== p.def)) out[p.k] = vals[p.k]; }); return Object.keys(out).length ? out : null; }
 
     /* ---------------- the explanation of a setting ---------------- */
     function ctlHide(owner) {
@@ -200,6 +200,7 @@
       const sync = () => { const Q = api.get(); rows.forEach(r => r.sync(Q)); };
       const own = { get: api.get, set: (k, v) => own.many({ [k]: v }), many: o => { api.set(o); sync(); } };
       const add = (box, p) => { const r = ctlRow(p, own); rows.push(r); box.appendChild(r.el); };
+      params = params.filter(p => p.t !== 'data');
       params.filter(p => !p.adv).forEach(p => add(host, p));
       const adv = params.filter(p => p.adv);
       if (adv.length) {

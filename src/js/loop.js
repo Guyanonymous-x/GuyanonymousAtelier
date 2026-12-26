@@ -48,7 +48,7 @@
           drawBrassInstruments(c, pat.steps[state.currentStep], state.stepProgress, v.cx, v.cy, v.scale);
         }
       }
-      if (!opts.forExport) drawDraftingBorder(c, w, h);
+      if (!opts.forExport) { drawDraftingBorder(c, w, h); toolsOverlay(c); }
     }
 
     function render(now) {
