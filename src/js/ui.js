@@ -400,8 +400,8 @@
     document.getElementById('tool-undo')?.addEventListener('click', () => practiceUndo());
 
     document.getElementById('tool-clear-user')?.addEventListener('click', () => {
-      strokeRedo = state.userStrokes.slice().reverse();
-      state.userStrokes = [];
+      praForget();
+      if (state.userStrokes.length) praPut([]);   // one Undo brings everything back
       updateHUD();
     });
 
@@ -568,7 +568,7 @@
           return;
         }
       }
-      if (state.mode !== 'practice' || e.button !== 0) return;
+      if (state.mode !== 'practice' || e.button !== 0 || praTool()) return;   // the other tools: v11-ui-steps-practice.js
       state.dragStart = findNearestVertex(pt) || pt;
       canvas.setPointerCapture?.(e.pointerId);
     });
@@ -583,12 +583,7 @@
       const endPt = findNearestVertex(pt) || pt;
       const d = dist(state.dragStart, endPt);
       if (d > 1) {
-        strokeRedo = [];
-        if (state.practiceTool === 'compass') {
-          state.userStrokes.push({ type: 'circle', cx: state.dragStart.x, cy: state.dragStart.y, r: d, thick: true });
-        } else {
-          state.userStrokes.push({ type: 'line', x1: state.dragStart.x, y1: state.dragStart.y, x2: endPt.x, y2: endPt.y, thick: true });
-        }
+        praPut(state.userStrokes.concat(state.practiceTool === 'compass' ? praCircle(state.dragStart, d) : praLine(state.dragStart, endPt)));
       }
       state.dragStart = null;
       updateHUD();
