@@ -62,6 +62,7 @@ module.exports = ({ run, need, near, print }) => {
   D = pieces({ joint: 0.8 }); need('drawing with joints: a closed line for each tile', D.cap.lines.length === D.S.patch.tiles.length && D.cap.lines.every(l => l.closed), `${D.cap.lines.length}`);
   need('drawing with joints: the tiles stay apart', D.faces.length === D.S.patch.tiles.length && D.faces.every(f => !f.holes.length), `${D.faces.length}`);
   const told = [...D.note.matchAll(/: (\d+)(?=[;.])/g)].map(m => +m[1]); need('the note counts every tile', sum(told) === D.S.patch.tiles.length, `${told} of ${D.S.patch.tiles.length}`);
+  run('state.viewW = 350'); need('a small screen: a short note while laying', said().length < 160 && /mm\.$/.test(said()), said()); use('zellij', { aid: false }); need('a small screen: the counts without the pale tiles', /: \d+; /.test(said())); run('state.viewW = 900');
   for (const [cut, area] of [['circle', Math.PI * 2025], ['square', 81 * 81], ['octagon', 8 * 2025 * (Math.SQRT2 - 1)]]) {
     D = pieces({ cut, joint: 0 }); near(`cut to a ${cut}: full to the edge`, sum(D.faces.map(f => f.area)), area, cut === 'circle' ? 10 : 0.5);
     need(`cut to a ${cut}: nothing outside`, D.cap.box.x1 <= 45.01 && D.cap.box.y1 <= 45.01, JSON.stringify(D.cap.box));

@@ -399,7 +399,7 @@
         gP('Your tiles', [zjButton('Lay the tiles', 'Lays the pale tiles, all copies at once', 'lay'), zjButton('Try another shape', 'Changes the tiles laid last into the next shape that fits there', 'swap'), zjButton('Undo', 'Takes back the last thing you did, or the last tiles', 'undo'), zjButton('Clear the tiles', 'Leaves only the star in the middle', 'clear')], { tip: 'Lays tiles and takes them away. Rings that laid themselves become your own tiles as soon as you use one of these.' }),
         gR('joint', 'Joint (mm)', 0.5, 0, 2, 0.1, { tip: 'The space between two tiles. At 0 they share one line.' }),
         gS('tap', 'Tapping on the drawing', 'lay', [['lay', 'lays tiles'], ['dye', 'changes the colour of tiles']], { adv: true, tip: 'What a tap or click on the drawing does. To colour, choose the colour of the next tiles and tap a tile; all its copies change.' }),
-        gB('aid', 'Show what fits', true, { adv: true, tip: 'Shows the chosen place, the pale tiles and the row of shapes that fit. They are on the screen only, never in a file.' }),
+        gB('aid', 'Show what fits', true, { adv: true, tip: 'Shows the chosen place, the pale tiles and the row of shapes that fit. They are on the screen only, never in a file. On a small screen the counts come back when this is off.' }),
         gB('fine', 'Also tiles with corners of 22.5°', false, { adv: true, on: P => P.star === '8' || P.star === '8s', tip: 'Offers narrower and wider lozenges, long hexagons and a bow tie round an 8-point star too. Clear the tiles before you change this.' }),
         gR('wild', 'Surprise in the rings (%)', 70, 0, 100, 5, { adv: true, on: P => P.grow > 0, tip: 'At 0 the rings take the largest and calmest tiles, higher numbers choose more freely.' }),
         gS('cut', 'Edge of the work', 'free', [['free', 'As the tiles end'], ['circle', 'Cut to a circle'], ['square', 'Cut to a square'], ['octagon', 'Cut to an octagon']], { adv: true, tip: 'Cuts the outer tiles off straight or round, at the largest frame that is quite full. To lay more tiles, set it back.' }),
@@ -489,6 +489,8 @@
         if (S.lost) says.push(TX('Sets of tiles that do not fit this star, left out: {1}.', S.lost));
         if (zjAid(P)) { const now = zjNow(P), f = now.list[now.pick]; says.push(f ? TX('Place {1} of {2}: {3} ({4} of {5} that fit).', now.at + 1, S.spots.length, TX(f.shape.s.name), now.pick + 1, now.list.length) : TX('Place {1} of {2}: no tile fits here.', now.at + 1, S.spots.length)); }
         says.push(part ? TX('{1} whole tiles and {2} cut ones, sides {3} mm:', whole, part, V.u.toFixed(1)) : TX('{1} tiles, sides {2} mm:', whole, V.u.toFixed(1)));
+        // on a phone the counts would hide the tiles one wants to tap
+        if (zjAid(P) && state.viewW < 560) return I18N.mark(says.join(' ').replace(/\s*:$/, '.'));
         says.push(list.map(k => { const name = k.id === '*' ? TX('Star in the middle') : TX(ZJ.byId[k.id].name); return P.fill ? TX('{1}, {2}: {3}', name, k.col.name ? TX(k.col.name) : TX('colour {1}', k.col.num), k.n) : TX('{1}: {2}', name, k.n); }).join('; ') + '.');
         return I18N.mark(says.join(' '));
       }
