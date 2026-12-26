@@ -203,9 +203,10 @@
       belly: t => 0.66 + 0.34 * Math.sin(Math.PI * (0.13 + 0.72 * t)), waist: t => 1 - 0.24 * Math.sin(Math.PI * t) ** 2
     };
     // Ring sizes: inside width in mm = 11.63 + 0.8128 x the size of the USA and Canada; the European size (ISO 8653) is the way round inside in mm
+    const frKey = (kind, key) => ['fr', kind, key].join('_');       // each kind has settings of its own
     const frInside = size => 11.63 + 0.8128 * size;
     function frRound(P, V, width, ctx) {
-      const { kind } = V, S = key => V[`fr_${kind}_${key}`], num = key => +S(key), small = kind === 'ring' || kind === 'cuff', notes = [], warn = text => notes.push({ text, kind: 'warn' }), look = S('look'), open = look === 'open', pane = look === 'pane', thinnest = V.thin;
+      const { kind } = V, S = key => V[frKey(kind, key)], num = key => +S(key), small = kind === 'ring' || kind === 'cuff', notes = [], warn = text => notes.push({ text, kind: 'warn' }), look = S('look'), open = look === 'open', pane = look === 'pane', thinnest = V.thin;
       const line = Math.max(num('line'), thinnest), wall = Math.max(num('wall') || 0, thinnest), rim = Math.max(num('rim'), line), H = num('tall'), relief = open ? 0 : pane ? wall - Math.max(thinnest, Math.min(num('pane'), wall - 0.2)) : num('rise'); let own = width; if (kind === 'ring' && S('size') !== 'own') own = frInside(+S('size'));
       const down = look === 'sunk' || pane ? relief : 0, up = look === 'sunk' || pane || open ? 0 : relief, shape = FR_SHAPES[S('shape')] || FR_SHAPES.straight;
       // base(t): the level of the lines. most: how fast it leans outwards at most
@@ -243,7 +244,7 @@
         const data = fpDone(made.bodies, made.whole, notes); if (data.none) return data.parts ? { fail: true } : { fail: true }; if (data.single.tri.length / 3 > 1.2 * FP_MOST) return null; return { data, band, shut, filled: total ? filled / total : 0, n };
       }
       // no opening holds: then something shut
-      if (!result && open && why === 'fail') { const less = kind === 'lamp' ? 'pane' : 'sunk', got = frRound(P, Object.assign({}, V, { [`fr_${kind}_look`]: less }), width, ctx); if (!got.none && !got.tooMany) got.notes.unshift({ text: kind === 'lamp' ? 'As openwork this drawing would fall apart, so it has thin panes between its lines.' : 'As openwork this drawing would fall apart, so it has raised lines on a wall.', kind: 'warn' }); return got; }
+      if (!result && open && why === 'fail') { const less = kind === 'lamp' ? 'pane' : 'sunk', got = frRound(P, Object.assign({}, V, { [frKey(kind, 'look')]: less }), width, ctx); if (!got.none && !got.tooMany) got.notes.unshift({ text: kind === 'lamp' ? 'As openwork this drawing would fall apart, so it has thin panes between its lines.' : 'As openwork this drawing would fall apart, so it has raised lines on a wall.', kind: 'warn' }); return got; }
       if (!result && V.fr_way === 'auto' && ['none', 'broken', 'lost'].includes(why)) return { none: 'This drawing does not close up round this shape, neither mirrored nor in panels. Another height or width can help, or another drawing.' };
       if (!result) return why === 'many' ? { tooMany: true } : { none: why === 'fail' ? P3S_FAIL : FR_WHY[why] || FR_WHY.none };
       const { data, band } = result; data.way = result.way; data.times = band.times; data.band = band; const add = [];
@@ -271,7 +272,7 @@
       return Object.assign({}, cap, { lines, fills, clip: square ? null : cap.clip });
     }
     function frDish(P, V, width, ctx) {
-      const { kind } = V, S = key => V[`fr_${kind}_${key}`], num = key => +S(key), ball = kind === 'ball', look = S('look'), open = look === 'open', notes = [], warn = text => notes.push({ text, kind: 'warn' }), thinnest = V.thin, relief = open ? 0 : num('rise'), down = look === 'sunk' ? relief : 0, up = look === 'sunk' ? 0 : relief, slope = look === 'roof' ? Math.tan(38 * DEG) : 0.95;
+      const { kind } = V, S = key => V[frKey(kind, key)], num = key => +S(key), ball = kind === 'ball', look = S('look'), open = look === 'open', notes = [], warn = text => notes.push({ text, kind: 'warn' }), thinnest = V.thin, relief = open ? 0 : num('rise'), down = look === 'sunk' ? relief : 0, up = look === 'sunk' ? 0 : relief, slope = look === 'roof' ? Math.tan(38 * DEG) : 0.95;
       const wall = Math.max(ball ? 0 : num('wall'), thinnest), H = num('tall'), e = ball ? +S('form') : 1, half = width / 2; let R, reach, spare = 0, foot = 0, lean = 50 * DEG, bottom = 0, most = Math.PI / 2, path = null, rise = 0; const t = wall + down;
       if (ball) { R = half - up; if (R - down < 4) return { none: 'This is too small for so high a relief.' }; reach = R * Math.PI / 2 * (1 + e) / 2; }
       else {
@@ -332,9 +333,9 @@
     const FR_WIDE = { lamp: 84, vase: 84, ring: 18, cuff: 65, roller: 40, ball: 80, bowl: 120 };
     const FR_SPAN = { lamp: [30, 400], vase: [25, 400], ring: [10, 30], cuff: [35, 120], roller: [15, 150], ball: [15, 300], bowl: [40, 400] };
     function frSettings(P0, only) {
-      const list = [], put = (kind, key, field) => list.push(Object.assign({}, field, { k: `fr_${kind}_${key}`, by: [kind] })), range = (label, def, min, max, step, tip, more) => Object.assign({ label, t: 'range', def, min, max, step, tip }, more), adv = { adv: true };
+      const list = [], put = (kind, key, field) => list.push(Object.assign({}, field, { k: frKey(kind, key), by: [kind] })), range = (label, def, min, max, step, tip, more) => Object.assign({ label, t: 'range', def, min, max, step, tip }, more), adv = { adv: true };
       const look = (kind, def, keys) => put(kind, 'look', { label: 'The pieces', t: 'sel', def, opts: keys.map(key => FR_LOOKS[key]), tip: 'What becomes of the closed pieces between the lines: a raised form, a hollow, a thin pane or an opening.' });
-      const rise = (kind, def, most) => put(kind, 'rise', range('Height of the relief (mm)', def, 0.2, most, 0.1, 'How far the pieces stand out from the lines, or lie below them.', { on: V => !['open', 'pane'].includes(V[`fr_${kind}_look`]) }));
+      const rise = (kind, def, most) => put(kind, 'rise', range('Height of the relief (mm)', def, 0.2, most, 0.1, 'How far the pieces stand out from the lines, or lie below them.', { on: V => !['open', 'pane'].includes(V[frKey(kind, 'look')]) }));
       const line = (kind, def) => put(kind, 'line', range('Width of the lines (mm)', def, 0.2, 8, 0.05, 'How wide the lines between the pieces are. In openwork they carry everything.'));
       const tall = (kind, def, min, most, step) => put(kind, 'tall', range('Height (mm)', def, min, most, step, 'How high the finished print is.'));
       const rim = (kind, def, most) => put(kind, 'rim', range('Width of the rims (mm)', def, 0.4, most, 0.1, 'The plain edge above and below the pattern.', adv)), wall = (kind, def) => put(kind, 'wall', range('Thickness of the wall (mm)', def, 0.4, 10, 0.1, 'How thick the wall is without the relief.', adv)), space = (kind, def, most) => put(kind, 'space', range('Space between the lines (mm)', def, 0.6, most, 0.1, 'About how far apart the lines lie. From this it works out how often the pattern goes round.', Object.assign({ on: V => !Math.round(V.fr_times) }, adv)));
@@ -346,8 +347,8 @@
       line('lamp', 2.4); line('vase', 1.4); line('ring', 0.8); line('cuff', 1.4); line('roller', 1.6); line('ball', 1.2); line('bowl', 1.6); rise('vase', 2, 12); rise('ring', 0.5, 2); rise('cuff', 1, 5); rise('roller', 1.2, 6); rise('ball', 2.5, 12); rise('bowl', 1.4, 8);
       put('roller', 'bore', range('Hole for the axle (mm)', 10, 2, 60, 0.5, 'The hole right through, for a rod to roll it with.')); put('vase', 'drain', range('Hole in the floor (mm, 0 = none)', 0, 0, 40, 1, 'For a plant pot: a hole that lets the water out.'));
       put('lamp', 'hole', range('Floor with a hole for the lamp holder (mm, 0 = none)', 0, 0, 120, 0.5, 'A floor inside the lower rim, with this hole. Many holders are about 40 mm wide: measure yours.'));
-      list.push({ k: 'fr_colour', by: ['vase', 'ring', 'cuff', 'roller', 'ball', 'bowl'], label: 'Colours', t: 'sel', def: 'own', opts: [['own', 'As in the drawing'], ['one', 'All in one colour']], on: V => !['open', 'pane'].includes(V[`fr_${V.kind}_look`]), tip: 'With the colours of the drawing each colour is a part of its own in the 3MF, for its own filament.' });
-      const by = ['lamp', 'vase', 'ring', 'cuff', 'roller'], open = ['lamp', 'ring', 'cuff', 'bowl'], holes = V => V[`fr_${V.kind}_look`] === 'open';
+      list.push({ k: 'fr_colour', by: ['vase', 'ring', 'cuff', 'roller', 'ball', 'bowl'], label: 'Colours', t: 'sel', def: 'own', opts: [['own', 'As in the drawing'], ['one', 'All in one colour']], on: V => !['open', 'pane'].includes(V[frKey(V.kind, 'look')]), tip: 'With the colours of the drawing each colour is a part of its own in the 3MF, for its own filament.' });
+      const by = ['lamp', 'vase', 'ring', 'cuff', 'roller'], open = ['lamp', 'ring', 'cuff', 'bowl'], holes = V => V[frKey(V.kind, 'look')] === 'open';
       list.push({ k: 'fr_way', label: 'How it goes round', t: 'sel', def: 'auto', opts: [['auto', 'By itself'], ['own', 'With its own repeat'], ['mirror', 'Mirrored'], ['panel', 'In panels']], adv: true, by, tip: 'By itself takes the repeat of the drawing. Without one it mirrors the middle, or sets the whole drawing side by side in panels.' });
       list.push({ k: 'fr_times', label: 'Times round (0 = by itself)', t: 'range', def: 0, min: 0, max: 60, step: 1, adv: true, by, tip: 'How often the pattern repeats on its way round. More makes it finer.' });
       list.push({ k: 'fr_shift', label: 'Pattern moved up (%)', t: 'range', def: 0, min: 0, max: 100, step: 5, adv: true, by, on: V => V.fr_way !== 'panel', tip: 'Moves the pattern upwards by a part of its repeat, so that it is cut elsewhere at the rims.' });
@@ -357,7 +358,7 @@
       space('lamp', 11, 80); space('vase', 13, 80); space('ring', 3.6, 20); space('cuff', 6.5, 40); space('roller', 9, 50); wall('lamp', 2.2); wall('vase', 2); wall('ring', 1.2); wall('cuff', 1.8); wall('bowl', 2.4); put('lamp', 'pane', range('Thickness of the panes (mm)', 0.8, 0.3, 4, 0.1, 'Thin panes let the light through. White or clear filament suits them best.', Object.assign({ on: V => V.fr_lamp_look === 'pane' }, adv)));
       put('vase', 'floor', range('Thickness of the floor (mm)', 2, 0.6, 10, 0.1, 'How thick the floor is.', adv)); put('bowl', 'floor', range('Thickness of the floor (mm)', 3, 0.6, 12, 0.1, 'How thick the floor is.', adv)); put('lamp', 'floor', range('Thickness of the floor (mm)', 2.4, 0.6, 10, 0.1, 'How thick the floor is.', Object.assign({ on: V => V.fr_lamp_hole > 0 }, adv)));
       rim('lamp', 4, 40); rim('vase', 4, 40); rim('ring', 0.8, 6); rim('cuff', 2, 15); rim('roller', 3, 30); rim('ball', 1.5, 20); rim('bowl', 3, 30);
-      list.push({ k: 'fr_reels', by: ['vase', 'ring', 'cuff', 'roller', 'ball', 'bowl'], label: 'Filaments at most', t: 'range', def: 8, min: 2, max: 16, step: 1, adv: true, on: V => V.fr_colour !== 'one' && !['open', 'pane'].includes(V[`fr_${V.kind}_look`]), tip: 'How many filaments your printer can hold. The body with its lines takes one, each colour of the pieces another. The colours that look most alike become one.' });
+      list.push({ k: 'fr_reels', by: ['vase', 'ring', 'cuff', 'roller', 'ball', 'bowl'], label: 'Filaments at most', t: 'range', def: 8, min: 2, max: 16, step: 1, adv: true, on: V => V.fr_colour !== 'one' && !['open', 'pane'].includes(V[frKey(V.kind, 'look')]), tip: 'How many filaments your printer can hold. The body with its lines takes one, each colour of the pieces another. The colours that look most alike become one.' });
       if (lpMore()) { list.push(Object.assign(lpMoreField({ k: 'fr_tiles', adv: true }), { by: ['ball', 'bowl'] })); }
       return fpOwn(only, list);
     }
