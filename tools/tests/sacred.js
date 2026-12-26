@@ -136,6 +136,21 @@ module.exports = ({ run, need, near, print }) => {
   const collect = require(path.join(__dirname, '..', 'i18n', 'extract.js')).collect;
   const words = ['v11-gen-sacred.js', 'v11-ui-sacred.js'].flatMap(f => collect(f).map(x => x.s));
   for (const l of ['fr', 'es']) { const miss = words.filter(s => run(`I18N.table('${l}')[${JSON.stringify(s)}] == null`)); need(`words in ${l}`, miss.length === 0, `${miss.length} of ${words.length} missing: ${miss.slice(0, 200).map(s => JSON.stringify(s)).join('\n')}`); }
+  // dragging over a photo changes the values themselves: many small steps must end where one big step ends
+  const dragged = run(`(() => {
+    const out = {};
+    for (const [what, from, to] of [['move', [0, 0], [30, 12]], ['size', null, null], ['turn', null, [0, 60]]]) for (const steps of [1, 8]) {
+      const P = Object.assign({}, fxParams('proportion'), { x: 0, y: 0, w: 60, turn: 0, rect: [] }), use = { inside: true, most: 200, get: () => P, rect: () => P.rect, measuring: () => false, set: o => Object.assign(P, o), setRect: () => {} };
+      const high = 30 / sacProp.ratio(P), a = from || (what === 'size' ? [30, high] : [30 + 11.5, 0]), b = to || [15, high / 2];
+      let held = null; for (let x = a[0]; x < a[0] + 30 && !held; x += 0.25) { const g = sacProp.grab([x, a[1]], use, 3, false); if (g && g.what === what) { held = g; a[0] = x; } }
+      if (!held) { out[what + steps] = 'not held'; continue; }
+      for (let k = 1; k <= steps; k++) sacProp.drag(held, [a[0] + (b[0] - a[0]) * k / steps, a[1] + (b[1] - a[1]) * k / steps], use, k === steps);
+      out[what + steps] = [P.x, P.y, P.w, P.turn];
+    }
+    return out;
+  })()`);
+  for (const what of ['move', 'size', 'turn']) need(`dragging over a photo: ${what} in 1 step and in 8`, Array.isArray(dragged[what + 1]) && JSON.stringify(dragged[what + 1]) === JSON.stringify(dragged[what + 8]), JSON.stringify([dragged[what + 1], dragged[what + 8]]));
+  need('dragging over a photo: moved by just as much as the pointer', JSON.stringify(dragged.move8) === '[30,12,60,0]', JSON.stringify(dragged.move8));
   // the numbers of the measurement as they are really shown, in the panel and beside the rectangle: 1.626 must never become 1 626
   for (const [l, sign] of [['en', '.'], ['fr', ','], ['es', '[.,]']]) {
     const said = run(`(() => {

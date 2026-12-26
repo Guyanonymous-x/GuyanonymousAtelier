@@ -77,7 +77,7 @@
       const segDist = (p, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy || 1))); return Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy); };
       const gap = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
       function grab(p, use, px, finger) {
-        const near = (finger ? 20 : 9) / px, P = use.get(), m = use.rect();
+        const near = (finger ? 20 : 9) / px, P = Object.assign({}, use.get()), m = use.rect();   // a copy: a drag is counted from where it began
         if (use.measuring()) return { what: 'measure', from: p };
         if (m && m.length === 5) { const k = rectCorners(m).findIndex(q => gap(p, q) < near); if (k >= 0) return { what: 'measure', from: rectCorners(m)[(k + 2) % 4], turn: m[4] }; }
         const H = handles(P);
