@@ -159,7 +159,7 @@
 
     /* ======================== cipher wheel ======================== */
     lp3Own('secret-codes', {
-      size: 'Width of the large disc (mm)', span: [80, 214], wide: () => 120, kinds: [['all', 'Cipher wheel'], ['large', 'Only the large disc'], ['small', 'Only the small disc and the cap']],
+      size: 'Width of the large disc (mm)', span: [100, 214], wide: () => 120, kinds: [['all', 'Cipher wheel'], ['large', 'Only the large disc'], ['small', 'Only the small disc and the cap']],
       settings: [lp3Set('mark', 'two'), lp3Set('deep'), Object.assign(lp3Set('high', 3, 1.2, 8), { label: 'Thickness of the discs (mm)' }), lp3Set('play'), lt3Fit],
       make(P, V, width, notes) {
         const s = width / 120, high = Math.max(V.lp_high, V.thin), abc = Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ'), pin = lt3Pivot(V, [high]), mirror = P.kind === 'mirror', parts = [], bar = Math.max(0.8, 0.6 * s); let lost = false;
