@@ -542,7 +542,7 @@
       const meta = getActiveExportContext();
       const { rec, wPx, hPx } = recordPage(meta, meta.stepIndex);
       const ppm = state.pxPerMM;
-      const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(wPx / ppm).toFixed(2)}mm" height="${(hPx / ppm).toFixed(2)}mm" viewBox="0 0 ${wPx.toFixed(2)} ${hPx.toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}</desc>\n${opsToSVGBody(rec.ops, 'a')}</svg>\n`;
+      const svg = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${(wPx / ppm).toFixed(2)}mm" height="${(hPx / ppm).toFixed(2)}mm" viewBox="0 0 ${wPx.toFixed(2)} ${hPx.toFixed(2)}">\n<title>${escapeXML(meta.title)}</title>\n<desc>${escapeXML(meta.params)}${meta.more ? '\n' + escapeXML(meta.more) : ''}</desc>\n${opsToSVGBody(rec.ops, 'a')}</svg>\n`;
       triggerBlobDownload(new Blob([svg], { type: 'image/svg+xml' }), `${meta.slug}.svg`);
       showToast('Saved vector SVG at true scale.');
     }
