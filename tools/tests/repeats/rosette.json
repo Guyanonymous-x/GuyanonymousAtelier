@@ -1,0 +1,21 @@
+[
+  ["mixed-stars", {"pair": "12-9", "cell": 40}],
+  ["mixed-stars", {"pair": "10-8", "cell": 40}],
+  ["mixed-stars", {"pair": "12-8", "cell": 40}],
+  ["mixed-stars", {"pair": "12-15", "cell": 40}],
+  ["mixed-stars", {"pair": "12-10", "cell": 40}],
+  ["mixed-stars", {"pair": "14-8", "cell": 40}],
+  ["mixed-stars", {"pair": "14-10", "cell": 40}],
+  ["mixed-stars", {"pair": "18-12", "cell": 40}],
+  ["mixed-stars", {"pair": "24-12", "cell": 40}],
+  ["mixed-stars", {"pair": "12-6", "cell": 40}],
+  ["mixed-stars", {"pair": "10-8", "cell": 30, "inner": "cross", "go": 3, "mid": "B", "split": 8, "shape": "square"}],
+  ["mixed-stars", {"pair": "12-15", "cell": 50, "angA": 72, "angB": 58, "colour": "stars", "tiles": true, "_t": 20, "_s": 120}],
+  ["rosette", {"net": "square", "n": 8, "size": 24}],
+  ["rosette", {"net": "square", "n": 20, "size": 24}],
+  ["rosette", {"net": "hex", "n": 6, "size": 24}],
+  ["rosette", {"net": "hex", "n": 18, "size": 24}],
+  ["rosette", {"net": "tri", "n": 9, "size": 24}],
+  ["rosette", {"net": "tri", "n": 12, "size": 24}],
+  ["rosette", {"net": "hex", "n": 12, "rings": 2, "tip": "blunt", "frame": "square", "_t": 15}]
+]
