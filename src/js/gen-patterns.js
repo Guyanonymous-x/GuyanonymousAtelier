@@ -92,6 +92,7 @@
         ],
         steps: stagesStd(['Lattice', 'Mark the lattice points and one repeat cell.'], ['Motif', 'Place one motif in the cell.'], ['Copies', 'Copy it by every rotation, mirror and glide of the group, inside one cell.'], ['Symmetry', 'Draw the mirrors, glide lines and rotation centres; repeat the cell.'], ['Ink', 'Ink the whole pattern.']),
         summary: P => `${P.group} (${WG[P.group].orb})`,
+        wall: { WG, cell: wgCell, lineFamily, rotSymbol },   // V11: the 17 groups, for the drawing tools (v11-gen-draw.js)
         // a centred cell holds two equal halves, unless every copy has its own colour
         repeat: P => { const [A, B] = wgCell(P); return { T1: A, T2: WG[P.group].centred && !P.colour ? mulP(addP(A, B), 0.5) : B, field: need => ({ R: need, set: { box: false } }) }; },
         draw(h, P, st) {
