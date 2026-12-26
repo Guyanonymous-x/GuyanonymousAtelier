@@ -443,7 +443,7 @@
       let params = `${varName} • ${activeFoldFor(pat)}-fold • R = ${formatMMCM(state.baseRadiusMM)}`;
       if (pat.islamic && currentGeom && currentGeom.info) params += ` • θ ${(+currentGeom.theta).toFixed(1)}° • edge ${currentGeom.info.edgeMM.toFixed(1)} mm`;
       return {
-        title: `Plate ${pat.plate}: ${pat.name}`, subtitle: pat.subtitle, stamp,
+        title: praTitle() || `Plate ${pat.plate}: ${pat.name}`, subtitle: pat.subtitle, stamp,
         slug: `plate-${String(pat.plate).toLowerCase()}-${pat.id}-${slugTime}`,
         params,
         steps: pat.steps.map(s => ({ title: s.title, desc: s.desc })),
