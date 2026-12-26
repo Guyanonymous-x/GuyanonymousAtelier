@@ -359,10 +359,7 @@
     function lySign(sign, words, run) { const b = lyButton('lyr-small', sign, words, run); b.setAttribute('aria-label', words); return b; }
     function lyStyle() { if (LY.styled) return; LY.styled = true; const css = document.createElement('style'); css.textContent = LY_CSS; document.head.appendChild(css); }
 
-    // The sliders of the settings have a number box already; this keeps attachNumberBoxes from adding a second one at the start
-    function lyOneBox(body) { body.querySelectorAll('input[type="range"]').forEach(slider => { slider.dataset.nb = '1'; }); }
     function lyPanel(body) {
-      lyOneBox(body);
       lyStyle();
       const box = lyEl('div', 'lyr-box'); body.appendChild(box);
       const keep = lyButton('lyr-main', 'Keep this drawing as a layer', 'Keeps the drawing on the screen, with all its settings. Then choose another drawing: both show together.', lyKeep);

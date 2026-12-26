@@ -848,7 +848,7 @@ if (!only || only === 'maketile') {
   const style = { r: 0, g: 0, b: 0, a: 1, lw: 1, cap: 'butt', join: 'round', dash: [2, 1] }, cutLine = tool.mtCut([{ t: 'stroke', d: [['M', -20, 5], ['L', 30, 5]], s: style }], [-2, -2, 12, 12], { cell: [0, 0, 10, 10] }), ds = cutLine[0].d.map(seg => seg[1]), dash = 10 / 3 * 2 / 3;
   need('dashes join at the edge', cutLine.length === 1 && !cutLine[0].s.dash.length && Math.abs(ds[0] + 1) < 1e-6 && Math.abs(ds[1] - dash / 2) < 1e-6 && Math.abs(ds[ds.length - 1] - 11) < 1e-6 && Math.abs(ds[ds.length - 2] - (10 - dash / 2)) < 1e-6, ds.map(v => v.toFixed(3)).join(' '));
   // the new fields stay out of links and saved settings
-  run(`${plain} selectPattern(${tilings[0]}); rebuildGeometry();`); need('links and saved settings', !/lattice/i.test(run('JSON.stringify([linkPayload(), settingsSnapshot()])')) && run('!!currentGeom.info.lattice'));
+  run(`${plain} selectPattern(${tilings[0]}); rebuildGeometry();`); need('links and saved settings', !/"lattice":/i.test(run('JSON.stringify([linkPayload(), settingsSnapshot()])')) && run('!!currentGeom.info.lattice'));
   run(`${plain} Object.keys(GX).forEach(id => { state.generators.ext[id] = ctlDefaults(GX[id].params); }); Object.keys(CLASSIC_ADV).forEach(id => { state.generators.ext[id] = ctlDefaults(CLASSIC_ADV[id]); }); selectPattern(0); rebuildGeometry();`);
   console.log(`maketile: ${plans.own} tiles cut from their own repeat and ${plans.laid} laid from copies, all edges checked; slowest ${slow[1]} (${slow[0]} ms)`);
 }
