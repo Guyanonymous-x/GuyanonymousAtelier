@@ -101,9 +101,9 @@ module.exports = ({ run, need, near, print }) => {
   const cards = JSON.parse(run(`JSON.stringify({ cards: CUH_CARDS, src: CUH_SRC, sections: CUH_SECTIONS.map(s => s[0]), items: CUH_CARDS.map(cuhItem), keys: [...LIB.byKey.keys()] })`));
   need(`history: ${cards.cards.length} cards, 30 or more`, cards.cards.length >= 30);
   need('history: every card has its own id, a section and all its texts', cards.cards.every((c, i) => c.length === 9 && cards.sections.includes(c[1]) && c.slice(4).every(t => t.trim()) && cards.cards.findIndex(q => q[0] === c[0]) === i));
-  const noSource = cards.cards.filter(c => !c[3] || c[3].split(',').some(n => !cards.src[n] || !/^https:\/\/\S+$/.test(cards.src[n][1]) || !cards.src[n][0])).map(c => c[0]);
+  const noSource = cards.cards.filter(c => !c[3].length || c[3].some(n => !cards.src[n] || !/^https:\/\/\S+$/.test(cards.src[n][1]) || !cards.src[n][0])).map(c => c[0]);
   need('history: every card has one source or more, with an address', !noSource.length, noSource.join(' '));
-  const used = new Set(cards.cards.flatMap(c => c[3].split(',')));
+  const used = new Set(cards.cards.flatMap(c => c[3]));
   need('history: every source belongs to a card', Object.keys(cards.src).every(n => used.has(n)));
   const lost = cards.cards.flatMap(c => c[2].split(' ')).filter(k => k !== '-' && !cards.keys.some(one => one === k || one.startsWith(k + '-')));
   need('history: every plate and generator a card names is in the library', !lost.length, lost.join(' '));
@@ -117,7 +117,7 @@ module.exports = ({ run, need, near, print }) => {
   for (const lang of ['en', 'fr', 'es']) {
     run(`I18N.setLang('${lang}', true)`);
     for (const paper of ['a4', 'letter']) for (const per of ['2', '1']) {
-      const got = run(`(() => { const pages = cuhPages(CUH_CARDS, '${paper}', '${per}', false), ppm = state.pxPerMM, w = PAPERS['${paper}'].w, h = PAPERS['${paper}'].h, bad = pages.fits.filter(f => f.took > f.high).map(f => f.id + ' ' + f.took.toFixed(0)), out = []; pages.forEach((p, n) => p.rec.ops.forEach(op => { if (op.t !== 'text' && op.str === undefined) return; const wide = I18N.rawRun(() => pdfTextWidth(op.str, /bold/.test(op.font || ''))) * op.size / 1000 / ppm, x = op.x / ppm - (op.align === 'center' ? wide / 2 : 0); if (x < 5 || x + wide > w - 8 || op.y / ppm > h - 5) out.push(n + ': ' + op.str.slice(0, 40)); })); return { first: pages[0].rec.ops.filter(op => op.str !== undefined)[1].str, n: pages.length, bad, out: out.slice(0, 3), least: Math.min(...pages.fits.map(f => f.size)), words: pages[0].rec.ops.filter(op => op.str !== undefined).length }; })()`);
+      const got = run(`(() => { const pages = cuhPages(CUH_CARDS, '${paper}', '${per}', true), ppm = state.pxPerMM, w = PAPERS['${paper}'].w, h = PAPERS['${paper}'].h, bad = pages.fits.filter(f => f.took > f.high).map(f => f.id + ' ' + f.took.toFixed(0)), out = []; pages.forEach((p, n) => p.rec.ops.forEach(op => { if (op.t !== 'text' && op.str === undefined) return; const wide = I18N.rawRun(() => pdfTextWidth(op.str, /bold/.test(op.font || ''))) * op.size / 1000 / ppm, x = op.x / ppm - (op.align === 'center' ? wide / 2 : 0); if (x < 5 || x + wide > w - 8 || op.y / ppm > h - 5) out.push(n + ': ' + op.str.slice(0, 40)); })); return { first: pages[0].rec.ops.filter(op => op.str !== undefined)[1].str, n: pages.length, bad, out: out.slice(0, 3), least: Math.min(...pages.fits.map(f => f.size)), words: pages[0].rec.ops.filter(op => op.str !== undefined).length }; })()`);
       print(`history ${lang} ${paper} ${per}: ${got.n} pages, letters ${got.least} mm or larger, first words: ${got.first}`);
       need(`history ${lang}, ${paper}, ${per} on a page: ${got.n} pages, smallest letters ${got.least} mm`, got.n === Math.ceil(cards.cards.length / +per) && !got.bad.length && !got.out.length && got.words > 10 && got.least >= 2.4, JSON.stringify(got));
     }
@@ -125,12 +125,10 @@ module.exports = ({ run, need, near, print }) => {
   run(`I18N.setLang('en', true)`);
 
   // every text of the two files in French and Spanish. (The i18n test reads only files that stand in the build list by name; the V11 files come in by a pattern)
-  const sources = new Set(cards.cards.map(c => c[3]));
   const { collect } = require('../i18n/extract.js'), root = path.join(__dirname, '..', '..', 'src', 'i18n');
   for (const lang of ['fr', 'es']) {
     const table = Object.assign({}, ...fs.readdirSync(path.join(root, 'parts')).filter(n => n.endsWith(`.${lang}.json`)).map(n => JSON.parse(fs.readFileSync(path.join(root, 'parts', n), 'utf8'))), JSON.parse(fs.readFileSync(path.join(root, lang + '.json'), 'utf8')));
-    const data = /^\S+ \S+ -?\d,|^1 1 |px Georgia$|^_blank$|^noopener|^color:|^history-cards-/;   // letter tables, styles and file names
-    const miss = ['v11-gen-culture.js', 'v11-ui-culture.js'].flatMap(f => collect(f)).map(one => one.s).filter(s => table[s] === undefined && !data.test(s) && !sources.has(s));
+    const miss = ['v11-gen-culture.js', 'v11-ui-culture.js'].flatMap(f => collect(f)).map(one => one.s).filter(s => table[s] === undefined);
     need(`every text has its ${lang}`, !miss.length, miss.slice(0, 5).join(' | '));
   }
   const long = JSON.parse(run(`JSON.stringify(['square-kufic', 'yantra-designer'].flatMap(id => GX[id].params.filter(p => p.t !== 'data' && p.id !== 'own' && !(p.tip && p.tip.length <= 190)).map(p => id + '.' + (p.id || p.label))))`));

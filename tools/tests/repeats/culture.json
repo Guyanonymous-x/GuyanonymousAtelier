@@ -1,0 +1,6 @@
+[
+ ["square-kufic", {"text": "قمر", "arrange": "repeat"}],
+ ["square-kufic", {"text": "سلام", "arrange": "repeat", "flip": true, "look": "copies", "gap": 2}],
+ ["square-kufic", {"text": "نور", "arrange": "repeat", "look": "copies"}],
+ ["square-kufic", {"text": "ATELIER", "arrange": "repeat", "cols": 1, "rows": 2, "look": "line", "_t": 20}]
+]

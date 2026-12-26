@@ -37,14 +37,16 @@
     };
     // letter: its shape, dots (a plus number above, a minus number below)
     const CUK_LETTERS = {};
+    // i18n-skip-start
     ('ا alif 0,أ alif 0,إ alif 0,آ alif 0,ٱ alif 0,ب ba -1,پ ba -3,ت ba 2,ث ba 3,ج jim -1,چ jim -3,ح jim 0,خ jim 1,د dal 0,ذ dal 1,ر ra 0,ز ra 1,ژ ra 3,س sin 0,ش sin 3,ص sad 0,ض sad 1,ط ta 0,ظ ta 1,' +
-      'ع ain 0,غ ain 1,ف fa 1,ق qaf 2,ك kaf 0,ک kaf 0,گ kaf 0,ل lam 0,م mim 0,ن nun 1,ه ha 0,ة ha 2,و waw 0,ؤ waw 0,ي ya -2,ی ya 0,ى ya 0,ئ ya 0,ء hamza 0,ـ tatweel 0').split(',').forEach(one => { const [letter, shape, dots] = one.split(' '); CUK_LETTERS[letter] = { shape, dots: +dots }; });
+      'ع ain 0,غ ain 1,ف fa 1,ق qaf 2,ك kaf 0,ک kaf 0,ل lam 0,م mim 0,ن nun 1,ه ha 0,ة ha 2,و waw 0,ؤ waw 0,ي ya -2,ی ya 0,ى ya 0,ئ ya 0,ء hamza 0,ـ tatweel 0').split(',').forEach(one => { const [letter, shape, dots] = one.split(' '); CUK_LETTERS[letter] = { shape, dots: +dots }; });
     // Latin letters and digits, five cells high. up: the height of the row that is repeated for taller letters
     const CUK_LATIN = {};
     ('A ###/#.#/###/#.#/#.#;B ###./#.#./####/#..#/####;C ###/#../#../#../###;D ####/.#.#/.#.#/.#.#/####;E ###/#../###/#../###;F ###/#../###/#../#..;G ####/#.../#.##/#..#/####;H #.#/#.#/###/#.#/#.#;I #/#/#/#/#;J ..#/..#/..#/#.#/###;' +
       'K #.#./#.#./####/#..#/#..#;L #../#../#../#../###;M #####/#.#.#/#.#.#/#.#.#/#.#.#;N ###/#.#/#.#/#.#/#.#;O ###/#.#/#.#/#.#/###;P ###/#.#/###/#../#..;Q ###/#.#/#.#/###/..#;R ###./#.#./####/#..#/#..#;S ###/#../###/..#/###;T ###/.#./.#./.#./.#.;' +
-      'U #.#/#.#/#.#/#.#/###;V #.#/#.#/#.#/###/.#.;W #.#.#/#.#.#/#.#.#/#.#.#/#####;X #.#/###/.#./###/#.#;Y #.#/#.#/###/.#./.#.;Z ###/..#/###/#../###;0 ###/#.#/#.#/#.#/###;1 ##/.#/.#/.#/.#;2 ###/..#/###/#../###;3 ###/..#/###/..#/###;4 #.#/#.#/###/..#/..#;' +
+      'U #.#/#.#/#.#/#.#/###;V #.#/#.#/#.#/###/.#.;W #.#.#/#.#.#/#.#.#/#.#.#/#####;X #.#/###/.#./###/#.#;Y #.#/#.#/###/.#./.#.;Z ###/..#/###/#../###;0 ###/#.#/#.#/#.#/###;1 ##./.#./.#./.#./###;2 ###/..#/###/#../###;3 ###/..#/###/..#/###;4 #.#/#.#/###/..#/..#;' +
       '5 ###/#../###/..#/###;6 ###/#../###/#.#/###;7 ###/..#/..#/..#/..#;8 ###/#.#/###/#.#/###;9 ###/#.#/###/..#/###').split(';').forEach(one => { const at = one.indexOf(' '), name = one.slice(0, at); CUK_LATIN[name] = { rows: one.slice(at + 1), up: name === 'X' ? 2 : 3 }; });
+    // i18n-skip-end
     // the column that may be repeated in a Latin letter: one with no upright stroke
     const cukLatinWide = rows => { const list = rows.split('/'); let best = '', sum = 99; for (let col = 0; col < list[0].length; col++) { const many = list.filter(row => row[col] === '#').length; if (many < sum && !list.some((row, k) => k && row[col] === '#' && list[k - 1][col] === '#')) { sum = many; best = col; } } return best; };
     const cukArabic = ch => !!CUK_LETTERS[ch];
@@ -207,7 +209,7 @@
           W = cols * (w + gap) - gap; H = rows * (high + gap) - gap;
           for (let r = 0; r < rows; r++) for (let q = 0; q < cols; q++) {
             const ox = q * (w + gap), oy = r * (high + gap), over = P.flip && (r + q) % 2;
-            copies.push({ to: (i, j) => (over ? [ox + w - 1 - i, oy + high - 1 - j] : [ox + i, oy + j]), from: (i, j) => (over ? [ox + w - 1 - i, oy + high - 1 - j] : [i - ox, j - oy]) });
+            copies.push({ odd: (r + q) % 2, to: (i, j) => (over ? [ox + w - 1 - i, oy + high - 1 - j] : [ox + i, oy + j]), from: (i, j) => (over ? [ox + w - 1 - i, oy + high - 1 - j] : [i - ox, j - oy]) });
           }
         }
         const edge = P.frame && stage >= 4 ? 2 : 0, u = cukUnit(W + 2 * edge, H + 2 * edge, R);
@@ -260,12 +262,12 @@
           { label: 'سلام (peace)', set: { text: 'سلام' } }, { label: 'نور (light)', set: { text: 'نور' } }, { label: 'حب (love)', set: { text: 'حب' } }, { label: 'علم (knowledge)', set: { text: 'علم' } },
           { label: 'جمال (beauty)', set: { text: 'جمال' } }, { label: 'قمر (moon)', set: { text: 'قمر' } }, { label: 'شمس (sun)', set: { text: 'شمس' } }, { label: 'كتاب (book)', set: { text: 'كتاب' } }
         ], { tip: 'Everyday Arabic words. Choosing one leaves the changes you made to another word out.' }),
-        gS('arrange', 'Arrangement', 'once', [['once', 'Once'], ['turn', 'Four times round a square'], ['repeat', 'Repeated in rows']], { tip: 'Shows the word once, turned four times round a square, or repeated as a pattern.' }),
+        gS('arrange', 'How the word is placed', 'once', [['once', 'Once'], ['turn', 'Four times round a square'], ['repeat', 'Repeated in rows']], { tip: 'Shows the word once, turned four times round a square, or repeated as a pattern.' }),
         gB('dots', 'Dots', true, { tip: 'Puts the dots that tell letters apart, one cell each. Old square Kufic often leaves them out, which makes a word harder to read.' }),
         gS('click', 'What a click on the drawing does', 'cells', [['cells', 'Fills or empties a cell'], ['stretch', 'Stretches a letter (drag sideways)'], ['none', 'Nothing']], { tip: 'Fill or empty cells one by one or by dragging over them, or take a letter and pull it wider.' }),
         gR('wide', 'Stretch the word to this width (cells, 0 = off)', 0, 0, 60, 1, { tip: 'Makes the letters longer one after another until the word is this wide.' }),
         gR('tall', 'Height of tall letters (cells)', 5, 5, 15, 1, { tip: 'How high alif, lam and the other tall letters stand above the line.' }),
-        gS('look', 'Colour', 'ink', [['ink', 'Ink'], ['line', 'Outline only'], ['one', 'One colour'], ['letters', 'A colour for each letter'], ['copies', 'A colour for each copy']], { tip: 'How the strokes are filled. Every shape has a closed outline.' }),
+        gS('look', 'Colour', 'ink', [['ink', 'Ink'], ['line', 'Outline only'], ['one', 'One colour'], ['letters', 'A colour for each letter'], ['copies', 'A colour for each copy']], { tip: 'How the strokes are filled. Every shape has a closed outline. In rows, the copies take two colours in turn.' }),
         gS('lines', 'Several words', 'row', [['row', 'On one line'], ['words', 'Each on its own line']], { adv: true, tip: 'Sets the words side by side or under each other.' }),
         gB('even', 'Make the lines equally wide', true, { adv: true, on: P => P.lines === 'words', tip: 'Stretches the letters of shorter lines until every line is as wide as the widest.' }),
         gR('space', 'Space between words (cells)', 2, 1, 8, 1, { adv: true, on: P => P.lines === 'row', tip: 'The free cells between two words on the same line.' }),
@@ -286,9 +288,9 @@
       summary: P => cukClean(P.text) || 'Square Kufic Writer',
       repeat: (P, R) => {
         if (P.arrange !== 'repeat') return null;
-        const sc = cukScene(P, R, 4), gap = Math.round(P.gap), wide = (sc.w + gap) * sc.u, high = (sc.high + gap) * sc.u;
+        const sc = cukScene(P, R, 4), gap = Math.round(P.gap), wide = (sc.w + gap) * sc.u, high = (sc.high + gap) * sc.u, two = P.flip || P.look === 'copies';   // copies that differ in turn: two steps until all is the same again
         return {
-          T1: P.flip ? [wide, high] : [wide, 0], T2: P.flip ? [2 * wide, 0] : [0, high],
+          T1: two ? [wide, high] : [wide, 0], T2: two ? [2 * wide, 0] : [0, high],
           field: need => {
             const times = (n, step) => { let m = n; while (m * step / 2 < need + step) m += 2; return m; }, cols = times(Math.round(P.cols), wide), rows = times(Math.round(P.rows), high);
             // two more columns and rows on both sides keep the turned copies in their places only when the halves stay even
@@ -326,7 +328,7 @@
             // corners are moved with the copy: a cell's corner is half a cell from its middle
             const move = q => { const mid = copy.to(q[0] - 0.5, q[1] - 0.5); return at(mid[0] + 0.5, mid[1] + 0.5); }, loops = cukOutline(sc.local);
             if (groups) groups.forEach((g, i) => fill(g, move, CUK_COLS[i % CUK_COLS.length]));
-            else if (P.look !== 'line') fill(loops, move, P.look === 'ink' ? state.inkColor : P.look === 'one' ? (h.pal ? h.pal.primary : CUK_COLS[0]) : CUK_COLS[k % CUK_COLS.length]);
+            else if (P.look !== 'line') fill(loops, move, P.look === 'ink' ? state.inkColor : P.look === 'one' ? (h.pal ? h.pal.primary : CUK_COLS[0]) : CUK_COLS[(copy.odd === undefined ? k : copy.odd) % CUK_COLS.length]);
             if (P.line > 0 || P.look === 'line') { h.ink(line * (P.line || 1)); trace(loops, move); c.stroke(); }
           });
           const ring = (i0, j0, i1, j1) => { const outer = [[i0, j0], [i1, j0], [i1, j1], [i0, j1]], inner = [[i0 + 1, j0 + 1], [i0 + 1, j1 - 1], [i1 - 1, j1 - 1], [i1 - 1, j0 + 1]], loops = i1 - i0 > 2 ? [outer, inner] : [outer]; if (P.look !== 'line') fill(loops, q => at(q[0], q[1]), P.look === 'one' && h.pal ? h.pal.primary : P.look === 'ink' ? state.inkColor : CUK_COLS[0]); if (P.line > 0 || P.look === 'line') { h.ink(line * (P.line || 1)); trace(loops, q => at(q[0], q[1])); c.stroke(); } };
