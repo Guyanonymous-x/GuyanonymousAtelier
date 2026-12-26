@@ -12,7 +12,7 @@
  "Corner piece": "Pieza de esquina",
  "Straight border": "Cenefa recta",
  "All-over repeat": "Repetición en toda la superficie",
- "What the arabesque is for. An all-over repeat can be saved as a seamless tile under Make.": "Para qué sirve el arabesco. La repetición se puede guardar como azulejo sin costuras en Hacer.",
+ "What the arabesque is for. An all-over repeat can be saved as a seamless tile under Make.": "Para qué sirve el arabesco. La repetición se puede guardar como azulejo sin costuras en Fabricar.",
  "Turning one way": "Gira en un solo sentido",
  "Mirrored makes the left side the mirror image of the right. Otherwise all stems turn the same way round.": "En espejo, el lado izquierdo es el reflejo del derecho. Si no, todos los tallos giran en el mismo sentido.",
  "Parts of the round": "Partes del círculo",
@@ -258,5 +258,7 @@
  "Units on each side: {1} and {2} in the first border, {3} and {4} cm long; {5} and {6} in the second, {7} and {8} cm long.": "Unidades en cada lado: {1} y {2} en la primera cenefa, de {3} y {4} cm de largo; {5} y {6} en la segunda, de {7} y {8} cm.",
  "Units on each side: {1} and {2}, {3} and {4} cm long, in a border {5} cm wide.": "Unidades en cada lado: {1} y {2}, de {3} y {4} cm de largo, en una cenefa de {5} cm de ancho.",
  "The panel is {1} cm wide and {2} cm high.": "El panel mide {1} cm de ancho y {2} cm de alto.",
- "One of the chosen patterns could not be drawn here.": "Uno de los patrones elegidos no se pudo dibujar aquí."
+ "One of the chosen patterns could not be drawn here.": "Uno de los patrones elegidos no se pudo dibujar aquí.",
+ "One compass point. The radius is {1} cm.": "Un punto de compás. El radio es de {1} cm.",
+ "The opening is {1} cm wide and {2} cm high; one compass point, radius {3} cm.": "La abertura mide {1} cm de ancho y {2} cm de alto; un punto de compás, radio {3} cm."
 }

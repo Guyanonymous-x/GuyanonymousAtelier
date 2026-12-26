@@ -339,7 +339,7 @@
                 if (D.cols) { h.thin(0.9); [-1, 1].forEach(side => column(h, M, D, side, P, st, false)); }
               }
             });
-            if (st === 1) return `${D.centres.length} compass points. The largest radius is ${cm(rmax)} cm.`;
+            if (st === 1) return D.centres.length === 1 ? `One compass point. The radius is ${cm(rmax)} cm.` : `${D.centres.length} compass points. The largest radius is ${cm(rmax)} cm.`;
             return `The opening is ${cm(D.S)} cm wide and ${cm(D.high)} cm high; the curve begins at ${cm(D.legs)} cm.`;
           }
 
@@ -412,7 +412,7 @@
           for (let i = 0; i < P.stairs; i++) { const w = bays * D.wide / 2 + (i + 1) * D.stairW, y = -D.legs - i * D.stairH, a0 = M0.p(-w, y), a1 = M0.p(w, y - D.stairH); pnlLoops(h, [pnlRect(a0[0], a0[1], a1[0], a1[1])], tones && pnlTone(h, 1, 0.25 + 0.1 * (i % 2))); }
           if (!P.stairs) { const p = M0.p(-bays * D.wide / 2, -D.legs), q = M0.p(bays * D.wide / 2, -D.legs); h.line(p[0], p[1], q[0], q[1]); }
           if (missing) return 'The chosen pattern could not be drawn here.';
-          return `The opening is ${cm(D.S)} cm wide and ${cm(D.high)} cm high; ${D.centres.length} compass points, the largest radius ${cm(rmax)} cm.`;
+          return D.centres.length === 1 ? `The opening is ${cm(D.S)} cm wide and ${cm(D.high)} cm high; one compass point, radius ${cm(rmax)} cm.` : `The opening is ${cm(D.S)} cm wide and ${cm(D.high)} cm high; ${D.centres.length} compass points, the largest radius ${cm(rmax)} cm.`;
         }
       });
     }

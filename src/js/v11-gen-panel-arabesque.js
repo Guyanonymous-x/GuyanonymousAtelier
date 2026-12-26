@@ -496,7 +496,7 @@
           h.c.restore();
           if (st >= 4 && P.frame && B.edge) { h.ink(1.3); if (B.clip) h.square(R).ink(1.3); if (B.clip) h.poly(B.edge, true); else outline(B.edge); if (B.holePts) h.poly(B.holePts, true); }
           const many = B.leaves.filter(o => !o.end).length * (B.clip ? 1 : B.copies.length) * rows;
-          if (P.weave && !P.line && !B.strand) return 'A second stem would only graze the others here, so it is left out. Another variation or density may have room for it.';
+          if (P.weave && !P.line && !B.strand && !(P.layout === 'border' && P.sym === 'mirror')) return 'A second stem would only graze the others here, so it is left out. Another variation or density may have room for it.';
           return B.clip ? `${B.leaves.length} leaves and flowers in each repeat, which is ${B.T1[0].toFixed(1)} mm wide.` : `${B.circles.length * (B.main ? rows * (P.layout === 'border' ? B.copies.length : 1) : B.copies.length)} spirals and ${many} leaves.`;
         }
       });
