@@ -5,7 +5,7 @@
       [['signs', 'Signs, and how soon to act'], ['talk', 'Asking and staying'], ['home', 'When home is not safe'], ['lines', 'Help lines'], ['cards', 'Cards to cut out, for every student']],
       [pSel('country', 'Help lines for', 'canada', [['canada', 'Canada'], ['states', 'United States'], ['kingdom', 'United Kingdom'], ['other', 'Another country']])],
       (K, get) => {
-        const country = get('country'), urgent = country === 'canada' || country === 'states' ? '**911**' : country === 'kingdom' ? '**999**' : 'your emergency number';
+        const country = get('country'), urgent = country === 'canada' || country === 'states' ? 'Call **911**.' : country === 'kingdom' ? 'Call **999**.' : 'Call your emergency number.';
         const checked = ['small', 'Every number was read on the organization’s own page on 26 December 2026. Hours and numbers change: look at the page once a term. Your phone company may charge for a call or a text.'];
         const card = { canada: ['Danger right now: **911**', 'Thoughts of suicide: call or text **9-8-8**, day and night', 'Kids Help Phone: **1-800-668-6868**, or text **CONNECT to 686868**, day and night'],
           states: ['Danger right now: **911**', 'Thoughts of suicide: call or text **988**, day and night', 'Crisis Text Line: text **HOME to 741741**, day and night'],
@@ -15,7 +15,7 @@
           signs: ['Signs that a student needs help now',
             ['p', 'Being gay or trans is not an illness and not a danger. What puts these students at risk is what happens to them: being mocked, being pushed out at home, having to hide, being outed. These signs count for every student.'],
             ['table', ['How soon', 'What you see or hear', 'What you do'], [2.6, 6.4, 5], [
-              ['Now, this minute', ['Says that they are going to end their life, and knows how or when', 'Has a weapon, pills or something else for it with them', 'Is badly hurt, or has swallowed something, even if they seem fine', 'Is being attacked or threatened'], [`Call ${urgent}.`, 'Do not leave the student alone, not even for a minute.', 'Send somebody for help.']],
+              ['Now, this minute', ['Says that they are going to end their life, and knows how or when', 'Has a weapon, pills or something else for it with them', 'Is badly hurt, or has swallowed something, even if they seem fine', 'Is being attacked or threatened'], [urgent, 'Do not leave the student alone, not even for a minute.', 'Send somebody for help.']],
               ['Today, before the student goes home', ['Talks about wanting to die, about being a burden, about there being no way out', 'Hurts themselves', 'Says goodbye, gives away things they love', 'Is suddenly very calm after a very bad time', 'Is afraid to go home, or has been thrown out', 'Was outed today, at school or online'], ['Stay until a trained person has taken over: the counsellor, the nurse, the safeguarding lead.', 'Follow your school’s plan for suicide risk.', 'Report abuse to child protection.']],
               ['This week', ['Pulls away from friends', 'Marks fall, homework stops, many days away', 'Always tired, or always angry', 'Avoids the washroom, gym or the bus', 'Does not eat with the others', 'Drinks or takes drugs'], ['Talk alone with the student.', 'Tell the counsellor what you have seen.', 'Ask again a few days later.']],
             ]],

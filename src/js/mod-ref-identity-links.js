@@ -33,6 +33,7 @@
       ['families', 'spanish', 'Child Mind Institute', 'Cómo apoyar a niños LGBTQ+', 'https://childmind.org/es/articulo/como-apoyar-a-los-ninos-lgbtq/', 'A plain article on what children need from their parents.', 'Spanish'],
 
       ['students', 'canada', 'Kids Help Phone', 'Kids Help Phone', 'https://kidshelpphone.ca/', 'Somebody to talk to, and things to read, about anything.', 'English'],
+      ['students', 'canada', 'Jeunesse, J’écoute', 'Jeunesse, J’écoute', 'https://jeunessejecoute.ca/', 'Somebody to talk to, and things to read, about anything.', 'French'],
       ['students', 'canada', 'pflag Canada', 'When Home Isn’t Affirming', 'https://pflagcanada.ca/resources/when-home-isnt-affirming/', 'Staying safe when the family does not accept you. Nobody is pushed to come out.', 'English'],
       ['students', 'canada', 'pflag Canada', 'Quand votre famille n’est pas accueillante', 'https://pflagcanada.ca/resources/quand-votre-famille-nest-pas-accueillante/?lang=fr', 'The same page in French.', 'French'],
       ['students', 'canada', 'Interligne', 'Jeunesse', 'https://interligne.co/jeunesse/', 'Help for young people, and for a group at school.', 'French'],
@@ -47,7 +48,7 @@
       'Good pages by other organizations, sorted for teachers, principals, families and students, for Canada, the United States, the United Kingdom and in Spanish. The links under the settings can be clicked.',
       { group: 'identity', grades: 'K3 46 79 1012', links: IDENTITY_LINKS },
       [['use', 'How to use the list'], ['teachers', 'For teachers'], ['heads', 'For principals and heads'], ['families', 'For families'], ['students', 'For students']],
-      [pSel('country', 'Links for', 'canada', [['canada', 'Canada'], ['states', 'United States'], ['kingdom', 'United Kingdom'], ['spanish', 'In Spanish'], ['all', 'All of them']])],
+      [pSel('country', 'Links for', 'canada', [['canada', 'Canada'], ['states', 'United States'], ['kingdom', 'United Kingdom'], ['spanish', 'In Spanish'], ['all', 'All the links']])],
       (K, get) => {
         const country = get('country');
         const list = who => { const rows = IDENTITY_LINKS.filter(link => link[0] === who && (country === 'all' || link[1] === country)); return rows.length ? [['table', ['Organization', 'Title of the page', 'Good for'], [3.4, 5.6, 5.4], rows.map(([, , group, title, address, good, language]) => [group, [title, `**${/^https?:\/\/(?:www\.)?([^/]+)/.exec(address)[1]}**`], [good, language]]), { shade: true, bold: false }]] : [['p', 'None was found for this choice. Look at the lists for the other countries.']]; };

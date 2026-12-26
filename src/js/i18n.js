@@ -58,7 +58,7 @@
       const TOKEN = /\d+(?:[.,]\d+)+/g;
       function fromTable(s, l) {
         const v = table(l)[s]; if (!/\d[.,]\d/.test(v) || ownNumbers && l === 'es') return v; const there = new Set(s.match(TOKEN) || []);
-        return v.replace(TOKEN, m => (there.has(m) && (/^\d+\.\d+$/.test(m) || /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(m)) ? localNum(m, l) : m));
+        return v.replace(TOKEN, (m, at) => (!/\barticle $/.test(v.slice(0, at)) && there.has(m) && (/^\d+\.\d+$/.test(m) || /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(m)) ? localNum(m, l) : m));
       }
       function fill(tr, args, l) {
         return tr.replace(/\{(\d+)\}/g, (m, i) => { const a = args[+i - 1]; return a == null ? '' : (typeof a === 'number' ? localNum(String(a), l) : look(String(a), l, 1).s); });

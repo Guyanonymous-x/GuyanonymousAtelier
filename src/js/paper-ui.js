@@ -172,7 +172,10 @@
         const list = sheet.links.filter(link => link[0] === who && (where === 'all' || link[1] === where)); if (!list.length) return;
         const head = document.createElement('div'); head.className = 'twins-head'; head.textContent = HEADS[who]; box.appendChild(head);
         list.forEach(([, , group, title, address]) => {
-          const a = document.createElement('a'), name = document.createElement('b'), text = document.createElement('span'); a.className = 'twins-btn'; a.href = address; a.target = '_blank'; a.rel = 'noopener noreferrer';
+          const a = document.createElement('a'), name = document.createElement('b'), text = document.createElement('span'); a.className = 'twins-btn'; a.href = address;
+          // i18n-skip-start
+          a.target = '_blank'; a.rel = 'noopener noreferrer';
+          // i18n-skip-end
           I18N.keep([title, group]); name.textContent = title; text.textContent = group; a.append(name, text); box.appendChild(a);
         });
       });

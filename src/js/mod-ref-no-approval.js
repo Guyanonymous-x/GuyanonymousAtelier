@@ -59,7 +59,7 @@
           ],
           rules: country === 'canada' ? ['Rules in Canada',
             dated,
-            ['table', ['Where', 'What was in force', 'Look for'], [3, 8, 4], [
+            ['table', ['Where', 'What was in force', 'Look for'], [3.5, 7.8, 3.7], [
               ['Alberta', ['**Names:** when a student asks for a new name or pronouns because of gender identity, parents must be told if the student is under 18, and must agree if the student is under 16. Staff may not use the name before that. If telling could harm the student, the student gets help first.', '**Lessons:** material mainly about gender identity, orientation or sexuality needs the minister’s approval, 30 days’ notice, and the parents’ consent.', '**Clubs:** if students ask for a gay-straight alliance, the principal must allow it. Parents do not have to be asked.'], ['alberta.ca: “Supporting Alberta students and families”', '“Gay-straight alliances”']],
               ['British Columbia', ['**Names:** no law was found that says parents must be told or agree. Districts have their own policies.', '**SOGI 123:** on 25 November 2026 the government announced that the material leaves government websites and that it will work to remove it from schools.', '**Codes of conduct:** the order that they must name sexual orientation and gender identity or expression was still in the official list.', '**Notice:** from 1 January 2027 parents get at least two weeks’ notice of sexual health lessons.'], ['news.gov.bc.ca', '“Provincial Standards for Codes of Conduct Order”']],
               ['Saskatchewan', ['**Names:** under 16, a parent must agree before staff use a new name or pronouns that have to do with gender.', '**Lessons:** two weeks’ notice of sexual health lessons. Parents may take the child out.'], 'The Education Act: “Parents’ Bill of Rights”'],
@@ -92,7 +92,7 @@
             ], { shade: true }],
           ] : ['Rules in the United Kingdom',
             dated,
-            ['table', ['Where', 'What was in force', 'Look for'], [3, 8, 4], [
+            ['table', ['Where', 'What was in force', 'Look for'], [3, 8.6, 3.4], [
               ['England', ['**A student who only tells you:** that is no reason to break the confidence, unless there is a safeguarding risk. Being lesbian, gay or bisexual is not a risk in itself.', '**A student who asks for a change** of name, pronouns or uniform because of gender: staff change nothing on their own. The school decides and involves the parents. In rare cases, where that would be the greater risk, the safeguarding lead comes first.', '**Toilets, changing rooms, overnight stays:** not those of the other sex. The school looks for another way.', '**Lessons:** LGBT people belong in the programme. Do not teach as a fact that everyone has a gender identity. Parents may see the material.'], ['gov.uk: “Keeping children safe in education” (2026)', '“Relationships and sex education (RSE) and health education”']],
               ['Scotland', 'Guidance of September 2025. It is not a law. It sees no immediate need to tell parents when a pupil comes out. It may be revised.', 'gov.scot: “Supporting transgender pupils in schools”'],
               ['Wales', 'In May 2026 there was no national guidance on transgender pupils. The government was working on it. Ask your local authority.', 'gov.wales'],
@@ -113,7 +113,7 @@
             ['steps', ['Stay calm and ask for the rule in writing. “Can you show me where it says that?”', 'Say what you are worried about, in facts: “If this is told at home, I fear for the student’s safety, because…”', 'Ask who will be with the student before, during and after.', 'Call your union or association before you refuse and before you agree.', 'If you believe that a child is in danger, report it to child protection yourself, even if others at school see it differently.']],
             ['h', 'My notes'],
             ['fields', 2, ['Union or association:', 'Phone:', 'I asked on:', 'I spoke with:']],
-            ['lines', 4, 'The answer, and where it is written:'],
+            ['lines', 2, 'The answer, and where it is written:'],
             ['small', 'Leave out names and anything by which a student could be recognized.'],
           ],
         };

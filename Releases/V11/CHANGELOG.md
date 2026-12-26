@@ -1,3 +1,22 @@
+# Guy's Atelier v11.3: changes
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## Supporting LGBTQ+ students: five new sheets for teachers
+In School > Reference, group "LGBTQ+ students: support and safety". In English, French and Spanish.
+- **1159 When a student tells you who they are:** what to say, what to keep private, what you cannot promise, and the days after.
+- **1160 A classroom that is safe for everyone:** habits that protect every student, what to do when you hear an insult, forms and lists, a checklist, and a page of class promises.
+- **1161 When support is not official: what a teacher can still do:** for places where such programs are not approved. What to look up first, common advice that breaks a rule somewhere, and the rules in Canada, the United States and the United Kingdom with the date they were read.
+- **1162 Signs that a student needs help now:** what to look for, how soon to act, how to ask about suicide, when home is not safe, help lines by country, and cards to cut out for every student.
+- **1163 Links:** pages by other organizations for teachers, principals, families and students. The links can be clicked under the settings of the sheet.
+
+## Good to know, and not checked
+- Laws, policies and help lines were read on 26 December 2026. They change often. Look yours up before you act. The sheets are general information, not legal advice.
+- SOGI 123 is only linked. Its makers give no permission to pass its materials on, and they announced in September 2026 that they are closing.
+- No lawyer, counsellor or LGBTQ+ organization has read these sheets. French and Spanish were not checked by fluent speakers.
+
+---
+
 # Guy's Atelier v11.2: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
