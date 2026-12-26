@@ -13,7 +13,9 @@ const NOT_TEXT_FILES = new Set(['mapdata.js', 'mapdata-water.js', 'mapdata-extra
 function jsFiles() {
   const py = fs.readFileSync(path.join(ROOT, 'tools', 'build.py'), 'utf8');
   const block = /JS_ORDER = \[([\s\S]*?)\n\]/.exec(py)[1];
-  return [...block.matchAll(/'([\w.-]+\.js)'/g)].map(m => m[1]).filter(f => !NOT_TEXT_FILES.has(f) && (!f.startsWith('mod-ref-') || fs.existsSync(path.join(SRC, 'js', f))));
+  // '@v11-gen-' stands for every src/js/v11-gen-*.js, as in build.py
+  const all = fs.readdirSync(path.join(SRC, 'js')).filter(f => f.endsWith('.js')).sort();
+  return [...block.matchAll(/'(@[\w-]+|[\w.-]+\.js)'/g)].flatMap(m => (m[1][0] === '@' ? all.filter(f => f.startsWith(m[1].slice(1))) : [m[1]])).filter(f => !NOT_TEXT_FILES.has(f) && (!f.startsWith('mod-ref-') || fs.existsSync(path.join(SRC, 'js', f))));
 }
 const CODEY = /\b(brass-btn|px-|py-|pt-|pb-|pl-|pr-|text-(xs|sm|lg|xl|amber|stone|white)|bg-|border-|rounded|flex\b|grid-cols|w-\d|h-\d|gap-|items-|justify-|font-|hover:|mt-|mb-|ml-|mr-|p-\d|m-\d|hidden\b|absolute\b|relative\b|inset-|z-\d|opacity-)/;
 function isText(s) {
