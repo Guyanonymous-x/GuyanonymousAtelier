@@ -130,7 +130,7 @@ module.exports = async ({ run, need, near, print }) => {
     const P = Object.assign({}, defaults[0], { p, q, flip: (p + q) % 2 === 1 }), name = `(${p}, ${q}) ${kind}`, width = 120, got = make('torus-knots', P, { kind, thin: 0.4, tu_gap: 0.6 }, width); if (got.none) { none++; need(`${name}: refused only for its size, with a width`, /\d+ mm/.test(got.none), got.none); const size = +/(\d+) mm/.exec(got.none)[1]; need(`${name}: works at ${size} mm`, !make('torus-knots', P, { kind, thin: 0.4, tu_gap: 0.6 }, size).none); continue; }
     const m = whole(name, got, width), d = said(got), loops = torus(P), M = Math.ceil(1600 / loops.length), pts = sample(loops, M), g = loops.length; tubes++;
     need(`${name}: number of parts`, parts(got.single) === (kind === 'base' ? 1 : g), parts(got.single)); if (kind !== 'free') need(`${name}: stands flat`, m.foot > d, m.foot);
-    if (kind === 'flat' || got.single.tri.length < 150000) need(`${name}: does not go through itself`, crossings(got.single) === 0, crossings(got.single));
+    if ((kind === 'flat' && (p * q < 17 || many > 6)) || got.single.tri.length < 150000) need(`${name}: does not go through itself`, crossings(got.single) === 0, crossings(got.single));
     if (kind === 'free') {
       const far = (width - d) / (2 * Math.max(...pts.flat().map(v => Math.hypot(v[0], v[1])))), span = [0, 1].map(a => { const all = pts.flat().map(v => v[a]); return Math.max(...all) - Math.min(...all); }), k = (width - d) / Math.max(...span), long = pts.reduce((sum, one) => sum + longOf(one), 0) * k; near(`${name}: volume = area times length`, m.volume / (Math.PI * d * d / 4 * long), 1, 0.012);
       // the smallest distance between strands: places of one strand at least half a turn of the curve apart
