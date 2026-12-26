@@ -177,11 +177,17 @@
      * lu3Chart(items, o, V, notes) -> parts. items: [{ text, cells }]; o: { across, width, s, label }: boxes in rows, on plates of at most 200 mm. Rows are filled as on the sheet
      */
     function lu3Chart(items, o, V, notes) {
-      const { s } = o, high = Math.max(V.lp_high, V.thin), most = Math.max(...items.map(one => one.cells.length)), least = lu3Long(most, s) + 5 + 2 * s, wide = Math.max(o.width - 6, 1), across = Math.max(1, Math.min(o.across, Math.floor(wide / least))), box = wide / across, show = V.lu_print !== 'none', tall = !show ? 0 : items.some(one => /\S \S/.test(one.text)) ? 12 : 8, row = tall + (show ? 4 : 5) + (5 * s + 1.6 * s) + (show ? 5 : 3), per = Math.max(1, Math.floor((200 - 6) / row)), rows = Math.ceil(items.length / across), parts = [], places = []; let lost = 0;
+      const { s } = o, high = Math.max(V.lp_high, V.thin), most = Math.max(...items.map(one => one.cells.length)), least = lu3Long(most, s) + 5 + 2 * s, wide = Math.max(o.width - 6, 1), show = V.lu_print !== 'none', known = new Map();
+      // The letters of a sign in a box this wide, in the largest size that fits; traced once
+      const word = (one, room) => { const key = one.text + '|' + room; if (!known.has(key)) known.set(key, (Array.from(one.text).length > 2 ? [4.4, 3.8, 3.2] : [7, 5]).reduce((got, h) => (got.length ? got : lt3Lines(one.text, 0, 0, room, h, V)), [])); return known.get(key); };
+      // As many columns as wished, but fewer when a printed word would have no room: down to half of them
+      const mostAcross = Math.max(1, Math.min(o.across, Math.floor(wide / least))); let across = mostAcross;
+      if (show) { let left = items; for (let n = mostAcross; n >= Math.ceil(mostAcross / 2); n--) { left = left.filter(one => !word(one, wide / n - 2.4).length); if (!left.length) { across = n; break; } } }
+      const box = wide / across, tall = !show ? 0 : items.some(one => /\S \S/.test(one.text)) ? 12 : 8, row = tall + (show ? 4 : 5) + (5 * s + 1.6 * s) + (show ? 5 : 3), per = Math.max(1, Math.floor((200 - 6) / row)), rows = Math.ceil(items.length / across), parts = [], places = []; let lost = 0;
       if (across < o.across) notes.push(`There is room for ${across} signs side by side. A wider plate has room for more.`);
       for (let from = 0; from < rows; from += per) {
         const mine = items.slice(from * across, (from + per) * across), lines = Math.ceil(mine.length / across), W = 6 + across * box, D = 6 + lines * row, domes = [], ink = [];
-        mine.forEach((one, i) => { const x = 3 + (i % across + 0.5) * box, y = D - 3 - Math.floor(i / across) * row, run = lu3Long(one.cells.length, s), x0 = x - run / 2, y1 = y - (show ? 2 + tall + 2 : 2) - 0.8 * s; domes.push(...lu3Row(one.cells, x0, y1, s, V)); places.push({ text: one.text, cells: one.cells, x: x0, y: y1, plate: parts.length }); if (show) { const loops = (Array.from(one.text).length > 2 ? [4.4, 3.8, 3.2] : [7, 5]).reduce((got, h) => (got.length ? got : lt3Lines(one.text, x, y - 2 - tall / 2, box - 2.4, h, V)), []); if (loops.length) ink.push(...loops); else lost++; } });
+        mine.forEach((one, i) => { const x = 3 + (i % across + 0.5) * box, y = D - 3 - Math.floor(i / across) * row, run = lu3Long(one.cells.length, s), x0 = x - run / 2, y1 = y - (show ? 2 + tall + 2 : 2) - 0.8 * s; domes.push(...lu3Row(one.cells, x0, y1, s, V)); places.push({ text: one.text, cells: one.cells, x: x0, y: y1, plate: parts.length }); if (show) { const loops = word(one, box - 2.4).map(ring => ring.map(p => [p[0] + x, p[1] + y - 2 - tall / 2])); if (loops.length) ink.push(...loops); else lost++; } });
         parts.push(lu3Relief({ outline: [lu3Rect(W, D, 3, V.tol, 6)], high, edge: 0.4, tol: V.tol, name: 'Braille chart', col: '#f4f1e8', domes, steps: lu3Ink(ink, high, V) }));
       }
       if (lost) notes.push('Some print letters have no room at this size, so they were left out.'); return { parts, places, across, box, row };
