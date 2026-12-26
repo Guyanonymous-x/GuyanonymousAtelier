@@ -81,7 +81,11 @@
     };
 
     /* ======================== mosaic tiles in a tray ======================== */
+    // As wide as asked for, also where a frame that only held the drawing together falls away or the outline is not round
     function tlMosaic(P, V, width, ctx) {
+      let ask = width, got = tlMosaicOf(P, V, ask, ctx); for (let i = 0; i < 2 && got.info2 && Math.abs(got.info2.real - width) > 0.002 * width; i++) { ask *= width / got.info2.real; const next = tlMosaicOf(P, V, ask, ctx); if (!next.info2) break; got = next; } return got;
+    }
+    function tlMosaicOf(P, V, width, ctx) {
       V = Object.assign(ctlDefaults(P3D_WAYS.mosaic.settings()), V);
       const notes = [], play = Math.max(0.05, +V.tm_play), high = Math.max(+V.tm_high, 1), wall = Math.max(+V.tm_wall, V.thin, 0.8), floor = Math.max(+V.tm_floor, V.thin), lip = Math.max(0, +V.tm_lip), least = Math.max(+V.tm_least, V.thin), bevel = Math.min(+V.tm_bevel, 0.4 * high, 0.3 * least), tray = V.kind !== 'tiles', side = tray ? wall + play : 0;
       // the lines of the drawing become the play between the tiles
@@ -96,13 +100,13 @@
         const got = fpPiece(pc.loops, bent ? [bevel] : null, data.tol); if (!got) return null; const net = { X: got.X, Y: got.Y, tri: got.tri, lab: new Array(got.tri.length / 3).fill(1) }; const [x0, y0] = wvHome(net), mesh = wvSolid(net, (l, v) => high - (bent ? Math.max(0, bevel - got.D[v]) : 0)); if (!mesh) return null; pc.at = [x0, y0]; return mesh;
       };
       const made = []; for (const pc of good) { const mesh = tile(pc) || (() => { const plate = p3sPlate(pc.mm[0], pc.mm.slice(1), 0, high); if (!plate) return null; const { lo } = p3sBox([plate]); pc.at = [lo[0], lo[1]]; return p3sShift(plate, lo); })(); if (!mesh) return { none: P3S_FAIL }; made.push(mesh); }
-      const parts = [], done = { play, high, floor, lip, pocket: null, tiles: good };
+      const parts = [], done = { play, high, floor, lip, pocket: null, tiles: good, real: mkBox(good.map(pc => pc.mm[0])).w };
       if (tray) {
         // the room for the tiles: all of them, wider by the play; narrow slits between them close
         const list = V.tm_tiny === 'out' ? all : good, more = 0.35, area = loops => mkRegion([loops], n => n > 0, 0.004), wide = area(list.flatMap(pc => makeOffset(pc.mm[0], -(play + more), { holes: pc.mm.slice(1), round: true, tol: data.tol, minArea: 0 }))), pocket = area(wide.flatMap(part => makeOffset(part.pts, more, { holes: part.holes, round: true, tol: data.tol, minArea: 0 }))); if (!pocket.length) return { none: P3S_FAIL };
         // what stays between them is as high as the tiles, but only where it is thick enough to print
         const islands = pocket.flatMap(part => part.holes).map(ring => ring.slice().reverse()).filter(ring => 2 * mkBiggest([ring]).r >= Math.max(V.thin, 0.8)), rooms = pocket.map(part => part.pts); let outer = wvAround(rooms, 'own', wall, data.tol); if (outer.length !== 1) outer = wvAround(rooms, 'rect', wall, data.tol);
-        const mesh = tlStack([{ high: p3sWhole(floor + high + lip), loops: outer }, { high: p3sWhole(floor), loops: rooms }].concat(islands.length ? [{ high: p3sWhole(floor + high), loops: islands }] : []), 0.004); if (!mesh) return { none: P3S_FAIL }; done.pocket = { rooms, islands };
+        const mesh = tlStack([{ high: p3sWhole(floor + high + lip), loops: outer }, { high: p3sWhole(floor), loops: rooms }].concat(islands.length ? [{ high: p3sWhole(floor + high), loops: islands }] : []), 0.004); if (!mesh) return { none: P3S_FAIL }; done.pocket = { rooms, islands }; done.real = mkBox(outer).w;
         parts.push({ name: 'Tray', bodies: [{ name: 'Tray', col: '#7a5a3c', mesh }] }); const facts = p3dFacts(mesh); done.tray = facts;
       }
       // the tiles beside it: as in the picture with more space between them, or packed close together
