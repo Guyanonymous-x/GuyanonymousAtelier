@@ -611,4 +611,4 @@
         show();
       }, 44);
     }
-    toolButton({ id: 'btn-history', label: 'History', title: 'Where this drawing comes from: a short card with its sources, to read or to print', modes: ['guided', 'practice', 'generators', 'lissajous'], run: () => cuhOpen() });
+    toolButton({ id: 'btn-history', label: 'Origins', title: 'Where this drawing comes from: a short card with its sources, to read or to print', modes: ['guided', 'practice', 'generators', 'lissajous'], run: () => cuhOpen() });

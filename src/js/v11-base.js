@@ -173,7 +173,9 @@
     function v11Buttons() {
       let after = document.getElementById('btn-make');
       if (!after || !after.parentNode) return;
-      FX.buttons.forEach(def => {
+      // undoing first, then changing, then knowing more
+      const order = ['btn-xpl-undo', 'btn-xpl-redo', 'btn-xpl-history', 'btn-xpl-surprise', 'btn-xpl-variations', 'btn-handles', 'btn-colour', 'btn-exact', 'btn-history', 'btn-gridfind'], rank = def => (order.indexOf(def.id) + 1 || 99);
+      FX.buttons.slice().sort((a, b) => rank(a) - rank(b)).forEach(def => {
         const b = document.createElement('button'); b.type = 'button'; b.id = def.id; b.className = 'brass-btn px-2.5 py-1 rounded text-xs font-mono-tech'; b.textContent = def.label; b.title = def.title;
         b.addEventListener('click', () => def.run(b));
         after.after(b); after = b;
@@ -184,4 +186,12 @@
       const box = document.getElementById('fx-panel'); if (box) box.classList.toggle('hidden', !FX.modes.includes(state.mode));
       if (canvas && canvas.style) canvas.style.touchAction = '';
     }
-    function v11Start() { v11Buttons(); fxPanel(); toolsPointer(); v11Mode(); }
+    // On a phone the row of tools opens with "Tools", and shuts again when a tool is chosen (undo and redo leave it open)
+    function v11ToolRow() {
+      const open = document.getElementById('tools-btn'), row = document.getElementById('tool-row');
+      if (!open || !row || !document.body || !document.body.classList) return;
+      const show = on => { document.body.classList.toggle('tools-open', on); open.setAttribute('aria-expanded', String(on)); open.classList.toggle('active', on); };
+      open.addEventListener('click', () => show(!document.body.classList.contains('tools-open')));
+      row.addEventListener('click', e => { const b = e.target && e.target.closest && e.target.closest('button'); if (b && b.id !== 'btn-xpl-undo' && b.id !== 'btn-xpl-redo') show(false); });
+    }
+    function v11Start() { v11Buttons(); v11ToolRow(); fxPanel(); toolsPointer(); v11Mode(); }

@@ -26,6 +26,9 @@
 
     <!-- V8: the door in force (the button brings back the home page with the four doors) and the Favourites menu -->
     <div class="top-tools">
+      <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the buttons for saving, colouring, making and undoing, and the language">
+        <span aria-hidden="true">🛠</span> <span>Tools</span>
+      </button>
       <button id="store-btn" type="button" class="brass-btn door-btn" title="What the atelier keeps in this browser, and clearing it">
         <span aria-hidden="true">🗄</span> <span>Stored here</span>
       </button>
@@ -70,7 +73,7 @@
     </div>
 
     <!-- SVG & PDF EXPORT ACTIONS -->
-    <div class="flex flex-wrap items-center gap-1.5">
+    <div id="tool-row" class="flex flex-wrap items-center gap-1.5">
       <button id="btn-export-svg" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Vector SVG">
         Save SVG
       </button>

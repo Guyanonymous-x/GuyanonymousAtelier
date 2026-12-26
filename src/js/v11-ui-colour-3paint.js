@@ -274,4 +274,4 @@
       else if (key === 'p' || key === 'P') { take(); CLK_PAINT.pick = true; clkSay('Choose the shape whose colour you want.'); clkBarSync(); }
     }
     document.addEventListener('keydown', clkKey, true);
-    toolButton({ id: 'btn-colour', label: 'Colour…', title: 'Click or tap the shapes of the drawing to colour them', run: () => { if (CLK_PAINT.open && LIB_UI.open) hideLibPage(); else clkOpen(!CLK_PAINT.open); } });
+    toolButton({ id: 'btn-colour', label: 'Click to colour', title: 'Click or tap the shapes of the drawing to colour them', run: () => { if (CLK_PAINT.open && LIB_UI.open) hideLibPage(); else clkOpen(!CLK_PAINT.open); } });

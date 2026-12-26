@@ -878,7 +878,7 @@
 
     toolButton({ id: 'btn-xpl-undo', label: '↶', title: 'Undo the last change of the settings or the drawing (Ctrl+Z)', modes: XPL_MODES, run: xplUndo });
     toolButton({ id: 'btn-xpl-redo', label: '↷', title: 'Do it again after an undo (Ctrl+Y)', modes: XPL_MODES, run: xplRedo });
-    toolButton({ id: 'btn-xpl-history', label: 'History…', title: 'Small pictures of the drawings and settings before this one, to go back to', modes: XPL_MODES, run: xplHistory });
+    toolButton({ id: 'btn-xpl-history', label: 'Earlier versions', title: 'Small pictures of the drawings and settings before this one, to go back to', modes: XPL_MODES, run: xplHistory });
     toolButton({ id: 'btn-xpl-surprise', label: 'Surprise me', title: 'Other settings by chance for this drawing. You can lock what must stay', run: xplSurprise });
     toolButton({ id: 'btn-xpl-variations', label: 'Variations', title: 'Twelve small versions of this drawing: click the best and go on from there', run: xplVariations });
 
