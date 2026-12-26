@@ -141,7 +141,7 @@
       const inkCol = String(state.inkColor || '').toLowerCase(), isInk = f => (f.a == null || f.a > 0.5) && (f.col === inkCol || (cap.lines.length > 0 && f.col === cap.lines[0].col));
       let pieces = [], outer = [], groove = [], edge = P.edge, alone = '', small = 0, slim = 0, ties = 0, loose = 0, k = 1, tooThick = false;
       if (tied === true) {
-        const Q = { bar: wide, kerf: 0, rim, room: P.room, edge, ties: P.ties, round: P.round, least: P.least }; let got = lzrMake(cap, Q, width);
+        const Q = { bar: wide, kerf: 0, rim, room: P.room, edge, ties: P.ties, round: P.round, least: P.least, tidy: Math.max(0.001, Math.min(0.02, 0.4 * T)) }; let got = lzrMake(cap, Q, width);
         if (got.parts > 1 && edge === 'own') { const again = lzrMake(cap, Object.assign({}, Q, { edge: p3dRound(cap) }), width); if (!again.none && !again.tooMany && again.parts === 1) { got = again; alone = p3dRound(cap); } }
         if (got.tooMany || got.none) return got;
         k = got.k * (Math.abs(got.W - width) < 0.2 ? width / got.W : 1); const turn = pts => pts.map(p => [p[0] * k, -p[1] * k]).reverse();

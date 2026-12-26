@@ -22,7 +22,9 @@
         todo.forEach(f => {
           const rings = [f.pts, ...f.holes], lines = [];
           f.holes.forEach(ring => {
-            const had = lines.length;
+            const had = lines.length, on = q => ring.some((a, i) => { const at = lzrNearest(q, a, ring[(i + 1) % ring.length]); return Math.hypot(at[0] - q[0], at[1] - q[1]) < 1e-6; });
+            // bars of its neighbours that end on it hold it too, and no bar gets a twin that runs close beside it
+            const held = lines.filter(([, q]) => on(q)), by = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 0.3, twin = (p, q) => held.some(([a, b]) => (by(a, p) && by(b, q)) || (by(a, q) && by(b, p)));
             // from its own corners where it has them, spread evenly round it
             const b = mkBox([ring]), cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2, tips = stgTurns(ring).filter(one => !one.soft && one.turn < -STG_INSIDE), angle = p => Math.atan2(p[1] - cy, p[0] - cx);
             const far = Math.max(...tips.map(one => Math.hypot(one.p[0] - cx, one.p[1] - cy)), 0), outer = tips.filter(one => Math.hypot(one.p[0] - cx, one.p[1] - cy) > far * 0.97), n = outer.length, from = [];
@@ -36,14 +38,14 @@
               // the straight way out may first run through the part itself: then this bar is left out
               const mid = hit && [p[0] + d[0] * hit.t / 2, p[1] + d[1] * hit.t / 2];
               if (!hit || !mkWind([f.pts], mid[0], mid[1]) || f.holes.some(h => mkWind([h], mid[0], mid[1]))) return;
-              lines.push([p, hit.q]);
+              if (!twin(p, hit.q)) lines.push([p, hit.q]);
             });
             // a curly part may have less than two of those: then the shortest ways to what is round it, well apart from each other
-            if (lines.length - had < 2) {
+            if (lines.length - had + held.length < 2) {
               lines.length = had; const near = [], some = lzrRound(ring), long = some[some.length - 1];
               ring.forEach((p, i) => { let best = null; rings.forEach(one => { if (one === ring) return; one.forEach((a, j) => { const b = one[(j + 1) % one.length], q = lzrNearest(p, a, b), far = Math.hypot(q[0] - p[0], q[1] - p[1]); if (!best || far < best.far) best = { p, q, far, at: some[i] }; }); }); if (best && best.far > 1e-6) near.push(best); });
               near.sort((a, b) => a.far - b.far).forEach(one => {
-                const mid = [(one.p[0] + one.q[0]) / 2, (one.p[1] + one.q[1]) / 2]; if (lines.length - had >= least || !mkWind([f.pts], mid[0], mid[1]) || f.holes.some(h => mkWind([h], mid[0], mid[1]))) return;
+                const mid = [(one.p[0] + one.q[0]) / 2, (one.p[1] + one.q[1]) / 2]; if (lines.length - had + held.length >= least || twin(one.p, one.q) || !mkWind([f.pts], mid[0], mid[1]) || f.holes.some(h => mkWind([h], mid[0], mid[1]))) return;
                 if (near.some(two => two.used && Math.min(Math.abs(two.at - one.at), long - Math.abs(two.at - one.at)) < long / (least + 2))) return;
                 one.used = true; lines.push([one.p, one.q]);
               });
@@ -68,7 +70,7 @@
         loops.forEach(loop => { const big = mkBiggest([loop]); if (2 * big.r * k + kerf < +P.least) return; any = true; holes.push({ pts: loop, inR: big.r * k, piece }); });
         if (!any) left++;
       });
-      const parts = mkRegion([tied.faces.map(f => f.pts)], n => n > 0, 0.02), wide = parts.flatMap(s => makeOffset(s.pts, -(out + kerf / 2) / k, {}).filter(loop => !loop.hole)), rims = wide.length > 1 ? mkRegion([wide], n => n > 0, 0.02).map(s => s.pts) : wide;
+      const parts = mkRegion([tied.faces.map(f => f.pts)], n => n > 0, P.tidy || 0.02), wide = parts.flatMap(s => makeOffset(s.pts, -(out + kerf / 2) / k, {}).filter(loop => !loop.hole)), rims = wide.length > 1 ? mkRegion([wide], n => n > 0, P.tidy || 0.02).map(s => s.pts) : wide;
       const box = mkBox(rims), over = box.w * k - kerf - width;
       // pointed corners of the frame reach further out than its width: then once or twice again, a little smaller
       if (Math.abs(over) > 0.05 && (pass || 0) < 3 && inner - over > 10) return lzrMake(cap, P, width, inner - over, (pass || 0) + 1);
