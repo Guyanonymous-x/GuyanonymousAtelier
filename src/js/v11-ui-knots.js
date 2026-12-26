@@ -131,6 +131,11 @@
     }
     // How far the end is dragged, in whole tenths of a millimetre
     function ckdPullBy() { const u = ckdUnits(); return Math.round(ckdPulled(ckdNow().f, CKD.pull.tail, CKD.over) * u * 10) / 10 / u; }
+    // What was drawn: one point for a click. A quick drag gives only a few places of the pointer: its length decides, and it gets points in between
+    function ckdDrawn(path) {
+      const far = Math.max(...path.map(p => ckdFar(p, path[0]))); if (path.length >= 4) return path; if (far < 0.5) return path.slice(0, 1);
+      return path.slice(1).reduce((all, p) => { const a = all[all.length - 1], n = Math.max(1, Math.ceil(ckdFar(a, p) / 0.25)); for (let i = 1; i <= n; i++) all.push([a[0] + (p[0] - a[0]) * i / n, a[1] + (p[1] - a[1]) * i / n]); return all; }, [path[0]]);
+    }
     const ckdPointer = {
       down(p, P, ev) {
         const tool = CKD.ui.tool; if (tool === 'off') return false; if (CKD.keys && ev) CKD.keys = false; CKD.said = ''; ckdFind(ckdUnitsAt(p)); CKD.inside = true;
@@ -148,7 +153,7 @@
       },
       up(p, P, ev) {
         const path = CKD.path, pull = CKD.pull, by = pull && pull.moved ? ckdPullBy() : 0; CKD.path = CKD.pull = CKD.paint = null; if (ev && ev.type === 'pointercancel') { requestRedraw(); return; }
-        if (path) ckdDoLay(path.length < 4 ? path.slice(0, 1) : path); if (pull && !pull.moved) ckdDoLength(pull.tail.tip, CKD.ui.grow * CKD.ui.len / ckdUnits()); else if (by) ckdDoLength(pull.tail.tip, by);
+        if (path) ckdDoLay(ckdDrawn(path)); if (pull && !pull.moved) ckdDoLength(pull.tail.tip, CKD.ui.grow * CKD.ui.len / ckdUnits()); else if (by) ckdDoLength(pull.tail.tip, by);
       },
       hover(p) { if (CKD.ui.tool === 'off') return; CKD.inside = true; const was = [CKD.at, CKD.added].join('|'); ckdFind(ckdUnitsAt(p)); if (was !== [CKD.at, CKD.added].join('|') || ['cut', 'add', 'spin', 'length'].includes(CKD.ui.tool)) requestRedraw(); },
       get cursor() { const tool = CKD.ui.tool; return tool === 'off' ? '' : ['cut', 'add', 'spin', 'length'].includes(tool) ? 'crosshair' : 'pointer'; },

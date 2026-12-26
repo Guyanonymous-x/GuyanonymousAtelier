@@ -122,6 +122,7 @@ module.exports = ({ run, need, near, print }) => {
   }
   { const got = run(`(() => { __ckd.set({}); const short = shareLink().length; __ckd.ui({ tool: 'add' }).drag(${wave}); return [short, shareLink().length, CKD.link]; })()`); need('a knot with drawn rope still fits in a link', got[1] < got[2], String(got)); print(`  link: ${got[0]} signs, with a drawn rope ${got[1]}`); }
   { const got = run(`(() => { __ckd.set({ pat: '4' }); let bad = 0; for (let i = 1; i < 9; i++) { CKD.ui.sym = String(i % 7); ckdSurprise(i * 97); if (!ckdNow().f.strands.length) bad++; } const P = ckdP(); ckdNew(); return [bad, P.make, ckdP().pat, CKD.ui.tool, ckdNow().f.strands.length]; })()`); need('another random knot, and the empty grid', got[0] === 0 && got[1] === 'random' && got[2] === '18' && got[3] === 'shape' && got[4] === 0, String(got)); }
+  { const got = run(`[ckdDrawn([[0, 0], [4, 3]]), ckdDrawn([[0, 0], [0.2, 0]]), ckdDrawn([[0, 0], [0, 2], [2, 2]])]`), end = got[0][got[0].length - 1]; need('a quick drag with few places of the pointer is still a rope, a click is one point', got[0].length === 21 && Math.abs(end[0] - 4) < 1e-9 && Math.abs(end[1] - 3) < 1e-9 && got[1].length === 1 && got[2].length === 17, got.map(one => one.length).join()); }
   { const long = run(`CKD_TOOLS.map(t => t[2])`).filter(t => t.length > 190); need('hints are at most 190 characters', !long.length, long.join('|')); }
   run(`__ckd.set({}); CKD.ui.sym = '0'; CKD.said = ''; delete globalThis.__ckd`);
   print(`  ${list.length} cases of the C# app: ${JSON.stringify(count)}`);
