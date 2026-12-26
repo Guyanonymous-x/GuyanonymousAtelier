@@ -784,7 +784,8 @@ if (!only || only === 'maketile') {
 
   /* ---- generators ---- */
   const open = (id, set, extra) => run(`state.mode = 'generators'; state.generators.activeId = '${id}'; state.generators.stepIndex = 4; state.generators.ext['${id}'] = Object.assign(ctlDefaults(GX['${id}'] ? GX['${id}'].params : CLASSIC_ADV['${id}']), ${JSON.stringify(set || {})}); ${extra || ''}`);
-  const both = (id, set, extra, how) => { const name = `${id} ${JSON.stringify(set || {})}${extra ? ' ' + extra : ''}`; open(id, set, extra); if (!tool.mtRepeat()) { need(name, false, 'no repeat'); return; } own(name, how); moved(name, !!(how && how.bands)); };
+  const tested = new Set();
+  const both = (id, set, extra, how) => { tested.add(id); const name = `${id} ${JSON.stringify(set || {})}${extra ? ' ' + extra : ''}`; open(id, set, extra); if (!tool.mtRepeat()) { need(name, false, 'no repeat'); return; } own(name, how); moved(name, !!(how && how.bands)); };
   const lapis = "state.illumination = 'lapis';", bare = () => run("state.illumination = 'none'");
   for (const group of run('GX.wallpaper.params[0].opts.map(o => o[0])')) { both('wallpaper', { group }); both('wallpaper', { group, colour: false, msize: 45, spin: 40, motif: 'leaf', tall: 120, slant: 25, cell: 15, _t: 23, _s: 130 }); }
   for (const tiling of run('Object.keys(ISLAMIC.TILINGS)')) for (const dual of [false, true]) both('hankin', { tiling, dual, band: dual ? 1.5 : 0, colour: !dual, angle2: dual ? 0 : 35, delta: dual ? 0.1 : 0, edge: 9, mx: 40 });
@@ -801,8 +802,10 @@ if (!only || only === 'maketile') {
   for (const lean of [0, 100]) for (const mode of ['arcs', 'smith', 'multiscale']) both('truchet-tiles', { lean, split: 0 }, `state.generators.truchet.mode = '${mode}';`);
   run("state.generators.truchet.mode = 'arcs'");
   both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: false });'); both('celtic-knots', {}, 'Object.assign(state.generators.celtic, { strands: 1, weave: true, rows: 4 });', { bands: true });
-  // a generator with a repeat that is not in this list would go untested
-  need('every generator with a repeat is tested', run('Object.keys(GX).filter(id => GX[id].repeat).sort().join()') === 'borders,build-tiling,escher,hankin,kaleido-studio,kolam,opart,quilt,wallpaper' && run('Object.keys(MT_CLASSIC).sort().join()') === 'celtic-knots,truchet-tiles');
+  // cases of the V11 tools: tools/tests/repeats/<name>.json = [[id, settings, extra, how], ...]; a generator without any is tried as it opens
+  { const dir = require('path').join(__dirname, 'tests', 'repeats'); for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWith('.json')).sort() : []) for (const c of JSON.parse(fs.readFileSync(require('path').join(dir, f), 'utf8'))) both(...c); }
+  for (const id of run('Object.keys(GX).filter(id => GX[id].repeat)')) if (!tested.has(id)) both(id, {});
+  need('every generator with a repeat is tested', run('Object.keys(GX).filter(id => GX[id].repeat)').every(id => tested.has(id)) && run('Object.keys(MT_CLASSIC).sort().join()') === 'celtic-knots,truchet-tiles');
   for (const [id, set] of [['kolam', { density: 30 }], ['borders', { layout: 'ring' }], ['opart', { kind: 'circles' }], ['kaleido-studio', {}], ['aperiodic', {}], ['spirals', {}], ['truchet-tiles', { lean: 50 }]]) { open(id, set); need('no repeat claimed, ' + id, tool.mtRepeat() === null); }
   open('wallpaper', { group: 'p1', slant: 33, tall: 100 }); need('no rectangle fits', tool.mtPlan(wish({ way: 'own' })).why === 'far');
 
