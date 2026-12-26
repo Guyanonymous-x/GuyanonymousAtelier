@@ -89,7 +89,7 @@
 
     async function pagesToPDFBlob(pages, meta) {
       const gsTable = new Map(), layerTable = new Map();
-      const pdfPages = pages.map(p => ({ wPt: p.W * MM_TO_PT, hPt: p.H * MM_TO_PT, content: opsToPDFContent(p.rec.ops, MM_TO_PT, p.H * MM_TO_PT, gsTable, layerTable), fields: p.fields }));
+      const pdfPages = pages.map(p => ({ wPt: p.W * MM_TO_PT, hPt: p.H * MM_TO_PT, content: opsToPDFContent(p.rec.ops, MM_TO_PT, p.H * MM_TO_PT, gsTable, layerTable), fields: p.fields, links: p.rec.links }));
       return { blob: await buildPDF(pdfPages, gsTable, meta, layerTable), count: pdfPages.length };
     }
 

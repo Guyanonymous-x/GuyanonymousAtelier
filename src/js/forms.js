@@ -68,7 +68,12 @@
       const f = v => v.toFixed(2), all = [], onPage = [], text = s => pdfString(toWinAnsi(s)); let made = 0;
       const stream = (body, box, more) => add({ dict: `<< /Type /XObject /Subtype /Form /BBox [0 0 ${f(box[0])} ${f(box[1])}]${more || ''} /Length ${body.length} >>`, data: new TextEncoder().encode(body) });
       pages.forEach((p, i) => {
-        onPage[i] = []; (p.fields || []).forEach(q => {
+        onPage[i] = []; const inPage = (v, most) => Math.max(0, Math.min(most, v));
+        (p.links || []).forEach(q => { // V11.4: links to click
+          const k = MM_TO_PT, x0 = inPage(q.x * k, p.wPt), x1 = inPage(q.x1 * k, p.wPt), y0 = inPage(p.hPt - q.y1 * k, p.hPt), y1 = inPage(p.hPt - q.y * k, p.hPt);
+          if (x1 - x0 > 1 && y1 - y0 > 1) onPage[i].push(add(`<< /Type /Annot /Subtype /Link /F 4 /Border [0 0 0] /Rect [${f(x0)} ${f(y0)} ${f(x1)} ${f(y1)}] /A << /S /URI /URI ${text(q.address)} >> >>`));
+        });
+        (p.fields || []).forEach(q => {
           const k = MM_TO_PT, x = q.x * k, y = p.hPt - (q.y + q.h) * k, w = q.w * k, h = q.h * k, id = ++made, head = `/Type /Annot /Subtype /Widget /F 4 /Rect [${f(x)} ${f(y)} ${f(x + w)} ${f(y + h)}] /T ${text('blank-' + id)} /TU ${text(q.name || 'Blank ' + id)} /BS << /W 0 /S /S >>`;
           if (q.kind === 'tick') {
             const yes = stream(`q 0.1 0.2 0.45 RG ${f(Math.max(0.9, w * 0.11))} w 1 J 1 j ${f(w * 0.2)} ${f(h * 0.5)} m ${f(w * 0.42)} ${f(h * 0.24)} l ${f(w * 0.82)} ${f(h * 0.8)} l S Q`, [w, h]), off = stream('q Q', [w, h]);

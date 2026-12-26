@@ -87,6 +87,7 @@
         screenDirty();   // V8: the second screen redraws too
         drawLoupe();
         if (state.mode === 'paper') paperAfterDraw();
+        sheetWebSync();   // V11.4: a sheet that is a web page on screen
         syncNumberBoxes();
         if (state.mode === 'generators') {
           const gen = GENERATORS_LIST.find(g => g.id === state.generators.activeId) || GENERATORS_LIST[0];

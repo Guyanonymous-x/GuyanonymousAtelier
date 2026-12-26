@@ -36,7 +36,7 @@
 
     class VectorRecorder {
       constructor(opts) {
-        this.ops = [];
+        this.ops = []; this.links = [];
         this.opts = opts || {};
         this.m = [1, 0, 0, 1, 0, 0];
         this.path = [];
@@ -48,6 +48,8 @@
         this.dash = [];
         this.canvas = { width: 0, height: 0 };
       }
+      // V11.4: an area that is a link in the PDF
+      linkArea(address, ring) { const at = ring.map(p => this._apply(p[0], p[1])), xs = at.map(p => p[0]), ys = at.map(p => p[1]); this.links.push({ address, x: Math.min(...xs), y: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) }); }
       // transforms
       _apply(x, y) { const m = this.m; return [m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5]]; }
       _scaleFactor() { const m = this.m; return Math.sqrt(Math.abs(m[0] * m[3] - m[1] * m[2])) || 1; }

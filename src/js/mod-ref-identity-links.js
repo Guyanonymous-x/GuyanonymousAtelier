@@ -5,7 +5,7 @@
       ['teachers', 'canada', 'pflag Canada', 'Quand un ou une élève fait son coming out auprès de vous', 'https://pflagcanada.ca/resources/quand-un-ou-une-eleve-fait-son-coming-out-aupres-de-vous/?lang=fr', 'The same guide in French.', 'French'],
       ['teachers', 'canada', 'Egale Canada', 'Educator Response Guides', 'https://egale.ca/awareness/educator-response-guides/', 'Answers for hard moments: hurtful remarks, faith, worries of parents.', 'English'],
       ['teachers', 'canada', 'Tel-jeunes', 'La Trousse Tel-jeunes : Outils pour le personnel scolaire', 'https://troussetj.teljeunes.com/', 'Ready workshops on relationships and mental health, for all students.', 'French'],
-      ['teachers', 'canada', 'SOGI 123 (ARC Foundation)', 'Teaching Resources', 'https://www.sogieducation.org/resources/', 'Lesson plans from British Columbia. The organization is closing, so the page may move or go. Look up whether your district allows it.', 'English, French'],
+      ['teachers', 'canada', 'SOGI 123 (ARC Foundation)', 'Teaching Resources', 'https://www.sogieducation.org/resources/', 'Lesson plans from British Columbia. Its guides: sheet 1164. The organization is closing, so the page may move or go. Look up whether your district allows it.', 'English, French'],
       ['teachers', 'states', 'Welcoming Schools (HRC Foundation)', 'When a Student Comes Out: Responding with Trust, Care, and Affirmation', 'https://welcomingschools.org/resources/when-a-student-comes-out-responding-with-trust-care-and-affirmation', 'A fuller guide to that moment. Compare it with the law of your state.', 'English'],
       ['teachers', 'states', 'The Trevor Project', 'Creating Safer Spaces in Schools for LGBTQ+ Young People', 'https://www.thetrevorproject.org/resources/guide/creating-safer-spaces-in-schools-for-lgbtq-young-people/', 'What makes a school safer, and why it matters.', 'English'],
       ['teachers', 'states', 'Glisten (once called GLSEN)', 'For Educators', 'https://glisten.org/educators/', 'Lesson plans, courses for staff, help with a student club.', 'English'],
@@ -45,19 +45,19 @@
       ['students', 'spanish', 'The Trevor Project México', 'Salir del Clóset', 'https://www.thetrevorproject.mx/recursos/manual-salir-del-closet/', 'Whether to tell, when, and whom.', 'Spanish']
     ];
     REF11.make(1163, 'ref-identity-links', 'Links: supporting LGBTQ+ students',
-      'Good pages by other organizations, sorted for teachers, principals, families and students, for Canada, the United States, the United Kingdom and in Spanish. The links under the settings can be clicked.',
-      { group: 'identity', grades: 'K3 46 79 1012', links: IDENTITY_LINKS },
+      'Good pages by other organizations, sorted for teachers, principals, families and students, for Canada, the United States, the United Kingdom and in Spanish. Click a link: it opens in a new browser tab.',
+      { group: 'identity', grades: 'K3 46 79 1012', web: true },
       [['use', 'How to use the list'], ['teachers', 'For teachers'], ['heads', 'For principals and heads'], ['families', 'For families'], ['students', 'For students']],
       [pSel('country', 'Links for', 'canada', [['canada', 'Canada'], ['states', 'United States'], ['kingdom', 'United Kingdom'], ['spanish', 'In Spanish'], ['all', 'All the links']])],
       (K, get) => {
         const country = get('country');
-        const list = who => { const rows = IDENTITY_LINKS.filter(link => link[0] === who && (country === 'all' || link[1] === country)); return rows.length ? [['table', ['Organization', 'Title of the page', 'Good for'], [3.4, 5.6, 5.4], rows.map(([, , group, title, address, good, language]) => [group, [title, `**${/^https?:\/\/(?:www\.)?([^/]+)/.exec(address)[1]}**`], [good, language]]), { shade: true, bold: false }]] : [['p', 'None was found for this choice. Look at the lists for the other countries.']]; };
+        const list = who => { const rows = IDENTITY_LINKS.filter(link => link[0] === who && (country === 'all' || link[1] === country)); return rows.length ? [['table', ['Organization', 'Title of the page', 'Good for'], [3.4, 5.6, 5.4], rows.map(([, , group, title, address, good, language]) => [group, [title, `**${/^https?:\/\/(?:www\.)?([^/]+)/.exec(address)[1]}**`], [good, language]]), { shade: true, bold: false, links: rows.map(link => link[4]), linkAt: [1] }]] : [['p', 'None was found for this choice. Look at the lists for the other countries.']]; };
         const checked = ['small', 'Every page was opened on 26 December 2026. If one has moved, search for the organization and the title together.'];
         return {
           use: ['How to use this list',
             ['p', 'These pages belong to other organizations. Nothing of theirs is copied here. Each line has the name of the organization, the exact title of the page and the site it is on. Pages move; with the name and the title you can find them again.'],
             ['h', 'On screen'],
-            ['p', 'The same links stand under the settings of this sheet, where you can click them.'],
+            ['p', 'Click the title of a page: it opens in a new browser tab. This works in the saved PDF too.'],
             ['h', 'Before you use one'],
             ['ticks', ['Look at the date. Rules change faster than pages. A guide that was right last year may be wrong today.', 'Look at the country. A page from another country may give advice that is against the rules where you teach.', 'Read it to the end before you give it to anybody.', 'Look up whether material for students needs approval. Sheet 1161 shows what to look up.', 'Do not send a link to a student’s school account, or home on paper, without asking the student. Others may see it.', 'Many of these pages may be read and printed for yourself, but not copied into a book or put on another website.']],
             ['h', 'If a student should be able to look alone'],

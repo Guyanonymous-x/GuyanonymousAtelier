@@ -318,6 +318,27 @@
     .tpl-item .tpl-where { font-size: 11px; color: rgba(243, 228, 195, 0.6); margin-top: 2px; line-height: 1.25; }
     .twins { margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(212, 172, 92, 0.25); }
     .twins-head { font: 11px 'JetBrains Mono', Consolas, monospace; color: #e0b860; margin-bottom: 4px; }
+    /* V11.4: a sheet shown as a web page */
+    #sheet-web { position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 5; overflow: auto; background: #fff; color: #17233b; font-family: system-ui, 'Segoe UI', Arial, sans-serif; line-height: 1.5; user-select: text; -webkit-user-select: text; cursor: auto; }
+    #sheet-web[hidden] { display: none; }
+    .web-sheet .notes-wrap, .web-sheet #step-guide-card, .web-sheet #paper-drag-hint { display: none; }
+    #sheet-web article { max-width: 54em; margin: 0 auto; padding: 1.4em 1.2em 2em; }
+    #sheet-web h1 { font-size: 1.7em; font-weight: 700; line-height: 1.2; margin: 0 0 0.6em; }
+    #sheet-web h2 { font-size: 1.4em; font-weight: 700; margin: 1.6em 0 0.5em; }
+    #sheet-web h3 { font-size: 1.15em; font-weight: 700; margin: 1.2em 0 0.4em; }
+    #sheet-web p { margin: 0 0 0.8em; }
+    #sheet-web .sw-small { font-size: 0.9em; }
+    #sheet-web ul, #sheet-web ol { margin: 0 0 0.9em; padding-left: 1.5em; list-style: disc; }
+    #sheet-web ol { list-style: decimal; }
+    #sheet-web .sw-note { background: #e4ebf5; border: 1px solid #17233b; border-radius: 8px; padding: 0.7em 1em; margin: 0 0 1em; }
+    #sheet-web .sw-warn { background: #fff; border-width: 3px; font-weight: 600; }
+    #sheet-web table { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 0 0 1em; }
+    #sheet-web th, #sheet-web td { border: 1px solid #9aa7bd; padding: 0.45em 0.6em; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+    #sheet-web th { background: #e4ebf5; }
+    #sheet-web .sw-first { font-weight: 600; }
+    #sheet-web a { color: #0b4fb3; text-decoration: underline; }
+    #sheet-web a:hover { color: #06306e; }
+    #sheet-web a:focus-visible, #sheet-web:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
     .twins-btn { display: block; width: 100%; text-align: left; padding: 5px 8px; margin-bottom: 4px; border-radius: 6px; border: 1px solid rgba(212, 172, 92, 0.35); color: #f3e4c3; font-size: 12px; line-height: 1.35; }
     .twins-btn b { display: block; font-weight: 600; }
     .twins-btn span { opacity: 0.85; }

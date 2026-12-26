@@ -99,5 +99,7 @@
       [1159, 1162, 'signs of danger, and help lines', 'what to say when a student confides in you'],
       [1159, 1160, 'habits that protect every student in the class', 'what to say when a student confides in you'],
       [1035, 1162, 'signs that a student needs help today, and whom to call', 'what mental illnesses are and how to support somebody'],
-      [1161, 1163, 'pages by other organizations', 'what to look up before you act']
+      [1161, 1163, 'pages by other organizations', 'what to look up before you act'],
+      [1163, 1164, 'the guides of SOGI 123', 'links of many organizations'],
+      [1160, 1164, 'guides and lesson plans of SOGI 123', 'a classroom that is safe for everyone']
     ];

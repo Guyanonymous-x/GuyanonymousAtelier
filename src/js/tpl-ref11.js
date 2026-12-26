@@ -10,7 +10,7 @@
      * Blocks:
      *   ['p', words] ['small', words] ['h', words] ['note', words] ['warn', words] ['gap', mm] ['page'] ['rule']
      *   ['dots', [words, …], columns] ['steps', [words, …]] ['ticks', [words, …], columns]
-     *   ['table', [heading, …] or null, [share, …], [[cell, …], …], { bold, shade, size }]
+     *   ['table', [heading, …] or null, [share, …], [[cell, …], …], { bold, shade, size, links: [address of each row], linkAt: [columns that are links on the web page] }]
      *   ['cards', columns, [[title, words or [words, …], picture?], …]]
      *   ['pics', columns, height, [[picture, name, words?], …]]
      *   ['fields', columns, [label, …]]  ['lines', how many, label?]  ['draw', height, picture]
@@ -20,6 +20,7 @@
       const made = [], LOW = 262, SIZES = { small: 3.7, normal: 4.2, large: 5.3 }, NOTE = '#55627a';
       // i18n-skip-start
       const NONE = 'REF11: no block called ', edge = (svg, wide) => svg.replace('stroke-width=".4"', `stroke-width="${wide}"`);
+      const linkArea = (address, x, y, wide, tall) => (address ? `<rect x="${x}" y="${y}" width="${wide}" height="${tall}" fill="none" stroke="none" data-link="${address.replace(/&/g, '&amp;').replace(/"/g, '%22')}"/>` : ''); // V11.4: a row that is a link in the PDF
       // i18n-skip-end
       const items = group => made.filter(m => m.group === group).map(m => m.n).join(' ');
       const tagged = tag => made.filter(m => ` ${m.tags || ''} `.includes(` ${tag} `)).map(m => m.n).join(' ');
@@ -52,12 +53,12 @@
           else if (kind === 'steps') listed(one, 1, (x, y, i) => say(`${i + 1}.`, x, y + size * 0.98, size, 700), size * 1.75);
           else if (kind === 'table') {
             const heads = one, shares = two, rows = three, o = four || {}, z = o.size ? size * o.size : size, total = shares.reduce((t, v) => t + v, 0), at = [LEFT]; shares.forEach(v => at.push(at[at.length - 1] + WIDE * v / total));
-            const rowOf = (cells, head, shade) => {
+            const rowOf = (cells, head, shade, address) => {
               const parts = cells.map((c, i) => stack(c, at[i] + 1.9, at[i + 1] - at[i] - 3.8, { size: z, weight: head || (o.bold !== false && !i) ? 700 : 400 })), tall = Math.max(...parts.map(p => p.tall)) + z * 0.72;
-              return { tall, draw: y => (head || shade ? `<rect x="${num(LEFT)}" y="${num(y)}" width="${num(WIDE)}" height="${num(tall)}" fill="${head ? PALE : '#f7f8fb'}"/>` : '') + parts.map(p => p.draw(y + z * 0.3)).join('') + at.map(x => line(x, y, x, y + tall, 0.3)).join('') + line(LEFT, y, RIGHT, y, 0.3) + line(LEFT, y + tall, RIGHT, y + tall, 0.3) };
+              return { tall, draw: y => (head || shade ? `<rect x="${num(LEFT)}" y="${num(y)}" width="${num(WIDE)}" height="${num(tall)}" fill="${head ? PALE : '#f7f8fb'}"/>` : '') + parts.map(p => p.draw(y + z * 0.3)).join('') + linkArea(address, LEFT, y, WIDE, tall) + at.map(x => line(x, y, x, y + tall, 0.3)).join('') + line(LEFT, y, RIGHT, y, 0.3) + line(LEFT, y + tall, RIGHT, y + tall, 0.3) };
             };
             const top = heads ? rowOf(heads, true) : null; if (top) add(top.tall, top.draw, { keep: true });
-            rows.forEach((r, i) => { const p = rowOf(r, false, o.shade && i % 2); add(p.tall, p.draw, { heads: i ? top : null, tight: true }); });
+            rows.forEach((r, i) => { const p = rowOf(r, false, o.shade && i % 2, o.links && o.links[i]); add(p.tall, p.draw, { heads: i ? top : null, tight: true }); });
             add(size * 0.9, () => '', { space: true });
           } else if (kind === 'cards') {
             const columns = one, gap = 4, wide = (WIDE - gap * (columns - 1)) / columns;
@@ -103,9 +104,9 @@
       }
 
       function make(n, id, name, summary, about, parts, settings, content) {
-        made.push(Object.assign({ n, id }, about));
+        made.push(Object.assign({ n, id }, about, about.web ? { web: P => { const all = content({}, key => P[key]); return parts.filter(([key]) => (parts.length < 2 || P[key]) && all[key]).map(([key]) => all[key]); } } : {})); // web: shown as a web page (sheet-web.js); its content may not use K
         const params = [Object.assign(pSel('printSize', 'Print size', 'normal', [['small', 'Small (fewer pages)'], ['normal', 'Normal'], ['large', 'Large']]), { at: 'r-printSize' })]
-          .concat((settings || []).map(p => Object.assign(p, { at: 'r-' + p.k })), parts.map(([key, label, on]) => Object.assign(pBool(key, label, on !== false), { at: 'r-' + key })));
+          .concat((settings || []).map(p => Object.assign(p, { at: 'r-' + p.k })), parts.length < 2 ? [] : parts.map(([key, label, on]) => Object.assign(pBool(key, label, on !== false), { at: 'r-' + key }))); // one part only: nothing to choose
         // i18n-skip-start
         const quoted = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
         const panel = params.map(p => (p.type === 'sel' ? `<label><select id="${p.at}">${p.options.map(o => [].concat(o)).map(o => `<option value="${quoted(o[0])}"${o[0] === p.def ? ' selected' : ''}></option>`).join('')}</select></label>`
@@ -117,7 +118,7 @@
           function draw() {
             const size = SIZES[get('printSize')], all = content(K, get), pages = [];
             parts.forEach(([key]) => {
-              if (!get(key) || !all[key]) return;
+              if (parts.length > 1 && !get(key) || !all[key]) return;
               const [title, ...blocks] = all[key], list = fitted(K, blocks, size); let page = new Page(title, { name: false }), y = 33, first = true; pages.push(page);
               const turn = heads => { page = new Page('', { name: false }); pages.push(page); const s = /[?!]$/.test(title) ? TX('{1} (continued)', K.inLang(title)) : TX('{1}, continued', K.inLang(title)); page.add(say(s, LEFT, 22, fitSize(s, 5, WIDE), 700)); y = 27; first = true; if (heads) { page.add(heads.draw(y)); y += heads.tall; } };
               list.forEach((p, i) => {

@@ -1,3 +1,19 @@
+# Guy's Atelier v11.4: changes
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## SOGI 123: links to its guides and teacher resources (sheet 1164)
+- In School > Reference, group "LGBTQ+ students: support and safety", next to sheets 1159 to 1163.
+- A short list of direct links: the SOGI 123 website, its page with all resources, its main guide and other guides for teachers, lesson plans, and pages for principals and parents. In English and in French, each with a line that says what it is good for.
+- Click a link beside the sheet and it opens in a new browser tab. On paper, each page has a short address to type.
+- The Spanish version of the sheet is in Spanish. SOGI 123 has no Spanish pages, and the sheet says so.
+- Sheets 1163 and 1164 are now normal web pages on screen: read, select, copy and click them right away. Every link opens in a new browser tab. The printed sheet and the PDF look as before, and in the PDF the links can be clicked too.
+
+## Good to know
+- Only links: nothing of SOGI 123 is in the app. Its makers said in September 2026 that they are closing, so the links may stop working. They were opened on 26 December 2026.
+
+---
+
 # Guy's Atelier v11.3: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.

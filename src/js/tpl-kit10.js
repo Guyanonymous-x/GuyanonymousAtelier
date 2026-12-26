@@ -211,7 +211,8 @@
           const ref = /^url\(/.test(st.fill || '') && ids[st.fill.slice(5, -1)], thin = st['fill-opacity'] != null && +st['fill-opacity'] < 1; if (ref || thin || st['fill-rule'] === 'evenodd') { let r = outline(n, m); if (st['fill-rule'] === 'evenodd') r = holes(r); if (r.length && st.fill !== 'none') { if (ref) special(r, ref, m); else if (+st['fill-opacity'] !== 0) g.shape(r, thin ? { fa: +st['fill-opacity'], bare: true } : null, pale(st.fill, st.a)); } st.fill = 'none'; }
           const fill = n.tag !== 'line' && st.fill && st.fill !== 'none' ? pale(st.fill, st.a) : null, o = st.stroke && st.stroke !== 'none' && +st['stroke-width'] ? { c: pale(st.stroke, st.a), w: +st['stroke-width'] * size, cap: st['stroke-linecap'] || 'round', join: st['stroke-linejoin'] || 'round', abs: 1 } : null; if (o && st['stroke-opacity'] != null) o.a = +st['stroke-opacity']; if (o && st['stroke-dasharray']) { o.dash = st['stroke-dasharray'].split(/[ ,]+/).map(v => v * size); o.cap = st['stroke-linecap'] || 'butt'; }
           if (n.tag === 'circle') { const p = [m[0] * +(n.at.cx || 0) + m[2] * +(n.at.cy || 0) + m[4], m[1] * +(n.at.cx || 0) + m[3] * +(n.at.cy || 0) + m[5]]; if (o || fill) g.circle(p[0], p[1], +n.at.r * size, o, fill); return; }
-          const rings = outline(n, m); if (!rings.length) return; if (fill) g.shape(rings, null, fill);
+          const rings = outline(n, m); if (!rings.length) return; if (n.at['data-link']) { if (g.c && g.c.linkArea) g.c.linkArea(n.at['data-link'], rings[0]); return; } // V11.4: a link in the PDF
+          if (fill) g.shape(rings, null, fill);
           if (o) { const open = rings.filter(r => !shut(r)); rings.filter(shut).forEach(r => g.poly(r.slice(0, -1), o, true)); if (open.length) g.polys(open, o); }
         };
         walk(root, [s, 0, 0, s, x, y], { fill: '#000000', stroke: 'none', 'stroke-width': 1, a: 1 });
