@@ -62,7 +62,7 @@
       // what a set of loops and the shape have in common
       const both = loops => mkRegion([loops.map(l => (mkArea(l) > 0 ? l : l.slice().reverse())), rings.map((ring, n) => ((mkArea(ring) > 0) === (n === 0) ? ring : ring.slice().reverse()))], (a, b) => a !== 0 && b !== 0, 0.002).forEach(s => { if (Math.abs(mkArea(s.pts)) > 1e-3) { out.fills.push([s.pts, false]); s.holes.forEach(h => out.fills.push([h, true])); } });
       // a round dot, cut where the edge runs through it
-      const dot = (x, y, r) => {
+      const atEdge = [], dot = (x, y, r) => {
         if (x + r < box.x0 || x - r > box.x1 || y + r < box.y0 || y - r > box.y1) return;
         let cross = false, turns = false; const far = r * r;      // does the edge run through it, and is its middle inside?
         for (let i = 0; i < edges.length; i += 4) {
@@ -73,7 +73,7 @@
         if (!cross && !turns) return;
         const c = [], m = r < 0.35 ? 8 : r < 0.8 ? 12 : 20; for (let i = 0; i < m; i++) c.push([x + r * Math.cos(i * TAU / m), y + r * Math.sin(i * TAU / m)]);
         if (!cross) { out.fills.push([c, false]); return; }
-        both([c]);
+        atEdge.push(c);                // these are cut together at the end: much quicker for a shape with thousands of points
       };
       const cells = (sx, sy, each) => { for (let j = Math.floor(box.y0 / sy) - 1; j <= Math.ceil(box.y1 / sy) + 1; j++) for (let i = Math.floor(box.x0 / sx) - 1; i <= Math.ceil(box.x1 / sx) + 1; i++) each(i, j); };
       const curve = (step, each) => { for (let j = Math.floor(box.y0 / step) - 1; j <= Math.ceil(box.y1 / step) + 1; j++) each(j * step, j); };
@@ -100,6 +100,7 @@
       } else if (kind === 'echo') { for (let d = g; d < shape.inR && d < 200 * g; d += g) { const loops = makeOffset(rings[0], d, { holes: rings.slice(1), minArea: 0.05 }); if (!loops.length) break; loops.forEach(loop => out.lines.push(loop.concat([loop[0]]))); } }
       else if (kind === 'ray') { const [x, y] = shape.at, far = shape.far * 2 + 1, n = Math.max(8, Math.min(180, 4 * Math.round(TAU * shape.far / g / 5))); for (let i = 0; i < n; i++) { const t = shape.dir + i * TAU / n, r = i % 4 === 0 ? 0.5 * g : i % 2 === 0 ? 1.4 * g : 2.8 * g; cut([[x + r * Math.cos(t), y + r * Math.sin(t)], [x + far * Math.cos(t), y + far * Math.sin(t)]]); } }
       else if (kind === 'solid') rings.forEach((ring, n) => out.fills.push([ring, n > 0]));
+      if (atEdge.length) both(atEdge);
     }
     // About how many pieces of line a texture makes in each square of the distance
     const CLK_TEX_LOAD = { hatch: 0.3, cross: 0.5, tri: 0.6, dash: 0.4, stripe: 0.2, wave: 4, zig: 1, dots: 3, sand: 7, ring: 7, plus: 0.6, brick: 0.5, weave: 0.4, scale: 4.5, hex: 1, echo: 1, ray: 0.3, solid: 0, none: 0 };

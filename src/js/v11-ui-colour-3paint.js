@@ -248,7 +248,6 @@
         if (CLK_PAINT.keys) { trace([i]); line('#ffffff', 7); line('#b5202a', 4); }
       }
     });
-    FX.tools.unshift(FX.tools.pop());          // while the bar is open, the click is for colouring before anything else
     // The next shape in a direction: near, and rather straight ahead than aside
     function clkStep(got, i, dx, dy) {
       const from = got.faces[i].centre; let best = -1, least = Infinity;
