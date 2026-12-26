@@ -779,6 +779,7 @@
      * opts.holes  the holes of the shape (as in a face): they grow while the shape shrinks, and the other way round
      * opts.round  true: corners that open up are rounded, so that every place on the edge is exactly d away.
      *             Without it they stay sharp corners; one that would stick out more than 4 x d is cut off straight, d in front of the old corner
+     * opts.tol    mm, standard 0.02: how far such a round corner may be off. When it is given, the joints of a flattened curve stay single points
      * opts.minArea  mm², standard 0.01: smaller loops are left out
      * Each loop is a list of points. A hole of the result is a loop too, with loop.hole = true; it follows its outline and runs the
      * other way round (mkArea < 0), so that all loops together can be filled as one path.
@@ -797,7 +798,7 @@
           const a = [p[0] - u[1] * d, p[1] + u[0] * d], b = [p[0] - v[1] * d, p[1] + v[0] * d], tip = () => { const k = d / (1 + dot); return [p[0] - (u[1] + v[1]) * k, p[1] + (u[0] + v[0]) * k]; };
           if (cross < 0) simple = false;                                    // not convex
           if (opens) {
-            if (opts.round && Math.abs(cross) > 0.02) { const from = Math.atan2(a[1] - p[1], a[0] - p[0]), turn = mkTurn(from, Math.atan2(b[1] - p[1], b[0] - p[0])), m = Math.max(1, Math.ceil(Math.abs(turn) / Math.min(MK_BEND, 2 * Math.acos(Math.max(0.5, 1 - 0.02 / Math.abs(d)))))); for (let k = 0; k <= m; k++) out.push([p[0] + Math.abs(d) * Math.cos(from + turn * k / m), p[1] + Math.abs(d) * Math.sin(from + turn * k / m)]); }
+            if (opts.round && Math.abs(cross) > 0.02 && !(opts.tol && dot > 0.5 && Math.abs(d) * (Math.sqrt(2 / (1 + dot)) - 1) < opts.tol)) { const from = Math.atan2(a[1] - p[1], a[0] - p[0]), turn = mkTurn(from, Math.atan2(b[1] - p[1], b[0] - p[0])), m = Math.max(1, Math.ceil(Math.abs(turn) / Math.min(MK_BEND, 2 * Math.acos(Math.max(0.5, 1 - (opts.tol || 0.02) / Math.abs(d)))))); for (let k = 0; k <= m; k++) out.push([p[0] + Math.abs(d) * Math.cos(from + turn * k / m), p[1] + Math.abs(d) * Math.sin(from + turn * k / m)]); }
             else if (1 + dot > 0.125) out.push(tip());                        // 0.125 is a corner that sticks out 4 x d
             else {                                                            // a very sharp one is cut off straight, d in front of the corner
               simple = false; const mx = u[0] - v[0], my = u[1] - v[1], m = Math.hypot(mx, my), run = (Math.abs(d) - ((a[0] - p[0]) * mx + (a[1] - p[1]) * my) / m) / ((u[0] * mx + u[1] * my) / m);

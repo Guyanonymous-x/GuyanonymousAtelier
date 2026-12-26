@@ -14,7 +14,9 @@
      *              All sums there are of whole numbers under 2^53: they are exact, nothing can end up on the wrong side.
      * 3. Files     p3dSTL, p3d3MF (with p3dZip), p3dSVG        4. Preview  p3dView
      * In the app y points down; here it points UP from the first step on, so that the print seen from above is the drawing.
-     * Names that start with p3d are for this file only. It uses lzrMake (open screen), stgFine, and the settings of v11-ui-prints.js.
+     * When the drawing itself shows something three-dimensional, that shape comes first: see v11-ui-print3d-0real.js, where also precision, thinnest wall,
+     * output size and the picture of a mesh are. The flat drawing is then the second choice.
+     * Names that start with p3d are for the tab 3D print only. It uses lzrMake (open screen), stgFine, and the settings of v11-ui-prints.js.
      * ============================================================================
      */
     const P3D_UNIT = 1000;           // steps in a mm
@@ -24,6 +26,7 @@
     const P3D_BARE = '#f2ead8';      // pieces that have no colour in the drawing
     // i18n-skip-start
     const P3D_FILES = { head: "Binary STL in millimetres, made with Guy's Atelier", rels: '_rels/.rels', model: '3D/3dmodel.model', stl: 'model/stl', mf: 'model/3mf', parts: 'Metadata/model_settings.config' };
+    const P3D_UNITS = { mm: '(mm)', cm: '(cm)', in: '(in)' };
     // i18n-skip-end
     const P3D_MITRE = 101 * DEG;     // lines that turn more than this get a round corner instead of a pointed one (not 100: some patterns turn by exactly that)
 
@@ -31,9 +34,9 @@
 
     // Moves a loop to its left by d, into the area that lies on its left. The result may cross itself: where it still runs round the area
     // once is what is left. Sharp corners stay sharp on the outside of a bend, loose ends are walked round.
-    function p3dShift(ring, d) {
+    function p3dShift(ring, d, tol) {
       const n = ring.length, out = [], dir = ring.map((p, i) => { const q = ring[(i + 1) % n], len = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1e-12; return [(q[0] - p[0]) / len, (q[1] - p[1]) / len, len]; });
-      const step = Math.min(0.35, 2 * Math.acos(Math.max(0.5, 1 - 0.01 / d))); let simple = true;
+      const step = Math.min(0.35, 2 * Math.acos(Math.max(0.5, 1 - (tol || 0.01) / d))); let simple = true;
       for (let i = 0; i < n; i++) {
         const p = ring[i], u = dir[(i + n - 1) % n], v = dir[i], cross = u[0] * v[1] - u[1] * v[0], dot = u[0] * v[0] + u[1] * v[1];
         const turn = dot < 0 && Math.abs(cross) < 1e-7 ? -Math.PI : Math.atan2(cross, dot), tip = () => { const k = d / (1 + dot); out.push([p[0] - (u[1] + v[1]) * k, p[1] + (u[0] + v[0]) * k]); };
@@ -52,17 +55,18 @@
       const list = pts.slice().sort((p, q) => p[0] - q[0] || p[1] - q[1]), half = way => { const out = []; way.forEach(p => { while (out.length > 1 && (out[out.length - 1][0] - out[out.length - 2][0]) * (p[1] - out[out.length - 2][1]) - (out[out.length - 1][1] - out[out.length - 2][1]) * (p[0] - out[out.length - 2][0]) <= 0) out.pop(); out.push(p); }); out.pop(); return out; };
       return list.length > 2 ? Math.abs(mkArea(half(list).concat(half(list.slice().reverse())))) : 0;
     }
-    const p3dCircle = (x, y, r) => mkArcPts({ cx: x, cy: y, r, a0: 0, a1: TAU }, 0.01).pts;
+    const p3dCircle = (x, y, r, tol) => mkArcPts({ cx: x, cy: y, r, a0: 0, a1: TAU }, tol || 0.01).pts;
 
     // A hole for hanging at the top: in the frame when that is wide enough, else in a round tab on it. Gives { outer, holes }
-    function p3dHang(outer, hole, rim) {
+    // wall: the least material round the hole
+    function p3dHang(outer, hole, rim, wall, tol) {
       const box = mkBox(outer), cx = (box.x0 + box.x1) / 2; let x = cx, top = -Infinity;
       outer.forEach(ring => ring.forEach((p, i) => { const q = ring[(i + 1) % ring.length]; if ((p[0] <= cx) !== (q[0] <= cx)) top = Math.max(top, p[1] + (q[1] - p[1]) * (cx - p[0]) / (q[0] - p[0])); }));
       if (!(top > box.y1 - box.h * 0.25)) outer.forEach(ring => ring.forEach(p => { if (p[1] > top) { top = p[1]; x = p[0]; } }));
       const inside = [x, top - rim / 2], room = Math.min(...outer.flatMap(ring => ring.map((p, i) => { const q = ring[(i + 1) % ring.length]; return mkSegDist(inside[0], inside[1], p[0], p[1], q[0], q[1]); })));
-      if (rim >= hole + 2.4 && room >= hole / 2 + 1.1) return { outer, holes: [p3dCircle(inside[0], inside[1], hole / 2)], tab: false };
-      const y = top + hole / 2 + 0.8;
-      return { outer: mkRegion([outer.concat([p3dCircle(x, y, hole / 2 + 2.6)])], n => n > 0, 0.004).map(s => s.pts), holes: [p3dCircle(x, y, hole / 2)], tab: true };
+      if (rim >= hole + 2 * Math.max(1.2, wall) && room >= hole / 2 + Math.max(1.1, wall)) return { outer, holes: [p3dCircle(inside[0], inside[1], hole / 2, tol)], tab: false };
+      const y = top + hole / 2 + Math.max(0.8, wall);
+      return { outer: mkRegion([outer.concat([p3dCircle(x, y, hole / 2 + Math.max(2.6, wall), tol)])], n => n > 0, Math.min(0.004, tol)).map(s => s.pts), holes: [p3dCircle(x, y, hole / 2, tol)], tab: true };
     }
 
     // At most `most` colours: the two nearest ones (small areas first) become one until it fits. Gives a map from colour to colour
@@ -120,19 +124,24 @@
 
     /**
      * p3dMake(cap, P, width) -> { flat, high, base, cols, areas, W, H, tall, ... } or { tooMany } or { none }
-     * tied (its own): the open screen has parts that touch nothing: lzrMake of the laser tab gives them bars, and leaves out lines that shut in nothing.
+     * tied (its own): the open screen has parts that touch nothing. lzrMake of the laser tab finds the bars for them; then everything is made once more
+     * with those bars as lines, { bars, alone }, and what still touches nothing (loose lines) is left out. true: all of it as lzrMake makes it, less finely.
+     * lim: from p3dLimits: { tol: how far a curve may be off, xy and z: the thinnest wall and plate }, all before the output size stretches the print.
      * high: the height of each class in mm; base: the thickness of the plate; cols: the colour of each class; areas: mm² of each class.
      */
-    function p3dMake(cap, P, width, tied) {
+    function p3dMake(cap, P, width, tied, lim) {
+      const L = lim || p3dLimits(P), T = L.tol, fix = 0.2 * T; P = Object.assign({}, P); const made = P.made = Object.assign({}, P.made);
+      // nothing thinner than the thinnest wall
+      [['line', L.xy, true], ['rim', L.xy, P.kind !== 'tiles' || +P.rim > 0], ['plate', L.z, P.kind !== 'open'], ['thick', L.z, P.kind === 'open']].forEach(([key, least, on]) => { if (on && +P[key] < least - 1e-9) { made[key] = true; P[key] = least; } });
       const kind = P.kind, open = kind === 'open', tiles = kind === 'tiles', wide = +P.line, half = wide / 2, rim = tiles ? +P.rim : Math.max(wide, +P.rim), side = tiles ? half + rim : rim - half;
       const inkCol = String(state.inkColor || '').toLowerCase(), isInk = f => (f.a == null || f.a > 0.5) && (f.col === inkCol || (cap.lines.length > 0 && f.col === cap.lines[0].col));
-      let pieces = [], outer = [], groove = [], edge = P.edge, alone = '', small = 0, ties = 0, loose = 0, k = 1, tooThick = false;
-      if (tied) {
-        const Q = { bar: wide, kerf: 0, rim, room: P.room, edge, ties: P.ties, round: P.round, least: P.least }; let made = lzrMake(cap, Q, width);
-        if (made.parts > 1 && edge === 'own') { const again = lzrMake(cap, Object.assign({}, Q, { edge: p3dRound(cap) }), width); if (!again.none && !again.tooMany && again.parts === 1) { made = again; alone = p3dRound(cap); } }
-        if (made.tooMany || made.none) return made;
-        k = made.k * (Math.abs(made.W - width) < 0.2 ? width / made.W : 1); const turn = pts => pts.map(p => [p[0] * k, -p[1] * k]).reverse();
-        pieces = made.holes.map(h => ({ loops: [turn(h.pts)], tone: 0 })); outer = made.rims.map(turn); small = made.left; ties = made.ties.length; loose = made.loose;
+      let pieces = [], outer = [], groove = [], edge = P.edge, alone = '', small = 0, slim = 0, ties = 0, loose = 0, k = 1, tooThick = false;
+      if (tied === true) {
+        const Q = { bar: wide, kerf: 0, rim, room: P.room, edge, ties: P.ties, round: P.round, least: P.least }; let got = lzrMake(cap, Q, width);
+        if (got.parts > 1 && edge === 'own') { const again = lzrMake(cap, Object.assign({}, Q, { edge: p3dRound(cap) }), width); if (!again.none && !again.tooMany && again.parts === 1) { got = again; alone = p3dRound(cap); } }
+        if (got.tooMany || got.none) return got;
+        k = got.k * (Math.abs(got.W - width) < 0.2 ? width / got.W : 1); const turn = pts => pts.map(p => [p[0] * k, -p[1] * k]).reverse();
+        pieces = got.holes.map(h => ({ loops: [turn(h.pts)], tone: 0 })); outer = got.rims.map(turn); small = got.left; ties = got.ties.length; loose = got.loose;
       } else {
         // solid shapes in the colour of the ink have an edge too. Raised lines: it lies inside, so that the shape keeps its size
         const solid = cap.fills.filter(isInk), raise = kind === 'lines' && P.ink !== false, drawn = cap.lines.slice(), whole = mkBox(cap.lines.map(ln => ln.pts).concat(solid.map(f => f.pts), cap.clip ? [cap.clip.pts] : []));
@@ -143,19 +152,30 @@
           const inner = raise ? makeOffset(f.pts, half / about, { holes: f.holes, minArea: 0 }) : [];
           (inner.length ? inner : [f.pts, ...f.holes]).forEach(pts => drawn.push({ pts, closed: true, kind: '' }));
         });
-        if (cap.clip) drawn.push({ pts: cap.clip.pts, closed: true, kind: cap.clip.circle ? 'arc' : '' });
-        const box = mkBox(drawn.map(ln => ln.pts)), cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2; let net, trace, outs;
+        if (cap.clip) drawn.push({ pts: cap.clip.pts, closed: true, kind: cap.clip.circle ? 'arc' : '', arc: cap.clip.circle ? Object.assign({ a0: 0, a1: TAU }, cap.clip.circle) : null });
+        const solidPiece = tiles || kind === 'colours', gap = Math.max(Math.max(0, +P.least) / 2 + Math.max(0, +P.round), solidPiece ? L.xy / 2 : 0), tidy = Math.max(0.001, Math.min(0.004, 0.4 * T)), box = mkBox(drawn.map(ln => ln.pts)), cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2; let net, trace, outs, lost = false;
+        if (tied) { drawn.push(...tied.bars); ties = tied.bars.length; alone = tied.alone; }
         const lay = () => {
           const room = edge === 'own' ? 0 : Math.max(alone && !open ? 2.5 * wide : 0, +P.room || 0), list = drawn.slice(), inner = Math.max(4, width - 2 * side - 2 * room); tooThick = inner > width - 2 * side - 2 * room; k = inner / (box.w || 1);
           if (edge === 'rect') { const d = room / k, tall = Math.max(0, 0.02 * box.w - box.h) / 2; list.push({ pts: [[box.x0 - d, box.y0 - d - tall], [box.x1 + d, box.y0 - d - tall], [box.x1 + d, box.y1 + d + tall], [box.x0 - d, box.y1 + d + tall]], closed: true, kind: '' }); }
-          if (edge === 'round') { let far = 0; drawn.forEach(ln => ln.pts.forEach(p => { far = Math.max(far, Math.hypot(p[0] - cx, p[1] - cy)); })); k = inner / (2 * far); list.push({ pts: mkArcPts({ cx, cy, r: far + room / k, a0: 0, a1: TAU }, 0.01 / k).pts, closed: true, kind: 'arc' }); }
-          const segs = []; list.forEach(ln => { if (ln.pts.length < 2) return; const pts = mkThin(ln.closed ? ln.pts.concat([ln.pts[0]]) : ln.pts, 0.008 / k); for (let i = 1; i < pts.length; i++) segs.push(pts[i - 1][0] * k, -pts[i - 1][1] * k, pts[i][0] * k, -pts[i][1] * k); });
+          if (edge === 'round') { let far = 0; drawn.forEach(ln => ln.pts.forEach(p => { far = Math.max(far, Math.hypot(p[0] - cx, p[1] - cy)); })); k = inner / (2 * far); list.push({ pts: [], arc: { cx, cy, r: far + room / k, a0: 0, a1: TAU }, closed: true, kind: 'arc' }); }
+          const segs = []; let bar0 = Infinity, bar1 = 0; list.forEach(ln => { if (ln.bar) { bar0 = Math.min(bar0, segs.length / 4); bar1 = segs.length / 4 + 1; } const own = p3dRing(ln, 0.5 * T, k, Math.max(side, half + gap)); if (own.length < 2) return; const pts = mkThin(ln.closed ? own.concat([own[0]]) : own, fix / k); for (let i = 1; i < pts.length; i++) segs.push(pts[i - 1][0] * k, -pts[i - 1][1] * k, pts[i][0] * k, -pts[i][1] * k); });
           if (segs.length / 4 > MK_MAX_SEGS) { net = { tooMany: true, count: segs.length / 4 }; return; }
-          net = mkNet(segs, 0.02, null, null, MK_MAX_EDGES); if (net.tooMany) return;
-          p3dBuds(net); trace = mkTrace(net, null); outs = trace.loops.filter(lp => lp.area <= 0 && lp.up < 0);
+          net = mkNet(segs, Math.max(0.002, Math.min(0.02, T)), null, null, MK_MAX_EDGES); if (net.tooMany) return;
+          if (tied) {       // the ends of the bars that reach past the lines they join are cut off again
+            const deg = new Int32Array(net.X.length), keep = net.A.map(() => true); net.A.forEach((a, e) => { deg[a]++; deg[net.B[e]]++; });
+            for (let again = true; again;) { again = false; net.A.forEach((a, e) => { const b = net.B[e]; if (keep[e] && net.S[e] >= bar0 && net.S[e] < bar1 && (deg[a] === 1 || deg[b] === 1)) { keep[e] = false; deg[a]--; deg[b]--; again = true; } }); }
+            const cut = one => one.filter((_, e) => keep[e]); net = { X: net.X, Y: net.Y, A: cut(net.A), B: cut(net.B), S: cut(net.S), WA: cut(net.WA), WB: cut(net.WB) };
+          }
+          p3dBuds(net); trace = mkTrace(net, null);
+          if (tied) {
+            const off = new Set(trace.loops.filter(lp => lp.area <= 0 && lp.up >= 0).map(lp => lp.comp)), { loops, loopOf } = trace; if (loops.some(lp => lp.area > 0.02 && off.has(lp.comp))) lost = true;
+            if (off.size) trace = mkTrace(net, Uint8Array.from(net.A, (_, e) => (off.has(loops[loopOf[2 * e]].comp) ? 0 : 1)));
+          }
+          outs = trace.loops.filter(lp => lp.area <= 0 && lp.up < 0);
         };
         const ringOf = lp => lp.hs.map(h => { const n = h & 1 ? net.B[h >> 1] : net.A[h >> 1]; return [net.X[n], net.Y[n]]; });
-        const reach = far => mkRegion([outs.map(lp => p3dShift(ringOf(lp), far).pts)], n => n < 0, 0.004).map(s => s.pts);
+        const reach = far => mkRegion([outs.map(lp => p3dShift(ringOf(lp), far, T / 2).pts)], n => n < 0, tidy).map(s => s.pts);
         lay(); if (net.tooMany) return net;
         outer = reach(side || 0.001);
         if (edge === 'own') {
@@ -163,44 +183,95 @@
           const shut = outs.reduce((sum, lp) => sum - lp.area, 0);
           if (outer.length !== 1 || shut < 0.3 * p3dHull(drawn.flatMap(ln => ln.pts)) * k * k) { edge = alone = p3dRound(cap, box); lay(); if (net.tooMany) return net; outer = reach(side || 0.001); }
         }
-        if (open && trace.loops.some(lp => lp.area <= 0 && lp.up >= 0)) return p3dMake(cap, P, width, true);
+        if (open && lost) return p3dMake(cap, P, width, true, L);
+        if (open && !tied && trace.loops.some(lp => lp.area <= 0 && lp.up >= 0)) {
+          const got = lzrMake(cap, { bar: wide, kerf: 0, rim, room: P.room, edge, ties: P.ties, round: 0, least: 0 }, width); if (got.tooMany || got.none) return got;
+          // each bar reaches a little into the lines that it joins
+          const more = Math.min(0.12, 0.3 * half / k), bars = got.ties.map(([p, q]) => { const len = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, x = (q[0] - p[0]) / len * more, y = (q[1] - p[1]) / len * more; return { pts: [[p[0] - x, p[1] - y], [q[0] + x, q[1] + y]], closed: false, kind: 'line', bar: true }; });
+          return p3dMake(cap, Object.assign({}, P, { edge }), width, got.loose || !bars.length ? true : { bars, alone }, L);
+        }
         // pointed corners reach further out than the width of the frame: the drawing gets a little smaller for that
         for (let pass = 0; pass < 3; pass++) {
           const now = mkBox(outer).w, body = mkBox(outs.map(ringOf)).w, by = (width - (now - body)) / body; if (Math.abs(now - width) < 0.004 || !(by > 0.2) || tooThick) break;
           for (let n = 0; n < net.X.length; n++) { net.X[n] *= by; net.Y[n] *= by; } trace.loops.forEach(lp => { lp.area *= by * by; }); k *= by; outer = reach(side || 0.001);
         }
         if (tiles && rim > 0) groove = reach(half).map(ring => ring.slice().reverse());     // the raised frame begins one line further out
-        const gap = Math.max(0, +P.least) / 2 + Math.max(0, +P.round), paint = kind === 'colours' || (raise && solid.length) ? mkPaint(cap.fills) : null, inner = new Map(), tones = new Map();
+        const paint = kind === 'colours' || (raise && solid.length) ? mkPaint(cap.fills) : null, inner = new Map(), tones = new Map();
         trace.loops.forEach(lp => { if (lp.area <= 0 && lp.up >= 0) { if (!inner.has(lp.up)) inner.set(lp.up, []); inner.get(lp.up).push(lp); } });
         trace.loops.forEach((lp, at) => {
           if (lp.area <= 0) return;
           const inky = pts => { const big = mkBiggest([pts]), col = paint([big.p[0] / k, -big.p[1] / k], big.r / k); return !!col && isInk({ col }); };
           if (lp.area < Math.PI * (half + gap) ** 2) { if (lp.area > 0.02 && !(raise && paint && inky(ringOf(lp)))) small++; return; }       // no room for even a round hole
-          const rings = [lp, ...(inner.get(at) || [])].map(one => p3dShift(ringOf(one), half + gap)), easy = rings.length === 1 && rings[0].simple;
-          const shapes = easy ? [{ pts: rings[0].pts, holes: [] }] : mkRegion([rings.map(one => one.pts)], n => n > 0, 0.004); let any = false;
+          const mine = [lp, ...(inner.get(at) || [])].map(ringOf), rings = mine.map(ring => p3dShift(ring, half + gap, T / 2)), easy = rings.length === 1 && rings[0].simple;
+          const shapes = easy ? [{ pts: rings[0].pts, holes: [] }] : mkRegion([rings.map(one => one.pts)], n => n > 0, tidy); let any = false, kept = 0, whole = null; const full = () => { if (!whole) { const all = mine.map(ring => p3dShift(ring, half, T / 2)); whole = all.length === 1 && all[0].simple ? [all[0].pts] : mkRegion([all.map(one => one.pts)], n => n > 0, tidy).flatMap(part => [part.pts, ...part.holes]); } return whole; }, boxes = [];
+          // of a piece with many holes only what lies near a part of it
+          const around = loops => { const all = full(), b = mkBox(loops); if (all.length < 3) return all; return all.filter((ring, i) => { const c = boxes[i] || (boxes[i] = mkBox([ring])); return c.x0 <= b.x1 && c.x1 >= b.x0 && c.y0 <= b.y1 && c.y1 >= b.y0; }); };
           shapes.forEach(s => {
             if (mkArea(s.pts) < 0.001) return;
             let col = paint ? p3dAsk(s, k, paint) : null;
             if (raise && col && isInk({ col })) { any = true; return; }
-            const loops = gap > 0 ? makeOffset(s.pts, -gap, { holes: s.holes, round: +P.round > 0, minArea: 0 }) : [s.pts, ...s.holes]; if (!loops.length) return;
-            any = true; col = col || P3D_BARE; if (kind === 'colours') tones.set(col, (tones.get(col) || 0) + Math.abs(mkArea(s.pts))); pieces.push({ loops, col, tone: 0 });
+            let loops = gap > 0 ? makeOffset(s.pts, -gap, { holes: s.holes, round: +P.round > 0, minArea: 0, tol: T / 2 }) : [s.pts, ...s.holes]; if (!loops.length) return;
+            // where a short side got lost on the way in, the corner that comes back can reach into the line beside it: that is cut off
+            if (gap > 0 && !(+P.round > 0) && !(easy && loops.length === 1 && loops[0].length === mine[0].length) && p3dBeyond(loops, around(loops), Math.max(0.003, 0.75 * T))) { const cut = mkRegion([loops, around(loops)], (one, two) => one > 0 && two > 0, tidy).flatMap(part => [part.pts, ...part.holes]); if (cut.length) loops = cut; }
+            any = true; kept += Math.abs(loops.reduce((sum, ring) => sum + mkArea(ring), 0)); col = col || P3D_BARE; if (kind === 'colours') tones.set(col, (tones.get(col) || 0) + Math.abs(mkArea(s.pts))); pieces.push({ loops, col, tone: 0 });
           });
           if (!any && !(raise && paint && inky(ringOf(lp)))) small++;
+          // what was narrower than the thinnest wall is no part of the piece any more
+          else if (any && solidPiece && !(+P.round > 0) && L.xy > +P.least) { const room = full().reduce((sum, ring) => sum + mkArea(ring), 0); if (room - kept > 0.25 * L.xy * L.xy) slim++; }
         });
         if (kind === 'colours') { const to = p3dTones(tones, Math.max(1, (+P.reels || 8) - 1)), names = [...new Set(to.values())]; pieces.forEach(pc => { pc.tone = names.indexOf(to.get(pc.col)); }); pieces.names = names; pieces.bare = tones.size === 1 && tones.has(P3D_BARE); }
       }
       const names = pieces.names || [], bare = !!pieces.bare; let hang = null;
-      if (+P.hole > 0) { hang = p3dHang(outer, +P.hole, rim); outer = hang.outer; }
+      if (+P.hole > 0) { hang = p3dHang(outer, +P.hole, rim, L.xy, T / 2); outer = hang.outer; }
       if (tiles && rim > 0) pieces.push({ loops: outer.concat(groove), tone: 0 });
-      const holes = hang ? hang.holes.map(ring => ring.slice().reverse()) : [], again = snap => p3dBorders(pieces, outer.concat(holes), snap), flat = again(0.006) || again(0.012) || again(0.025);
+      const holes = hang ? hang.holes.map(ring => ring.slice().reverse()) : [], again = snap => p3dBorders(pieces, outer.concat(holes), snap), flat = (T < 0.02 && again(Math.max(0.0015, 0.3 * T))) || again(0.006) || again(0.012) || again(0.025);
       if (!flat) return { none: true }; if (flat.tooMany) return flat;
       const plate = +P.plate, high = open ? [0, +P.thick, 0] : tiles ? [0, plate, plate + +P.rise] : kind === 'colours' ? [0, plate + +P.rise] : [0, plate + +P.rise, plate];
       const tally = new Map(); cap.lines.forEach(ln => tally.set(ln.col, (tally.get(ln.col) || 0) + ln.pts.length)); const lineCol = tally.size ? [...tally].reduce((best, one) => (one[1] > best[1] ? one : best))[0] : inkCol || '#241f1c';
       const cols = ['', kind === 'colours' ? lineCol : P3D_BODY, P3D_BODY]; if (kind === 'colours') { cols.length = 2; (names.length ? names : [P3D_BARE]).forEach(col => { cols.push(col); high.push(plate + +P.fill); }); }
       const areas = high.map(() => 0); flat.loops.forEach(lp => { const area = p3dArea(flat, lp.ids); areas[lp.a] += area; areas[lp.b] -= area; }); areas[0] = 0;
       const box = p3dBox(flat);
-      return { kind, flat, high, base: open ? 0 : plate, cols, areas, W: box.w, H: box.h, tall: Math.max(...high), volume: areas.reduce((sum, area, i) => sum + area * high[i], 0), alone, small, ties, loose, k, line: wide, bare, tab: !!(hang && hang.tab), tooThick,
+      return { kind, flat, high, base: open ? 0 : plate, cols, areas, W: box.w, H: box.h, tall: Math.max(...high), volume: areas.reduce((sum, area, i) => sum + area * high[i], 0), alone, small, slim, ties, loose, k, line: wide, bare, made, thin: L.thin, tab: !!(hang && hang.tab), tooThick,
         parts: flat.loops.filter(lp => lp.b === 0 && p3dArea(flat, lp.ids) > 0).length, pieces: flat.loops.filter(lp => lp.a > 1 && p3dArea(flat, lp.ids) > 0).length - (tiles && rim > 0 ? 1 : 0), tones: names.length };
+    }
+    // Is a corner of these loops outside the others by more than slack? The sides of the others are kept by squares of the plane, so that only near ones are looked at
+    function p3dBeyond(loops, others, slack) {
+      const n = others.reduce((sum, ring) => sum + ring.length, 0), box = mkBox(others), size = Math.max(4 * slack, Math.max(box.w, box.h) / Math.sqrt(n + 1)), cells = new Map(), at = v => Math.floor(v / size), key = (i, j) => i * 1048576 + j; if (!n) return false;
+      others.forEach(ring => ring.forEach((p, i) => {
+        const q = ring[(i + 1) % ring.length], x1 = at(Math.max(p[0], q[0]) + slack), y1 = at(Math.max(p[1], q[1]) + slack); for (let x = at(Math.min(p[0], q[0]) - slack); x <= x1; x++) for (let y = at(Math.min(p[1], q[1]) - slack); y <= y1; y++) { const one = key(x, y); if (!cells.has(one)) cells.set(one, []); cells.get(one).push([p, q]); }
+      }));
+      return loops.some(ring => ring.some(([x, y]) => (cells.get(key(at(x), at(y))) || []).every(([p, q]) => {
+        const dx = q[0] - p[0], dy = q[1] - p[1], len = dx * dx + dy * dy || 1, t = Math.max(0, Math.min(1, ((x - p[0]) * dx + (y - p[1]) * dy) / len)); return Math.hypot(p[0] + t * dx - x, p[1] + t * dy - y) > slack;
+      }) && mkWind(others, x, y) <= 0));
+    }
+    // The points of a line, in mm of the drawing. A part of a circle gets as many as the finished size needs, also when it is moved outwards by far
+    function p3dRing(ln, tol, k, far) {
+      const { arc, pts } = ln; if (!arc || !(arc.r > 0)) return pts;
+      const r = arc.r * k, made = mkArcPts(arc, tol * r / (r + 2 * Math.max(0, far)) / k); if (!pts.length || (ln.closed && made.full)) return made.pts;
+      const near = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) < 0.01, list = made.pts; if (ln.closed || made.full || !near(list[0], pts[0]) || !near(list[list.length - 1], pts[pts.length - 1])) return pts;
+      list[0] = pts[0]; list[list.length - 1] = pts[pts.length - 1]; return list;
+    }
+    // The drawing with its curves followed to within tol mm of the finished print, or { rich: true } when that would take too many points
+    function p3dCapture(ctx, tiles, width, tol) {
+      const rough = ctx.capture({ tileCount: tiles }), k = width / (rough.box.w || 1), want = 0.6 * tol / k; if (want >= MK_TOL) return rough;
+      let round = 0; rough.lines.forEach(ln => { if (ln.kind === 'curve') round += ln.pts.length; }); rough.fills.forEach(f => { if (f.pts.length > 30) round += f.pts.length / 2; });
+      if (round * Math.sqrt(MK_TOL / want) > 0.8 * MK_MAX_SEGS) return { rich: true };
+      return ctx.capture({ tileCount: tiles, tol: MK_TOL * Math.pow(2, Math.floor(2 * Math.log2(want / MK_TOL)) / 2) });
+    }
+    // The flat drawing as precisely as asked, or as precisely as it can be done: then data.followed says how far a curve may be off
+    function p3dFinest(ctx, P, width, scale) {
+      const order = ['extreme', 'fine', 'normal'], lim = p3dLimits(P, scale), tiles = +P.tiles || 1;
+      for (let i = Math.max(0, order.indexOf(P.fine || 'normal')); i < 3; i++) {
+        const tol = P3D_FINE[order[i]].tol * lim.tol / (P3D_FINE[P.fine] || P3D_FINE.normal).tol, cap = p3dCapture(ctx, tiles, width, tol); if (cap.rich) continue;
+        const data = p3dMake(cap, P, width, false, Object.assign({}, lim, { tol })); if (data.tooMany) continue;
+        if (order[i] !== (P.fine || 'normal')) data.followed = P3D_FINE[order[i]].tol; return data;
+      }
+      const data = p3dMake(stgFine(ctx, tiles, width, 0.02), P, width, false, Object.assign({}, lim, { tol: 0.02 })); data.followed = 0.05; return data;
+    }
+    // The flat print stretched by the output size: for the picture, the words and the SVG
+    function p3dScaled(data, scale) {
+      const [x, y, z] = scale; if (x === 1 && y === 1 && z === 1) return data;
+      const { flat } = data; return Object.assign({}, data, { flat: Object.assign({}, flat, { X: flat.X.map(v => v * x), Y: flat.Y.map(v => v * y) }), high: data.high.map(v => v * z), areas: data.areas.map(v => v * x * y), base: data.base * z, tall: data.tall * z, W: data.W * x, H: data.H * y, volume: data.volume * x * y * z, line: data.line * Math.min(x, y) });
     }
     // The colour of a piece in the drawing. In its middle; a very large one (the ground round hundreds of dots) at several places along its edge
     function p3dAsk(s, k, paint) {
@@ -376,11 +447,11 @@
 
     // STL as bytes: 80 for the heading, the number of triangles, and 50 for each
     function p3dSTL(mesh) {
-      const { pts, tri } = mesh, n = tri.length / 3, buf = new ArrayBuffer(84 + 50 * n), view = new DataView(buf), { head } = P3D_FILES;
+      const { pts, tri } = mesh, unit = mesh.unit || P3D_UNIT, n = tri.length / 3, buf = new ArrayBuffer(84 + 50 * n), view = new DataView(buf), { head } = P3D_FILES;
       for (let i = 0; i < head.length; i++) view.setUint8(i, head.charCodeAt(i));
       view.setUint32(80, n, true);
       for (let t = 0, at = 84; t < n; t++, at += 50) {
-        const c = [0, 1, 2].map(j => { const v = 3 * tri[3 * t + j]; return [pts[v] / P3D_UNIT, pts[v + 1] / P3D_UNIT, pts[v + 2] / P3D_UNIT]; }), u = c[1].map((v, i) => v - c[0][i]), w = c[2].map((v, i) => v - c[0][i]);
+        const c = [0, 1, 2].map(j => { const v = 3 * tri[3 * t + j]; return [pts[v] / unit, pts[v + 1] / unit, pts[v + 2] / unit]; }), u = c[1].map((v, i) => v - c[0][i]), w = c[2].map((v, i) => v - c[0][i]);
         const norm = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], len = Math.hypot(...norm) || 1;
         [norm.map(v => v / len), ...c].forEach((row, j) => row.forEach((v, i) => view.setFloat32(at + 12 * j + 4 * i, v, true)));
       }
@@ -413,10 +484,10 @@
     }
     // The model file of a 3MF: several bodies are the parts of one object
     function p3dModel(bodies, title) {
-      const mm = v => String(v / P3D_UNIT), out = ['<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">\n'];
+      const out = ['<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">\n'];
       out.push(`<metadata name="Title">${escapeXML(title)}</metadata>\n<metadata name="Application">Guy's Atelier</metadata>\n<resources>\n<basematerials id="1">\n${bodies.map(one => `<base name="${escapeXML(one.name)}" displaycolor="${one.col.toUpperCase()}"/>`).join('\n')}\n</basematerials>\n`);
       bodies.forEach((one, i) => {
-        const { pts, tri } = one.mesh, rows = [];
+        const { pts, tri } = one.mesh, unit = one.mesh.unit || P3D_UNIT, mm = v => String(v / unit), rows = [];
         for (let v = 0; v < pts.length; v += 3) rows.push(`<vertex x="${mm(pts[v])}" y="${mm(pts[v + 1])}" z="${mm(pts[v + 2])}"/>`);
         out.push(`<object id="${i + 2}" type="model" name="${escapeXML(one.name)}" pid="1" pindex="${i}">\n<mesh>\n<vertices>\n${rows.join('\n')}\n</vertices>\n<triangles>\n`); rows.length = 0;
         for (let t = 0; t < tri.length; t += 3) rows.push(`<triangle v1="${tri[t]}" v2="${tri[t + 1]}" v3="${tri[t + 2]}"/>`);
@@ -498,21 +569,28 @@
     }
 
     /* ======================== 5. The tab ======================== */
+    const P3D_SMALL = 'At this output size some corners would fall together, so no closed body can be made. Give larger numbers.';
     const P3D_NAMES = { lines: 'Lines raised on a plate', tiles: 'Pieces raised like tiles', colours: 'Coloured pieces between raised lines', open: 'Open screen, without a plate' };
-    const P3D_SETTINGS = (unit, more) => [
+    const p3dBase = unit => lpSizeFields(unit, { mm: true, cm: 10, max: 60, tip: 'How wide the print is made. Lines and walls keep their thickness. The output size below stretches the finished model instead, walls too.' }).map(one => (one.k === 'wcm' ? Object.assign(one, { min: 2, step: 0.1 }) : one.k === 'win' ? Object.assign(one, { min: 1, step: 0.05 }) : one));
+    const p3dFineFields = fine => [
+      { k: 'fine', label: 'Precision', t: 'sel', def: 'normal', opts: [['normal', 'Usual (0.4 mm nozzle)'], ['fine', 'Fine (0.2 mm nozzle)'], ['extreme', 'Extreme (resin printer)']], tip: 'How closely curves are followed, and how small widths and heights can be set. Finer makes larger files and takes longer.' },
+      { k: 'thin', label: 'Thinnest wall (mm)', t: 'range', def: (P3D_FINE[fine] || P3D_FINE.normal).thin, min: 0.1, max: 5, step: 0.05, tip: 'Nothing in the finished print is made thinner than this; narrower parts are left out. Only corners may end in a point. It follows the precision until you change it.' }
+    ];
+    // fine: the precision. It decides how small the widths and heights can be set
+    const P3D_SETTINGS = (unit, more, fine) => { const lvl = fine === 'extreme' ? 2 : fine === 'fine' ? 1 : 0, of = (...list) => list[lvl]; return [
       { k: 'kind', label: 'What stands up', t: 'sel', def: 'lines', opts: Object.entries(P3D_NAMES), tip: 'Raised lines work for every drawing. The other three need lines that shut in pieces. Coloured pieces are for printers with several colours.' },
-      ...lpSizeFields(unit, { mm: true, cm: 10, max: 60, tip: 'How wide the finished print is, over everything. The other side follows from the drawing.' }).map(one => (one.k === 'wcm' ? Object.assign(one, { min: 2, step: 0.1 }) : one.k === 'win' ? Object.assign(one, { min: 1, step: 0.05 }) : one)),
-      { k: 'line', label: 'Width of the lines (mm)', t: 'range', def: 1.6, min: 0.4, max: 12, step: 0.1, tip: 'How wide the raised lines, the grooves or the bars are. A usual nozzle lays about 0.4 mm at a time.' },
-      { k: 'plate', label: 'Thickness of the plate (mm)', t: 'range', def: 2, min: 0.4, max: 20, step: 0.2, on: P => P.kind !== 'open', tip: 'How thick the plate under the lines or pieces is.' },
-      { k: 'thick', label: 'Thickness of the screen (mm)', t: 'range', def: 3, min: 0.6, max: 30, step: 0.2, on: P => P.kind === 'open', tip: 'How thick the bars are, from the bed upwards.' },
-      { k: 'rise', label: 'Height above the plate (mm)', t: 'range', def: 1.2, min: 0.2, max: 20, step: 0.1, on: P => P.kind !== 'open', tip: 'How far the lines stand up from the plate, or the pieces when they are raised like tiles.' },
-      { k: 'fill', label: 'Height of the coloured pieces (mm)', t: 'range', def: 0.8, min: 0.2, max: 20, step: 0.1, on: P => P.kind === 'colours', tip: 'How thick the coloured pieces on the plate are. Made as high as the lines, the top becomes flat.' },
+      ...p3dBase(unit), ...p3dFineFields(fine),
+      { k: 'line', label: 'Width of the lines (mm)', t: 'range', def: 1.6, min: of(0.4, 0.2, 0.1), max: 12, step: of(0.1, 0.05, 0.05), tip: 'How wide the raised lines, the grooves or the bars are. A usual nozzle lays about 0.4 mm at a time.' },
+      { k: 'plate', label: 'Thickness of the plate (mm)', t: 'range', def: 2, min: of(0.4, 0.2, 0.1), max: 20, step: of(0.2, 0.1, 0.05), on: P => P.kind !== 'open', tip: 'How thick the plate under the lines or pieces is.' },
+      { k: 'thick', label: 'Thickness of the screen (mm)', t: 'range', def: 3, min: of(0.6, 0.4, 0.2), max: 30, step: of(0.2, 0.1, 0.05), on: P => P.kind === 'open', tip: 'How thick the bars are, from the bed upwards.' },
+      { k: 'rise', label: 'Height above the plate (mm)', t: 'range', def: 1.2, min: of(0.2, 0.1, 0.05), max: 20, step: of(0.1, 0.05, 0.05), on: P => P.kind !== 'open', tip: 'How far the lines stand up from the plate, or the pieces when they are raised like tiles.' },
+      { k: 'fill', label: 'Height of the coloured pieces (mm)', t: 'range', def: 0.8, min: of(0.2, 0.1, 0.05), max: 20, step: of(0.1, 0.05, 0.05), on: P => P.kind === 'colours', tip: 'How thick the coloured pieces on the plate are. Made as high as the lines, the top becomes flat.' },
       { k: 'edge', label: 'Outer shape', t: 'sel', def: 'own', opts: [['own', 'As the drawing ends'], ['rect', 'A rectangle round it'], ['round', 'A circle round it']], tip: 'The outline of the print. A drawing that does not hold together by itself gets a circle or a rectangle.' },
       { k: 'rim', label: 'Width of the outer frame (mm)', t: 'range', def: 3, min: 0, max: 40, step: 0.5, tip: 'The edge round the whole print. It is never narrower than the lines; round tiles it may be 0.' },
       { k: 'view', label: 'Preview shows', t: 'sel', def: 'slant', opts: [['slant', 'The print at an angle'], ['top', 'The print from above']], tip: 'Drag the picture sideways or up and down to turn it. This changes nothing in the files.' },
       ...(more ? [lpMoreField({ adv: true })] : []),
       { k: 'room', label: 'Space to the outer frame (mm)', t: 'range', def: 0, min: 0, max: 60, step: 0.5, adv: true, on: P => P.edge !== 'own', tip: 'How far the frame stays away from the drawing where they come closest.' },
-      { k: 'least', label: 'Smallest space that stays open (mm)', t: 'range', def: 0.4, min: 0, max: 6, step: 0.1, adv: true, tip: 'Spaces between the lines that are narrower than this are filled, narrow corners too. For tiles: narrower pieces are left out.' },
+      { k: 'least', label: 'Smallest space that stays open (mm)', t: 'range', def: 0.4, min: 0, max: 6, step: of(0.1, 0.05, 0.05), adv: true, tip: 'Spaces between the lines that are narrower than this are filled, narrow corners too. For tiles: narrower pieces are left out.' },
       { k: 'round', label: 'Round the corners (mm)', t: 'range', def: 0, min: 0, max: 8, step: 0.1, adv: true, tip: 'Rounds the corners of the spaces between the lines. Spaces too small for the rounding disappear.' },
       { k: 'ink', label: 'Raise solid dark shapes too', t: 'bool', def: true, adv: true, on: P => P.kind === 'lines', tip: 'Dots, letters and other shapes that are filled with the colour of the ink stand up together with the lines.' },
       { k: 'reels', label: 'Filaments at most', t: 'range', def: 8, min: 2, max: 16, step: 1, adv: true, on: P => P.kind === 'colours', tip: 'How many filaments your printer can hold. The plate with its lines takes one, each colour of the pieces another. The colours that look most alike become one.' },
@@ -520,19 +598,25 @@
       { k: 'hole', label: 'Hole for hanging (mm, 0 = none)', t: 'range', def: 0, min: 0, max: 12, step: 0.5, adv: true, tip: 'A round hole at the top. When the frame is too narrow for it, a small round tab is added.' },
       { k: 'lie', label: 'How it lies on the printer', t: 'sel', def: 'base', opts: [['base', 'Base down, as you see it'], ['down', 'Turned over, face down'], ['mirror', 'Mirror image, for a stamp']], adv: true, tip: 'Face down gives flat work a smooth face. A mirror image is right for stamps and cookie presses. The SVG always stays as the drawing.' },
       { k: 'turn', label: 'Turn the preview (°)', t: 'range', def: -20, min: -180, max: 180, step: 5, adv: true, on: P => P.view !== 'top', tip: 'Turns the picture of the print, the same as dragging it. This changes nothing in the files.' }
-    ];
+    ]; };
     function p3dWords(data, P) {
-      const num = v => I18N.num(+v.toFixed(1)), cm3 = data.volume / 1000, say = [`Finished size: ${lpSizeWords(data.W, data.H, P.unit)}`, `Height: ${num(data.tall)} mm`], warn = text => say.push({ text, kind: 'warn' }), body = data.high[1] - data.base;
+      const num = v => I18N.num(+v.toFixed(1)), cm3 = data.volume / 1000, say = [`Finished size: ${lpSizeWords(data.W, data.H, P.unit)}`, `Height: ${p3dMm(data.tall)} mm`], warn = text => say.push({ text, kind: 'warn' }), body = data.high[1] - data.base, { made = {}, thin } = data;
       say.push(`Volume: ${num(cm3)} cm³. In PLA that is at most about ${num(cm3 * P3D_PLA)} g; printed partly hollow it is less.`);
       if (data.kind === 'colours') { say.push(`Filaments needed: ${data.tones + 1}. One is for the plate with its lines, the others for the colours of the pieces.`); say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.'); if (data.bare) say.push('The pieces have no colours in this drawing, so they all get the same one.'); }
-      if (data.kind === 'lines' || data.kind === 'tiles') say.push(`For a second colour, let the printer pause at a height of ${num(data.base)} mm and change the filament.`);
+      if (data.kind === 'lines' || data.kind === 'tiles') say.push(`For a second colour, let the printer pause at a height of ${p3dMm(data.base)} mm and change the filament.`);
       if (data.alone) say.push(data.alone === 'round' ? 'By itself this drawing does not hold together as one piece, so a circle was put round it.' : 'By itself this drawing does not hold together as one piece, so a rectangle was put round it.');
       if (data.ties) say.push(`Bars added so that no part falls out: ${data.ties}`);
       if (data.small) say.push(data.kind === 'tiles' ? `Pieces too small to print, left out: ${data.small}` : `Spaces too narrow to stay open, now filled: ${data.small}`);
       if (data.pieces && data.small > data.pieces) warn('Much of this drawing closes up at this size. Make the print larger or the lines narrower.');
       if (!data.pieces && data.kind !== 'lines') warn(data.kind === 'open' ? 'With bars this wide no hole is left. Make the piece larger or the bars narrower.' : 'With lines this wide no piece is left between them. Make the print larger or the lines narrower.');
       if (data.kind === 'lines' && !data.pieces) warn('With lines this wide no space is left between them. Make the print larger or the lines narrower.');
-      if (data.line < 0.8) warn('Lines under about 0.8 mm are hard to print: that is two passes of a usual 0.4 mm nozzle.');
+      if (made.line) warn(data.kind === 'open' ? `Bars made ${p3dMm(thin)} mm wide, your thinnest wall.` : `Lines made ${p3dMm(thin)} mm wide, your thinnest wall.`);
+      if (made.rim) warn(`Outer frame made ${p3dMm(thin)} mm wide, your thinnest wall.`);
+      if (made.plate) warn(`Plate made ${p3dMm(thin)} mm thick, your thinnest wall.`);
+      if (made.thick) warn(`Screen made ${p3dMm(thin)} mm thick, your thinnest wall.`);
+      if (data.slim) say.push(`Pieces that lost corners or parts narrower than your thinnest wall: ${data.slim}`);
+      if (data.followed) say.push(`Too much detail for this precision: here curves are followed to about ${p3dMm(data.followed)} mm.`);
+      p3dThinWords(P).forEach(warn);
       if (data.W > P3D_BED || data.H > P3D_BED) warn(`This is larger than the bed of many printers (about ${P3D_BED} mm). Look up the size of yours.`);
       if (data.kind !== 'open' && data.base < 1) warn('A plate under 1 mm bends easily and may come loose from the bed.');
       if (data.kind === 'open' && data.high[1] < 1.6) warn('A screen under about 1.6 mm breaks easily.');
@@ -546,38 +630,115 @@
       say.push('Look at the file in your slicer before you print it.');
       return say;
     }
+    // What the print of a real shape is like. data as made, size: the factors of the output size { x, y, z }
+    function p3dSay(data, size, P) {
+      const [W, D, H] = [data.W * size.x, data.D * size.y, data.H * size.z], cm3 = data.volume * size.x * size.y * size.z / 1000, num = v => I18N.num(+v.toFixed(1)), say = [`Finished size: ${p3dMm(W)} × ${p3dMm(D)} × ${p3dMm(H)} mm (width, depth, height)`], warn = text => say.push({ text, kind: 'warn' });
+      say.push(`Volume: ${num(cm3)} cm³. In PLA that is at most about ${num(cm3 * P3D_PLA)} g; printed partly hollow it is less.`);
+      (data.notes || []).forEach(note => say.push(typeof note === 'function' ? note(size) : note));
+      if (data.bodies.length > 1) say.push('In Bambu Studio and OrcaSlicer the 3MF gives each colour its own filament number. The STL is one body without colours.');
+      if (data.wall && data.wall * Math.min(size.x, size.y, size.z) < +P.thin - 1e-3) warn(`The thinnest wall is ${p3dMm(data.wall * Math.min(size.x, size.y, size.z))} mm. Make the print larger or the walls thicker.`);
+      p3dThinWords(P).forEach(warn);
+      if (W > P3D_BED || D > P3D_BED) warn(`This is larger than the bed of many printers (about ${P3D_BED} mm). Look up the size of yours.`);
+      if (H > 250) warn('This is higher than many printers can go (about 250 mm). Look up the height of yours.');
+      say.push('Look at the file in your slicer before you print it.');
+      return say;
+    }
+    // A thinnest wall that is too thin for the printer that was chosen
+    const p3dThinWords = P => { const least = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; return +P.thin < least - 1e-9 ? [`Walls and lines under about ${p3dMm(least)} mm are hard to print at this precision.`] : []; };
+    // What stays from one drawing to the next while the app is open. thinOwn: the thinnest wall was set by hand; widths: of the flat print, and of every real shape
+    const P3D_KEPT = { scale: [1, 1, 1], keep: true, thinOwn: false, widths: {}, forShape: '', drawing: '', real: false };
     makeTab({
       id: 'print3d', name: '3D print', order: 24.7,
       build(host, ctx) {
-        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
-        let data = null, drag = { turn: 0, lift: 0 }, held = null;
-        const picture = () => { if (!data) return; const P = panel.vals, top = P.view === 'top', seen = p3dView(data, (top ? 0 : +P.turn) + drag.turn, Math.max(12, Math.min(90, (top ? 90 : 44) + drag.lift)), P.lie === 'mirror'); ctx.show(seen.w, seen.h, seen.paint, { back: 'white' }); };
+        const K = P3D_KEPT, R = p3dRealOf(), id = R ? state.generators.activeId : '', kindKey = 'kind_' + id, VIEW = ['view', 'turn', 'view3', 'lift'], WIDE = ['wmm', 'wcm', 'win'];
+        const intro = document.createElement('p'); intro.className = 'text-xs text-amber-100/85'; intro.textContent = R ? 'This drawing shows something three-dimensional. Print that shape itself as a solid body, or the flat drawing in relief.' : 'The drawing as a solid body for a 3D printer, as STL or 3MF, or its shapes as SVG for a CAD program.'; host.appendChild(intro);
+        const box = document.createElement('div'); host.appendChild(box);
+        let before = null, panel = null, data = null,       // before: the size of the last one that could be made, so that another number can be typed after one that could not
+          seen = null, look = null, drag = { turn: 0, lift: 0 }, held = null, goal = null, last = { key: '' };
+        const kept = () => (MAKE_UI.vals.print3d = MAKE_UI.vals.print3d || {}), real = () => !!R && kept().shape !== 'flat', own = P => Object.assign({}, P, { kind: P[kindKey] });
+        const size3 = () => { const [x, y, z] = K.scale; return { x, y, z }; };
+        const wish = () => (R && R.wide(gxParams(id))) || 100;
+        // the width that belongs to what is made now, in all three units
+        const place = () => {
+          const P = kept(); let mm = 0;
+          if (real()) { const want = wish(); let one = K.widths[id]; if (!one || Math.abs(one.want - want) > 0.01) one = K.widths[id] = { want, mm: Math.max(20, Math.min(want, P3D_MOST)) }; mm = one.mm; K.real = true; }
+          else if (K.widths.flat) mm = K.widths.flat.mm; else if (K.real) mm = 100;
+          if (mm) { P.wmm = Math.round(mm); P.wcm = +(mm / 10).toFixed(1); P.win = +(Math.round(mm / 25.4 / 0.05) * 0.05).toFixed(2); }
+        };
+        const fields = unit => {
+          const P = kept(), shape = R ? [{ k: 'shape', label: 'Shape', t: 'sel', def: 'real', opts: [['real', 'The real 3D shape'], ['flat', 'The flat drawing']], tip: 'The real shape is what the drawing shows, in space. The flat drawing gives its lines or pieces in relief on a plate.' }] : []; let list;
+          if (real()) list = shape.concat(
+            R.kinds.length > 1 ? [{ k: kindKey, label: 'How it is made', t: 'sel', def: R.kinds[0][0], opts: R.kinds, tip: 'The first choice is the easiest to print.' }] : [],
+            p3dBase(unit).map(one => (WIDE.includes(one.k) ? Object.assign(one, { label: R.size.replace(P3D_UNITS.mm, P3D_UNITS[unit]) }) : one)), p3dFineFields(P.fine),
+            R.settings.map(one => (one.on ? Object.assign({}, one, { on: V => one.on(own(V)) }) : one)),
+            [{ k: 'view3', label: 'Preview shows', t: 'sel', def: 'slant', opts: [['slant', 'The print at an angle'], ['top', 'The print from above'], ['below', 'The print from below']], tip: 'Drag the picture sideways or up and down to turn it, also to look from below. This changes nothing in the files.' },
+              { k: 'turn', label: 'Turn the preview (°)', t: 'range', def: -20, min: -180, max: 180, step: 5, adv: true, tip: 'Turns the picture of the print, the same as dragging it. This changes nothing in the files.' },
+              { k: 'lift', label: 'Look from below or above (°)', t: 'range', def: 40, min: -90, max: 90, step: 5, adv: true, on: V => V.view3 === 'slant', tip: 'How high the eye stands: 90 is straight above, below 0 you look from underneath. This changes nothing in the files.' }]);
+          else list = shape.concat(P3D_SETTINGS(unit, lpMore(), P.fine));
+          list.forEach(one => { if (one.t === 'range' && Number.isFinite(P[one.k])) P[one.k] = Math.max(one.min, Math.min(one.max, P[one.k])); });      // another precision has other limits
+          return list;
+        };
+        const picture = quick => {
+          if (!data) return; const P = panel.vals;
+          if (look) { const [turn, lift] = P.view3 === 'top' ? [0, 90] : P.view3 === 'below' ? [0, -90] : [+P.turn, +P.lift]; p3dPicture(ctx, look, turn + drag.turn, Math.max(-90, Math.min(90, lift + drag.lift)), quick); return; }
+          const top = P.view === 'top', shown = p3dView(seen, (top ? 0 : +P.turn) + drag.turn, Math.max(12, Math.min(90, (top ? 90 : 44) + drag.lift)), P.lie === 'mirror'); ctx.show(shown.w, shown.h, shown.paint, { back: 'white' });
+        };
+        // the model as made, before the output size; the same settings are not worked out twice
+        const solve = (P, width) => {
+          const lim = p3dLimits(P, K.scale), key = JSON.stringify([real(), width, lim, Object.keys(P).filter(name => ![...VIEW, ...WIDE, 'unit', 'lie'].includes(name)).sort().map(name => [name, P[name]])]);
+          if (key !== last.key) last = { key, data: real() ? R.make(gxParams(id), Object.assign(own(P), { tol: lim.tol, thin: lim.all }), width) : p3dFinest(ctx, P, width, K.scale) };
+          return last.data;
+        };
+        const stretch = mesh => { const got = p3dStretch(mesh, K.scale); if (!got) throw new Error(I18N.T(P3D_SMALL)); return got; };
+        const fail = text => { data = seen = look = null; ctx.setResult({ text, kind: 'warn' }); ctx.show(1, 1, () => {}, { back: 'white' }); ctx.saves([]); sizes.sync(); };
         const make = () => ctx.work(() => {
-          const P = panel.vals, width = lpWidth(P), cap = stgFine(ctx, +P.tiles || 1, width, 0.02);
-          data = p3dMake(cap, P, width);
-          if (data.tooMany || data.none) {
-            ctx.setResult({ text: data.tooMany ? 'This drawing has too many lines to be taken apart. Larger tiles or fewer repeats in its settings help.' : P.kind === 'open' ? 'The lines of this drawing shut in no pieces, so they would not hold together. Choose raised lines on a plate.' : 'This could not be made from this drawing.', kind: 'warn' });
-            data = null; ctx.show(1, 1, () => {}, { back: 'white' }); ctx.saves([]); return;
+          const P = panel.vals, width = lpWidth(P), solid = real(); K.widths[solid ? id : 'flat'] = { want: solid ? wish() : 0, mm: width };
+          // thinner walls would come out of a smaller output size: then the model is made again with thicker ones, and the size that was typed is met again
+          for (let pass = 0; pass < 4; pass++) {
+            data = solve(P, width); if (data.none || data.tooMany || !goal) break;
+            const made = solid ? [data.W, data.D, data.H] : [data.W, data.H, data.tall], by = goal.mm / (made[goal.axis] * K.scale[goal.axis]); if (Math.abs(by - 1) < 1e-6) break;
+            if (K.keep) K.scale.forEach((v, i) => { K.scale[i] = v * by; }); else K.scale[goal.axis] *= by;
           }
-          picture(); ctx.setResult(p3dWords(data, P));
-          const name = ctx.fileName('3d'), title = I18N.T(ctx.title), made = data;
+          goal = null;
+          if (data.tooMany || data.none) { fail(typeof data.none === 'string' ? data.none : data.tooMany ? 'This drawing has too many lines to be taken apart. Larger tiles or fewer repeats in its settings help.' : P.kind === 'open' ? 'The lines of this drawing shut in no pieces, so they would not hold together. Choose raised lines on a plate.' : 'This could not be made from this drawing.'); return; }
+          seen = solid ? data : p3dScaled(data, K.scale); look = solid ? p3dLook(data.bodies, K.scale) : null; sizes.sync(); picture();
+          const small = K.scale.some(v => v < 1) && !p3dStretch(solid ? data.single : p3dBodies(data, P, false)[0].mesh, K.scale); if (small) { ctx.setResult({ text: P3D_SMALL, kind: 'warn' }); ctx.saves([]); return; }
+          const say = solid ? p3dSay(data, size3(), P) : p3dWords(seen, P), one = K.widths[id];
+          if (solid && one && one.want > P3D_MOST + 1 && width < one.want - 1) say.splice(1, 0, `The drawing asks for a width of ${p3dMm(one.want)} mm. This one is smaller, so that it fits most printers.`);
+          if (K.scale.some(v => v !== 1)) say.splice(1, 0, `Stretched to ${K.scale.map(p3dPer).join(' × ')} of the size it was made in.`);
+          ctx.setResult(say);
+          const name = ctx.fileName('3d'), title = I18N.T(ctx.title), made = data, flat = seen, bodies = apart => (solid ? (apart ? made.bodies.map(part => ({ name: I18N.T(part.name), col: part.col, mesh: part.mesh })) : [{ mesh: made.single }]) : p3dBodies(made, panel.vals, apart)).map(part => Object.assign({}, part, { mesh: stretch(part.mesh) }));
           ctx.saves([
-            { label: 'Save STL', title: 'One closed body in millimetres, for every slicer', run: () => ctx.work(() => { triggerBlobDownload(new Blob([p3dSTL(p3dBodies(made, panel.vals, false)[0].mesh)], { type: P3D_FILES.stl }), name + '.stl'); showToast('Saved the body as STL.'); }) },
-            { label: 'Save 3MF', title: 'In millimetres, with colours; coloured pieces are parts of their own', run: () => ctx.work(async () => { triggerBlobDownload(new Blob([await p3d3MF(p3dBodies(made, panel.vals, true), title)], { type: P3D_FILES.mf }), name + '.3mf'); showToast('Saved the body as 3MF.'); }) },
-            { label: 'Save SVG', title: 'The flat shapes in true size, one group for each height, to give them a height in a CAD program', run() { triggerBlobDownload(new Blob([p3dSVG(made, title)], { type: 'image/svg+xml' }), name + '.svg'); showToast('Saved the flat shapes as SVG.'); } }
-          ]);
+            { label: 'Save STL', title: 'One closed body in millimetres, for every slicer', run: () => ctx.work(() => { triggerBlobDownload(new Blob([p3dSTL(bodies(false)[0].mesh)], { type: P3D_FILES.stl }), name + '.stl'); showToast('Saved the body as STL.'); }) },
+            { label: 'Save 3MF', title: 'In millimetres, with colours; coloured pieces are parts of their own', run: () => ctx.work(async () => { triggerBlobDownload(new Blob([await p3d3MF(bodies(true), title)], { type: P3D_FILES.mf }), name + '.3mf'); showToast('Saved the body as 3MF.'); }) }
+          ].concat(solid ? [] : [
+            { label: 'Save SVG', title: 'The flat shapes in true size, one group for each height, to give them a height in a CAD program', run() { triggerBlobDownload(new Blob([p3dSVG(flat, title)], { type: 'image/svg+xml' }), name + '.svg'); showToast('Saved the flat shapes as SVG.'); } }
+          ]));
         });
-        const panel = lpPanel(ctx, host, 'print3d', unit => P3D_SETTINGS(unit, lpMore()), keys => {
-          if (keys.includes('view') || keys.includes('turn')) drag = { turn: 0, lift: 0 };
-          if (data && keys.every(key => key === 'view' || key === 'turn')) { picture(); return; }
-          if (data && keys.every(key => key === 'lie')) { picture(); ctx.setResult(p3dWords(data, panel.vals)); return; }
+        const start = focus => {
+          box.innerHTML = ''; panel = lpPanel(ctx, box, 'print3d', fields, change, 'mm');
+          const sel = focus && [...box.querySelectorAll('select')].find(one => [...one.options].some(o => o.value === focus)); if (sel) sel.focus();
+        };
+        const change = keys => {
+          const P = panel.vals;
+          if (keys.includes('view') || keys.includes('view3') || keys.includes('turn') || keys.includes('lift')) drag = { turn: 0, lift: 0 };
+          if (keys.includes('shape')) { before = data = null; place(); K.scale.fill(1); goal = null; drag = { turn: 0, lift: 0 }; start('flat'); make(); return; }
+          if (keys.includes('fine')) { if (!K.thinOwn) P.thin = (P3D_FINE[P.fine] || P3D_FINE.normal).thin; start('extreme'); ctx.later(make); return; }
+          if (keys.includes('thin')) K.thinOwn = true;
+          if (!keys.includes('unit') && keys.some(key => WIDE.includes(key))) { K.scale.fill(1); goal = null; sizes.sync(); }
+          if (data && keys.every(key => VIEW.includes(key))) { picture(); return; }
+          if (data && keys.every(key => key === 'lie')) { picture(); ctx.setResult(p3dWords(seen, P)); return; }
           ctx.later(make);
-        }, 'mm');
+        };
+        if (K.drawing !== state.mode + id + ctx.title) { K.drawing = state.mode + id + ctx.title; K.scale.fill(1); }      // another drawing starts at 100%
+        if (R && K.forShape !== id) { K.forShape = id; kept().shape = 'real'; }
+        place(); start();
+        const sizes = p3dSizeBox(host, { size: () => (!data || data.none || data.tooMany ? before : (before = real() ? [data.W, data.D, data.H] : [data.W, data.H, data.tall])), scale: K.scale, get keep() { return K.keep; }, set keep(on) { K.keep = on; }, change(axis, mm) { goal = axis < 0 ? null : { axis, mm }; ctx.later(make); } });
         // the picture turns when it is dragged
         const grid = host.closest('.mku-grid'), cv = grid && grid.querySelector('.mku-canvas'); let wait = 0;
         const down = e => { if (!data) return; held = { x: e.clientX, y: e.clientY, turn: drag.turn, lift: drag.lift }; try { cv.setPointerCapture(e.pointerId); } catch (err) { /* not everywhere */ } };
-        const move = e => { if (!held) return; drag = { turn: held.turn + (e.clientX - held.x) * 0.5, lift: Math.max(-80, Math.min(80, held.lift + (e.clientY - held.y) * 0.4)) }; if (!wait) wait = requestAnimationFrame(() => { wait = 0; if (ctx.alive()) picture(); }); };
-        const up = () => { held = null; }, on = [['pointerdown', down], ['pointermove', move], ['pointerup', up], ['pointercancel', up]];
+        const move = e => { if (!held) return; const P = panel.vals, from = P.view3 === 'top' ? 90 : P.view3 === 'below' ? -90 : +P.lift, [lo, hi] = look ? [-90 - from, 90 - from] : [-80, 80]; drag = { turn: held.turn + (e.clientX - held.x) * 0.5, lift: Math.max(lo, Math.min(hi, held.lift + (e.clientY - held.y) * 0.4)) }; if (!wait) wait = requestAnimationFrame(() => { wait = 0; if (ctx.alive()) picture(!!held); }); };
+        const up = () => { const was = held; held = null; if (was && look && ctx.alive()) picture(); }, on = [['pointerdown', down], ['pointermove', move], ['pointerup', up], ['pointercancel', up]];
         if (cv) { on.forEach(([name, fn]) => cv.addEventListener(name, fn)); cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab'; }
         make();
         return () => { if (cv) { on.forEach(([name, fn]) => cv.removeEventListener(name, fn)); cv.style.touchAction = ''; cv.style.cursor = ''; } };
