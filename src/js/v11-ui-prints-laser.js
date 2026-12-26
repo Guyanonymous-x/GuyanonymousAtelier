@@ -10,6 +10,9 @@
      * Uses stgBase, stgHit, stgTurns and stgPieces from v11-ui-prints-glass.js. Names that start with lzr are for this file only.
      * ============================================================================
      */
+    // How far along a ring each of its points lies, and last the whole way round; the nearest point of the stretch from a to b
+    const lzrRound = ring => ring.reduce((all, p, i) => { const q = ring[(i + 1) % ring.length]; all.push(all[i] + Math.hypot(q[0] - p[0], q[1] - p[1])); return all; }, [0]);
+    const lzrNearest = (p, a, b) => { const v = [b[0] - a[0], b[1] - a[1]], n = v[0] * v[0] + v[1] * v[1], t = n ? Math.max(0, Math.min(1, ((p[0] - a[0]) * v[0] + (p[1] - a[1]) * v[1]) / n)) : 0; return [a[0] + t * v[0], a[1] + t * v[1]]; };
     // Bars from every loose part to what is round it. least: how many for each part.
     function lzrTie(faces, least) {
       const done = [], bars = []; let todo = [];
@@ -19,6 +22,7 @@
         todo.forEach(f => {
           const rings = [f.pts, ...f.holes], lines = [];
           f.holes.forEach(ring => {
+            const had = lines.length;
             // from its own corners where it has them, spread evenly round it
             const b = mkBox([ring]), cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2, tips = stgTurns(ring).filter(one => !one.soft && one.turn < -STG_INSIDE), angle = p => Math.atan2(p[1] - cy, p[0] - cx);
             const far = Math.max(...tips.map(one => Math.hypot(one.p[0] - cx, one.p[1] - cy)), 0), outer = tips.filter(one => Math.hypot(one.p[0] - cx, one.p[1] - cy) > far * 0.97), n = outer.length, from = [];
@@ -29,11 +33,21 @@
             }
             from.forEach(p => {
               let d = stgUnit([cx, cy], p), hit = stgHit(rings, [p[0] + d[0] * 1e-3, p[1] + d[1] * 1e-3], d);
-              // the straight way out may first run through the part itself: then the nearest place round it
+              // the straight way out may first run through the part itself: then this bar is left out
               const mid = hit && [p[0] + d[0] * hit.t / 2, p[1] + d[1] * hit.t / 2];
               if (!hit || !mkWind([f.pts], mid[0], mid[1]) || f.holes.some(h => mkWind([h], mid[0], mid[1]))) return;
               lines.push([p, hit.q]);
             });
+            // a curly part may have less than two of those: then the shortest ways to what is round it, well apart from each other
+            if (lines.length - had < 2) {
+              lines.length = had; const near = [], some = lzrRound(ring), long = some[some.length - 1];
+              ring.forEach((p, i) => { let best = null; rings.forEach(one => { if (one === ring) return; one.forEach((a, j) => { const b = one[(j + 1) % one.length], q = lzrNearest(p, a, b), far = Math.hypot(q[0] - p[0], q[1] - p[1]); if (!best || far < best.far) best = { p, q, far, at: some[i] }; }); }); if (best && best.far > 1e-6) near.push(best); });
+              near.sort((a, b) => a.far - b.far).forEach(one => {
+                const mid = [(one.p[0] + one.q[0]) / 2, (one.p[1] + one.q[1]) / 2]; if (lines.length - had >= least || !mkWind([f.pts], mid[0], mid[1]) || f.holes.some(h => mkWind([h], mid[0], mid[1]))) return;
+                if (near.some(two => two.used && Math.min(Math.abs(two.at - one.at), long - Math.abs(two.at - one.at)) < long / (least + 2))) return;
+                one.used = true; lines.push([one.p, one.q]);
+              });
+            }
           });
           const subs = lines.length ? stgPieces(f, lines) : null;
           if (!subs) { done.push(f); return; }

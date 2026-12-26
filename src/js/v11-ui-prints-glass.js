@@ -148,8 +148,9 @@
     function stgPieces(face, cuts) {
       const subs = makeFaces([face.pts, ...face.holes].map(pts => ({ pts, closed: true, kind: '' })).concat(cuts.map(([p, q]) => ({ pts: [p, q], closed: false, kind: 'line' }))), { snap: 0.02, minArea: 1e-4 });
       if (subs.tooMany || !subs.length) return null;
-      const whole = subs.reduce((sum, f) => sum + f.area, 0), mine = face.holes.length ? subs.filter(f => !face.holes.some(h => mkWind([h], f.centre[0], f.centre[1]))) : subs;
-      if (mine.length < 1 || Math.abs((face.holes.length ? mine.reduce((sum, f) => sum + f.area, 0) : whole) - face.area) > 0.02 * face.area + 0.05) return null;
+      // an outline that touches itself also closes in pockets that do not belong to the piece
+      const mine = subs.filter(f => mkWind([face.pts], f.centre[0], f.centre[1]) && !face.holes.some(h => mkWind([h], f.centre[0], f.centre[1])));
+      if (mine.length < 1 || Math.abs(mine.reduce((sum, f) => sum + f.area, 0) - face.area) > 0.02 * face.area + 0.05) return null;
       mine.forEach(f => { f.col = face.col; });
       return mine;
     }
