@@ -18,7 +18,7 @@ module.exports = ({ run, need, near, print }) => {
   /* ---- which circles compass and ruler can divide ---- */
   const can = n => { while (n % 2 === 0) n /= 2; for (const prime of [3, 5, 17]) if (n % prime === 0) n /= prime; return n === 1; };
   need('numbers for compass and ruler', run('GX.rosette.exact.join()') === Array.from({ length: 28 }, (_, i) => i + 5).filter(can).join());
-  open('rosette', { n: 9 }); need('9 points: the note says no', /cannot be divided exactly/.test(note())); open('rosette', { n: 17 }); need('17 points: the note says yes', /can be divided exactly/.test(note()));
+  open('rosette', { n: 9 }); need('9 points: the note says no', /: not exact with compass/.test(note())); open('rosette', { n: 17 }); need('17 points: the note says yes', /: exact with compass/.test(note()));
 
   /* ---- the rosette: every line ends on another, the right number of closed pieces, the full symmetry ---- */
   const one = set => run(`(() => { const P = Object.assign(ctlDefaults(GX.rosette.params), ${JSON.stringify(set)}), D = GX.rosette, G = D.roGeo(P), o = D.roPut(G, P, 45, 0, 0, 0); return { G, lines: [o.star.concat([o.star[0]])].concat(o.cross, o.petals.map(p => p.line), o.kites.map(q => q.line), o.outer), reach: G.reach }; })()`);

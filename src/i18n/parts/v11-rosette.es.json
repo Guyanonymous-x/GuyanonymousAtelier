@@ -1,6 +1,6 @@
 {
- "{1} points can be divided exactly with compass and ruler.": "Un círculo se divide exactamente en {1} con regla y compás.",
- "{1} points cannot be divided exactly with compass and ruler: use a protractor ({2}° each) or try with the compass until it fits.": "Un círculo no se divide exactamente en {1} con regla y compás: usa un transportador ({2}° cada uno) o prueba con el compás hasta que encaje.",
+ "{1} points: exact with compass and ruler.": "{1} puntas: exacto con regla y compás.",
+ "{1} points: not exact with compass and ruler. Use a protractor, {2}° each.": "{1} puntas: no es exacto con regla y compás. Usa un transportador, {2}° cada una.",
  "Rosette Designer": "Diseñador de rosetas",
  "Petals round a centre star: length, width, shoulders and tips, with rings, frame or a repeating net": "Pétalos alrededor de una estrella central: largo, ancho, hombros y puntas, con anillos, marco o una red que se repite",
  "Drag the round handles on the drawing, or use the settings: the tip of a petal, its shoulder, a point of the centre star and the valley between two points.": "Arrastra los tiradores redondos del dibujo o usa los ajustes: la punta de un pétalo, su hombro, una punta de la estrella central y el hueco entre dos puntas.",
@@ -72,7 +72,6 @@
  "The valleys of the star are {1} mm from the centre.": "Los huecos de la estrella están a {1} mm del centro.",
  "Each petal is {1} mm wide at the star and {2} mm at the shoulder.": "Cada pétalo mide {1} mm de ancho en la estrella y {2} mm en el hombro.",
  "In the gaps {1} of the petal lines meet no other line and stop at the tip.": "En los huecos, {1} de las líneas de los pétalos no encuentran otra línea y se detienen en la punta.",
- "Every petal line goes on until it meets another one.": "Cada línea de pétalo sigue hasta encontrar otra.",
  "A small polygon closes the middle of the large gaps.": "Un polígono pequeño cierra el centro de los huecos grandes.",
  "A square net needs a number of points that 4 divides.": "Una red cuadrada necesita un número de puntas divisible por 4.",
  "A hexagonal net needs a number of points that 6 divides.": "Una red hexagonal necesita un número de puntas divisible por 6.",
@@ -134,8 +133,8 @@
  "Every polygon": "Todos los polígonos",
  "Do the same in every polygon. The lines go straight on across each side.": "Haz lo mismo en cada polígono. Las líneas cruzan cada lado en línea recta.",
  "Finish the large stars, ink the lines and rub out the net.": "Termina las estrellas grandes, pasa las líneas a tinta y borra la red.",
- "Exact: every polygon is regular. The points of the stars are {1}° and {2}° apart.": "Exacto: todos los polígonos son regulares. Las puntas de las estrellas están separadas {1}° y {2}°.",
- "The stars are exact ({1}° and {2}° from point to point). The small polygons are not quite regular: corners up to {3}° off, longest side {4} times the shortest.": "Las estrellas son exactas ({1}° y {2}° de punta a punta). Los polígonos pequeños no son del todo regulares: ángulos con un desvío de hasta {3}°, el lado más largo mide {4} veces el más corto.",
+ "Exact: every polygon is regular.": "Exacto: todos los polígonos son regulares.",
+ "Stars exact. Small polygons: corners up to {1}° off regular, longest side {2} times the shortest.": "Estrellas exactas. Polígonos pequeños: ángulos a {1}° como máximo de lo regular, el lado más largo mide {2} veces el más corto.",
  "These two stars share sides, so both take the mean angle, {1}°.": "Estas dos estrellas comparten lados, así que ambas toman el ángulo medio, {1}°.",
  "{1} pairs of lines do not meet inside their polygon and end at its corner: choose a larger angle.": "{1} pares de líneas no se encuentran dentro de su polígono y terminan en su esquina: elige un ángulo mayor."
 }

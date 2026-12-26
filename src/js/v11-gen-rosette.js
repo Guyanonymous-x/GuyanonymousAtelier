@@ -151,7 +151,7 @@
         const room = P.frame === 'poly' ? Math.cos(G.half) : 1, need = P.frame === 'poly' ? Math.max(G.tipR / room, G.reach) : G.reach;
         return { G, k: R * Math.min(1, 1 / need), at: -Math.PI / 2, net: false };
       }
-      const roDivide = n => (RO_EXACT.includes(n) ? T('{1} points can be divided exactly with compass and ruler.', n) : T('{1} points cannot be divided exactly with compass and ruler: use a protractor ({2}° each) or try with the compass until it fits.', n, num(360 / n, 2)));
+      const roDivide = n => (RO_EXACT.includes(n) ? T('{1} points: exact with compass and ruler.', n) : T('{1} points: not exact with compass and ruler. Use a protractor, {2}° each.', n, num(360 / n, 2)));
 
       const roDef = defGen({
         id: 'rosette', group: PAT, lib: RO_LIB, name: 'Rosette Designer', subtitle: 'Petals round a centre star: length, width, shoulders and tips, with rings, frame or a repeating net',
@@ -226,7 +226,7 @@
             h.ink(1.3); net.gaps.forEach(g => put.forEach(s => lines(g.lines.map(l => l.map(p => [p[0] + s[0], p[1] + s[1]])))));
             c.restore();
             if (P.frame && P.frame !== 'none') { h.ink(1.6); if (shape === 'square') h.poly([[-R, -R], [R, -R], [R, R], [-R, R]], true); else if (shape === 'poly') h.poly(rim, true); else h.circle(0, 0, R); }
-            say.push(net.left ? T('In the gaps {1} of the petal lines meet no other line and stop at the tip.', net.left) : T('Every petal line goes on until it meets another one.'));
+            if (net.left) say.push(T('In the gaps {1} of the petal lines meet no other line and stop at the tip.', net.left));
             if (net.gaps.some(g => g.hub)) say.push(T('A small polygon closes the middle of the large gaps.'));
           } else {
             const one = roPut(G, P, k, at, 0, 0), quarter = [];
@@ -271,7 +271,10 @@
             if (id === 'core') { const core = clamp(whole(100 * dist / s.k), 10, 75), keep = P.core + P.len; return { core, len: clamp(keep - core, 15, 85) }; }
             if (id === 'v') return { depth: clamp(whole(100 * (1 - Math.max(0, u) / (G.c * Math.cos(G.half)))), 5, 90) };
             const sh = clamp(whole(100 * (u - r.A[0]) / (r.T[0] - r.A[0])), 15, 92), wide = clamp(whole(100 * Math.max(0, w) / r.A[1]), 40, 300);
-            return Math.abs(wide - 100) < 7 ? { sh, sides: 'par' } : { sh, sides: 'free', wide };
+            if (Math.abs(wide - 100) < 7) return { sh, sides: 'par' };
+            // the setting follows what is drawn when the width is held
+            const g = roGeo(Object.assign({}, P, { sh, sides: 'free', wide })).rings[0];
+            return { sh, sides: 'free', wide: clamp(whole(100 * g.S[1] / g.A[1]), 40, 300) };
           };
           return {
             spots, drag,
@@ -436,7 +439,7 @@
           c.restore();
           if (st < 4) h.guide(0.5, [6, 4]); else h.ink(1.6);
           if (P.frame || st < 4) { if (P.shape === 'square') h.poly([[-R, -R], [R, -R], [R, R], [-R, R]], true); else h.circle(0, 0, R); }
-          const [nA, nB] = N.n, say = [N.off < 0.005 ? T('Exact: every polygon is regular. The points of the stars are {1}° and {2}° apart.', num(360 / nA, 2), num(360 / nB, 2)) : T('The stars are exact ({1}° and {2}° from point to point). The small polygons are not quite regular: corners up to {3}° off, longest side {4} times the shortest.', num(360 / nA, 2), num(360 / nB, 2), num(N.off, 1), num(N.ratio, 2))];
+          const say = [N.off < 0.005 ? T('Exact: every polygon is regular.') : T('Stars exact. Small polygons: corners up to {1}° off regular, longest side {2} times the shortest.', num(N.off, 1), num(N.ratio, 2))];
           if (P !== P0) say.push(T('These two stars share sides, so both take the mean angle, {1}°.', num(P.angA, 2)));
           if (missed) say.push(T('{1} pairs of lines do not meet inside their polygon and end at its corner: choose a larger angle.', missed));
           return say.join(' ');
