@@ -1,10 +1,10 @@
-# Guy's Atelier v11.0
+# Guy's Atelier v11.1
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.0 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.1 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -18,9 +18,11 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
 - **Plates:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective:** 6 step-by-step lessons, and perspective grids.
-- **Pattern generators:** 61 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. New in v11.0: 26 more, among them your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
+- **Pattern generators:** 62 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. They include your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
 - **Effects for any drawing:** colours and palettes, click to colour, textures, bands that go over and under, layers, mixing two designs, bending, changing across the page, filling a shape, and a proportion overlay.
 - **Make real things:** a repeat tile without a seam, large prints over several pages, stained glass, laser cutting, quilt, cross-stitch and mosaic patterns, paper models, and a labyrinth to lay out on the ground.
+- **3D printing (new in v11.1):** almost any drawing, and 76 of the sheets, as an STL or 3MF file for a 3D printer, with a filament number for each colour and sizes in millimetres. Domes, muqarnas, solids and knots are printed as real shapes; flat drawings can become relief, vases, rings, stamps, mosaic tiles or a ball run. No model has been printed on a real printer yet.
+- **Celtic Knot Designer (new in v11.1):** draw and pull knots by hand, with colours, borders and loops, as flat bands or as a 3D rope.
 - **Helpers for patterns:** an explanation on every setting, undo and redo, Surprise me, a sheet of variations, points to drag on the drawing, "Exact?" for compass and ruler, short cards on where patterns come from, and finding the grid in a photo.
 - **Sheets:** 882 printable templates (about 850 of them in French and in Spanish too): graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.

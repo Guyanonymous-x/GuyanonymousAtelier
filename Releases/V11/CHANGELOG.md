@@ -1,3 +1,37 @@
+# Guy's Atelier v11.1: changes
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+v11.1 is about **3D printing**: almost any drawing, and many sheets, as a file for a 3D printer. It also brings in the Celtic Knots app.
+
+## 3D print (Make > 3D print, and a button on the sheets that can be printed)
+- Saves **STL**, **3MF** and, for flat things, **SVG**. In the 3MF each colour has its own filament number.
+- Sizes in millimetres first; centimetres and inches too. Type the finished size for X, Y and Z.
+- Three precisions: 0.4 mm nozzle, fine, and extreme for 0.2 mm nozzles and resin. You set the thinnest wall.
+- **Real shapes:** muqarnas, domes, solids, torus knots and Lissajous knots are printed as what they are, not as a flat drawing.
+- **Flat drawings in 3D**: shaped pieces (roofs, pillows, stairs, towers, terraces, hills, waves); round things (lampshade, vase, ring, bracelet, clay roller, half ball, bowl, twisted vase); a stamp or a cutter; mosaic tiles with their tray; woven bands; a ball run from a maze, a labyrinth or a spiral.
+- **76 sheets** can be printed: boxes and models, solids and dice, globe and geodesic dome, puzzles, blocks, boards with pieces, name plates, clock, cipher wheel, rulers, cookie cutters, braille and touch boards, groove boards, gears, lever, pulley and tops.
+
+## Celtic Knot Designer
+- Everything the Celtic Knots app could do, in the page: draw and pull knots by hand, loops, colours, borders.
+- 3D rope with one to twelve strands, twist, settling, and nine shapes underneath, for all three knot makers. Or flat bands that really go over and under.
+
+## Mended
+- Laser cutting: a curly part of a pattern could fall out ("Panel Builder"). v11.0 had this fault. Every part is now held.
+- Torus knots of several rings, such as 6, 4, are drawn side by side.
+- Braille: letters with accents were left out. They are now written as in the Rules of Unified English Braille (2024).
+- Sheets 268 and 270 were almost empty in French and Spanish.
+- Sheet 274: row numbers from 10 up lay over each other.
+- Spanish: "Lattice" and "Net" have clearer words.
+
+## Good to know, and not checked
+- Some very dense drawings have too many lines for 3D printing; the app then says so. A mosaic with its tray is 230 mm long, more than some printer beds hold: save tray and tiles apart.
+- No model has been printed on a real printer yet. Files were checked for errors in OrcaSlicer, and many were sliced there. Play between parts is worked out, not tried.
+- French and Spanish words have not been checked by fluent speakers.
+- Nobody who reads braille has checked the braille.
+
+---
+
 # Guy's Atelier v11.0: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
