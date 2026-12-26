@@ -115,7 +115,7 @@
       if (P.nums) net.pairs.forEach((o, i) => [o.a, o.b].forEach(([f, side], which) => {
         if (!on(f)) return;
         const F = net.faces[f], a = F[side], b = F[(side + 1) % F.length], e = Math.hypot(b[0] - a[0], b[1] - a[1]), tall = Math.min(3, P.edge * 0.14), away = (o.tab === which ? Math.min(P.tab * 0.45, 3) : -0.75 * tall) / plan.f, q = plan.place(f)([(a[0] + b[0]) / 2 + (b[1] - a[1]) / e * away, (a[1] + b[1]) / 2 - (b[0] - a[0]) / e * away]);
-        c.font = `${tall}px Georgia, serif`; c.fillText(String(i + 1), q[0], q[1]);
+        c.font = `${tall}px Arial, Helvetica, sans-serif`; c.fillText(String(i + 1), q[0], q[1]);
       }));
       // a line to check the size of the print, and what this sheet is
       const y = plan.h - P.margin - 2; c.lineWidth = 0.3; c.beginPath(); c.moveTo(P.margin, y); c.lineTo(P.margin + 50, y); c.moveTo(P.margin, y - 1.5); c.lineTo(P.margin, y + 1.5); c.moveTo(P.margin + 50, y - 1.5); c.lineTo(P.margin + 50, y + 1.5); c.stroke();
@@ -176,7 +176,7 @@
             c.save(); c.translate((i % cols) * (plan.w + gap), Math.floor(i / cols) * (plan.h + gap)); c.fillStyle = '#ffffff'; c.fillRect(0, 0, plan.w, plan.h); pmdPaint(c, plan, at, art, P); c.restore();
           }), { back: 'none' });
           const wide = 2 * Math.max(...S.poly.V.map(SLD.len)) * plan.f;
-          say.push(I18N.T('{1} sheets of {2}, {3} faces, {4} glue tabs.', n, I18N.T(paper.name), S.poly.F.length, plan.tabs), I18N.T('The finished solid just fits in a ball {1} mm wide.', wide.toFixed(0)));
+          say.push(I18N.T('Sheets of {2}: {1}. Faces: {3}. Glue tabs: {4}.', n, I18N.T(paper.name), S.poly.F.length, plan.tabs), I18N.T('The finished solid just fits in a ball {1} mm wide.', wide.toFixed(0)));
           if (plan.left) say.push(I18N.T('{1} edges have no room for a tab: join them with tape on the inside.', plan.left));
           say.push('Cut along the full lines, fold the dashed lines away from you, and close the last face at the end. Score the folds lightly first.');
           ctx.setResult(say); files();

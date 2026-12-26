@@ -54,6 +54,7 @@
       if (n === 7) add('half', 'Half the side of the triangle', 'Draw the equilateral triangle in the circle. Half of its side is very nearly the side of the seven-sided figure.', 2 * Math.asin(Math.sqrt(3) / 4) / DEG);
       const s = cwrSlope(want, most);
       add('steps', 'Equal steps on two lines', 'Step off equal lengths from the centre: {1} along a line, then {2} at a right angle to it. The line from the centre through that point cuts the circle.', s.deg, { along: s.along, up: s.up });
+      const t2 = cwrSlope(want / 2, most); add('twice', 'Equal steps on both sides of a line', 'Step off equal lengths from the centre: {1} along a line, then {2} at a right angle to it, to the left and to the right. The lines from the centre to those two points enclose one part.', 2 * t2.deg, { along: t2.along, up: t2.up });
       if (n >= 5 && n <= 60) {                                         // the diameter from (0, 1) to (0, −1); the tip of the equilateral triangle on it at (√3, 0); through the 2nd point of n
         const y = 1 - 4 / n, X = Math.sqrt(3), dx = -X, dy = y, A = dx * dx + dy * dy, B = 2 * X * dx, C = X * X - 1, t = (-B + Math.sqrt(B * B - 4 * A * C)) / (2 * A), px = X + dx * t, py = dy * t;
         add('ruler', 'The diameter in {1} parts', 'Divide a diameter into {1} equal parts. Draw the equilateral triangle on the diameter. The line from its tip through the second mark reaches the far side of the circle: that is one part.', Math.acos(Math.max(-1, Math.min(1, py))) / DEG, { px, py, y });
@@ -128,8 +129,14 @@
       return facts;
     }
     const cwrKnown = (keys, fn) => keys.forEach(k => { CWR_GEN[k] = fn; });
+    // the angles that single shapes of a tiling have of their own
+    const cwrOwn = (P, kinds) => [...new Set(kinds.map(k => P['a' + k]).filter(v => v >= 10 && v !== P.angle))].map(v => cwrA(v, 'In one of the shapes the lines leave the edges at {1}°.'));
     const CWR_GEN = {
-      hankin: P => [cwrOk('The tiling is made of regular polygons with 3, 4, 6, 8 or 12 sides, or joins their centres. All of these are exact.'), cwrA(P.angle, 'The star lines leave the edges at an angle of {1}°.')].concat(P.angle2 >= 10 ? [cwrA(P.angle2, 'The second set of lines leaves the edges at {1}°.')] : []),
+      'build-tiling': P => {
+        const codes = [...new Set(String(P.tiles || '').split(',').map(s => s.split('.')[0]).filter(Boolean))], out = codes.map(k => (k[0] === 'r' ? cwrA(+k.slice(1) * 180 / TIL_U, 'One of the pieces is a rhomb with an angle of {1}°.') : cwrN(+k, 'One of the pieces has {1} equal sides.')));
+        return out.concat(cwrA(P.angle, 'The star lines leave the edges at an angle of {1}°.'), cwrOwn(P, codes.map(k => (k[0] === 'r' ? 'r' : k))));
+      },
+      hankin: P => [cwrOk('The tiling is made of regular polygons with 3, 4, 6, 8 or 12 sides, or joins their centres. All of these are exact.'), cwrA(P.angle, 'The star lines leave the edges at an angle of {1}°.')].concat(P.angle2 >= 10 ? [cwrA(P.angle2, 'The second set of lines leaves the edges at {1}°.')] : [], P.dual ? [] : cwrOwn(P, ['3', '4', '6', '8', '12'].filter(k => ISLAMIC.TILINGS[P.tiling] && ((k === '3' && ISLAMIC.TILINGS[P.tiling].fillTri) || ISLAMIC.TILINGS[P.tiling].protos().some(p => String(p.length) === k))))),
       'times-table': P => [cwrN(P.N, 'There are {1} equally spaced points.')].concat(P.shape === 'circle' ? [] : [cwrN(+P.shape, 'The outline has {1} equal sides.')]),
       'string-art': P => (P.shape === 'angle' ? [cwrOk('Both arms are divided into equal steps.'), cwrA(P.angleDeg, 'The arms stand at an angle of {1}°.')] : P.shape === 'circle' ? [cwrN(P.circlePins, 'There are {1} equally spaced points.')] : [cwrN(P.sides), cwrOk('The sides are divided into equal steps.')]),
       quilt: () => [cwrGrid()], mazes: P => (P.kind === 'circle' ? [cwrDunno('How many cells each ring of this maze has depends on its size, and is not looked at here.')] : [cwrOk('Squares, equilateral triangles or regular hexagons, or arcs round points of a square grid.')]),
@@ -204,6 +211,12 @@
         for (let i = 1; i <= way.up; i++) dot(i * k, -side * way.along * k, thin, 0.55);
         line(0, 0, 0, -side * way.along * k, thin, 0.3); line(0, -side * way.along * k, way.up * k, -side * way.along * k, thin, 0.3);
         const far = at(way.deg), long = Math.max(R, Math.hypot(way.along, way.up) * k); line(0, 0, far[0] / R * long, far[1] / R * long, blue, 0.35);
+      } else if (way.id === 'twice') {                                    // the line in the middle is turned by half a part, so that the first point is at the top
+        const k = 1.12 * R / Math.hypot(way.along, way.up), t = way.deg / 2 * DEG, P = (x, y) => [k * (x * Math.cos(t) + y * Math.sin(t)), k * (x * Math.sin(t) - y * Math.cos(t))], to = (p, q, col, w) => line(p[0], p[1], q[0], q[1], col, w);
+        to(P(0, 0), P(0, way.along), thin, 0.3); to(P(-way.up, way.along), P(way.up, way.along), thin, 0.3);
+        for (let i = 0; i <= way.along; i++) dot(...P(0, i), thin, 0.55);
+        for (let i = 1; i <= way.up; i++) [-i, i].forEach(x => dot(...P(x, way.along), thin, 0.55));
+        [-way.up, way.up].forEach(x => to(P(0, 0), P(x, way.along), blue, 0.35));
       } else {
         line(0, -R, 0, R, thin, 0.3); for (let i = 0; i <= n; i++) dot(0, -R + 2 * R * i / n, i === 2 ? red : thin, i === 2 ? 0.9 : 0.55);
         const tip = [-Math.sqrt(3) * R, 0]; line(0, -R, tip[0], tip[1], thin, 0.25, [1.5, 1.2]); line(0, R, tip[0], tip[1], thin, 0.25, [1.5, 1.2]);
@@ -216,7 +229,7 @@
       c.setLineDash([]);
     }
     // how far the drawing reaches: { x0, y0, x1, y1 } in radii
-    const cwrReach = (n, way) => ({ x0: way.id === 'ruler' ? -1.78 : -1.08, x1: way.id === 'steps' ? 1.12 : 1.08, y0: way.id === 'half' ? -1.9 : -1.12, y1: way.id === 'steps' && way.deg > 90 ? 1.12 : 1.08 });
+    const cwrReach = (n, way) => (way.id === 'twice' ? { x0: -1.16, x1: 1.16, y0: -1.16, y1: 1.16 } : { x0: way.id === 'ruler' ? -1.78 : -1.08, x1: way.id === 'steps' ? 1.12 : 1.08, y0: way.id === 'half' ? -1.9 : -1.12, y1: way.id === 'steps' && way.deg > 90 ? 1.12 : 1.08 });
     function cwrSVG(n, way, R) {
       const b = cwrReach(n, way), k = 10, W = (b.x1 - b.x0) * R, H = (b.y1 - b.y0) * R, rec = new VectorRecorder();
       rec.scale(k, k); rec.translate(-b.x0 * R, -b.y0 * R); cwrDraw(rec, R, n, way);
@@ -244,7 +257,7 @@
       return '';
     }
     function openExactDialog() {
-      const T = I18N.T, el = (tag, text, css, cls) => { const node = document.createElement(tag); if (text) node.textContent = text; if (css) node.style.cssText = css; if (cls) node.className = cls; return node; };
+      const T = I18N.T, el = (tag, text, css, cls) => { const node = document.createElement(tag); if (text) node.textContent = text; if (typeof css === 'number') node.style.marginTop = css + 'px'; else if (css && css[0] === '#') node.style.color = css; else if (css) node.style.cssText = css; if (cls) node.className = cls; return node; };
       const check = cwrCheck(), bad = check.facts.find(f => f.kind === 'approx' && f.n);
       if (!CWR.size) CWR.size = Math.round(state.baseRadiusMM || 45);
       if (bad && bad.n <= 60) CWR.n = bad.n;
@@ -253,12 +266,12 @@
         const label = (text, input) => { const l = el('label', '', 'display:inline-flex;align-items:center;gap:7px;margin:0 14px 6px 0;font-size:12px;'); l.append(el('span', text), input); return l; };
         const number = (val, min, max, step, tip, fn) => { const i = document.createElement('input'); i.type = 'number'; i.min = min; i.max = max; i.step = step; i.value = val; i.title = tip; i.style.cssText = field; i.addEventListener('input', () => { const v = +i.value; if (Number.isFinite(v) && v >= min && v <= max && i.value !== '') fn(v); }); i.addEventListener('change', () => { const v = Math.max(min, Math.min(max, +i.value || min)); i.value = v; fn(v); }); return i; };
 
-        const top = el('div', '', card + 'background:rgba(20,12,6,0.55);'), word = CWR_WORDS[check.verdict];
-        const head = el('p', '', `font-size:17px;font-weight:700;color:${CWR_MARKS[check.verdict][1]};`); head.append(el('span', CWR_MARKS[check.verdict][0] + ' ', '', ''), el('span', word[0])); head.setAttribute('role', 'status');
+        const top = el('div', '', card), word = CWR_WORDS[check.verdict];
+        const head = el('p', '', `font-size:17px;font-weight:700;color:${CWR_MARKS[check.verdict][1]};`); head.append(el('span', CWR_MARKS[check.verdict][0] + ' ', '', ''), el('span', word[0])); head.setAttribute('role', 'status'); top.style.background = 'rgba(20,12,6,0.55)';
         const title = state.mode === 'guided' || state.mode === 'practice' ? currentPattern().name : state.mode === 'generators' ? (GENERATORS_LIST.find(g => g.id === state.generators.activeId) || {}).name : 'Lissajous Lab';
         top.append(el('p', title || '', 'font-size:12px;color:#f3d9a0;'), head, el('p', word[1], 'font-size:13px;margin-top:3px;'));
         const facts = el('ul', '', 'list-style:none;margin:9px 0 0;padding:0;font-size:13px;line-height:1.45;');
-        const sizeRow = el('div', '', 'margin-top:4px;');
+        const sizeRow = el('div', '', 4);
         body.append(top, sizeRow);
         top.appendChild(facts);
         const showFacts = () => {
@@ -267,22 +280,22 @@
             const li = el('li', '', 'display:flex;gap:9px;margin-top:6px;'), mark = CWR_MARKS[f.kind], say = el('div');
             const sign = el('span', mark[0], `flex:none;width:1.1em;text-align:center;font-weight:700;color:${mark[1]};`); sign.setAttribute('aria-hidden', 'true');
             say.appendChild(el('div', T(f.text, ...f.args)));
-            if (f.why) say.appendChild(el('div', T(f.why, ...f.whyArgs), 'color:#e2d3b2;'));
-            const close = f.kind === 'approx' ? cwrClose(f, CWR.size, CWR.most) : ''; if (close) say.appendChild(el('div', close, 'color:#ffd38a;'));
+            if (f.why) say.appendChild(el('div', T(f.why, ...f.whyArgs), '#e2d3b2'));
+            const close = f.kind === 'approx' ? cwrClose(f, CWR.size, CWR.most) : ''; if (close) say.appendChild(el('div', close, '#ffd38a'));
             li.append(sign, say); facts.appendChild(li);
           });
         };
         sizeRow.append(label('Radius for the errors in mm', number(CWR.size, 5, 5000, 1, 'The errors in mm are worked out for a circle of this radius.', v => { CWR.size = v; draw(); })));
-        const steps = document.createElement('select'); steps.style.cssText = field + 'width:auto;'; steps.title = 'More equal steps come closer, but take more work.'; steps.setAttribute('aria-label', 'Most equal steps on a line');
+        const steps = document.createElement('select'); steps.style.cssText = field; steps.style.width = 'auto'; steps.title = 'More equal steps come closer, but take more work.'; steps.setAttribute('aria-label', 'Most equal steps on a line');
         [12, 24, 40].forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; o.selected = v === CWR.most; steps.appendChild(o); });
         steps.addEventListener('change', () => { CWR.most = +steps.value; draw(); }); sizeRow.append(label('Most equal steps on a line', steps));
 
         /* a circle in n parts */
-        const part = el('div', '', card), row = el('div', '', 'margin-top:6px;');
+        const part = el('div', '', card), row = el('div', '', 6);
         part.append(el('h3', 'A circle in equal parts', 'color:#ffdd94;font-size:13px;font-weight:700;'), row); body.appendChild(part);
         const nBox = number(CWR.n, 3, 1000, 1, 'Any whole number from 3 to 1000.', v => { CWR.n = Math.round(v); CWR.way = ''; draw(); });
         row.append(label('Number of parts', nBox));
-        [7, 9, 11, 13].forEach(v => { const b = el('button', String(v), 'margin-right:5px;', 'brass-btn px-2 py-0.5 rounded text-xs'); b.type = 'button'; b.title = T('Divide a circle into {1} parts', v); b.addEventListener('click', () => { nBox.value = v; CWR.n = v; CWR.way = ''; draw(); }); row.appendChild(b); });
+        [7, 9, 11, 13].forEach(v => { const b = el('button', String(v), '', 'brass-btn px-2 py-0.5 rounded text-xs'); b.type = 'button'; b.style.marginRight = `${5}px`; b.title = T('Divide a circle into {1} parts', v); b.addEventListener('click', () => { nBox.value = v; CWR.n = v; CWR.way = ''; draw(); }); row.appendChild(b); });
         const say = el('p', '', 'font-size:13px;margin:6px 0;'), wrap = el('div', '', 'display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;'), left = el('div', '', 'flex:1 1 18rem;min-width:0;'), pic = document.createElement('canvas');
         pic.style.cssText = 'flex:1 1 16rem;width:16rem;max-width:100%;height:17rem;border-radius:7px;background:#f4e8cc;'; pic.setAttribute('role', 'img');
         wrap.append(left, pic); part.append(say, wrap);
@@ -301,8 +314,8 @@
           ways.forEach((w, i) => {
             const b = el('button', '', `display:block;width:100%;text-align:left;margin-bottom:6px;padding:7px 9px;border-radius:7px;font-size:12px;line-height:1.4;cursor:pointer;color:#fbeecb;background:${w === way ? 'rgba(212,172,92,0.28)' : 'rgba(20,12,6,0.5)'};border:1px solid ${w === way ? '#e7c97c' : 'rgba(212,172,92,0.35)'};`); b.type = 'button'; b.setAttribute('aria-pressed', String(w === way));
             b.append(el('div', (i === 0 ? T('{1} (the closest)', T(w.name, n)) : T(w.name, n)), 'font-weight:700;color:#ffe2a0;'));
-            b.append(el('div', T(w.how, ...(w.id === 'steps' ? [w.along, w.up] : [n]))));
-            b.append(el('div', T('Gives {1}°, wrong by {2}°. On a radius of {3} mm: {4} mm for one step, {5} mm after going round.', w.deg.toFixed(4), Math.abs(w.err) < 5e-5 ? '0' : (w.err > 0 ? '+' : '−') + Math.abs(w.err).toFixed(4), R, cwrSmall(cwrMM(w.err, R)), cwrSmall(cwrMM(w.round, R))), 'color:#ffd38a;'));
+            b.append(el('div', T(w.how, ...(w.along ? [w.along, w.up] : [n]))));
+            b.append(el('div', T('Gives {1}°, wrong by {2}°. On a radius of {3} mm: {4} mm for one step, {5} mm after going round.', w.deg.toFixed(4), Math.abs(w.err) < 5e-5 ? '0' : (w.err > 0 ? '+' : '−') + Math.abs(w.err).toFixed(4), R, cwrSmall(cwrMM(w.err, R)), cwrSmall(cwrMM(w.round, R))), '#ffd38a'));
             b.addEventListener('click', () => { CWR.way = w.id; draw(); const again = [...left.children][i]; if (again) again.focus(); });
             left.appendChild(b);
           });
