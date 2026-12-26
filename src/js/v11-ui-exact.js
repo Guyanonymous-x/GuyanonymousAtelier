@@ -192,7 +192,7 @@
       if (state.mode === 'guided') return cwrPlate();
       if (state.mode === 'lissajous') { const L = state.lissajous, plain = L.a === L.b && !L.damping && !L.overtone; return plain && [90, 270].includes(+L.phase) ? [cwrOk('With equal numbers and a phase of 90° this figure is a circle.')] : plain && [0, 180, 360].includes(+L.phase) ? [cwrOk('With equal numbers and no phase this figure is a straight line.')] : [cwrCurve(CWR_LINE)]; }
       if (state.mode !== 'generators') return [cwrDunno('This kind of drawing is not looked at.')];
-      const id = state.generators.activeId, def = GX[id], own = def && def.exact ? def.exact : CWR_GEN[id];
+      const id = state.generators.activeId, def = GX[id], own = def && typeof def.exact === 'function' ? def.exact : CWR_GEN[id];
       return own ? own(def ? gxParams(id) : {}) : [cwrDunno('This generator has no entry in the check yet.')];
     }
     function cwrCheck() {
