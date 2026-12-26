@@ -8,7 +8,7 @@
      *     rings   outline to the left, holes to the right round
      *     o       high; edge 'bevel' | 'round' | 'sharp'; tol; name, col; under { high, name, col } = the lower part in a colour of its own
      *             marks [{ loops, mode 'sunk' | 'two' | 'raised', deep, name, col }]   letters on the top, away from the edge
-     *             dips [{ x, y, line: [[r, depth] ...] }]   round hollows from the top: r of the rim first; the last r is 0 (a point) or the edge of a flat floor
+     *             dips [{ x, y, line: [[r, depth] ...], tall }]   round hollows from the top: r of the rim first; tall: how much longer they are in y; the last r is 0 (a point) or the edge of a flat floor
      *   lp3Lay(parts, o)      data for make(): parts laid out on the bed, turned by 90 degrees where that saves room, on more than one bed when needed (o.which)
      *   lp3Own(id, R)         adds the entry of a sheet, with setting keys of its own
      *   lp3Page(id, P, page)  the drawing of a sheet as lines and fills
@@ -82,8 +82,8 @@
         }
         const top = now.slice();
         marks.forEach(one => { const how = what(one); if (!how) return; const rim = put(one.rings, high), end = put(one.rings, high + (how === 'up' ? one.deep : -one.deep)); top.push(...back(rim)); if (how === 'up') wall(rim, end); else wall(back(end), back(rim)); face(end, true); });
-        dips.forEach(({ x, y, line }) => {
-          const n = Math.max(12, Math.ceil(TAU / (2 * Math.acos(Math.max(0.5, 1 - tol / line[0][0]))))), ring = (r, z) => { const at = pts.length / 3; for (let i = 0; i < n; i++) pts.push(Math.round((x + r * Math.cos(TAU * i / n)) * U), Math.round((y - r * Math.sin(TAU * i / n)) * U), Math.round(z * U)); return Array.from({ length: n }, (_, i) => at + i); };
+        dips.forEach(({ x, y, line, tall = 1 }) => {
+          const n = Math.max(12, Math.ceil(TAU / (2 * Math.acos(Math.max(0.5, 1 - tol / line[0][0] / Math.max(1, tall)))))), ring = (r, z) => { const at = pts.length / 3; for (let i = 0; i < n; i++) pts.push(Math.round((x + r * Math.cos(TAU * i / n)) * U), Math.round((y - tall * r * Math.sin(TAU * i / n)) * U), Math.round(z * U)); return Array.from({ length: n }, (_, i) => at + i); };
           let rim = ring(line[0][0], high); top.push(rim);
           line.slice(1).forEach(([r, d]) => { if (r > 0) { const low = ring(r, high - d); wall([low], [rim]); rim = low; } else { const tip = pts.length / 3; pts.push(Math.round(x * U), Math.round(y * U), Math.round((high - d) * U)); rim.forEach((v, i) => tri.push(tip, rim[(i + 1) % n], v)); rim = null; } });
           if (rim) face([rim.slice().reverse()], true);
