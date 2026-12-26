@@ -1,10 +1,10 @@
-# Guy's Atelier v10.1
+# Guy's Atelier v11.0
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v10.html` from the [v10.1 release](../../releases/latest) (or `Releases/V10/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.0 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -18,13 +18,16 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
 - **Plates:** 68 compass-and-straightedge plates with step-by-step constructions.
 - **Perspective:** 6 step-by-step lessons, and perspective grids.
-- **Pattern generators:** 35 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings.
+- **Pattern generators:** 61 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. New in v11.0: 26 more, among them your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
+- **Effects for any drawing:** colours and palettes, click to colour, textures, bands that go over and under, layers, mixing two designs, bending, changing across the page, filling a shape, and a proportion overlay.
+- **Make real things:** a repeat tile without a seam, large prints over several pages, stained glass, laser cutting, quilt, cross-stitch and mosaic patterns, paper models, and a labyrinth to lay out on the ground.
+- **Helpers for patterns:** an explanation on every setting, undo and redo, Surprise me, a sheet of variations, points to drag on the drawing, "Exact?" for compass and ruler, short cards on where patterns come from, and finding the grid in a photo.
 - **Sheets:** 882 printable templates (about 850 of them in French and in Spanish too): graph and writing papers, handwriting, maths, music, crafts, weaving, braille, maps, planning, games, and paper models and nets.
 - **Patterns, colouring and illusions:** 68 world and nature patterns (tartans, Japanese and African patterns, animal skins and more), 42 maths and drawing patterns (Voronoi, fractals, Penrose tilings), 28 colouring sheets from young children to adults, and 58 optical illusions to print, cut and build.
 - **Learn a craft:** 25 picture sheets, one or two pages each, that teach a craft in about half an hour: knitting, crochet, finger knitting and finger crochet, spool knitting, friendship bracelets, braids, macramé, pom-poms, knots, sewing, embroidery, weaving, string art, bookbinding, the fortune teller, paper boats and hats, the water balloon, the paper snapper (banger), paper planes, mini books, pinwheels, napkin folds, pop-up cards and quick paper toys. Each lists what you need and how to make it at home, shows every step, and says what to make first and what to do if it goes wrong.
 - **Figure Studio:** construction sheets for drawing heads, bodies, hands and feet from any angle.
 - **For teachers (K–8):** class lists and word lists you type once and reuse, attendance, seating charts with desks or shared tables, certificates, consent lessons, spelling and word study, alphabet and number strips with guided letters (with a picture for each letter if you like), graphic organizers, maths worksheets with answer keys, planning and home–school forms (with a daily home and school communication book), logic grid puzzles and sudoku (also playable on screen), metric and US customary units, rulers, protractors, play money and other cut-out maths tools, word collections, a child's own spelling book, and Wacky Word Stories (700 fill-in-the-blank stories on nouns, verbs, adjectives and adverbs, 100 for each grade from kindergarten to grade 6, in English, French and Spanish).
-- **Reference:** 64 sheets to keep at hand: conversion tables, formulas for school and for everyday life, step-by-step methods, common medicines, support for mental health, learning, long-term illness, body and senses, behaviour, life skills, and games for the gym, the playground and team building. New in v10.1: 49 more, on first aid, health and safety; children, school and meetings; language and letters; the home and repairs; rights, money and the world; and nature and the sky.
+- **Reference:** 64 sheets to keep at hand: conversion tables, formulas for school and for everyday life, step-by-step methods, common medicines, support for mental health, learning, long-term illness, body and senses, behaviour, life skills, and games for the gym, the playground and team building. They include 49 on first aid, health and safety; children, school and meetings; language and letters; the home and repairs; rights, money and the world; and nature and the sky.
 - **Thoughts, feelings and habits:** Hack Your Brain, a course in 19 units at five levels, with single sheets on worries, breathing, the size of a problem, and solving a conflict.
 - **Ready packs:** six sets of sheets that go together, such as the first week of school or a substitute day. Any folder of favourites can be saved as one PDF with a cover, contents and page numbers.
 - **PDFs to fill in on screen:** a sheet's blanks can become real form fields, to type in and tick.
@@ -39,9 +42,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-Links, favourites, settings files and notes made in version 9 open in version 10.
+Links, favourites, settings files and notes made in versions 9 and 10 open in version 11.
 
-What changed in this version: [`Releases/V10/CHANGELOG.md`](Releases/V10/CHANGELOG.md).
+What changed in this version: [`Releases/V11/CHANGELOG.md`](Releases/V11/CHANGELOG.md).
 
 ## Licence
 
@@ -66,7 +69,7 @@ Guy's Atelier is free for personal use and for a teacher's own class. Schools, s
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V10/Guyanonymous_Atelier_v10.html (offline)
+python tools/build.py          # release build: Releases/V11/Guyanonymous_Atelier_v11.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 

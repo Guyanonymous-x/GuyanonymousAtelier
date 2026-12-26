@@ -179,6 +179,7 @@
     .grade-chip.active { background: rgba(198, 152, 67, 0.35); border-color: #e7c97c; color: #fff3d6; }
     .top-tools { display: flex; align-items: center; gap: 6px; }
     #tools-btn { display: none; }
+    .text-center { text-align: center; }
     .fav-wrap { position: relative; }
     .fav-count { font-size: 10px; color: #e0b860; }
     .fav-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 65; width: min(26rem, 92vw); max-height: 70vh; overflow-y: auto; background: #261910;

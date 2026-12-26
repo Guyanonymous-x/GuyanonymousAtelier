@@ -139,7 +139,7 @@
     function foldStepCard() {
       const card = document.getElementById('step-guide-card'), button = document.getElementById('step-fold');
       if (!card || !button) return;
-      const small = () => window.innerWidth < 768 || window.innerHeight < 640;
+      const stage = document.getElementById('canvas-wrapper'), small = () => window.innerWidth < 768 || (stage && stage.clientHeight > 0 && (stage.clientHeight < 420 || stage.clientWidth < 480));
       let own = null;                                                  // the user's choice, until the page is closed
       const show = () => {
         const folded = own == null ? small() : own, was = card.classList.contains('card-folded');
@@ -148,6 +148,7 @@
       };
       button.addEventListener('click', () => { own = !card.classList.contains('card-folded'); show(); });
       window.addEventListener('resize', show);
+      if (stage && typeof ResizeObserver !== 'undefined') new ResizeObserver(show).observe(stage);
       show();
     }
     function startDoors() {
