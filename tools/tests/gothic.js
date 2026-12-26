@@ -11,6 +11,8 @@ module.exports = ({ run, need, near, print }) => {
   const params = (id, set) => run(`(set => Object.assign(ctlDefaults(GX['${id}'].params), set))`)(set || {});
   run('state.viewW = 900; state.viewH = 600; state.mode = "generators"; state.tileCount = 1;');
 
+  for (const id of ['rose-window', 'knot-shapes', 'labyrinth-designer']) need(`${id}: five steps, each with a title and words`, run(`GENERATOR_STEPS['${id}'].length === 5 && GENERATOR_STEPS['${id}'].every(step => typeof step[0] === 'string' && typeof step[1] === 'string' && step[1].length > 20)`));
+
   /* ---------------- rose windows ---------------- */
   const R = 45, plan = run('gtrPlan'), kinds = run('GTR_KINDS').map(one => one[0]); let windows = 0;
   const check = (name, set) => {
@@ -111,7 +113,7 @@ module.exports = ({ run, need, near, print }) => {
   const extract = require('../i18n/extract.js'), root = path.join(__dirname, '..', '..', 'src', 'i18n');
   for (const lang of ['fr', 'es']) {
     const base = JSON.parse(fs.readFileSync(path.join(root, lang + '.json'), 'utf8')), all = Object.assign({}, base.strings || base); fs.readdirSync(path.join(root, 'parts')).filter(name => name.endsWith(`.${lang}.json`)).forEach(name => Object.assign(all, JSON.parse(fs.readFileSync(path.join(root, 'parts', name), 'utf8'))));
-    for (const file of ['v11-gen-gothic-1rose.js', 'v11-gen-gothic-2knot.js', 'v11-gen-gothic-3labyrinth.js', 'v11-ui-gothic.js']) { const got = extract.collect(file), open = (got.strings || got).map(one => (typeof one === 'string' ? one : one.s || one.text || one[0])).filter(str => !(str in all) && !/px Helvetica/.test(str) && str !== 'NFD'); need(`${file}: every text in ${lang}`, !open.length, open.slice(0, 4).join(' | ')); }
+    for (const file of ['v11-gen-gothic-1rose.js', 'v11-gen-gothic-2knot.js', 'v11-gen-gothic-3labyrinth.js', 'v11-ui-gothic.js']) { const got = extract.collect(file), open = (got.strings || got).map(one => (typeof one === 'string' ? one : one.s || one.text || one[0])).filter(str => !(str in all) && str !== 'NFD'); need(`${file}: every text in ${lang}`, !open.length, open.slice(0, 4).join(' | ')); }
   }
   print(`gothic: ${windows} rose windows, ${knots} knots with ${crossings} crossings, ${labs} labyrinths and ${sheets} pages of the sheet checked; largest settings ${times.map(one => one[1] + ' ms').join(', ')}`);
 };

@@ -46,7 +46,7 @@
     function gtsPages(P, size, unit, paper) {
       const plan = gtsPlan(P, size), lab = plan.lab, ppm = state.pxPerMM, W = paper.w, H = paper.h, mg = 15, pages = [], long = v => gtsLong(v, unit), T = I18N.T; let rec = null, y = 0;
       const INK = '#1d1712', RED = '#a8322b';
-      const font = (mm, bold) => { rec.font = `${bold ? 'bold ' : ''}${mm * ppm}px Helvetica, Arial, sans-serif`; };
+      const font = (mm, bold) => { rec.font = (bold ? 'bold ' : '') + '10px Helvetica, Arial, sans-serif'.replace('10', mm * ppm); };
       const text = (str, x, at, mm, opts) => { opts = opts || {}; font(mm, opts.bold); rec.fillStyle = opts.col || INK; rec.textAlign = opts.align || 'left'; rec.textBaseline = 'alphabetic'; rec.fillText(I18N.mark(String(str)), x * ppm, at * ppm); };
       const width = (str, mm, bold) => pdfTextWidth(String(str), bold) * mm / 1000;
       const wrap = (str, room, mm, bold) => { const out = []; let line = ''; String(str).split(' ').forEach(word => { const more = line ? line + ' ' + word : word; if (line && width(more, mm, bold) > room) { out.push(line); line = word; } else line = more; }); if (line) out.push(line); return out; };
@@ -135,14 +135,14 @@
         say(T('The circuits are numbered from the inside: 1 lies next to the goal. The path runs through them in this order: {1}.', plan.order.join(', ')), 3.7);
       }
       pages.forEach((one, i) => { rec = one.rec; text(T('Page {1} of {2}', i + 1, pages.length), W - mg, H - mg + 4, 2.8, { align: 'right', col: '#6b6257' }); text(T("Guy's Atelier: laying out a labyrinth, {1} wide", long(plan.wide)), mg, H - mg + 4, 2.8, { col: '#6b6257' }); });
-      return { pages, plan };
+      return { pages, plan, ppm };   // ppm: the pixels per mm of these pages; it changes with the size of the screen
     }
 
     const gtsState = { page: 0, count: 1 };
     const GTS_SETTINGS = [
       gS('unit', 'Measure in', 'm', [['m', 'Metres'], ['ft', 'Feet and inches']], { tip: 'The unit of all measurements. Feet and inches are rounded to half an inch, metres to a centimetre.' }),
-      gR('metres', 'Total size (m)', 10, 1, 40, 0.1, { on: P => P.unit === 'm', tip: 'The largest width of the finished labyrinth, over the outer walls. The labyrinth in the floor of Chartres Cathedral is a little under 13 m wide.' }),
-      gR('feet', 'Total size (ft)', 33, 4, 130, 0.5, { on: P => P.unit === 'ft', tip: 'The largest width of the finished labyrinth, over the outer walls.' }),
+      gR('metres', 'Total size (m)', 13, 1, 40, 0.1, { on: P => P.unit === 'm', tip: 'The largest width of the finished labyrinth, over the outer walls. The labyrinth in the floor of Chartres Cathedral is a little under 13 m wide.' }),
+      gR('feet', 'Total size (ft)', 43, 4, 130, 0.5, { on: P => P.unit === 'ft', tip: 'The largest width of the finished labyrinth, over the outer walls.' }),
       gP('Page shown', [
         { label: 'Page before', get set() { return { page: Math.max(0, gtsState.page - 1) }; } }, { label: 'Page after', get set() { return { page: Math.min(gtsState.count - 1, gtsState.page + 1) }; } }
       ], { tip: 'Shows the pages of the sheet one after the other. The PDF holds all of them.' }),
@@ -160,11 +160,11 @@
         const lab = gxParams(GTL_ID); let made = null; const size = () => (vals.unit === 'm' ? vals.metres : vals.feet);
         const picture = () => {
           gtsState.count = made.pages.length; gtsState.page = Math.max(0, Math.min(made.pages.length - 1, vals.page || 0)); const paper = ctx.paper(), one = made.pages[gtsState.page];
-          ctx.show(paper.w, paper.h, (c, k) => makeReplay(one.rec.ops, c, k / state.pxPerMM, 0, 0), { back: 'white' });
+          ctx.show(paper.w, paper.h, (c, k) => { makeReplay(one.rec.ops, c, 1 / made.ppm, 0, 0); c.strokeStyle = '#b9b2a4'; c.lineWidth = 1 / k; c.strokeRect(0, 0, paper.w, paper.h); }, { back: 'white' });
           const plan = made.plan, foot = vals.unit === 'm' ? plan.path : plan.path * 0.3048, say = [I18N.T('Page {1} of {2}', gtsState.page + 1, made.pages.length), I18N.T('Path {1} wide and {2} long, walls {3} wide.', gtsLong(plan.path, vals.unit), gtsLong(plan.long, vals.unit), gtsLong(plan.wall, vals.unit))];
           if (foot < 0.3) say.push({ text: 'The path is less than 30 cm (1 ft) wide: narrow for walking. Choose a larger size, fewer circuits or narrower walls.', kind: 'warn' });
           ctx.setResult(say);
-          ctx.saves([{ label: 'Save PDF', title: 'All pages of the sheet, for printing', async run() { const name = ctx.fileName('layout') + '.pdf', count = await savePagesPDF(made.pages, { title: I18N.T('Laying out a labyrinth'), subtitle: '', params: '', stamp: new Date().toLocaleString() }, name); showToast(`Saved the sheet as a PDF with ${count} pages.`); } }]);
+          ctx.saves([{ label: 'Save PDF', title: 'All pages of the sheet, for printing', async run() { if (made.ppm !== state.pxPerMM) make(); const name = ctx.fileName('layout') + '.pdf', count = await savePagesPDF(made.pages, { title: I18N.T('Laying out a labyrinth'), subtitle: '', params: '', stamp: new Date().toLocaleString() }, name); showToast(`Saved the sheet as a PDF with ${count} pages.`); } }]);
         };
         const make = () => { made = gtsPages(lab, size(), vals.unit, ctx.paper()); picture(); };
         const vals = ctx.panel(GTS_SETTINGS, keys => { if (made && keys.every(key => key === 'page')) picture(); else ctx.later(make); }, host);

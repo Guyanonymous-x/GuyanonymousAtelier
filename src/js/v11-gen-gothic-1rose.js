@@ -272,11 +272,11 @@
         gD('paint', [])
       ],
       steps: [
-        { title: 'Circles and parts', desc: 'Draw the outer circle and divide it into as many equal parts as the first ring has lights. Each further ring is divided in its own way.' },
-        { title: 'The touching circles', desc: 'Find the size of the round lights. For n lights in a circle of radius R, each has the radius r = R × sin(180°/n) ÷ (1 + sin(180°/n)): then it touches the circle and both its neighbours. Arches, petals and tears are drawn with compass arcs from the small centres shown.' },
-        { title: 'Middle lines of the bars', desc: 'Ink the outline of every light and of the parts between them. These are the middle lines of the stone bars, and they all meet.' },
-        { title: 'Bars with real width', desc: 'Give the bars their width: every opening becomes smaller by half a bar all round. What remains between the openings is the stone.' },
-        { title: 'Cusps, frame and glass', desc: 'Add the cusps, the stone points that make a circle into a foil, then the mouldings of the frame and the colours of the glass.' }
+        ['Circles and parts', 'Draw the outer circle and divide it into as many equal parts as the first ring has lights. Each further ring is divided in its own way.'],
+        ['The touching circles', 'Find the size of the round lights. For n lights in a circle of radius R, each has the radius r = R × sin(180°/n) ÷ (1 + sin(180°/n)): then it touches the circle and both its neighbours. Arches, petals and tears are drawn with compass arcs from the small centres shown.'],
+        ['Middle lines of the bars', 'Ink the outline of every light and of the parts between them. These are the middle lines of the stone bars, and they all meet.'],
+        ['Bars with real width', 'Give the bars their width: every opening becomes smaller by half a bar all round. What remains between the openings is the stone.'],
+        ['Cusps, frame and glass', 'Add the cusps, the stone points that make a circle into a foil, then the mouldings of the frame and the colours of the glass.']
       ],
       summary: P => I18N.T('{1} rings: {2} lights', P.rings, Array.from({ length: P.rings }, (_, i) => P['n' + (i + 1)]).join(' + ')),
       pointer: { down: (p, P) => gtrPaint(p, P), get cursor() { return gxParams('rose-window').brush === 'off' ? '' : 'crosshair'; } },

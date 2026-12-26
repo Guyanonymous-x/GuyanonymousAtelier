@@ -243,11 +243,11 @@
         gS('fill', 'Colour', 'stone', [['stone', 'Stone'], ['grass', 'Grass'], ['page', 'As chosen under Illumination'], ['along', 'Changing along the path'], ['none', 'No colour']], { adv: true, tip: 'Colours the walls, or the path when it is shown as a band. The changing colours show how far you have come.' })
       ],
       steps: [
-        { title: 'Circles or seed points', desc: 'Medieval: draw the circles of the walls, all the same distance apart. Classical: mark the points of the seed in a small square grid.' },
-        { title: 'Axes or seed', desc: 'Medieval: draw the four axes, and beside them the narrow lanes in which the path turns. Classical: draw the cross, the angles between its arms and the four dots.' },
-        { title: 'The first walls', desc: 'Medieval: draw the straight walls on the axes, where the path turns back. Classical: join the first ends of the seed with half circles, beginning at the top.' },
-        { title: 'All walls and the path', desc: 'Medieval: draw the circles, but leave them open where the path passes. Classical: join all further ends in turn, always the next one on the left with the next one on the right. Then follow the path.' },
-        { title: 'The finished labyrinth', desc: 'Give the walls their width. There is one way in, and it leads through every circuit to the middle without a branch.' }
+        ['Circles or seed points', 'Medieval: draw the circles of the walls, all the same distance apart. Classical: mark the points of the seed in a small square grid.'],
+        ['Axes or seed', 'Medieval: draw the four axes, and beside them the narrow lanes in which the path turns. Classical: draw the cross, the angles between its arms and the four dots.'],
+        ['The first walls', 'Medieval: draw the straight walls on the axes, where the path turns back. Classical: join the first ends of the seed with half circles, beginning at the top.'],
+        ['All walls and the path', 'Medieval: draw the circles, but leave them open where the path passes. Classical: join all further ends in turn, always the next one on the left with the next one on the right. Then follow the path.'],
+        ['The finished labyrinth', 'Give the walls their width. There is one way in, and it leads through every circuit to the middle without a branch.']
       ],
       summary: P => (gtlMed(P) ? I18N.T('Medieval kind, {1} circuits', P.medc) : I18N.T('Classical kind, {1} circuits', P.clac)),
       draw(h, P, st) {

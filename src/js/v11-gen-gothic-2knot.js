@@ -409,13 +409,13 @@
         gD('brk', ''), gD('cells', GTK_OWN), gD('cur', -1)
       ],
       steps: [
-        { title: 'The shape in cells', desc: 'Divide the shape into cells that lie edge to edge. They need not be squares: triangles and the parts of a ring do as well.' },
-        { title: 'The crossings', desc: 'Mark the middle of every line between two cells: two strands cross there. Join the marks inside each cell, going round its corners. At the rim the strands turn back.' },
-        { title: 'The breaks', desc: 'Thick lines show the broken crossings. There the two strands do not cross, but turn back along the line.' },
-        { title: 'Follow the strands', desc: 'Draw each strand as one smooth closed line, turning at the rim and at the breaks. Each colour is one strand.' },
-        { title: 'Weave the bands', desc: 'Give the lines their width. Go along each strand and pass over, then under, then over again: in a knot made this way it always works out.' }
+        ['The shape in cells', 'Divide the shape into cells that lie edge to edge. They need not be squares: triangles and the parts of a ring do as well.'],
+        ['The crossings', 'Mark the middle of every line between two cells: two strands cross there. Join the marks inside each cell, going round its corners. At the rim the strands turn back.'],
+        ['The breaks', 'Thick lines show the broken crossings. There the two strands do not cross, but turn back along the line.'],
+        ['Follow the strands', 'Draw each strand as one smooth closed line, turning at the rim and at the breaks. Each colour is one strand.'],
+        ['Weave the bands', 'Give the lines their width. Go along each strand and pass over, then under, then over again: in a knot made this way it always works out.']
       ],
-      summary: P => { const made = gtkMake(P, state.baseRadiusMM || 45); return I18N.T('{1} strands, {2} crossings', made.strands.length, made.plan.cross.length - made.breaks.size); },
+      summary: P => { const made = gtkMake(P, state.baseRadiusMM || 45); const n = made.plan.cross.length - made.breaks.size; return made.strands.length === 1 ? I18N.T('One strand, {1} crossings', n) : I18N.T('{1} strands, {2} crossings', made.strands.length, n); },
       pointer: gtkPointer,
       draw(h, P, st) {
         const made = gtkMake(P, h.R), plan = made.plan, V = plan.verts, colour = i => (h.pal ? h.fill(i) : GTK_COLOURS[i % GTK_COLOURS.length]);
