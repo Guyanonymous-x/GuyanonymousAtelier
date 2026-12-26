@@ -69,7 +69,7 @@
         if (deepmm > 0) lay.depth = sign * Math.min(0.95, deepmm / scale / probe().highest);
       }
       const key = JSON.stringify([knot.key, knot.width, knot.turn, sizes.X, sizes.Y, knot.w, knot.h, lay.give, lay.loose, lay.stiff, lay.natural, lay.flat, lay.still, lay.ground, lay.depth, lay.wide]), kept = RP_REST.find(one => one.key === key), S = kept ? Object.assign({}, kept.S, { sizes }) : rpSettle(knot, lay, sizes), resting = !!kept || S.total === 0;
-      const twist = { kind: lay.kind, twist: lay.twist, natural: lay.natural, give: lay.give, flat: lay.flat }, bent = !S.ground.flat, thick = rope ? 0 : Math.max(thin, +V[pre + 'high'] > 0 ? +V[pre + 'high'] : 0.4 * sizes.rope), show = bent && !solid && V[pre + 'show'] !== false, name = rope ? 'Rope' : 'Flat bands';
+      const twist = { kind: lay.kind, twist: lay.twist, natural: lay.natural, give: lay.give, flat: lay.flat }, bent = !S.ground.flat, thick = rope ? 0 : Math.max(thin, +V[pre + 'high'] > 0 ? +V[pre + 'high'] : 0.4 * sizes.rope), show = bent && !solid && V[pre + 'show'] !== false, name = rope ? 'Rope' : 'Woven flat bands';
       if (!rope && +V[pre + 'high'] > 0 && +V[pre + 'high'] < thin - 1e-6) warn(`The band was made as thick as the thinnest wall allows: ${rpMm(thin)} mm.`);
       const parts = []; let look = null, made = 0, stage = resting ? 'skin' : 'rest', coarse = false;
 
