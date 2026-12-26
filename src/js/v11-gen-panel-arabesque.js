@@ -39,7 +39,7 @@
         // half a palmette: lobes on the outer side
         half: () => form('half', () => {
           const tips = [[0.2, 0.27], [0.4, 0.37], [0.62, 0.33], [0.82, 0.2]], dips = [[0.26, 0.15], [0.46, 0.2], [0.67, 0.17]], pieces = [];
-          tips.forEach((tip, i) => { const from = i ? dips[i - 1] : [0, 0], to = dips[i] || [1, -0.06]; pieces.push([from[0] - 0.02, from[1] + 0.1, tip[0] - 0.09, tip[1] - 0.01, tip[0], tip[1]], [tip[0] + 0.075, tip[1] + 0.005, to[0] + (i < 3 ? 0.05 : -0.05), to[1] + (i < 3 ? 0.09 : 0.02), to[0], to[1]]); });
+          tips.forEach((tip, i) => { const from = i ? dips[i - 1] : [0, 0], to = dips[i] || [1, -0.06]; pieces.push([from[0] + (i ? 0.02 : -0.02), from[1] + 0.1, tip[0] - 0.09, tip[1] - 0.01, tip[0], tip[1]], [tip[0] + 0.075, tip[1] + 0.005, to[0] + (i < 3 ? -0.005 : -0.05), to[1] + (i < 3 ? 0.07 : 0.02), to[0], to[1]]); });
           return { out: arbShut(arbCurve([0, 0], pieces.concat([[0.8, -0.05, 0.6, -0.08, 0.45, -0.09], [0.28, -0.1, 0.1, -0.07, 0, 0]]))), inside: [], lines: dips.map(p => arbCurve(p, [[p[0] - 0.03, p[1] - 0.07, p[0] - 0.09, 0.03, p[0] - 0.2, 0.012]])) };
         }),
         bud: () => form('bud', () => ({ out: arbTwin(arbCurve([0, 0], [[0.06, 0.12, 0.16, 0.24, 0.34, 0.33], [0.33, 0.27, 0.36, 0.22, 0.4, 0.2], [0.55, 0.28, 0.78, 0.17, 1, 0]])), inside: [], lines: [arbCurve([0.4, 0.2], [[0.32, 0.14, 0.26, 0.07, 0.22, 0]]), arbCurve([0.4, -0.2], [[0.32, -0.14, 0.26, -0.07, 0.22, 0]])] })),
@@ -252,7 +252,10 @@
         }
         const n = main.pts.length, tail = main.tail || 0; main.w = main.pts.map((_, i) => { let k = 1; if (!main.closed && i < 14) k = Math.min(k, 0.35 + 0.65 * i / 14); if (tail && i > n - tail) k = Math.min(k, 1 - 0.62 * Math.pow((i - n + tail) / tail, 1.4)); return w * k; });
         const spin = windOf(r, w, 0);
-        joints.forEach(o => { const spin1 = Math.max(0.5 * TAU, spin + 0.2 * TAU - (o.sweep > Math.PI ? o.sweep - Math.PI : 0)), pts = arbSpiral(o.C, r, o.sg, o.phi0, o.sweep, spin1, end, o.sweep), kid = { pts, w: taper(pts.length, w * 0.85), kids: [], end: { C: o.C, sg: o.sg, r } }; main.kids.push({ at: o.at, side: o.sg, stem: kid }); });
+        joints.forEach(o => { let spin1 = Math.max(0.5 * TAU, spin + 0.2 * TAU - (o.sweep > Math.PI ? o.sweep - Math.PI : 0));
+          // back where the main stem enters the circle, the branch must have turned in far enough to pass it
+          for (const way = TAU - o.sweep; spin1 > way && (r - end) * arbWind(way / spin1) < 1.9 * w + air;) spin1 *= 0.95;
+          const pts = arbSpiral(o.C, r, o.sg, o.phi0, o.sweep, spin1, end, o.sweep), kid = { pts, w: taper(pts.length, w * 0.85), kids: [], end: { C: o.C, sg: o.sg, r } }; main.kids.push({ at: o.at, side: o.sg, stem: kid }); });
         out.roots = [main]; out.main = main;
       } else {
         /* ---- round, medallion and corner: circles that grow into the free space ---- */
@@ -334,6 +337,8 @@
         if (layout === 'all') { const x0 = -0.01, x1 = 4 * r + 0.01; out.main.kids.forEach(kid => { const c = kid.stem.end.C[0]; if (c > x0 - 2 * r && c < x1 + 2 * r) take(kid.stem); }); some.push(out.main.pts.filter(p => p[0] > x0 && p[0] < x1)); keepOff.push([0, 0, 2.4 * half + 0.8]); } else out.roots.forEach(take);
         let best = null; const judge = (line, closed) => {
           const got = arbScore(line, closed, some, keepOff); if (!got || !got.count || (best && got.min <= best.min)) return;
+          // over and under in turn only comes out even with an even number of crossings all round, or in one repeat
+          const round = layout === 'all' ? arbScore(line.filter(p => p[0] > 0.013 * r && p[0] < 4.013 * r), false, some, []).count : closed ? got.count * (chain ? 1 : out.copies.length) : 0; if (round % 2) return;
           // both edges must cross the same stems, else it only grazes one
           const wide = { pts: line, w: line.map(() => half * 2 + air * 0.6), kids: [], closed }; if ([1, -1].some(side => arbScore(arbEdge(wide, side), closed, some, []).count !== got.count)) return;
           best = { min: got.min, line, closed };
@@ -358,7 +363,7 @@
       const still = (form, p, ang, L, side, bend, kind, copies) => { const set = arbSet(form, p, ang, L, side, bend); set.kind = kind; set.once = copies; out.extra.push(set); space.line(set.out, true, 'x', null); };
       if (out.centre && out.centre.r > 1) { const r = out.centre.r, f = ARB_FORM.flower(Math.max(5, out.centre.fold < 4 ? 8 : out.centre.fold)), L = r / 0.55; const n = f.lines.length, ang = -Math.PI / 2 + Math.PI / n; still(f, [-0.42 * L * Math.cos(ang), -0.42 * L * Math.sin(ang)], ang, L, 1, 0, 'flower', true); }
       if (layout === 'corner') { const p = arbPut([1, 0, 0, 1, out.edge[0][0], out.edge[0][1]], [R * 0.05, -R * 0.05]); still(ARB_FORM.palmette(), p, -Math.PI / 4, R * 0.24, 1, 0, 'palmette', true); }
-      if (layout === 'border' && mirror) { const L = out.big * 1.5; still(ARB_FORM.palmette(), [0, out.big * 0.8], -Math.PI / 2, L, 1, 0, 'palmette', true); }
+      if (layout === 'border' && mirror) { const form = ARB_FORM.palmette(), foot = [0, out.big * 0.8]; let L = out.big * 1.5; for (; L > out.big * 0.5; L *= 0.95) if (space.clear(arbFine(arbSet(form, foot, -Math.PI / 2, L, 1, 0).out).out, air * 0.5, o => o[2] === 'axis')) break; still(form, foot, -Math.PI / 2, L, 1, 0, 'palmette', true); }
 
       const ends = { flower: () => ARB_FORM.flower(P.petals), palmette: () => ARB_FORM.palmette(), bud: () => ARB_FORM.bud(), split: () => ARB_FORM.split() }, endKinds = P.ends === 'mix' ? ['flower', 'palmette', 'bud'] : [P.ends];
       const seat = (form, p, ang, sizes, side, bend, gap, skip) => { for (const L of sizes) { const put = arbPlace(p, ang, L, side, bend); let bad = false; for (let i = 0; i < form.out.length && !bad; i += 5) { const q = put(form.out[i]); bad = space.hit(q, gap, o => skip(o, q, L)); } if (bad) continue; const set = arbSet(form, p, ang, L, side, bend), fine = arbFine(set.out); if (space.clear(fine.out, gap, (o, i) => skip(o, i < 0 ? null : fine.out[i], L))) return { set, L, fine }; } return null; };
@@ -405,7 +410,7 @@
         id: 'arabesque', group: 'Pattern generators', lib: 'Borders and frames', name: 'Arabesque Maker', subtitle: 'Spiral stems with split leaves, palmettes, buds and flowers, as a border, a ring, a round, a medallion, a corner or an endless repeat',
         blurb: 'An arabesque is built on circles that touch. A stem runs round the rim of one circle and winds inwards; where the next circle touches, a branch goes over to it and turns the other way. That is why the branches leave so smoothly, and why no stem ever crosses another.',
         params: [
-          gS('layout', 'Form', 'round', [['round', 'Round'], ['medallion', 'Medallion'], ['corner', 'Corner piece'], ['border', 'Straight border'], ['ring', 'Ring'], ['all', 'All-over repeat']], { tip: 'What the arabesque is for. An all-over repeat can be saved as a seamless tile under Make.' }),
+          gS('layout', 'Form', 'round', [['round', 'Round piece'], ['medallion', 'Medallion'], ['corner', 'Corner piece'], ['border', 'Straight border'], ['ring', 'Ring'], ['all', 'All-over repeat']], { tip: 'What the arabesque is for. An all-over repeat can be saved as a seamless tile under Make.' }),
           gS('sym', 'Symmetry', 'mirror', [['mirror', 'Mirrored'], ['turn', 'Turning one way']], { on: P => P.layout !== 'ring', tip: 'Mirrored makes the left side the mirror image of the right. Otherwise all stems turn the same way round.' }),
           gR('fold', 'Parts of the round', 6, 2, 16, 1, { on: P => P.layout === 'round', tip: 'How often the same part is repeated round the middle.' }),
           gR('count', 'Spirals in a row', 8, 3, 24, 1, { on: chainOnly, tip: 'How many spirals stand side by side. A ring always takes an even number.' }),

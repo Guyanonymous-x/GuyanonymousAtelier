@@ -60,7 +60,7 @@
             const a = node.p, b = next.p, s = Math.min(w, h), pts = [], hand = (0.5 - wide / s * 0.5 - 0.1) / 0.75;
             const bez = (p0, p1, p2, p3, n) => { for (let i = pts.length ? 1 : 0; i <= n; i++) { const t = i / n, u = 1 - t; pts.push([0, 1].map(m => u * u * u * p0[m] + 3 * u * u * t * p1[m] + 3 * u * t * t * p2[m] + t * t * t * p3[m])); } };
             if (walls === 2) {   // round a corner, in two halves
-              const q = 0.3 - wide / s * 0.12, m = [mid[0] + d[0] * w * q, mid[1] + d[1] * h * q], t = node.v ? [d[0], -d[1]] : [-d[0], d[1]];
+              const q = 0.27 - wide / s * 0.12, m = [mid[0] + d[0] * w * q, mid[1] + d[1] * h * q], t = node.v ? [d[0], -d[1]] : [-d[0], d[1]];
               bez(a, [a[0] + d[0] * w * 0.3, a[1] + d[1] * h * 0.3], [m[0] - t[0] * w * 0.2, m[1] - t[1] * h * 0.2], m, 8); bez(m, [m[0] + t[0] * w * 0.2, m[1] + t[1] * h * 0.2], [b[0] - dir[0] * w * 0.3, b[1] - dir[1] * h * 0.3], b, 8);
             }
             else { const k0 = walls ? hand : 0.17; bez(a, [a[0] + d[0] * s * k0, a[1] + d[1] * s * k0], [b[0] - dir[0] * s * k0, b[1] - dir[1] * s * k0], b, walls ? 10 : 5); }
@@ -213,7 +213,7 @@
         id: 'panel', group: 'Pattern generators', lib: 'Borders and frames', name: 'Panel Builder', subtitle: 'A whole panel: borders with corners that match, a field pattern, a medallion and its quarters',
         blurb: 'Tile panels, carpets and book covers are often built in the same way: borders all round, a field, a medallion in the middle and a quarter of it in each corner. Here every border has a whole number of units on each side, so it turns the corners without a break.',
         params: [
-          gR('wide', 'Width (cm)', 60, 10, 400, 1, { tip: 'The real width of the panel. Only the proportion changes the drawing; the measurements below it follow this number.' }),
+          gR('wide', 'Width (cm)', 60, 10, 400, 1, { tip: 'The real width of the panel. Only the proportion changes the drawing; the measurements under the drawing follow this number.' }),
           gR('high', 'Height (cm)', 90, 10, 400, 1, { tip: 'The real height of the panel.' }),
           gP('Proportion', [{ label: 'Square', set: { wide: 60, high: 60 } }, { label: '2 : 3', set: { wide: 60, high: 90 } }, { label: 'Golden, lying', set: { wide: 89, high: 55 } }, { label: 'Door, 2 : 5', set: { wide: 80, high: 200 } }], { tip: 'Sets width and height to a well-known proportion.' }),
           gS('outer', 'Outer border', 'star', kinds, { tip: 'The wide border. It has a whole number of units on every side and turns each corner without a break.' }),
