@@ -51,7 +51,7 @@
       const gradesOf = rows => [['K3', 3], ['46', 6], ['79', 9], ['1012', 12]].filter(([, to]) => rows.some(row => row[6] <= to)).map(([key]) => key).join(' ');
       WORDBOOK.forEach(([number, id, title, shelf, about, every]) => {
         const safe = every.filter(row => !row[7]);
-        if (safe.length) REF11.make(number, 'words-' + id, `${title} (K to 12)`, 'A word collection for school, in English, sorted by grade level: each word with its meaning, a sentence, how to say it and where it comes from. Choose a grade, and the words for higher grades are left out. With a practice page and answers.',
+        if (safe.length >= 30) REF11.make(number, 'words-' + id, `${title} (K to 12)`, 'A word collection for school, in English, sorted by grade level: each word with its meaning, a sentence, how to say it and where it comes from. Choose a grade, and the words for higher grades are left out. With a practice page and answers.',
           { group: 'words' + shelf, tags: 'class', grades: gradesOf(safe), web: true },
           [['words', 'The words'], ['practice', 'Practice page', false], ['answers', 'Answers to the practice page', false]], [pSel('grade', 'Words for', 'all', UP_TO), ...TICKS(), pNum('version', 'Practice version (another number gives a new one)', 1, 1, 999, 1)],
           (K, get) => {

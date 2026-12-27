@@ -1,0 +1,1968 @@
+{
+ "id": "carriages-and-vehicles",
+ "title": "Carriages, Carts and Things to Ride",
+ "shelf": "B",
+ "inspiredBy": "Phrontistery: Carriages and Chariots (for the idea of old carriages only)",
+ "intro": "All aboard! Here are things to ride in and on, from a stroller and a school bus to the troika, the tilbury and the velocipede: what rolls on roads, runs on rails, slides on snow, floats and flies. With them come their parts, the people who drove them, and the bumpy carriages of long ago.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "car",
+    "pos": "noun",
+    "def": "A machine with four wheels that takes people along the road.",
+    "ex": "We sang in the car all the way to the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bus",
+    "pos": "noun",
+    "def": "A long vehicle with many seats that picks people up at stops.",
+    "ex": "The bus stops right by our house.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "school bus",
+    "pos": "noun",
+    "def": "A big yellow bus that takes children to school.",
+    "ex": "I wave to Dad from the school bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "truck",
+    "pos": "noun",
+    "def": "A big, strong vehicle that carries heavy things.",
+    "ex": "The truck is full of gravel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "train",
+    "pos": "noun",
+    "def": "A line of cars pulled along rails by an engine.",
+    "ex": "The train has forty cars. I counted them.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bicycle",
+    "pos": "noun",
+    "def": "Something you ride by pushing two pedals, with one wheel in front and one behind.",
+    "ex": "My bicycle has a bell and a basket.",
+    "say": "BY-sik-ul",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tricycle",
+    "pos": "noun",
+    "def": "A small pedal bike with three wheels.",
+    "ex": "Leo rides his tricycle around the kitchen table.",
+    "say": "TRY-sik-ul",
+    "note": "Tri means three.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scooter",
+    "pos": "noun",
+    "def": "A board on small wheels with a handle, which you push along with one foot.",
+    "ex": "She zoomed past me on her scooter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wagon",
+    "pos": "noun",
+    "def": "A low cart with four wheels and a handle to pull.",
+    "ex": "We pulled the pumpkins home in a wagon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stroller",
+    "pos": "noun",
+    "def": "A chair on wheels for pushing a small child.",
+    "ex": "The baby fell asleep in the stroller.",
+    "say": "STROH-ler",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wheelchair",
+    "pos": "noun",
+    "def": "A chair on wheels for a person who cannot walk, or cannot walk far.",
+    "ex": "Maya's wheelchair is purple and very fast.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "airplane",
+    "pos": "noun",
+    "def": "A machine with wings and engines that flies.",
+    "ex": "The airplane left a white line in the sky.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "sky"
+    ],
+    "g": 0
+   },
+   {
+    "w": "helicopter",
+    "pos": "noun",
+    "def": "A flying machine with long blades that spin on top.",
+    "ex": "The helicopter lifted the hiker off the mountain.",
+    "say": "HEL-ih-kop-ter",
+    "note": "",
+    "themes": [
+     "machines",
+     "sky"
+    ],
+    "g": 0
+   },
+   {
+    "w": "boat",
+    "pos": "noun",
+    "def": "Something that floats and carries people over water.",
+    "ex": "The boat rocked when we climbed in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "boats",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fire truck",
+    "pos": "noun",
+    "def": "A big red truck that takes firefighters and their ladders to a fire.",
+    "ex": "The fire truck raced by with its siren on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ambulance",
+    "pos": "noun",
+    "def": "A vehicle that takes sick or hurt people to the hospital.",
+    "ex": "Everyone moved over to let the ambulance pass.",
+    "say": "AM-byuh-lunss",
+    "note": "",
+    "themes": [
+     "machines",
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "taxi",
+    "pos": "noun",
+    "def": "A car with a driver whom you pay to take you somewhere.",
+    "ex": "We took a taxi to the airport.",
+    "say": "TAK-see",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "motorcycle",
+    "pos": "noun",
+    "def": "A heavy bike with an engine.",
+    "ex": "The motorcycle roared up the hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sled",
+    "pos": "noun",
+    "def": "Something you sit on to slide down snowy hills.",
+    "ex": "Three of us fit on the sled.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wheel",
+    "pos": "noun",
+    "def": "A round thing that turns so that a car, bike or cart can roll.",
+    "ex": "One wheel of the wagon squeaks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "seat belt",
+    "pos": "noun",
+    "def": "A strap that keeps you safe in your seat.",
+    "ex": "Click your seat belt before we go.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "horn",
+    "pos": "noun",
+    "def": "The part of a car that goes beep.",
+    "ex": "The driver honked the horn at the geese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "garbage truck",
+    "pos": "noun",
+    "def": "A truck that picks up garbage.",
+    "ex": "The garbage truck lifted our bin and shook it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snowplough",
+    "pos": "noun",
+    "def": "A truck that pushes snow off the road.",
+    "ex": "The snowplough woke us up at five.",
+    "say": "SNOH-plow",
+    "note": "",
+    "themes": [
+     "machines",
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fire engine",
+    "pos": "noun",
+    "def": "Another name for a fire truck.",
+    "ex": "The old fire engine in the parade had a brass bell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "subway",
+    "pos": "noun",
+    "def": "A train that runs under the city.",
+    "ex": "In Toronto we rode the subway to the zoo bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "streetcar",
+    "pos": "noun",
+    "def": "A long car that carries people along rails in the street.",
+    "ex": "The streetcar goes ding when it starts.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "van",
+    "pos": "noun",
+    "def": "A big, boxy car with lots of room for people or things.",
+    "ex": "The whole team fit in one van.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cart",
+    "pos": "noun",
+    "def": "A box on wheels that is pushed or pulled.",
+    "ex": "The donkey pulled a cart full of hay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skateboard",
+    "pos": "noun",
+    "def": "A short board on four small wheels to stand on and ride.",
+    "ex": "He keeps his skateboard under his desk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tractor",
+    "pos": "noun",
+    "def": "A strong farm machine with big back wheels that pulls things.",
+    "ex": "The tractor pulled our car out of the mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm",
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rocket",
+    "pos": "noun",
+    "def": "A machine that shoots up into space.",
+    "ex": "The rocket went up with a tail of fire.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rowboat",
+    "pos": "noun",
+    "def": "A small boat that you move with two oars (long paddles).",
+    "ex": "We took the rowboat out to the island.",
+    "say": "ROH-boht",
+    "note": "",
+    "themes": [
+     "boats"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "vehicle",
+    "pos": "noun",
+    "def": "Anything made for carrying people or things from one place to another.",
+    "ex": "A bike is a vehicle, and so is a bus.",
+    "say": "VEE-ih-kul",
+    "note": "From Latin vehere, to carry.",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "passenger",
+    "pos": "noun",
+    "def": "A person who rides but does not drive.",
+    "ex": "Every passenger needs a ticket.",
+    "say": "PASS-in-jer",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ferry",
+    "pos": "noun",
+    "def": "A boat that carries people and cars across the water.",
+    "ex": "From the ferry to Vancouver Island we saw a whale.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "boats",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snowmobile",
+    "pos": "noun",
+    "def": "A machine with skis in front for riding over snow.",
+    "ex": "The ranger came by snowmobile.",
+    "say": "SNOH-moh-beel",
+    "note": "",
+    "themes": [
+     "machines",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleigh",
+    "pos": "noun",
+    "def": "A big sled pulled by horses.",
+    "ex": "Bells jingled on the sleigh.",
+    "say": "SLAY",
+    "note": "From the Dutch word for sled.",
+    "themes": [
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "carriage",
+    "pos": "noun",
+    "def": "A fancy wagon with seats, pulled by horses.",
+    "ex": "The princess waved from her carriage.",
+    "say": "KA-rij",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "unicycle",
+    "pos": "noun",
+    "def": "A cycle with only one wheel.",
+    "ex": "The clown juggled on his unicycle.",
+    "say": "YOO-nih-sy-kul",
+    "note": "Uni means one.",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tandem",
+    "pos": "noun",
+    "def": "A bicycle for two people, one behind the other.",
+    "ex": "On a tandem, you both have to pedal.",
+    "say": "TAN-dum",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sidecar",
+    "pos": "noun",
+    "def": "A small one-wheeled seat fixed to the side of a motorcycle.",
+    "ex": "The dog rides in the sidecar with goggles on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rickshaw",
+    "pos": "noun",
+    "def": "A light seat on two wheels, pulled by a person.",
+    "ex": "A rickshaw carried them through the narrow street.",
+    "say": "RIK-shaw",
+    "note": "Short for a Japanese word that means person-power-vehicle.",
+    "themes": [
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tuk-tuk",
+    "pos": "noun",
+    "def": "A small three-wheeled taxi with a motor, open at the sides.",
+    "ex": "Our tuk-tuk in Bangkok was painted pink and green.",
+    "say": "TUUK-tuuk",
+    "note": "From Thai, for the sound of its engine.",
+    "themes": [
+     "world",
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "double-decker",
+    "pos": "noun",
+    "def": "A bus with an upstairs.",
+    "ex": "We sat at the front of the double-decker, on top.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "trailer",
+    "pos": "noun",
+    "def": "A box or house on wheels, pulled by a car or truck.",
+    "ex": "The horses ride in a trailer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "limousine",
+    "pos": "noun",
+    "def": "A very long, fancy car with a driver.",
+    "ex": "The bride came in a white limousine.",
+    "say": "LIM-uh-zeen",
+    "note": "From Limousin, a part of France.",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "convertible",
+    "pos": "noun",
+    "def": "A car with a roof that folds down.",
+    "ex": "With the top of the convertible down, her hat flew off.",
+    "say": "kun-VUR-tuh-bul",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hearse",
+    "pos": "noun",
+    "def": "A long car that carries a coffin (a box for a dead person) to a funeral.",
+    "ex": "People stopped and took off their hats as the hearse went by.",
+    "say": "HURSS",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hovercraft",
+    "pos": "noun",
+    "def": "A machine that rides on a cushion of air over water, ice or land.",
+    "ex": "The coast guard's hovercraft slid from the river up onto the beach.",
+    "say": "HUV-er-kraft",
+    "note": "",
+    "themes": [
+     "machines",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "submarine",
+    "pos": "noun",
+    "def": "A ship that can travel under water.",
+    "ex": "The submarine sank slowly out of sight.",
+    "say": "sub-muh-REEN",
+    "note": "Sub means under, and marine means of the sea.",
+    "themes": [
+     "boats",
+     "ocean"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hot-air balloon",
+    "pos": "noun",
+    "def": "A huge balloon full of hot air, with a basket for people.",
+    "ex": "From the hot-air balloon the cows looked like toys.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cable car",
+    "pos": "noun",
+    "def": "A small cabin that hangs from a strong wire and carries people up a mountain.",
+    "ex": "The cable car at Banff took us above the trees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "locomotive",
+    "pos": "noun",
+    "def": "The engine that pulls a train.",
+    "ex": "Steam puffed from the old locomotive.",
+    "say": "loh-kuh-MOH-tiv",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "caboose",
+    "pos": "noun",
+    "def": "The last car of an old freight train, where the crew ate and slept.",
+    "ex": "We waved to the man in the caboose.",
+    "say": "kuh-BOOSS",
+    "note": "From a Dutch word for a ship's kitchen.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "handcar",
+    "pos": "noun",
+    "def": "A small rail cart that moves when people pump a handle up and down.",
+    "ex": "Two workers pumped the handcar down the track.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tram",
+    "pos": "noun",
+    "def": "Another word for a streetcar, a car that runs on rails in the street.",
+    "ex": "In Melbourne we took the tram to the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lorry",
+    "pos": "noun",
+    "def": "The British word for a truck.",
+    "ex": "A lorry full of apples blocked the lane.",
+    "say": "LOR-ee",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pram",
+    "pos": "noun",
+    "def": "The British word for a baby carriage.",
+    "ex": "Two teddies rode in the doll's pram.",
+    "say": "",
+    "note": "Short for perambulator.",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jeepney",
+    "pos": "noun",
+    "def": "A long, brightly painted bus in the Philippines.",
+    "ex": "Our jeepney had silver horses on the front.",
+    "say": "JEEP-nee",
+    "note": "",
+    "themes": [
+     "machines",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chariot",
+    "pos": "noun",
+    "def": "An open cart with two wheels that stood behind racing or war horses long ago.",
+    "ex": "The driver leaned out of his chariot at the turn.",
+    "say": "CHAR-ee-ut",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stagecoach",
+    "pos": "noun",
+    "def": "A closed coach with horses that carried people and mail from town to town.",
+    "ex": "It took the stagecoach two days to cross the hills.",
+    "say": "",
+    "note": "The horses were changed at each stage, or stop.",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "covered wagon",
+    "pos": "noun",
+    "def": "A long wagon with a cloth roof on hoops, used by settlers.",
+    "ex": "Rain dripped through the roof of the covered wagon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chuckwagon",
+    "pos": "noun",
+    "def": "A wagon that carried the food and stove for cowboys at work.",
+    "ex": "In Calgary, teams race each other in chuckwagons.",
+    "say": "CHUK-wag-un",
+    "note": "",
+    "themes": [
+     "history",
+     "food",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spoke",
+    "pos": "noun",
+    "def": "One of the thin bars that join the middle of a wheel to its edge.",
+    "ex": "A playing card clicked against each spoke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "axle",
+    "pos": "noun",
+    "def": "The rod that joins two wheels.",
+    "ex": "The axle broke and both wheels rolled away.",
+    "say": "AK-sul",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "brake",
+    "pos": "noun",
+    "def": "The part that slows or stops a bike or car.",
+    "ex": "Squeeze the brake before the corner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hubcap",
+    "pos": "noun",
+    "def": "A round cover on the middle of a car wheel.",
+    "ex": "One shiny hubcap lay in the ditch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "reins",
+    "pos": "noun",
+    "def": "The straps a driver or rider holds to guide a horse.",
+    "ex": "He shook the reins and the sleigh began to move.",
+    "say": "RAYNZ",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "harness",
+    "pos": "noun",
+    "def": "The straps that fasten a horse to a cart or carriage.",
+    "ex": "Little bells hung from the harness.",
+    "say": "HAR-niss",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "driver",
+    "pos": "noun",
+    "def": "The person who makes a car, bus or cart go.",
+    "ex": "We said thank you to the driver.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Red River cart",
+    "pos": "noun",
+    "def": "A cart with two high wheels, made all of wood and leather, used by the Métis on the Prairies.",
+    "ex": "You could hear a Red River cart squeak from far away.",
+    "say": "",
+    "note": "With no metal in it, it could be mended with wood from beside the trail.",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "chauffeur",
+    "pos": "noun",
+    "def": "A person whose job is to drive someone else's car.",
+    "ex": "The chauffeur held the door for the old lady.",
+    "say": "shoh-FUR",
+    "note": "From the French word for someone who heats: early drivers had to warm up the engine.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "motorcade",
+    "pos": "noun",
+    "def": "A line of cars that carries an important person.",
+    "ex": "The premier's motorcade went by in ten seconds.",
+    "say": "MOH-ter-kayd",
+    "note": "Motor and cavalcade (a parade of riders) put together.",
+    "themes": [
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "funicular",
+    "pos": "noun",
+    "def": "A railway up a very steep hill; a cable joins two cars, and one goes up as the other comes down.",
+    "ex": "The funicular in Quebec City saves you a great many stairs.",
+    "say": "fuh-NIK-yuh-ler",
+    "note": "From Latin for a thin rope.",
+    "themes": [
+     "machines",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "zeppelin",
+    "pos": "noun",
+    "def": "A huge, long airship, stiff as a cigar, filled with light gas.",
+    "ex": "The zeppelin was longer than two hockey rinks.",
+    "say": "ZEP-uh-lin",
+    "note": "Named after its German inventor, Count Ferdinand von Zeppelin.",
+    "themes": [
+     "sky",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dirigible",
+    "pos": "noun",
+    "def": "An airship: a big balloon with engines that can be steered.",
+    "ex": "The dirigible turned slowly over the harbour.",
+    "say": "DIR-ih-juh-bul",
+    "note": "From French for steerable.",
+    "themes": [
+     "sky",
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bathyscaphe",
+    "pos": "noun",
+    "def": "A small, very strong ship for diving to the deepest parts of the sea.",
+    "ex": "The bathyscaphe took five hours to reach the bottom.",
+    "say": "BATH-ih-skaf",
+    "note": "From Greek for deep and boat.",
+    "themes": [
+     "ocean",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hydrofoil",
+    "pos": "noun",
+    "def": "A boat with wings under it that lift it out of the water when it goes fast.",
+    "ex": "The hydrofoil rose up and skimmed across the lake.",
+    "say": "HY-druh-foyl",
+    "note": "Alexander Graham Bell tested one on the Bras d'Or Lake in Nova Scotia.",
+    "themes": [
+     "boats",
+     "science",
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hatchback",
+    "pos": "noun",
+    "def": "A car with a door at the back that opens upward.",
+    "ex": "The big dog jumps in at the back of our hatchback.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jalopy",
+    "pos": "noun",
+    "def": "An old, battered car.",
+    "ex": "Uncle Ray's jalopy has three colours and no radio.",
+    "say": "juh-LOP-ee",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flivver",
+    "pos": "noun",
+    "def": "An old, cheap little car, above all the early Ford Model T.",
+    "ex": "The flivver coughed twice and stopped in the middle of the bridge.",
+    "say": "FLIV-er",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "matatu",
+    "pos": "noun",
+    "def": "A shared minibus in Kenya, often painted with bright pictures.",
+    "ex": "Music thumped from the matatu to Nairobi.",
+    "say": "mah-TAH-too",
+    "note": "From Swahili.",
+    "themes": [
+     "world",
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dolmus",
+    "pos": "noun",
+    "def": "A shared taxi in Turkey that leaves when it is full.",
+    "ex": "The dolmus waited until the last seat was taken.",
+    "say": "dol-MOOSH",
+    "note": "From a Turkish word that means filled. In Turkish the s has a small hook.",
+    "themes": [
+     "world",
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jitney",
+    "pos": "noun",
+    "def": "A small bus or shared taxi that drives a set route for a low fare.",
+    "ex": "The jitney stopped wherever someone waved.",
+    "say": "JIT-nee",
+    "note": "From an old slang word for a five-cent coin, the fare.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "interurban",
+    "pos": "noun",
+    "def": "An electric train that ran between towns, much like a long streetcar.",
+    "ex": "Before the highway, people took the interurban to the city.",
+    "say": "in-ter-UR-bun",
+    "note": "From Latin for between cities.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trishaw",
+    "pos": "noun",
+    "def": "A three-wheeled cycle taxi, pedalled by the driver.",
+    "ex": "The trishaw driver in Penang rang his bell.",
+    "say": "TRY-shaw",
+    "note": "Tri (three) and rickshaw put together.",
+    "themes": [
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tonga",
+    "pos": "noun",
+    "def": "A light two-wheeled horse cart that carries passengers in India and Pakistan.",
+    "ex": "They sat back to back in the tonga.",
+    "say": "TONG-guh",
+    "note": "From Hindi.",
+    "themes": [
+     "world",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "palanquin",
+    "pos": "noun",
+    "def": "A covered seat or bed on poles, carried on the shoulders of several people.",
+    "ex": "The bride peeped out between the curtains of the palanquin.",
+    "say": "pal-un-KEEN",
+    "note": "",
+    "themes": [
+     "world",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "howdah",
+    "pos": "noun",
+    "def": "A seat with a roof on the back of an elephant or a camel.",
+    "ex": "The prince watched the parade from a golden howdah.",
+    "say": "HOW-duh",
+    "note": "From Hindi, from Arabic.",
+    "themes": [
+     "world",
+     "history",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sedan chair",
+    "pos": "noun",
+    "def": "A closed chair for one person, carried on two poles by two people.",
+    "ex": "To keep her shoes clean, she took a sedan chair to the ball.",
+    "say": "sih-DAN",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "penny-farthing",
+    "pos": "noun",
+    "def": "An early bicycle with a huge front wheel and a tiny back wheel.",
+    "ex": "You need a step to climb onto a penny-farthing.",
+    "say": "PEN-ee-FAR-thing",
+    "note": "Named after two old British coins, one large and one small.",
+    "themes": [
+     "history",
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "buckboard",
+    "pos": "noun",
+    "def": "A simple open wagon whose long, springy boards soften the bumps.",
+    "ex": "They drove the buckboard to town for flour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "buggy",
+    "pos": "noun",
+    "def": "A light carriage pulled by one horse.",
+    "ex": "The doctor kept his buggy ready day and night.",
+    "say": "BUG-ee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Bennett buggy",
+    "pos": "noun",
+    "def": "In the 1930s, a car with its engine taken out, pulled by a horse because gas cost too much.",
+    "ex": "Grandpa went to school in a Bennett buggy.",
+    "say": "",
+    "note": "Named after R. B. Bennett, who was then prime minister of Canada.",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "omnibus",
+    "pos": "noun",
+    "def": "The old, long word for a bus, first pulled by horses.",
+    "ex": "Ladies climbed carefully to the top of the omnibus.",
+    "say": "OM-nih-bus",
+    "note": "Latin for for everyone. We kept only the tail end: bus.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hansom",
+    "pos": "noun",
+    "def": "A two-wheeled London cab with the driver sitting high up behind.",
+    "ex": "Sherlock Holmes jumped into a hansom.",
+    "say": "HAN-sum",
+    "note": "Named after Joseph Hansom, who designed it in 1834.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hackney",
+    "pos": "noun",
+    "def": "A carriage or car for hire.",
+    "ex": "She called a hackney to take her to the station.",
+    "say": "HAK-nee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wheelwright",
+    "pos": "noun",
+    "def": "A person who makes and mends wooden wheels.",
+    "ex": "The wheelwright shaped each spoke by hand.",
+    "say": "WEEL-ryte",
+    "note": "Wright is an old word for a maker.",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "coachman",
+    "pos": "noun",
+    "def": "A man who drives a coach.",
+    "ex": "The coachman blew on his cold fingers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "footman",
+    "pos": "noun",
+    "def": "A servant who rode on the back of a coach and opened its door.",
+    "ex": "The footman let down the step.",
+    "say": "",
+    "note": "In Cinderella the lizards become footmen.",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hub",
+    "pos": "noun",
+    "def": "The middle part of a wheel.",
+    "ex": "All the spokes meet at the hub.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "linchpin",
+    "pos": "noun",
+    "def": "A pin through the end of an axle (the rod between two wheels) that keeps the wheel on.",
+    "ex": "The linchpin fell out, and off came the wheel.",
+    "say": "LINCH-pin",
+    "note": "A person whom everything depends on is also called a linchpin.",
+    "themes": [
+     "machines"
+    ],
+    "g": 7
+   },
+   {
+    "w": "suspension",
+    "pos": "noun",
+    "def": "The springs and parts that soften the bumps when you drive.",
+    "ex": "The road was so bad that it broke the suspension.",
+    "say": "suh-SPEN-shun",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cavalcade",
+    "pos": "noun",
+    "def": "A long parade of people on horses or in carriages.",
+    "ex": "A cavalcade of riders opened the Stampede.",
+    "say": "kav-ul-KAYD",
+    "note": "From Latin caballus, a horse.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "juggernaut",
+    "pos": "noun",
+    "def": "A huge thing that crushes whatever is in its way; in Britain, also a very big truck.",
+    "ex": "The storm was a juggernaut that nobody could turn aside.",
+    "say": "JUG-er-nawt",
+    "note": "From the name of a Hindu god, Jagannath, whose image rides through the city of Puri each year on a giant cart.",
+    "themes": [
+     "machines"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "velocipede",
+    "pos": "noun",
+    "def": "An early kind of bicycle.",
+    "ex": "The postman wobbled up the lane on a velocipede.",
+    "say": "vuh-LOSS-ih-peed",
+    "note": "From Latin for swift foot.",
+    "themes": [
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "boneshaker",
+    "pos": "noun",
+    "def": "A nickname for an early bicycle with wooden wheels and iron tires.",
+    "ex": "After a mile on the boneshaker even his teeth hurt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "draisine",
+    "pos": "noun",
+    "def": "The first kind of bicycle, with no pedals: you pushed it along with your feet.",
+    "ex": "The baron rode his draisine through the park.",
+    "say": "dray-ZEEN",
+    "note": "Named after its German inventor, Baron Karl von Drais.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "monowheel",
+    "pos": "noun",
+    "def": "One giant wheel with the rider sitting inside it.",
+    "ex": "The hardest thing in a monowheel is to stop without rolling over.",
+    "say": "MON-oh-weel",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "perambulator",
+    "pos": "noun",
+    "def": "The old, long word for a baby carriage.",
+    "ex": "The nanny pushed a big black perambulator.",
+    "say": "puh-RAM-byuh-lay-ter",
+    "note": "From Latin for walking about.",
+    "themes": [
+     "history",
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Bath chair",
+    "pos": "noun",
+    "def": "A long, low chair on three wheels, with a hood, pushed or pulled by another person.",
+    "ex": "In the hotel garden an old lady dozed in her Bath chair.",
+    "say": "",
+    "note": "Named after Bath, a town in England where sick people went for the hot springs.",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "troika",
+    "pos": "noun",
+    "def": "A Russian sleigh or carriage pulled by three horses side by side.",
+    "ex": "The troika flew over the snow with all its bells ringing.",
+    "say": "TROY-kuh",
+    "note": "Russian for a group of three.",
+    "themes": [
+     "history",
+     "world",
+     "winter"
+    ],
+    "g": 6
+   },
+   {
+    "w": "droshky",
+    "pos": "noun",
+    "def": "A low, open Russian carriage for hire.",
+    "ex": "The droshky rattled over the stones of Moscow.",
+    "say": "DROSH-kee",
+    "note": "",
+    "themes": [
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kibitka",
+    "pos": "noun",
+    "def": "A Russian wagon or sleigh with a rounded hood to sleep under.",
+    "ex": "For three nights they crossed the snow in a kibitka.",
+    "say": "kih-BIT-kuh",
+    "note": "",
+    "themes": [
+     "history",
+     "world",
+     "winter"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tarantass",
+    "pos": "noun",
+    "def": "A Russian travelling carriage on long poles instead of springs.",
+    "ex": "The tarantass bounced them all the way to Siberia.",
+    "say": "tar-un-TASS",
+    "note": "",
+    "themes": [
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "telega",
+    "pos": "noun",
+    "def": "A plain Russian farm cart without springs.",
+    "ex": "The farmer's telega was full of cabbages.",
+    "say": "tel-EG-uh",
+    "note": "",
+    "themes": [
+     "history",
+     "world",
+     "farm"
+    ],
+    "g": 7
+   },
+   {
+    "w": "carriole",
+    "pos": "noun",
+    "def": "In early Canada, a light, open sleigh pulled by a horse.",
+    "ex": "On Sundays every carriole in the village raced home from church.",
+    "say": "KAR-ee-ohl",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada",
+     "winter"
+    ],
+    "g": 5
+   },
+   {
+    "w": "calèche",
+    "pos": "noun",
+    "def": "A light carriage with a folding top, for drives around old Montreal or Quebec City.",
+    "ex": "The calèche driver told us stories about each street.",
+    "say": "kuh-LESH",
+    "note": "From French, from a Slavic word for wheel.",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gig",
+    "pos": "noun",
+    "def": "A light, open carriage with two big wheels and one horse.",
+    "ex": "The young man drove his gig much too fast.",
+    "say": "GIG",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chaise",
+    "pos": "noun",
+    "def": "A light carriage for one or two people, often with a folding hood.",
+    "ex": "They took the chaise, since it looked like rain.",
+    "say": "SHAYZ",
+    "note": "French for chair.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shay",
+    "pos": "noun",
+    "def": "A homely word for a chaise, a light carriage for two.",
+    "ex": "The old shay had not left the barn for years.",
+    "say": "SHAY",
+    "note": "People thought chaise was a plural and made a singular.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "post chaise",
+    "pos": "noun",
+    "def": "A closed travelling carriage that got fresh horses at each stop.",
+    "ex": "By post chaise she reached Bath in a day.",
+    "say": "pohst SHAYZ",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "landau",
+    "pos": "noun",
+    "def": "A large open carriage with two seats face to face and a top that folds down in two halves.",
+    "ex": "The king and queen waved from an open landau.",
+    "say": "LAN-dow",
+    "note": "Named after Landau, a town in Germany.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "barouche",
+    "pos": "noun",
+    "def": "A fine four-wheeled summer carriage with a hood over the back seat only.",
+    "ex": "The barouche rolled round the park with four ladies in it.",
+    "say": "buh-ROOSH",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "brougham",
+    "pos": "noun",
+    "def": "A small, closed carriage for two, with the driver outside in front.",
+    "ex": "The doctor's black brougham stood at the door.",
+    "say": "BROOM",
+    "note": "Named after Lord Brougham, a British statesman.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "phaeton",
+    "pos": "noun",
+    "def": "A light, fast, open carriage on four wheels.",
+    "ex": "His phaeton took the corner on two wheels.",
+    "say": "FAY-uh-tun",
+    "note": "In a Greek myth, Phaethon could not hold the horses of the sun chariot.",
+    "themes": [
+     "history",
+     "myths"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tilbury",
+    "pos": "noun",
+    "def": "A light, open two-wheeled carriage for two.",
+    "ex": "He bought a tilbury with red wheels to impress his friends.",
+    "say": "TIL-buh-ree",
+    "note": "Named after the London coach builder who made it.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "curricle",
+    "pos": "noun",
+    "def": "A light carriage with two wheels and two horses side by side.",
+    "ex": "Only a good driver could manage a curricle.",
+    "say": "KUR-ih-kul",
+    "note": "From the Latin word that also gave us curriculum: a race or a course.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stanhope",
+    "pos": "noun",
+    "def": "A light carriage with a high seat for one or two.",
+    "ex": "From his stanhope he could see over every hedge.",
+    "say": "STAN-up",
+    "note": "Named after Fitzroy Stanhope, for whom the first was made.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "clarence",
+    "pos": "noun",
+    "def": "A closed carriage for four with a big curved window in front.",
+    "ex": "The rain ran down the glass of the clarence.",
+    "say": "KLAR-unss",
+    "note": "Named after the Duke of Clarence, later King William IV.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "victoria",
+    "pos": "noun",
+    "def": "A low, elegant carriage for two, with a folding top.",
+    "ex": "Two sisters with parasols (sun umbrellas) sat in the victoria.",
+    "say": "vik-TOR-ee-uh",
+    "note": "Named after Queen Victoria.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "berlin",
+    "pos": "noun",
+    "def": "A big, closed travelling coach that rode more smoothly than older ones.",
+    "ex": "The whole family slept in the berlin while it rolled on.",
+    "say": "bur-LIN",
+    "note": "Named after the city of Berlin.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vis-à-vis",
+    "pos": "noun",
+    "def": "A narrow carriage for two people who sit face to face.",
+    "ex": "In a vis-à-vis your knees nearly touch.",
+    "say": "vee-zuh-VEE",
+    "note": "French for face to face.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "surrey",
+    "pos": "noun",
+    "def": "A family carriage with two benches that face forward, often with a fringed top.",
+    "ex": "Five cousins squeezed into the surrey.",
+    "say": "SUR-ee",
+    "note": "From the county of Surrey in England.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rockaway",
+    "pos": "noun",
+    "def": "An American carriage whose roof also covered the driver.",
+    "ex": "In a rockaway the driver stayed as dry as the family.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "herdic",
+    "pos": "noun",
+    "def": "A small, low horse bus with a door at the back.",
+    "ex": "Six of us shared a herdic from the station.",
+    "say": "HUR-dik",
+    "note": "Named after Peter Herdic of Pennsylvania, who invented it.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fiacre",
+    "pos": "noun",
+    "def": "A small carriage for hire in Paris or Vienna.",
+    "ex": "They watched the lights of Paris from the window of a fiacre.",
+    "say": "fee-AH-kruh",
+    "note": "Named after a house in Paris, the Hôtel de Saint Fiacre, where such cabs were first for hire.",
+    "themes": [
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "charabanc",
+    "pos": "noun",
+    "def": "A long, open bus with rows of benches, for a day out.",
+    "ex": "The whole street went to the seaside in one charabanc.",
+    "say": "SHAR-uh-bang",
+    "note": "French for carriage with benches.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wagonette",
+    "pos": "noun",
+    "def": "A light open wagon with two long seats facing each other.",
+    "ex": "The picnic baskets rode in the wagonette.",
+    "say": "wag-uh-NET",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "governess cart",
+    "pos": "noun",
+    "def": "A low, safe pony cart like a tub on wheels, for driving children out.",
+    "ex": "The twins could not fall out of the governess cart.",
+    "say": "",
+    "note": "A governess was a teacher who lived with a family.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dogcart",
+    "pos": "noun",
+    "def": "A light horse cart with a box under the seat for hunting dogs.",
+    "ex": "The dogcart was full of barking.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jaunting car",
+    "pos": "noun",
+    "def": "An Irish cart in which the passengers sit sideways, back to back.",
+    "ex": "From the jaunting car they each saw a different side of the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "prairie schooner",
+    "pos": "noun",
+    "def": "A covered wagon with a white cloth top.",
+    "ex": "A line of prairie schooners crossed the tall grass.",
+    "say": "PRAIR-ee SKOO-ner",
+    "note": "A schooner is a sailing ship: from far off, the white tops looked like sails.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Conestoga wagon",
+    "pos": "noun",
+    "def": "A big, heavy freight wagon with curved ends like a boat, pulled by up to six horses.",
+    "ex": "The Conestoga wagon could carry as much as a small truck.",
+    "say": "kon-uh-STOH-guh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wain",
+    "pos": "noun",
+    "def": "An old word for a farm wagon.",
+    "ex": "The hay wain stood in the shallow river.",
+    "say": "WAYN",
+    "note": "It lives on in the family name Wainwright, a maker of wagons.",
+    "themes": [
+     "history",
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quadriga",
+    "pos": "noun",
+    "def": "A Roman racing chariot with four horses side by side.",
+    "ex": "A bronze quadriga stands on top of the gate.",
+    "say": "kwod-REE-guh",
+    "note": "From Latin for four and yoke.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "biga",
+    "pos": "noun",
+    "def": "A Roman racing chariot with two horses.",
+    "ex": "The biga was lighter, but the four-horse chariot was faster.",
+    "say": "BY-guh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tumbril",
+    "pos": "noun",
+    "def": "A farm cart that tips up to empty its load. In the French Revolution such carts took prisoners to their death.",
+    "ex": "The crowd fell silent as the tumbril rolled by.",
+    "say": "TUM-bril",
+    "note": "",
+    "themes": [
+     "history",
+     "farm"
+    ],
+    "g": 8
+   },
+   {
+    "w": "postilion",
+    "pos": "noun",
+    "def": "A person who guides a carriage by riding one of the horses that pull it.",
+    "ex": "The postilion wore one iron-sided boot to protect his leg.",
+    "say": "poh-STIL-yun",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ostler",
+    "pos": "noun",
+    "def": "A man who looked after the travellers' horses at an inn.",
+    "ex": "The ostler rubbed down the tired horses.",
+    "say": "OSS-ler",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rumble seat",
+    "pos": "noun",
+    "def": "An extra seat that folded out of the back of an old car.",
+    "ex": "The children begged to ride in the rumble seat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "running board",
+    "pos": "noun",
+    "def": "A long step below the doors of an old car.",
+    "ex": "He jumped onto the running board as the car pulled away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "felloe",
+    "pos": "noun",
+    "def": "One of the curved pieces that make the rim of a wooden wheel.",
+    "ex": "The wheelwright (wheel maker) fitted the last felloe.",
+    "say": "FEL-oh",
+    "note": "",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "singletree",
+    "pos": "noun",
+    "def": "The swinging bar between a horse and the wagon it pulls.",
+    "ex": "The singletree swung with each step of the horse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "equipage",
+    "pos": "noun",
+    "def": "A carriage with its horses and servants, all together.",
+    "ex": "The countess's equipage filled half the street.",
+    "say": "EK-wih-pij",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on the vehicles)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. The old carriages and their name stories were looked up in Wiktionary and Wikipedia. Left out: canoe, kayak and toboggan (words from Indigenous languages, kept for the list that speakers check). Of the 58 carriages on the Phrontistery page fewer than 20 are here on purpose; its definitions were not read."
+}

@@ -1,0 +1,2020 @@
+{
+ "id": "games-and-toys",
+ "title": "Games, Toys and Play",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "Ready or not, here they come! Playground games, board games, card and ball games and the toys in the box, with the things we shout while we play: dibs, not it, olly olly oxen free. At the end wait games that nobody has played for a hundred years, such as tipcat, hot cockles and knurr and spell.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "game",
+    "pos": "noun",
+    "def": "Something you play, with rules.",
+    "ex": "Can we play one more game?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "toy",
+    "pos": "noun",
+    "def": "A thing to play with.",
+    "ex": "Pick up each toy before supper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ball",
+    "pos": "noun",
+    "def": "A round thing for throwing, bouncing or kicking.",
+    "ex": "The dog ran away with our ball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doll",
+    "pos": "noun",
+    "def": "A toy that looks like a person.",
+    "ex": "My doll has a tiny raincoat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "teddy bear",
+    "pos": "noun",
+    "def": "A soft, stuffed toy bear.",
+    "ex": "I can't sleep without my teddy bear.",
+    "say": "",
+    "note": "Named after Theodore (Teddy) Roosevelt, a president of the United States.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blocks",
+    "pos": "noun",
+    "def": "Pieces of wood or plastic for building.",
+    "ex": "We made a castle out of blocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "puzzle",
+    "pos": "noun",
+    "def": "A game where you fit pieces together or find an answer.",
+    "ex": "One piece of the puzzle was under the rug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tag",
+    "pos": "noun",
+    "def": "A game in which one player runs after the others and tries to touch them.",
+    "ex": "In tag, the person who is touched is it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hide-and-seek",
+    "pos": "noun",
+    "def": "A game in which one player looks for all the others.",
+    "ex": "I hid behind the curtain when we played hide-and-seek.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "swing",
+    "pos": "noun",
+    "def": "A hanging seat that goes back and forth.",
+    "ex": "Push me on the swing!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "slide",
+    "pos": "noun",
+    "def": "A smooth, sloping thing to zoom down on your bottom.",
+    "ex": "The slide was hot from the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sandbox",
+    "pos": "noun",
+    "def": "A box or low wall full of sand to play in.",
+    "ex": "We dug a hole to the bottom of the sandbox.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "seesaw",
+    "pos": "noun",
+    "def": "A long board that goes up on one side when it goes down on the other.",
+    "ex": "You need two people for a seesaw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "teeter-totter",
+    "pos": "noun",
+    "def": "Another name for a seesaw, a board that tips up and down.",
+    "ex": "The teeter-totter bumped the ground.",
+    "say": "TEE-ter-TOT-er",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "monkey bars",
+    "pos": "noun",
+    "def": "Bars to hang from and climb on.",
+    "ex": "I crossed the monkey bars without letting go.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "merry-go-round",
+    "pos": "noun",
+    "def": "A big, round ride that turns, often with wooden horses.",
+    "ex": "I chose the black horse on the merry-go-round.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "kite",
+    "pos": "noun",
+    "def": "A light toy on a string that flies in the wind.",
+    "ex": "Our kite got stuck in a tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "weather"
+    ],
+    "g": 0
+   },
+   {
+    "w": "balloon",
+    "pos": "noun",
+    "def": "A thin, stretchy bag that you blow up with air.",
+    "ex": "The balloon went pop.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bubble",
+    "pos": "noun",
+    "def": "A thin, shiny ball of soap with air inside.",
+    "ex": "A bubble landed on the cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skipping rope",
+    "pos": "noun",
+    "def": "A rope with two handles that you swing and jump over.",
+    "ex": "Can you turn the skipping rope backwards?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hopscotch",
+    "pos": "noun",
+    "def": "A game of hopping through squares drawn on the ground.",
+    "ex": "We drew a hopscotch with blue chalk.",
+    "say": "",
+    "note": "Scotch is an old word for a scratched line.",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "marbles",
+    "pos": "noun",
+    "def": "Small glass balls, and the game of rolling them to hit each other.",
+    "ex": "He keeps his marbles in a sock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yo-yo",
+    "pos": "noun",
+    "def": "A round toy that goes up and down on a string.",
+    "ex": "My yo-yo came back to my hand.",
+    "say": "",
+    "note": "Most likely from a language of the Philippines.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "card",
+    "pos": "noun",
+    "def": "One of the flat pieces of stiff paper used in many games.",
+    "ex": "Pick a card and don't show me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dice",
+    "pos": "noun",
+    "def": "Small cubes with dots on each side that you roll in a game.",
+    "ex": "I need a six on the dice.",
+    "say": "",
+    "note": "One of them is called a die.",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "turn",
+    "pos": "noun",
+    "def": "Your time to play.",
+    "ex": "Is it my turn yet?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "winner",
+    "pos": "noun",
+    "def": "The person who wins.",
+    "ex": "The winner gets to choose the next game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "team",
+    "pos": "noun",
+    "def": "A group of people who play together.",
+    "ex": "Our team wears green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "goal",
+    "pos": "noun",
+    "def": "The place where the ball or puck must go to win a point.",
+    "ex": "She kicked the ball into the goal.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "puppet",
+    "pos": "noun",
+    "def": "A toy figure that you move with your hand or with strings.",
+    "ex": "My puppet can open its mouth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rocking horse",
+    "pos": "noun",
+    "def": "A toy horse that tips back and forth when you sit on it.",
+    "ex": "The rocking horse has a real wool mane.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pinwheel",
+    "pos": "noun",
+    "def": "A little wheel on a stick that spins when you blow on it.",
+    "ex": "My pinwheel spins best on the porch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 1
+   },
+   {
+    "w": "playground",
+    "pos": "noun",
+    "def": "A place outside with swings and slides.",
+    "ex": "The playground was covered in snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tic-tac-toe",
+    "pos": "noun",
+    "def": "A game of putting three Xs or three Os in a row.",
+    "ex": "We played tic-tac-toe on the foggy window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "jigsaw",
+    "pos": "noun",
+    "def": "A puzzle made of many small pieces that lock together.",
+    "ex": "The sky is the hardest part of this jigsaw.",
+    "say": "",
+    "note": "Named after the saw that cut the pieces.",
+    "themes": [
+     "toys"
+    ],
+    "g": 2
+   },
+   {
+    "w": "checkers",
+    "pos": "noun",
+    "def": "A game on a board of dark and light squares, in which you jump over the other player's pieces.",
+    "ex": "Grandpa beat me at checkers again.",
+    "say": "",
+    "note": "In Britain the game is called draughts, which sounds like drafts.",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chess",
+    "pos": "noun",
+    "def": "A board game in which two armies of 16 pieces each try to trap the other king.",
+    "ex": "You can play chess for years and still learn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dominoes",
+    "pos": "noun",
+    "def": "Small, flat tiles with dots, matched end to end or stood in a row and knocked over.",
+    "ex": "We lined up all the dominoes from the door to the bed.",
+    "say": "DOM-ih-nohz",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snakes and ladders",
+    "pos": "noun",
+    "def": "A board game in which you climb up ladders and slide down snakes.",
+    "ex": "I was almost home in snakes and ladders and then slid all the way down.",
+    "say": "",
+    "note": "The game comes from India.",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hangman",
+    "pos": "noun",
+    "def": "A game of guessing a word letter by letter.",
+    "ex": "The word in our hangman was xylophone.",
+    "say": "",
+    "note": "Some classes draw a snowman now.",
+    "themes": [
+     "play",
+     "writing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "charades",
+    "pos": "noun",
+    "def": "A game in which you act out a word without speaking.",
+    "ex": "In charades Mom had to act out a washing machine.",
+    "say": "shuh-RAYDZ",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "musical chairs",
+    "pos": "noun",
+    "def": "A game in which you find a seat when the music stops, and there is always one too few.",
+    "ex": "Two of us sat on the same chair in musical chairs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "leapfrog",
+    "pos": "noun",
+    "def": "A game of jumping over someone who is bending down.",
+    "ex": "We played leapfrog across the whole lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tug-of-war",
+    "pos": "noun",
+    "def": "A game in which two teams pull on the ends of a rope.",
+    "ex": "Our class won the tug-of-war and fell over in a heap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kick the can",
+    "pos": "noun",
+    "def": "A hiding game in which a player can free the caught ones by kicking a can.",
+    "ex": "We played kick the can until the street lights came on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "capture the flag",
+    "pos": "noun",
+    "def": "A running game in which each team tries to steal the other team's flag.",
+    "ex": "The best place for capture the flag is the woods.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sardines",
+    "pos": "noun",
+    "def": "Hide-and-seek the other way around: one person hides, and whoever finds them squeezes in too.",
+    "ex": "Seven of us stood in the closet, playing sardines.",
+    "say": "sar-DEENZ",
+    "note": "Named after small fish packed tightly in a can.",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "double Dutch",
+    "pos": "noun",
+    "def": "Skipping with two ropes that turn in opposite directions.",
+    "ex": "She jumped into the double Dutch and never missed a beat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pickup sticks",
+    "pos": "noun",
+    "def": "A game in which you lift thin sticks from a pile without moving the others.",
+    "ex": "Hold your breath when you play pickup sticks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jacks",
+    "pos": "noun",
+    "def": "A game in which you bounce a small ball and grab little metal stars before it lands.",
+    "ex": "She picked up all ten jacks at once.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cat's cradle",
+    "pos": "noun",
+    "def": "A game of making patterns with a loop of string on your fingers.",
+    "ex": "Put your hands through the cat's cradle and pull.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jack-in-the-box",
+    "pos": "noun",
+    "def": "A box with a lid that flies open, and out jumps a clown on a spring.",
+    "ex": "Even when you wait for it, the jack-in-the-box makes you jump.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kaleidoscope",
+    "pos": "noun",
+    "def": "A tube with mirrors and coloured bits inside, which make a new pattern each time you turn it.",
+    "ex": "I saw red stars in the kaleidoscope.",
+    "say": "kuh-LY-duh-skohp",
+    "note": "",
+    "themes": [
+     "toys",
+     "patterns"
+    ],
+    "g": 1
+   },
+   {
+    "w": "spinning top",
+    "pos": "noun",
+    "def": "A toy that turns on its point.",
+    "ex": "The spinning top wobbled and fell over.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Frisbee",
+    "pos": "noun",
+    "def": "A flat plastic disc for throwing.",
+    "ex": "The dog caught the Frisbee in the air.",
+    "say": "FRIZ-bee",
+    "note": "A brand name.",
+    "themes": [
+     "toys",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "piñata",
+    "pos": "noun",
+    "def": "A bright paper figure full of candy, which you hit with a stick at a party.",
+    "ex": "The piñata broke and we all dived for the candy.",
+    "say": "peen-YAH-tuh",
+    "note": "From Spanish.",
+    "themes": [
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dreidel",
+    "pos": "noun",
+    "def": "A small top with four sides, each with a Hebrew letter, spun by Jewish families at Hanukkah.",
+    "ex": "The dreidel fell on gimel, so I won all the chocolate coins.",
+    "say": "DRAY-dul",
+    "note": "From Yiddish.",
+    "themes": [
+     "toys",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "matryoshka",
+    "pos": "noun",
+    "def": "A wooden Russian doll with a smaller doll inside, and another inside that.",
+    "ex": "The last matryoshka is as small as a bean.",
+    "say": "mat-ree-OSH-kuh",
+    "note": "From Matryona, a Russian name.",
+    "themes": [
+     "toys",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crokinole",
+    "pos": "noun",
+    "def": "A game, much loved in Canada, in which you flick wooden discs toward the middle of a round board.",
+    "ex": "We play crokinole all winter at my aunt's in Ontario.",
+    "say": "KROH-kih-nohl",
+    "note": "From a French word for a flick.",
+    "themes": [
+     "play",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "croquet",
+    "pos": "noun",
+    "def": "A lawn game in which you hit wooden balls through hoops.",
+    "ex": "In the story, Alice plays croquet with a flamingo.",
+    "say": "kroh-KAY",
+    "note": "",
+    "themes": [
+     "play",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bowling",
+    "pos": "noun",
+    "def": "A game in which you roll a ball to knock down pins.",
+    "ex": "We went bowling, and my ball went very slowly.",
+    "say": "",
+    "note": "Five-pin bowling was invented in Toronto.",
+    "themes": [
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "badminton",
+    "pos": "noun",
+    "def": "A game in which you hit a light, feathered cone over a net.",
+    "ex": "We played badminton in the backyard.",
+    "say": "BAD-min-tun",
+    "note": "Named after Badminton House in England.",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dodgeball",
+    "pos": "noun",
+    "def": "A game in which you try not to be hit by balls.",
+    "ex": "We use soft foam balls for dodgeball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "solitaire",
+    "pos": "noun",
+    "def": "A card game for one person.",
+    "ex": "She plays solitaire while she waits for the bread to rise.",
+    "say": "SOL-ih-tair",
+    "note": "From French for alone.",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rummy",
+    "pos": "noun",
+    "def": "A card game in which you collect sets and rows of cards.",
+    "ex": "We played rummy by flashlight in the tent.",
+    "say": "RUM-ee",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crazy eights",
+    "pos": "noun",
+    "def": "A card game in which an eight can be put on any card.",
+    "ex": "He won at crazy eights with his very last eight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "trump",
+    "pos": "noun",
+    "def": "The kind of card that beats all others in one game.",
+    "ex": "Hearts are trump, so my little two wins.",
+    "say": "",
+    "note": "From the word triumph.",
+    "themes": [
+     "play"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shuffle",
+    "pos": "verb",
+    "def": "To mix up the cards.",
+    "ex": "Shuffle the cards before you deal.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "deal",
+    "pos": "verb",
+    "def": "To hand out the cards to each player.",
+    "ex": "It's your turn to deal.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "token",
+    "pos": "noun",
+    "def": "A small thing that stands for you on a game board.",
+    "ex": "The button is my token because we lost the little dog.",
+    "say": "TOH-kun",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rules",
+    "pos": "noun",
+    "def": "What you may and may not do in a game.",
+    "ex": "We read the rules twice and still got it wrong.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "referee",
+    "pos": "noun",
+    "def": "The person who makes sure that players follow the rules.",
+    "ex": "The referee blew her whistle.",
+    "say": "ref-uh-REE",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "opponent",
+    "pos": "noun",
+    "def": "The person or team you play against.",
+    "ex": "She shook hands with her opponent.",
+    "say": "uh-POH-nunt",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tie",
+    "pos": "noun",
+    "def": "A game that ends with the same score on both sides.",
+    "ex": "The game was a tie, three to three.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dibs",
+    "pos": "noun",
+    "def": "A word you call to say that you get something first.",
+    "ex": "Dibs on the front seat!",
+    "say": "",
+    "note": "Nobody is sure, but perhaps from dibstones, an old game like jacks.",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "truce",
+    "pos": "noun",
+    "def": "A time when two sides agree to stop fighting or playing.",
+    "ex": "We called a truce to look for my glasses.",
+    "say": "TROOSS",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "olly olly oxen free",
+    "pos": "exclamation",
+    "def": "A call that means the players who are still hiding can come out safely.",
+    "ex": "When it got dark she shouted, \"Olly olly oxen free!\"",
+    "say": "",
+    "note": "Nobody knows for certain how it began.",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "not it",
+    "pos": "exclamation",
+    "def": "What you shout when you do not want to be the one who chases.",
+    "ex": "\"Not it!\" we all shouted, and Dev was the last.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stickball",
+    "pos": "noun",
+    "def": "A street game like baseball, played with a broom handle and a rubber ball.",
+    "ex": "The sewer cover was second base in our stickball game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "road hockey",
+    "pos": "noun",
+    "def": "Hockey played on a street with a ball and no skates.",
+    "ex": "\"Car!\" someone yelled, and the road hockey stopped.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "Canada"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "checkmate",
+    "pos": "noun",
+    "def": "The end of a chess game: the king is attacked and cannot get away.",
+    "ex": "She moved her queen and said, \"Checkmate.\"",
+    "say": "CHEK-mayt",
+    "note": "Through French from Persian and Arabic words for the king.",
+    "themes": [
+     "play"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stalemate",
+    "pos": "noun",
+    "def": "In chess, a draw because a player has no move left but is not in check.",
+    "ex": "I was winning until I walked into a stalemate.",
+    "say": "STAYL-mayt",
+    "note": "People also say it when nobody can win an argument.",
+    "themes": [
+     "play"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gambit",
+    "pos": "noun",
+    "def": "A chess opening in which you give up a piece to get a better place.",
+    "ex": "Her gambit cost a pawn, but it opened the way for her queen.",
+    "say": "GAM-bit",
+    "note": "From an Italian word for tripping someone up.",
+    "themes": [
+     "play"
+    ],
+    "g": 7
+   },
+   {
+    "w": "zugzwang",
+    "pos": "noun",
+    "def": "In chess: a spot where any move you make will hurt you, but you must move.",
+    "ex": "He would have loved to pass, but he was in zugzwang.",
+    "say": "TSOOK-tsvahng",
+    "note": "German for move and force.",
+    "themes": [
+     "play"
+    ],
+    "g": 9
+   },
+   {
+    "w": "en passant",
+    "pos": "adverb",
+    "def": "A special chess move: a pawn takes another pawn as it runs past.",
+    "ex": "He took my pawn en passant, and I had to look up the rule.",
+    "say": "on pass-AHN",
+    "note": "French for in passing.",
+    "themes": [
+     "play"
+    ],
+    "g": 8
+   },
+   {
+    "w": "castling",
+    "pos": "noun",
+    "def": "A chess move in which the king and a rook (castle piece) move at the same time.",
+    "ex": "Castling put her king safely in the corner.",
+    "say": "KASS-ling",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 6
+   },
+   {
+    "w": "backgammon",
+    "pos": "noun",
+    "def": "A very old board game for two in which you race 15 pieces around by rolling dice.",
+    "ex": "The two men played backgammon outside the café every evening.",
+    "say": "BAK-gam-un",
+    "note": "Back and gamen, an old form of game.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cribbage",
+    "pos": "noun",
+    "def": "A card game in which you keep score with pegs in a wooden board.",
+    "ex": "Grandma says fifteen-two, fifteen-four when she counts at cribbage.",
+    "say": "KRIB-ij",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 5
+   },
+   {
+    "w": "euchre",
+    "pos": "noun",
+    "def": "A fast card game for two teams of two, well loved in Ontario.",
+    "ex": "They played euchre at the kitchen table until midnight.",
+    "say": "YOO-ker",
+    "note": "",
+    "themes": [
+     "play",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mah-jong",
+    "pos": "noun",
+    "def": "A Chinese game for four with tiles that are picked up and matched.",
+    "ex": "You can hear the click of mah-jong tiles from the street.",
+    "say": "mah-ZHONG",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "go",
+    "pos": "noun",
+    "def": "A game from China for two, with black and white stones on a grid. The one who surrounds more space wins.",
+    "ex": "A game of go can take a whole afternoon.",
+    "say": "",
+    "note": "The name came to English from Japanese.",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mancala",
+    "pos": "noun",
+    "def": "A family of African and Asian games in which you drop seeds or stones one by one into rows of holes.",
+    "ex": "We dug a mancala board in the sand.",
+    "say": "man-KAH-luh",
+    "note": "From an Arabic word for moving.",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pachisi",
+    "pos": "noun",
+    "def": "An old Indian board game in which pieces race around a cross.",
+    "ex": "In pachisi, players threw shells instead of dice.",
+    "say": "puh-CHEE-zee",
+    "note": "From the Hindi word for twenty-five, the best throw.",
+    "themes": [
+     "play",
+     "world",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "carrom",
+    "pos": "noun",
+    "def": "A game from India in which you flick round pieces into the corner pockets of a board.",
+    "ex": "My cousins play carrom so fast I can't follow.",
+    "say": "KA-rum",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kabaddi",
+    "pos": "noun",
+    "def": "A team sport from South Asia: a player runs in, tags someone and gets back, all in one breath.",
+    "ex": "He called \"kabaddi, kabaddi\" to show that he was not breathing in.",
+    "say": "kuh-BAH-dee",
+    "note": "",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sepak takraw",
+    "pos": "noun",
+    "def": "A sport of Southeast Asia like volleyball, but played with the feet, knees and head.",
+    "ex": "In sepak takraw players flip over in the air to kick the ball.",
+    "say": "SAY-pahk TAH-kraw",
+    "note": "From Malay for kick and Thai for ball.",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kendama",
+    "pos": "noun",
+    "def": "A Japanese wooden toy: you swing a ball on a string and catch it in a cup or on a point.",
+    "ex": "It took me a week to land the kendama ball on the spike.",
+    "say": "ken-DAH-mah",
+    "note": "",
+    "themes": [
+     "toys",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "daruma",
+    "pos": "noun",
+    "def": "A round Japanese doll with no legs that stands up again when you tip it.",
+    "ex": "You paint one eye on the daruma when you make a wish and the other when it comes true.",
+    "say": "dah-ROO-mah",
+    "note": "Named after Bodhidharma, a Buddhist teacher.",
+    "themes": [
+     "toys",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tangram",
+    "pos": "noun",
+    "def": "A Chinese puzzle: seven flat shapes that you put together to make pictures.",
+    "ex": "I made a swan with my tangram.",
+    "say": "TAN-gram",
+    "note": "",
+    "themes": [
+     "toys",
+     "math",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pétanque",
+    "pos": "noun",
+    "def": "A French game of throwing heavy metal balls as close as you can to a small wooden one.",
+    "ex": "The old men argued over a centimetre of dust at pétanque.",
+    "say": "pay-TAHNK",
+    "note": "",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bocce",
+    "pos": "noun",
+    "def": "An Italian game of rolling balls as near as you can to a small one.",
+    "ex": "We play bocce in the park on Sundays.",
+    "say": "BOCH-ee",
+    "note": "",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hurling",
+    "pos": "noun",
+    "def": "A very fast Irish field game with sticks and a small, hard ball.",
+    "ex": "In hurling the ball can fly faster than a car on the highway.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shinty",
+    "pos": "noun",
+    "def": "A Scottish field game with curved sticks.",
+    "ex": "Some people call shinty one of the grandparents of hockey.",
+    "say": "SHIN-tee",
+    "note": "",
+    "themes": [
+     "sports",
+     "world",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "conkers",
+    "pos": "noun",
+    "def": "A British game: you hit another player's chestnut with yours, each on a string, until one cracks.",
+    "ex": "He won five games of conkers with the same chestnut.",
+    "say": "KONG-kerz",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rounders",
+    "pos": "noun",
+    "def": "A British ball game much like baseball.",
+    "ex": "We made the coats into bases for rounders.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kubb",
+    "pos": "noun",
+    "def": "A Swedish lawn game of throwing sticks to knock over wooden blocks.",
+    "ex": "Knock the king over too soon at kubb and you lose.",
+    "say": "KOOB",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ampe",
+    "pos": "noun",
+    "def": "A jumping and clapping game played by girls in Ghana.",
+    "ex": "They clapped, jumped and put one foot forward in ampe.",
+    "say": "AHM-peh",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "teetotum",
+    "pos": "noun",
+    "def": "A small top with letters or numbers on its sides, spun in games instead of dice.",
+    "ex": "The teetotum fell on T, so she took everything.",
+    "say": "tee-TOH-tum",
+    "note": "T stood for Latin totum, all.",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "strategy",
+    "pos": "noun",
+    "def": "A plan for how to win.",
+    "ex": "Our strategy was to keep the ball and tire them out.",
+    "say": "STRAT-uh-jee",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 6
+   },
+   {
+    "w": "handicap",
+    "pos": "noun",
+    "def": "In golf or racing, a rule that makes a game fairer by giving weaker players a head start.",
+    "ex": "With my handicap I had a chance against the champion.",
+    "say": "HAN-dee-kap",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kibitzer",
+    "pos": "noun",
+    "def": "A person who watches a game and gives advice that nobody asked for.",
+    "ex": "\"Play the seven,\" said the kibitzer behind me.",
+    "say": "KIB-it-ser",
+    "note": "From Yiddish.",
+    "themes": [
+     "play"
+    ],
+    "g": 7
+   },
+   {
+    "w": "meeple",
+    "pos": "noun",
+    "def": "A small wooden person used as a piece in a board game.",
+    "ex": "I put my last meeple on the castle.",
+    "say": "MEE-pul",
+    "note": "My and people put together, by a player in the year 2000.",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ludic",
+    "pos": "adjective",
+    "def": "To do with play; playful.",
+    "ex": "The park has a ludic mood: even the benches are swings.",
+    "say": "LOO-dik",
+    "note": "From Latin ludus, a game.",
+    "themes": [
+     "play"
+    ],
+    "g": 9
+   },
+   {
+    "w": "gamesmanship",
+    "pos": "noun",
+    "def": "Winning by tricks that upset the other player but do not quite break the rules.",
+    "ex": "Tying his shoe before my shot was pure gamesmanship.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "battledore",
+    "pos": "noun",
+    "def": "A small bat for hitting a feathered cork to and fro, an old form of badminton.",
+    "ex": "The two sisters hit it 200 times with battledore and shuttlecock.",
+    "say": "BAT-ul-dor",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bandalore",
+    "pos": "noun",
+    "def": "An old name for the yo-yo.",
+    "ex": "The prince was seen with a bandalore in his hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bilboquet",
+    "pos": "noun",
+    "def": "A ball tied to a cup on a stick; you swing the ball and catch it in the cup.",
+    "ex": "He played with his bilboquet all through the sermon.",
+    "say": "BIL-boh-ket",
+    "note": "From French.",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "diabolo",
+    "pos": "noun",
+    "def": "A spool shaped like an hourglass that you spin and throw from a string between two sticks.",
+    "ex": "She threw the diabolo as high as the roof and caught it again.",
+    "say": "dee-AB-uh-loh",
+    "note": "",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zoetrope",
+    "pos": "noun",
+    "def": "A drum with slits: spin it, and the pictures inside seem to move.",
+    "ex": "A tiny horse gallops round and round in the zoetrope.",
+    "say": "ZOH-ee-trohp",
+    "note": "From Greek for life and turning.",
+    "themes": [
+     "toys",
+     "history",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "thaumatrope",
+    "pos": "noun",
+    "def": "A card on a string with a picture on each side. Twirl it, and the two become one.",
+    "ex": "On his thaumatrope the bird jumps into its cage.",
+    "say": "THAW-muh-trohp",
+    "note": "From Greek for wonder and turning.",
+    "themes": [
+     "toys",
+     "history",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whirligig",
+    "pos": "noun",
+    "def": "Any toy that whirls around.",
+    "ex": "A wooden duck with spinning wings is the best whirligig on the fence.",
+    "say": "WUR-lee-gig",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hobby horse",
+    "pos": "noun",
+    "def": "A stick with a horse's head, for riding around on your own two feet.",
+    "ex": "He galloped through the house on his hobby horse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "poppet",
+    "pos": "noun",
+    "def": "An old word for a doll or a dear little child.",
+    "ex": "\"Come here, my poppet,\" said the old nurse.",
+    "say": "POP-it",
+    "note": "A form of the word puppet.",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gewgaw",
+    "pos": "noun",
+    "def": "A showy little thing that is worth almost nothing.",
+    "ex": "He spent his last coin at the fair on a gewgaw.",
+    "say": "GYOO-gaw",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 3
+   },
+   {
+    "w": "knucklebones",
+    "pos": "noun",
+    "def": "A game of throwing and catching small bones or stones, older than jacks.",
+    "ex": "Children in ancient Greece played knucklebones with the ankle bones of sheep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "taw",
+    "pos": "noun",
+    "def": "The big marble you shoot with.",
+    "ex": "He kissed his blue taw and took aim.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aggie",
+    "pos": "noun",
+    "def": "A marble made of agate (a striped stone), or one that looks like it.",
+    "ex": "I traded three glass marbles for one aggie.",
+    "say": "AG-ee",
+    "note": "",
+    "themes": [
+     "toys",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "knuckle down",
+    "pos": "verb",
+    "def": "In marbles, to put your knuckles on the ground to shoot. Now it means to get to work.",
+    "ex": "Knuckle down, or your shot doesn't count!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nine men's morris",
+    "pos": "noun",
+    "def": "A very old board game: get three pieces in a row and you may take one from the other player.",
+    "ex": "Somebody scratched a board for nine men's morris into the church bench.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fox and geese",
+    "pos": "noun",
+    "def": "A board game in which one fox tries to catch many geese; also a tag game in the snow.",
+    "ex": "We stamped out a big wheel in the snow for fox and geese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hnefatafl",
+    "pos": "noun",
+    "def": "A board game of the Vikings: a king and his guards try to escape from a ring of attackers.",
+    "ex": "The ship's crew played hnefatafl on winter nights.",
+    "say": "NEV-uh-tah-ful",
+    "note": "Old Norse; the first part means fist.",
+    "themes": [
+     "play",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "senet",
+    "pos": "noun",
+    "def": "A board game of ancient Egypt, with 30 squares.",
+    "ex": "A board for senet lay in the tomb of King Tutankhamun.",
+    "say": "SEN-et",
+    "note": "",
+    "themes": [
+     "play",
+     "history",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "blind man's buff",
+    "pos": "noun",
+    "def": "A game in which one player with covered eyes tries to catch the others.",
+    "ex": "We pushed back the chairs for blind man's buff.",
+    "say": "",
+    "note": "Buff is an old word for a small push.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hot cockles",
+    "pos": "noun",
+    "def": "An old Christmas game: a player with covered eyes must guess who tapped him on the back or hand.",
+    "ex": "At hot cockles Tom guessed the cook, and it was the cook.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "barley-break",
+    "pos": "noun",
+    "def": "An old country game of catching, played by three couples holding hands.",
+    "ex": "They ran through the field at barley-break until the sun went down.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prisoner's base",
+    "pos": "noun",
+    "def": "An old running game: each team tries to catch players who leave their own base.",
+    "ex": "The village played prisoner's base on the green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tipcat",
+    "pos": "noun",
+    "def": "An old street game: you hit the end of a short, pointed stick so that it jumps, and then knock it away.",
+    "ex": "Mind the windows when you play tipcat!",
+    "say": "TIP-kat",
+    "note": "The little stick was called the cat.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trap-ball",
+    "pos": "noun",
+    "def": "An old game in which a wooden trap throws the ball up for you to hit with a bat.",
+    "ex": "Benjamin stepped on the trap and swung at the trap-ball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "knurr and spell",
+    "pos": "noun",
+    "def": "An old game of northern England: hit a small, hard ball as far as you can out of a spring trap.",
+    "ex": "The miners bet a shilling on knurr and spell.",
+    "say": "nur",
+    "note": "The knurr is the ball, and the spell is the trap.",
+    "themes": [
+     "play",
+     "history",
+     "sports"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stoolball",
+    "pos": "noun",
+    "def": "An old English ball game in which you defend a stool, perhaps a grandparent of cricket.",
+    "ex": "The milkmaids turned over their stools for stoolball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history",
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pall-mall",
+    "pos": "noun",
+    "def": "A game of the 1600s: hit a wooden ball down a long lane and through an iron hoop.",
+    "ex": "The king played pall-mall in the park after dinner.",
+    "say": "pel-MEL",
+    "note": "Two London streets are named after it: Pall Mall and The Mall.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quoits",
+    "pos": "noun",
+    "def": "A game of throwing rings over a peg.",
+    "ex": "We played quoits on the deck of the ship.",
+    "say": "KOYTS",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ninepins",
+    "pos": "noun",
+    "def": "An old bowling game with nine wooden pins.",
+    "ex": "In the old tale, thunder is the sound of ghosts playing ninepins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kayles",
+    "pos": "noun",
+    "def": "An old name for ninepins, a game of knocking down a row of pins.",
+    "ex": "The boys set up bones for kayles behind the barn.",
+    "say": "KAYLZ",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shove-ha'penny",
+    "pos": "noun",
+    "def": "A game in which you push coins along a marked board.",
+    "ex": "The old men played shove-ha'penny in the corner.",
+    "say": "shuv-HAYP-nee",
+    "note": "A ha'penny was half a penny.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tiddlywinks",
+    "pos": "noun",
+    "def": "A game in which you press on small discs so that they jump into a cup.",
+    "ex": "One of the tiddlywinks landed in my tea.",
+    "say": "TID-lee-winks",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spillikins",
+    "pos": "noun",
+    "def": "An old name for pickup sticks, once played with thin pieces of ivory or wood.",
+    "ex": "A steady hand wins at spillikins.",
+    "say": "SPIL-ih-kinz",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bagatelle",
+    "pos": "noun",
+    "def": "A table game in which you shoot small balls into holes, a grandparent of pinball.",
+    "ex": "Grandad's bagatelle has real brass pins.",
+    "say": "bag-uh-TEL",
+    "note": "It also means something of no importance.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "consequences",
+    "pos": "noun",
+    "def": "A party game: each player writes one line of a story, folds the paper and passes it on.",
+    "ex": "At consequences, the queen met a plumber on a camel.",
+    "say": "KON-suh-kwen-siz",
+    "note": "",
+    "themes": [
+     "play",
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snapdragon",
+    "pos": "noun",
+    "def": "A dangerous old Christmas game: people snatched raisins from a dish of burning brandy (a strong drink).",
+    "ex": "The lamps were put out, and blue flames danced over the snapdragon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whist",
+    "pos": "noun",
+    "def": "A quiet card game for four, the ancestor of bridge.",
+    "ex": "They played whist by the light of one candle.",
+    "say": "WIST",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "piquet",
+    "pos": "noun",
+    "def": "An old French card game for two.",
+    "ex": "The two old generals played piquet every evening for thirty years.",
+    "say": "pih-KET",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gleek",
+    "pos": "noun",
+    "def": "A card game for three that was popular about 400 years ago.",
+    "ex": "She laid down three kings and cried, \"Gleek!\"",
+    "say": "",
+    "note": "It was also the name for three cards of one kind.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ombre",
+    "pos": "noun",
+    "def": "A card game for three from Spain, all the fashion in the 1700s.",
+    "ex": "In a famous poem a lady wins at ombre, and then someone cuts off a lock of her hair.",
+    "say": "OM-ber",
+    "note": "From Spanish hombre, man.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "faro",
+    "pos": "noun",
+    "def": "An old gambling game in which players bet on which card will turn up.",
+    "ex": "He lost his gold watch at faro.",
+    "say": "FAIR-oh",
+    "note": "From pharaoh, which may have been pictured on one of the cards.",
+    "themes": [
+     "play",
+     "history",
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "fainites",
+    "pos": "exclamation",
+    "def": "In old London playgrounds, a call for a break in the game.",
+    "ex": "\"Fainites!\" he yelled, with his fingers crossed. \"My shoe's undone!\"",
+    "say": "FAY-nytes",
+    "note": "",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bagsy",
+    "pos": "verb",
+    "def": "In Britain, to say that something is yours before anyone else can.",
+    "ex": "I bagsy the top bunk!",
+    "say": "BAG-zee",
+    "note": "From bags I, which means I take.",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "peever",
+    "pos": "noun",
+    "def": "In Scotland, the flat stone thrown in hopscotch.",
+    "ex": "A shoe polish tin makes a good peever.",
+    "say": "PEE-ver",
+    "note": "",
+    "themes": [
+     "play",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cockalorum",
+    "pos": "noun",
+    "def": "An old game like leapfrog, in which one team jumps onto the backs of the other.",
+    "ex": "Six boys were still standing at the end of cockalorum.",
+    "say": "kok-uh-LOR-um",
+    "note": "It also means a small man who thinks he is important.",
+    "themes": [
+     "play",
+     "history"
+    ],
+    "g": 5
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on the games)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. Old and rare games were looked up in Wiktionary, Webster 1913 and Wikipedia. Left out: golliwog (a racist caricature), patolli and similar games with names from Indigenous languages (kept for the list that speakers check)."
+}

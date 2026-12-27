@@ -1,0 +1,2231 @@
+{
+ "id": "fabric-and-sewing",
+ "title": "Cloth, Thread and Stitches",
+ "shelf": "B",
+ "inspiredBy": "Phrontistery: Fabric and Cloth (for the idea of old cloths only)",
+ "intro": "Somebody made every shirt, sock and tea towel. Here are cloths and the fibres they come from, words for sewing, knitting, weaving and dyeing, tools with odd names such as the niddy-noddy, and old cloths that your great-great-grandparents could tell apart in the dark.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "cloth",
+    "pos": "noun",
+    "def": "Soft, bendy stuff that clothes, sheets and towels are made of.",
+    "ex": "We covered the table with a blue cloth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "thread",
+    "pos": "noun",
+    "def": "A very thin string for sewing.",
+    "ex": "She pulled the thread through the button.",
+    "say": "THRED",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "needle",
+    "pos": "noun",
+    "def": "A thin, sharp pin with a hole for thread.",
+    "ex": "Be careful, the needle is sharp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pin",
+    "pos": "noun",
+    "def": "A short, sharp piece of metal that holds cloth together.",
+    "ex": "He stuck a pin in the hem to hold it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yarn",
+    "pos": "noun",
+    "def": "Thick, soft string for knitting.",
+    "ex": "The kitten rolled the ball of yarn under the couch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wool",
+    "pos": "noun",
+    "def": "The warm, curly hair of a sheep, and the yarn and cloth made from it.",
+    "ex": "These mittens are made of wool.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cotton",
+    "pos": "noun",
+    "def": "Soft, white fluff from a plant, spun into thread and cloth.",
+    "ex": "My T-shirt is made of cotton.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sew",
+    "pos": "verb",
+    "def": "To join cloth with a needle and thread.",
+    "ex": "Grandma will sew the ear back on my bear.",
+    "say": "SOH",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "knit",
+    "pos": "verb",
+    "def": "To make cloth by looping yarn on two long needles.",
+    "ex": "I am learning to knit a scarf.",
+    "say": "NIT",
+    "note": "The k is silent.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stitch",
+    "pos": "noun",
+    "def": "One loop of thread in sewing or knitting.",
+    "ex": "One stitch came loose and then another.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "scissors",
+    "pos": "noun",
+    "def": "A tool with two blades that cut when you close them.",
+    "ex": "Cut the ribbon with the scissors.",
+    "say": "SIZ-erz",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ribbon",
+    "pos": "noun",
+    "def": "A long, narrow, shiny strip of cloth.",
+    "ex": "She tied a ribbon around the present.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "patch",
+    "pos": "noun",
+    "def": "A piece of cloth sewn over a hole.",
+    "ex": "Dad put a star patch on my jeans.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "quilt",
+    "pos": "noun",
+    "def": "A warm bed cover made of layers of cloth stitched together.",
+    "ex": "Every square in the quilt came from an old shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blanket",
+    "pos": "noun",
+    "def": "A big, warm cover for a bed or a person.",
+    "ex": "We sat under one blanket and watched the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rag",
+    "pos": "noun",
+    "def": "An old piece of cloth used for wiping.",
+    "ex": "Wipe up the paint with a rag.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "towel",
+    "pos": "noun",
+    "def": "A thick cloth for drying things.",
+    "ex": "Grab your towel, we are going to the pool.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lace",
+    "pos": "noun",
+    "def": "Pretty cloth with a pattern of small holes.",
+    "ex": "The curtains are made of white lace.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fuzzy",
+    "pos": "adjective",
+    "def": "Covered with short, soft hairs.",
+    "ex": "My fuzzy blanket is the best for naps.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "touch"
+    ],
+    "g": 0
+   },
+   {
+    "w": "silky",
+    "pos": "adjective",
+    "def": "Very smooth and soft to touch.",
+    "ex": "The silky ribbon slid through my fingers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "touch"
+    ],
+    "g": 2
+   },
+   {
+    "w": "felt",
+    "pos": "noun",
+    "def": "Thick, soft cloth made by pressing wool together.",
+    "ex": "We cut leaves out of green felt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 1
+   },
+   {
+    "w": "velvet",
+    "pos": "noun",
+    "def": "Cloth that is very soft and thick on one side.",
+    "ex": "The king's chair was covered in red velvet.",
+    "say": "VEL-vit",
+    "note": "",
+    "themes": [
+     "textiles",
+     "touch"
+    ],
+    "g": 1
+   },
+   {
+    "w": "flannel",
+    "pos": "noun",
+    "def": "Soft, warm cotton or wool cloth.",
+    "ex": "My flannel sheets are cozy in January.",
+    "say": "FLAN-ul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fleece",
+    "pos": "noun",
+    "def": "The wool coat of a sheep; also soft, fuzzy cloth that looks like it.",
+    "ex": "The farmer cut off the whole fleece in one piece.",
+    "say": "FLEESS",
+    "note": "",
+    "themes": [
+     "textiles",
+     "animals",
+     "farm"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fringe",
+    "pos": "noun",
+    "def": "A row of loose threads along an edge.",
+    "ex": "The puppy chewed the fringe of the rug.",
+    "say": "FRINJ",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "knot",
+    "pos": "noun",
+    "def": "A place where string or thread is tied to itself.",
+    "ex": "Make a knot at the end of the thread.",
+    "say": "NOT",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tangle",
+    "pos": "noun",
+    "def": "A messy twist of string or hair.",
+    "ex": "The yarn was one big tangle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "braid",
+    "pos": "verb",
+    "def": "To cross three strands over and over to make one.",
+    "ex": "Can you braid my hair?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "spool",
+    "pos": "noun",
+    "def": "A small, round piece that thread is wound on.",
+    "ex": "The spool rolled off the table and left a red line of thread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sequin",
+    "pos": "noun",
+    "def": "A tiny, shiny circle sewn on clothes to make them sparkle.",
+    "ex": "I found a sequin from my costume in the bath.",
+    "say": "SEE-kwin",
+    "note": "From the name of a gold coin of old Venice.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "plush",
+    "pos": "noun",
+    "def": "Thick, soft cloth used for teddy bears.",
+    "ex": "The bear's plush was worn off his nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "touch"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stripe",
+    "pos": "noun",
+    "def": "A long, narrow band of colour.",
+    "ex": "Every stripe on my socks is a new colour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "fabric",
+    "pos": "noun",
+    "def": "Another word for cloth.",
+    "ex": "We chose a fabric with foxes on it.",
+    "say": "FAB-rik",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pattern",
+    "pos": "noun",
+    "def": "Paper shapes that show how to cut the pieces for something you sew.",
+    "ex": "Pin the pattern to the cloth and cut around it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "thimble",
+    "pos": "noun",
+    "def": "A small cap that protects your finger when you push a needle.",
+    "ex": "Nana's thimble fits only my thumb.",
+    "say": "THIM-bul",
+    "note": "From thumb.",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pincushion",
+    "pos": "noun",
+    "def": "A small, stuffed pillow for sticking pins in.",
+    "ex": "Her pincushion looks like a tomato.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sewing machine",
+    "pos": "noun",
+    "def": "A machine that stitches cloth quickly.",
+    "ex": "The sewing machine hummed all evening.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "weave",
+    "pos": "verb",
+    "def": "To make cloth by passing threads over and under each other.",
+    "ex": "We learned to weave a paper mat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "loom",
+    "pos": "noun",
+    "def": "A frame or machine for weaving cloth.",
+    "ex": "The loom fills half the room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spin",
+    "pos": "verb",
+    "def": "To twist fibres (thin hairs) into thread or yarn.",
+    "ex": "She can spin wool as she walks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spinning wheel",
+    "pos": "noun",
+    "def": "A machine with a big wheel that twists wool into yarn.",
+    "ex": "The princess pricked her finger at the spinning wheel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dye",
+    "pos": "noun",
+    "def": "A liquid that gives cloth a new colour.",
+    "ex": "The blue dye coloured my fingers too.",
+    "say": "DY",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tie-dye",
+    "pos": "noun",
+    "def": "A way to colour cloth by tying it in knots first, so that some parts stay white.",
+    "ex": "We did tie-dye at camp, and my shirt has a big orange sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours"
+    ],
+    "g": 1
+   },
+   {
+    "w": "silk",
+    "pos": "noun",
+    "def": "Smooth, shiny thread that a silkworm (a kind of caterpillar) makes, and the cloth from it.",
+    "ex": "The silk felt cool against her cheek.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "linen",
+    "pos": "noun",
+    "def": "Cool, strong cloth made from the flax plant.",
+    "ex": "Linen creases as soon as you sit down.",
+    "say": "LIN-in",
+    "note": "",
+    "themes": [
+     "textiles",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flax",
+    "pos": "noun",
+    "def": "A plant with blue flowers; its stems give the fibres (thin threads) for linen cloth.",
+    "ex": "A field of flax in Saskatchewan looks like a lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "plants",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "denim",
+    "pos": "noun",
+    "def": "The strong cotton cloth that jeans are made of.",
+    "ex": "The denim goes white at the knees.",
+    "say": "DEN-im",
+    "note": "From French de Nîmes, from the town of Nîmes.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "corduroy",
+    "pos": "noun",
+    "def": "Thick cotton cloth with soft, raised lines.",
+    "ex": "My corduroy pants go zip-zip when I walk.",
+    "say": "KOR-duh-roy",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gingham",
+    "pos": "noun",
+    "def": "Light cotton cloth with small checks, often white and one colour.",
+    "ex": "The picnic cloth is red gingham.",
+    "say": "GING-um",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tartan",
+    "pos": "noun",
+    "def": "Wool cloth with a pattern of crossing stripes. Many Scottish families have their own.",
+    "ex": "Nova Scotia has a tartan of its own.",
+    "say": "TAR-tun",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 3
+   },
+   {
+    "w": "plaid",
+    "pos": "noun",
+    "def": "A pattern of wide and narrow stripes that cross each other.",
+    "ex": "The lumberjack in the book wears red plaid.",
+    "say": "PLAD",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 1
+   },
+   {
+    "w": "polka dots",
+    "pos": "noun",
+    "def": "Round spots that make an even pattern on cloth.",
+    "ex": "My umbrella has yellow polka dots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 1
+   },
+   {
+    "w": "burlap",
+    "pos": "noun",
+    "def": "Rough brown cloth used for sacks.",
+    "ex": "We hopped across the field in burlap bags.",
+    "say": "BUR-lap",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "canvas",
+    "pos": "noun",
+    "def": "Strong, stiff cloth for tents, sails and paintings.",
+    "ex": "Rain drummed on the canvas over our heads.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "satin",
+    "pos": "noun",
+    "def": "Smooth cloth that is shiny on one side.",
+    "ex": "The edge of my baby blanket is satin.",
+    "say": "SAT-in",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chiffon",
+    "pos": "noun",
+    "def": "Very thin cloth that you can see through.",
+    "ex": "Her chiffon scarf floated behind her.",
+    "say": "shih-FON",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tulle",
+    "pos": "noun",
+    "def": "Soft, fine net for veils and ballet skirts.",
+    "ex": "The tutu has ten layers of pink tulle.",
+    "say": "TOOL",
+    "note": "Named after Tulle, a town in France.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nylon",
+    "pos": "noun",
+    "def": "A strong, light material made by chemists, used for rope, tents and stockings.",
+    "ex": "The kite is made of nylon.",
+    "say": "NY-lon",
+    "note": "",
+    "themes": [
+     "textiles",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "polyester",
+    "pos": "noun",
+    "def": "A cloth made from oil in a factory. It dries fast and hardly creases.",
+    "ex": "The team shirts are polyester.",
+    "say": "pol-ee-ES-ter",
+    "note": "",
+    "themes": [
+     "textiles",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spandex",
+    "pos": "noun",
+    "def": "A very stretchy material.",
+    "ex": "Bike shorts are made with spandex.",
+    "say": "SPAN-deks",
+    "note": "The letters of expands, in a new order.",
+    "themes": [
+     "textiles",
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "khaki",
+    "pos": "noun",
+    "def": "A dusty yellow-brown colour, and strong cotton cloth of that colour.",
+    "ex": "The park ranger wore shorts of khaki.",
+    "say": "KAR-kee",
+    "note": "From an Urdu and Hindi word that means dusty.",
+    "themes": [
+     "textiles",
+     "colours"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crochet",
+    "pos": "verb",
+    "def": "To make things from yarn with one hooked needle.",
+    "ex": "He can crochet a whole octopus in a day.",
+    "say": "kroh-SHAY",
+    "note": "From a French word for a small hook.",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "purl",
+    "pos": "noun",
+    "def": "A knitting stitch that makes a small bump on the front.",
+    "ex": "Knit one, purl one, and turn at the end.",
+    "say": "PURL",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "darn",
+    "pos": "verb",
+    "def": "To mend a hole in knitted cloth by weaving thread across it.",
+    "ex": "Grandpa can darn a sock so well that you cannot find the hole.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "embroidery",
+    "pos": "noun",
+    "def": "Pictures or patterns sewn on cloth with coloured thread.",
+    "ex": "The embroidery on the pillow shows two blue jays.",
+    "say": "em-BROY-duh-ree",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cross-stitch",
+    "pos": "noun",
+    "def": "A way to sew pictures out of many tiny Xs.",
+    "ex": "She made our street in cross-stitch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "patchwork",
+    "pos": "noun",
+    "def": "Many small pieces of cloth sewn together to make a big one.",
+    "ex": "The patchwork has a square from my first dress.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bobbin",
+    "pos": "noun",
+    "def": "A small reel that holds the thread, as in a sewing machine.",
+    "ex": "The machine stopped because the bobbin was empty.",
+    "say": "BOB-in",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "safety pin",
+    "pos": "noun",
+    "def": "A bent pin with a cover over its point.",
+    "ex": "A safety pin held up his pirate sash.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Velcro",
+    "pos": "noun",
+    "def": "Two strips, one with hooks and one with loops, that stick together and pull apart with a rip.",
+    "ex": "I can do up my shoes because they have Velcro.",
+    "say": "VEL-kroh",
+    "note": "A brand name, from French velours (velvet) and crochet (hook).",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "swatch",
+    "pos": "noun",
+    "def": "A small piece of cloth to show what the rest is like.",
+    "ex": "We taped a swatch of each cloth to the wall.",
+    "say": "SWOCH",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lint",
+    "pos": "noun",
+    "def": "Tiny bits of fluff that come off cloth.",
+    "ex": "Clean the lint out of the dryer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tailor",
+    "pos": "noun",
+    "def": "A person who makes or fits clothes.",
+    "ex": "The tailor measured both of my arms.",
+    "say": "TAY-ler",
+    "note": "",
+    "themes": [
+     "textiles",
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "seamstress",
+    "pos": "noun",
+    "def": "A woman whose job is sewing.",
+    "ex": "The seamstress let out the dress by a finger.",
+    "say": "SEEM-stris",
+    "note": "",
+    "themes": [
+     "textiles",
+     "jobs"
+    ],
+    "g": 2
+   }
+  ],
+  "expert": [
+   {
+    "w": "warp",
+    "pos": "noun",
+    "def": "The threads that are stretched tight on a loom (a frame for weaving) from one end to the other.",
+    "ex": "First you string the warp, and that takes hours.",
+    "say": "WORP",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "weft",
+    "pos": "noun",
+    "def": "The thread that goes over and under the warp (the long, tight threads) to make cloth.",
+    "ex": "She chose a red weft for the next band.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shuttle",
+    "pos": "noun",
+    "def": "A tool that carries the thread from side to side in weaving.",
+    "ex": "The shuttle flew through the threads and back.",
+    "say": "SHUT-ul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "treadle",
+    "pos": "noun",
+    "def": "A foot pedal that makes a machine go.",
+    "ex": "She pumped the treadle and the old sewing machine began to clatter.",
+    "say": "TRED-ul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "heddle",
+    "pos": "noun",
+    "def": "One of the loops on a loom (a frame for weaving) that lift some threads and not others.",
+    "ex": "Every single thread goes through its own heddle.",
+    "say": "HED-ul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 8
+   },
+   {
+    "w": "selvage",
+    "pos": "noun",
+    "def": "The firm edge of a piece of cloth, woven so that it does not fray.",
+    "ex": "Cut off the selvage before you sew the pieces.",
+    "say": "SEL-vij",
+    "note": "From self and edge.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bias",
+    "pos": "noun",
+    "def": "The slanting line across woven cloth. Cloth stretches most that way.",
+    "ex": "A skirt cut on the bias hangs in soft folds.",
+    "say": "BY-us",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nap",
+    "pos": "noun",
+    "def": "The soft, raised fuzz on cloth such as velvet.",
+    "ex": "Brush the nap one way and it looks darker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "basting",
+    "pos": "noun",
+    "def": "Long, loose stitches that hold cloth for a while and are pulled out later.",
+    "ex": "Leave the basting in until the sleeve is sewn.",
+    "say": "BAY-sting",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "appliqué",
+    "pos": "noun",
+    "def": "Cloth shapes sewn on top of another cloth to make a picture.",
+    "ex": "The banner is appliqué: a felt moose on blue wool.",
+    "say": "ap-lih-KAY",
+    "note": "From the French word for put on.",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "smocking",
+    "pos": "noun",
+    "def": "Rows of fancy stitches that gather cloth and make it stretchy.",
+    "ex": "The smocking across the front of the baby's dress is yellow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "macramé",
+    "pos": "noun",
+    "def": "The craft of tying string in knots to make things.",
+    "ex": "The plant hangs in a macramé holder.",
+    "say": "MAK-ruh-may",
+    "note": "From an Arabic word for a fringe.",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pinking shears",
+    "pos": "noun",
+    "def": "Scissors that cut a zigzag edge, so that the cloth does not fray.",
+    "ex": "We cut out the stars with pinking shears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rickrack",
+    "pos": "noun",
+    "def": "A flat zigzag strip sewn on clothes to decorate them.",
+    "ex": "Her apron has red rickrack around the pocket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "seam ripper",
+    "pos": "noun",
+    "def": "A small, sharp tool for cutting stitches that went wrong.",
+    "ex": "I used the seam ripper more than the needle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tailor's ham",
+    "pos": "noun",
+    "def": "A hard, stuffed cushion for ironing curved parts of clothes.",
+    "ex": "Press the shoulder over the tailor's ham.",
+    "say": "",
+    "note": "Named for its shape: it looks like a ham.",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bolt",
+    "pos": "noun",
+    "def": "A long piece of cloth wound around a board or roll.",
+    "ex": "The shopkeeper thumped a bolt of blue cotton on the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "carding",
+    "pos": "noun",
+    "def": "Combing wool so that all the hairs lie the same way.",
+    "ex": "After carding, the wool looks like a cloud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "retting",
+    "pos": "noun",
+    "def": "Soaking flax (the linen plant) in water until the fibres (thin threads) come loose.",
+    "ex": "You can smell retting from the next farm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "farm"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mordant",
+    "pos": "noun",
+    "def": "A chemical that makes dye stay in cloth.",
+    "ex": "Without a mordant the red would wash out.",
+    "say": "MOR-dunt",
+    "note": "From a French word for biting: it bites the dye into the cloth.",
+    "themes": [
+     "textiles",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lanolin",
+    "pos": "noun",
+    "def": "The natural grease in a sheep's wool, used in hand cream.",
+    "ex": "Shearers have soft hands from the lanolin.",
+    "say": "LAN-uh-lin",
+    "note": "From Latin for wool and oil.",
+    "themes": [
+     "textiles",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "indigo",
+    "pos": "noun",
+    "def": "A deep blue dye, first made from the leaves of a plant.",
+    "ex": "The cloth comes out of the indigo green and turns blue in the air.",
+    "say": "IN-dih-goh",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "madder",
+    "pos": "noun",
+    "def": "A plant whose root gives a red dye.",
+    "ex": "The weaver boiled madder for her reds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "batik",
+    "pos": "noun",
+    "def": "A way to dye cloth with patterns drawn in hot wax, best known from Java in Indonesia.",
+    "ex": "Where the wax was, the batik stays white.",
+    "say": "buh-TEEK",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ikat",
+    "pos": "noun",
+    "def": "Cloth made of threads that are tied and dyed before they are woven, so the pattern has soft edges.",
+    "ex": "The ikat from Indonesia seems to shimmer.",
+    "say": "EE-kaht",
+    "note": "From a Malay word that means to tie.",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shibori",
+    "pos": "noun",
+    "def": "The Japanese art of folding, tying and dyeing cloth.",
+    "ex": "Her shibori looks like blue ripples.",
+    "say": "shih-BOR-ee",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sashiko",
+    "pos": "noun",
+    "def": "Japanese stitching in neat white lines on blue cloth, first used to mend and strengthen work clothes.",
+    "ex": "He covered the worn elbow with sashiko.",
+    "say": "SAH-shee-koh",
+    "note": "The name means little stabs.",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kente",
+    "pos": "noun",
+    "def": "Bright cloth from Ghana, woven in narrow strips that are sewn together.",
+    "ex": "She wore a band of kente when she finished university.",
+    "say": "KEN-tay",
+    "note": "",
+    "themes": [
+     "textiles",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "adire",
+    "pos": "noun",
+    "def": "Blue and white cloth dyed by Yoruba women in Nigeria.",
+    "ex": "Each adire has its own pattern of rings.",
+    "say": "ah-DEE-reh",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kantha",
+    "pos": "noun",
+    "def": "Stitching from Bangladesh and India that turns old saris into quilts.",
+    "ex": "Three of Didi's old saris live on in this kantha.",
+    "say": "KAHN-tah",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cashmere",
+    "pos": "noun",
+    "def": "Very fine, soft wool from the undercoat of a goat.",
+    "ex": "The cashmere weighed almost nothing.",
+    "say": "KASH-meer",
+    "note": "From Kashmir, in the Himalaya mountains.",
+    "themes": [
+     "textiles",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "merino",
+    "pos": "noun",
+    "def": "A sheep with very fine wool, and the wool from it.",
+    "ex": "Merino does not itch, so hikers like it.",
+    "say": "muh-REE-noh",
+    "note": "",
+    "themes": [
+     "textiles",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mohair",
+    "pos": "noun",
+    "def": "Fluffy, shiny wool from the angora goat.",
+    "ex": "My aunt knitted a purple mohair shawl.",
+    "say": "MOH-hair",
+    "note": "",
+    "themes": [
+     "textiles",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "angora",
+    "pos": "noun",
+    "def": "Very soft hair from a long-haired rabbit or goat.",
+    "ex": "Her angora hat looks like a sleeping rabbit.",
+    "say": "ang-GOR-uh",
+    "note": "From the old name of Ankara, the capital of Turkey.",
+    "themes": [
+     "textiles",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "worsted",
+    "pos": "noun",
+    "def": "Smooth, strong wool yarn, and the cloth woven from it.",
+    "ex": "His good suit is grey worsted.",
+    "say": "WUUS-tid",
+    "note": "Named after Worstead, a village in England.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tweed",
+    "pos": "noun",
+    "def": "Rough, warm wool cloth with flecks of many colours.",
+    "ex": "Up close, the brown tweed has bits of orange and green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jute",
+    "pos": "noun",
+    "def": "A rough plant fibre (thread) used for sacks and rope.",
+    "ex": "The coffee beans came in bags of jute.",
+    "say": "JOOT",
+    "note": "From Bengali.",
+    "themes": [
+     "textiles",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "muslin",
+    "pos": "noun",
+    "def": "Thin, plain cotton cloth.",
+    "ex": "Strain the jelly through a square of muslin.",
+    "say": "MUZ-lin",
+    "note": "From Mosul, a city in Iraq.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "damask",
+    "pos": "noun",
+    "def": "Cloth with a shiny pattern woven into it, used for tablecloths.",
+    "ex": "You can see the roses in the damask when the light hits them.",
+    "say": "DAM-usk",
+    "note": "From Damascus, a city in Syria.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "brocade",
+    "pos": "noun",
+    "def": "Heavy silk cloth with a raised pattern, often with gold or silver thread.",
+    "ex": "The curtains of the old theatre are gold brocade.",
+    "say": "broh-KAYD",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "taffeta",
+    "pos": "noun",
+    "def": "Crisp, shiny cloth that rustles.",
+    "ex": "You could hear her taffeta before you saw her.",
+    "say": "TAF-ih-tuh",
+    "note": "From a Persian word for woven.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "seersucker",
+    "pos": "noun",
+    "def": "Light cotton cloth with stripes that are puckered (wrinkled) and stripes that are flat.",
+    "ex": "He wore seersucker all through the hot July.",
+    "say": "SEER-suk-er",
+    "note": "From Persian words for milk and sugar: one stripe smooth, one stripe rough.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "houndstooth",
+    "pos": "noun",
+    "def": "A pattern of small, broken checks with points like teeth.",
+    "ex": "Her black and white houndstooth coat makes my eyes jump.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paisley",
+    "pos": "noun",
+    "def": "A pattern of curved drops with a bent tip.",
+    "ex": "The tie is covered in green paisley.",
+    "say": "PAYZ-lee",
+    "note": "Named after Paisley, a town in Scotland where such shawls were woven.",
+    "themes": [
+     "textiles",
+     "patterns"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chintz",
+    "pos": "noun",
+    "def": "Cotton cloth printed with flowers, often shiny, used for curtains and chairs.",
+    "ex": "The whole room was chintz: roses on every chair.",
+    "say": "CHINTS",
+    "note": "From a Hindi word for spotted cloth.",
+    "themes": [
+     "textiles",
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "calico",
+    "pos": "noun",
+    "def": "Plain cotton cloth, or in Canada and the United States, cotton with a small print.",
+    "ex": "The pioneer doll wears a dress of blue calico.",
+    "say": "KAL-ih-koh",
+    "note": "From Calicut, a port in India.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "haberdashery",
+    "pos": "noun",
+    "def": "A shop, or a part of one, that sells buttons, thread, ribbon and pins.",
+    "ex": "You can lose an hour in the drawers of a haberdashery.",
+    "say": "HAB-er-dash-uh-ree",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "trapunto",
+    "pos": "noun",
+    "def": "A kind of quilting in which the shapes are stuffed so that they stand up.",
+    "ex": "The leaves in the trapunto feel like small pillows.",
+    "say": "truh-POON-toh",
+    "note": "From Italian.",
+    "themes": [
+     "textiles",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mercerized",
+    "pos": "adjective",
+    "def": "Of cotton: treated with a chemical to make it stronger and shinier.",
+    "ex": "Mercerized thread shines almost like silk.",
+    "say": "MUR-suh-ryzd",
+    "note": "Named after John Mercer, an English chemist who found out how to do it.",
+    "themes": [
+     "textiles",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "piecework",
+    "pos": "noun",
+    "def": "Work that is paid by the number of things you finish, not by the hour.",
+    "ex": "On piecework, a slow day at the sewing machine meant little pay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "jobs",
+     "money"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sweatshop",
+    "pos": "noun",
+    "def": "A workplace where people sew or make things for long hours, for very little pay and in unsafe rooms.",
+    "ex": "The union (a group of workers who act together) helped to close the sweatshop.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "jobs"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "niddy-noddy",
+    "pos": "noun",
+    "def": "A wooden tool with a crossbar at each end, for winding yarn into a big loop.",
+    "ex": "She rocked the niddy-noddy and the yarn went round and round.",
+    "say": "NID-ee-NOD-ee",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spindle",
+    "pos": "noun",
+    "def": "A thin stick that turns and twists wool into thread.",
+    "ex": "The spindle spun like a top at the end of the thread.",
+    "say": "SPIN-dul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "distaff",
+    "pos": "noun",
+    "def": "A stick that holds the wool or flax while a person spins it into thread.",
+    "ex": "She tucked the distaff under her arm and began to spin.",
+    "say": "DIS-taf",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bodkin",
+    "pos": "noun",
+    "def": "A thick, blunt needle for pulling ribbon or cord through a hem.",
+    "ex": "Tie the cord to the bodkin and push it through.",
+    "say": "BOD-kin",
+    "note": "",
+    "themes": [
+     "textiles",
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hussif",
+    "pos": "noun",
+    "def": "A small cloth roll for needles and thread, carried by soldiers and sailors.",
+    "ex": "The sailor took a needle from his hussif and mended his sail.",
+    "say": "HUZ-if",
+    "note": "From housewife.",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "teasel",
+    "pos": "noun",
+    "def": "A prickly plant. Its dried heads were used to brush cloth until it was fuzzy.",
+    "ex": "He drew the teasel across the wool until it was as soft as a kitten.",
+    "say": "TEE-zul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "plants",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tenterhook",
+    "pos": "noun",
+    "def": "A small hook on a frame that held wet cloth stretched while it dried.",
+    "ex": "A square of wool dried on every tenterhook along the fence.",
+    "say": "TEN-ter-huuk",
+    "note": "To be on tenterhooks is to wait nervously, as tight as that cloth.",
+    "themes": [
+     "textiles",
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fuller",
+    "pos": "noun",
+    "def": "A worker who cleaned and thickened new wool cloth by treading on it in water.",
+    "ex": "The fuller stamped on the cloth all day with wet feet.",
+    "say": "FUUL-er",
+    "note": "The family name Fuller comes from this job.",
+    "themes": [
+     "textiles",
+     "jobs",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mercer",
+    "pos": "noun",
+    "def": "A dealer in cloth, above all in silk and other costly kinds.",
+    "ex": "The mercer rolled out a yard of silk for the duchess.",
+    "say": "MUR-ser",
+    "note": "",
+    "themes": [
+     "textiles",
+     "jobs",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "webster",
+    "pos": "noun",
+    "def": "An old word for a weaver.",
+    "ex": "The webster worked by the window while there was light.",
+    "say": "",
+    "note": "At first the word meant a woman who weaves. It lives on as a family name.",
+    "themes": [
+     "textiles",
+     "jobs",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clew",
+    "pos": "noun",
+    "def": "An old word for a ball of thread or yarn.",
+    "ex": "The hero unrolled a clew of thread to find his way out of the maze.",
+    "say": "KLOO",
+    "note": "The same word as clue: the thread that leads you out of a puzzle.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "thrum",
+    "pos": "noun",
+    "def": "A leftover end of thread on a loom (a frame for weaving) when the cloth is cut off.",
+    "ex": "She tucked each thrum into her mittens to make them warmer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "oakum",
+    "pos": "noun",
+    "def": "Loose fibre picked out of old rope and pushed into the cracks of wooden ships.",
+    "ex": "The sailors hammered oakum between the planks.",
+    "say": "OH-kum",
+    "note": "",
+    "themes": [
+     "textiles",
+     "ocean",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bombast",
+    "pos": "noun",
+    "def": "An old word for cotton stuffing, used to puff up sleeves.",
+    "ex": "The young lord wore so much bombast that he could not bend his arms.",
+    "say": "BOM-bast",
+    "note": "Later it came to mean puffed-up, showy talk.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "linsey-woolsey",
+    "pos": "noun",
+    "def": "Rough, strong cloth with linen threads one way and wool threads the other.",
+    "ex": "On the farm they wore linsey-woolsey all winter.",
+    "say": "LIN-zee-WUUL-zee",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "calamanco",
+    "pos": "noun",
+    "def": "Shiny wool cloth, often with stripes or checks.",
+    "ex": "Her best shoes were made of green calamanco.",
+    "say": "kal-uh-MANG-koh",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fustian",
+    "pos": "noun",
+    "def": "A thick, strong cloth of cotton and linen, worn for work.",
+    "ex": "The miller wore a jacket of brown fustian.",
+    "say": "FUS-chun",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bombazine",
+    "pos": "noun",
+    "def": "A twilled (woven in slanting lines) cloth of silk and wool, often dyed black.",
+    "ex": "After her husband died, the old queen wore bombazine for years.",
+    "say": "BOM-buh-zeen",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kersey",
+    "pos": "noun",
+    "def": "Rough, ribbed wool cloth for coats and stockings.",
+    "ex": "His stockings of grey kersey were warm but scratchy.",
+    "say": "KUR-zee",
+    "note": "Perhaps named after Kersey, a village in England.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "russet",
+    "pos": "noun",
+    "def": "Rough red-brown homespun cloth, worn by country people long ago.",
+    "ex": "The shepherd's coat was plain russet.",
+    "say": "RUS-it",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wadmal",
+    "pos": "noun",
+    "def": "Thick, rough wool cloth from Iceland, Norway and the northern isles of Scotland.",
+    "ex": "The fishermen wore wadmal against the sleet.",
+    "say": "WOD-mul",
+    "note": "From Old Norse for cloth and measure.",
+    "themes": [
+     "textiles",
+     "history",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "samite",
+    "pos": "noun",
+    "def": "A rich, heavy silk of the Middle Ages, often with gold thread.",
+    "ex": "In the story an arm in white samite rises from the lake with a sword.",
+    "say": "SAM-yte",
+    "note": "From Greek for six threads.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sarsenet",
+    "pos": "noun",
+    "def": "A fine, soft silk used for linings and ribbons.",
+    "ex": "The cloak was lined with rose sarsenet.",
+    "say": "SAR-snit",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "camlet",
+    "pos": "noun",
+    "def": "A fine, costly cloth of silk or of goat or camel hair.",
+    "ex": "The gentleman was proud of his new camlet cloak.",
+    "say": "KAM-lit",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "grogram",
+    "pos": "noun",
+    "def": "A stiff, rough cloth of silk mixed with wool or goat hair.",
+    "ex": "The admiral stood on deck in his grogram coat.",
+    "say": "GROG-rum",
+    "note": "From French gros grain, coarse grain.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lockram",
+    "pos": "noun",
+    "def": "A cheap, rough linen for shirts and caps.",
+    "ex": "The kitchen boy had one shirt of lockram.",
+    "say": "LOK-rum",
+    "note": "From Locronan, a town in Brittany, France.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "osnaburg",
+    "pos": "noun",
+    "def": "Coarse, strong linen cloth, later made of cotton.",
+    "ex": "The flour came in bags of osnaburg.",
+    "say": "OZ-nuh-burg",
+    "note": "From Osnabrück, a city in Germany.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "nankeen",
+    "pos": "noun",
+    "def": "Strong yellowish cotton cloth from China.",
+    "ex": "The captain bought nankeen trousers for the hot voyage.",
+    "say": "nan-KEEN",
+    "note": "From Nanjing, a city in China.",
+    "themes": [
+     "textiles",
+     "history",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "drugget",
+    "pos": "noun",
+    "def": "Rough wool cloth, laid on the floor to save the good carpet.",
+    "ex": "They rolled back the drugget only when the bishop came.",
+    "say": "DRUG-it",
+    "note": "",
+    "themes": [
+     "textiles",
+     "home",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dimity",
+    "pos": "noun",
+    "def": "A light cotton cloth with thin raised stripes, used for bedrooms and summer dresses.",
+    "ex": "The bed had curtains of white dimity.",
+    "say": "DIM-ih-tee",
+    "note": "From Greek for double thread.",
+    "themes": [
+     "textiles",
+     "home",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cambric",
+    "pos": "noun",
+    "def": "Fine white linen or cotton for shirts and handkerchiefs.",
+    "ex": "In the old song she must sew a cambric shirt with no seams.",
+    "say": "KAYM-brik",
+    "note": "From Cambrai, a town in France.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "batiste",
+    "pos": "noun",
+    "def": "Very fine, soft, thin cloth of linen or cotton.",
+    "ex": "The christening gown is made of batiste.",
+    "say": "buh-TEEST",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lisle",
+    "pos": "noun",
+    "def": "Smooth, strong cotton thread used for stockings.",
+    "ex": "Her grandmother wore brown lisle stockings to school.",
+    "say": "LYLE",
+    "note": "From Lille, a city in France, once spelled Lisle.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tarlatan",
+    "pos": "noun",
+    "def": "Thin, stiff, open cotton cloth, once used for ball gowns.",
+    "ex": "The Christmas fairy had a skirt of tarlatan.",
+    "say": "TAR-luh-tun",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tiffany",
+    "pos": "noun",
+    "def": "A very thin silk or gauze (cloth you can see through).",
+    "ex": "The sleeves were a cloud of white tiffany.",
+    "say": "TIF-uh-nee",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "buckram",
+    "pos": "noun",
+    "def": "Stiff cloth used to cover books and to line hats.",
+    "ex": "The old atlas is bound in green buckram.",
+    "say": "BUK-rum",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 7
+   },
+   {
+    "w": "baize",
+    "pos": "noun",
+    "def": "Thick green wool cloth that covers pool tables and card tables.",
+    "ex": "The ball rolled across the baize and dropped.",
+    "say": "BAYZ",
+    "note": "",
+    "themes": [
+     "textiles",
+     "home"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shoddy",
+    "pos": "noun",
+    "def": "Cheap cloth made from old wool rags torn up and spun again.",
+    "ex": "The mill turned old coats into shoddy.",
+    "say": "SHOD-ee",
+    "note": "Because such cloth wore out fast, shoddy came to mean badly made.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stammel",
+    "pos": "noun",
+    "def": "A rough wool cloth, usually dyed red.",
+    "ex": "Under her gown she wore a petticoat of red stammel.",
+    "say": "STAM-ul",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "woad",
+    "pos": "noun",
+    "def": "A plant whose leaves give a blue dye.",
+    "ex": "Before indigo came by ship, blue cloth was dyed with woad.",
+    "say": "WOHD",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "plants",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cochineal",
+    "pos": "noun",
+    "def": "A bright red dye made from tiny insects that live on cactus.",
+    "ex": "The officer's bright red coat was dyed with cochineal.",
+    "say": "KOCH-ih-neel",
+    "note": "",
+    "themes": [
+     "textiles",
+     "colours",
+     "insects",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "galloon",
+    "pos": "noun",
+    "def": "A narrow band of gold, silver or silk braid sewn on as trimming.",
+    "ex": "The hat had a line of gold galloon around the brim.",
+    "say": "guh-LOON",
+    "note": "",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "passementerie",
+    "pos": "noun",
+    "def": "Fancy trimmings such as braid, cord, tassels and beads.",
+    "ex": "The sofa was heavy with passementerie.",
+    "say": "pas-MEN-tree",
+    "note": "French.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "soutache",
+    "pos": "noun",
+    "def": "A very narrow, flat braid sewn on in curling patterns.",
+    "ex": "Loops of black soutache covered the front of the jacket.",
+    "say": "soo-TASH",
+    "note": "From a Hungarian word, by way of French.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "purfle",
+    "pos": "noun",
+    "def": "A decorated edge on cloth, or on a violin.",
+    "ex": "A purfle of pearls ran along the hem.",
+    "say": "PUR-ful",
+    "note": "From Old French, from the Latin for thread.",
+    "themes": [
+     "textiles",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tatting",
+    "pos": "noun",
+    "def": "Lace made of tiny knots and loops with one thread and a small shuttle (a flat reel).",
+    "ex": "Her tatting edged every handkerchief in the house.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "art",
+     "history"
+    ],
+    "g": 6
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on fabrics and crafts)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. Origins were looked up in Wiktionary and Webster 1913. Left out: alpaca, vicuña and qiviut (words from Indigenous languages, kept for the list that speakers check). Of the 269 cloths on the Phrontistery page about 50 are here too, most of them everyday words; its definitions were not read."
+}

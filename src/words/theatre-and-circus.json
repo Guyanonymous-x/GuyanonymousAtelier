@@ -1,0 +1,2135 @@
+{
+ "id": "theatre-and-circus",
+ "title": "On Stage and at the Circus",
+ "shelf": "G",
+ "inspiredBy": "our own",
+ "intro": "The lights go down, somebody coughs, and the curtain moves. Here are the parts of a theatre, the people on the stage and behind it, plays and puppets from many countries, the circus and the fair, the secret slang of actors, and old shows with magic lanterns and raree boxes.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "stage",
+    "pos": "noun",
+    "def": "The raised floor where actors and singers perform.",
+    "ex": "We stood on the stage and sang to our parents.",
+    "say": "STAYJ",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "play",
+    "pos": "noun",
+    "def": "A story that people act out.",
+    "ex": "I was a tree in the class play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "actor",
+    "pos": "noun",
+    "def": "A person who pretends to be someone else in a play or film.",
+    "ex": "The actor made us laugh and then cry.",
+    "say": "AK-ter",
+    "note": "",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "curtain",
+    "pos": "noun",
+    "def": "A big cloth that hides the stage before the show.",
+    "ex": "When the curtain opened, we saw a forest.",
+    "say": "KUR-tin",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "costume",
+    "pos": "noun",
+    "def": "Clothes that turn you into someone else for a play.",
+    "ex": "My costume had a long green tail.",
+    "say": "KOS-tyoom",
+    "note": "",
+    "themes": [
+     "theatre",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mask",
+    "pos": "noun",
+    "def": "Something you wear over your face to look like someone else.",
+    "ex": "Behind the wolf mask was my own brother.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 1
+   },
+   {
+    "w": "show",
+    "pos": "noun",
+    "def": "Something you watch, with singing, acting or tricks.",
+    "ex": "The show starts at seven.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ticket",
+    "pos": "noun",
+    "def": "A piece of paper that lets you in.",
+    "ex": "Hold on to your ticket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 2
+   },
+   {
+    "w": "seat",
+    "pos": "noun",
+    "def": "A place to sit.",
+    "ex": "My seat was behind a very tall man.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "puppet",
+    "pos": "noun",
+    "def": "A toy figure that you move with your hand or with strings.",
+    "ex": "The puppet waved to me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "puppets"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clown",
+    "pos": "noun",
+    "def": "A person with funny clothes and a painted face who makes people laugh.",
+    "ex": "The clown sat down where there was no chair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "circus",
+    "pos": "noun",
+    "def": "A show with clowns, acrobats and tricks, often in a big tent.",
+    "ex": "We heard the circus band from the parking lot.",
+    "say": "SUR-kus",
+    "note": "From Latin for ring.",
+    "themes": [
+     "circus"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tent",
+    "pos": "noun",
+    "def": "A cloth house on poles.",
+    "ex": "The circus put up its striped tent in one morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 0
+   },
+   {
+    "w": "juggle",
+    "pos": "verb",
+    "def": "To keep several things in the air by throwing and catching them.",
+    "ex": "My brother can juggle three oranges.",
+    "say": "JUG-ul",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 1
+   },
+   {
+    "w": "juggler",
+    "pos": "noun",
+    "def": "A person who juggles.",
+    "ex": "The juggler threw five plates and dropped none.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "magician",
+    "pos": "noun",
+    "def": "A person who does tricks that look like magic.",
+    "ex": "The magician pulled a coin out of my ear.",
+    "say": "muh-JISH-un",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stilts",
+    "pos": "noun",
+    "def": "Two tall poles with steps for your feet, to walk high above the ground.",
+    "ex": "She walked over the puddles on stilts.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 1
+   },
+   {
+    "w": "trick",
+    "pos": "noun",
+    "def": "Something clever that surprises people.",
+    "ex": "Show me the trick with the rope again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 0
+   },
+   {
+    "w": "drumroll",
+    "pos": "noun",
+    "def": "Very fast taps on a drum before something exciting.",
+    "ex": "There was a drumroll, and then she jumped.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "music"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bow",
+    "pos": "verb",
+    "def": "To bend forward to say thank you to the people who clap.",
+    "ex": "We hold hands and bow at the end.",
+    "say": "BOW",
+    "note": "It rhymes with cow.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clap",
+    "pos": "verb",
+    "def": "To hit your hands together to show that you liked it.",
+    "ex": "We clap until our hands are pink.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 0
+   },
+   {
+    "w": "popcorn",
+    "pos": "noun",
+    "def": "Corn that puffs up when it is hot, eaten at shows.",
+    "ex": "I dropped my popcorn when the clown fell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cotton candy",
+    "pos": "noun",
+    "def": "Fluffy, sweet threads of sugar on a stick.",
+    "ex": "The cotton candy was bigger than my head.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "fair"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Ferris wheel",
+    "pos": "noun",
+    "def": "A giant turning wheel with seats, at a fair.",
+    "ex": "From the top of the Ferris wheel we saw the lake.",
+    "say": "FAIR-iss",
+    "note": "Named after George Ferris, who built the first one in Chicago in 1893.",
+    "themes": [
+     "fair"
+    ],
+    "g": 0
+   },
+   {
+    "w": "roller coaster",
+    "pos": "noun",
+    "def": "A fast ride at a fair that goes up and down steep tracks.",
+    "ex": "I kept my eyes shut on the roller coaster.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fair"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tightrope",
+    "pos": "noun",
+    "def": "A rope stretched tight, high above the ground, for walking on.",
+    "ex": "She crossed the tightrope with a pink umbrella.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "theatre",
+    "pos": "noun",
+    "def": "A building where plays and shows are put on.",
+    "ex": "The theatre went quiet when the lights went down.",
+    "say": "THEE-uh-ter",
+    "note": "From a Greek word for a place for watching.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 2
+   },
+   {
+    "w": "audience",
+    "pos": "noun",
+    "def": "The people who watch a show.",
+    "ex": "One baby in the audience laughed at the wrong time.",
+    "say": "AW-dee-unss",
+    "note": "From Latin for hearing.",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "applause",
+    "pos": "noun",
+    "def": "Clapping by many people.",
+    "ex": "The applause went on so long that they sang once more.",
+    "say": "uh-PLAWZ",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "script",
+    "pos": "noun",
+    "def": "The written words of a play.",
+    "ex": "She wrote notes all over her script.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "line",
+    "pos": "noun",
+    "def": "The words that an actor has to say.",
+    "ex": "My only line was, \"The king is coming!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 2
+   },
+   {
+    "w": "scene",
+    "pos": "noun",
+    "def": "One part of a play that happens in one place.",
+    "ex": "In the last scene it begins to snow.",
+    "say": "SEEN",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "act",
+    "pos": "noun",
+    "def": "One of the big parts of a play.",
+    "ex": "We bought juice between the first act and the second.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scenery",
+    "pos": "noun",
+    "def": "Painted walls and other things that show where a play happens.",
+    "ex": "The scenery fell over, and there stood the pirates, drinking tea.",
+    "say": "SEE-nuh-ree",
+    "note": "",
+    "themes": [
+     "theatre",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prop",
+    "pos": "noun",
+    "def": "A thing that an actor holds or uses in a play.",
+    "ex": "The apple is a prop, so please don't eat it.",
+    "say": "",
+    "note": "Short for property.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rehearsal",
+    "pos": "noun",
+    "def": "A practice before the real show.",
+    "ex": "At the last rehearsal everything went wrong.",
+    "say": "rih-HUR-sul",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "director",
+    "pos": "noun",
+    "def": "The person who tells the actors how to play and where to move.",
+    "ex": "The director asked us to do it again, but slower.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "backstage",
+    "pos": "adverb",
+    "def": "Behind the stage, where the audience cannot see.",
+    "ex": "We waited backstage and held hands.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spotlight",
+    "pos": "noun",
+    "def": "A strong light that shines on one person.",
+    "ex": "The spotlight followed her across the stage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stage fright",
+    "pos": "noun",
+    "def": "The scared feeling before you go in front of people.",
+    "ex": "My stage fright went away as soon as I began.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "intermission",
+    "pos": "noun",
+    "def": "A break in the middle of a show.",
+    "ex": "We talked about the ending all through intermission.",
+    "say": "in-ter-MISH-un",
+    "note": "In Britain it is called the interval.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 2
+   },
+   {
+    "w": "encore",
+    "pos": "noun",
+    "def": "One more song or dance because the audience wants it.",
+    "ex": "For an encore he played the fastest tune of all.",
+    "say": "ON-kor",
+    "note": "French for again.",
+    "themes": [
+     "theatre",
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "understudy",
+    "pos": "noun",
+    "def": "An actor who learns someone else's part, to step in if that person is sick.",
+    "ex": "The understudy had one hour to get ready.",
+    "say": "UN-der-stud-ee",
+    "note": "",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stagehand",
+    "pos": "noun",
+    "def": "A person who moves the scenery and curtains.",
+    "ex": "A stagehand in black carried off the moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trapdoor",
+    "pos": "noun",
+    "def": "A door in the floor, for coming and going by surprise.",
+    "ex": "The ghost sank through the trapdoor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "footlights",
+    "pos": "noun",
+    "def": "A row of lights along the front edge of the stage.",
+    "ex": "The footlights lit her face from below.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wings",
+    "pos": "noun",
+    "def": "The hidden places at the two sides of the stage.",
+    "ex": "He watched from the wings and moved his lips with every word.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "balcony",
+    "pos": "noun",
+    "def": "The seats upstairs in a theatre.",
+    "ex": "From the balcony we could see the tops of the actors' heads.",
+    "say": "BAL-kuh-nee",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "box office",
+    "pos": "noun",
+    "def": "The place where tickets are sold.",
+    "ex": "There was a line outside the box office.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skit",
+    "pos": "noun",
+    "def": "A short, funny play.",
+    "ex": "Our cabin did a skit about a bear and a toaster.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "musical",
+    "pos": "noun",
+    "def": "A play with songs and dances.",
+    "ex": "Our school musical this year has twenty singing cats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "comedy",
+    "pos": "noun",
+    "def": "A funny play or film with a happy ending.",
+    "ex": "It was a comedy, so everybody got married at the end.",
+    "say": "KOM-uh-dee",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tragedy",
+    "pos": "noun",
+    "def": "A play with a sad ending.",
+    "ex": "In a tragedy you want to shout, \"Don't open the letter!\"",
+    "say": "TRAJ-uh-dee",
+    "note": "From Greek words for goat and song; nobody is sure why.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mime",
+    "pos": "noun",
+    "def": "Acting without words, or a person who does it.",
+    "ex": "The mime leaned on a wall that was not there.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "marionette",
+    "pos": "noun",
+    "def": "A puppet that is moved by strings from above.",
+    "ex": "The marionette bowed and its hat fell off.",
+    "say": "mair-ee-uh-NET",
+    "note": "From French.",
+    "themes": [
+     "puppets"
+    ],
+    "g": 3
+   },
+   {
+    "w": "puppeteer",
+    "pos": "noun",
+    "def": "A person who works puppets.",
+    "ex": "The puppeteer was hidden behind a black cloth.",
+    "say": "pup-ih-TEER",
+    "note": "",
+    "themes": [
+     "puppets",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "finger puppet",
+    "pos": "noun",
+    "def": "A tiny puppet that fits on one finger.",
+    "ex": "Each finger puppet was one of the seven little goats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "puppets"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shadow puppet",
+    "pos": "noun",
+    "def": "A flat figure held in front of a light so that its shadow tells the story.",
+    "ex": "The shadow puppet of the dragon filled the whole wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "puppets"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Punch and Judy",
+    "pos": "noun",
+    "def": "A noisy English puppet show with a hook-nosed puppet called Punch.",
+    "ex": "Children sat on the beach and shouted at Punch and Judy.",
+    "say": "",
+    "note": "Punch comes from Pulcinella, a clown of the old Italian theatre.",
+    "themes": [
+     "puppets",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ventriloquist",
+    "pos": "noun",
+    "def": "A person who can speak without moving the lips, so that a puppet seems to talk.",
+    "ex": "The ventriloquist's puppet told him to stop mumbling.",
+    "say": "ven-TRIL-uh-kwist",
+    "note": "From Latin for belly and speak.",
+    "themes": [
+     "puppets",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "acrobat",
+    "pos": "noun",
+    "def": "A person who does flips and balancing tricks.",
+    "ex": "The acrobat stood on her hands on top of four chairs.",
+    "say": "AK-ruh-bat",
+    "note": "From Greek for walking on tiptoe.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "trapeze",
+    "pos": "noun",
+    "def": "A short bar that hangs from two ropes, for swinging and tricks.",
+    "ex": "He let go of one trapeze and caught the next.",
+    "say": "truh-PEEZ",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 3
+   },
+   {
+    "w": "safety net",
+    "pos": "noun",
+    "def": "A net under the acrobats to catch them if they fall.",
+    "ex": "She bounced in the safety net and waved.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 3
+   },
+   {
+    "w": "big top",
+    "pos": "noun",
+    "def": "The largest tent of a circus.",
+    "ex": "Rain drummed on the big top, but nobody minded.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ringmaster",
+    "pos": "noun",
+    "def": "The person in the ring who tells the audience what is coming next.",
+    "ex": "The ringmaster lifted his tall hat and shouted, \"Welcome!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "high wire",
+    "pos": "noun",
+    "def": "A thin steel cable, very high up, for walking on.",
+    "ex": "He stopped in the middle of the high wire and sat down.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fire-eater",
+    "pos": "noun",
+    "def": "A performer who seems to swallow flames.",
+    "ex": "The fire-eater blew a cloud of light into the dark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "human cannonball",
+    "pos": "noun",
+    "def": "A performer who is shot out of a big, make-believe cannon into a net.",
+    "ex": "The human cannonball flew right over the band.",
+    "say": "",
+    "note": "The push comes from a spring or from air, not from gunpowder.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lion tamer",
+    "pos": "noun",
+    "def": "A person who performed with lions in a circus.",
+    "ex": "The old poster shows a lion tamer with a chair.",
+    "say": "",
+    "note": "Many circuses today have no wild animals.",
+    "themes": [
+     "circus",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "midway",
+    "pos": "noun",
+    "def": "The part of a fair with the rides, games and food stands.",
+    "ex": "We ate our way down the midway at the Exhibition in Toronto.",
+    "say": "",
+    "note": "From the Midway Plaisance, the park with the rides at the Chicago fair of 1893.",
+    "themes": [
+     "fair",
+     "Canada"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "monologue",
+    "pos": "noun",
+    "def": "A long speech by one actor.",
+    "ex": "She learned a two-page monologue in a week.",
+    "say": "MON-uh-log",
+    "note": "From Greek for speaking alone.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "soliloquy",
+    "pos": "noun",
+    "def": "A speech in which a character alone on stage tells us what he or she is thinking.",
+    "ex": "\"To be, or not to be\" is the start of a soliloquy.",
+    "say": "suh-LIL-uh-kwee",
+    "note": "From Latin for alone and speak.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aside",
+    "pos": "noun",
+    "def": "Words that an actor says to the audience and that the others on stage are supposed not to hear.",
+    "ex": "In a quick aside she told us that the letter was false.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dialogue",
+    "pos": "noun",
+    "def": "Talk between two or more people in a play or story.",
+    "ex": "The dialogue sounds just like my cousins.",
+    "say": "DY-uh-log",
+    "note": "",
+    "themes": [
+     "theatre",
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ad lib",
+    "pos": "verb",
+    "def": "To make up words that are not in the script.",
+    "ex": "When the phone did not ring, he had to ad lib.",
+    "say": "",
+    "note": "From Latin ad libitum, as you please.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "improv",
+    "pos": "noun",
+    "def": "Acting that is made up on the spot.",
+    "ex": "In improv you say yes to whatever the other person begins.",
+    "say": "IM-prov",
+    "note": "Short for improvisation.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "upstage",
+    "pos": "adverb",
+    "def": "Toward the back of the stage.",
+    "ex": "The queen walks upstage and turns.",
+    "say": "",
+    "note": "Old stages sloped, so the back really was higher.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "downstage",
+    "pos": "adverb",
+    "def": "Toward the front of the stage, near the audience.",
+    "ex": "Come downstage so that we can hear you.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "break a leg",
+    "pos": "exclamation",
+    "def": "What actors say to wish each other luck.",
+    "ex": "\"Break a leg,\" she whispered, and pushed me through the curtain.",
+    "say": "",
+    "note": "Many people have guessed why, but nobody knows.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cue",
+    "pos": "noun",
+    "def": "The word or sign that tells an actor to do something.",
+    "ex": "The thunder is your cue to scream.",
+    "say": "KYOO",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prompter",
+    "pos": "noun",
+    "def": "A person who whispers the words when an actor forgets them.",
+    "ex": "The prompter read along by a tiny lamp.",
+    "say": "PROMP-ter",
+    "note": "",
+    "themes": [
+     "theatre",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "green room",
+    "pos": "noun",
+    "def": "The room where performers wait.",
+    "ex": "There were cookies in the green room.",
+    "say": "",
+    "note": "The name is more than 300 years old, and no one knows why the room was green.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ghost light",
+    "pos": "noun",
+    "def": "One lamp left burning on an empty stage all night.",
+    "ex": "The ghost light was the only thing awake in the theatre.",
+    "say": "",
+    "note": "It keeps people from falling off the stage, and some say that it is for the ghosts.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "limelight",
+    "pos": "noun",
+    "def": "A bright white stage light of the 1800s, made by heating lime (a white powder from stone).",
+    "ex": "The singer stepped into the limelight.",
+    "say": "LYM-lyte",
+    "note": "To be in the limelight is to have everyone look at you.",
+    "themes": [
+     "theatre",
+     "history",
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "proscenium",
+    "pos": "noun",
+    "def": "The big frame around the front of a stage.",
+    "ex": "The actors stepped out of the proscenium and sat down beside us.",
+    "say": "proh-SEE-nee-um",
+    "note": "From Greek for in front of the scenery.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gobo",
+    "pos": "noun",
+    "def": "A plate with a pattern cut into it, put in front of a light to throw shapes on the stage.",
+    "ex": "With a gobo the bare floor turned into a forest.",
+    "say": "GOH-boh",
+    "note": "",
+    "themes": [
+     "theatre",
+     "light"
+    ],
+    "g": 7
+   },
+   {
+    "w": "scrim",
+    "pos": "noun",
+    "def": "A thin cloth that looks solid when it is lit from the front and disappears when it is lit from behind.",
+    "ex": "Behind the scrim the dead king slowly appeared.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cyclorama",
+    "pos": "noun",
+    "def": "A curved wall or cloth at the back of the stage, lit to look like the sky.",
+    "ex": "The cyclorama went from blue to pink, and it was morning.",
+    "say": "sy-kluh-RAM-uh",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "matinee",
+    "pos": "noun",
+    "def": "An afternoon show.",
+    "ex": "Tickets for the matinee cost half as much.",
+    "say": "mat-ih-NAY",
+    "note": "From French matin, morning.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "repertory",
+    "pos": "noun",
+    "def": "The set of plays that a theatre company can put on, one after another.",
+    "ex": "At the Stratford Festival in Ontario they play in repertory, so you can see three plays in two days.",
+    "say": "REP-er-tor-ee",
+    "note": "",
+    "themes": [
+     "theatre",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "curtain call",
+    "pos": "noun",
+    "def": "The moment after the show when the actors come back to bow.",
+    "ex": "At the curtain call even the villain got cheers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 4
+   },
+   {
+    "w": "standing ovation",
+    "pos": "noun",
+    "def": "When the whole audience stands up to clap.",
+    "ex": "The youngest actor got a standing ovation.",
+    "say": "oh-VAY-shun",
+    "note": "",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "melodrama",
+    "pos": "noun",
+    "def": "A play with very strong feelings, a wicked villain and a brave hero.",
+    "ex": "In the melodrama he tied the hero to the railway tracks.",
+    "say": "MEL-uh-drah-muh",
+    "note": "From Greek for song and French for drama.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "farce",
+    "pos": "noun",
+    "def": "A very silly play full of mix-ups and slammed doors.",
+    "ex": "By the end of the farce five people were hiding in one closet.",
+    "say": "FARSS",
+    "note": "From the French word for stuffing.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "satire",
+    "pos": "noun",
+    "def": "A play or story that makes fun of powerful or foolish people to show what is wrong.",
+    "ex": "The satire was about a mayor who sold the river.",
+    "say": "SAT-yre",
+    "note": "",
+    "themes": [
+     "theatre",
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "slapstick",
+    "pos": "noun",
+    "def": "Comedy with falls, bumps and pies in the face.",
+    "ex": "Slapstick is funny in every language.",
+    "say": "",
+    "note": "Named after two joined sticks that made a loud slap without hurting anyone.",
+    "themes": [
+     "theatre",
+     "circus"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pratfall",
+    "pos": "noun",
+    "def": "A funny fall onto your bottom.",
+    "ex": "He practised his pratfall on a mattress.",
+    "say": "PRAT-fawl",
+    "note": "",
+    "themes": [
+     "theatre",
+     "circus"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pantomime",
+    "pos": "noun",
+    "def": "In Britain, a funny Christmas show based on a fairy tale; elsewhere, acting without words.",
+    "ex": "At the pantomime we all shouted, \"He's behind you!\"",
+    "say": "PAN-tuh-myme",
+    "note": "From Greek for one who imitates everything.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pantomime dame",
+    "pos": "noun",
+    "def": "A funny old woman in a Christmas show, always played by a man.",
+    "ex": "The pantomime dame lost her wig in the soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kabuki",
+    "pos": "noun",
+    "def": "A Japanese theatre with bright make-up, grand costumes and slow, frozen poses. All the actors are men.",
+    "ex": "The kabuki actor crossed his eyes and held the pose, and the crowd roared.",
+    "say": "kuh-BOO-kee",
+    "note": "A woman, Okuni, began it about 1600.",
+    "themes": [
+     "theatre",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "noh",
+    "pos": "noun",
+    "def": "A very old, slow Japanese theatre with masks, chanting and drums.",
+    "ex": "In noh, one step can mean a long journey.",
+    "say": "NOH",
+    "note": "",
+    "themes": [
+     "theatre",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kyogen",
+    "pos": "noun",
+    "def": "A short, funny Japanese play, shown between two serious ones.",
+    "ex": "After the ghost story came a kyogen about two lazy servants.",
+    "say": "KYOH-gen",
+    "note": "",
+    "themes": [
+     "theatre",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bunraku",
+    "pos": "noun",
+    "def": "Japanese puppet theatre in which three people work one big puppet.",
+    "ex": "In bunraku you soon forget the three men in black.",
+    "say": "buun-RAH-koo",
+    "note": "",
+    "themes": [
+     "puppets",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wayang",
+    "pos": "noun",
+    "def": "A puppet theatre of Indonesia, often with shadows of flat leather figures.",
+    "ex": "The wayang began at nine and ended at sunrise.",
+    "say": "WAH-yahng",
+    "note": "From a Javanese word for shadow.",
+    "themes": [
+     "puppets",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kathakali",
+    "pos": "noun",
+    "def": "A dance theatre of southern India with huge skirts and faces painted green, red and black.",
+    "ex": "The make-up for kathakali takes hours.",
+    "say": "kah-tuh-KAH-lee",
+    "note": "",
+    "themes": [
+     "theatre",
+     "dance",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "busker",
+    "pos": "noun",
+    "def": "A person who plays or performs in the street for coins.",
+    "ex": "A busker with a saw and a bow played outside the station.",
+    "say": "BUSS-ker",
+    "note": "",
+    "themes": [
+     "people",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "contortionist",
+    "pos": "noun",
+    "def": "A performer who can bend into amazing shapes.",
+    "ex": "The contortionist folded herself into a small glass box.",
+    "say": "kun-TOR-shuh-nist",
+    "note": "From Latin for twist.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aerialist",
+    "pos": "noun",
+    "def": "A performer who does tricks high in the air.",
+    "ex": "The aerialist hung from a ribbon of silk.",
+    "say": "AIR-ee-uh-list",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "auguste",
+    "pos": "noun",
+    "def": "The clumsy clown with a red nose who gets everything wrong.",
+    "ex": "The auguste carried in a ladder and hit everyone twice.",
+    "say": "ow-GOOST",
+    "note": "From German.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whiteface clown",
+    "pos": "noun",
+    "def": "The neat, bossy clown with a white face, partner of the clumsy one.",
+    "ex": "The whiteface clown sighed and pointed to the bucket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "calliope",
+    "pos": "noun",
+    "def": "A loud organ with steam whistles, played at circuses and on riverboats.",
+    "ex": "You could hear the calliope two villages away.",
+    "say": "kuh-LY-uh-pee",
+    "note": "Named after Calliope, a Greek Muse (goddess of the arts); her name means beautiful voice.",
+    "themes": [
+     "circus",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flea circus",
+    "pos": "noun",
+    "def": "A tiny show in which fleas seem to pull carts and ride swings.",
+    "ex": "In the flea circus a carriage as small as a pea began to move.",
+    "say": "",
+    "note": "Some flea circuses used no fleas at all.",
+    "themes": [
+     "circus",
+     "insects",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "carousel",
+    "pos": "noun",
+    "def": "Another word for a merry-go-round, a turning ride with wooden horses.",
+    "ex": "The carousel played the same tune all day.",
+    "say": "ka-ruh-SEL",
+    "note": "",
+    "themes": [
+     "fair"
+    ],
+    "g": 1
+   },
+   {
+    "w": "barker",
+    "pos": "noun",
+    "def": "A person who stands outside a show and shouts to make people come in.",
+    "ex": "\"Step right up!\" cried the barker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fair",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "claque",
+    "pos": "noun",
+    "def": "A group of people who are paid to clap.",
+    "ex": "The singer's rival paid a claque to stay silent.",
+    "say": "KLAK",
+    "note": "From French claquer, to clap.",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "impresario",
+    "pos": "noun",
+    "def": "A person who plans and pays for shows.",
+    "ex": "The impresario rented the hall before he had found a singer.",
+    "say": "im-prih-SAR-ee-oh",
+    "note": "Italian.",
+    "themes": [
+     "theatre",
+     "jobs"
+    ],
+    "g": 8
+   },
+   {
+    "w": "catharsis",
+    "pos": "noun",
+    "def": "The feeling of relief after you have been deeply moved, as by a sad play.",
+    "ex": "We cried through the last act, and the catharsis lasted all the way home.",
+    "say": "kuh-THAR-siss",
+    "note": "From Greek for cleansing.",
+    "themes": [
+     "theatre",
+     "feelings"
+    ],
+    "g": 10
+   },
+   {
+    "w": "burlesque",
+    "pos": "noun",
+    "def": "A show or a piece of writing that makes a serious thing look silly by copying it.",
+    "ex": "The students put on a burlesque of Hamlet with a talking skull.",
+    "say": "bur-LESK",
+    "note": "From Italian burla, a joke.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 9
+   },
+   {
+    "w": "vaudeville",
+    "pos": "noun",
+    "def": "A stage show of about 1900 with singers, jokers, dancers and trained dogs, one after another.",
+    "ex": "Her great-grandmother sang in vaudeville.",
+    "say": "VAWD-vil",
+    "note": "From French.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "deus ex machina",
+    "pos": "noun",
+    "def": "A sudden, unlikely helper or event that solves everything at the end of a story.",
+    "ex": "The lost uncle who turns up with a million dollars is a deus ex machina.",
+    "say": "DAY-us eks MAH-kih-nuh",
+    "note": "Latin for god from a machine: in Greek plays a crane lowered the actor who played a god.",
+    "themes": [
+     "theatre",
+     "writing"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "thespian",
+    "pos": "noun",
+    "def": "An actor.",
+    "ex": "The young thespian bowed to the bathroom mirror.",
+    "say": "THES-pee-un",
+    "note": "Named after Thespis, a poet of ancient Greece who is said to have been the first actor.",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "histrionic",
+    "pos": "adjective",
+    "def": "Far too dramatic.",
+    "ex": "With a histrionic sigh he sank onto the sofa: we were out of jam.",
+    "say": "his-tree-ON-ik",
+    "note": "From Latin for actor.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 8
+   },
+   {
+    "w": "groundling",
+    "pos": "noun",
+    "def": "A person who paid a penny to stand in front of the stage in Shakespeare's time.",
+    "ex": "A groundling threw a nut at the villain.",
+    "say": "GROWND-ling",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "skene",
+    "pos": "noun",
+    "def": "The hut behind the stage of an ancient Greek theatre, where the actors changed masks.",
+    "ex": "The king went into the skene and came out as a messenger.",
+    "say": "SKEE-nee",
+    "note": "Greek for tent; our word scene comes from it.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "amphitheatre",
+    "pos": "noun",
+    "def": "A round or curved open-air theatre with rows of seats rising all around.",
+    "ex": "In the old amphitheatre a whisper on stage reaches the top row.",
+    "say": "AM-fih-thee-uh-ter",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "odeum",
+    "pos": "noun",
+    "def": "A small roofed theatre of ancient Greece and Rome, made for music.",
+    "ex": "The harp contest was held in the odeum.",
+    "say": "oh-DEE-um",
+    "note": "The same root as ode, a song.",
+    "themes": [
+     "theatre",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cothurnus",
+    "pos": "noun",
+    "def": "The high boot worn by actors in ancient tragedies (sad plays).",
+    "ex": "He stepped out of his cothurnus and was a short man again.",
+    "say": "koh-THUR-nus",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "clothing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sock and buskin",
+    "pos": "noun",
+    "def": "Comedy and tragedy; the whole world of the theatre.",
+    "ex": "She left the bank for the sock and buskin.",
+    "say": "sok und BUS-kin",
+    "note": "In ancient times comic actors wore a light shoe and tragic actors a high boot.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "deuteragonist",
+    "pos": "noun",
+    "def": "The second most important person in a play, after the hero.",
+    "ex": "Doctor Watson is the deuteragonist in the Sherlock Holmes stories.",
+    "say": "dyoo-tuh-RAG-uh-nist",
+    "note": "From Greek for second actor.",
+    "themes": [
+     "theatre",
+     "writing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "harlequin",
+    "pos": "noun",
+    "def": "A clever, tumbling servant in old Italian comedies, dressed in bright diamond shapes.",
+    "ex": "The harlequin jumped out of the window and in through the door.",
+    "say": "HAR-luh-kwin",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "commedia dell'arte",
+    "pos": "noun",
+    "def": "Old Italian street theatre with masks, in which the actors made up the words.",
+    "ex": "In commedia dell'arte you always knew the greedy old man by his mask.",
+    "say": "kuh-MAY-dee-uh del-AR-tay",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "zany",
+    "pos": "noun",
+    "def": "A clown's helper who copied his tricks badly.",
+    "ex": "The zany tried the somersault and landed in the drum.",
+    "say": "ZAY-nee",
+    "note": "From Zanni, the servant in old Italian plays. It is now an adjective: silly and wild.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Pierrot",
+    "pos": "noun",
+    "def": "A sad clown with a white face and loose white clothes, always unlucky in love.",
+    "ex": "Under a paper moon Pierrot sang to nobody.",
+    "say": "PEER-oh",
+    "note": "French, from the name Pierre.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scaramouch",
+    "pos": "noun",
+    "def": "A boastful coward in old Italian plays, dressed in black.",
+    "ex": "The scaramouch bragged until a mouse ran by.",
+    "say": "SKAR-uh-mowch",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "masque",
+    "pos": "noun",
+    "def": "A rich show with songs, dances and masks, put on at court about 400 years ago.",
+    "ex": "The queen herself danced as a star in the masque.",
+    "say": "MASK",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "dance"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mystery play",
+    "pos": "noun",
+    "def": "A play of the Middle Ages that told a story from the Bible, often on a wagon in the street.",
+    "ex": "The carpenters of the town acted Noah in the mystery play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "morality play",
+    "pos": "noun",
+    "def": "An old play in which good and bad qualities, such as Greed or Mercy, walk about as people.",
+    "ex": "In the morality play, Patience never raises her voice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mummer",
+    "pos": "noun",
+    "def": "A person in disguise who goes from house to house at Christmas, acting or dancing.",
+    "ex": "In Newfoundland you must guess who each mummer is before the mask comes off.",
+    "say": "MUM-er",
+    "note": "",
+    "themes": [
+     "theatre",
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "guiser",
+    "pos": "noun",
+    "def": "In Scotland, a child in costume who sings or tells a joke at the door on Halloween.",
+    "ex": "Each guiser had to sing for an apple.",
+    "say": "GY-zer",
+    "note": "From disguise.",
+    "themes": [
+     "theatre",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jongleur",
+    "pos": "noun",
+    "def": "A travelling entertainer of the Middle Ages who sang, juggled and told stories.",
+    "ex": "The jongleur paid for his supper with a song.",
+    "say": "zhohng-GLUR",
+    "note": "French; the same word as juggler.",
+    "themes": [
+     "history",
+     "people",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jester",
+    "pos": "noun",
+    "def": "A person whose job was to amuse a king or queen.",
+    "ex": "Only the jester was allowed to tease the king.",
+    "say": "JES-ter",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "strolling player",
+    "pos": "noun",
+    "def": "An actor who walked from town to town to perform.",
+    "ex": "A strolling player slept in our barn and paid with a poem.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "barnstormer",
+    "pos": "noun",
+    "def": "An actor, and later a pilot, who toured the countryside giving shows.",
+    "ex": "The barnstormer flew upside down over the fairground.",
+    "say": "BARN-stor-mer",
+    "note": "The first ones were actors who really played in barns.",
+    "themes": [
+     "theatre",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mountebank",
+    "pos": "noun",
+    "def": "A person who stood on a bench at the fair and sold useless medicine with jokes and tricks.",
+    "ex": "The mountebank's cure for everything was sugar water.",
+    "say": "MOWN-tuh-bank",
+    "note": "From Italian for get up on the bench.",
+    "themes": [
+     "fair",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "merry-andrew",
+    "pos": "noun",
+    "def": "An old name for a clown, above all one who helped a seller at a fair.",
+    "ex": "The merry-andrew walked on his hands in front of the stall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fair",
+     "history",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jack-pudding",
+    "pos": "noun",
+    "def": "An old word for a clown.",
+    "ex": "The jack-pudding slipped on his own hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fair",
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "funambulist",
+    "pos": "noun",
+    "def": "A tightrope walker.",
+    "ex": "The funambulist crossed the street from roof to roof.",
+    "say": "fyoo-NAM-byuh-list",
+    "note": "From Latin for rope and walk.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "prestidigitator",
+    "pos": "noun",
+    "def": "A magician who tricks you with quick fingers.",
+    "ex": "The prestidigitator gave me back my own watch.",
+    "say": "pres-tih-DIJ-ih-tay-ter",
+    "note": "From French for quick and Latin for finger.",
+    "themes": [
+     "circus",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "joey",
+    "pos": "noun",
+    "def": "A clown.",
+    "ex": "The old joey painted on his smile.",
+    "say": "JOH-ee",
+    "note": "Named after Joseph Grimaldi, a famous English clown of about 1800.",
+    "themes": [
+     "circus",
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "roustabout",
+    "pos": "noun",
+    "def": "A worker who puts up and takes down the circus tents.",
+    "ex": "At midnight every roustabout was pulling up tent pegs.",
+    "say": "ROW-stuh-bowt",
+    "note": "",
+    "themes": [
+     "circus",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hippodrome",
+    "pos": "noun",
+    "def": "In ancient Greece, a track for horse and chariot races; later, a big theatre or circus.",
+    "ex": "The crowd at the hippodrome wore green or blue for its team.",
+    "say": "HIP-uh-drohm",
+    "note": "From Greek for horse and running.",
+    "themes": [
+     "circus",
+     "history",
+     "animals"
+    ],
+    "g": 7
+   },
+   {
+    "w": "raree show",
+    "pos": "noun",
+    "def": "A picture show in a box that was carried from street to street.",
+    "ex": "For a penny you could look into the raree show and see Venice.",
+    "say": "RAIR-ee",
+    "note": "From rare show, as foreign showmen said it.",
+    "themes": [
+     "fair",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "galanty show",
+    "pos": "noun",
+    "def": "An old shadow play with paper figures behind a lit sheet.",
+    "ex": "The cook held up a candle for the galanty show.",
+    "say": "guh-LAN-tee",
+    "note": "",
+    "themes": [
+     "puppets",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "swazzle",
+    "pos": "noun",
+    "def": "A small metal reed held in the mouth to make the squeaky voice of Punch, the puppet.",
+    "ex": "He swallowed his swazzle in the middle of the show.",
+    "say": "SWOZ-ul",
+    "note": "",
+    "themes": [
+     "puppets",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "magic lantern",
+    "pos": "noun",
+    "def": "An old lamp that threw painted pictures on a wall.",
+    "ex": "The magic lantern showed a whale as big as the room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "light"
+    ],
+    "g": 3
+   },
+   {
+    "w": "phantasmagoria",
+    "pos": "noun",
+    "def": "An old show in which ghosts made of light seemed to rush at the audience; now, any stream of strange, shifting pictures.",
+    "ex": "People fainted at the phantasmagoria in Paris.",
+    "say": "fan-taz-muh-GOR-ee-uh",
+    "note": "From the Greek word for ghost.",
+    "themes": [
+     "theatre",
+     "history",
+     "light"
+    ],
+    "g": 8
+   },
+   {
+    "w": "harlequinade",
+    "pos": "noun",
+    "def": "The last part of an old pantomime (Christmas show): a wild chase with a harlequin and a clown.",
+    "ex": "In the harlequinade the policeman was put through the sausage machine.",
+    "say": "har-luh-kwih-NAYD",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tableau vivant",
+    "pos": "noun",
+    "def": "A living picture: people in costume who stand still as if they were a painting.",
+    "ex": "In our tableau vivant I had to be a dead soldier with an itchy nose.",
+    "say": "tab-loh vee-VAHN",
+    "note": "French for living picture.",
+    "themes": [
+     "theatre",
+     "history",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "burletta",
+    "pos": "noun",
+    "def": "A short comic opera of the 1700s.",
+    "ex": "They sang a burletta about a doctor and his talking cow.",
+    "say": "bur-LET-uh",
+    "note": "Italian for a little joke.",
+    "themes": [
+     "theatre",
+     "history",
+     "music"
+    ],
+    "g": 8
+   },
+   {
+    "w": "thunder sheet",
+    "pos": "noun",
+    "def": "A big, thin sheet of metal that is shaken to make the sound of thunder.",
+    "ex": "Shake the thunder sheet when the witch says the last word.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "sound"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spear carrier",
+    "pos": "noun",
+    "def": "An actor with a very small part and no words.",
+    "ex": "He started as a spear carrier and ended as King Lear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "supernumerary",
+    "pos": "noun",
+    "def": "A person hired only to fill the stage in a crowd.",
+    "ex": "As a supernumerary in the opera, she had to look surprised eleven times.",
+    "say": "soo-per-NYOO-muh-rair-ee",
+    "note": "From Latin for above the number.",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "soubrette",
+    "pos": "noun",
+    "def": "The part of a pretty, cheeky servant girl in a comedy.",
+    "ex": "The soubrette hides the letter in her apron.",
+    "say": "soo-BRET",
+    "note": "French.",
+    "themes": [
+     "theatre",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "paper the house",
+    "pos": "verb",
+    "def": "To give away free tickets so that the theatre looks full.",
+    "ex": "They had to paper the house on Monday.",
+    "say": "",
+    "note": "In theatre talk the house is the audience.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "corpse",
+    "pos": "verb",
+    "def": "In actors' slang, to laugh by accident when you are playing a part.",
+    "ex": "When the beard fell off, he began to corpse.",
+    "say": "KORPSS",
+    "note": "Perhaps because the worst time to laugh is when you are playing a dead body.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bearbaiting",
+    "pos": "noun",
+    "def": "A cruel old entertainment in which dogs were made to attack a chained bear.",
+    "ex": "In London, bearbaiting took place next door to Shakespeare's theatre.",
+    "say": "BAIR-bay-ting",
+    "note": "It was banned in Britain in 1835.",
+    "themes": [
+     "history",
+     "animals"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on theatre and circus)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. Old and rare words were looked up in Wiktionary. Left out on purpose: shows that put people on display for their bodies, the minstrel show (racist mockery), and peep show and callboy (their modern meanings). Bearbaiting is adult: true (cruelty to animals)."
+}

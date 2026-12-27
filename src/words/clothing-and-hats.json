@@ -1,0 +1,2541 @@
+{
+ "id": "clothing-and-hats",
+ "title": "Clothes, Shoes and Hats",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "What do you wear, and what did people wear long ago? Here are everyday clothes, shoes and hats, clothes for work, sport and snow, clothes from around the world, the small parts with names of their own, and old fashions such as shoes with points as long as a hand.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "hat",
+    "pos": "noun",
+    "def": "Something you wear on your head.",
+    "ex": "Wear a hat so the sun stays off your face.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shirt",
+    "pos": "noun",
+    "def": "Clothing for the top part of your body, often with sleeves and buttons.",
+    "ex": "He did up the last button on his shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pants",
+    "pos": "noun",
+    "def": "Clothing that covers each leg, from the waist to the ankles.",
+    "ex": "My pants have a hole in one knee.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dress",
+    "pos": "noun",
+    "def": "A top and a skirt joined in one piece.",
+    "ex": "Her yellow dress spins out when she twirls.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skirt",
+    "pos": "noun",
+    "def": "Clothing that hangs from the waist, with no legs in it.",
+    "ex": "The skirt has two deep pockets.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "socks",
+    "pos": "noun",
+    "def": "Soft coverings for your feet, worn inside shoes.",
+    "ex": "One of my socks is always missing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shoes",
+    "pos": "noun",
+    "def": "Coverings for your feet, with a tough bottom for walking.",
+    "ex": "Put your shoes by the door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "boots",
+    "pos": "noun",
+    "def": "Shoes that go up past your ankles.",
+    "ex": "We wore boots to jump in the puddles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mittens",
+    "pos": "noun",
+    "def": "Warm covers for your hands, with one place for the thumb and one for all the fingers.",
+    "ex": "Grandpa knitted my red mittens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "gloves",
+    "pos": "noun",
+    "def": "Covers for your hands, with a place for each finger.",
+    "ex": "I can pick up a coin with my gloves on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scarf",
+    "pos": "noun",
+    "def": "A long piece of cloth to wrap around your neck.",
+    "ex": "She wound the scarf around twice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "coat",
+    "pos": "noun",
+    "def": "Warm clothing worn on top of your other clothes.",
+    "ex": "Zip up your coat before you go out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "jacket",
+    "pos": "noun",
+    "def": "A short, light coat.",
+    "ex": "Bring a jacket in case it gets cool.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sweater",
+    "pos": "noun",
+    "def": "A warm, knitted top.",
+    "ex": "This sweater is soft but a little itchy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pyjamas",
+    "pos": "noun",
+    "def": "Soft clothes for sleeping in.",
+    "ex": "It was pyjama day, so the whole class came in pyjamas.",
+    "say": "puh-JAH-muz",
+    "note": "From two Persian words that mean leg and clothing; the word came to English from India.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "underwear",
+    "pos": "noun",
+    "def": "Clothes worn next to your skin, under your other clothes.",
+    "ex": "Pack clean underwear for the trip.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shorts",
+    "pos": "noun",
+    "def": "Pants that stop above or near the knees.",
+    "ex": "He wears shorts even in October.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "button",
+    "pos": "noun",
+    "def": "A small, round piece that goes through a hole to close your clothes.",
+    "ex": "A button popped off my coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "zipper",
+    "pos": "noun",
+    "def": "Two rows of tiny teeth that lock together when you pull the tab.",
+    "ex": "The zipper on my bag is stuck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pocket",
+    "pos": "noun",
+    "def": "A small bag sewn into your clothes for holding things.",
+    "ex": "I found an acorn in my pocket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleeve",
+    "pos": "noun",
+    "def": "The part of a shirt or coat that covers your arm.",
+    "ex": "Push up each sleeve before you paint.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "belt",
+    "pos": "noun",
+    "def": "A strip worn around the waist to hold up your pants.",
+    "ex": "His belt has a silver buckle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "slippers",
+    "pos": "noun",
+    "def": "Soft, comfy shoes for wearing in the house.",
+    "ex": "Dad's slippers look like bears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sandals",
+    "pos": "noun",
+    "def": "Open shoes with straps, for warm days.",
+    "ex": "Sand got into my sandals.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "swimsuit",
+    "pos": "noun",
+    "def": "Clothing for swimming.",
+    "ex": "Hang your wet swimsuit on the line.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "raincoat",
+    "pos": "noun",
+    "def": "A coat that keeps the rain off.",
+    "ex": "My yellow raincoat has a hood.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "weather"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hood",
+    "pos": "noun",
+    "def": "The part of a coat or sweater that goes over your head.",
+    "ex": "Pull up your hood, the wind is cold.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "collar",
+    "pos": "noun",
+    "def": "The part of a shirt or coat that goes around your neck.",
+    "ex": "Turn down your collar at the back.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "T-shirt",
+    "pos": "noun",
+    "def": "A soft top with short sleeves and no collar.",
+    "ex": "Our team T-shirt is green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "jeans",
+    "pos": "noun",
+    "def": "Strong pants, often blue, made of tough cotton cloth.",
+    "ex": "Her jeans were muddy from the garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "overalls",
+    "pos": "noun",
+    "def": "Pants with a front piece and straps that go over the shoulders.",
+    "ex": "The farmer wiped her hands on her overalls.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "farm"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snowsuit",
+    "pos": "noun",
+    "def": "A thick, warm suit that covers a child's body for playing in snow.",
+    "ex": "It took ten minutes to get into my snowsuit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "earmuffs",
+    "pos": "noun",
+    "def": "Two warm, fuzzy pads that cover your ears.",
+    "ex": "With my earmuffs on I could hardly hear you.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "helmet",
+    "pos": "noun",
+    "def": "A hard hat that keeps your head safe.",
+    "ex": "Buckle your helmet before you ride.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cap",
+    "pos": "noun",
+    "def": "A small, soft hat, often with a stiff piece over the eyes.",
+    "ex": "She turned her cap around backwards.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "apron",
+    "pos": "noun",
+    "def": "A piece of cloth tied over your clothes to keep them clean.",
+    "ex": "Put on an apron before we bake.",
+    "say": "",
+    "note": "A napron became an apron: people moved the n.",
+    "themes": [
+     "clothing",
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "costume",
+    "pos": "noun",
+    "def": "Clothes you wear to dress up as someone or something else.",
+    "ex": "My dragon costume has a long tail.",
+    "say": "KOS-tyoom",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bow tie",
+    "pos": "noun",
+    "def": "A short tie made into a bow under the chin.",
+    "ex": "The penguin on the card wears a red bow tie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shoelace",
+    "pos": "noun",
+    "def": "A string that ties a shoe shut.",
+    "ex": "Your shoelace is undone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rubber boots",
+    "pos": "noun",
+    "def": "Tall boots that keep water out.",
+    "ex": "Fish swam around his rubber boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "toque",
+    "pos": "noun",
+    "def": "A warm, knitted winter hat, often with a pompom on top.",
+    "ex": "Pull your toque down over your ears.",
+    "say": "TOOK",
+    "note": "The Canadian name for this hat; it is also spelled tuque.",
+    "themes": [
+     "clothing",
+     "winter",
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pompom",
+    "pos": "noun",
+    "def": "A fluffy ball of yarn on a hat or slipper.",
+    "ex": "The cat pulled the pompom off my hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "buckle",
+    "pos": "noun",
+    "def": "A metal or plastic clip that fastens a belt or strap.",
+    "ex": "The buckle on my sandal clicks shut.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "uniform",
+    "pos": "noun",
+    "def": "Clothes that are the same for everyone in a team, a school or a job.",
+    "ex": "The nurse changed into her uniform.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "jobs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hoodie",
+    "pos": "noun",
+    "def": "A soft sweater with a hood.",
+    "ex": "He keeps his hands in the front pocket of his hoodie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "runners",
+    "pos": "noun",
+    "def": "A Canadian name for soft shoes with rubber bottoms, for running and gym.",
+    "ex": "Bring your runners on gym days.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "Canadian",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "vest",
+    "pos": "noun",
+    "def": "A top with no sleeves, worn over a shirt.",
+    "ex": "The bus driver wears a bright orange vest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cape",
+    "pos": "noun",
+    "def": "A loose piece of clothing that hangs from the shoulders down your back.",
+    "ex": "He ran so fast that his cape flew out behind him.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tights",
+    "pos": "noun",
+    "def": "Thin, stretchy clothing that covers the feet, legs and hips.",
+    "ex": "Her tights have stripes all the way up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bathrobe",
+    "pos": "noun",
+    "def": "A long, loose coat worn at home, often after a bath.",
+    "ex": "Nana made pancakes in her bathrobe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "long johns",
+    "pos": "noun",
+    "def": "Warm underwear with long legs, for winter.",
+    "ex": "We slept in our long johns in the cold cabin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hem",
+    "pos": "noun",
+    "def": "The bottom edge of a skirt, sleeve or pants, folded up and sewn.",
+    "ex": "A thread hung from the hem of her coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "seam",
+    "pos": "noun",
+    "def": "The line of stitches where two pieces of cloth are joined.",
+    "ex": "My jacket ripped along the seam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cuff",
+    "pos": "noun",
+    "def": "The end of a sleeve, at the wrist.",
+    "ex": "He got paint on the cuff of his shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "waistband",
+    "pos": "noun",
+    "def": "The strip of cloth at the top of pants or a skirt.",
+    "ex": "The waistband is stretchy, so the shorts still fit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sole",
+    "pos": "noun",
+    "def": "The bottom of a shoe.",
+    "ex": "A pebble was stuck in the sole of my shoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "heel",
+    "pos": "noun",
+    "def": "The raised part under the back of a shoe.",
+    "ex": "The heel of her boot clicked on the tiles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "brim",
+    "pos": "noun",
+    "def": "The part of a hat that sticks out all the way around.",
+    "ex": "Rain dripped from the brim of his hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "visor",
+    "pos": "noun",
+    "def": "A stiff piece on the front of a cap or helmet that shades or shields the eyes.",
+    "ex": "The goalie wiped the visor of her helmet.",
+    "say": "VY-zer",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kilt",
+    "pos": "noun",
+    "def": "A pleated (folded) skirt of checked wool from Scotland, worn mostly by men.",
+    "ex": "The piper's kilt swung as he marched.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kimono",
+    "pos": "noun",
+    "def": "A long Japanese robe with wide sleeves, tied with a broad belt.",
+    "ex": "My great-aunt wore a silk kimono at the wedding.",
+    "say": "kih-MOH-noh",
+    "note": "From Japanese words that mean thing to wear.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sari",
+    "pos": "noun",
+    "def": "A very long piece of cloth that women in South Asia fold and wrap around the body as a dress.",
+    "ex": "It took Priya's mother two minutes to put on her sari.",
+    "say": "SAH-ree",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "turban",
+    "pos": "noun",
+    "def": "A long cloth wound around the head. For Sikh people it is an important part of their faith.",
+    "ex": "Harjit wears a blue turban to school.",
+    "say": "TUR-bun",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hijab",
+    "pos": "noun",
+    "def": "A scarf that many Muslim women and girls wear to cover their hair.",
+    "ex": "Amina picked a green hijab for the class picture.",
+    "say": "hih-JAHB",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kippah",
+    "pos": "noun",
+    "def": "A small, round cap worn by many Jewish people, often when they pray.",
+    "ex": "He put on his kippah before the meal.",
+    "say": "kee-PAH",
+    "note": "From Hebrew. The Yiddish name is yarmulke.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "beret",
+    "pos": "noun",
+    "def": "A soft, round, flat cap, usually of wool.",
+    "ex": "The artist pushed her beret to one side.",
+    "say": "buh-RAY",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sombrero",
+    "pos": "noun",
+    "def": "A hat from Mexico with a very wide brim that gives plenty of shade.",
+    "ex": "The singer lifted his sombrero to the crowd.",
+    "say": "som-BRAIR-oh",
+    "note": "From Spanish sombra, shade.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bandana",
+    "pos": "noun",
+    "def": "A square of bright cotton worn around the head or neck.",
+    "ex": "Our dog wears a red bandana.",
+    "say": "ban-DAN-uh",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cowboy hat",
+    "pos": "noun",
+    "def": "A hat with a high top and a wide brim that curls up at the sides.",
+    "ex": "At the Calgary Stampede almost everyone wore a cowboy hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hard hat",
+    "pos": "noun",
+    "def": "A tough hat that protects builders from falling things.",
+    "ex": "Visitors must wear a hard hat on the building site.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lab coat",
+    "pos": "noun",
+    "def": "A long, white coat that keeps a scientist's clothes clean and safe.",
+    "ex": "She has four pens in the pocket of her lab coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scrubs",
+    "pos": "noun",
+    "def": "The loose, plain clothes that nurses and doctors wear in a hospital.",
+    "ex": "The surgeon came out in green scrubs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "jobs",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "high-visibility vest",
+    "pos": "noun",
+    "def": "A bright vest with shiny strips, so that drivers can see the person who wears it.",
+    "ex": "The crossing guard put on her high-visibility vest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cleats",
+    "pos": "noun",
+    "def": "Shoes with bumps or spikes underneath that grip the grass.",
+    "ex": "Leave your muddy cleats outside.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jersey",
+    "pos": "noun",
+    "def": "A shirt worn by a player on a team.",
+    "ex": "Everyone signed her hockey jersey.",
+    "say": "JUR-zee",
+    "note": "Named after the island of Jersey, known for its knitting.",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "leotard",
+    "pos": "noun",
+    "def": "A tight, stretchy one-piece suit for dancers and gymnasts.",
+    "ex": "The gymnast wore a sparkly leotard.",
+    "say": "LEE-uh-tard",
+    "note": "Named after Jules Léotard, a French acrobat.",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tracksuit",
+    "pos": "noun",
+    "def": "A loose, warm top and pants that athletes wear before and after a race.",
+    "ex": "The runners took off their tracksuits at the start line.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wetsuit",
+    "pos": "noun",
+    "def": "A tight rubber suit that keeps swimmers and surfers warm in cold water.",
+    "ex": "You need a thick wetsuit to surf in Nova Scotia.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "water",
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cardigan",
+    "pos": "noun",
+    "def": "A sweater that opens down the front.",
+    "ex": "He buttoned his cardigan the wrong way.",
+    "say": "KAR-dih-gun",
+    "note": "Named after an English lord, the Earl of Cardigan.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "balaclava",
+    "pos": "noun",
+    "def": "A knitted cover for the whole head and neck, with a hole for the eyes or the face.",
+    "ex": "On windy days she skis in a balaclava.",
+    "say": "bal-uh-KLAH-vuh",
+    "note": "Named after a town in Crimea, by the Black Sea.",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 2
+   },
+   {
+    "w": "suspenders",
+    "pos": "noun",
+    "def": "Straps that go over the shoulders and hold up pants.",
+    "ex": "Grandad's suspenders have little fish on them.",
+    "say": "suh-SPEN-derz",
+    "note": "In Britain they are called braces.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bunny hug",
+    "pos": "noun",
+    "def": "In Saskatchewan, a hooded sweater with no zipper.",
+    "ex": "My cousin from Regina asked where I had bought my bunny hug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gumboots",
+    "pos": "noun",
+    "def": "Tall, waterproof rubber boots.",
+    "ex": "We pulled on our gumboots and went to dig for clams.",
+    "say": "",
+    "note": "Gum is an old word for rubber.",
+    "themes": [
+     "clothing",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clogs",
+    "pos": "noun",
+    "def": "Heavy shoes with wooden bottoms, or made all of wood.",
+    "ex": "The dancers' clogs rattled on the stage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "top hat",
+    "pos": "noun",
+    "def": "A tall, round, black hat with a flat top.",
+    "ex": "The magician pulled a rabbit out of his top hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tuxedo",
+    "pos": "noun",
+    "def": "A man's black suit for fancy evenings, usually worn with a bow tie.",
+    "ex": "My uncle rented a tuxedo for the wedding.",
+    "say": "tuk-SEE-doh",
+    "note": "Named after Tuxedo Park in New York State.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "veil",
+    "pos": "noun",
+    "def": "A thin cloth that hangs over the head or face.",
+    "ex": "The bride lifted her veil and smiled.",
+    "say": "VAYL",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "muff",
+    "pos": "noun",
+    "def": "A soft tube of fur or cloth, open at both ends, to warm both hands.",
+    "ex": "In the old photo she keeps her hands in a muff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nightcap",
+    "pos": "noun",
+    "def": "A soft cap that people wore in bed when bedrooms were cold.",
+    "ex": "The old man in the story carries a candle and wears a nightcap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bonnet",
+    "pos": "noun",
+    "def": "A hat for a baby or a woman that ties under the chin.",
+    "ex": "The baby's bonnet kept slipping over her eyes.",
+    "say": "BON-it",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sash",
+    "pos": "noun",
+    "def": "A wide band of cloth worn around the waist or over one shoulder.",
+    "ex": "The winner wore a gold sash.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flip-flops",
+    "pos": "noun",
+    "def": "Flat sandals held on by a strap between the toes.",
+    "ex": "My flip-flops slapped on the wet dock.",
+    "say": "",
+    "note": "Named for the sound they make.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "jandals",
+    "pos": "noun",
+    "def": "The New Zealand name for flip-flops (flat sandals with a strap between the toes).",
+    "ex": "In Auckland he bought new jandals for the beach.",
+    "say": "",
+    "note": "Japanese and sandals put together.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "beanie",
+    "pos": "noun",
+    "def": "A small, close-fitting cap.",
+    "ex": "She tucked her hair under her beanie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   }
+  ],
+  "expert": [
+   {
+    "w": "lapel",
+    "pos": "noun",
+    "def": "The front edge of a jacket that is folded back below the collar.",
+    "ex": "She wore a tiny silver maple leaf on her lapel.",
+    "say": "luh-PEL",
+    "note": "From lap, in its old meaning of a flap of clothing.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pleat",
+    "pos": "noun",
+    "def": "A flat fold in cloth, pressed or sewn so that it stays.",
+    "ex": "Every pleat in the skirt was exactly the same width.",
+    "say": "PLEET",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "yoke",
+    "pos": "noun",
+    "def": "The fitted part of a shirt across the shoulders, from which the rest hangs.",
+    "ex": "The western shirt has roses sewn on the yoke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "epaulette",
+    "pos": "noun",
+    "def": "A decoration or strap on the shoulder of a uniform.",
+    "ex": "The captain wore a gold epaulette on each shoulder.",
+    "say": "EP-uh-let",
+    "note": "From French épaule, shoulder.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aglet",
+    "pos": "noun",
+    "def": "The small plastic or metal tube at the end of a shoelace.",
+    "ex": "Without its aglet the lace would not go through the hole.",
+    "say": "AG-lit",
+    "note": "From an old French word for a small needle.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gusset",
+    "pos": "noun",
+    "def": "An extra piece of cloth sewn into a seam to make clothing stronger or roomier.",
+    "ex": "A gusset under each arm lets a climber reach up without ripping the shirt.",
+    "say": "GUS-it",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "placket",
+    "pos": "noun",
+    "def": "The opening in a shirt or skirt where the buttons or snaps are.",
+    "ex": "He sewed a new button on the placket.",
+    "say": "PLAK-it",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "godet",
+    "pos": "noun",
+    "def": "A triangle of cloth set into a skirt so that the bottom flares out.",
+    "ex": "With a godet in every seam, the skirt swings when she walks.",
+    "say": "goh-DAY",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ruche",
+    "pos": "noun",
+    "def": "A strip of cloth gathered or folded into small ruffles, used as trimming.",
+    "ex": "A silk ruche ran around the neck of the gown.",
+    "say": "ROOSH",
+    "note": "From French; the same word means beehive.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tongue",
+    "pos": "noun",
+    "def": "The loose flap under the laces of a shoe.",
+    "ex": "Pull up the tongue before you tie your skates.",
+    "say": "TUNG",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "insole",
+    "pos": "noun",
+    "def": "The part inside a shoe that your foot rests on.",
+    "ex": "I took out the wet insole to dry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trench coat",
+    "pos": "noun",
+    "def": "A long, belted raincoat.",
+    "ex": "The detective turned up the collar of his trench coat.",
+    "say": "",
+    "note": "Named after the trenches (long ditches for soldiers) of the First World War.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "duffel coat",
+    "pos": "noun",
+    "def": "A heavy wool coat with a hood and wooden or horn pegs for buttons.",
+    "ex": "Her duffel coat was warm enough for a Halifax winter.",
+    "say": "DUF-ul",
+    "note": "From Duffel, a town in Belgium where such thick cloth was made.",
+    "themes": [
+     "clothing",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fedora",
+    "pos": "noun",
+    "def": "A soft felt hat with a brim and a dent along the top.",
+    "ex": "The jazz player tipped his fedora.",
+    "say": "fih-DOR-uh",
+    "note": "Named after Fédora, a play of 1882.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bowler",
+    "pos": "noun",
+    "def": "A hard, round felt hat with a small brim.",
+    "ex": "The man in the film twirls a cane and wears a bowler.",
+    "say": "BOH-ler",
+    "note": "First made in London in 1849 by the hat makers Thomas and William Bowler.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "deerstalker",
+    "pos": "noun",
+    "def": "A cloth cap with a peak in front and behind and flaps for the ears.",
+    "ex": "You can tell that it is Sherlock Holmes by his deerstalker.",
+    "say": "DEER-staw-ker",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fez",
+    "pos": "noun",
+    "def": "A round red felt cap with a flat top and a tassel (a bunch of hanging threads).",
+    "ex": "The musician's fez had a long black tassel.",
+    "say": "",
+    "note": "Named after Fez, a city in Morocco.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sporran",
+    "pos": "noun",
+    "def": "A pouch that hangs in front of a kilt.",
+    "ex": "He keeps his bus ticket in his sporran.",
+    "say": "SPOR-un",
+    "note": "From the Scottish Gaelic word for purse.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "shalwar kameez",
+    "pos": "noun",
+    "def": "Loose trousers and a long shirt, worn by many people in Pakistan, India and Bangladesh.",
+    "ex": "Zara wore a new shalwar kameez for Eid.",
+    "say": "SHUL-var kuh-MEEZ",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dupatta",
+    "pos": "noun",
+    "def": "A long, light scarf worn over the head or shoulders in South Asia.",
+    "ex": "Her dupatta was edged with tiny mirrors.",
+    "say": "duh-PUT-uh",
+    "note": "From Sanskrit words that mean two and strip of cloth.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hanbok",
+    "pos": "noun",
+    "def": "The traditional clothing of Korea: a short jacket with a very full skirt or wide trousers.",
+    "ex": "Min-jun wore a hanbok for his grandmother's birthday.",
+    "say": "HAHN-bok",
+    "note": "The name means Korean clothing.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ao dai",
+    "pos": "noun",
+    "def": "A long, slim tunic (a long top) with slits up the sides, worn over trousers in Vietnam.",
+    "ex": "For the new year she put on a red ao dai.",
+    "say": "OW zy",
+    "note": "The name means long top. In the south of Vietnam people say yai, not zy.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dashiki",
+    "pos": "noun",
+    "def": "A loose, brightly patterned shirt that began in West Africa.",
+    "ex": "He wore a dashiki to the Black History Month concert.",
+    "say": "duh-SHEE-kee",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "agbada",
+    "pos": "noun",
+    "def": "A wide, flowing robe worn by men in West Africa, often with rich needlework at the neck.",
+    "ex": "The groom's agbada was sky blue and gold.",
+    "say": "ag-BAH-dah",
+    "note": "From Yoruba, a language of Nigeria.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gele",
+    "pos": "noun",
+    "def": "A large, stiff cloth folded and tied into a grand head covering by Yoruba women of West Africa.",
+    "ex": "Auntie Folake can tie a gele in three minutes.",
+    "say": "GEH-leh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kaftan",
+    "pos": "noun",
+    "def": "A long, loose robe, worn for hundreds of years from Turkey to Morocco.",
+    "ex": "The sultan's kaftan is kept behind glass.",
+    "say": "KAF-tan",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "djellaba",
+    "pos": "noun",
+    "def": "A long, loose robe with a pointed hood, worn in North Africa.",
+    "ex": "The shopkeeper pulled up the hood of his djellaba against the sun.",
+    "say": "juh-LAH-buh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "guayabera",
+    "pos": "noun",
+    "def": "A light summer shirt with rows of thin pleats (folds) down the front, loved in Cuba and Mexico.",
+    "ex": "Abuelo has a white guayabera for parties.",
+    "say": "gwy-uh-BAIR-uh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barong Tagalog",
+    "pos": "noun",
+    "def": "A thin, embroidered (decorated with stitches) shirt worn by men in the Philippines on special days.",
+    "ex": "You can see the pattern of leaves on his barong Tagalog.",
+    "say": "bah-RONG tuh-GAH-log",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gho",
+    "pos": "noun",
+    "def": "The knee-length robe with a cloth belt that is the national dress for men in Bhutan.",
+    "ex": "Schoolboys in Bhutan wear a gho to class.",
+    "say": "GOH",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kira",
+    "pos": "noun",
+    "def": "The ankle-length dress worn by women in Bhutan: one woven cloth, folded and pinned at the shoulders.",
+    "ex": "She wove her own kira on a loom.",
+    "say": "KEER-uh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hakama",
+    "pos": "noun",
+    "def": "Very wide, pleated (folded) trousers from Japan.",
+    "ex": "The archer's black hakama reached her ankles.",
+    "say": "hah-KAH-mah",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fustanella",
+    "pos": "noun",
+    "def": "A white skirt with a great many folds, worn by men in Greece and Albania for special days.",
+    "ex": "The guard's fustanella swung with every slow step.",
+    "say": "fus-tuh-NEL-uh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dirndl",
+    "pos": "noun",
+    "def": "A dress from the Alps with a tight top, a full skirt and an apron.",
+    "ex": "The waitress wore a blue dirndl.",
+    "say": "DURN-dul",
+    "note": "",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lederhosen",
+    "pos": "noun",
+    "def": "Short leather pants with straps, from the Alps.",
+    "ex": "The boys in the brass band wore lederhosen.",
+    "say": "LAY-der-hoh-zun",
+    "note": "German for leather trousers.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ceinture fléchée",
+    "pos": "noun",
+    "def": "A long, finger-woven wool sash (wide belt) with a pattern like arrowheads, worn in Quebec and by the Métis.",
+    "ex": "At the winter carnival he tied a ceinture fléchée around his coat.",
+    "say": "san-tyur flay-SHAY",
+    "note": "French for arrowed belt.",
+    "themes": [
+     "clothing",
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mackintosh",
+    "pos": "noun",
+    "def": "A raincoat.",
+    "ex": "Take your mackintosh, the sky is black.",
+    "say": "MAK-in-tosh",
+    "note": "Named after Charles Macintosh, a Scottish chemist who made waterproof cloth.",
+    "themes": [
+     "clothing",
+     "weather"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sou'wester",
+    "pos": "noun",
+    "def": "A waterproof hat with a long back brim that keeps rain off the neck.",
+    "ex": "The fisherman's sou'wester streamed with spray.",
+    "say": "sow-WES-ter",
+    "note": "",
+    "themes": [
+     "clothing",
+     "ocean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cummerbund",
+    "pos": "noun",
+    "def": "A wide band of cloth worn around the waist with a dinner jacket.",
+    "ex": "His cummerbund matched his red bow tie.",
+    "say": "KUM-er-bund",
+    "note": "From a Persian word for a waist band.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jodhpurs",
+    "pos": "noun",
+    "def": "Riding trousers that are tight from the knee down.",
+    "ex": "She brushed the horse hair off her jodhpurs.",
+    "say": "JOD-perz",
+    "note": "Named after Jodhpur, a city in India.",
+    "themes": [
+     "clothing",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "espadrilles",
+    "pos": "noun",
+    "def": "Light cloth shoes with soles made of rope.",
+    "ex": "Wet espadrilles take days to dry.",
+    "say": "ES-puh-drilz",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "raglan",
+    "pos": "adjective",
+    "def": "Of a sleeve: cut in one piece right up to the collar, with no seam on the shoulder.",
+    "ex": "A baseball shirt has raglan sleeves.",
+    "say": "RAG-lun",
+    "note": "Named after Lord Raglan, a British general.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bloomers",
+    "pos": "noun",
+    "def": "Loose, baggy trousers for women, gathered at the ankle or knee.",
+    "ex": "In bloomers she could ride her bicycle at last.",
+    "say": "BLOO-merz",
+    "note": "Named after Amelia Bloomer, an American who spoke up for women's rights.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "milliner",
+    "pos": "noun",
+    "def": "A person who makes or sells hats.",
+    "ex": "The milliner steamed the felt over a wooden head.",
+    "say": "MIL-ih-ner",
+    "note": "From Milan, the Italian city, once famous for ribbons and hats.",
+    "themes": [
+     "clothing",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sartorial",
+    "pos": "adjective",
+    "def": "To do with clothes and how well they are made or worn.",
+    "ex": "His one sartorial secret is a good iron.",
+    "say": "sar-TOR-ee-ul",
+    "note": "From Latin sartor, a tailor.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cloche",
+    "pos": "noun",
+    "def": "A close-fitting felt hat shaped like a bell, popular in the 1920s.",
+    "ex": "She pulled her cloche down to her eyebrows.",
+    "say": "KLOSH",
+    "note": "French for bell.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "toga",
+    "pos": "noun",
+    "def": "The long, white cloth that men in ancient Rome wrapped around the body.",
+    "ex": "We made a toga out of a bed sheet.",
+    "say": "TOH-guh",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tunic",
+    "pos": "noun",
+    "def": "A simple, loose top that reaches the hips or knees, often with a belt.",
+    "ex": "The shepherd in the play wore a brown tunic.",
+    "say": "TYOO-nik",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   }
+  ],
+  "treasure": [
+   {
+    "w": "ruff",
+    "pos": "noun",
+    "def": "A big, stiff collar of folded cloth that stood out all around the neck, worn about 400 years ago.",
+    "ex": "How did the queen eat soup in that ruff?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "breeches",
+    "pos": "noun",
+    "def": "Short trousers that fasten just below the knee.",
+    "ex": "The coachman wore white breeches and tall boots.",
+    "say": "BRICH-iz",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "doublet",
+    "pos": "noun",
+    "def": "A short, close-fitting jacket that men wore about 400 to 600 years ago.",
+    "ex": "The actor laced up his velvet doublet.",
+    "say": "DUB-lit",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tricorne",
+    "pos": "noun",
+    "def": "A hat with the brim turned up on three sides, worn in the 1700s.",
+    "ex": "The town crier rang his bell and lifted his tricorne.",
+    "say": "TRY-korn",
+    "note": "From Latin for three horns.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wimple",
+    "pos": "noun",
+    "def": "A cloth that women in the Middle Ages wore over the head and around the neck and chin.",
+    "ex": "Only the lady's face showed inside her wimple.",
+    "say": "WIM-pul",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hennin",
+    "pos": "noun",
+    "def": "A tall, pointed hat, like a cone, that rich ladies wore in the 1400s.",
+    "ex": "The princess ducked so her hennin would fit through the door.",
+    "say": "HEN-in",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "poulaine",
+    "pos": "noun",
+    "def": "A shoe with a very long, thin, pointed toe, in fashion in the Middle Ages.",
+    "ex": "He tripped over the end of his own poulaine.",
+    "say": "poo-LAYN",
+    "note": "From an old French word for Polish: people thought the fashion came from Poland.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "liripipe",
+    "pos": "noun",
+    "def": "The long tail that hung from a hood in the Middle Ages.",
+    "ex": "He wound his liripipe around his neck like a scarf.",
+    "say": "LIR-ee-pype",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chopine",
+    "pos": "noun",
+    "def": "A shoe with a very thick sole, like a small stilt, worn by women 400 to 600 years ago.",
+    "ex": "One chopine in the museum is as high as a milk carton.",
+    "say": "choh-PEEN",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "patten",
+    "pos": "noun",
+    "def": "A wooden sole, often on an iron ring, strapped under a shoe to lift it out of the mud.",
+    "ex": "She left one patten stuck in the farmyard.",
+    "say": "PAT-un",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "galoshes",
+    "pos": "noun",
+    "def": "Rubber shoes that you pull on over your good shoes in the wet.",
+    "ex": "He left his dripping galoshes on the mat.",
+    "say": "guh-LOSH-iz",
+    "note": "",
+    "themes": [
+     "clothing",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "farthingale",
+    "pos": "noun",
+    "def": "A petticoat (underskirt) stiffened with hoops to hold a skirt out wide, worn in the 1500s.",
+    "ex": "In her farthingale she needed the whole bench.",
+    "say": "FAR-thing-gayl",
+    "note": "From a Spanish word for the green twigs used as hoops.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crinoline",
+    "pos": "noun",
+    "def": "A stiff or hooped underskirt that made a dress stand out like a bell.",
+    "ex": "The wind caught her crinoline like an umbrella.",
+    "say": "KRIN-uh-lin",
+    "note": "From French crin, horsehair, which was woven into the cloth.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pannier",
+    "pos": "noun",
+    "def": "A hoop worn on each hip in the 1700s to make a skirt very wide at the sides.",
+    "ex": "With a pannier on each side, she went through the door like a crab.",
+    "say": "PAN-yer",
+    "note": "From Latin for bread basket.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bustle",
+    "pos": "noun",
+    "def": "A pad or wire frame that held out the back of a skirt in the later 1800s.",
+    "ex": "Sitting down in a bustle took practice.",
+    "say": "BUS-ul",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "petticoat",
+    "pos": "noun",
+    "def": "A skirt worn under another skirt.",
+    "ex": "A bit of lace petticoat showed below her hem.",
+    "say": "PET-ee-koht",
+    "note": "From petty coat, a small coat.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stomacher",
+    "pos": "noun",
+    "def": "A stiff, decorated panel shaped like a V that filled in the front of a gown.",
+    "ex": "Pearls were sewn all over her stomacher.",
+    "say": "STUM-uh-ker",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kirtle",
+    "pos": "noun",
+    "def": "A simple gown for a woman, or a knee-length tunic (loose top) for a man, worn in the Middle Ages.",
+    "ex": "The miller's daughter tucked up her kirtle to wade across.",
+    "say": "KUR-tul",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "houppelande",
+    "pos": "noun",
+    "def": "A very full robe with wide sleeves, sometimes lined with fur, worn about 600 years ago.",
+    "ex": "The duke's houppelande trailed on the floor.",
+    "say": "HOOP-lahnd",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "galligaskins",
+    "pos": "noun",
+    "def": "Very loose, baggy breeches (knee-length trousers) of the 1500s and 1600s.",
+    "ex": "His galligaskins puffed out like two pillows.",
+    "say": "gal-ih-GAS-kinz",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "surcoat",
+    "pos": "noun",
+    "def": "A loose, sleeveless garment that a knight wore over his armour.",
+    "ex": "The lion on his surcoat told everyone who he was.",
+    "say": "SUR-koht",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "solleret",
+    "pos": "noun",
+    "def": "A steel shoe made of plates that slide over each other, part of a suit of armour.",
+    "ex": "Each solleret clanked on the stone steps.",
+    "say": "SOL-uh-ret",
+    "note": "From an old French word for shoe.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "petasos",
+    "pos": "noun",
+    "def": "A flat hat with a wide brim, worn by travellers in ancient Greece.",
+    "ex": "The painted traveller has a stick and a petasos.",
+    "say": "PET-uh-sos",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tippet",
+    "pos": "noun",
+    "def": "A short cape or fur scarf with long ends that hang down in front.",
+    "ex": "She pinned her tippet and stepped into the sleigh.",
+    "say": "TIP-it",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pelisse",
+    "pos": "noun",
+    "def": "A long cloak or coat lined or trimmed with fur.",
+    "ex": "Her pelisse was much too warm for April.",
+    "say": "puh-LEES",
+    "note": "From Latin pellis, a skin.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pelerine",
+    "pos": "noun",
+    "def": "A woman's small cape with ends that hang down in front.",
+    "ex": "The lace pelerine just covered her shoulders.",
+    "say": "PEL-uh-reen",
+    "note": "From the French word for a pilgrim.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spencer",
+    "pos": "noun",
+    "def": "A very short jacket, worn by men in the 1790s and then by women.",
+    "ex": "A little velvet spencer kept only her arms and shoulders warm.",
+    "say": "",
+    "note": "Named after an English lord, the second Earl Spencer.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "redingote",
+    "pos": "noun",
+    "def": "A long, fitted outdoor coat, worn in the 1700s and 1800s.",
+    "ex": "He rode through the rain in a grey redingote.",
+    "say": "RED-ing-goht",
+    "note": "English riding coat went to France and came back as redingote.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "surtout",
+    "pos": "noun",
+    "def": "An old name for a man's overcoat.",
+    "ex": "The clerk hung his brown surtout on the peg.",
+    "say": "sur-TOO",
+    "note": "French for over everything.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ulster",
+    "pos": "noun",
+    "def": "A long, heavy overcoat with a short cape, first made of thick wool cloth from Ulster in Ireland.",
+    "ex": "Doctor Watson buttoned his ulster and called a cab.",
+    "say": "UL-ster",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "inverness",
+    "pos": "noun",
+    "def": "A sleeveless overcoat with a long cape over the arms.",
+    "ex": "The piper played on, dry under his inverness.",
+    "say": "in-ver-NES",
+    "note": "Named after Inverness, a town in Scotland.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "capote",
+    "pos": "noun",
+    "def": "A long wool coat with a hood. In Canada it was often made from a blanket.",
+    "ex": "The fur trader tied his capote with a sash.",
+    "say": "kuh-POHT",
+    "note": "",
+    "themes": [
+     "clothing",
+     "Canada",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bycocket",
+    "pos": "noun",
+    "def": "A hat of the Middle Ages with a brim turned up behind and pointed in front like a beak.",
+    "ex": "Robin Hood often wears a bycocket with a feather in it.",
+    "say": "BY-kok-it",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "billycock",
+    "pos": "noun",
+    "def": "An old name for a round felt hat, much like a bowler.",
+    "ex": "Uncle Alf raised his billycock to everyone he met.",
+    "say": "BIL-ee-kok",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wideawake",
+    "pos": "noun",
+    "def": "A low felt hat with a wide brim.",
+    "ex": "The farmer slept in the hay with his wideawake over his face.",
+    "say": "",
+    "note": "A joke: the smooth felt had no nap, and nap means both fuzz and sleep.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gibus",
+    "pos": "noun",
+    "def": "A top hat with springs inside, so that it folds flat.",
+    "ex": "He sat down at the opera and snapped his gibus flat.",
+    "say": "JY-bus",
+    "note": "Named after the French hat maker who invented it.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stovepipe hat",
+    "pos": "noun",
+    "def": "A very tall top hat, as straight as a chimney.",
+    "ex": "In the picture Abraham Lincoln wears a stovepipe hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mob cap",
+    "pos": "noun",
+    "def": "A round, frilly cotton cap that covered a woman's hair indoors in the 1700s.",
+    "ex": "The cook tucked her curls into her mob cap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "poke bonnet",
+    "pos": "noun",
+    "def": "A bonnet (a hat tied under the chin) with a deep front brim that hid the face from the side.",
+    "ex": "In a poke bonnet you can only see what is straight ahead.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snood",
+    "pos": "noun",
+    "def": "A net or bag that holds the hair at the back of the head.",
+    "ex": "The factory worker tucked her hair into a snood.",
+    "say": "SNOOD",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caubeen",
+    "pos": "noun",
+    "def": "An old Irish hat, now a kind of beret.",
+    "ex": "The Irish piper has a green feather in his caubeen.",
+    "say": "kaw-BEEN",
+    "note": "From an Irish word for a small cape.",
+    "themes": [
+     "clothing",
+     "history",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "busby",
+    "pos": "noun",
+    "def": "A tall fur hat worn by some soldiers and marching bands.",
+    "ex": "The drummer's busby slid down over one eye.",
+    "say": "BUZ-bee",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "glengarry",
+    "pos": "noun",
+    "def": "A Scottish wool cap, folded lengthwise, with two ribbons at the back.",
+    "ex": "The ribbons of his glengarry blew across the pipes.",
+    "say": "glen-GAR-ee",
+    "note": "Named after a valley in Scotland.",
+    "themes": [
+     "clothing",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bashlyk",
+    "pos": "noun",
+    "def": "A pointed hood with long ends to wrap around the neck, worn in Russia and the Caucasus.",
+    "ex": "Snow sat on the point of the rider's bashlyk.",
+    "say": "bash-LIK",
+    "note": "From a Turkish word; bash means head.",
+    "themes": [
+     "clothing",
+     "winter",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spats",
+    "pos": "noun",
+    "def": "Short cloth covers that button over the ankle and the top of a shoe.",
+    "ex": "Only the villain in the film wears white spats.",
+    "say": "",
+    "note": "Short for spatterdashes, long leg covers that kept off mud.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "buskin",
+    "pos": "noun",
+    "def": "A laced boot that reaches the calf or the knee.",
+    "ex": "The hunter in the old song wears a leather buskin on each foot.",
+    "say": "BUS-kin",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "plus fours",
+    "pos": "noun",
+    "def": "Baggy trousers that end four inches below the knee, once worn for golf.",
+    "ex": "The old golfer still plays in plus fours.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sports",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "winklepickers",
+    "pos": "noun",
+    "def": "Shoes with long, sharp toes, worn by rock and roll fans from the 1950s on.",
+    "ex": "His winklepickers got to the door before he did.",
+    "say": "WING-kul-pik-erz",
+    "note": "Winkles are small sea snails, picked out of the shell with a pin.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zoot suit",
+    "pos": "noun",
+    "def": "A suit with very wide shoulders, a long jacket and baggy trousers that are tight at the ankle.",
+    "ex": "The jazz dancers of the 1940s loved a zoot suit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "muffetee",
+    "pos": "noun",
+    "def": "A small, warm cuff worn over the wrist.",
+    "ex": "She knitted a grey muffetee for each wrist.",
+    "say": "muf-uh-TEE",
+    "note": "",
+    "themes": [
+     "clothing",
+     "winter",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chatelaine",
+    "pos": "noun",
+    "def": "A clasp at the waist with chains for keys, scissors and other small tools.",
+    "ex": "The housekeeper's chatelaine jingled down the hall.",
+    "say": "SHAT-uh-layn",
+    "note": "From French for the lady of a castle.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "havelock",
+    "pos": "noun",
+    "def": "A cloth that hangs from the back of a cap to keep the sun off the neck.",
+    "ex": "With a havelock on her cap she hiked across the desert.",
+    "say": "HAV-lok",
+    "note": "Named after a British general, Sir Henry Havelock.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jabot",
+    "pos": "noun",
+    "def": "A fall of lace or cloth at the front of the neck.",
+    "ex": "The judges of the Supreme Court of Canada wear a white jabot.",
+    "say": "zha-BOH",
+    "note": "From French; the same word means the pouch in a bird's throat.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tatterdemalion",
+    "pos": "noun",
+    "def": "A person in torn, ragged clothes.",
+    "ex": "After a week in the bush he came home a cheerful tatterdemalion.",
+    "say": "tat-er-duh-MAY-lee-un",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "frippery",
+    "pos": "noun",
+    "def": "Showy clothes or decorations that nobody needs.",
+    "ex": "She cut off the bows, the beads and all the other frippery.",
+    "say": "FRIP-uh-ree",
+    "note": "It once meant old, cast-off clothes.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "codpiece",
+    "pos": "noun",
+    "def": "A flap or pouch that covered the front opening of a man's tight trousers in the 1400s and 1500s.",
+    "ex": "The king's armour has a large steel codpiece.",
+    "say": "KOD-peess",
+    "note": "Cod is an old word for a bag.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on the garments)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. The old and rare garments were looked up in Wiktionary, Webster 1913 and Wikipedia. Left out: poncho, parka, anorak, moccasin and mukluk (words from Indigenous languages, kept for the list that speakers check). Codpiece is adult: true."
+}

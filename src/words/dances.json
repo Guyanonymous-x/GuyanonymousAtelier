@@ -1,0 +1,1916 @@
+{
+ "id": "dances",
+ "title": "Dances of Many Countries",
+ "shelf": "G",
+ "inspiredBy": "Phrontistery: Styles of Dance (for the idea of old dances only)",
+ "intro": "People dance at weddings, at harvest time, on stage and in the kitchen. Here are dances from many countries and times, from the hokey-pokey to the pavane, with steps, ballet words and words for the people who dance. Some of the oldest have not been danced for 400 years.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "dance",
+    "pos": "verb",
+    "def": "To move your body to music.",
+    "ex": "We dance in the kitchen while the soup cooks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dancer",
+    "pos": "noun",
+    "def": "A person who dances.",
+    "ex": "The dancer jumped as high as a deer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "twirl",
+    "pos": "verb",
+    "def": "To spin around and around.",
+    "ex": "I twirl until my skirt flies up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "spin",
+    "pos": "verb",
+    "def": "To turn around fast.",
+    "ex": "She can spin on one foot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hop",
+    "pos": "verb",
+    "def": "To jump on one foot.",
+    "ex": "Hop three times and then clap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skip",
+    "pos": "verb",
+    "def": "To step and hop, first on one foot and then on the other.",
+    "ex": "We skip all the way around the circle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clap",
+    "pos": "verb",
+    "def": "To hit your hands together.",
+    "ex": "Clap on every second beat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stomp",
+    "pos": "verb",
+    "def": "To put your foot down hard.",
+    "ex": "Stomp like a dinosaur!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wiggle",
+    "pos": "verb",
+    "def": "To move in small, quick turns from side to side.",
+    "ex": "Wiggle your hips and then your nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sway",
+    "pos": "verb",
+    "def": "To lean slowly from side to side.",
+    "ex": "The children sway like trees in the wind.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tiptoe",
+    "pos": "verb",
+    "def": "To walk on your toes so that nobody hears.",
+    "ex": "The mice tiptoe across the stage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "beat",
+    "pos": "noun",
+    "def": "The steady tap you can feel in music.",
+    "ex": "Tap your foot to the beat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "step",
+    "pos": "noun",
+    "def": "One move of your foot.",
+    "ex": "Take one step back and two steps forward.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "circle dance",
+    "pos": "noun",
+    "def": "A dance in which everyone holds hands in a ring.",
+    "ex": "A new person joined our circle dance after every song.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hokey-pokey",
+    "pos": "noun",
+    "def": "A song and dance in which you put parts of your body in and out of a ring.",
+    "ex": "In the hokey-pokey I put my left foot in too soon.",
+    "say": "",
+    "note": "In Britain it is called the hokey-cokey.",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chicken dance",
+    "pos": "noun",
+    "def": "A funny party dance in which you flap your arms like wings.",
+    "ex": "Even the bride did the chicken dance.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 0
+   },
+   {
+    "w": "conga line",
+    "pos": "noun",
+    "def": "A long line of dancers, each holding on to the one in front.",
+    "ex": "The conga line went out one door and in the other.",
+    "say": "KONG-guh",
+    "note": "From Cuba.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ballet",
+    "pos": "noun",
+    "def": "A graceful kind of dance on stage that often tells a story.",
+    "ex": "At Christmas we saw a ballet about a nutcracker.",
+    "say": "bal-AY",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tap dance",
+    "pos": "noun",
+    "def": "A dance in shoes with metal under them that go tappety-tap.",
+    "ex": "He did a tap dance on the lid of a trunk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tutu",
+    "pos": "noun",
+    "def": "A ballet skirt that sticks out, made of layers of net.",
+    "ex": "Her tutu bounced with every jump.",
+    "say": "TOO-too",
+    "note": "",
+    "themes": [
+     "dance",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "square dance",
+    "pos": "noun",
+    "def": "A dance for four couples who stand in a square and do what a caller tells them.",
+    "ex": "At our school square dance the caller sang all the steps.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 2
+   },
+   {
+    "w": "the twist",
+    "pos": "noun",
+    "def": "A dance of the 1960s: you turn your hips and feet as if you were drying your back with a towel.",
+    "ex": "Grandma still does the twist better than any of us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 1
+   },
+   {
+    "w": "line dance",
+    "pos": "noun",
+    "def": "A dance in which people stand in rows and all do the same steps.",
+    "ex": "In our line dance everyone turned left, and I turned right.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 2
+   },
+   {
+    "w": "maypole",
+    "pos": "noun",
+    "def": "A tall pole with ribbons that people dance around in May.",
+    "ex": "The ribbons made a braid around the maypole.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lion dance",
+    "pos": "noun",
+    "def": "A Chinese dance by two people inside a lion costume, to bring good luck.",
+    "ex": "In the lion dance the big mouth snapped shut right in front of me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "partner",
+    "pos": "noun",
+    "def": "The person you dance with.",
+    "ex": "Bow to your partner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rhythm",
+    "pos": "noun",
+    "def": "A pattern of beats, long and short.",
+    "ex": "He drummed the rhythm on the table with his spoon.",
+    "say": "RITH-um",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "do-si-do",
+    "pos": "noun",
+    "def": "A move in square dancing: partners walk around each other back to back.",
+    "ex": "We bumped shoulders in the do-si-do.",
+    "say": "doh-see-DOH",
+    "note": "From French dos à dos, back to back.",
+    "themes": [
+     "dance"
+    ],
+    "g": 2
+   },
+   {
+    "w": "promenade",
+    "pos": "verb",
+    "def": "In square dancing, to walk around the ring side by side with your partner.",
+    "ex": "Take your partner's hand and promenade home.",
+    "say": "prom-uh-NAYD",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caller",
+    "pos": "noun",
+    "def": "The person who calls out the steps at a square dance.",
+    "ex": "The caller sped up until we all got lost.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jig",
+    "pos": "noun",
+    "def": "A quick, bouncy dance, well loved in Ireland.",
+    "ex": "When she found her keys she danced a little jig.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "reel",
+    "pos": "noun",
+    "def": "A fast Scottish or Irish dance for several couples.",
+    "ex": "We danced a reel until the floor shook.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Highland fling",
+    "pos": "noun",
+    "def": "A Scottish dance for one, all on one small spot, with an arm held up like antlers.",
+    "ex": "At the Highland games in Nova Scotia she won a medal for the Highland fling.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sword dance",
+    "pos": "noun",
+    "def": "A Scottish dance over two crossed swords that lie on the ground.",
+    "ex": "In the sword dance you lose if you touch a blade.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "step dance",
+    "pos": "noun",
+    "def": "A dance in which the feet do nearly all the work and the arms stay still.",
+    "ex": "A fiddler played while Emma did a step dance on a sheet of plywood.",
+    "say": "",
+    "note": "Cape Breton and the Ottawa Valley each have their own style.",
+    "themes": [
+     "dance",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clog dance",
+    "pos": "noun",
+    "def": "A dance in wooden shoes that makes a loud clatter.",
+    "ex": "The clog dance sounded like horses on a bridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 3
+   },
+   {
+    "w": "polka",
+    "pos": "noun",
+    "def": "A quick, hopping dance for two, from the Czech lands.",
+    "ex": "Grandpa and Grandma flew around the hall in a polka.",
+    "say": "POHL-kuh",
+    "note": "From a Czech word, perhaps for half: the half step.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "waltz",
+    "pos": "noun",
+    "def": "A smooth, turning dance for two that counts one-two-three, one-two-three.",
+    "ex": "They danced a slow waltz at their wedding.",
+    "say": "WAWLTS",
+    "note": "From a German word that means to turn.",
+    "themes": [
+     "dance"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tango",
+    "pos": "noun",
+    "def": "A dance for two with long steps and sudden stops, from Argentina and Uruguay.",
+    "ex": "They crossed the floor in a tango, cheek to cheek.",
+    "say": "TANG-goh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "salsa",
+    "pos": "noun",
+    "def": "A fast, turning dance for two that grew up in Cuba, Puerto Rico and New York.",
+    "ex": "There is free salsa in the park on Friday nights.",
+    "say": "SAHL-suh",
+    "note": "Spanish for sauce.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "samba",
+    "pos": "noun",
+    "def": "A lively dance from Brazil, danced in the streets at carnival (a big winter festival).",
+    "ex": "A thousand people danced the samba behind the drums.",
+    "say": "SAM-buh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "limbo",
+    "pos": "noun",
+    "def": "A game and dance from Trinidad and Tobago: you bend back and pass under a low stick.",
+    "ex": "How low can you go in the limbo?",
+    "say": "LIM-boh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "flamenco",
+    "pos": "noun",
+    "def": "A strong dance from southern Spain with stamping feet, clapping and guitar, made great by the Roma people.",
+    "ex": "Her heels rattled like rain in the flamenco.",
+    "say": "fluh-MENG-koh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bhangra",
+    "pos": "noun",
+    "def": "A joyful, bouncing dance from Punjab, in India and Pakistan, first danced at harvest time.",
+    "ex": "The bhangra team from Surrey, British Columbia, made the whole hall jump.",
+    "say": "BUNG-gruh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Red River Jig",
+    "pos": "noun",
+    "def": "A Métis fiddle tune and dance, with one basic step and many fancy ones.",
+    "ex": "Each dancer showed a new step in the Red River Jig.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "Canada",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hip hop",
+    "pos": "noun",
+    "def": "A kind of music and dance that Black and Latino young people began in New York City.",
+    "ex": "Our hip hop class practises in the gym.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "breakdancing",
+    "pos": "noun",
+    "def": "A dance with spins on the back and head and freezes on one hand.",
+    "ex": "Breakdancing was an Olympic sport in Paris in 2024.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moonwalk",
+    "pos": "noun",
+    "def": "A dance step in which you seem to walk forward but slide backward.",
+    "ex": "He did the moonwalk across the kitchen in his socks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 2
+   },
+   {
+    "w": "disco",
+    "pos": "noun",
+    "def": "Dance music of the 1970s with a strong, steady beat, and the place where it was played.",
+    "ex": "The mirror ball turned above the disco.",
+    "say": "",
+    "note": "Short for discotheque.",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ballerina",
+    "pos": "noun",
+    "def": "A woman who dances ballet.",
+    "ex": "The ballerina stood on the very tips of her toes.",
+    "say": "bal-uh-REE-nuh",
+    "note": "From Italian.",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pointe shoes",
+    "pos": "noun",
+    "def": "Ballet shoes with hard tips for dancing on your toes.",
+    "ex": "She sewed new ribbons on her pointe shoes.",
+    "say": "POYNT",
+    "note": "",
+    "themes": [
+     "dance",
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barre",
+    "pos": "noun",
+    "def": "The rail that ballet dancers hold while they practise.",
+    "ex": "We begin every class at the barre.",
+    "say": "BAR",
+    "note": "French for bar.",
+    "themes": [
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pirouette",
+    "pos": "noun",
+    "def": "A full turn on one foot.",
+    "ex": "She did a pirouette and did not wobble once.",
+    "say": "peer-oo-ET",
+    "note": "From French.",
+    "themes": [
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plié",
+    "pos": "noun",
+    "def": "In ballet, a slow bend of the knees.",
+    "ex": "Every jump starts and ends with a plié.",
+    "say": "plee-AY",
+    "note": "French for bent.",
+    "themes": [
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hornpipe",
+    "pos": "noun",
+    "def": "A dance for one, often done by sailors, with folded arms and kicking feet.",
+    "ex": "The cabin boy danced a hornpipe on a barrel.",
+    "say": "HORN-pype",
+    "note": "Named after an old wooden pipe that was played for it.",
+    "themes": [
+     "dance",
+     "ocean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barn dance",
+    "pos": "noun",
+    "def": "A country party with dancing, sometimes really in a barn.",
+    "ex": "Hay stuck to our socks at the barn dance.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "recital",
+    "pos": "noun",
+    "def": "A show in which dance or music students perform for an audience.",
+    "ex": "My knees shook before the recital.",
+    "say": "rih-SY-tul",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "choreographer",
+    "pos": "noun",
+    "def": "A person who makes up dances and teaches them to the dancers.",
+    "ex": "The choreographer drew our steps on the floor with tape.",
+    "say": "kor-ee-OG-ruh-fer",
+    "note": "From Greek for dance and writing.",
+    "themes": [
+     "dance",
+     "jobs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "choreography",
+    "pos": "noun",
+    "def": "The planned steps and moves of a dance.",
+    "ex": "The choreography is hard, but the music carries you.",
+    "say": "kor-ee-OG-ruh-fee",
+    "note": "From Greek for dance and writing.",
+    "themes": [
+     "dance"
+    ],
+    "g": 3
+   },
+   {
+    "w": "arabesque",
+    "pos": "noun",
+    "def": "In ballet, a pose on one leg with the other stretched out behind.",
+    "ex": "He held the arabesque for a count of eight.",
+    "say": "ar-uh-BESK",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 6
+   },
+   {
+    "w": "entrechat",
+    "pos": "noun",
+    "def": "A ballet jump in which the feet cross back and forth quickly in the air.",
+    "ex": "She crossed her feet six times in one entrechat.",
+    "say": "on-truh-SHAH",
+    "note": "From Italian for braided.",
+    "themes": [
+     "dance"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fouetté",
+    "pos": "noun",
+    "def": "A ballet turn in which the free leg whips around to keep the dancer spinning.",
+    "ex": "The audience counted aloud: 32 turns, each one a fouetté.",
+    "say": "fweh-TAY",
+    "note": "French for whipped.",
+    "themes": [
+     "dance"
+    ],
+    "g": 7
+   },
+   {
+    "w": "grand jeté",
+    "pos": "noun",
+    "def": "A big ballet leap with the legs split in the air.",
+    "ex": "His grand jeté carried him halfway across the stage.",
+    "say": "grahn zhuh-TAY",
+    "note": "French for large and thrown.",
+    "themes": [
+     "dance"
+    ],
+    "g": 6
+   },
+   {
+    "w": "relevé",
+    "pos": "noun",
+    "def": "In ballet, a rise from flat feet onto the toes.",
+    "ex": "From the relevé she looked over everyone's heads.",
+    "say": "ruh-luh-VAY",
+    "note": "French for lifted.",
+    "themes": [
+     "dance"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pas de deux",
+    "pos": "noun",
+    "def": "A dance for two in a ballet.",
+    "ex": "The swan and the prince danced a pas de deux.",
+    "say": "pah duh DUH",
+    "note": "French for step of two.",
+    "themes": [
+     "dance"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pas de chat",
+    "pos": "noun",
+    "def": "A light sideways ballet jump with both knees pulled up.",
+    "ex": "A pas de chat should land without a sound.",
+    "say": "pah duh SHAH",
+    "note": "French for step of the cat.",
+    "themes": [
+     "dance",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "corps de ballet",
+    "pos": "noun",
+    "def": "The dancers of a ballet company who dance together as a group.",
+    "ex": "In the corps de ballet, twenty-four dancers have to move like one.",
+    "say": "kor duh bal-AY",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "danseur",
+    "pos": "noun",
+    "def": "A man who dances ballet.",
+    "ex": "The danseur lifted her with one hand.",
+    "say": "dahn-SUR",
+    "note": "French.",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hoofer",
+    "pos": "noun",
+    "def": "A slang word for a professional dancer, above all a tap dancer.",
+    "ex": "The old hoofer could still make a wooden floor sing.",
+    "say": "HUUF-er",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "improvise",
+    "pos": "verb",
+    "def": "To make it up as you go along.",
+    "ex": "When the music went on too long she had to improvise.",
+    "say": "IM-pruh-vyze",
+    "note": "",
+    "themes": [
+     "dance",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "foxtrot",
+    "pos": "noun",
+    "def": "A smooth dance for couples that goes slow, slow, quick, quick.",
+    "ex": "My uncle learned the foxtrot from a video.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quickstep",
+    "pos": "noun",
+    "def": "A fast, light dance for couples, with runs and hops.",
+    "ex": "In the quickstep their feet hardly touched the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jive",
+    "pos": "noun",
+    "def": "A fast, bouncy dance for two, begun by African Americans in the 1930s.",
+    "ex": "They won the prize for the best jive.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jitterbug",
+    "pos": "noun",
+    "def": "A wild, happy swing dance of the 1930s and 1940s.",
+    "ex": "At the jitterbug her shoe flew into the band.",
+    "say": "JIT-er-bug",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Lindy Hop",
+    "pos": "noun",
+    "def": "A swing dance created by Black dancers in Harlem, New York, in the 1920s.",
+    "ex": "In the Lindy Hop he threw her right over his back.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Charleston",
+    "pos": "noun",
+    "def": "A dance of the 1920s with kicks and swinging arms.",
+    "ex": "The Charleston made her long beads fly.",
+    "say": "CHARLZ-tun",
+    "note": "Named after a city in South Carolina.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cha-cha",
+    "pos": "noun",
+    "def": "A dance from Cuba with three quick steps: cha-cha-cha.",
+    "ex": "One, two, cha-cha-cha: now you know the cha-cha.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rumba",
+    "pos": "noun",
+    "def": "A dance from Cuba with swaying hips.",
+    "ex": "They danced a slow rumba under the lanterns.",
+    "say": "RUM-buh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mambo",
+    "pos": "noun",
+    "def": "A quick dance from Cuba that was all the fashion around 1950.",
+    "ex": "The trumpets started, and everyone got up for the mambo.",
+    "say": "MAHM-boh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "merengue",
+    "pos": "noun",
+    "def": "The national dance of the Dominican Republic, with small sliding steps.",
+    "ex": "Merengue is danced so close that you need little room.",
+    "say": "muh-RENG-gay",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cumbia",
+    "pos": "noun",
+    "def": "A dance from Colombia, once danced at night with candles.",
+    "ex": "In the cumbia she held her wide skirt like a wing.",
+    "say": "KOOM-bee-uh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bossa nova",
+    "pos": "noun",
+    "def": "A soft Brazilian kind of music, close to samba and jazz, and its dance.",
+    "ex": "A quiet bossa nova was playing in the café.",
+    "say": "BOSS-uh NOH-vuh",
+    "note": "From Portuguese.",
+    "themes": [
+     "dance",
+     "music",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bolero",
+    "pos": "noun",
+    "def": "A Spanish dance with sharp turns and stops.",
+    "ex": "The dancer clicked her castanets all through the bolero.",
+    "say": "buh-LAIR-oh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fandango",
+    "pos": "noun",
+    "def": "A fast Spanish dance for two with guitar and castanets.",
+    "ex": "The fandango got quicker and quicker until the guitar stopped.",
+    "say": "fan-DANG-goh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "paso doble",
+    "pos": "noun",
+    "def": "A marching Spanish dance in which one partner plays the bullfighter.",
+    "ex": "In the paso doble he swung her like a cape.",
+    "say": "PAH-soh DOH-blay",
+    "note": "Spanish for double step.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "zapateado",
+    "pos": "noun",
+    "def": "A Spanish or Mexican dance of stamping heels.",
+    "ex": "You can hear a zapateado from the street.",
+    "say": "sah-pah-tay-AH-doh",
+    "note": "From Spanish zapato, shoe.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cueca",
+    "pos": "noun",
+    "def": "The national dance of Chile, in which both partners wave a handkerchief.",
+    "ex": "They circled each other in the cueca like a rooster and a hen.",
+    "say": "KWEH-kuh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "capoeira",
+    "pos": "noun",
+    "def": "A Brazilian art that is part fight, part dance and part game, created by enslaved Africans.",
+    "ex": "In the ring of capoeira two players kick and duck but do not hit.",
+    "say": "kap-oh-AY-ruh",
+    "note": "",
+    "themes": [
+     "dance",
+     "sports",
+     "world",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tarantella",
+    "pos": "noun",
+    "def": "A very fast dance from southern Italy.",
+    "ex": "The tarantella left the wedding guests out of breath.",
+    "say": "tar-un-TEL-uh",
+    "note": "From Taranto, a town in Italy. An old tale says that the dance cured a spider's bite.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sirtaki",
+    "pos": "noun",
+    "def": "A Greek dance in a line, slow at first and then faster and faster.",
+    "ex": "With arms on each other's shoulders they danced the sirtaki.",
+    "say": "seer-TAH-kee",
+    "note": "It was made up in 1964 for the film Zorba the Greek.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hora",
+    "pos": "noun",
+    "def": "A circle dance of the Balkans and Israel, danced at many Jewish weddings.",
+    "ex": "They lifted the bride on a chair in the middle of the hora.",
+    "say": "HOR-uh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dabke",
+    "pos": "noun",
+    "def": "A stamping line dance of Lebanon, Palestine, Syria and Jordan.",
+    "ex": "His uncle led the dabke, waving a string of beads.",
+    "say": "DUB-keh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kolo",
+    "pos": "noun",
+    "def": "A circle dance of the Serbs, Croats and Bosnians.",
+    "ex": "The kolo wound out of the hall and into the street.",
+    "say": "KOH-loh",
+    "note": "From a word for wheel.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hopak",
+    "pos": "noun",
+    "def": "A Ukrainian dance with high leaps and squatting kicks.",
+    "ex": "The boys of the Edmonton club flew through the air in the hopak.",
+    "say": "HOH-pahk",
+    "note": "",
+    "themes": [
+     "dance",
+     "world",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "csárdás",
+    "pos": "noun",
+    "def": "A Hungarian dance that starts slowly and ends very fast.",
+    "ex": "By the end of the csárdás the violins were on fire.",
+    "say": "CHAR-dahsh",
+    "note": "From the Hungarian word for a country inn.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mazurka",
+    "pos": "noun",
+    "def": "A lively Polish dance with stamps and clicking heels.",
+    "ex": "Chopin wrote more than fifty pieces, each of them a mazurka.",
+    "say": "muh-ZUR-kuh",
+    "note": "From Mazovia, a part of Poland.",
+    "themes": [
+     "dance",
+     "world",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polonaise",
+    "pos": "noun",
+    "def": "A slow, proud Polish dance in which couples walk in a long line.",
+    "ex": "The ball opened with a polonaise.",
+    "say": "pol-uh-NAYZ",
+    "note": "French for Polish.",
+    "themes": [
+     "dance",
+     "world",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kathak",
+    "pos": "noun",
+    "def": "A dance of northern India that tells stories with spins, bells and fast feet.",
+    "ex": "A hundred small bells rang on her ankles in the kathak.",
+    "say": "KUT-uk",
+    "note": "From the Sanskrit word for story.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bharatanatyam",
+    "pos": "noun",
+    "def": "A very old dance of southern India that tells stories with the hands, the eyes and the feet.",
+    "ex": "In bharatanatyam one turn of the fingers can be a deer or a flower.",
+    "say": "buh-ruh-tuh-NAHT-yum",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "butoh",
+    "pos": "noun",
+    "def": "A slow, strange kind of modern dance from Japan, often in white make-up.",
+    "ex": "For ten minutes the butoh dancer did nothing but stand up.",
+    "say": "BOO-toh",
+    "note": "",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 9
+   },
+   {
+    "w": "gumboot dance",
+    "pos": "noun",
+    "def": "A South African dance of stamping and slapping rubber boots, begun by gold miners.",
+    "ex": "The rhythm of the gumboot dance came up through the floor.",
+    "say": "",
+    "note": "The miners used the slaps to send messages.",
+    "themes": [
+     "dance",
+     "world",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "morris dance",
+    "pos": "noun",
+    "def": "An English country dance by a team with bells on their legs and sticks or handkerchiefs in their hands.",
+    "ex": "At sunrise on the first of May they did a morris dance on the hill.",
+    "say": "",
+    "note": "Perhaps from Moorish, of North Africa.",
+    "themes": [
+     "dance",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ceilidh",
+    "pos": "noun",
+    "def": "A Scottish or Irish party with fiddle music, songs, stories and dancing.",
+    "ex": "The Cape Breton ceilidh went on until two in the morning.",
+    "say": "KAY-lee",
+    "note": "From Gaelic for a visit.",
+    "themes": [
+     "dance",
+     "world",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "contra dance",
+    "pos": "noun",
+    "def": "A folk dance in two long lines, in which you dance with everyone in turn.",
+    "ex": "By the end of the contra dance I had met the whole village.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cakewalk",
+    "pos": "noun",
+    "def": "A strutting (proudly walking) dance made up by enslaved Black Americans, partly to poke fun at the fine manners of the slave owners. The best couple won a cake.",
+    "ex": "The old couple took first prize in the cakewalk.",
+    "say": "",
+    "note": "Something very easy is now called a cakewalk too.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cancan",
+    "pos": "noun",
+    "def": "A noisy French stage dance with high kicks and swirling skirts.",
+    "ex": "The whole row of dancers kicked at once in the cancan.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "shimmy",
+    "pos": "verb",
+    "def": "To shake the shoulders quickly from side to side.",
+    "ex": "She can shimmy so fast that her beads blur.",
+    "say": "SHIM-ee",
+    "note": "From chemise, an old word for an undershirt.",
+    "themes": [
+     "dance"
+    ],
+    "g": 3
+   }
+  ],
+  "treasure": [
+   {
+    "w": "minuet",
+    "pos": "noun",
+    "def": "A slow, polite dance for two with tiny steps, in fashion in the 1700s.",
+    "ex": "They bowed, touched fingertips and began the minuet.",
+    "say": "min-yoo-ET",
+    "note": "From French menu, small.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gavotte",
+    "pos": "noun",
+    "def": "A lively old French dance with little hops.",
+    "ex": "The puppets danced a gavotte.",
+    "say": "guh-VOT",
+    "note": "From the Gavots, a people of the French Alps.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pavane",
+    "pos": "noun",
+    "def": "A slow, stately walking dance of the 1500s.",
+    "ex": "The court moved through the hall like peacocks in the pavane.",
+    "say": "puh-VAHN",
+    "note": "Most likely from the city of Padua in Italy.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "galliard",
+    "pos": "noun",
+    "def": "A quick dance of the 1500s with leaps, five steps to a pattern.",
+    "ex": "They say that Queen Elizabeth the First danced a galliard to wake herself up.",
+    "say": "GAL-yerd",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cinquepace",
+    "pos": "noun",
+    "def": "Another old name for the galliard, a leaping dance counted in five.",
+    "ex": "His cinquepace had more jumps than sense.",
+    "say": "SINGK-uh-payss",
+    "note": "From French for five steps.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lavolta",
+    "pos": "noun",
+    "def": "A dance of the 1500s in which the man lifts his partner and turns her in the air.",
+    "ex": "The bishop frowned at the lavolta.",
+    "say": "luh-VOL-tuh",
+    "note": "Italian for the turn.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "saraband",
+    "pos": "noun",
+    "def": "A slow, grave dance in three time that came to the courts of Europe through Spain.",
+    "ex": "The cello began a saraband, and the room went still.",
+    "say": "SAR-uh-band",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "courante",
+    "pos": "noun",
+    "def": "A running, gliding dance of the 1600s.",
+    "ex": "The king practised his courante for two hours a day.",
+    "say": "kuu-RAHNT",
+    "note": "French for running.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "allemande",
+    "pos": "noun",
+    "def": "A smooth old dance in which couples turn with their arms linked.",
+    "ex": "The first piece in the suite is an allemande.",
+    "say": "AL-uh-mand",
+    "note": "French for German.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bourrée",
+    "pos": "noun",
+    "def": "A quick French country dance with small, neat steps.",
+    "ex": "Shepherds in the hills of Auvergne still dance the bourrée.",
+    "say": "buu-RAY",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gigue",
+    "pos": "noun",
+    "def": "The French cousin of the jig, a quick dance that often ends a set of pieces.",
+    "ex": "The suite ends with a gigue that nobody can sit still for.",
+    "say": "ZHEEG",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rigadoon",
+    "pos": "noun",
+    "def": "A lively old dance for two, with a jump on the spot.",
+    "ex": "He danced a rigadoon down the garden path.",
+    "say": "rig-uh-DOON",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "passepied",
+    "pos": "noun",
+    "def": "A quick, light French dance, like a minuet in a hurry.",
+    "ex": "The sailors of Brittany danced the passepied first.",
+    "say": "pahss-PYAY",
+    "note": "French for pass the foot.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "branle",
+    "pos": "noun",
+    "def": "A dance of the 1500s in which a ring or line of people steps side to side.",
+    "ex": "Even the washerwomen had a branle of their own, with claps.",
+    "say": "BRAHN-ul",
+    "note": "From French for to shake.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "farandole",
+    "pos": "noun",
+    "def": "A dance of southern France: a long chain of people, hand in hand, winds through the streets.",
+    "ex": "The farandole went twice around the fountain.",
+    "say": "FAR-un-dohl",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "carole",
+    "pos": "noun",
+    "def": "A ring dance of the Middle Ages, sung by the dancers themselves.",
+    "ex": "They danced a carole around the well.",
+    "say": "KA-rul",
+    "note": "The word is the same as our carol.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "estampie",
+    "pos": "noun",
+    "def": "A stamping dance of the Middle Ages, one of the oldest whose music we still have.",
+    "ex": "The piper began an estampie.",
+    "say": "ess-tahm-PEE",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "saltarello",
+    "pos": "noun",
+    "def": "An old Italian dance full of little jumps.",
+    "ex": "No one walks in a saltarello, they bounce.",
+    "say": "sal-tuh-REL-oh",
+    "note": "From Italian saltare, to jump.",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quadrille",
+    "pos": "noun",
+    "def": "A dance for four couples in a square, the grandparent of the square dance.",
+    "ex": "In the book by Lewis Carroll, lobsters dance a quadrille.",
+    "say": "kwuh-DRIL",
+    "note": "",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cotillion",
+    "pos": "noun",
+    "def": "A lively dance of the 1700s for groups of four couples; later, a grand ball.",
+    "ex": "Her white gloves were ready for the cotillion.",
+    "say": "kuh-TIL-yun",
+    "note": "From the French word for petticoat, a skirt worn under a skirt.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "galop",
+    "pos": "noun",
+    "def": "A fast ballroom dance in which couples rush down the hall.",
+    "ex": "The galop nearly swept the punch bowl off its table.",
+    "say": "GAL-up",
+    "note": "Named after the gallop of a horse.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "schottische",
+    "pos": "noun",
+    "def": "A round dance like a slow polka.",
+    "ex": "At the old dance hall on the Prairies they always played one schottische.",
+    "say": "SHOT-ish",
+    "note": "From German for Scottish, though the dance is not from Scotland.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "redowa",
+    "pos": "noun",
+    "def": "A turning, leaping waltz from the Czech lands.",
+    "ex": "The redowa needs strong ankles.",
+    "say": "RED-uh-wuh",
+    "note": "From a Czech word for whirl.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "varsovienne",
+    "pos": "noun",
+    "def": "An old dance for couples, a mix of waltz, polka and mazurka.",
+    "ex": "She taught us the varsovienne from her great-aunt's notebook.",
+    "say": "var-soh-VYEN",
+    "note": "French for from Warsaw.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "strathspey",
+    "pos": "noun",
+    "def": "A slow, gliding Scottish dance.",
+    "ex": "After the wild reel came a strathspey, and we could breathe again.",
+    "say": "strath-SPAY",
+    "note": "Named after the valley of the River Spey.",
+    "themes": [
+     "dance",
+     "world",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ländler",
+    "pos": "noun",
+    "def": "A slow, turning dance of Austrian villages, from before the waltz.",
+    "ex": "In heavy shoes the farmers danced a ländler.",
+    "say": "LEND-ler",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cachucha",
+    "pos": "noun",
+    "def": "A Spanish dance for one, with castanets.",
+    "ex": "The dancer Fanny Elssler was famous for her cachucha.",
+    "say": "kuh-CHOO-chuh",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "carmagnole",
+    "pos": "noun",
+    "def": "A wild song and dance of the French Revolution.",
+    "ex": "The crowd danced the carmagnole around the tree of liberty.",
+    "say": "kar-mun-YOHL",
+    "note": "Named after Carmagnola, a town in Italy.",
+    "themes": [
+     "dance",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "khorovod",
+    "pos": "noun",
+    "def": "An old Russian ring dance in which everyone sings.",
+    "ex": "On midsummer night the village danced a khorovod by the river.",
+    "say": "khuh-ruh-VOT",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "trepak",
+    "pos": "noun",
+    "def": "A fast Russian and Ukrainian dance with kicks from a low squat.",
+    "ex": "The trepak in The Nutcracker lasts one breathless minute.",
+    "say": "tray-PAHK",
+    "note": "",
+    "themes": [
+     "dance",
+     "world",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "maxixe",
+    "pos": "noun",
+    "def": "A dance from Rio de Janeiro that mixed polka with African Brazilian steps.",
+    "ex": "Before the samba, Rio danced the maxixe.",
+    "say": "muh-SHEE-shuh",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "turkey trot",
+    "pos": "noun",
+    "def": "A silly dance of about 1910, with springy steps like a turkey's.",
+    "ex": "Some dance halls threw people out for doing the turkey trot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "grizzly bear",
+    "pos": "noun",
+    "def": "A dance of about 1910 in which couples swayed and stamped like bears.",
+    "ex": "\"It's a bear!\" the dancers shouted in the grizzly bear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "roundelay",
+    "pos": "noun",
+    "def": "A song with lines that come back again and again; also a dance in a ring.",
+    "ex": "They sang a roundelay as they circled the fire.",
+    "say": "ROWN-duh-lay",
+    "note": "",
+    "themes": [
+     "dance",
+     "history",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "balter",
+    "pos": "verb",
+    "def": "To dance badly but with joy.",
+    "ex": "We balter around the living room every Friday night.",
+    "say": "BAWL-ter",
+    "note": "A very old word; in Middle English it meant to tumble about.",
+    "themes": [
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tripudiate",
+    "pos": "verb",
+    "def": "To dance for joy.",
+    "ex": "When the last exam was over, they could only tripudiate.",
+    "say": "try-PYOO-dee-ayt",
+    "note": "From Latin tripudium, a stamping dance of Roman priests.",
+    "themes": [
+     "dance"
+    ],
+    "g": 8
+   },
+   {
+    "w": "saltation",
+    "pos": "noun",
+    "def": "A formal old word for leaping or dancing.",
+    "ex": "\"I do not hold with saltation,\" said the stern old judge.",
+    "say": "sal-TAY-shun",
+    "note": "From Latin for leap.",
+    "themes": [
+     "dance"
+    ],
+    "g": 8
+   },
+   {
+    "w": "terpsichorean",
+    "pos": "adjective",
+    "def": "To do with dancing.",
+    "ex": "His terpsichorean gifts began and ended with the hokey-pokey.",
+    "say": "turp-sih-kuh-REE-un",
+    "note": "From Terpsichore, the Greek Muse (goddess) of dance.",
+    "themes": [
+     "dance",
+     "myths"
+    ],
+    "g": 7
+   },
+   {
+    "w": "coryphée",
+    "pos": "noun",
+    "def": "A ballet dancer who leads a small group.",
+    "ex": "After two years in the back row she became a coryphée.",
+    "say": "kor-ih-FAY",
+    "note": "From Greek for leader.",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 8
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), GCIDE edition",
+  "Wikipedia (articles on the dances)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026; every word has a grade (g), and where another collection has the same word, the same grade. The dances and their name stories were looked up in Wiktionary and Wikipedia. Left out: hula, haka, corroboree and powwow (living dances of Indigenous peoples with names from their own languages, kept for the list that speakers check). Of the 105 dances on the Phrontistery page about a third are here, the best known; its definitions were not read."
+}
