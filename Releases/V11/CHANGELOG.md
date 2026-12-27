@@ -2,6 +2,7 @@
 
 ## Better
 - One overused word on each sheet. The long lists for "said" and "walked", and for "big", "small", "good", "nice" and "went", are now seven lists: "More Words for “Said”" (1306, in school 1183), “Walked” (1375, 1252), “Big” (1330, 1207), “Small” (1376, 1253), “Good” (1377, 1254), “Nice” (1378, 1255) and “Went” (1379, 1256). No word is lost. Each list and its poster now show each other.
+- In Words, the posters come first now, in a group of their own: describing words, feelings, doing words, talking and joining, and English idioms. They are still in School too.
 
 # v11.6
 

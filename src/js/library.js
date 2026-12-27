@@ -133,6 +133,14 @@
         ]],
       ]],
       ['words', 'Words', [
+        // Dave, 27 December 2026: "v1430 to v1445 look great and should be in the Words area too": the posters are the first group there
+        ['wordposters', 'Word posters', [
+          ['Posters: describing words', 'chart', REF11.items('sayD').replace(/\d+/g, '+$&')],
+          ['Posters: feelings', 'chart', REF11.items('sayF').replace(/\d+/g, '+$&')],
+          ['Posters: doing words', 'chart', REF11.items('sayV').replace(/\d+/g, '+$&')],
+          ['Posters: talking and joining', 'chart', REF11.items('sayP').replace(/\d+/g, '+$&')],
+          ['Posters: English idioms', 'chart', REF11.items('idioms').replace(/\d+/g, '+$&')],
+        ]],
         ['allwords', 'Dictionary and word collections', [
           ['A dictionary, A to Z', 'guide', REF11.items('fullDictionary')],
           ['Lost and old words', 'guide', REF11.items('fullE')],
@@ -146,9 +154,7 @@
           ['Patterns and drawing', 'guide', REF11.items('fullI')],
         ].filter(([, , items]) => items)],
         // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
-        ['wordplay', 'Word posters, puzzles, games and makers', [
-          ['Posters: say what you really mean', 'chart', ['sayD', 'sayF', 'sayV', 'sayP'].map(REF11.items).join(' ').replace(/\d+/g, '+$&')],
-          ['Posters: English idioms', 'chart', REF11.items('idioms').replace(/\d+/g, '+$&')],
+        ['wordplay', 'Word puzzles, games and makers', [
           ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
           ['Word games to play', 'game', '+320 +339 +263 +267 +916'],
           ['Word cards and word makers', 'make', '+337 +336 +984 +319 +322 +160 +498 +940'],
