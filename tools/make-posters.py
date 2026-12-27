@@ -1,6 +1,6 @@
 """Turns src/posters/say/*.json ("Say what you really mean") into src/js/saywell.js, and src/posters/idioms/*.json
 with their pictures into src/js/idioms.js:   python tools/make-posters.py
-Check the words first with tools/check-say.py and tools/check-idioms.py. The place of an id in GROUPS gives its sheet number (from 1430): add new ones at the end only."""
+Check the words first with tools/check-say.py, tools/check-more.py and tools/check-idioms.py. The big posters (src/posters/say-more and lists) go into src/js/bigwords.js. The place of an id in GROUPS gives its sheet number (from 1430): add new ones at the end only."""
 import io
 import json
 import os
@@ -50,3 +50,42 @@ text = ('    // English idioms. Made by tools/make-posters.py from src/posters/i
         '    // i18n-skip-start\n    const IDIOMS = [\n' + ',\n'.join(json.dumps(row, ensure_ascii=False, separators=(',', ':')) for row in rows) + '\n    ];\n    // i18n-skip-end\n')
 io.open(os.path.join(HERE, 'src', 'js', 'idioms.js'), 'w', encoding='utf-8', newline='\n').write(text)
 print('%d themes, %d idioms, %d without a picture, %d letters' % (len(rows), sum(len(row[4]) for row in rows), len(bare), len(text)))
+
+# the big word posters: sheets from 1500 (one for each word, in the order of GROUPS), 1540 (many words together), 1545 (phrases), 1555 (A to Z): new ones at the end only
+MORE = os.path.join(HERE, 'src', 'posters', 'say-more')
+QUILTS = [
+    ('tired-words', 'Tired Words, Fresh Words', ['Tired words,', 'fresh words'], 'nice good bad big small happy sad mad said went looked very'),
+    ('more-tired-words', 'More Tired Words, More Fresh Words', ['Wake up', 'your words'], 'beautiful cool weird fun interesting hard easy important really a-lot scared tired'),
+    ('small-words', 'Little Words That Work Too Hard', ['Little words that', 'work too hard'], 'walked got made put shows like thing-stuff i-think because and-then kind-of literally whatever its-not-fair i-cant'),
+]
+LISTS = [(1545, 'meeting-and-praise', 'Say It Another Way: Meeting and Praise'), (1546, 'hello-and-goodbye', 'Say It Another Way: Hello and Goodbye'), (1547, 'thanks-and-sorry', 'Say It Another Way: Thanks and Sorry'),
+         (1548, 'asking-for-help', 'Say It Another Way: Asking for Help'), (1549, 'agreeing-and-disagreeing', 'Say It Another Way: Agreeing and Disagreeing'), (1550, 'hard-moments', 'Say It Another Way: Hard Moments'),
+         (1555, 'kind-words', 'Kind Words to Tell Someone, A to Z'), (1556, 'feelings', 'Feelings, A to Z'), (1557, 'action-words', 'Action Words, A to Z'), (1558, 'story-people', 'People in a Story, A to Z'), (1559, 'sound-words', 'Sound Words, A to Z'),
+         (1560, 'food-words', 'Food Words, A to Z'), (1561, 'weather-words', 'Weather Words, A to Z'), (1562, 'thinking-words', 'Thinking Words, A to Z'), (1563, 'team-words', 'Teamwork Words, A to Z')]
+have = {name[:-5] for name in os.listdir(MORE)}
+big, titles = {}, {}
+for name in [one for _, names in GROUPS for one in names.split()]:
+    if name not in have:
+        print('not written yet: ' + name)
+        continue
+    data = json.load(io.open(os.path.join(MORE, name + '.json'), encoding='utf-8'))
+    say = json.load(io.open(os.path.join(HERE, 'src', 'posters', 'say', name + '.json'), encoding='utf-8'))
+    big[name] = [data['more'], data['lines'], data['tip'], data['ten']]
+    many = len(data['more']) + sum(len(part['words']) for part in say['groups'])
+    titles[name] = '%d Ways to Say %s' % (many, ' or '.join('“%s”' % one.strip() for one in say['word'].split(',')))
+quilts = [[name, title, lines, names.split()] for name, title, lines, names in QUILTS if all(one in big for one in names.split())]
+lists = []
+for number, name, title in LISTS:
+    path = os.path.join(HERE, 'src', 'posters', 'lists', name + '.json')
+    if not os.path.exists(path):
+        print('not written yet: ' + name)
+        continue
+    data = json.load(io.open(path, encoding='utf-8'))
+    lists.append([number, name, data['kind'], title, data['title'], data['rows']])
+pack = lambda thing: json.dumps(thing, ensure_ascii=False, separators=(',', ':'))
+text = ('    // The words of the big word posters. Made by tools/make-posters.py from src/posters/say-more and src/posters/lists: change those files, not this one.\n'
+        '    // BIGWORDS: id: [more words [word, grade, meaning], fifteen [word, sentence], tip, ten for the poster of many words]. BIGQUILTS: [id, title, lettering, words]. BIGLISTS: [sheet, id, kind, title, lettering, rows]\n'
+        '    // i18n-skip-start\n    const BIGWORDS = {\n' + ',\n'.join('%s:%s' % (pack(name), pack(row)) for name, row in big.items()) + '\n    };\n'
+        '    const BIGTITLES = ' + pack(titles) + ';\n    const BIGQUILTS = [\n' + ',\n'.join(pack(row) for row in quilts) + '\n    ];\n    const BIGLISTS = [\n' + ',\n'.join(pack(row) for row in lists) + '\n    ];\n    // i18n-skip-end\n')
+io.open(os.path.join(HERE, 'src', 'js', 'bigwords.js'), 'w', encoding='utf-8', newline='\n').write(text)
+print('%d words with big posters, %d together, %d lists, %d letters' % (len(big), len(quilts), len(lists), len(text)))

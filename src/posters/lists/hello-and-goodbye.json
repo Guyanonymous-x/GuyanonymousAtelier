@@ -1,0 +1,12 @@
+{
+ "id": "hello-and-goodbye",
+ "kind": "phrases",
+ "title": ["Hello, goodbye", "and all that goes with it"],
+ "about": "Four phrases for meeting and parting, each said with friends and in a more formal way.",
+ "rows": [
+  ["How are you?", ["How’s it going?", "How are things?", "What’s new with you?", "You doing okay?"], ["I hope you are well.", "How have you been lately?", "How is everything with you?", "How are you feeling today?"]],
+  ["See you later", ["See ya!", "Catch you later!", "Talk to you soon!", "Gotta run, bye!"], ["Goodbye, and have a good day.", "I look forward to seeing you again.", "I will see you next week.", "Until we meet again."]],
+  ["Come in", ["Come on in!", "It’s open!", "Get in here, it’s cold out!", "Don’t just stand there, come in!"], ["Please come in and have a seat.", "Do come in, we were expecting you.", "Welcome, please step inside.", "Won’t you join us?"]],
+  ["Take care", ["Take it easy!", "Stay safe!", "Be good!", "Get home safe!"], ["Please look after yourself.", "I wish you all the best.", "Have a safe journey home.", "Best wishes to you and your family."]]
+ ]
+}

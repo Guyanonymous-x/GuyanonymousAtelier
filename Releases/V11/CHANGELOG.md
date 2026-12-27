@@ -1,5 +1,13 @@
 # Guy's Atelier v11.7: changes (in work, not published)
 
+## New: big word posters
+- 57 new sheets of posters to hang up, with large lettering, characters and colours of their own. They are in Words, under "Word posters", and in School. The words are in English.
+- One sheet for each of the 39 overused words (1500 to 1538): "100 Ways to Say “Nice”" and so on. The first poster has all the words from A to Z: 100, or 75 or 50 where a word honestly has no more. The second has fifteen of them, each with its meaning and a sentence. The pages after it say what every word means, with its grade.
+- Three posters with many overused words together, each with ten better ones (1540 to 1542).
+- Six posters of everyday phrases, such as "Let me know", "I'm sorry" and "I don't get it": four ways to say each with friends, and four that are more formal (1545 to 1550).
+- Nine lists from A to Z with a short meaning for each word: kind words to tell someone, feelings, action words, people in a story, sounds, food, weather, thinking and teamwork (1555 to 1563).
+- Every one of them can also be printed in black and white, with large open letters and pictures to colour in.
+
 ## Better
 - One overused word on each sheet. The long lists for "said" and "walked", and for "big", "small", "good", "nice" and "went", are now seven lists: "More Words for “Said”" (1306, in school 1183), “Walked” (1375, 1252), “Big” (1330, 1207), “Small” (1376, 1253), “Good” (1377, 1254), “Nice” (1378, 1255) and “Went” (1379, 1256). No word is lost. Each list and its poster now show each other.
 - In Words, the posters come first now, in a group of their own: describing words, feelings, doing words, talking and joining, and English idioms. They are still in School too.

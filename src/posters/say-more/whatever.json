@@ -1,0 +1,39 @@
+{
+ "id": "whatever",
+ "more": [
+  ["we can try your way", 0, "your idea goes first, and I will join in"],
+  ["please stop", 0, "I do not want this to go on"],
+  ["I need a hug", 0, "I feel low, and I want you near me"],
+  ["anything is fine", 1, "I will be happy with all of the choices"],
+  ["I am bored", 1, "I would like something new to do"],
+  ["surprise me", 2, "you choose, and do not tell me yet"],
+  ["I am confused", 2, "I do not understand what is going on"],
+  ["I am embarrassed", 3, "my face is hot, and I want to hide"],
+  ["I’ve had enough", 3, "this has gone on too long for me"],
+  ["I wish you had asked me", 3, "you decided, and I wanted a say too"],
+  ["can we change the subject", 4, "I would like to talk about another thing"],
+  ["I’d rather not say", 4, "I have an answer, but I want to keep it to myself"],
+  ["fair enough", 5, "I may not like it, but your reason is good"],
+  ["I have no strong feelings", 6, "I may lean one way, but not by much"],
+  ["I am indifferent", 9, "it does not move me one way or the other; formal"]
+ ],
+ "lines": [
+  ["you pick", "You pick the game today. I picked it yesterday."],
+  ["I am tired", "I am tired. Can we finish this tomorrow?"],
+  ["not right now", "Not right now, please. I am reading."],
+  ["surprise me", "You know which books I like, so surprise me!"],
+  ["I like both", "Soup or pasta? I like both!"],
+  ["I feel left out", "I feel left out when you two whisper."],
+  ["it’s up to you", "Red or green paint? It’s your room, so it’s up to you."],
+  ["please stop", "Please stop. I do not like being tickled."],
+  ["I need a break", "This puzzle is hard. I need a break."],
+  ["I don’t mind", "I don’t mind where we sit. Every seat is good."],
+  ["that hurt me", "You laughed at my drawing, and that hurt me."],
+  ["I don’t agree", "I don’t agree. I think the first plan was better."],
+  ["it’s not a big deal", "You spilled a little water. It’s not a big deal."],
+  ["I’d rather not say", "Who do I like best? I’d rather not say."],
+  ["this matters to me", "Please don’t joke about it. This matters to me."]
+ ],
+ "tip": "Say what you feel or what you want. Then nobody has to guess, and nobody gets hurt.",
+ "ten": ["you pick", "I like both", "I don’t mind", "it’s up to you", "surprise me", "not right now", "I need a break", "I don’t agree", "no, thank you", "that hurt me"]
+}

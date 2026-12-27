@@ -1,0 +1,38 @@
+{
+ "id": "i-cant",
+ "more": [
+  ["I don’t know how", 0, "nobody has shown me yet"],
+  ["I forgot how", 0, "I could do it before, but it slipped my mind"],
+  ["it is too heavy", 0, "I am not strong enough to lift it alone"],
+  ["can we do it together", 0, "with you beside me, it will be easier"],
+  ["it hurts when I try", 1, "my body tells me to stop"],
+  ["I’m not ready yet", 1, "I will do it, but I need to get set first"],
+  ["I have never tried it", 1, "this is all new to me"],
+  ["I don’t understand", 1, "the words or the steps are not clear to me"],
+  ["my hands are full", 2, "I am holding or doing something else"],
+  ["I’m out of ideas", 3, "I have thought hard, and nothing new comes"],
+  ["I have other plans", 3, "a kind no, for that time is already taken"],
+  ["it isn’t possible today", 4, "another day could work, so ask me again"],
+  ["I am unable to", 6, "a polite, formal way to say no"],
+  ["it is beyond me", 7, "it is harder than I can grasp just now"]
+ ],
+ "lines": [
+  ["show me how", "Show me how to tie my shoes, please."],
+  ["it is too heavy", "Please take the other end. It is too heavy for me."],
+  ["I can’t do it yet", "Swim a whole length? I can’t do it yet."],
+  ["I’m stuck on", "I’m stuck on number four. The rest is done."],
+  ["I forgot how", "I forgot how to play this game. What comes first?"],
+  ["I need more time", "I need more time. I am on the last page."],
+  ["stay with me", "It is dark in here. Please stay with me."],
+  ["my hands are full", "Could you get the door? My hands are full."],
+  ["let me try again", "Oops, I missed the ball. Let me try again!"],
+  ["I can’t reach", "I can’t reach the cup. It is on the top shelf."],
+  ["I have other plans", "Thanks for asking, but I have other plans on Sunday."],
+  ["I’m not ready yet", "Please don’t let go of my bike. I’m not ready yet."],
+  ["I’m nervous", "I’m nervous about singing in front of the class."],
+  ["where should I start", "This room is a mess. Where should I start?"],
+  ["I’d rather not", "I’d rather not hold the snake, but I will watch."]
+ ],
+ "tip": "Say what is in the way. Then someone can help you, or you can find another way.",
+ "ten": ["show me how", "please help me", "I will try", "I forgot how", "I can’t reach", "I’m nervous", "I am scared", "I feel shy", "I’d rather not", "no, thank you"]
+}

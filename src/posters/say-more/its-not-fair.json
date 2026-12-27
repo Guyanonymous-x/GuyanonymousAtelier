@@ -1,0 +1,41 @@
+{
+ "id": "its-not-fair",
+ "more": [
+  ["I had it first", 0, "I was using it, and you took it"],
+  ["please share", 0, "let me have some of it, or use it with me"],
+  ["I did not get any", 0, "the others have some, and I have none"],
+  ["let’s ask a grown-up", 0, "we cannot work it out by ourselves"],
+  ["I have waited a long time", 1, "others went ahead, and I am still here"],
+  ["that is cheating", 1, "you are not playing by the rules"],
+  ["you said I could", 1, "you told me yes, and now you say no"],
+  ["it was not my fault", 2, "something else made it go wrong"],
+  ["nobody asked me", 2, "you all decided, and I had no say"],
+  ["I worked hard for it", 2, "I did a lot, and I want it to count"],
+  ["can I have another chance", 2, "I would like to try one more time"],
+  ["please treat us the same", 3, "what one of us may do, the others may do too"],
+  ["you broke your promise", 3, "you gave me your word and did not keep it"],
+  ["that is too harsh", 5, "the punishment is bigger than the mistake"],
+  ["one-sided", 6, "only one person or team is heard or helped"],
+  ["undeserved", 7, "not earned, whether it is blame or praise"],
+  ["disproportionate", 10, "far too big or too small for what happened"]
+ ],
+ "lines": [
+  ["it is my turn", "You had the swing for a long time. Now it is my turn."],
+  ["please share", "You have all the blocks. Please share with us."],
+  ["you skipped me", "You gave everyone a sticker, but you skipped me."],
+  ["I was next", "I was next in line, but he stepped in front of me."],
+  ["I had it first", "Please give me back the ball. I had it first."],
+  ["can we take turns", "There is only one tablet. Can we take turns?"],
+  ["it was an accident", "I bumped your tower. It was an accident."],
+  ["please hear my side", "You heard Leo’s story. Now please hear my side."],
+  ["that is cheating", "You looked at my cards. That is cheating!"],
+  ["I am disappointed", "The trip was cancelled, and I am disappointed."],
+  ["nobody asked me", "The game was changed, and nobody asked me."],
+  ["could we vote", "We all want a different movie. Could we vote?"],
+  ["it was not my fault", "The bus was late, so it was not my fault."],
+  ["unequal", "Six players against four? The teams are unequal."],
+  ["I worked hard for it", "Please don’t throw out my model. I worked hard for it."]
+ ],
+ "tip": "Say three things: what happened, how you feel, and what would make it right.",
+ "ten": ["it is my turn", "please share", "I was next", "you skipped me", "I had it first", "I didn’t do it", "I am jealous", "unequal", "one-sided", "unjust"]
+}

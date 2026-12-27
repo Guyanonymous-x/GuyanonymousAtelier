@@ -44,6 +44,10 @@
         ].filter(([, , items]) => items)],
         // Dave, 27 December 2026: posters and lessons that help students say what they really mean
         ['saywell', 'Posters: say what you mean, and English idioms', [
+          ['Many ways to say one word', 'chart', REF11.items('ways')],
+          ['Many overused words on one poster', 'chart', REF11.items('quilts')],
+          ['Everyday phrases', 'chart', REF11.items('phrases')],
+          ['Word lists from A to Z', 'chart', REF11.items('letters')],
           ['English idioms: what they mean and where they come from', 'chart', REF11.items('idioms')],
           ['Describing words', 'chart', REF11.items('sayD')],
           ['Feelings', 'chart', REF11.items('sayF')],
@@ -135,6 +139,10 @@
       ['words', 'Words', [
         // Dave, 27 December 2026: "v1430 to v1445 look great and should be in the Words area too": the posters are the first group there
         ['wordposters', 'Word posters', [
+          ['Posters: many ways to say one word', 'chart', REF11.items('ways').replace(/\d+/g, '+$&')],
+          ['Posters: many overused words together', 'chart', REF11.items('quilts').replace(/\d+/g, '+$&')],
+          ['Posters: everyday phrases', 'chart', REF11.items('phrases').replace(/\d+/g, '+$&')],
+          ['Posters: word lists from A to Z', 'chart', REF11.items('letters').replace(/\d+/g, '+$&')],
           ['Posters: describing words', 'chart', REF11.items('sayD').replace(/\d+/g, '+$&')],
           ['Posters: feelings', 'chart', REF11.items('sayF').replace(/\d+/g, '+$&')],
           ['Posters: doing words', 'chart', REF11.items('sayV').replace(/\d+/g, '+$&')],
