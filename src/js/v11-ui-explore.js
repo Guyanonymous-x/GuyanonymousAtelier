@@ -224,7 +224,7 @@
     // A favourite, a settings file and a link all come through here: a step of their own. The last session is where the history begins
     {
       const apply = applySettings, last = restoreAutosave;
-      applySettings = function (data) { xplNote(); const out = apply(data); xplNote(); return out; };
+      applySettings = function (...all) { xplNote(); const out = apply(...all); xplNote(); return out; };
       restoreAutosave = function () { XPL.hold++; try { return last(); } finally { XPL.hold--; } };
     }
 

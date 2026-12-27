@@ -1,7 +1,7 @@
     // V11.3, student identity 4 of 5: signs that a student needs help now, and help lines by country. Every line was read on its own page on 2026-12-26: 988.ca, kidshelpphone.ca, hopeforwellness.ca, translifeline.org/hotline, youthline.ca, interligne.co, teljeunes.com, suicide.ca; 988lifeline.org/get-help/what-to-expect, thetrevorproject.org/get-help, lgbthotline.org/youth-talkline, childhelphotline.org, crisistextline.org, strongheartshelpline.org; nhs.uk, childline.org.uk, samaritans.org, giveusashout.org, switchboard.lgbt, mermaidsuk.org.uk; findahelpline.com, childhelplineinternational.org, befrienders.org, thetrevorproject.mx. Papyrus HOPELINE247 (UK) closed in September 2026: leave it out. LGBT YouthLine, Trans Lifeline, Mermaids and the choice "press 3" at 988 can change soon.
     REF11.make(1162, 'ref-student-help-now', 'Signs that a student needs help now',
       'For adults at school: what to look for, how soon to act, how to ask about suicide, what to do when home is not safe, and help lines for Canada, the United States, the United Kingdom and other countries.',
-      { group: 'identity', tags: 'cut', grades: 'K3 46 79 1012' },
+      { group: 'identity', tags: 'cut', grades: 'K3 46 79 1012', web: true },
       [['signs', 'Signs, and how soon to act'], ['talk', 'Asking and staying'], ['home', 'When home is not safe'], ['lines', 'Help lines'], ['cards', 'Cards to cut out, for every student']],
       [pSel('country', 'Help lines for', 'canada', [['canada', 'Canada'], ['states', 'United States'], ['kingdom', 'United Kingdom'], ['other', 'Another country']])],
       (K, get) => {

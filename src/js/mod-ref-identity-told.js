@@ -1,7 +1,7 @@
     // V11.3, student identity 1 of 5: a student tells a teacher about their identity. Our own words; the rules on names, consent and telling parents are on sheet 1161, with their sources and the day they were read.
     REF11.make(1159, 'ref-identity-told', 'When a student tells you who they are',
       'For teachers: what to say when a student tells you that they are gay, trans or questioning, what to keep private, what you cannot promise, and what to do in the days after.',
-      { group: 'identity', grades: 'K3 46 79 1012' },
+      { group: 'identity', grades: 'K3 46 79 1012', web: true },
       [['moment', 'In that moment'], ['privacy', 'Privacy: who may know'], ['after', 'The days after'], ['questions', 'Questions teachers ask'], ['card', 'Card for your desk drawer']],
       [],
       () => ({

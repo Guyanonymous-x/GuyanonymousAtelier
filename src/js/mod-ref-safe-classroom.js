@@ -1,7 +1,7 @@
     // V11.3, student identity 2 of 5: a classroom that is safe for everyone. Our own words. Nothing on these pages names a programme or an identity, except the last part, which is off until it is ticked.
     REF11.make(1160, 'ref-safe-classroom', 'A classroom that is safe for everyone',
       'Everyday habits that protect every student: names, groups, forms, and what to do when you hear an insult. With a checklist, and a page of class promises to hang up.',
-      { group: 'identity', tags: 'class', grades: 'K3 46 79 1012' },
+      { group: 'identity', tags: 'class', grades: 'K3 46 79 1012', web: true },
       [['habits', 'Everyday habits'], ['insult', 'When you hear an insult'], ['forms', 'Forms, lists and letters home'], ['check', 'Checklist: my room'], ['promises', 'Class promises to hang up'], ['why', 'Why it matters for LGBTQ+ students', false]],
       [],
       () => ({

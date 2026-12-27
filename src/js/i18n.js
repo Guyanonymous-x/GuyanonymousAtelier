@@ -321,7 +321,7 @@
       // An English text can also be the French or Spanish of another one ("Red" is Spanish for "Lattice"): it stays itself,
       // unless T has given it out as a translation
       const isEnglish = s => { const k = s.trim(); return (table('fr')[k] != null || table('es')[k] != null) && !outs.fr.has(k) && !outs.es.has(k); };
-      function srcOf(s) { return isEnglish(s) ? s : english(s) || s; }
+      function srcOf(s) { return isEnglish(s) || !/\p{L}/u.test(s) ? s : english(s) || s; } // V11.5: a number is never taken for a translation (911 is the Spanish of "Operator" on one sheet)
       function trText(node) {
         const now = node.nodeValue;
         let r = textRec.get(node);

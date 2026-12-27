@@ -358,10 +358,10 @@
         else target[k] = v;
       });
     }
-    function applySettings(data) {
+    function applySettings(data, keepLang) {
       if (!data || !data.state) throw new Error('This file has no Atelier settings in it.');
       upgradeSettings(data);
-      if (data.lang && data.lang !== I18N.menu) setAppLang(data.lang);
+      if (data.lang && data.lang !== I18N.menu && !keepLang) setAppLang(data.lang);
       // 1. controls first, through their own handlers, so dependent state is rebuilt the same way as by hand
       Object.entries(data.controls || {}).forEach(([id, val]) => {
         const el = document.getElementById(id);
@@ -420,7 +420,8 @@
       let raw = null;
       try { raw = localStorage.getItem(AUTOSAVE_KEY); } catch (e) { return; }
       if (!raw || /[?&]fresh\b/.test(location.search || '')) return;
-      try { applySettings(JSON.parse(raw)); LIB_UI.opened = true; showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
+      // V11.5: a language in the address (?lang=fr) counts more than the one of the last visit
+      try { applySettings(JSON.parse(raw), /[?&]lang=(en-US|en-GB|en|fr|es)\b/.test(location.search || '')); LIB_UI.opened = true; showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
       catch (err) { console.error('Autosave could not be restored', err); try { localStorage.removeItem(AUTOSAVE_KEY); } catch (e) { /* ignore */ } }
     }
 

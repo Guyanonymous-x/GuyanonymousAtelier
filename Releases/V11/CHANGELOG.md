@@ -1,6 +1,16 @@
-# Guy's Atelier v11.4: changes
+# Guy's Atelier v11.5: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## The LGBTQ+ sheets are normal web pages on screen
+- Sheets 1159 to 1162 now work like 1163 and 1164: read, select and copy right away. They print as before.
+- Web addresses in the text, for example beside the help lines, open in a new browser tab. The number of another sheet opens that sheet.
+
+## Corrected
+- Sheet 1163 on screen: a line in Spanish showed a piece of code after "Kids Help Phone", and the title "Jeunesse, J’écoute" was missing in French and Spanish.
+- A link with a language in it (`?lang=fr`, `?lang=es`) now opens in that language, also when another one was used at the last visit.
+
+# v11.4
 
 ## SOGI 123: links to its guides and teacher resources (sheet 1164)
 - In School > Reference, group "LGBTQ+ students: support and safety", next to sheets 1159 to 1163.

@@ -230,5 +230,5 @@
         params.forEach(p => { if (p.hides) { p.show = P => { try { const L = wake(M); run(M, P); let n1 = L.nodes[params.indexOf(p)]; for (; n1; n1 = n1.parentElement) if (n1.hidden || n1.style.display === 'none') return false; } catch (e) { /* shown */ } return true; }; } });
         defTemplate(n, id, name, cat, desc, params, (g, P, A, i, X) => sheet(M, g, P, A, i, X), Object.assign({ model: true, pages: P => { try { return run(M, P).pages.length; } catch (e) { console.error(e); return 1; } } }, extra, { page: Object.assign({ page: 'Letter' }, extra.page) }));
       }
-      return { make, MODELS, run, wake };
+      return { numbers: number10, make, MODELS, run, wake };
     })();

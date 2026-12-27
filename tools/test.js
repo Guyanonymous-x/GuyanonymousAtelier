@@ -52,6 +52,8 @@ const sandbox = {
 };
 sandbox.window = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
 const ctx = vm.createContext(sandbox);
+// Names looked up in a sandbox take a slow detour that a browser does not have; as constants of the script they are found at once (the same objects)
+vm.runInContext(['Math', 'Object', 'Array', 'Number', 'String', 'Map', 'Set', 'JSON', 'Int32Array', 'Uint8Array', 'Float32Array', 'Float64Array'].map(name => `const ${name} = globalThis.${name};`).join(' '), ctx);
 try { vm.runInContext(m[1], ctx, { filename: 'app.js' }); }
 catch (e) { console.error('script failed to load:', e.stack); process.exit(1); }
 const run = src => vm.runInContext(src, ctx);
