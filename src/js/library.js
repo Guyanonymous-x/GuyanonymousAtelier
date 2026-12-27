@@ -42,6 +42,13 @@
           ['Canada and winter (K to 12)', 'guide', REF11.items('wordsH')],
           ['Patterns and drawing (K to 12)', 'guide', REF11.items('wordsI')],
         ].filter(([, , items]) => items)],
+        // Dave, 27 December 2026: posters and lessons that help students say what they really mean
+        ['saywell', 'Say what you really mean: posters', [
+          ['Describing words', 'chart', REF11.items('sayD')],
+          ['Feelings', 'chart', REF11.items('sayF')],
+          ['Doing words', 'chart', REF11.items('sayV')],
+          ['Talking and joining', 'chart', REF11.items('sayP')],
+        ]],
         ['maps', 'Maps, history & the world', [
           ['Maps to print and label', 'chart', '388 389 390 391 392 393 395 396 404 405'],
           ['Map making and projections', 'blank', '123 255 256 257 299 394 934 975'],
@@ -138,7 +145,8 @@
           ['Patterns and drawing', 'guide', REF11.items('fullI')],
         ].filter(([, , items]) => items)],
         // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
-        ['wordplay', 'Word puzzles, games and makers', [
+        ['wordplay', 'Word posters, puzzles, games and makers', [
+          ['Posters: say what you really mean', 'chart', ['sayD', 'sayF', 'sayV', 'sayP'].map(REF11.items).join(' ').replace(/\d+/g, '+$&')],
           ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
           ['Word games to play', 'game', '+320 +339 +263 +267 +916'],
           ['Word cards and word makers', 'make', '+337 +336 +984 +319 +322 +160 +498 +940'],

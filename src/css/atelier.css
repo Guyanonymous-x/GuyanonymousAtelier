@@ -363,6 +363,14 @@
     #sheet-web .sw-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); gap: 0.8em; margin: 0 0 1em; }
     #sheet-web .sw-card { border: 1px solid #17233b; border-radius: 8px; padding: 0.7em 1em; }
     #sheet-web .sw-card h3 { margin-top: 0; }
+    #sheet-web .sw-says { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19em), 1fr)); gap: 0.9em; margin: 0 0 1.2em; align-items: start; }
+    #sheet-web .sw-say { border: 2px solid var(--ink); border-radius: 10px; background: var(--tint); overflow: hidden; }
+    #sheet-web .sw-say h3 { margin: 0; padding: 0.45em 0.8em; background: var(--ink); color: #fff; }
+    #sheet-web .sw-say dl { margin: 0; padding: 0.6em 0.9em 0.8em; }
+    #sheet-web .sw-say dt { display: flex; justify-content: space-between; gap: 0.6em; font-weight: 700; font-size: 1.12em; color: var(--ink); margin-top: 0.45em; }
+    #sheet-web .sw-say dt:first-child { margin-top: 0; }
+    #sheet-web .sw-say dd { margin: 0; }
+    #sheet-web .sw-grade { font-weight: 400; font-size: 0.8em; color: #44506a; }
     #sheet-web .sw-ticks { list-style: none; padding-left: 0; }
     #sheet-web .sw-ticks label { display: flex; gap: 0.6em; align-items: flex-start; cursor: pointer; font: inherit; color: inherit; margin: 0; }
     #sheet-web .sw-ticks input { width: 1.15em; height: 1.15em; margin: 0.2em 0 0; flex: none; accent-color: #0b4fb3; }
