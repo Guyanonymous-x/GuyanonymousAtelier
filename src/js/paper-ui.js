@@ -287,10 +287,10 @@
 
     // Called by setStudioMode
     function applyPaperModeUI(on) {
-      const ids = ['paper-controls-panel', 'btn-braille'];
+      const ids = ['paper-controls-panel'];
       ids.forEach(id => document.getElementById(id)?.classList.toggle('hidden', !on));
       ['drafting-panel', 'ink-panel', 'tessellation-panel'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
-      ['btn-play-pause', 'btn-complete-all', 'btn-make'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
+      ['btn-play-pause', 'btn-complete-all'].forEach(id => document.getElementById(id)?.classList.toggle('hidden', on));
       if (canvas) canvas.style.cursor = on ? 'grab' : '';
       syncNotesBars();   // V8.1: the notes toolbar shows in Paper & Templates only
       if (!on) { setText('hud-l1', 'Scale:'); setText('hud-l2', 'Angle/δ:'); setText('hud-l3', 'Metric/Ratio:'); setText('hud-l4', 'Mode Info:'); return; }
@@ -427,8 +427,8 @@
       let raw = null;
       try { raw = localStorage.getItem(AUTOSAVE_KEY); } catch (e) { return; }
       if (!raw || /[?&]fresh\b/.test(location.search || '')) return;
-      // V11.5: a language in the address (?lang=fr) counts more than the one of the last visit
-      try { applySettings(JSON.parse(raw), /[?&]lang=(en-US|en-GB|en|fr|es)\b/.test(location.search || '')); LIB_UI.opened = true; showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
+      // the language is not taken from here: it has its own box (store.js), or stands in the address (?lang=fr)
+      try { applySettings(JSON.parse(raw), true); LIB_UI.opened = true; showToast('Welcome back: your last session was restored. (Add ?fresh to the address to start clean.)'); }
       catch (err) { console.error('Autosave could not be restored', err); try { localStorage.removeItem(AUTOSAVE_KEY); } catch (e) { /* ignore */ } }
     }
 

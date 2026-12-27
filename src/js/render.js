@@ -181,6 +181,7 @@
 
     function updateHUD() {
       const fbEl = document.getElementById('practice-feedback');
+      OUTPUTS.sync();
       if (typeof requestRedraw === 'function') requestRedraw();
       if (state.mode === 'paper') { paperHUD(); return; }
 

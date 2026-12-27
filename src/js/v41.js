@@ -514,7 +514,7 @@
       on('btn-colouring', openColouringDialog);
       on('btn-step-sheets', openStepSheetDialog);
       on('btn-make', openMakeDialog);
-      v11Start();
+      v11Start(); OUTPUTS.start();
       on('btn-share', openShareDialog);
       on('btn-compare', () => { if (!isPlateMode()) { showToast('Comparison works on the plates.'); return; } toggleCompare(); });
       syncComparePanel(true);
