@@ -1,0 +1,146 @@
+    // Punctuation, step 12: marks that people invented in modern times, from the irony mark of 1841 to the ElRey mark of 2013, grades 3 to 12 (Dave, 27 December 2026: "the non standard ones are meant to be more fun").
+    // Written in our own words; the facts were compared with Wikipedia (Irony punctuation, Interrobang, Hervé Bazin, Punctuation), shadycharacters.co.uk, mcsweeneys.net, transblawg.co.uk, designobserver.com and abcnews.go.com.
+    REF11.make(1176, 'punct-modern', 'Punctuation 12: modern attempts',
+      'The interrobang, marks for irony, love, doubt and joy, and other signs that people invented: what they say, who made them, how to say the same with everyday marks, a mark of your own and a class vote.',
+      { group: 'punct', tags: 'class', grades: 'K3 46 79 1012', web: true },
+      [['lesson', 'Instruction sheet'], ['three', 'Practice: grades 3 to 6'], ['seven', 'Practice: grades 7 to 12'], ['play', 'Just for fun'], ['answers', 'Answers']],
+      [],
+      K => {
+        const { en, mark, trace } = PUNCT;
+        // i18n-skip-start
+        const SAY = {
+          bang: en('You painted the dog blue'), tree: en('What a clever idea'), tail: en('Another meeting, how lovely'), psi: en('I just love cold soup'), snark: en('Nice parking'), love: en('Good night, little brother'), sure: en('I locked the door'), order: en('Shoes off at the door'),
+          cheer: en('Welcome home, Amira'), doubt: en('It might be a turtle'), ask: en(['Is that you', 'I hear steps']), shout: en(['What a goal', 'the crowd roared']), elrey: en('See you on Friday'), smile: en('That is fine')
+        };
+        const EVERY = [['bang', 'You painted the dog blue?!'], ['love', 'Good night, my dear little brother.'], ['doubt', 'I am not sure, but it might be a turtle.'], ['order', 'Shoes off at the door!'], ['psi', 'I really do not like cold soup.']].map(([key, words]) => [SAY[key], en(words)]);
+        const SIGNS = { bang: 'interrobang', love: 'love', doubt: 'doubt', order: 'authority', psi: 'psi' }, ORDER = ['bang', 'love', 'doubt', 'order', 'psi'];
+        const FIT = [['You ate the whole cake', 'interrobang'], ['Grandma, I miss you', 'love'], ['Everybody off the ice', 'authority'], ['Welcome to our new neighbours', 'acclaim'], ['I think the answer is 12', 'doubt'], ['Wonderful, it is raining on our picnic again', 'psi'], ['Thanks for the book', 'elrey']].map(([words, name]) => [en(words), name]);
+        const TELL = [['You ate the whole cake', 'You ate the whole cake?!'], ['Grandma, I miss you', 'Grandma, I miss you so much.'], ['I think the answer is 12', 'I am not sure, but I think the answer is 12.'], ['Wonderful, it is raining on our picnic again', 'Oh no, it is raining on our picnic again.']].map(en);
+        const SAME = en('You came early'), MOODS = ['interrobang', 'love', 'doubt', 'psi', 'acclaim', 'authority'];
+        const MIDDLE = [['Is anybody home {10} we brought soup', 'askcomma', 'Is anybody home? We brought soup.'], ['What a catch {10} and in the last minute', 'shoutcomma', 'What a catch, and in the last minute!'], ['Do you like it {10} I painted it myself', 'askcomma', 'Do you like it? I painted it myself.']].map(([words, name, done]) => [en(words), name, en(done)]);
+        const JOKE = en(['Great idea, let us all wear shorts in January.', 'Great idea, let us all wear shorts in January. My knees can hardly wait to turn blue.']);
+        const CHAT = [['Kim', 'I cooked dinner tonight', 'acclaim'], ['Leo', 'You cooked', 'interrobang'], ['Kim', 'It is beet soup with beet bread', 'certitude'], ['Leo', 'I have always dreamed of beet bread', 'psi'], ['Kim', 'You will eat it', 'authority'], ['Leo', 'It smells quite good', 'doubt'], ['Kim', 'There is cake after the soup', 'elrey'], ['Leo', 'You are the best cook in the world', 'love']].map(([who, words, name]) => [en(who), en(words), name]);
+        const room = tall => ({ tall, pic: () => '', web: { svg: '<svg viewBox="0 0 100 100" aria-hidden="true"></svg>', tall } }), order = [3.6, 4.3, 4.3, 6.8], calm = { bold: false }, big = 12, LOOK = ['interrobang', 'love', 'authority', 'acclaim', 'doubt', 'certitude', 'psi', 'elrey'];
+        // i18n-skip-end
+        const HEAD = ['The mark', 'What it says', 'For example', 'Its story'], one = (sign, name) => [mark(sign, big), name], say = (words, sign) => [words, mark(sign, 8)];
+        const MEANS = { interrobang: 'a surprised question', love: 'love', authority: 'an order', acclaim: 'a cheer or a welcome', doubt: 'doubt', certitude: 'being sure', psi: 'irony', elrey: 'a little joy' };
+        const CLAIMS = ['The interrobang was the idea of a man who worked in advertising.', 'The snark mark was made in London in the 1580s.', 'The six marks of Hervé Bazin are official in French.', 'The question comma has its own key on Canadian keyboards.', 'A newspaper in Belgium printed an irony mark in 1841.'];
+        return {
+          lesson: ['Marks that people invented',
+            ['note', ['**Almost nobody will recognize these marks, and that includes most teachers.** Use them for fun, in art and in secret notes.', 'In schoolwork, use the everyday marks. If you want to show an invented one, explain it the first time.']],
+            ['p', 'A written sentence has no voice and no face. Is it a joke? Is it a shout of joy? Again and again, people have invented new marks to show it.'],
+            ['h', 'A question that cannot believe it'],
+            ['table', HEAD, order, [
+              [one('interrobang', '**interrobang**'), 'I ask, and I am amazed. It is a question mark and an exclamation mark in one.', say(SAY.bang, 'interrobang'), 'Martin K. Speckter, the head of an advertising agency in New York, had the idea in 1962. Some typewriters of the 1960s and 1970s could write it. It is the most successful mark on this sheet.'],
+            ], calm],
+            ['h', 'Why did these marks not catch on?'],
+            ['dots', ['Most keyboards and typefaces do not have them.', 'A mark helps only if the reader knows it, and at first nobody does.', 'Words, everyday marks and emojis already do most of the work.']],
+            ['small', 'In French, the interrobang is also called **point exclarrogatif**. Spanish has marks at both ends of a sentence, so a Spanish interrobang needs an upside-down twin at the start. Many writers simply mix the two everyday marks.'],
+            ['page'],
+            ['h', 'Marks for irony'],
+            ['p', 'Irony means: I say one thing, but I mean something else, often the opposite. The voice shows it. On paper it is easy to miss.'],
+            ['table', HEAD, order, [
+              [one('jobard', '**irony mark of 1841**'), 'Careful, I do not mean this.', say(SAY.tree, 'jobard'), 'Marcellin Jobard printed it in his newspaper in Brussels. It looks like an arrow or a small tree.'],
+              [one('brahm', '**irony mark of 1899**'), 'This is irony.', say(SAY.tail, 'brahm'), 'The French poet Alcanter de Brahm proposed it. It looks like a question mark that has turned around and swings a whip.'],
+              [one('snark', '**snark mark**'), 'This is irony, and you should hear it in my voice.', say(SAY.snark, 'snark'), 'Choz Cunningham, who makes typefaces, proposed it in 2006. Its great advantage: almost every keyboard has a period and a tilde.'],
+            ], calm],
+            ['small', 'There is one more. In 2010, a company in Michigan sold the SarcMark for sarcasm: a dot inside a swirl. That sign is protected, so it is only described here.'],
+            ['h', 'Check what you read'],
+            ['note', ['A popular picture on the internet says that the snark mark was made in London in the 1580s. That is wrong. It was proposed in 2006. In the 1580s, a printer in London used another mark: the question mark turned around, for questions that need no answer.', 'Somebody probably mixed up the two, and many people copied the picture. **Before you pass on a fact, look for a second source that did not copy the first.**']],
+            ['page'],
+            ['h', 'Six marks by one writer'],
+            ['p', 'In 1966, the French writer Hervé Bazin wrote a playful book on spelling. In it, he gave the French language six new marks. They all stand on a dot, like the exclamation mark.'],
+            ['table', HEAD, order, [
+              [one('love', '**love point**'), 'I say this with love.', say(SAY.love, 'love'), 'Two question marks look at each other and make a heart.'],
+              [one('certitude', '**conviction point**'), 'I am sure of it.', say(SAY.sure, 'certitude'), 'It is an exclamation mark with a bar across. It is also called the point of certitude.'],
+              [one('authority', '**authority point**'), 'This is an order, or the word of an expert.', say(SAY.order, 'authority'), 'A small roof covers the exclamation mark, like a sunshade over a king.'],
+              [one('acclaim', '**acclamation point**'), 'Hooray! Welcome! Bravo!', say(SAY.cheer, 'acclaim'), 'Two strokes open like two arms or two little flags.'],
+              [one('doubt', '**doubt point**'), 'I am not sure at all.', say(SAY.doubt, 'doubt'), 'It is a question mark that zigzags, because it cannot decide.'],
+              [one('psi', '**irony point**'), 'I mean the opposite.', say(SAY.psi, 'psi'), 'It is the Greek letter psi on a dot. It looks a little like an arrow in a bow.'],
+            ], calm],
+            ['page'],
+            ['h', 'Marks between two marks'],
+            ['table', HEAD, order, [
+              [one('askcomma', '**question comma**'), 'I ask, but my sentence goes on.', [SAY.ask[0], mark('askcomma', 8), SAY.ask[1]], 'Three inventors from the United States, Leonard Storch among them, asked for a patent on this mark and the next one. The application was published in 1992. It went on only in Canada and ended there in 1995.'],
+              [one('shoutcomma', '**exclamation comma**'), 'I shout, but my sentence goes on.', [SAY.shout[0], mark('shoutcomma', 8), SAY.shout[1]], 'It is the twin of the question comma: a comma stands where the dot would be.'],
+              [one('elrey', '**ElRey mark**'), 'I am glad, but I am not shouting.', say(SAY.elrey, 'elrey'), 'Ellen Susan proposed it in 2013 for friendly messages. It has a dot at the top and a dot at the bottom.'],
+              [one('friendly', '**friendly period**'), 'This is a period, but I am not angry.', say(SAY.smile, 'friendly'), 'The writer Courtenay Hameister asked for it in a funny open letter in 2010: a wide dot with a small smile.'],
+            ], calm],
+            ['h', 'Say it with everyday marks'],
+            ['p', 'You never need these marks. The right word does the same job, and everybody understands it.'],
+            ['table', ['With an invented mark', '', 'With everyday marks'], [6, 1.6, 8], ORDER.map((key, at) => [EVERY[at][0], mark(SIGNS[key], 7), EVERY[at][1]]), calm],
+          ],
+          three: ['What does this mark say?',
+            ['h', 'A. Read the marks'],
+            ['p', 'Write what each mark says. Choose from: a cheer or a welcome, a little joy, a surprised question, an order, being sure, doubt, irony, love.'],
+            ['table', ['', 'Sign', 'It says', '', 'Sign', 'It says'], [1.2, 3, 6.8, 1.2, 3, 6.8], [0, 1, 2, 3].map(at => [`${at + 1}`, mark(LOOK[at], 13), '', `${at + 5}`, mark(LOOK[at + 4], 13), ''])],
+            ['h', 'B. Which mark fits?'],
+            ['p', 'Draw the mark that fits best. Then read the sentence aloud so that everybody can hear the mark.'],
+            ['table', ['The message', 'Your mark'], [10, 3], FIT.map(([words]) => [words, '']), { bold: false, size: 1.4 }],
+            ['page'],
+            ['h', 'C. Now without the new marks'],
+            ['p', 'Write each message with everyday marks. You may add or change words. A reader who does not know the new marks must understand you.'],
+            ...TELL.map(([words], at) => ['lines', 1, `${at + 1}. ${words}`]),
+            ['h', 'D. Draw them'],
+            ['p', 'Go over the pale signs. Then draw one of your own in the empty space.'],
+            ['table', null, [4, 9, 4], [['interrobang', '**interrobang**'], ['love', '**love point**'], ['acclaim', '**acclamation point**'], ['doubt', '**doubt point**']].map(([sign, name]) => [name, trace(sign, 21, 3), room(21)])],
+          ],
+          seven: ['One message, many moods',
+            ['h', 'A. The same words, another mark'],
+            ['p', 'A friend writes this to you, each time with another mark. What does your friend mean?'],
+            ['note', SAME],
+            ['table', ['', 'The mark', 'What your friend means'], [1, 2.4, 11], MOODS.map((name, at) => [`${at + 1}`, mark(name, 12), ''])],
+            ['h', 'B. A mark in the middle'],
+            ['p', 'Draw a question comma or an exclamation comma in the gap. Then write the message with everyday marks.'],
+            ...MIDDLE.flatMap(([words], at) => [['p', `**${at + 1}.** ${words}`], ['lines', 1]]),
+            ['page'],
+            ['h', 'C. Irony without a mark'],
+            ['p', 'Some readers will take this message seriously. Add a few words so that everybody sees the joke. Do not use a special mark.'],
+            ['p', JOKE[0]], ['lines', 2],
+            ['h', 'D. True or false?'],
+            ['p', 'Use the instruction sheet. If a sentence is false, write what is right.'],
+            ['table', ['The claim', 'True or false? What is right?'], [1, 1], CLAIMS.map(words => [words, '']), { bold: false, size: 1.1 }],
+            ['h', 'E. Think about it'],
+            ['lines', 3, 'An emoji can do the job of an irony mark. What can it do better? Where can you not use it?'],
+            ['lines', 3, 'Which of these marks deserves a place on every keyboard? Give two reasons.'],
+          ],
+          play: ['Just for fun',
+            ['h', 'A. Dinner tonight'],
+            ['p', 'Kim and Leo use many of the new marks. Act out the messages with a partner. Your voice and your face must show every mark.'],
+            ['table', null, [2, 10, 2.4], CHAT.map(([who, words, name]) => [who, words, mark(name, 10)]), { bold: false, size: 1.15 }],
+            ['lines', 3, 'What does Leo really think about beet bread? How do you know?'],
+            ['page'],
+            ['h', 'B. Invent your own mark'],
+            ['p', 'What is missing on our keyboards? A mark for a whisper? For a yawn? For “I am only a little sorry”? Invent it.'],
+            ['table', ['First ideas', 'My mark, large and clear'], [1, 1], [[room(52), room(52)]]],
+            ['fields', 1, ['Its name:', 'Use it when:', 'Do not use it when:', 'First example:', 'Second example:', 'The same with everyday marks:']],
+            ['ticks', ['I can draw it in one second.', 'It does not look like another mark.', 'It does a job that no other mark does.', 'A friend understood my examples.'], 2],
+            ['page'],
+            ['h', 'C. The class votes'],
+            ['steps', ['Hang up all the new marks with their names and rules.', 'Everybody has one minute to speak for their mark.', 'Give each mark points from 1 to 5 for each question in the table.', 'Everybody has one vote for the best mark, but not for their own.', 'The class uses the winner for one week. Then you decide: Does it stay?']],
+            ['table', ['No.', 'Name of the mark', 'Easy to draw?', 'Easy to understand?', 'Useful?', 'Votes'], [1.3, 5, 2.6, 3.4, 2.6, 2.4], [1, 2, 3, 4, 5, 6, 7, 8].map(at => [`${at}`, '', '', '', '', '']), { size: 1.05 }],
+            ['lines', 2, 'After one week: What did we learn about new marks?'],
+          ],
+          answers: ['Answers: modern attempts',
+            ['h', 'Grades 3 to 6'],
+            ['p', '**A. What the marks say**'],
+            ['table', null, [1, 1, 1, 1], [0, 4].map(from => LOOK.slice(from, from + 4).map((name, at) => [mark(name, 9), `${from + at + 1}`, MEANS[name]])), calm],
+            ['p', '**B. The mark that fits**'],
+            ['table', null, [8, 2], FIT.map(([words, name]) => [words, mark(name, 7)]), calm],
+            ['small', 'Other marks can fit too. If you can explain the mood, your mark is right.'],
+            ['p', '**C. With everyday marks, for example**'], ['steps', TELL.map(([, words]) => words)],
+            ['page'],
+            ['h', 'Grades 7 to 12'],
+            ['p', '**A. What your friend means, for example**'],
+            ['steps', ['I am amazed that you came so early. How is that possible?', 'You came early, and that was sweet of you.', 'I think that you came early, but I am not certain.', 'You came late again.', 'Hooray, you are here already!', 'You came early. That is a fact, and I do not want to discuss it.']],
+            ['p', '**B. A mark in the middle**'],
+            ['table', null, [2, 12], MIDDLE.map(([, name, words]) => [mark(name, 8), words]), calm],
+            ['p', '**C. The joke is clear, for example**'], ['p', JOKE[1]],
+            ['p', '**D. True or false**'],
+            ['steps', ['**True.** Martin K. Speckter was the head of an advertising agency.', '**False.** It was proposed in 2006. The printer in London had another mark.', '**False.** They were a playful proposal in a book.', '**False.** The question comma never came into general use, and the patent application ended in 1995.', '**True.** Marcellin Jobard printed it in his newspaper.']],
+            ['p', '**E.** For example: an emoji shows a face, and most people know it. But it looks different on every device, and it does not belong in an essay, a report or a law.'],
+            ['h', 'Just for fun'],
+            ['p', '**A.** Leo does not like beet bread at all. The irony point after his words says that he means the opposite. Later he is not sure, and in the end he is only nice to Kim. Or is it the cake?'],
+          ],
+        };
+      });

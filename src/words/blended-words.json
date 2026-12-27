@@ -1,0 +1,915 @@
+{
+ "id": "blended-words",
+ "title": "Blended Words and Words from Places",
+ "shelf": "D",
+ "inspiredBy": "our own",
+ "intro": "Squish breakfast and lunch together and you get brunch. Name a cheese after the English village where it was made and you get cheddar. This list has two kinds of word-stories: blended words (two words squeezed into one) and words that began as the names of places.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "brunch",
+    "pos": "noun",
+    "def": "A late morning meal: breakfast and lunch together.",
+    "ex": "On Sunday, we have pancakes for brunch.",
+    "say": "",
+    "note": "A blend of breakfast and lunch, first used by British students in the 1890s.",
+    "themes": [
+     "blend",
+     "food"
+    ]
+   },
+   {
+    "w": "smog",
+    "pos": "noun",
+    "def": "Dirty, smoky air that hangs over a city.",
+    "ex": "The smog made the sky look brown.",
+    "say": "",
+    "note": "A blend of smoke and fog.",
+    "themes": [
+     "blend",
+     "weather"
+    ]
+   },
+   {
+    "w": "spork",
+    "pos": "noun",
+    "def": "A spoon and fork in one.",
+    "ex": "I ate my noodles with a spork.",
+    "say": "",
+    "note": "A blend of spoon and fork.",
+    "themes": [
+     "blend",
+     "kitchen"
+    ]
+   },
+   {
+    "w": "skort",
+    "pos": "noun",
+    "def": "Shorts that look like a skirt.",
+    "ex": "Maya wore her skort to the park.",
+    "say": "",
+    "note": "A blend of skirt and shorts.",
+    "themes": [
+     "blend",
+     "clothing"
+    ]
+   },
+   {
+    "w": "cheddar",
+    "pos": "noun",
+    "def": "A firm, tasty cheese, often orange or white.",
+    "ex": "I like cheddar on my crackers.",
+    "say": "CHED-er",
+    "note": "Named after Cheddar, a village in England.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "hamburger",
+    "pos": "noun",
+    "def": "A cooked patty of ground meat in a bun.",
+    "ex": "Dad grilled hamburgers at the lake.",
+    "say": "",
+    "note": "Named after Hamburg, a city in Germany.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "tangerine",
+    "pos": "noun",
+    "def": "A small, sweet orange that is easy to peel.",
+    "ex": "I found a tangerine in my stocking.",
+    "say": "TAN-juh-reen",
+    "note": "Named after Tangier, a city in Morocco.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "denim",
+    "pos": "noun",
+    "def": "Strong cotton cloth, often blue.",
+    "ex": "My jacket is made of denim.",
+    "say": "DEN-im",
+    "note": "From the French \"de Nîmes\", meaning \"from Nîmes\", a town in France.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "jeans",
+    "pos": "noun",
+    "def": "Pants made of denim.",
+    "ex": "I tore a hole in my jeans.",
+    "say": "",
+    "note": "From Genoa, a city in Italy, where a sturdy cloth was made.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "turkey",
+    "pos": "noun",
+    "def": "A large bird often cooked for Thanksgiving.",
+    "ex": "We had turkey for Thanksgiving dinner.",
+    "say": "",
+    "note": "English traders mixed it up with a bird that came through the country of Turkey, and the name stuck.",
+    "themes": [
+     "place",
+     "food",
+     "animals"
+    ]
+   },
+   {
+    "w": "cantaloupe",
+    "pos": "noun",
+    "def": "A round melon with orange fruit inside.",
+    "ex": "We had cantaloupe for breakfast.",
+    "say": "KAN-tuh-lope",
+    "note": "Named after Cantalupo, a place near Rome, Italy.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "Chihuahua",
+    "pos": "noun",
+    "def": "A very small dog with big ears.",
+    "ex": "The Chihuahua fit in Grandma's bag.",
+    "say": "chih-WAH-wah",
+    "note": "Named after Chihuahua, a state in Mexico.",
+    "themes": [
+     "place",
+     "animals"
+    ]
+   },
+   {
+    "w": "Dalmatian",
+    "pos": "noun",
+    "def": "A white dog with black spots.",
+    "ex": "The Dalmatian rode on the fire truck.",
+    "say": "dal-MAY-shun",
+    "note": "Named after Dalmatia, a coastal region of Croatia.",
+    "themes": [
+     "place",
+     "animals"
+    ]
+   },
+   {
+    "w": "Labrador",
+    "pos": "noun",
+    "def": "A big, friendly dog, often black, yellow or brown.",
+    "ex": "Our Labrador loves to swim.",
+    "say": "LAB-ruh-dor",
+    "note": "Named after Labrador, in Canada. The breed came from water dogs of Newfoundland.",
+    "themes": [
+     "place",
+     "animals",
+     "canada"
+    ]
+   },
+   {
+    "w": "Newfoundland",
+    "pos": "noun",
+    "def": "A huge, strong, gentle dog that loves water.",
+    "ex": "The Newfoundland pulled the boy back to shore.",
+    "say": "NOO-fun-lund",
+    "note": "Named after Newfoundland, where fishers used the dogs to haul nets.",
+    "themes": [
+     "place",
+     "animals",
+     "canada"
+    ]
+   },
+   {
+    "w": "Muskoka chair",
+    "pos": "noun",
+    "def": "A wooden lawn chair with a slanted back and wide arms.",
+    "ex": "Grandpa sat in his Muskoka chair by the lake.",
+    "say": "mus-KOH-kuh",
+    "note": "Named after Muskoka, a cottage region in Ontario. In the United States it is called an Adirondack chair.",
+    "themes": [
+     "place",
+     "canada"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "motel",
+    "pos": "noun",
+    "def": "A roadside hotel where you park near your room.",
+    "ex": "We stayed at a motel on the way to the Rockies.",
+    "say": "moh-TEL",
+    "note": "A blend of motor and hotel, from the 1920s.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "emoticon",
+    "pos": "noun",
+    "def": "A little face made from keyboard symbols to show a feeling.",
+    "ex": "She ended her message with a smiling emoticon.",
+    "say": "ih-MOH-tih-kon",
+    "note": "A blend of emotion and icon.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "podcast",
+    "pos": "noun",
+    "def": "A recorded audio show you can download and listen to.",
+    "ex": "We listened to a science podcast in the car.",
+    "say": "",
+    "note": "A blend of iPod and broadcast, from 2004.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "moped",
+    "pos": "noun",
+    "def": "A small motorbike that can also be pedalled.",
+    "ex": "He rode his moped to work.",
+    "say": "MOH-ped",
+    "note": "A blend of motor and pedal, from Swedish.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "glamping",
+    "pos": "noun",
+    "def": "Camping with comforts such as real beds and electricity.",
+    "ex": "Our glamping tent had a wood stove and a rug.",
+    "say": "",
+    "note": "A blend of glamorous and camping.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "staycation",
+    "pos": "noun",
+    "def": "A holiday spent at home or close to home.",
+    "ex": "This summer we had a staycation and explored our own city.",
+    "say": "",
+    "note": "A blend of stay and vacation.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "hangry",
+    "pos": "adjective",
+    "def": "Grumpy because you are hungry.",
+    "ex": "I get hangry if I skip lunch.",
+    "say": "",
+    "note": "A blend of hungry and angry.",
+    "themes": [
+     "blend",
+     "feelings"
+    ]
+   },
+   {
+    "w": "Labradoodle",
+    "pos": "noun",
+    "def": "A dog that is part Labrador and part poodle.",
+    "ex": "Our Labradoodle has curly golden fur.",
+    "say": "",
+    "note": "A blend of Labrador and poodle; the breed began in Australia in the 1980s.",
+    "themes": [
+     "blend",
+     "animals"
+    ]
+   },
+   {
+    "w": "Franglais",
+    "pos": "noun",
+    "def": "A playful mix of French and English.",
+    "ex": "\"Je suis tired\" is a bit of Franglais.",
+    "say": "frahn-GLAY",
+    "note": "A blend of the French words français and anglais.",
+    "themes": [
+     "blend",
+     "canada",
+     "languages"
+    ]
+   },
+   {
+    "w": "marathon",
+    "pos": "noun",
+    "def": "A running race of about 42 kilometres.",
+    "ex": "Aunt Priya ran the Ottawa marathon.",
+    "say": "MAIR-uh-thon",
+    "note": "Named after Marathon in Greece, from an old story of a messenger who ran from there to Athens. The story may be partly legend.",
+    "themes": [
+     "place",
+     "sports"
+    ]
+   },
+   {
+    "w": "sardine",
+    "pos": "noun",
+    "def": "A small fish, often packed tightly in tins.",
+    "ex": "We were packed like sardines on the bus.",
+    "say": "sar-DEEN",
+    "note": "Probably named after Sardinia, an island of Italy.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "currant",
+    "pos": "noun",
+    "def": "A small dried grape, or a small sour berry.",
+    "ex": "Grandma's scones are full of currants.",
+    "say": "KUR-unt",
+    "note": "From \"raisins of Corinth\", a city in Greece.",
+    "themes": [
+     "place",
+     "food"
+    ]
+   },
+   {
+    "w": "cashmere",
+    "pos": "noun",
+    "def": "Very soft, fine wool from a kind of goat.",
+    "ex": "Her cashmere scarf was warm and light.",
+    "say": "KASH-meer",
+    "note": "Named after Kashmir, a region in South Asia.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "jersey",
+    "pos": "noun",
+    "def": "A sports shirt, or a knitted pullover.",
+    "ex": "I wear number 9 on my hockey jersey.",
+    "say": "JUR-zee",
+    "note": "Named after Jersey, an island in the English Channel known for knitting.",
+    "themes": [
+     "place",
+     "clothing",
+     "hockey"
+    ]
+   },
+   {
+    "w": "tuxedo",
+    "pos": "noun",
+    "def": "A fancy black jacket and pants worn to formal events.",
+    "ex": "The groom wore a tuxedo.",
+    "say": "tuk-SEE-doh",
+    "note": "Named after Tuxedo Park, a town in New York State, in the 1880s.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "canary",
+    "pos": "noun",
+    "def": "A small yellow songbird.",
+    "ex": "The canary sang in its cage.",
+    "say": "kuh-NAIR-ee",
+    "note": "Named after the Canary Islands, whose name comes from a Latin word for dogs, not birds!",
+    "themes": [
+     "place",
+     "animals"
+    ]
+   },
+   {
+    "w": "suede",
+    "pos": "noun",
+    "def": "Leather with a soft, fuzzy surface.",
+    "ex": "Don't wear suede boots in the slush.",
+    "say": "SWADE",
+    "note": "From the French \"gants de Suède\", gloves from Sweden.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "Nanaimo bar",
+    "pos": "noun",
+    "def": "A no-bake Canadian dessert with a crumb base, custard filling and chocolate top.",
+    "ex": "We made Nanaimo bars for the bake sale.",
+    "say": "nuh-NY-moh",
+    "note": "Named after Nanaimo, a city in British Columbia.",
+    "themes": [
+     "place",
+     "food",
+     "canada"
+    ]
+   },
+   {
+    "w": "coach",
+    "pos": "noun",
+    "def": "A large carriage pulled by horses, or a bus for long trips.",
+    "ex": "The royal coach rolled through the gates.",
+    "say": "",
+    "note": "Named after Kocs, a village in Hungary where such carriages were built.",
+    "themes": [
+     "place",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "bologna",
+    "pos": "noun",
+    "def": "A smooth, mild sausage sliced for sandwiches.",
+    "ex": "Newfoundlanders sometimes fry thick slices of bologna.",
+    "say": "buh-LOH-nee",
+    "note": "Named after Bologna, a city in Italy.",
+    "themes": [
+     "place",
+     "food",
+     "canada"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "chortle",
+    "pos": "verb",
+    "def": "To laugh in a gleeful, snorting way.",
+    "ex": "Grandpa chortled at his own joke.",
+    "say": "CHOR-tul",
+    "note": "A blend of chuckle and snort, made up by Lewis Carroll in 1871.",
+    "themes": [
+     "blend",
+     "sound"
+    ]
+   },
+   {
+    "w": "infomercial",
+    "pos": "noun",
+    "def": "A long TV advertisement made to look like a show.",
+    "ex": "The infomercial promised a magic mop.",
+    "say": "in-foh-MUR-shul",
+    "note": "A blend of information and commercial.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "docudrama",
+    "pos": "noun",
+    "def": "A film that acts out real events.",
+    "ex": "We watched a docudrama about the first ascent of Everest.",
+    "say": "DOK-yoo-drah-muh",
+    "note": "A blend of documentary and drama.",
+    "themes": [
+     "blend"
+    ]
+   },
+   {
+    "w": "cyborg",
+    "pos": "noun",
+    "def": "A being that is part living thing and part machine.",
+    "ex": "The hero of the comic was a cyborg with a robot arm.",
+    "say": "SY-borg",
+    "note": "A blend of cybernetic and organism, from 1960.",
+    "themes": [
+     "blend",
+     "science"
+    ]
+   },
+   {
+    "w": "modem",
+    "pos": "noun",
+    "def": "A device that connects a computer to the Internet.",
+    "ex": "The modem blinked green when we got online.",
+    "say": "MOH-dem",
+    "note": "A blend of modulator and demodulator.",
+    "themes": [
+     "blend",
+     "computers"
+    ]
+   },
+   {
+    "w": "pixel",
+    "pos": "noun",
+    "def": "One of the tiny dots that make up a picture on a screen.",
+    "ex": "Zoom in far enough and you can see each pixel.",
+    "say": "PIK-sul",
+    "note": "A blend of picture (pix) and element.",
+    "themes": [
+     "blend",
+     "computers"
+    ]
+   },
+   {
+    "w": "transistor",
+    "pos": "noun",
+    "def": "A tiny electronic switch used in computers and radios.",
+    "ex": "A phone chip holds billions of transistors.",
+    "say": "tran-ZIS-ter",
+    "note": "A blend of transfer and resistor, from 1948.",
+    "themes": [
+     "blend",
+     "science"
+    ]
+   },
+   {
+    "w": "guesstimate",
+    "pos": "noun",
+    "def": "An estimate made mostly by guessing.",
+    "ex": "My guesstimate is that there are 500 jelly beans in the jar.",
+    "say": "GES-tih-mit",
+    "note": "A blend of guess and estimate.",
+    "themes": [
+     "blend",
+     "maths"
+    ]
+   },
+   {
+    "w": "bit",
+    "pos": "noun",
+    "def": "The smallest unit of computer information, a 0 or a 1.",
+    "ex": "Eight bits make one byte.",
+    "say": "",
+    "note": "A blend of binary and digit, from the 1940s.",
+    "themes": [
+     "blend",
+     "computers"
+    ]
+   },
+   {
+    "w": "Oxbridge",
+    "pos": "noun",
+    "def": "The universities of Oxford and Cambridge, spoken of together.",
+    "ex": "She hoped to study at Oxbridge.",
+    "say": "OX-bridj",
+    "note": "A blend of Oxford and Cambridge.",
+    "themes": [
+     "blend",
+     "places"
+    ]
+   },
+   {
+    "w": "spa",
+    "pos": "noun",
+    "def": "A place with healing mineral springs, or a place for relaxing treatments.",
+    "ex": "Banff's hot springs have been a spa for over a century.",
+    "say": "SPAH",
+    "note": "Named after Spa, a town in Belgium famous for its springs.",
+    "themes": [
+     "place",
+     "canada"
+    ]
+   },
+   {
+    "w": "calico",
+    "pos": "noun",
+    "def": "Plain or printed cotton cloth.",
+    "ex": "The pioneer girl wore a calico dress.",
+    "say": "KAL-ih-koh",
+    "note": "Named after Calicut (now Kozhikode), a port in India.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "damask",
+    "pos": "noun",
+    "def": "A rich cloth with a pattern woven into it.",
+    "ex": "The table was set with a white damask cloth.",
+    "say": "DAM-usk",
+    "note": "Named after Damascus, in Syria.",
+    "themes": [
+     "place"
+    ]
+   },
+   {
+    "w": "dollar",
+    "pos": "noun",
+    "def": "A unit of money, as in Canada and many other countries.",
+    "ex": "The Canadian dollar coin is called the loonie.",
+    "say": "DOL-er",
+    "note": "From the thaler, a silver coin first made in Joachimsthal, a valley town in Bohemia.",
+    "themes": [
+     "place",
+     "money",
+     "canada"
+    ]
+   },
+   {
+    "w": "copper",
+    "pos": "noun",
+    "def": "A reddish-brown metal used for wires and pots.",
+    "ex": "Copper wire carries electricity.",
+    "say": "",
+    "note": "From the Latin name for Cyprus, an island famous for its copper mines.",
+    "themes": [
+     "place",
+     "science"
+    ]
+   },
+   {
+    "w": "magnet",
+    "pos": "noun",
+    "def": "A piece of iron or other metal that pulls iron toward it.",
+    "ex": "The magnet held our drawing on the fridge.",
+    "say": "MAG-nit",
+    "note": "From Magnesia, an ancient region where natural magnets were found.",
+    "themes": [
+     "place",
+     "science"
+    ]
+   },
+   {
+    "w": "badminton",
+    "pos": "noun",
+    "def": "A game played by hitting a shuttlecock over a high net.",
+    "ex": "We played badminton in gym class.",
+    "say": "BAD-min-tun",
+    "note": "Named after Badminton House, an English country home where it became popular in the 1870s.",
+    "themes": [
+     "place",
+     "sports"
+    ]
+   },
+   {
+    "w": "rugby",
+    "pos": "noun",
+    "def": "A team game played with an oval ball that can be carried.",
+    "ex": "The rugby players were covered in mud.",
+    "say": "RUG-bee",
+    "note": "Named after Rugby School in England. The story that a pupil there invented the game by picking up the ball is probably legend.",
+    "themes": [
+     "place",
+     "sports"
+    ]
+   },
+   {
+    "w": "mackinaw",
+    "pos": "noun",
+    "def": "A short, heavy wool coat, often in a plaid pattern.",
+    "ex": "The logger wore a red-and-black mackinaw.",
+    "say": "MAK-ih-naw",
+    "note": "Named after Mackinac, a trading post in the Great Lakes; the name comes from an Ojibwe place name.",
+    "themes": [
+     "place",
+     "clothing",
+     "canada"
+    ]
+   },
+   {
+    "w": "limerick",
+    "pos": "noun",
+    "def": "A funny five-line poem with a bouncy rhythm.",
+    "ex": "Ben wrote a limerick about a moose from Moose Jaw.",
+    "say": "LIM-er-ik",
+    "note": "Probably named after Limerick in Ireland, but no one is sure why.",
+    "themes": [
+     "place",
+     "poetry"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "slithy",
+    "pos": "adjective",
+    "def": "Slimy and smooth-moving.",
+    "ex": "The slithy creature slid under the log.",
+    "say": "SLY-thee",
+    "note": "From \"Jabberwocky\" by Lewis Carroll, who said it blends slimy and lithe.",
+    "themes": [
+     "blend",
+     "nonsense"
+    ]
+   },
+   {
+    "w": "mimsy",
+    "pos": "adjective",
+    "def": "Miserable and flimsy.",
+    "ex": "The wet kitten looked small and mimsy.",
+    "say": "MIM-zee",
+    "note": "From \"Jabberwocky\"; Carroll said it blends miserable and flimsy.",
+    "themes": [
+     "blend",
+     "nonsense"
+    ]
+   },
+   {
+    "w": "frumious",
+    "pos": "adjective",
+    "def": "Fuming and furious.",
+    "ex": "The frumious troll stamped on his bridge.",
+    "say": "FROO-mee-us",
+    "note": "From Lewis Carroll, who explained it as a blend of fuming and furious.",
+    "themes": [
+     "blend",
+     "nonsense"
+    ]
+   },
+   {
+    "w": "Chunnel",
+    "pos": "noun",
+    "def": "The railway tunnel under the sea between England and France.",
+    "ex": "We took the train through the Chunnel to Paris.",
+    "say": "CHUN-ul",
+    "note": "A blend of Channel and tunnel.",
+    "themes": [
+     "blend",
+     "places"
+    ]
+   },
+   {
+    "w": "squarson",
+    "pos": "noun",
+    "def": "A country gentleman who was also the village priest.",
+    "ex": "The squarson owned the land and preached on Sunday.",
+    "say": "SKWAR-sun",
+    "note": "A blend of squire and parson, from the 1800s.",
+    "themes": [
+     "blend",
+     "history"
+    ]
+   },
+   {
+    "w": "tarantula",
+    "pos": "noun",
+    "def": "A large, hairy spider.",
+    "ex": "The tarantula crept slowly across the glass.",
+    "say": "tuh-RAN-chuh-luh",
+    "note": "Named after Taranto, a city in southern Italy.",
+    "themes": [
+     "place",
+     "animals"
+    ]
+   },
+   {
+    "w": "tarantella",
+    "pos": "noun",
+    "def": "A fast, whirling folk dance from Italy.",
+    "ex": "The dancers spun through the tarantella.",
+    "say": "tair-un-TEL-uh",
+    "note": "Also named after Taranto. An old story says people danced it to cure spider bites, but that is legend.",
+    "themes": [
+     "place",
+     "music",
+     "dance"
+    ]
+   },
+   {
+    "w": "bungalow",
+    "pos": "noun",
+    "def": "A house with only one storey.",
+    "ex": "My grandparents live in a brick bungalow.",
+    "say": "BUNG-guh-loh",
+    "note": "From a Hindi word meaning \"in the style of Bengal\".",
+    "themes": [
+     "place",
+     "home"
+    ]
+   },
+   {
+    "w": "dungarees",
+    "pos": "noun",
+    "def": "Overalls or work pants made of heavy cotton.",
+    "ex": "The farmer wore faded dungarees.",
+    "say": "dung-guh-REEZ",
+    "note": "Named after Dongri, a part of Mumbai in India where the cloth was made.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "jodhpurs",
+    "pos": "noun",
+    "def": "Riding pants that are loose at the top and tight below the knee.",
+    "ex": "She pulled on her jodhpurs for her riding lesson.",
+    "say": "JOD-purz",
+    "note": "Named after Jodhpur, a city in India.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   },
+   {
+    "w": "serendipity",
+    "pos": "noun",
+    "def": "The luck of finding something good without looking for it.",
+    "ex": "By serendipity, we found a fossil while looking for my lost mitten.",
+    "say": "sair-un-DIP-ih-tee",
+    "note": "Made up by Horace Walpole in 1754, from a fairy tale about three princes of Serendip, an old name for Sri Lanka.",
+    "themes": [
+     "place"
+    ]
+   },
+   {
+    "w": "solecism",
+    "pos": "noun",
+    "def": "A mistake in grammar or manners.",
+    "ex": "Saying \"between you and I\" is a common solecism.",
+    "say": "SOL-ih-siz-um",
+    "note": "From Soloi, an ancient town whose people were said to speak poor Greek.",
+    "themes": [
+     "place",
+     "language"
+    ]
+   },
+   {
+    "w": "laconic",
+    "pos": "adjective",
+    "def": "Using very few words.",
+    "ex": "The laconic farmer just said \"Yup.\"",
+    "say": "luh-KON-ik",
+    "note": "From Laconia, home of the ancient Spartans, who were famous for short, sharp replies.",
+    "themes": [
+     "place",
+     "character"
+    ]
+   },
+   {
+    "w": "attic",
+    "pos": "noun",
+    "def": "The room or space right under the roof of a house.",
+    "ex": "We found Grandma's old skates in the attic.",
+    "say": "AT-ik",
+    "note": "From Attica, the region around Athens, through a style of building with a low top storey.",
+    "themes": [
+     "place",
+     "home"
+    ]
+   },
+   {
+    "w": "spaniel",
+    "pos": "noun",
+    "def": "A dog with long, silky, floppy ears.",
+    "ex": "The spaniel splashed through the creek.",
+    "say": "SPAN-yul",
+    "note": "From an old French word meaning \"Spanish dog\".",
+    "themes": [
+     "place",
+     "animals"
+    ]
+   },
+   {
+    "w": "peach",
+    "pos": "noun",
+    "def": "A soft, sweet, fuzzy fruit with a big stone.",
+    "ex": "Niagara peaches are ripe in August.",
+    "say": "",
+    "note": "From the Latin for \"Persian apple\", because peaches came to Europe through Persia.",
+    "themes": [
+     "place",
+     "food",
+     "canada"
+    ]
+   },
+   {
+    "w": "Shangri-La",
+    "pos": "noun",
+    "def": "A hidden, perfect, peaceful place.",
+    "ex": "The quiet island felt like Shangri-La.",
+    "say": "SHANG-grih-LAH",
+    "note": "From a made-up valley in the 1933 novel Lost Horizon.",
+    "themes": [
+     "place",
+     "books"
+    ]
+   },
+   {
+    "w": "cravat",
+    "pos": "noun",
+    "def": "A wide scarf tied at the neck, worn like a tie.",
+    "ex": "The old gentleman wore a silk cravat.",
+    "say": "kruh-VAT",
+    "note": "From the French word for a Croatian; Croatian soldiers wore such neckcloths in the 1600s.",
+    "themes": [
+     "place",
+     "clothing"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; every word's origin checked)",
+  "Online Etymology Dictionary (etymonline.com, facts only)",
+  "Canadian Oxford Dictionary (Muskoka chair, Nanaimo bar, mackinaw)",
+  "Lewis Carroll, Through the Looking-Glass (1871) and The Hunting of the Snark (1876), for slithy, mimsy, frumious and chortle",
+  "Encyclopaedia Britannica online"
+ ],
+ "notes": "The themes field marks each word as a blend or a place word. Lewis Carroll called blended words \"portmanteaus\", after a suitcase that opens into two halves. Where a place link rests on a story that may be legend, the note says so (marathon, rugby, tarantella, limerick, laconic). Overlap: gerrymander, galumph and Lilliputian also fit here but are on the Eponyms, Ways to Move and Instead of Big lists. Left out and logged: champagne, sherry, port, bourbon and cognac (D, Removed: drinks named after places); bayonet (G, Removed: a weapon named after Bayonne); shanghai, as a verb (G, Your call: to kidnap sailors); donnybrook (G, Your call: a brawl); bedlam (Your call: from a London hospital where people with mental illness were treated cruelly); gypsy (O, Removed); bikini (Your call: a swimsuit named after an atoll used for nuclear bomb tests); magenta (Your call: named after a bloody battle; the colour itself is on the Colours list)."
+}

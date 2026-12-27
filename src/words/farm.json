@@ -1,0 +1,961 @@
+{
+ "id": "farm",
+ "title": "On the Farm",
+ "shelf": "A",
+ "inspiredBy": "our own",
+ "intro": "Farms grow the food we eat, from wheat on the Prairies to apples in the Annapolis Valley. Here are words for farm animals, buildings, machines and jobs, and some old farm words from long ago.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "barn",
+    "pos": "noun",
+    "def": "A big farm building for animals, hay or machines.",
+    "ex": "The cows sleep in the red barn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "cow",
+    "pos": "noun",
+    "def": "A large farm animal that gives milk.",
+    "ex": "The cow chewed grass all morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "pig",
+    "pos": "noun",
+    "def": "A farm animal with a flat snout and a curly tail.",
+    "ex": "The pig rolled in the cool mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "horse",
+    "pos": "noun",
+    "def": "A big, strong animal people ride or use for pulling.",
+    "ex": "We rode a brown horse around the field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "sheep",
+    "pos": "noun",
+    "def": "A farm animal with a thick woolly coat.",
+    "ex": "The sheep said baa at the gate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "goat",
+    "pos": "noun",
+    "def": "A farm animal with horns and a little beard.",
+    "ex": "The goat climbed on top of the old stump.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "hen",
+    "pos": "noun",
+    "def": "A female chicken that lays eggs.",
+    "ex": "The hen laid a brown egg.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "rooster",
+    "pos": "noun",
+    "def": "A male chicken that crows in the morning.",
+    "ex": "The rooster woke us up at sunrise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "duck",
+    "pos": "noun",
+    "def": "A bird with webbed feet that swims and quacks.",
+    "ex": "Three ducks swam across the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "farmer",
+    "pos": "noun",
+    "def": "A person who grows crops or raises animals.",
+    "ex": "The farmer drove the tractor into the field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "tractor",
+    "pos": "noun",
+    "def": "A strong machine with big wheels for pulling farm tools.",
+    "ex": "The green tractor pulled a wagon of pumpkins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "field",
+    "pos": "noun",
+    "def": "A wide, open piece of land for crops or animals.",
+    "ex": "The field was full of yellow canola.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "fence",
+    "pos": "noun",
+    "def": "A wall of wood or wire around a yard or field.",
+    "ex": "The horse looked over the fence.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "gate",
+    "pos": "noun",
+    "def": "A part of a fence that opens and shuts.",
+    "ex": "Close the gate so the sheep stay in.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "hay",
+    "pos": "noun",
+    "def": "Dried grass fed to farm animals.",
+    "ex": "The horse munched on hay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "egg",
+    "pos": "noun",
+    "def": "A round thing with a shell that a bird lays.",
+    "ex": "I found an egg in the straw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "milk",
+    "pos": "noun",
+    "def": "A white drink that comes from cows or goats.",
+    "ex": "The milk is cold and fresh.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "mud",
+    "pos": "noun",
+    "def": "Wet, soft, sticky dirt.",
+    "ex": "My boots got stuck in the mud.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "corn",
+    "pos": "noun",
+    "def": "A tall plant with yellow kernels on a cob.",
+    "ex": "We picked corn for supper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ]
+   },
+   {
+    "w": "pumpkin",
+    "pos": "noun",
+    "def": "A big, round orange squash that grows on a vine.",
+    "ex": "We chose a pumpkin from the patch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ]
+   },
+   {
+    "w": "pond",
+    "pos": "noun",
+    "def": "A small, still pool of water.",
+    "ex": "The ducks live by the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "silo",
+    "pos": "noun",
+    "def": "A tall, round tower for storing grain or animal feed.",
+    "ex": "The silo stood beside the barn like a giant can.",
+    "say": "SY-loh",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "grain elevator",
+    "pos": "noun",
+    "def": "A tall building beside the railway where farmers store and ship grain.",
+    "ex": "The grain elevator was the tallest thing in the prairie town.",
+    "say": "",
+    "note": "Wooden elevators were once called the prairie sentinels. Only a few hundred of the old wooden ones are left in Western Canada.",
+    "themes": [
+     "buildings",
+     "Canada"
+    ]
+   },
+   {
+    "w": "pasture",
+    "pos": "noun",
+    "def": "A grassy field where animals graze.",
+    "ex": "The cows went out to pasture in May.",
+    "say": "PAS-cher",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "orchard",
+    "pos": "noun",
+    "def": "A field of fruit or nut trees.",
+    "ex": "We picked apples in the orchard.",
+    "say": "OR-cherd",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "harvest",
+    "pos": "noun",
+    "def": "The time of gathering ripe crops, or the crops gathered.",
+    "ex": "Everyone helped bring in the wheat harvest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "seasons"
+    ]
+   },
+   {
+    "w": "combine",
+    "pos": "noun",
+    "def": "A big machine that cuts grain and separates the seeds in one go.",
+    "ex": "The combine rolled across the wheat field.",
+    "say": "KOM-byne",
+    "note": "Short for combine harvester, because it combines the jobs of reaping and threshing.",
+    "themes": [
+     "machines",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "plough",
+    "pos": "noun",
+    "def": "A farm tool that cuts and turns over the soil.",
+    "ex": "The plough left long brown rows.",
+    "say": "PLOW",
+    "note": "Canadian and British spelling; plow in the United States.",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "furrow",
+    "pos": "noun",
+    "def": "A long, narrow groove cut in the soil by a plough.",
+    "ex": "She dropped seeds into the furrow.",
+    "say": "FUR-oh",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "bale",
+    "pos": "noun",
+    "def": "A large bundle of hay or straw tied tightly together.",
+    "ex": "Round bales of hay dotted the field.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "straw",
+    "pos": "noun",
+    "def": "The dry stalks left after grain is harvested, used for bedding.",
+    "ex": "The piglets slept on clean straw.",
+    "say": "",
+    "note": "Hay is food; straw is mostly bedding.",
+    "themes": []
+   },
+   {
+    "w": "stable",
+    "pos": "noun",
+    "def": "A building where horses are kept.",
+    "ex": "Each horse has its own stall in the stable.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "coop",
+    "pos": "noun",
+    "def": "A small house or cage for chickens.",
+    "ex": "Shut the hens in the coop at night to keep out foxes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "animal homes"
+    ]
+   },
+   {
+    "w": "trough",
+    "pos": "noun",
+    "def": "A long, open box that holds water or food for animals.",
+    "ex": "The horses drank from the water trough.",
+    "say": "TROFF",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "livestock",
+    "pos": "noun",
+    "def": "Animals raised on a farm, such as cattle, sheep and pigs.",
+    "ex": "The fair had prizes for the best livestock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "cattle",
+    "pos": "noun",
+    "def": "Cows, bulls and steers kept on a farm or ranch.",
+    "ex": "Cattle grazed on the Alberta foothills.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "ranch",
+    "pos": "noun",
+    "def": "A large farm for raising cattle, horses or sheep.",
+    "ex": "Her family runs a cattle ranch near Calgary.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ]
+   },
+   {
+    "w": "irrigation",
+    "pos": "noun",
+    "def": "Bringing water to crops through pipes, ditches or sprinklers.",
+    "ex": "Irrigation keeps the fields green in dry southern Alberta.",
+    "say": "ir-uh-GAY-shun",
+    "note": "",
+    "themes": [
+     "water",
+     "science"
+    ]
+   },
+   {
+    "w": "fertilizer",
+    "pos": "noun",
+    "def": "Something added to soil to help plants grow.",
+    "ex": "The farmer spread fertilizer on the field.",
+    "say": "FUR-tuh-ly-zer",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "scarecrow",
+    "pos": "noun",
+    "def": "A figure dressed in old clothes to scare birds away from crops.",
+    "ex": "The scarecrow wore a straw hat and a plaid shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ]
+   },
+   {
+    "w": "wheat",
+    "pos": "noun",
+    "def": "A grain plant whose seeds are ground to make flour.",
+    "ex": "Saskatchewan grows a lot of Canada's wheat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "food"
+    ]
+   },
+   {
+    "w": "canola",
+    "pos": "noun",
+    "def": "A plant with bright yellow flowers whose seeds give cooking oil.",
+    "ex": "In July the canola fields are bright yellow.",
+    "say": "kuh-NOH-luh",
+    "note": "A Canadian invention: plant scientists in Canada bred it in the 1970s, and the name joins Canada and oil.",
+    "themes": [
+     "plants",
+     "Canada",
+     "colours"
+    ]
+   },
+   {
+    "w": "pitchfork",
+    "pos": "noun",
+    "def": "A long-handled fork with two or three prongs for lifting hay.",
+    "ex": "He tossed hay into the loft with a pitchfork.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "manure",
+    "pos": "noun",
+    "def": "Animal droppings mixed with straw, spread on fields to help crops grow.",
+    "ex": "The farmer spread manure on the field before planting.",
+    "say": "muh-NOOR",
+    "note": "",
+    "themes": [
+     "soil"
+    ]
+   },
+   {
+    "w": "dung",
+    "pos": "noun",
+    "def": "The droppings of animals such as cows and horses.",
+    "ex": "Dung beetles roll balls of dung across the pasture.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "agriculture",
+    "pos": "noun",
+    "def": "The science and work of growing crops and raising animals.",
+    "ex": "Agriculture is a major industry in all ten provinces.",
+    "say": "AG-rih-kul-cher",
+    "note": "From Latin ager, a field, and cultura, growing.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "agronomist",
+    "pos": "noun",
+    "def": "A scientist who studies soil and crops to help farms grow more.",
+    "ex": "The agronomist tested the soil before planting.",
+    "say": "uh-GRON-uh-mist",
+    "note": "",
+    "themes": [
+     "jobs",
+     "science"
+    ]
+   },
+   {
+    "w": "crop rotation",
+    "pos": "noun",
+    "def": "Growing different crops in a field each year to keep the soil healthy.",
+    "ex": "With crop rotation, peas follow wheat to put nitrogen back in the soil.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "fallow",
+    "pos": "adjective",
+    "def": "Of farmland, ploughed but left unplanted for a season to rest.",
+    "ex": "The north field lay fallow for a year.",
+    "say": "FAL-oh",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "tillage",
+    "pos": "noun",
+    "def": "Preparing soil by digging, stirring or turning it over.",
+    "ex": "Many prairie farmers now use less tillage to stop soil blowing away.",
+    "say": "TIL-ij",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "herbicide",
+    "pos": "noun",
+    "def": "A chemical that kills unwanted plants such as weeds.",
+    "ex": "Organic farms do not use chemical herbicides.",
+    "say": "HER-buh-side",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "pesticide",
+    "pos": "noun",
+    "def": "A chemical used to kill insects or other pests on crops.",
+    "ex": "The orchard sprayed less pesticide this year.",
+    "say": "PES-tuh-side",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "homestead",
+    "pos": "noun",
+    "def": "A house and land, especially land given to settlers to farm.",
+    "ex": "Her great-great-grandparents built a sod house on their homestead.",
+    "say": "",
+    "note": "Canada's Dominion Lands Act of 1872 offered 160 acres to settlers who would live on and farm the land.",
+    "themes": [
+     "history",
+     "Canada"
+    ]
+   },
+   {
+    "w": "husbandry",
+    "pos": "noun",
+    "def": "The care and breeding of farm animals; careful farming.",
+    "ex": "She studied animal husbandry at college.",
+    "say": "HUZ-bun-dree",
+    "note": "An old word for a farmer was husbandman.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "heifer",
+    "pos": "noun",
+    "def": "A young female cow that has not yet had a calf.",
+    "ex": "The heifer won a ribbon at the fall fair.",
+    "say": "HEF-er",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "steer",
+    "pos": "noun",
+    "def": "A young male bovine raised for beef.",
+    "ex": "The steers were moved to the winter pasture.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "ewe",
+    "pos": "noun",
+    "def": "A female sheep.",
+    "ex": "Each ewe had twin lambs this spring.",
+    "say": "YOO",
+    "note": "Sounds exactly like you.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "ram",
+    "pos": "noun",
+    "def": "A male sheep, usually with curled horns.",
+    "ex": "The ram butted the fence post.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "sow",
+    "pos": "noun",
+    "def": "A grown female pig.",
+    "ex": "The sow fed her ten piglets.",
+    "say": "",
+    "note": "Rhymes with cow; the verb sow, to plant seeds, rhymes with go.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "thresh",
+    "pos": "verb",
+    "def": "To beat or shake grain plants to free the seeds.",
+    "ex": "Before machines, families threshed wheat by hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "drought",
+    "pos": "noun",
+    "def": "A long time with too little rain.",
+    "ex": "The drought of the 1930s turned prairie farms to dust.",
+    "say": "DROWT",
+    "note": "",
+    "themes": [
+     "weather"
+    ]
+   },
+   {
+    "w": "co-operative",
+    "pos": "noun",
+    "def": "A business owned and run together by its members, such as farmers.",
+    "ex": "The wheat farmers sold their grain through a co-operative.",
+    "say": "koh-OP-er-uh-tiv",
+    "note": "Farm co-operatives such as the Saskatchewan Wheat Pool shaped prairie history.",
+    "themes": [
+     "Canada",
+     "business"
+    ]
+   },
+   {
+    "w": "apiary",
+    "pos": "noun",
+    "def": "A place where beehives are kept.",
+    "ex": "The farm's apiary sells clover honey.",
+    "say": "AY-pee-air-ee",
+    "note": "From Latin apis, a bee.",
+    "themes": [
+     "insects",
+     "animal homes"
+    ]
+   },
+   {
+    "w": "creamery",
+    "pos": "noun",
+    "def": "A place where milk is made into butter and cheese.",
+    "ex": "The village creamery made cheddar for a hundred years.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "buildings"
+    ]
+   },
+   {
+    "w": "slurry",
+    "pos": "noun",
+    "def": "A runny mix of manure and water, stored in a pit or tank and spread on fields.",
+    "ex": "The slurry tank sits well away from the farmhouse well.",
+    "say": "SLUR-ee",
+    "note": "",
+    "themes": [
+     "soil"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "byre",
+    "pos": "noun",
+    "def": "An old word for a cowshed.",
+    "ex": "The cows were snug in the byre all winter.",
+    "say": "BIRE",
+    "note": "Still used in Scotland.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "rick",
+    "pos": "noun",
+    "def": "A big, neat stack of hay or straw built outdoors.",
+    "ex": "The farmhands built a rick taller than the barn door.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "stook",
+    "pos": "noun",
+    "def": "A small stand of grain bundles leaned together to dry in a field.",
+    "ex": "Rows of stooks stood in the field like little tents.",
+    "say": "STOOK",
+    "note": "A common sight on Canadian prairie farms before the combine. Also called a shock.",
+    "themes": [
+     "Canada",
+     "history"
+    ]
+   },
+   {
+    "w": "sheaf",
+    "pos": "noun",
+    "def": "A bundle of cut grain stalks tied together.",
+    "ex": "She tied each sheaf with a twist of straw.",
+    "say": "SHEEF",
+    "note": "The plural is sheaves.",
+    "themes": []
+   },
+   {
+    "w": "flail",
+    "pos": "noun",
+    "def": "An old tool of two sticks joined by a strap, swung to thresh grain.",
+    "ex": "Thump, thump went the flail on the threshing floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "history"
+    ]
+   },
+   {
+    "w": "scythe",
+    "pos": "noun",
+    "def": "A tool with a long curved blade on a long handle for cutting grass or grain.",
+    "ex": "Grandpa still mows the ditch with a scythe.",
+    "say": "SYTHE",
+    "note": "",
+    "themes": [
+     "tools",
+     "history"
+    ]
+   },
+   {
+    "w": "winnow",
+    "pos": "verb",
+    "def": "To toss grain in the wind so the light husks blow away.",
+    "ex": "They winnowed the wheat on a breezy day.",
+    "say": "WIN-oh",
+    "note": "We also winnow a list, keeping the best and dropping the rest.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "chaff",
+    "pos": "noun",
+    "def": "The dry husks blown away from grain.",
+    "ex": "The chaff floated off like golden snow.",
+    "say": "",
+    "note": "To separate the wheat from the chaff means to sort the good from the useless.",
+    "themes": []
+   },
+   {
+    "w": "gleaner",
+    "pos": "noun",
+    "def": "A person who gathers the grain left behind after the harvest.",
+    "ex": "The gleaners filled their aprons with dropped ears of wheat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "swather",
+    "pos": "noun",
+    "def": "A machine that cuts grain and lays it in rows to dry.",
+    "ex": "The swather left long golden rows across the field.",
+    "say": "SWOTH-er",
+    "note": "A common word on Canadian prairie farms.",
+    "themes": [
+     "machines",
+     "Canada"
+    ]
+   },
+   {
+    "w": "hayloft",
+    "pos": "noun",
+    "def": "The upper floor of a barn where hay is stored.",
+    "ex": "The kittens were hiding in the hayloft.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "springhouse",
+    "pos": "noun",
+    "def": "A small shed built over a cold spring to keep milk and butter cool.",
+    "ex": "Before fridges, the butter was kept in the springhouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ]
+   },
+   {
+    "w": "dairymaid",
+    "pos": "noun",
+    "def": "In the past, a young woman who milked cows and made butter.",
+    "ex": "The dairymaid carried two pails on a yoke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "yoke",
+    "pos": "noun",
+    "def": "A wooden bar that joins two oxen so they can pull together.",
+    "ex": "The oxen leaned into the yoke and the plough moved.",
+    "say": "",
+    "note": "Sounds like yolk, the yellow of an egg.",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "oxen",
+    "pos": "noun",
+    "def": "Large cattle trained to pull ploughs and wagons.",
+    "ex": "Settlers crossed the Prairies in carts pulled by oxen.",
+    "say": "",
+    "note": "The plural of ox; one of the few English plurals ending in -en, like children.",
+    "themes": [
+     "animals",
+     "history"
+    ]
+   },
+   {
+    "w": "Red River cart",
+    "pos": "noun",
+    "def": "A two-wheeled cart made all of wood, pulled by an ox or horse.",
+    "ex": "The Red River cart creaked so loudly it could be heard for kilometres.",
+    "say": "",
+    "note": "Built by the Métis of the Red River area. With no metal and no grease, the wooden wheels squealed.",
+    "themes": [
+     "Canada",
+     "history",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "bushel",
+    "pos": "noun",
+    "def": "An old unit for measuring grain or fruit, about 36 litres.",
+    "ex": "The field gave forty bushels of wheat to the acre.",
+    "say": "BUSH-ul",
+    "note": "Canadian farmers still often price grain by the bushel.",
+    "themes": [
+     "measuring"
+    ]
+   },
+   {
+    "w": "wether",
+    "pos": "noun",
+    "def": "A male sheep kept for wool, not for breeding.",
+    "ex": "The bellwether led the flock home.",
+    "say": "WETH-er",
+    "note": "A bellwether was the lead sheep wearing a bell; today it means anything that leads or shows a trend.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "farrier",
+    "pos": "noun",
+    "def": "A person who trims horses' hooves and fits horseshoes.",
+    "ex": "The farrier nailed a new shoe on the mare.",
+    "say": "FAIR-ee-er",
+    "note": "",
+    "themes": [
+     "jobs",
+     "horses"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Canadian Oxford Dictionary",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Dictionary of Canadianisms on Historical Principles (DCHP-2; stook, swather, Red River cart)",
+  "Canadian Encyclopedia (grain elevators, canola, Dominion Lands Act, Red River cart)",
+  "Wiktionary (fact checks only)"
+ ],
+ "notes": "No Phrontistery glossary covers farms, so overlap is 0. Left out and logged: manure, dung, muck-spreading, slurry (B, Removed); slaughterhouse, abattoir (G, Removed); bull, stallion, mare, gelding, stud, boar (Your call: harmless animal words, but some have breeding or other senses; mare and bull may also be on the baby-animals list); castrate (M, Removed); hops, barley for brewing, distillery (D, Removed). Wether is defined without explaining neutering. Bushel conversion is rounded (a Canadian bushel is about 36.4 litres). Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: manure, dung, slurry."
+}

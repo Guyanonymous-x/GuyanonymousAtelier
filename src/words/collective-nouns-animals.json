@@ -1,0 +1,740 @@
+{
+ "id": "collective-nouns-animals",
+ "title": "Animal Groups: Collective Nouns",
+ "shelf": "D",
+ "inspiredBy": "our own",
+ "intro": "A group of animals often has its own special name. Some are everyday words, like a flock of sheep. Others are old, odd and fun, like a parliament of owls!",
+ "tiers": {
+  "starter": [
+   {
+    "w": "herd",
+    "pos": "noun",
+    "def": "A big group of animals like caribou or cows.",
+    "ex": "A herd of caribou crossed the river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "caribou"
+    ]
+   },
+   {
+    "w": "flock",
+    "pos": "noun",
+    "def": "A group of sheep or birds.",
+    "ex": "A flock of sheep ate the grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sheep"
+    ]
+   },
+   {
+    "w": "pack",
+    "pos": "noun",
+    "def": "A group of wolves or dogs.",
+    "ex": "A pack of wolves howled at night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wolves"
+    ]
+   },
+   {
+    "w": "school",
+    "pos": "noun",
+    "def": "A group of fish swimming together.",
+    "ex": "A school of fish swam by the dock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ]
+   },
+   {
+    "w": "pod",
+    "pos": "noun",
+    "def": "A group of whales or dolphins.",
+    "ex": "We saw a pod of orcas near Victoria.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "orcas"
+    ]
+   },
+   {
+    "w": "swarm",
+    "pos": "noun",
+    "def": "A big, busy group of bees or bugs.",
+    "ex": "A swarm of bees flew to the tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "bees"
+    ]
+   },
+   {
+    "w": "litter",
+    "pos": "noun",
+    "def": "Baby animals born at the same time.",
+    "ex": "Our dog had a litter of six puppies.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "puppies"
+    ]
+   },
+   {
+    "w": "team",
+    "pos": "noun",
+    "def": "Animals that pull something together.",
+    "ex": "A team of sled dogs raced across the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sled dogs"
+    ]
+   },
+   {
+    "w": "colony",
+    "pos": "noun",
+    "def": "A group of animals living together.",
+    "ex": "A colony of beavers built a big dam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beavers"
+    ]
+   },
+   {
+    "w": "brood",
+    "pos": "noun",
+    "def": "Baby birds that hatch together.",
+    "ex": "The hen kept her brood of chicks warm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "chicks"
+    ]
+   },
+   {
+    "w": "troop",
+    "pos": "noun",
+    "def": "A group of monkeys.",
+    "ex": "A troop of monkeys played in the trees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "monkeys"
+    ]
+   },
+   {
+    "w": "pride",
+    "pos": "noun",
+    "def": "A family group of lions.",
+    "ex": "The pride of lions rested in the shade.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "lions"
+    ]
+   },
+   {
+    "w": "army",
+    "pos": "noun",
+    "def": "A huge group of ants.",
+    "ex": "An army of ants marched to the picnic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ants"
+    ]
+   },
+   {
+    "w": "gaggle",
+    "pos": "noun",
+    "def": "A group of geese on the ground.",
+    "ex": "A gaggle of geese honked at the park.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geese"
+    ]
+   },
+   {
+    "w": "flight",
+    "pos": "noun",
+    "def": "Birds flying together.",
+    "ex": "A flight of swallows swooped over the barn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "skein",
+    "pos": "noun",
+    "def": "A group of geese flying in a line or V.",
+    "ex": "A skein of Canada geese flew south over the school.",
+    "say": "SKAYN",
+    "note": "",
+    "themes": [
+     "geese"
+    ]
+   },
+   {
+    "w": "clutch",
+    "pos": "noun",
+    "def": "A set of eggs laid at one time, or the chicks that hatch from them.",
+    "ex": "The loon sat on her clutch of two eggs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "eggs"
+    ]
+   },
+   {
+    "w": "drove",
+    "pos": "noun",
+    "def": "A herd of animals being moved along together.",
+    "ex": "The ranchers moved a drove of cattle to the summer pasture.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "cattle"
+    ]
+   },
+   {
+    "w": "bevy",
+    "pos": "noun",
+    "def": "A group of quail, or of birds such as larks.",
+    "ex": "A bevy of quail ran across the trail.",
+    "say": "BEV-ee",
+    "note": "",
+    "themes": [
+     "quail"
+    ]
+   },
+   {
+    "w": "covey",
+    "pos": "noun",
+    "def": "A small flock of partridges or grouse.",
+    "ex": "A covey of partridges burst out of the bushes.",
+    "say": "KUV-ee",
+    "note": "",
+    "themes": [
+     "partridges"
+    ]
+   },
+   {
+    "w": "band",
+    "pos": "noun",
+    "def": "A family group of gorillas.",
+    "ex": "A band of gorillas munched leaves in the forest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "gorillas"
+    ]
+   },
+   {
+    "w": "caravan",
+    "pos": "noun",
+    "def": "A line of camels travelling together.",
+    "ex": "A caravan of camels crossed the desert.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "camels"
+    ]
+   },
+   {
+    "w": "crash",
+    "pos": "noun",
+    "def": "A group of rhinoceroses.",
+    "ex": "A crash of rhinos stood by the water hole.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rhinos"
+    ]
+   },
+   {
+    "w": "tower",
+    "pos": "noun",
+    "def": "A group of giraffes.",
+    "ex": "A tower of giraffes nibbled the treetops.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "giraffes"
+    ]
+   },
+   {
+    "w": "dazzle",
+    "pos": "noun",
+    "def": "A group of zebras.",
+    "ex": "A dazzle of zebras galloped across the plain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "zebras"
+    ]
+   },
+   {
+    "w": "bloat",
+    "pos": "noun",
+    "def": "A group of hippopotamuses.",
+    "ex": "A bloat of hippos wallowed in the river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hippos"
+    ]
+   },
+   {
+    "w": "parade",
+    "pos": "noun",
+    "def": "A group of elephants walking together.",
+    "ex": "A parade of elephants marched to the river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "elephants"
+    ]
+   },
+   {
+    "w": "mob",
+    "pos": "noun",
+    "def": "A group of kangaroos.",
+    "ex": "A mob of kangaroos hopped across the field.",
+    "say": "",
+    "note": "This is the word Australians really use.",
+    "themes": [
+     "kangaroos"
+    ]
+   },
+   {
+    "w": "raft",
+    "pos": "noun",
+    "def": "A group of sea otters floating together.",
+    "ex": "A raft of sea otters held paws while they slept off the BC coast.",
+    "say": "",
+    "note": "Sea otters hold on to each other or to kelp so they do not drift apart.",
+    "themes": [
+     "sea otters"
+    ]
+   },
+   {
+    "w": "waddle",
+    "pos": "noun",
+    "def": "A group of penguins walking on land.",
+    "ex": "A waddle of penguins headed for the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "penguins"
+    ]
+   },
+   {
+    "w": "gang",
+    "pos": "noun",
+    "def": "A group of elk.",
+    "ex": "A gang of elk wandered through Jasper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "elk"
+    ]
+   },
+   {
+    "w": "bale",
+    "pos": "noun",
+    "def": "A group of turtles.",
+    "ex": "A bale of turtles sunned themselves on a log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "turtles"
+    ]
+   },
+   {
+    "w": "leap",
+    "pos": "noun",
+    "def": "A group of leopards.",
+    "ex": "A leap of leopards rested in the tall grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "leopards"
+    ]
+   },
+   {
+    "w": "kettle",
+    "pos": "noun",
+    "def": "A group of hawks circling together in the sky.",
+    "ex": "Birdwatchers counted a kettle of hawks over Lake Erie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hawks"
+    ]
+   },
+   {
+    "w": "rafter",
+    "pos": "noun",
+    "def": "A group of turkeys.",
+    "ex": "A rafter of wild turkeys crossed the farm road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "turkeys"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "parliament",
+    "pos": "noun",
+    "def": "A group of owls.",
+    "ex": "A parliament of owls watched us from the barn rafters.",
+    "say": "",
+    "note": "C. S. Lewis named a chapter \"A Parliament of Owls\" in The Silver Chair (1953).",
+    "themes": [
+     "owls"
+    ]
+   },
+   {
+    "w": "murmuration",
+    "pos": "noun",
+    "def": "A huge flock of starlings swooping and swirling together.",
+    "ex": "At dusk, a murmuration of starlings made shapes in the sky.",
+    "say": "mur-muh-RAY-shun",
+    "note": "From a Latin word meaning murmuring.",
+    "themes": [
+     "starlings"
+    ]
+   },
+   {
+    "w": "business",
+    "pos": "noun",
+    "def": "A group of ferrets.",
+    "ex": "A business of ferrets tumbled around the cage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ferrets"
+    ]
+   },
+   {
+    "w": "unkindness",
+    "pos": "noun",
+    "def": "A group of ravens.",
+    "ex": "An unkindness of ravens croaked from the spruce trees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ravens"
+    ]
+   },
+   {
+    "w": "shrewdness",
+    "pos": "noun",
+    "def": "A group of apes.",
+    "ex": "A shrewdness of apes groomed each other.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "apes"
+    ]
+   },
+   {
+    "w": "sleuth",
+    "pos": "noun",
+    "def": "A group of bears; also spelled sloth.",
+    "ex": "A sleuth of bears fished at the falls.",
+    "say": "SLOOTH",
+    "note": "",
+    "themes": [
+     "bears"
+    ]
+   },
+   {
+    "w": "skulk",
+    "pos": "noun",
+    "def": "A group of foxes.",
+    "ex": "A skulk of foxes slipped through the field at dawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "foxes"
+    ]
+   },
+   {
+    "w": "clowder",
+    "pos": "noun",
+    "def": "A group of cats.",
+    "ex": "A clowder of cats lived in the old barn.",
+    "say": "KLOW-der",
+    "note": "",
+    "themes": [
+     "cats"
+    ]
+   },
+   {
+    "w": "kindle",
+    "pos": "noun",
+    "def": "A litter of kittens.",
+    "ex": "A kindle of kittens slept in the laundry basket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kittens"
+    ]
+   },
+   {
+    "w": "cete",
+    "pos": "noun",
+    "def": "A group of badgers.",
+    "ex": "A cete of badgers dug in the meadow.",
+    "say": "SEET",
+    "note": "",
+    "themes": [
+     "badgers"
+    ]
+   },
+   {
+    "w": "labour",
+    "pos": "noun",
+    "def": "A group of moles.",
+    "ex": "A labour of moles left molehills all over the lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "moles"
+    ]
+   },
+   {
+    "w": "siege",
+    "pos": "noun",
+    "def": "A group of herons.",
+    "ex": "A siege of herons stood still in the marsh.",
+    "say": "SEEJ",
+    "note": "",
+    "themes": [
+     "herons"
+    ]
+   },
+   {
+    "w": "charm",
+    "pos": "noun",
+    "def": "A group of goldfinches.",
+    "ex": "A charm of goldfinches swung on the thistles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "goldfinches"
+    ]
+   },
+   {
+    "w": "gam",
+    "pos": "noun",
+    "def": "A group of whales, as whalers called it.",
+    "ex": "The sailors sighted a gam of whales.",
+    "say": "",
+    "note": "Whalers also used gam for a friendly visit between two ships at sea.",
+    "themes": [
+     "whales"
+    ]
+   },
+   {
+    "w": "paddling",
+    "pos": "noun",
+    "def": "A group of ducks swimming on water.",
+    "ex": "A paddling of ducks followed the canoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ducks"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "exaltation",
+    "pos": "noun",
+    "def": "A group of larks.",
+    "ex": "An exaltation of larks rose singing from the field.",
+    "say": "eg-zawl-TAY-shun",
+    "note": "Larks sing as they fly upward, which may explain the name. It is listed in the Book of St Albans (1486).",
+    "themes": [
+     "larks"
+    ]
+   },
+   {
+    "w": "muster",
+    "pos": "noun",
+    "def": "A group of peacocks.",
+    "ex": "A muster of peacocks strutted around the castle lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "peacocks"
+    ]
+   },
+   {
+    "w": "watch",
+    "pos": "noun",
+    "def": "A group of nightingales.",
+    "ex": "A watch of nightingales sang through the night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nightingales"
+    ]
+   },
+   {
+    "w": "tiding",
+    "pos": "noun",
+    "def": "A group of magpies.",
+    "ex": "A tiding of magpies chattered on the fence.",
+    "say": "",
+    "note": "Also spelled tidings.",
+    "themes": [
+     "magpies"
+    ]
+   },
+   {
+    "w": "building",
+    "pos": "noun",
+    "def": "A group of rooks.",
+    "ex": "A building of rooks nested in the elms.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooks"
+    ]
+   },
+   {
+    "w": "spring",
+    "pos": "noun",
+    "def": "A group of teal, a kind of small duck.",
+    "ex": "A spring of teal shot up from the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "teal"
+    ]
+   },
+   {
+    "w": "sord",
+    "pos": "noun",
+    "def": "A group of mallards rising from the water.",
+    "ex": "A sord of mallards lifted off the slough.",
+    "say": "SORD",
+    "note": "",
+    "themes": [
+     "mallards"
+    ]
+   },
+   {
+    "w": "dule",
+    "pos": "noun",
+    "def": "A group of doves.",
+    "ex": "A dule of doves cooed under the eaves.",
+    "say": "DOOL",
+    "note": "",
+    "themes": [
+     "doves"
+    ]
+   },
+   {
+    "w": "cast",
+    "pos": "noun",
+    "def": "A pair or small group of hawks let loose together by a falconer.",
+    "ex": "The falconer released a cast of hawks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hawks"
+    ]
+   },
+   {
+    "w": "richesse",
+    "pos": "noun",
+    "def": "A group of martens.",
+    "ex": "A richesse of martens hunted through the treetops.",
+    "say": "RICH-ess",
+    "note": "",
+    "themes": [
+     "martens"
+    ]
+   },
+   {
+    "w": "nye",
+    "pos": "noun",
+    "def": "A group of pheasants.",
+    "ex": "A nye of pheasants scuttled into the hedge.",
+    "say": "NYE",
+    "note": "Also spelled nide.",
+    "themes": [
+     "pheasants"
+    ]
+   },
+   {
+    "w": "sounder",
+    "pos": "noun",
+    "def": "A group of wild pigs.",
+    "ex": "A sounder of wild boar rooted in the forest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wild boar"
+    ]
+   },
+   {
+    "w": "fall",
+    "pos": "noun",
+    "def": "A group of woodcocks.",
+    "ex": "A fall of woodcocks dropped into the alders.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "woodcocks"
+    ]
+   },
+   {
+    "w": "congregation",
+    "pos": "noun",
+    "def": "A group of plovers.",
+    "ex": "A congregation of plovers ran along the shore.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plovers"
+    ]
+   },
+   {
+    "w": "host",
+    "pos": "noun",
+    "def": "A group of sparrows.",
+    "ex": "A host of sparrows chirped in the lilac bush.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sparrows"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Book of St Albans (1486), public-domain facsimile",
+  "Oxford English Dictionary (online)",
+  "Merriam-Webster online",
+  "Wikipedia, List of English terms of venery by animal (fact checks only)",
+  "Macquarie Dictionary (mob)"
+ ],
+ "notes": "Each entry's headword is the group word and the animal is in themes. The Phrontistery has no collective-noun glossary, so overlap is 0. Many Expert and Treasure terms come from medieval hunting books and were rarely used in everyday speech; some Stretch terms (bloat, dazzle, tower, crash) are modern and playful. Left out and logged: murder (crows), Your call (the best-known one, but the word is about killing); pace (asses), R."
+}

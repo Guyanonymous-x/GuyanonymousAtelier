@@ -1,0 +1,889 @@
+{
+ "id": "five-senses",
+ "title": "Words for the Five Senses",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "Good writers help readers taste, smell, hear, touch and see a scene. Each word here is tagged with the sense it belongs to, so you can find the right word for the soup, the bell, the moss or the sunset.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "sweet",
+    "pos": "adjective",
+    "def": "Tasting like sugar or honey.",
+    "ex": "The maple taffy was so sweet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "sour",
+    "pos": "adjective",
+    "def": "Tasting sharp, like a lemon.",
+    "ex": "The sour candy made my face scrunch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "salty",
+    "pos": "adjective",
+    "def": "Tasting of salt.",
+    "ex": "The popcorn was warm and salty.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "spicy",
+    "pos": "adjective",
+    "def": "Tasting hot and strong.",
+    "ex": "The spicy soup made my mouth tingle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "yummy",
+    "pos": "adjective",
+    "def": "Very good to eat.",
+    "ex": "Grandma makes yummy apple pie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "smelly",
+    "pos": "adjective",
+    "def": "Having a strong smell, often a bad one.",
+    "ex": "My hockey bag is very smelly.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "fresh",
+    "pos": "adjective",
+    "def": "Clean and new, like air after rain.",
+    "ex": "The bread smelled warm and fresh.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "smell",
+     "taste"
+    ]
+   },
+   {
+    "w": "loud",
+    "pos": "adjective",
+    "def": "Making a big sound.",
+    "ex": "The fire truck was very loud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "quiet",
+    "pos": "adjective",
+    "def": "Making little or no sound.",
+    "ex": "The library is a quiet place.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "soft",
+    "pos": "adjective",
+    "def": "Gentle to touch, not hard.",
+    "ex": "My kitten's fur is soft.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "bumpy",
+    "pos": "adjective",
+    "def": "Covered with lumps.",
+    "ex": "The bumpy road shook our car.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "smooth",
+    "pos": "adjective",
+    "def": "Flat and even, with no bumps.",
+    "ex": "The ice on the rink was smooth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "sticky",
+    "pos": "adjective",
+    "def": "Feeling like it will stick to you, like glue.",
+    "ex": "My hands were sticky from the honey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "fuzzy",
+    "pos": "adjective",
+    "def": "Covered with short, soft hairs.",
+    "ex": "A fuzzy caterpillar crawled on my arm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "rough",
+    "pos": "adjective",
+    "def": "Bumpy and scratchy to touch.",
+    "ex": "Tree bark feels rough.",
+    "say": "RUFF",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "warm",
+    "pos": "adjective",
+    "def": "A little bit hot, in a nice way.",
+    "ex": "The warm mittens came out of the dryer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "bright",
+    "pos": "adjective",
+    "def": "Full of light.",
+    "ex": "The sun was bright on the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "shiny",
+    "pos": "adjective",
+    "def": "Giving back light, like a mirror.",
+    "ex": "I found a shiny penny.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "colourful",
+    "pos": "adjective",
+    "def": "Full of many colours.",
+    "ex": "The kites made the sky colourful.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "sparkly",
+    "pos": "adjective",
+    "def": "Full of tiny flashes of light.",
+    "ex": "Her shoes were pink and sparkly.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "bitter",
+    "pos": "adjective",
+    "def": "Having a sharp, strong taste that is not sweet.",
+    "ex": "Dark chocolate is a little bitter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "tangy",
+    "pos": "adjective",
+    "def": "Pleasantly sharp and zesty in taste.",
+    "ex": "The tangy lemonade woke up my mouth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "savoury",
+    "pos": "adjective",
+    "def": "Salty or rich in taste, not sweet.",
+    "ex": "Tourtière is a savoury meat pie.",
+    "say": "SAY-ver-ee",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "bland",
+    "pos": "adjective",
+    "def": "Having very little flavour.",
+    "ex": "The soup was bland until we added pepper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "juicy",
+    "pos": "adjective",
+    "def": "Full of juice.",
+    "ex": "A juicy peach dripped down my chin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "taste",
+     "touch"
+    ]
+   },
+   {
+    "w": "fragrant",
+    "pos": "adjective",
+    "def": "Having a sweet, pleasant smell.",
+    "ex": "The lilacs were fragrant in the spring air.",
+    "say": "FRAY-grunt",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "musty",
+    "pos": "adjective",
+    "def": "Smelling stale and damp, like an old basement.",
+    "ex": "The cottage smelled musty after the long winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "smoky",
+    "pos": "adjective",
+    "def": "Smelling or tasting of smoke.",
+    "ex": "Our clothes were smoky from the campfire.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "smell",
+     "taste"
+    ]
+   },
+   {
+    "w": "shrill",
+    "pos": "adjective",
+    "def": "High-pitched and sharp to hear.",
+    "ex": "The shrill whistle ended recess.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "muffled",
+    "pos": "adjective",
+    "def": "Made soft and unclear, as if covered.",
+    "ex": "We heard muffled voices through the wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "rumbling",
+    "pos": "adjective",
+    "def": "Making a deep, rolling sound.",
+    "ex": "The rumbling thunder rolled over the prairie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "echoing",
+    "pos": "adjective",
+    "def": "Sounding again as it bounces off walls.",
+    "ex": "Our footsteps were echoing in the empty gym.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "silky",
+    "pos": "adjective",
+    "def": "Smooth and soft, like silk.",
+    "ex": "The puppy's ears were silky.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "prickly",
+    "pos": "adjective",
+    "def": "Covered with sharp little points.",
+    "ex": "A prickly thistle grew by the fence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "gritty",
+    "pos": "adjective",
+    "def": "Full of tiny hard bits, like sand.",
+    "ex": "The sandwich was gritty after it fell on the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "slimy",
+    "pos": "adjective",
+    "def": "Wet, slippery and gooey.",
+    "ex": "The slimy frog slid out of my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "dazzling",
+    "pos": "adjective",
+    "def": "So bright it is hard to look at.",
+    "ex": "The fireworks were dazzling.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "glowing",
+    "pos": "adjective",
+    "def": "Giving off a soft, steady light.",
+    "ex": "Glowing lanterns lined the path.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "blurry",
+    "pos": "adjective",
+    "def": "Hard to see clearly; fuzzy at the edges.",
+    "ex": "Without my glasses, the board looks blurry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "gleaming",
+    "pos": "adjective",
+    "def": "Shining brightly, often after cleaning.",
+    "ex": "The gleaming trophy sat on the shelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "piquant",
+    "pos": "adjective",
+    "def": "Pleasantly sharp, spicy or tangy in taste.",
+    "ex": "The piquant sauce gave the fish some zing.",
+    "say": "PEE-kunt",
+    "note": "From a French word meaning \"pricking\".",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "umami",
+    "pos": "noun",
+    "def": "A rich, savoury taste, as in broth, mushrooms or cheese.",
+    "ex": "The mushroom soup was full of umami.",
+    "say": "oo-MAH-mee",
+    "note": "Borrowed from Japanese; it is often called the fifth basic taste.",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "succulent",
+    "pos": "adjective",
+    "def": "Tender, juicy and delicious.",
+    "ex": "The succulent corn dripped with butter.",
+    "say": "SUK-yoo-lunt",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "astringent",
+    "pos": "adjective",
+    "def": "Leaving the mouth feeling dry and puckered.",
+    "ex": "The unripe chokecherry was astringent.",
+    "say": "uh-STRIN-junt",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "pungent",
+    "pos": "adjective",
+    "def": "Having a sharp, strong smell or taste.",
+    "ex": "Pungent garlic filled the kitchen.",
+    "say": "PUN-junt",
+    "note": "",
+    "themes": [
+     "smell",
+     "taste"
+    ]
+   },
+   {
+    "w": "acrid",
+    "pos": "adjective",
+    "def": "Sharp and bitter in smell, often stinging.",
+    "ex": "Acrid smoke rose from the burnt toast.",
+    "say": "AK-rid",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "aromatic",
+    "pos": "adjective",
+    "def": "Having a strong, pleasant smell.",
+    "ex": "The aromatic spices drifted from the market stall.",
+    "say": "air-uh-MAT-ik",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "mellifluous",
+    "pos": "adjective",
+    "def": "Sweet and smooth to hear, like flowing honey.",
+    "ex": "The singer had a mellifluous voice.",
+    "say": "meh-LIF-loo-us",
+    "note": "From Latin words meaning \"honey-flowing\".",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "cacophonous",
+    "pos": "adjective",
+    "def": "Harsh and jumbled in sound.",
+    "ex": "The cacophonous band warmed up all at once.",
+    "say": "kuh-KOF-uh-nus",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "resonant",
+    "pos": "adjective",
+    "def": "Deep, full and ringing.",
+    "ex": "The resonant church bell carried across the valley.",
+    "say": "REZ-uh-nunt",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "sonorous",
+    "pos": "adjective",
+    "def": "Rich, deep and full in sound.",
+    "ex": "The narrator had a sonorous voice.",
+    "say": "SON-er-us",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "strident",
+    "pos": "adjective",
+    "def": "Loud and harsh.",
+    "ex": "A strident alarm broke the silence.",
+    "say": "STRY-dunt",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "velvety",
+    "pos": "adjective",
+    "def": "Soft and smooth, like velvet.",
+    "ex": "The moss felt velvety under my hand.",
+    "say": "VEL-vih-tee",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "coarse",
+    "pos": "adjective",
+    "def": "Rough and thick in texture.",
+    "ex": "The rope was made of coarse fibres.",
+    "say": "KORSS",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "supple",
+    "pos": "adjective",
+    "def": "Bending easily without breaking.",
+    "ex": "The leather boots were soft and supple.",
+    "say": "SUP-ul",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "clammy",
+    "pos": "adjective",
+    "def": "Damp, cool and slightly sticky.",
+    "ex": "The cave walls felt clammy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "iridescent",
+    "pos": "adjective",
+    "def": "Showing rainbow colours that shift as you move.",
+    "ex": "The bubble was iridescent in the sunlight.",
+    "say": "ir-ih-DESS-unt",
+    "note": "From Iris, the Greek goddess of the rainbow.",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "luminous",
+    "pos": "adjective",
+    "def": "Giving off light; glowing.",
+    "ex": "The luminous moon lit the snowy field.",
+    "say": "LOO-mih-nus",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "translucent",
+    "pos": "adjective",
+    "def": "Letting some light through, but not clear like glass.",
+    "ex": "The translucent curtains glowed in the morning.",
+    "say": "trans-LOO-sunt",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "opaque",
+    "pos": "adjective",
+    "def": "Not letting any light through.",
+    "ex": "The window was covered with opaque frost.",
+    "say": "oh-PAKE",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "petrichor",
+    "pos": "noun",
+    "def": "The earthy smell in the air when rain falls after a dry spell.",
+    "ex": "After the storm, the garden was full of petrichor.",
+    "say": "PET-rih-kor",
+    "note": "Made up in 1964 by two Australian scientists, from Greek words for stone and the fluid in the veins of the gods.",
+    "themes": [
+     "smell",
+     "weather"
+    ]
+   },
+   {
+    "w": "redolent",
+    "pos": "adjective",
+    "def": "Full of a smell; or bringing back memories.",
+    "ex": "The kitchen was redolent of cinnamon.",
+    "say": "RED-uh-lunt",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "olfactory",
+    "pos": "adjective",
+    "def": "To do with the sense of smell.",
+    "ex": "A dog's olfactory sense is far stronger than ours.",
+    "say": "ol-FAK-tuh-ree",
+    "note": "",
+    "themes": [
+     "smell"
+    ]
+   },
+   {
+    "w": "gustatory",
+    "pos": "adjective",
+    "def": "To do with the sense of taste.",
+    "ex": "The fair was a gustatory adventure.",
+    "say": "GUS-tuh-tor-ee",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "tactile",
+    "pos": "adjective",
+    "def": "To do with touch; nice or interesting to touch.",
+    "ex": "The museum had a tactile display of furs and feathers.",
+    "say": "TAK-tile",
+    "note": "",
+    "themes": [
+     "touch"
+    ]
+   },
+   {
+    "w": "sapid",
+    "pos": "adjective",
+    "def": "Full of flavour.",
+    "ex": "The sapid stew warmed the travellers.",
+    "say": "SAP-id",
+    "note": "Its opposite, insipid, is much more common.",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "toothsome",
+    "pos": "adjective",
+    "def": "Tasty and pleasant to eat.",
+    "ex": "The baker laid out a toothsome row of tarts.",
+    "say": "TOOTH-sum",
+    "note": "",
+    "themes": [
+     "taste"
+    ]
+   },
+   {
+    "w": "dulcet",
+    "pos": "adjective",
+    "def": "Sweet and soothing to hear.",
+    "ex": "The dulcet notes of the harp filled the hall.",
+    "say": "DUL-sit",
+    "note": "From the Latin dulcis, sweet.",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "susurrus",
+    "pos": "noun",
+    "def": "A soft whispering or rustling sound.",
+    "ex": "We fell asleep to the susurrus of the pines.",
+    "say": "soo-SUR-us",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "stentorian",
+    "pos": "adjective",
+    "def": "Extremely loud and booming, of a voice.",
+    "ex": "The coach's stentorian voice reached the far end of the field.",
+    "say": "sten-TOR-ee-un",
+    "note": "Named after Stentor, a herald in Homer's Iliad whose voice was as loud as fifty men's.",
+    "themes": [
+     "sound",
+     "eponyms"
+    ]
+   },
+   {
+    "w": "plangent",
+    "pos": "adjective",
+    "def": "Loud, deep and often sad in sound.",
+    "ex": "The plangent call of the loon echoed over the lake.",
+    "say": "PLAN-junt",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "euphonious",
+    "pos": "adjective",
+    "def": "Pleasing to the ear.",
+    "ex": "Saskatoon is a euphonious name.",
+    "say": "yoo-FOH-nee-us",
+    "note": "",
+    "themes": [
+     "sound"
+    ]
+   },
+   {
+    "w": "lambent",
+    "pos": "adjective",
+    "def": "Softly glowing or flickering.",
+    "ex": "The lambent candlelight danced on the walls.",
+    "say": "LAM-bunt",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "coruscating",
+    "pos": "adjective",
+    "def": "Flashing and sparkling.",
+    "ex": "Coruscating northern lights swept the sky.",
+    "say": "KOR-us-kay-ting",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "pellucid",
+    "pos": "adjective",
+    "def": "Perfectly clear, like clean water.",
+    "ex": "We could see stones on the bottom of the pellucid lake.",
+    "say": "peh-LOO-sid",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "gossamer",
+    "pos": "adjective",
+    "def": "Very thin, light and delicate, like a cobweb.",
+    "ex": "The fairy wore gossamer wings.",
+    "say": "GOSS-uh-mer",
+    "note": "Gossamer is also the name for fine spider silk floating in the air.",
+    "themes": [
+     "sight",
+     "touch"
+    ]
+   },
+   {
+    "w": "nacreous",
+    "pos": "adjective",
+    "def": "Shimmering like the inside of a shell (mother-of-pearl).",
+    "ex": "Nacreous clouds glowed pink and green at dusk.",
+    "say": "NAY-kree-us",
+    "note": "",
+    "themes": [
+     "sight"
+    ]
+   },
+   {
+    "w": "chatoyant",
+    "pos": "adjective",
+    "def": "Showing a moving band of light, like a cat's eye.",
+    "ex": "The chatoyant stone gleamed as I turned it.",
+    "say": "shuh-TOY-unt",
+    "note": "From the French word for shining like a cat's eyes.",
+    "themes": [
+     "sight"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; petrichor, susurrus, sapid, lambent, nacreous)",
+  "Canadian Oxford Dictionary",
+  "Webster's Revised Unabridged Dictionary (1913)"
+ ],
+ "notes": "Each word's themes name its sense: taste, smell, sound, touch or sight; a few fit two senses. Sound-imitating words (buzz, crash, sizzle) are on the Sound Words list, so this list keeps to describing words. Left out and logged: none. Smell words were kept to food, nature and home on purpose, with no words for bodily smells."
+}

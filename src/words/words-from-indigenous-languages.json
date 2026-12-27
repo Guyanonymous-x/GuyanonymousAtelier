@@ -1,0 +1,960 @@
+{
+ "id": "words-from-indigenous-languages",
+ "title": "Words from many Indigenous languages of the Americas (to be checked by speakers)",
+ "shelf": "H",
+ "inspiredBy": "our own",
+ "intro": "Long before English and French reached the Americas, people here spoke hundreds of languages, and many are still spoken today. English borrowed a lot of words from them: moose, kayak, chocolate, canoe, even the name Canada! Each word here tells you which language it came from. Canadian words come first in each tier. Sheet 919 has more about these words, the nations and their home territories.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "moose",
+    "pos": "noun",
+    "def": "The largest kind of deer, with wide, flat antlers.",
+    "ex": "A moose waded into the lake to eat plants.",
+    "say": "",
+    "note": "From an Eastern Algonquian language, probably Eastern Abenaki moz.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "caribou",
+    "pos": "noun",
+    "def": "A deer of the North; both males and females grow antlers.",
+    "ex": "Herds of caribou crossed the tundra.",
+    "say": "KAIR-ih-boo",
+    "note": "From Mi'kmaq qalipu, meaning snow-shoveller, because it paws through snow for food.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "chipmunk",
+    "pos": "noun",
+    "def": "A small striped squirrel that lives on the ground.",
+    "ex": "The chipmunk stuffed seeds in its cheeks.",
+    "say": "",
+    "note": "Probably from Ojibwe ajidamoo, a word for a red squirrel.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "skunk",
+    "pos": "noun",
+    "def": "A black-and-white animal that sprays a bad smell.",
+    "ex": "We backed away slowly from the skunk.",
+    "say": "",
+    "note": "From an Algonquian language, probably Abenaki or Massachusett.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "woodchuck",
+    "pos": "noun",
+    "def": "A plump, burrowing animal; also called a groundhog.",
+    "ex": "The woodchuck popped up out of its hole.",
+    "say": "",
+    "note": "From an Algonquian word, changed in English to sound like wood and chuck.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "raccoon",
+    "pos": "noun",
+    "def": "A grey animal with a black mask and a ringed tail.",
+    "ex": "A raccoon opened our garbage bin.",
+    "say": "",
+    "note": "From Powhatan, an Algonquian language of Virginia, written down by John Smith in 1608.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "kayak",
+    "pos": "noun",
+    "def": "A narrow boat for one or two people, moved with a double paddle.",
+    "ex": "We paddled a kayak around the island.",
+    "say": "KY-ak",
+    "note": "From Inuktitut qajaq. Inuit made kayaks from driftwood and sealskin.",
+    "themes": [
+     "boats",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "igloo",
+    "pos": "noun",
+    "def": "A dome-shaped house made of snow blocks.",
+    "ex": "We built an igloo in the backyard.",
+    "say": "IG-loo",
+    "note": "From Inuktitut iglu, which means any house.",
+    "themes": [
+     "homes",
+     "winter",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "toboggan",
+    "pos": "noun",
+    "def": "A long, flat sled that curls up at the front.",
+    "ex": "Five of us fit on the toboggan.",
+    "say": "tuh-BOG-un",
+    "note": "From Mi'kmaq, by way of Canadian French.",
+    "themes": [
+     "winter",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "moccasin",
+    "pos": "noun",
+    "def": "A soft leather shoe.",
+    "ex": "Grandma sewed beads onto my moccasins.",
+    "say": "MOK-uh-sin",
+    "note": "From an Algonquian language; compare Ojibwe makizin and Powhatan mockasin.",
+    "themes": [
+     "clothing",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "canoe",
+    "pos": "noun",
+    "def": "A light, narrow boat moved with paddles.",
+    "ex": "We took the canoe down the river.",
+    "say": "kuh-NOO",
+    "note": "From Taino canoa, a language of the Caribbean, recorded by Columbus in 1492.",
+    "themes": [
+     "boats"
+    ]
+   },
+   {
+    "w": "hammock",
+    "pos": "noun",
+    "def": "A hanging bed of cloth or net.",
+    "ex": "I read in the hammock between two trees.",
+    "say": "",
+    "note": "From Taino hamaca.",
+    "themes": [
+     "home"
+    ]
+   },
+   {
+    "w": "chocolate",
+    "pos": "noun",
+    "def": "A sweet brown food made from cacao beans.",
+    "ex": "Hot chocolate warms me up after skating.",
+    "say": "",
+    "note": "From Nahuatl, the language of the Aztecs, by way of Spanish. The exact Nahuatl word is debated.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "tomato",
+    "pos": "noun",
+    "def": "A juicy red fruit eaten in salads and sauces.",
+    "ex": "We picked ripe tomatoes in August.",
+    "say": "tuh-MAY-toh",
+    "note": "From Nahuatl tomatl.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "avocado",
+    "pos": "noun",
+    "def": "A green, pear-shaped fruit with a big pit.",
+    "ex": "Dad mashed an avocado for my toast.",
+    "say": "av-uh-KAH-doh",
+    "note": "From Nahuatl ahuacatl.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "potato",
+    "pos": "noun",
+    "def": "A vegetable that grows underground.",
+    "ex": "We had mashed potatoes for supper.",
+    "say": "",
+    "note": "From Taino batata, which meant the sweet potato.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "barbecue",
+    "pos": "noun",
+    "def": "A grill for cooking food outdoors.",
+    "ex": "We cooked corn on the barbecue.",
+    "say": "BAR-bih-kyoo",
+    "note": "From Taino barbacoa, a wooden frame.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "llama",
+    "pos": "noun",
+    "def": "A woolly South American animal with a long neck.",
+    "ex": "The llama carried bags up the mountain.",
+    "say": "LAH-muh",
+    "note": "From Quechua, the language of the Inca.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "jaguar",
+    "pos": "noun",
+    "def": "A big spotted wild cat of Central and South America.",
+    "ex": "The jaguar rested on a branch.",
+    "say": "JAG-wahr",
+    "note": "From a Tupi-Guarani language of Brazil and Paraguay.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "coyote",
+    "pos": "noun",
+    "def": "A wild dog smaller than a wolf.",
+    "ex": "We heard a coyote howl on the prairie.",
+    "say": "ky-OH-tee",
+    "note": "From Nahuatl coyotl.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "muskrat",
+    "pos": "noun",
+    "def": "A brown water animal with a long, flat tail.",
+    "ex": "The muskrat swam through the reeds.",
+    "say": "",
+    "note": "From an Algonquian word, musquash, changed in English to look like musk and rat.",
+    "themes": [
+     "animals",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "mukluk",
+    "pos": "noun",
+    "def": "A tall, soft winter boot.",
+    "ex": "My mukluks kept my feet warm on the ice.",
+    "say": "MUK-luk",
+    "note": "From Yup'ik maklak, the bearded seal, whose skin was used for boots.",
+    "themes": [
+     "clothing",
+     "winter",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "anorak",
+    "pos": "noun",
+    "def": "A hooded winter jacket.",
+    "ex": "Zip up your anorak; it's windy!",
+    "say": "AN-uh-rak",
+    "note": "From Kalaallisut, the Inuit language of Greenland.",
+    "themes": [
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "tipi",
+    "pos": "noun",
+    "def": "A cone-shaped home made of poles covered with hides or canvas.",
+    "ex": "The tipi stood tall on the prairie.",
+    "say": "TEE-pee",
+    "note": "From Lakota thiipi, a dwelling. Also spelled teepee.",
+    "themes": [
+     "homes",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "wigwam",
+    "pos": "noun",
+    "def": "A dome-shaped home made of poles covered with bark or mats.",
+    "ex": "The wigwam was covered with birch bark.",
+    "say": "WIG-wom",
+    "note": "From an Eastern Algonquian language, such as Abenaki.",
+    "themes": [
+     "homes"
+    ]
+   },
+   {
+    "w": "pemmican",
+    "pos": "noun",
+    "def": "A long-lasting food of dried meat, fat and sometimes berries.",
+    "ex": "Fur traders carried pemmican on long journeys.",
+    "say": "PEM-ih-kun",
+    "note": "From Cree pimihkan, from pimiy, fat.",
+    "themes": [
+     "food",
+     "Canadian",
+     "fur trade"
+    ]
+   },
+   {
+    "w": "saskatoon",
+    "pos": "noun",
+    "def": "A sweet purple berry that grows on the prairies.",
+    "ex": "We picked saskatoons for a pie.",
+    "say": "sas-kuh-TOON",
+    "note": "From Cree misaskwatomina. The city of Saskatoon is named after it.",
+    "themes": [
+     "food",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "tamarack",
+    "pos": "noun",
+    "def": "A tree with needles that turn gold and fall off in autumn.",
+    "ex": "The tamaracks glowed yellow in the bog.",
+    "say": "TAM-uh-rak",
+    "note": "Probably from an Algonquian language.",
+    "themes": [
+     "trees",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "hickory",
+    "pos": "noun",
+    "def": "A tree with hard wood and tasty nuts.",
+    "ex": "The hickory dropped nuts on the trail.",
+    "say": "HIK-er-ee",
+    "note": "From Powhatan pawcohiccora, a milky food made from the nuts.",
+    "themes": [
+     "trees"
+    ]
+   },
+   {
+    "w": "succotash",
+    "pos": "noun",
+    "def": "A dish of corn and lima beans cooked together.",
+    "ex": "We made succotash at Thanksgiving.",
+    "say": "SUK-uh-tash",
+    "note": "From Narragansett msickquatash.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "chili",
+    "pos": "noun",
+    "def": "A hot-tasting pepper; also, a spicy stew.",
+    "ex": "The chili made my eyes water.",
+    "say": "CHIL-ee",
+    "note": "From Nahuatl chilli.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "guacamole",
+    "pos": "noun",
+    "def": "A dip made from mashed avocados.",
+    "ex": "We dipped our chips in guacamole.",
+    "say": "gwah-kuh-MOH-lee",
+    "note": "From Nahuatl ahuacamolli, avocado sauce.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "maize",
+    "pos": "noun",
+    "def": "Corn.",
+    "ex": "Maize was first grown in Mexico thousands of years ago.",
+    "say": "MAYZ",
+    "note": "From Taino mahiz.",
+    "themes": [
+     "food",
+     "farm"
+    ]
+   },
+   {
+    "w": "hurricane",
+    "pos": "noun",
+    "def": "A huge storm with very strong winds that forms over warm seas.",
+    "ex": "The hurricane reached Nova Scotia as a strong storm.",
+    "say": "HUR-ih-kun",
+    "note": "From Taino hurakan, by way of Spanish.",
+    "themes": [
+     "weather"
+    ]
+   },
+   {
+    "w": "iguana",
+    "pos": "noun",
+    "def": "A large lizard with spines down its back.",
+    "ex": "The iguana sunned itself on a rock.",
+    "say": "ih-GWAH-nuh",
+    "note": "From Taino iwana.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "toucan",
+    "pos": "noun",
+    "def": "A tropical bird with a huge, colourful beak.",
+    "ex": "The toucan cracked a fruit with its beak.",
+    "say": "TOO-kan",
+    "note": "From Tupi tukana.",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "piranha",
+    "pos": "noun",
+    "def": "A South American river fish with sharp teeth.",
+    "ex": "Piranhas swam in the Amazon River.",
+    "say": "pih-RAN-uh",
+    "note": "From Tupi pira, fish, plus a word for tooth.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "condor",
+    "pos": "noun",
+    "def": "A huge vulture of the Andes Mountains.",
+    "ex": "The condor soared over the peaks.",
+    "say": "KON-dor",
+    "note": "From Quechua kuntur.",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "puma",
+    "pos": "noun",
+    "def": "A large wild cat; also called a cougar or mountain lion.",
+    "ex": "A puma prowled through the forest.",
+    "say": "POO-muh",
+    "note": "From Quechua.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "alpaca",
+    "pos": "noun",
+    "def": "A South American animal like a small llama, raised for its soft wool.",
+    "ex": "My mittens are made of alpaca wool.",
+    "say": "al-PAK-uh",
+    "note": "From Aymara allpaqa, a language of the Andes.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "quinoa",
+    "pos": "noun",
+    "def": "Small seeds cooked and eaten like rice.",
+    "ex": "We had quinoa salad for lunch.",
+    "say": "KEEN-wah",
+    "note": "From Quechua kinwa.",
+    "themes": [
+     "food"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "muskeg",
+    "pos": "noun",
+    "def": "A northern swamp of wet, spongy moss.",
+    "ex": "Our boots sank into the muskeg.",
+    "say": "MUS-keg",
+    "note": "From Cree maskek.",
+    "themes": [
+     "geography",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "totem",
+    "pos": "noun",
+    "def": "An animal or natural thing that is the emblem of a family or clan.",
+    "ex": "The beaver was the totem of his family.",
+    "say": "TOH-tem",
+    "note": "From Ojibwe odoodem, his or her clan. Totem poles are carved by Northwest Coast peoples.",
+    "themes": [
+     "culture",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "potlatch",
+    "pos": "noun",
+    "def": "A ceremony of Northwest Coast peoples with feasting and the giving of gifts.",
+    "ex": "The family held a potlatch to honour the new chief.",
+    "say": "POT-latch",
+    "note": "From Chinook Jargon, from Nuu-chah-nulth. The Canadian government banned the potlatch from 1885 to 1951.",
+    "themes": [
+     "culture",
+     "Canadian",
+     "history"
+    ]
+   },
+   {
+    "w": "powwow",
+    "pos": "noun",
+    "def": "A gathering of First Nations people with dancing, drumming and singing.",
+    "ex": "Visitors are welcome at the summer powwow.",
+    "say": "POW-wow",
+    "note": "From Narragansett powwaw, a healer or spiritual leader.",
+    "themes": [
+     "culture",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "sachem",
+    "pos": "noun",
+    "def": "A chief of some Algonquian peoples.",
+    "ex": "The sachem spoke for his people.",
+    "say": "SAY-chum",
+    "note": "From Narragansett.",
+    "themes": [
+     "culture",
+     "government"
+    ]
+   },
+   {
+    "w": "inuksuk",
+    "pos": "noun",
+    "def": "A stone figure built by Inuit to guide travellers or mark a place.",
+    "ex": "An inuksuk stood on the hill above the bay.",
+    "say": "ih-NOOK-sook",
+    "note": "From Inuktitut: something that acts in place of a person.",
+    "themes": [
+     "culture",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "ulu",
+    "pos": "noun",
+    "def": "A knife with a curved blade, traditionally used by Inuit women.",
+    "ex": "Her ulu cut the fish neatly.",
+    "say": "OO-loo",
+    "note": "From Inuktitut.",
+    "themes": [
+     "tools",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "chinook",
+    "pos": "noun",
+    "def": "A warm, dry wind that blows down the Rockies in winter.",
+    "ex": "A chinook melted the snow in Calgary overnight.",
+    "say": "shih-NOOK",
+    "note": "Named after the Chinook people of the Pacific coast; their name came from the Lower Chehalis language.",
+    "themes": [
+     "weather",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "skookum",
+    "pos": "adjective",
+    "def": "Strong, big or excellent.",
+    "ex": "That's a skookum canoe!",
+    "say": "SKOO-kum",
+    "note": "From Chinook Jargon, a trading language of the Pacific Northwest. Still used in British Columbia.",
+    "themes": [
+     "Canadian",
+     "slang"
+    ]
+   },
+   {
+    "w": "sasquatch",
+    "pos": "noun",
+    "def": "A huge, hairy creature said to live in the forests of the Pacific Northwest.",
+    "ex": "Hikers joke about spotting a sasquatch.",
+    "say": "SAS-kwatch",
+    "note": "From Halq'emeylem sasq'ets, a word of the Sts'ailes and other Sto:lo peoples of British Columbia.",
+    "themes": [
+     "mythical creatures",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "terrapin",
+    "pos": "noun",
+    "def": "A kind of turtle that lives in fresh or slightly salty water.",
+    "ex": "A terrapin slid off the log.",
+    "say": "TAIR-uh-pin",
+    "note": "From an Algonquian language, probably Powhatan.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "persimmon",
+    "pos": "noun",
+    "def": "An orange fruit that is sweet when soft and ripe.",
+    "ex": "The persimmon tasted like honey.",
+    "say": "per-SIM-un",
+    "note": "From Powhatan.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "manatee",
+    "pos": "noun",
+    "def": "A large, slow sea animal that eats water plants.",
+    "ex": "The manatee grazed on sea grass.",
+    "say": "MAN-uh-tee",
+    "note": "From a Carib or Taino word, by way of Spanish.",
+    "themes": [
+     "animals",
+     "ocean"
+    ]
+   },
+   {
+    "w": "savanna",
+    "pos": "noun",
+    "def": "A grassy plain with few trees, in a hot region.",
+    "ex": "Zebras roamed the savanna.",
+    "say": "suh-VAN-uh",
+    "note": "From Taino zabana.",
+    "themes": [
+     "geography"
+    ]
+   },
+   {
+    "w": "capybara",
+    "pos": "noun",
+    "def": "The world's largest rodent, from South America.",
+    "ex": "The capybara relaxed in the warm water.",
+    "say": "kap-ih-BAR-uh",
+    "note": "From Tupi, meaning grass-eater.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "tapir",
+    "pos": "noun",
+    "def": "A pig-shaped animal with a short trunk.",
+    "ex": "The tapir sniffed with its bendy snout.",
+    "say": "TAY-per",
+    "note": "From Tupi tapira.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "axolotl",
+    "pos": "noun",
+    "def": "A Mexican salamander that keeps its frilly gills all its life.",
+    "ex": "The axolotl seemed to smile in its tank.",
+    "say": "AK-suh-lot-ul",
+    "note": "From Nahuatl atl, water, plus Xolotl, the name of a god.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "ocelot",
+    "pos": "noun",
+    "def": "A spotted wild cat of Central and South America.",
+    "ex": "The ocelot hunted at night.",
+    "say": "OS-uh-lot",
+    "note": "From Nahuatl ocelotl, by way of French.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "jerky",
+    "pos": "noun",
+    "def": "Meat cut into strips and dried.",
+    "ex": "We packed beef jerky for the hike.",
+    "say": "JER-kee",
+    "note": "From Quechua ch'arki, dried meat, by way of Spanish.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "poncho",
+    "pos": "noun",
+    "def": "A cloak like a blanket with a hole for your head.",
+    "ex": "My rain poncho kept me dry.",
+    "say": "PON-choh",
+    "note": "Probably from Mapudungun, the language of the Mapuche people of Chile.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "guano",
+    "pos": "noun",
+    "def": "Droppings of seabirds or bats, used as a rich fertilizer.",
+    "ex": "Ships carried guano from Peru to fertilize farms.",
+    "say": "GWAH-noh",
+    "note": "From Quechua wanu, fertilizer, by way of Spanish.",
+    "themes": [
+     "farm",
+     "birds"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "Canada",
+    "pos": "noun",
+    "def": "The name of our country.",
+    "ex": "Canada has ten provinces and three territories.",
+    "say": "",
+    "note": "From kanata, a word for village in the language of the St. Lawrence Iroquoians, recorded by Jacques Cartier in 1535.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Quebec",
+    "pos": "noun",
+    "def": "A province of Canada and its capital city.",
+    "ex": "Quebec City has stone walls.",
+    "say": "kweh-BEK",
+    "note": "From an Algonquian word meaning where the river narrows.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Ontario",
+    "pos": "noun",
+    "def": "The province between Quebec and Manitoba.",
+    "ex": "Ontario has more people than any other province.",
+    "say": "on-TAIR-ee-oh",
+    "note": "Probably from an Iroquoian language, often said to mean great lake or beautiful lake.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Toronto",
+    "pos": "noun",
+    "def": "The capital of Ontario and Canada's largest city.",
+    "ex": "We rode the subway in Toronto.",
+    "say": "",
+    "note": "Probably from Mohawk tkaronto, where there are trees standing in the water.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Manitoba",
+    "pos": "noun",
+    "def": "A prairie province in the middle of Canada.",
+    "ex": "Manitoba has thousands of lakes.",
+    "say": "man-ih-TOH-buh",
+    "note": "From Cree, Ojibwe or Assiniboine; experts still debate the meaning.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Saskatchewan",
+    "pos": "noun",
+    "def": "A prairie province of Canada, and a river.",
+    "ex": "Saskatchewan grows a lot of wheat.",
+    "say": "sas-KACH-uh-wun",
+    "note": "From Cree kisiskaciwani-sipiy, swift-flowing river.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Yukon",
+    "pos": "noun",
+    "def": "A territory in the far northwest of Canada.",
+    "ex": "Gold was found in the Yukon in 1896.",
+    "say": "YOO-kon",
+    "note": "From Gwich'in, meaning great river.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Nunavut",
+    "pos": "noun",
+    "def": "Canada's largest territory, created in 1999.",
+    "ex": "Iqaluit is the capital of Nunavut.",
+    "say": "NOO-nuh-voot",
+    "note": "Inuktitut for our land.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Mississauga",
+    "pos": "noun",
+    "def": "A city in Ontario, beside Lake Ontario.",
+    "ex": "My cousins live in Mississauga.",
+    "say": "mis-ih-SAW-guh",
+    "note": "From Anishinaabe, meaning large river mouth; also the name of a First Nation.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "Kelowna",
+    "pos": "noun",
+    "def": "A city in the Okanagan Valley of British Columbia.",
+    "ex": "We picked cherries near Kelowna.",
+    "say": "keh-LOH-nuh",
+    "note": "From nsyilxcen, the Okanagan language, meaning grizzly bear.",
+    "themes": [
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "wampum",
+    "pos": "noun",
+    "def": "Beads made from shells, woven into belts to record agreements and history.",
+    "ex": "The wampum belt recorded a treaty.",
+    "say": "WOM-pum",
+    "note": "From Massachusett wampumpeag, white strings of beads. The Haudenosaunee Two Row Wampum records a treaty from 1613.",
+    "themes": [
+     "history",
+     "culture"
+    ]
+   },
+   {
+    "w": "sagamore",
+    "pos": "noun",
+    "def": "A chief of some Algonquian peoples of the Northeast.",
+    "ex": "The sagamore welcomed the traders.",
+    "say": "SAG-uh-mor",
+    "note": "From Eastern Abenaki.",
+    "themes": [
+     "history",
+     "government"
+    ]
+   },
+   {
+    "w": "quahog",
+    "pos": "noun",
+    "def": "A thick-shelled clam of the Atlantic coast.",
+    "ex": "We dug for quahogs at low tide.",
+    "say": "KOH-hog",
+    "note": "From Narragansett poquauhock.",
+    "themes": [
+     "ocean",
+     "food"
+    ]
+   },
+   {
+    "w": "mugwump",
+    "pos": "noun",
+    "def": "Someone who stays neutral or will not choose a side.",
+    "ex": "Stop being a mugwump and vote!",
+    "say": "MUG-wump",
+    "note": "From Massachusett mugquomp, a war leader or great man. In 1884 it became a joke name for American politicians who switched sides.",
+    "themes": [
+     "government",
+     "fun to say"
+    ]
+   },
+   {
+    "w": "caucus",
+    "pos": "noun",
+    "def": "A meeting of members of a political party.",
+    "ex": "The party held a caucus in Ottawa.",
+    "say": "KAW-kus",
+    "note": "Possibly from Powhatan, a word for an adviser. No one is sure.",
+    "themes": [
+     "government"
+    ]
+   },
+   {
+    "w": "pecan",
+    "pos": "noun",
+    "def": "A sweet nut from a tall tree.",
+    "ex": "Grandma baked a pecan pie.",
+    "say": "pih-KAHN",
+    "note": "From Miami-Illinois pakani, an Algonquian language.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "tapioca",
+    "pos": "noun",
+    "def": "Small, chewy pearls made from the cassava root, used in puddings and bubble tea.",
+    "ex": "Bubble tea has tapioca pearls.",
+    "say": "tap-ee-OH-kuh",
+    "note": "From Tupi tipi'oka.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "kinkajou",
+    "pos": "noun",
+    "def": "A tropical animal with a long tail that it can grip with, related to raccoons.",
+    "ex": "The kinkajou hung by its tail to reach the fruit.",
+    "say": "KING-kuh-joo",
+    "note": "Probably from an Algonquian word for the wolverine, which French explorers gave to this quite different animal.",
+    "themes": [
+     "animals",
+     "word mix-ups"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Oxford English Dictionary (online etymologies)",
+  "Merriam-Webster online (etymologies)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Canadian Oxford Dictionary",
+  "Dictionary of Canadianisms on Historical Principles, 2nd ed. (DCHP-2, UBC)",
+  "The Canadian Encyclopedia (place names, potlatch, inuksuk)",
+  "Natural Resources Canada, Canadian Geographical Names Database",
+  "Itwewina Plains Cree dictionary (University of Alberta; pemmican, saskatoon, muskeg)",
+  "Ojibwe People's Dictionary (University of Minnesota; totem, chipmunk, moccasin)",
+  "Inuit Tapiriit Kanatami (Inuktitut terms)"
+ ],
+ "notes": "Each word is credited to its language. Where experts are not sure of the exact language, the note says \"an Algonquian language\" (or Iroquoian, and so on) or \"probably\". Canadian words come first in every tier, then words from the rest of the Americas. Some words are also in pilot list 12 (Canadian Words); they are the heart of this theme, so they are kept. Before publishing, it would be good to have the credits checked by a First Nations, Inuit or Metis language educator. Guano is kept under Dave's ruling of 17 December 2026 that plain farm-waste words are fine. Left out out of respect: words for sacred beings and ceremonies of living traditions (for example manitou, wendigo). Left out and logged: tobacco, peyote, coca, hooch (D, Removed); kinnikinnick (D, Your call: also a plant name); cannibal, tomahawk (G, Removed); squaw, papoose, husky (O, Removed: offensive or from an offensive name); cougar (R, Your call); parka (not used: it reached English from Nenets in Siberia, by way of Russian and Aleut)."
+}

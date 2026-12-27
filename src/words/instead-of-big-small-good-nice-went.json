@@ -1,0 +1,899 @@
+{
+ "id": "instead-of-big-small-good-nice-went",
+ "title": "Instead of \"Big\", \"Small\", \"Good\", \"Nice\" and \"Went\"",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "\"Big\", \"small\", \"good\", \"nice\" and \"went\" get used so often that they hardly say anything at all. Swap one for a word from this page and show your reader exactly how big, how small, how good, how nice, or how someone went.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "huge",
+    "pos": "adjective",
+    "def": "Very, very big.",
+    "ex": "A huge moose stood in the road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "giant",
+    "pos": "adjective",
+    "def": "As big as a giant.",
+    "ex": "We built a giant snowman.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "large",
+    "pos": "adjective",
+    "def": "Big in size.",
+    "ex": "Dad ordered a large pizza.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "tall",
+    "pos": "adjective",
+    "def": "Big from bottom to top.",
+    "ex": "The tall tree touched the clouds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "tiny",
+    "pos": "adjective",
+    "def": "Very, very small.",
+    "ex": "A tiny ladybug sat on my finger.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "little",
+    "pos": "adjective",
+    "def": "Small.",
+    "ex": "The little duckling followed its mother.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "wee",
+    "pos": "adjective",
+    "def": "Very small.",
+    "ex": "The wee mouse squeaked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "great",
+    "pos": "adjective",
+    "def": "Very good.",
+    "ex": "We had a great time at the fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "super",
+    "pos": "adjective",
+    "def": "Really good.",
+    "ex": "You did a super job on your painting!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "awesome",
+    "pos": "adjective",
+    "def": "So good it amazes you.",
+    "ex": "The fireworks were awesome!",
+    "say": "AW-sum",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "best",
+    "pos": "adjective",
+    "def": "Better than all the others.",
+    "ex": "This is the best sandwich ever.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "fun",
+    "pos": "adjective",
+    "def": "Making you happy and full of play.",
+    "ex": "We had a fun day at the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "lovely",
+    "pos": "adjective",
+    "def": "Very pretty or pleasing.",
+    "ex": "What a lovely garden!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "kind",
+    "pos": "adjective",
+    "def": "Caring and gentle to others.",
+    "ex": "The kind lady gave us apples.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "sweet",
+    "pos": "adjective",
+    "def": "Gentle and kind in a cute way.",
+    "ex": "It was sweet of you to share.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "rode",
+    "pos": "verb",
+    "def": "Went on a bike, a horse or in a car or bus.",
+    "ex": "We rode our bikes to the park.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "drove",
+    "pos": "verb",
+    "def": "Went in a car that you steer.",
+    "ex": "Mom drove us to the arena.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "flew",
+    "pos": "verb",
+    "def": "Went through the air.",
+    "ex": "We flew to Halifax to see Grandpa.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "zoomed",
+    "pos": "verb",
+    "def": "Went very fast.",
+    "ex": "The sled zoomed down the hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "left",
+    "pos": "verb",
+    "def": "Went away from a place.",
+    "ex": "The bus left at eight o'clock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "enormous",
+    "pos": "adjective",
+    "def": "Much bigger than usual.",
+    "ex": "An enormous wave crashed on the rocks.",
+    "say": "ih-NOR-mus",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "gigantic",
+    "pos": "adjective",
+    "def": "Like a giant; extremely big.",
+    "ex": "The gigantic pumpkin won first prize.",
+    "say": "jy-GAN-tik",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "massive",
+    "pos": "adjective",
+    "def": "Big, heavy and solid.",
+    "ex": "A massive boulder blocked the trail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "immense",
+    "pos": "adjective",
+    "def": "So big it seems to have no end.",
+    "ex": "The immense prairie stretched to the sky.",
+    "say": "ih-MENSE",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "miniature",
+    "pos": "adjective",
+    "def": "A very small copy of something.",
+    "ex": "She built a miniature train set.",
+    "say": "MIN-ee-uh-chur",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "puny",
+    "pos": "adjective",
+    "def": "Small and weak.",
+    "ex": "The puny seedling grew into a tall sunflower.",
+    "say": "PYOO-nee",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "teeny",
+    "pos": "adjective",
+    "def": "Very tiny.",
+    "ex": "A teeny spider spun a web on my bike.",
+    "say": "TEE-nee",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "excellent",
+    "pos": "adjective",
+    "def": "Very, very good.",
+    "ex": "Your science project is excellent.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "wonderful",
+    "pos": "adjective",
+    "def": "Full of wonder; very good.",
+    "ex": "We had a wonderful week at camp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "terrific",
+    "pos": "adjective",
+    "def": "Extremely good.",
+    "ex": "That was a terrific save, goalie!",
+    "say": "tuh-RIF-ik",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "outstanding",
+    "pos": "adjective",
+    "def": "So good it stands out from the rest.",
+    "ex": "Raj gave an outstanding speech.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "pleasant",
+    "pos": "adjective",
+    "def": "Nice and enjoyable.",
+    "ex": "We took a pleasant walk by the river.",
+    "say": "PLEZ-unt",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "delightful",
+    "pos": "adjective",
+    "def": "Very pleasing; full of delight.",
+    "ex": "The puppet show was delightful.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "charming",
+    "pos": "adjective",
+    "def": "Pleasing in a way that wins you over.",
+    "ex": "We stayed in a charming little inn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "travelled",
+    "pos": "verb",
+    "def": "Went from one place to another, often far.",
+    "ex": "We travelled across Canada by train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "journeyed",
+    "pos": "verb",
+    "def": "Went on a long trip.",
+    "ex": "The explorers journeyed down the Mackenzie River.",
+    "say": "JUR-need",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "departed",
+    "pos": "verb",
+    "def": "Went away; left.",
+    "ex": "The ferry departed from Tsawwassen at noon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "rushed",
+    "pos": "verb",
+    "def": "Went somewhere in a big hurry.",
+    "ex": "We rushed to catch the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "headed",
+    "pos": "verb",
+    "def": "Went toward a place.",
+    "ex": "After school, we headed to the library.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "visited",
+    "pos": "verb",
+    "def": "Went to see a person or place.",
+    "ex": "We visited Grandma in Moncton.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "colossal",
+    "pos": "adjective",
+    "def": "Extremely large, like a huge statue.",
+    "ex": "A colossal iceberg drifted past Newfoundland.",
+    "say": "kuh-LOSS-ul",
+    "note": "From the Colossus of Rhodes, a giant ancient statue.",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "mammoth",
+    "pos": "adjective",
+    "def": "Huge, like the woolly mammoth.",
+    "ex": "Cleaning the garage was a mammoth task.",
+    "say": "MAM-uth",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "towering",
+    "pos": "adjective",
+    "def": "Very tall, rising high above.",
+    "ex": "Towering cedars shaded the trail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "vast",
+    "pos": "adjective",
+    "def": "Huge in area or amount.",
+    "ex": "The vast tundra stretched in every direction.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "monumental",
+    "pos": "adjective",
+    "def": "Huge and important, like a monument.",
+    "ex": "Building the railway was a monumental effort.",
+    "say": "mon-yoo-MEN-tul",
+    "note": "",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "minuscule",
+    "pos": "adjective",
+    "def": "Extremely small.",
+    "ex": "There was a minuscule crack in the glass.",
+    "say": "MIN-uh-skyool",
+    "note": "Notice the spelling: minu, not mini.",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "diminutive",
+    "pos": "adjective",
+    "def": "Unusually small.",
+    "ex": "The diminutive pony led the parade.",
+    "say": "dih-MIN-yoo-tiv",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "minute",
+    "pos": "adjective",
+    "def": "Very tiny.",
+    "ex": "The detective spotted a minute speck of mud.",
+    "say": "my-NOOT",
+    "note": "Say it my-NOOT, not like the minute on a clock.",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "microscopic",
+    "pos": "adjective",
+    "def": "So small you need a microscope to see it.",
+    "ex": "Pond water is full of microscopic life.",
+    "say": "my-kruh-SKOP-ik",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "exemplary",
+    "pos": "adjective",
+    "def": "So good that others should copy it.",
+    "ex": "Her exemplary work earned an award.",
+    "say": "ig-ZEM-pluh-ree",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "superb",
+    "pos": "adjective",
+    "def": "Of the very highest quality.",
+    "ex": "The view from the summit was superb.",
+    "say": "soo-PERB",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "exceptional",
+    "pos": "adjective",
+    "def": "Unusually good; far above normal.",
+    "ex": "He has an exceptional memory for names.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "congenial",
+    "pos": "adjective",
+    "def": "Pleasant and easy to get along with.",
+    "ex": "The congenial hosts made us feel at home.",
+    "say": "kun-JEE-nee-ul",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "cordial",
+    "pos": "adjective",
+    "def": "Warm and polite.",
+    "ex": "The mayor gave the visitors a cordial welcome.",
+    "say": "KOR-jul",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "amiable",
+    "pos": "adjective",
+    "def": "Friendly and good-natured.",
+    "ex": "The amiable shopkeeper knew every customer's name.",
+    "say": "AY-mee-uh-bul",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "gracious",
+    "pos": "adjective",
+    "def": "Kind, polite and generous.",
+    "ex": "She was gracious even in defeat.",
+    "say": "GRAY-shus",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "proceeded",
+    "pos": "verb",
+    "def": "Went on, especially after stopping.",
+    "ex": "After lunch, the hikers proceeded up the ridge.",
+    "say": "proh-SEE-did",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "embarked",
+    "pos": "verb",
+    "def": "Went on board a ship or plane; set out on something new.",
+    "ex": "We embarked on the ferry at dawn.",
+    "say": "em-BARKT",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "ventured",
+    "pos": "verb",
+    "def": "Went somewhere new or risky.",
+    "ex": "The cub ventured out of the den.",
+    "say": "VEN-churd",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "ascended",
+    "pos": "verb",
+    "def": "Went up.",
+    "ex": "The climbers ascended the frozen waterfall.",
+    "say": "uh-SEN-did",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "gargantuan",
+    "pos": "adjective",
+    "def": "Enormous.",
+    "ex": "The giant ate a gargantuan breakfast.",
+    "say": "gar-GAN-choo-un",
+    "note": "From Gargantua, a giant with a huge appetite in a French story from the 1530s.",
+    "themes": [
+     "big",
+     "eponyms"
+    ]
+   },
+   {
+    "w": "brobdingnagian",
+    "pos": "adjective",
+    "def": "Gigantic.",
+    "ex": "The brobdingnagian dog was bigger than the pony.",
+    "say": "brob-ding-NAG-ee-un",
+    "note": "From Brobdingnag, the land of giants in Gulliver's Travels (1726).",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "behemoth",
+    "pos": "noun",
+    "def": "Something enormous and powerful.",
+    "ex": "The new cruise ship is a behemoth.",
+    "say": "bih-HEE-muth",
+    "note": "From a huge beast named in the Bible.",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "ginormous",
+    "pos": "adjective",
+    "def": "Giant and enormous at once.",
+    "ex": "Look at that ginormous snowbank!",
+    "say": "jy-NOR-mus",
+    "note": "A blend of giant and enormous.",
+    "themes": [
+     "big",
+     "blends"
+    ]
+   },
+   {
+    "w": "humongous",
+    "pos": "adjective",
+    "def": "Very, very big.",
+    "ex": "We ate a humongous bowl of poutine.",
+    "say": "hyoo-MUNG-gus",
+    "note": "American slang from the 1960s.",
+    "themes": [
+     "big"
+    ]
+   },
+   {
+    "w": "Lilliputian",
+    "pos": "adjective",
+    "def": "Very small.",
+    "ex": "The dollhouse had Lilliputian teacups.",
+    "say": "lil-ih-PYOO-shun",
+    "note": "From Lilliput, the land of tiny people in Gulliver's Travels.",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "itty-bitty",
+    "pos": "adjective",
+    "def": "Tiny.",
+    "ex": "An itty-bitty kitten mewed in the box.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "small",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "teensy",
+    "pos": "adjective",
+    "def": "Teeny-tiny.",
+    "ex": "Can I have just a teensy piece of cake?",
+    "say": "TEEN-see",
+    "note": "",
+    "themes": [
+     "small"
+    ]
+   },
+   {
+    "w": "splendiferous",
+    "pos": "adjective",
+    "def": "Splendid; marvellous.",
+    "ex": "What a splendiferous costume!",
+    "say": "splen-DIF-er-us",
+    "note": "A joking, puffed-up form of splendid.",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "spiffing",
+    "pos": "adjective",
+    "def": "Excellent (old British slang).",
+    "ex": "\"What a spiffing idea!\" said the duke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "nifty",
+    "pos": "adjective",
+    "def": "Clever and handy; very good.",
+    "ex": "That is a nifty way to fold a map.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "capital",
+    "pos": "adjective",
+    "def": "Excellent (old-fashioned).",
+    "ex": "\"Capital!\" cried the captain. \"We sail at dawn.\"",
+    "say": "",
+    "note": "Common in old adventure stories.",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "winsome",
+    "pos": "adjective",
+    "def": "Charming in a sweet, innocent way.",
+    "ex": "The puppy had a winsome face.",
+    "say": "WIN-sum",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "affable",
+    "pos": "adjective",
+    "def": "Friendly and easy to talk to.",
+    "ex": "The affable ranger answered all our questions.",
+    "say": "AF-uh-bul",
+    "note": "",
+    "themes": [
+     "nice"
+    ]
+   },
+   {
+    "w": "skedaddled",
+    "pos": "verb",
+    "def": "Went away very quickly.",
+    "ex": "When the dog barked, the raccoons skedaddled.",
+    "say": "skih-DAD-uld",
+    "note": "American slang from the 1860s; where it came from is not known.",
+    "themes": [
+     "went",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "absquatulated",
+    "pos": "verb",
+    "def": "Went off suddenly; ran away (a joke word).",
+    "ex": "The thief absquatulated with the pie.",
+    "say": "ab-SKWOCH-uh-lay-tid",
+    "note": "A made-up, fancy-sounding word from 1830s America.",
+    "themes": [
+     "went",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "vamoosed",
+    "pos": "verb",
+    "def": "Went away in a hurry.",
+    "ex": "The kids vamoosed before chores began.",
+    "say": "vuh-MOOST",
+    "note": "From the Spanish vamos, \"let's go\".",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "peregrinated",
+    "pos": "verb",
+    "def": "Went travelling from place to place.",
+    "ex": "The poet peregrinated across Europe on foot.",
+    "say": "PAIR-uh-grih-nay-tid",
+    "note": "From the Latin peregrinus, a traveller from abroad; the peregrine falcon shares the root.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "sallied",
+    "pos": "verb",
+    "def": "Went out boldly, often with \"forth\".",
+    "ex": "The knights sallied forth from the castle.",
+    "say": "SAL-eed",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online and Merriam-Webster Thesaurus (checking only)",
+  "Oxford English Dictionary (online; absquatulate, skedaddle, brobdingnagian, splendiferous)",
+  "Canadian Oxford Dictionary",
+  "Roget's Thesaurus (1911, public domain)"
+ ],
+ "notes": "The themes field says which word each one replaces: big, small, good, nice or went. Walking and talking verbs are on the \"Instead of Said and Walked\" list, and more moving verbs are on Ways to Move, so the \"went\" words here are mostly about travelling, leaving and heading somewhere. Left out and logged: none needed for safety. Considered and dropped: whopping and whopper (Your call: fine, but whopper also means a big lie)."
+}

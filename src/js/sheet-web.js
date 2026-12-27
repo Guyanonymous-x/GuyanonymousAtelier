@@ -26,8 +26,22 @@
       const tick = text => { blanks++; const el = make('input'); el.type = 'checkbox'; quiet(el); el.checked = !!mine[blankOf('tick', text)]; el.addEventListener('change', () => { REF11.type(sheet.id, blankOf('tick', text), el.checked); FOLDER.touch(); }); return make('label', [el, make('div', lines(text))]); };
       const gaps = (part, text, count) => part.split(/(\{\d+\})/).flatMap(bit => (/^\{\d+\}$/.test(bit) ? [blank(blankOf('gap', text, count.at++), 0, tell(text).replace(/\{\d+\}|\*\*/g, '').trim(), GAP)] : bit ? plain(bit) : []));
       const words = (text, inLink, count = { at: 0 }) => tell(text).split('**').flatMap((part, at) => { const kids = !part ? [] : inLink ? [document.createTextNode(I18N.mark(part))] : gaps(part, text, count); return at % 2 && part ? [make('b', kids)] : kids; });
-      const lines = (cell, address) => [].concat(cell).filter(text => typeof text === 'string' && text).map(text => make('div', address ? link(words(text, true), address) : words(text)));
+      // a sign of the punctuation sheets: from the font, drawn, or a line with what the voice does above each word (mod-punct-marks.js)
+      const drawn = ({ svg, text, tall, voice }) => {
+        const el = make('div', [], voice ? 'sw-voice' : 'sw-mark');
+        if (voice) voice.forEach(([word, marks]) => { const over = make('span', [], 'sw-over'), both = make('span', [over, make('span', [document.createTextNode(word)])], 'sw-word'); over.innerHTML = marks.join(''); el.append(both, ' '); });
+        else { el.style.fontSize = tall / 4.2 + 'em'; if (svg) el.innerHTML = svg; else el.textContent = text; } return el;
+      };
+      const lines = (cell, address) => [].concat(cell).filter(text => text && (text.web || typeof text === 'string')).map(text => (text.web ? drawn(text.web) : make('div', address ? link(words(text, true), address) : words(text))));
+      // the dictionary: a box to find a word in, and the letters (mod-wordbook.js)
+      const find = look => {
+        const box = make('input'), out = make('div'), tellOut = make('p', [], 'sw-small'); box.type = 'search'; quiet(box); let timer = 0; tellOut.setAttribute('aria-live', 'polite');
+        const go = () => { const text = box.value.trim(); if (text.length < 2) { tellOut.textContent = ''; out.replaceChildren(); return; } const [many, [, ...rest]] = look(text); tellOut.textContent = tell(many ? many > 60 ? 'The first 60 words found:' : 'Found:' : 'No word found. Try fewer letters, or choose “All grades”.'); out.replaceChildren(...(many ? [kinds.table(...rest)] : [])); };
+        box.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(go, 200); }); return make('div', [make('label', [make('span', words('**Find a word:**')), box]), tellOut, out], 'sw-find');
+      };
+      const letters = (list, now) => make('div', list.map(letter => { const go = make('button', letter, letter === now ? 'sw-letter sw-on' : 'sw-letter'); go.type = 'button'; if (letter === now) go.setAttribute('aria-current', 'true'); go.addEventListener('click', () => { const tpl = currentTemplate(); setPaperParam(tpl, 'letter', letter); buildPaperControls(); updateHUD(); }); return go; }), 'sw-letters');
       const kinds = {
+        find, letters,
         p: text => make('p', words(text)), small: text => make('p', words(text), 'sw-small'), h: text => make('h3', words(text)), rule: () => make('hr'),
         note: text => make('div', lines(text), NOTE), warn: text => make('div', lines(text), WARN),
         dots: list => make('ul', list.map(one => make('li', lines(one)))), ticks: list => make('ul', list.map(one => make('li', tick(one))), TICKS), steps: list => make('ol', list.map(one => make('li', lines(one)))),

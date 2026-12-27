@@ -371,6 +371,9 @@
     #sheet-web textarea { display: block; width: 100%; min-height: 0; resize: vertical; overflow: auto; }
     #sheet-web .sw-gap { width: 11em; max-width: 100%; }
     #sheet-web textarea:focus-visible, #sheet-web .sw-gap:focus-visible, #sheet-web .sw-ticks input:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
+    #sheet-web .sw-find label { display: flex; flex-wrap: wrap; gap: 0.4em 0.8em; align-items: center; } #sheet-web .sw-find input { flex: 1 1 14em; max-width: 26em; font: inherit; padding: 0.35em 0.6em; color: #17233b; background: #fff; border: 1.5px solid #55627a; border-radius: 6px; }
+    #sheet-web .sw-letters { display: flex; flex-wrap: wrap; gap: 0.3em; margin: 0.9em 0; } #sheet-web .sw-letter { font: inherit; font-weight: 600; min-width: 2.1em; padding: 0.25em 0.4em; color: #17233b; background: #e3eaf5; border: 1px solid #8fa0bd; border-radius: 6px; cursor: pointer; } #sheet-web .sw-letter.sw-on { background: #17233b; color: #fff; }
+    #sheet-web .sw-letter:focus-visible, #sheet-web .sw-find input:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
     #sheet-web .sw-jump { color: #0b4fb3; text-decoration: underline; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
     #sheet-web .sw-jump:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
     #sheet-web .sw-first { font-weight: 600; }

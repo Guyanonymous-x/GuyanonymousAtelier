@@ -1,0 +1,966 @@
+{
+ "id": "canadian-words",
+ "title": "Canadian Words",
+ "shelf": "H",
+ "inspiredBy": "our own",
+ "intro": "Some words are Canadian through and through, like toque and loonie. Others, like kayak, moose and Canada itself, come from the First Nations and Inuit languages spoken here long before English and French.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "toque",
+    "pos": "noun",
+    "def": "A warm knitted winter hat.",
+    "ex": "Put on your toque; it's cold!",
+    "say": "TOOK",
+    "note": "Also spelled tuque.",
+    "themes": [
+     "Canadianisms",
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "mitts",
+    "pos": "noun",
+    "def": "Warm mittens.",
+    "ex": "My mitts got wet in the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "snowbank",
+    "pos": "noun",
+    "def": "A big pile of snow.",
+    "ex": "The plow made a huge snowbank.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "winter"
+    ]
+   },
+   {
+    "w": "snowsuit",
+    "pos": "noun",
+    "def": "A warm, puffy suit for playing in snow.",
+    "ex": "Zip up your snowsuit for recess.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "loonie",
+    "pos": "noun",
+    "def": "Canada's one-dollar coin.",
+    "ex": "I paid a loonie for a freezie.",
+    "say": "",
+    "note": "It shows a loon. It came out in 1987.",
+    "themes": [
+     "Canadianisms",
+     "money"
+    ]
+   },
+   {
+    "w": "toonie",
+    "pos": "noun",
+    "def": "Canada's two-dollar coin.",
+    "ex": "A toonie is worth two loonies.",
+    "say": "",
+    "note": "It came out in 1996.",
+    "themes": [
+     "Canadianisms",
+     "money"
+    ]
+   },
+   {
+    "w": "eh",
+    "pos": "interjection",
+    "def": "A little word at the end of a question.",
+    "ex": "Nice day, eh?",
+    "say": "AY",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "washroom",
+    "pos": "noun",
+    "def": "A room with a toilet and sink.",
+    "ex": "May I go to the washroom?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "runners",
+    "pos": "noun",
+    "def": "Running shoes.",
+    "ex": "Wear your runners for gym.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "clothing"
+    ]
+   },
+   {
+    "w": "kayak",
+    "pos": "noun",
+    "def": "A light, narrow boat moved with a paddle.",
+    "ex": "We paddled a kayak on the lake.",
+    "say": "KY-ak",
+    "note": "From Inuktitut, the Inuit language: qajaq.",
+    "themes": [
+     "from Indigenous languages",
+     "boats"
+    ]
+   },
+   {
+    "w": "igloo",
+    "pos": "noun",
+    "def": "A dome-shaped house made of snow blocks.",
+    "ex": "We built a little igloo in the yard.",
+    "say": "",
+    "note": "From Inuktitut iglu, which means any house.",
+    "themes": [
+     "from Indigenous languages",
+     "winter"
+    ]
+   },
+   {
+    "w": "canoe",
+    "pos": "noun",
+    "def": "A long, light boat with pointed ends.",
+    "ex": "We paddled the canoe to the island.",
+    "say": "kuh-NOO",
+    "note": "From Taíno, a language of the Caribbean, through Spanish.",
+    "themes": [
+     "from Indigenous languages",
+     "boats"
+    ]
+   },
+   {
+    "w": "moose",
+    "pos": "noun",
+    "def": "A very big deer with wide antlers.",
+    "ex": "A moose stood in the pond.",
+    "say": "",
+    "note": "From an Algonquian language; Eastern Abenaki and Narragansett have similar words.",
+    "themes": [
+     "from Indigenous languages",
+     "animals"
+    ]
+   },
+   {
+    "w": "caribou",
+    "pos": "noun",
+    "def": "A deer of the North; both males and females grow antlers.",
+    "ex": "The caribou walked across the tundra.",
+    "say": "KAIR-uh-boo",
+    "note": "From Mi'kmaq qalipu, through Canadian French.",
+    "themes": [
+     "from Indigenous languages",
+     "animals"
+    ]
+   },
+   {
+    "w": "chipmunk",
+    "pos": "noun",
+    "def": "A small striped animal like a squirrel.",
+    "ex": "A chipmunk stuffed nuts in its cheeks.",
+    "say": "",
+    "note": "Probably from Ojibwe, an Algonquian language.",
+    "themes": [
+     "from Indigenous languages",
+     "animals"
+    ]
+   },
+   {
+    "w": "skunk",
+    "pos": "noun",
+    "def": "A black-and-white animal that can spray a bad smell.",
+    "ex": "A skunk walked across our yard.",
+    "say": "",
+    "note": "From an Algonquian language, such as Abenaki.",
+    "themes": [
+     "from Indigenous languages",
+     "animals"
+    ]
+   },
+   {
+    "w": "toboggan",
+    "pos": "noun",
+    "def": "A long, flat sled with a curled front.",
+    "ex": "We raced down the hill on a toboggan.",
+    "say": "tuh-BOG-un",
+    "note": "From Mi'kmaq, through Canadian French.",
+    "themes": [
+     "from Indigenous languages",
+     "winter"
+    ]
+   },
+   {
+    "w": "parka",
+    "pos": "noun",
+    "def": "A warm winter coat with a hood.",
+    "ex": "My parka keeps me warm at minus 30.",
+    "say": "",
+    "note": "English got it from Aleut, a language of Alaska, which took it from Russian.",
+    "themes": [
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "maple syrup",
+    "pos": "noun",
+    "def": "Sweet syrup made from maple tree sap.",
+    "ex": "We poured maple syrup on our pancakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ]
+   },
+   {
+    "w": "freezie",
+    "pos": "noun",
+    "def": "Frozen flavoured ice in a plastic tube.",
+    "ex": "I had a blue freezie at the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "chesterfield",
+    "pos": "noun",
+    "def": "An older Canadian word for a sofa or couch.",
+    "ex": "Grandma napped on the chesterfield.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "eavestrough",
+    "pos": "noun",
+    "def": "The gutter along the edge of a roof that catches rain.",
+    "ex": "Leaves clogged the eavestrough.",
+    "say": "EEVZ-trof",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "serviette",
+    "pos": "noun",
+    "def": "A paper or cloth napkin.",
+    "ex": "Please pass me a serviette.",
+    "say": "sur-vee-ET",
+    "note": "From French.",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "pencil crayon",
+    "pos": "noun",
+    "def": "A coloured pencil.",
+    "ex": "I coloured the map with pencil crayons.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ]
+   },
+   {
+    "w": "parkade",
+    "pos": "noun",
+    "def": "A building for parking cars.",
+    "ex": "We left the van on the third level of the parkade.",
+    "say": "par-KAYD",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "hydro",
+    "pos": "noun",
+    "def": "Electricity, or the bill for it.",
+    "ex": "The storm knocked out the hydro.",
+    "say": "",
+    "note": "Short for hydroelectric, because much of Canada's electricity comes from water power.",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "keener",
+    "pos": "noun",
+    "def": "A student who is very eager to learn and please the teacher.",
+    "ex": "The keener had her hand up before the question ended.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ]
+   },
+   {
+    "w": "snowbird",
+    "pos": "noun",
+    "def": "A person who goes south to a warm place for the winter.",
+    "ex": "My grandparents are snowbirds who spend winter in Arizona.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "double-double",
+    "pos": "noun",
+    "def": "Coffee with two creams and two sugars.",
+    "ex": "Dad ordered a double-double on the way to the rink.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ]
+   },
+   {
+    "w": "bunnyhug",
+    "pos": "noun",
+    "def": "In Saskatchewan, a hooded sweatshirt.",
+    "ex": "Wear your bunnyhug; the wind is cold.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "clothing"
+    ]
+   },
+   {
+    "w": "poutine",
+    "pos": "noun",
+    "def": "French fries topped with cheese curds and gravy.",
+    "ex": "We shared a big poutine at the fair.",
+    "say": "poo-TEEN",
+    "note": "A dish from Quebec.",
+    "themes": [
+     "French Canadian",
+     "food"
+    ]
+   },
+   {
+    "w": "tourtière",
+    "pos": "noun",
+    "def": "A meat pie from Quebec, often served at Christmas.",
+    "ex": "Grandmère makes tourtière every Christmas Eve.",
+    "say": "toor-tee-AIR",
+    "note": "",
+    "themes": [
+     "French Canadian",
+     "food"
+    ]
+   },
+   {
+    "w": "butter tart",
+    "pos": "noun",
+    "def": "A small pastry filled with a sweet, gooey butter and sugar filling.",
+    "ex": "Do you like raisins in your butter tart?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ]
+   },
+   {
+    "w": "Nanaimo bar",
+    "pos": "noun",
+    "def": "A no-bake dessert bar with a crumb base, custard middle and chocolate top.",
+    "ex": "We made Nanaimo bars for the bake sale.",
+    "say": "nuh-NY-moh",
+    "note": "Named after Nanaimo, a city in British Columbia.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ]
+   },
+   {
+    "w": "bannock",
+    "pos": "noun",
+    "def": "A simple flat bread, often cooked in a pan or over a fire.",
+    "ex": "We cooked bannock on sticks over the campfire.",
+    "say": "BAN-uk",
+    "note": "The word is Scottish Gaelic; bannock is now an important food in many First Nations and Métis communities.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "saskatoon",
+    "pos": "noun",
+    "def": "A small purple berry that grows on bushes on the Prairies.",
+    "ex": "We picked saskatoons for a pie.",
+    "say": "sas-kuh-TOON",
+    "note": "From Cree misâskwatômina. The city of Saskatoon is named after it.",
+    "themes": [
+     "from Indigenous languages",
+     "food",
+     "plants"
+    ]
+   },
+   {
+    "w": "muskeg",
+    "pos": "noun",
+    "def": "Swampy, mossy ground in the North.",
+    "ex": "The truck got stuck in the muskeg.",
+    "say": "MUS-keg",
+    "note": "From Cree maskek.",
+    "themes": [
+     "from Indigenous languages",
+     "landforms"
+    ]
+   },
+   {
+    "w": "portage",
+    "pos": "noun",
+    "def": "Carrying a canoe over land between lakes or rivers; or the trail used.",
+    "ex": "The portage to the next lake was a kilometre long.",
+    "say": "por-TAHZH or POR-tij",
+    "note": "From French porter, to carry.",
+    "themes": [
+     "French Canadian",
+     "boats"
+    ]
+   },
+   {
+    "w": "pemmican",
+    "pos": "noun",
+    "def": "Dried meat pounded with fat and berries, a long-lasting travel food.",
+    "ex": "Fur traders carried pemmican on long canoe trips.",
+    "say": "PEM-ih-kun",
+    "note": "From Cree pimîhkân.",
+    "themes": [
+     "from Indigenous languages",
+     "food",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "mukluk",
+    "pos": "noun",
+    "def": "A soft, warm boot made of sealskin or caribou hide.",
+    "ex": "She wore beaded mukluks to the winter festival.",
+    "say": "MUK-luk",
+    "note": "From Yup'ik, a language of Alaska: the word first meant bearded seal.",
+    "themes": [
+     "from Indigenous languages",
+     "clothing",
+     "winter"
+    ]
+   },
+   {
+    "w": "moccasin",
+    "pos": "noun",
+    "def": "A soft leather shoe without a heel.",
+    "ex": "He made moccasins with his grandmother.",
+    "say": "MOK-uh-sin",
+    "note": "From Algonquian languages; Ojibwe has makizin.",
+    "themes": [
+     "from Indigenous languages",
+     "clothing"
+    ]
+   },
+   {
+    "w": "anorak",
+    "pos": "noun",
+    "def": "A hooded, pull-over jacket that keeps out wind and rain.",
+    "ex": "Pack your anorak for the canoe trip.",
+    "say": "AN-uh-rak",
+    "note": "From Kalaallisut, the Inuit language of Greenland.",
+    "themes": [
+     "from Indigenous languages",
+     "clothing"
+    ]
+   },
+   {
+    "w": "wapiti",
+    "pos": "noun",
+    "def": "Another name for the elk, a large deer.",
+    "ex": "A wapiti bugled in the valley.",
+    "say": "WOP-ih-tee",
+    "note": "From Algonquian languages such as Shawnee and Cree, meaning white rump.",
+    "themes": [
+     "from Indigenous languages",
+     "animals"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "anglophone",
+    "pos": "noun",
+    "def": "A person whose first language is English.",
+    "ex": "Many anglophones in Montreal also speak French.",
+    "say": "ANG-gloh-fohn",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "languages"
+    ]
+   },
+   {
+    "w": "francophone",
+    "pos": "noun",
+    "def": "A person whose first language is French.",
+    "ex": "Francophones live in every province.",
+    "say": "FRANG-koh-fohn",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "languages"
+    ]
+   },
+   {
+    "w": "allophone",
+    "pos": "noun",
+    "def": "In Canada, a person whose first language is neither English nor French.",
+    "ex": "Allophones in Toronto speak more than a hundred languages.",
+    "say": "AL-oh-fohn",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "languages"
+    ]
+   },
+   {
+    "w": "riding",
+    "pos": "noun",
+    "def": "An area of the country that elects one member of Parliament.",
+    "ex": "Our riding elected a new MP.",
+    "say": "",
+    "note": "From an old English word for one third of Yorkshire.",
+    "themes": [
+     "Canadianisms",
+     "government"
+    ]
+   },
+   {
+    "w": "concession road",
+    "pos": "noun",
+    "def": "In Ontario and Quebec, a road along the line of an old land survey.",
+    "ex": "The farm is on the fourth concession road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "sideroad",
+    "pos": "noun",
+    "def": "A rural road that crosses the concession roads.",
+    "ex": "Turn left at the sideroad past the church.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "slough",
+    "pos": "noun",
+    "def": "On the Prairies, a shallow pond or marsh.",
+    "ex": "Ducks nested in the slough beside the wheat field.",
+    "say": "SLOO",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "landforms"
+    ]
+   },
+   {
+    "w": "coulee",
+    "pos": "noun",
+    "def": "A deep, dry ravine on the Prairies.",
+    "ex": "We hiked down into the coulee to look for fossils.",
+    "say": "KOO-lee",
+    "note": "From French couler, to flow.",
+    "themes": [
+     "French Canadian",
+     "landforms"
+    ]
+   },
+   {
+    "w": "inuksuk",
+    "pos": "noun",
+    "def": "A stone figure built by the Inuit as a landmark or guide.",
+    "ex": "An inuksuk stood on the hilltop pointing the way.",
+    "say": "ih-NOOK-sook",
+    "note": "Inuktitut. A stone figure shaped like a person is called an inunnguaq.",
+    "themes": [
+     "from Indigenous languages"
+    ]
+   },
+   {
+    "w": "qamutik",
+    "pos": "noun",
+    "def": "A long Inuit sled pulled by dogs or a snowmobile.",
+    "ex": "They loaded the qamutik for the trip across the ice.",
+    "say": "KAH-muh-tik",
+    "note": "From Inuktitut.",
+    "themes": [
+     "from Indigenous languages",
+     "winter"
+    ]
+   },
+   {
+    "w": "ulu",
+    "pos": "noun",
+    "def": "A curved, all-purpose knife traditionally used by Inuit women.",
+    "ex": "She cut the fish with her ulu.",
+    "say": "OO-loo",
+    "note": "From Inuktitut.",
+    "themes": [
+     "from Indigenous languages",
+     "tools"
+    ]
+   },
+   {
+    "w": "sasquatch",
+    "pos": "noun",
+    "def": "A large, hairy, ape-like creature said to live in the forests of the West Coast.",
+    "ex": "Campers swapped stories about the sasquatch.",
+    "say": "SAS-kwach",
+    "note": "From sásq'ets in Halq'eméylem, a Coast Salish language.",
+    "themes": [
+     "from Indigenous languages",
+     "mythical creatures"
+    ]
+   },
+   {
+    "w": "potlatch",
+    "pos": "noun",
+    "def": "A ceremony of the Pacific Northwest First Nations in which hosts give gifts, share food and mark important events.",
+    "ex": "The family hosted a potlatch to celebrate the new totem pole.",
+    "say": "POT-lach",
+    "note": "From Chinook Jargon, which took it from Nuu-chah-nulth. The Canadian government banned potlatches from 1885 to 1951.",
+    "themes": [
+     "from Indigenous languages",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "totem",
+    "pos": "noun",
+    "def": "An animal or natural thing that is an emblem of a family or clan.",
+    "ex": "The eagle is the totem of her clan.",
+    "say": "TOH-tum",
+    "note": "From Ojibwe.",
+    "themes": [
+     "from Indigenous languages"
+    ]
+   },
+   {
+    "w": "powwow",
+    "pos": "noun",
+    "def": "A First Nations gathering with dancing, drumming and singing.",
+    "ex": "We watched the grand entry at the summer powwow.",
+    "say": "POW-wow",
+    "note": "From Narragansett, an Algonquian language.",
+    "themes": [
+     "from Indigenous languages"
+    ]
+   },
+   {
+    "w": "babiche",
+    "pos": "noun",
+    "def": "Thin strips of rawhide used to lace snowshoes.",
+    "ex": "He laced the snowshoes with babiche.",
+    "say": "bah-BEESH",
+    "note": "From Mi'kmaq, through Canadian French.",
+    "themes": [
+     "from Indigenous languages",
+     "winter"
+    ]
+   },
+   {
+    "w": "skookum",
+    "pos": "adjective",
+    "def": "In British Columbia, strong, big or excellent.",
+    "ex": "That's a skookum canoe!",
+    "say": "SKOO-kum",
+    "note": "From Chinook Jargon, a trade language of the Pacific Northwest.",
+    "themes": [
+     "from Indigenous languages",
+     "Chinook Jargon"
+    ]
+   },
+   {
+    "w": "saltchuck",
+    "pos": "noun",
+    "def": "In British Columbia, the sea or salt water.",
+    "ex": "The kids ran down to the saltchuck to swim.",
+    "say": "SALT-chuk",
+    "note": "From Chinook Jargon chuck, water.",
+    "themes": [
+     "from Indigenous languages",
+     "Chinook Jargon"
+    ]
+   },
+   {
+    "w": "tyee",
+    "pos": "noun",
+    "def": "A chief; on the West Coast, also a big chinook salmon.",
+    "ex": "He caught a thirty-pound tyee.",
+    "say": "TY-ee",
+    "note": "From Chinook Jargon.",
+    "themes": [
+     "from Indigenous languages",
+     "Chinook Jargon"
+    ]
+   },
+   {
+    "w": "cheechako",
+    "pos": "noun",
+    "def": "A newcomer to the North, especially during the gold rush.",
+    "ex": "The cheechako had never seen minus fifty before.",
+    "say": "chee-CHAH-koh",
+    "note": "From Chinook Jargon, made from words for new and come.",
+    "themes": [
+     "from Indigenous languages",
+     "Chinook Jargon",
+     "Canadian history"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "Canada",
+    "pos": "noun",
+    "def": "The name of our country.",
+    "ex": "Canada is the second-largest country in the world.",
+    "say": "",
+    "note": "From kanata, a word for village in the language of the St. Lawrence Iroquoians, heard by Jacques Cartier in 1535.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Ottawa",
+    "pos": "noun",
+    "def": "The capital city of Canada.",
+    "ex": "Parliament meets in Ottawa.",
+    "say": "",
+    "note": "Named after the Odawa people. Their name comes from an Anishinaabe word meaning to trade.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Saskatchewan",
+    "pos": "noun",
+    "def": "A Prairie province, named after a river.",
+    "ex": "Saskatchewan has big skies and wheat fields.",
+    "say": "sas-KACH-uh-won",
+    "note": "From a Cree name meaning swift-flowing river.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Quebec",
+    "pos": "noun",
+    "def": "A province and its capital city.",
+    "ex": "Quebec City has old stone walls.",
+    "say": "kwuh-BEK or kay-BEK",
+    "note": "From an Algonquian word meaning where the river narrows.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Nunavut",
+    "pos": "noun",
+    "def": "Canada's largest territory, created in 1999.",
+    "ex": "Iqaluit is the capital of Nunavut.",
+    "say": "NOO-nuh-voot",
+    "note": "Inuktitut for our land.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Winnipeg",
+    "pos": "noun",
+    "def": "The capital of Manitoba, named after a nearby lake.",
+    "ex": "Winnipeg is where the Red and Assiniboine rivers meet.",
+    "say": "WIN-ih-peg",
+    "note": "From Cree words meaning muddy water.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "Yukon",
+    "pos": "noun",
+    "def": "A territory in Canada's northwest, named after its great river.",
+    "ex": "The Yukon River flows all the way to the Bering Sea.",
+    "say": "YOO-kon",
+    "note": "From a Gwich'in name for the river, meaning great river.",
+    "themes": [
+     "from Indigenous languages",
+     "place names"
+    ]
+   },
+   {
+    "w": "high muckamuck",
+    "pos": "noun",
+    "def": "A self-important person in charge.",
+    "ex": "All the high muckamucks sat at the head table.",
+    "say": "MUK-uh-muk",
+    "note": "From Chinook Jargon, words that meant plenty to eat.",
+    "themes": [
+     "from Indigenous languages",
+     "Chinook Jargon"
+    ]
+   },
+   {
+    "w": "Bluenoser",
+    "pos": "noun",
+    "def": "A nickname for a Nova Scotian.",
+    "ex": "The Bluenosers cheered as the tall ship came in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "Canuck",
+    "pos": "noun",
+    "def": "A friendly nickname for a Canadian.",
+    "ex": "The Canucks waved flags at the Olympics.",
+    "say": "kuh-NUK",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "Mountie",
+    "pos": "noun",
+    "def": "A member of the Royal Canadian Mounted Police.",
+    "ex": "A Mountie in red serge led the parade.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ]
+   },
+   {
+    "w": "habitant",
+    "pos": "noun",
+    "def": "A French-Canadian farmer of early New France.",
+    "ex": "The habitant cleared his narrow strip of land by the river.",
+    "say": "ah-bee-TAHN",
+    "note": "",
+    "themes": [
+     "French Canadian",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "snye",
+    "pos": "noun",
+    "def": "A side channel of a river.",
+    "ex": "We paddled up the snye to avoid the current.",
+    "say": "SNY",
+    "note": "From Canadian French chenail, channel.",
+    "themes": [
+     "French Canadian",
+     "landforms"
+    ]
+   },
+   {
+    "w": "sault",
+    "pos": "noun",
+    "def": "A waterfall or rapids.",
+    "ex": "Sault Ste. Marie is named for the rapids on the St. Marys River.",
+    "say": "SOO",
+    "note": "An old French word meaning a jump or leap.",
+    "themes": [
+     "French Canadian",
+     "landforms",
+     "place names"
+    ]
+   },
+   {
+    "w": "chinook arch",
+    "pos": "noun",
+    "def": "A band of clear sky over the Rockies that comes before a warm chinook wind.",
+    "ex": "The chinook arch glowed over Calgary at sunset.",
+    "say": "shih-NOOK",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "weather"
+    ]
+   },
+   {
+    "w": "deke",
+    "pos": "verb",
+    "def": "To fake out an opponent.",
+    "ex": "She deked the goalie and scored.",
+    "say": "DEEK",
+    "note": "A Canadian hockey word, short for decoy.",
+    "themes": [
+     "Canadianisms",
+     "hockey"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Dictionary of Canadianisms on Historical Principles, 2nd ed. (DCHP-2, UBC)",
+  "Canadian Oxford Dictionary",
+  "Merriam-Webster online (etymologies)",
+  "Oxford English Dictionary (online etymologies)",
+  "The Canadian Encyclopedia (place names, potlatch ban, Nunavut)",
+  "Natural Resources Canada, Canadian Geographical Names (place-name origins)",
+  "Inuit Tapiriit Kanatami and the Government of Nunavut (Inuktitut terms)"
+ ],
+ "notes": "No Phrontistery glossary covers Canada, so overlap is 0. Indigenous credits name the language (or language family where the exact source is uncertain, marked 'probably' or 'an Algonquian language'). Before publishing, it would be good to have the Indigenous-language credits checked by a First Nations or Inuit language educator. Canoe is credited to Taíno (Caribbean), not a Canadian language; parka came into English from Aleut but not from a Canadian language, so it is not tagged as Indigenous. Left out and logged: hooch, two-four, mickey (D); Newfie, Siwash, Eskimo, squaw, klootchman, half-breed (O); homo milk and hoser (Your call)."
+}

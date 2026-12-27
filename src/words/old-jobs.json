@@ -1,0 +1,896 @@
+{
+ "id": "old-jobs",
+ "title": "Jobs from Long Ago",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "Long ago, people made barrels, candles, arrows and wagons by hand. Many of their job names live on as family names, like Cooper, Fletcher and Thatcher.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "farmer",
+    "pos": "noun",
+    "def": "A person who grows food or raises animals.",
+    "ex": "The farmer fed the hens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ]
+   },
+   {
+    "w": "baker",
+    "pos": "noun",
+    "def": "A person who makes bread and cakes.",
+    "ex": "The baker got up before the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "miller",
+    "pos": "noun",
+    "def": "A person who grinds grain into flour.",
+    "ex": "The miller ground the wheat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "fisher",
+    "pos": "noun",
+    "def": "A person who catches fish.",
+    "ex": "The fisher brought home cod.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sea"
+    ]
+   },
+   {
+    "w": "sailor",
+    "pos": "noun",
+    "def": "A person who works on a ship.",
+    "ex": "The sailor tied a strong knot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sea"
+    ]
+   },
+   {
+    "w": "potter",
+    "pos": "noun",
+    "def": "A person who makes pots from clay.",
+    "ex": "The potter shaped a bowl.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "weaver",
+    "pos": "noun",
+    "def": "A person who makes cloth from thread.",
+    "ex": "The weaver made a striped blanket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "cloth"
+    ]
+   },
+   {
+    "w": "miner",
+    "pos": "noun",
+    "def": "A person who digs coal or metal from the ground.",
+    "ex": "The miner wore a lamp on his hat.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "builder",
+    "pos": "noun",
+    "def": "A person who makes houses.",
+    "ex": "The builder used a hammer.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "shepherd",
+    "pos": "noun",
+    "def": "A person who looks after sheep.",
+    "ex": "The shepherd counted the lambs.",
+    "say": "SHEP-erd",
+    "note": "",
+    "themes": [
+     "farm",
+     "animals"
+    ]
+   },
+   {
+    "w": "trapper",
+    "pos": "noun",
+    "def": "A person who catches animals for their fur.",
+    "ex": "The trapper paddled to the trading post.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "guide",
+    "pos": "noun",
+    "def": "A person who shows others the way.",
+    "ex": "Our guide knew every river.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "cook",
+    "pos": "noun",
+    "def": "A person who makes meals.",
+    "ex": "The camp cook made pancakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "painter",
+    "pos": "noun",
+    "def": "A person who paints pictures or walls.",
+    "ex": "The painter mixed blue and yellow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "gardener",
+    "pos": "noun",
+    "def": "A person who looks after a garden.",
+    "ex": "The gardener planted tulips.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "tailor",
+    "pos": "noun",
+    "def": "A person who sews clothes.",
+    "ex": "The tailor made a fine coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "cloth"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "blacksmith",
+    "pos": "noun",
+    "def": "A worker who heats iron and hammers it into tools and horseshoes.",
+    "ex": "Sparks flew as the blacksmith hammered the hot iron.",
+    "say": "",
+    "note": "Iron was called black metal.",
+    "themes": [
+     "metal"
+    ]
+   },
+   {
+    "w": "carpenter",
+    "pos": "noun",
+    "def": "A worker who builds things out of wood.",
+    "ex": "The carpenter built a new barn door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wood"
+    ]
+   },
+   {
+    "w": "stonemason",
+    "pos": "noun",
+    "def": "A worker who cuts and builds with stone.",
+    "ex": "A stonemason carved the date over the church door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "building"
+    ]
+   },
+   {
+    "w": "cobbler",
+    "pos": "noun",
+    "def": "A person who mends shoes.",
+    "ex": "The cobbler put new heels on my boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "butcher",
+    "pos": "noun",
+    "def": "A person who cuts and sells meat.",
+    "ex": "We bought sausages from the butcher.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "lamplighter",
+    "pos": "noun",
+    "def": "A worker who lit the street lamps each evening.",
+    "ex": "The lamplighter climbed his ladder at dusk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "town crier",
+    "pos": "noun",
+    "def": "A person who walked the streets shouting out the news.",
+    "ex": "\"Hear ye, hear ye!\" called the town crier.",
+    "say": "",
+    "note": "Some Canadian towns still have a town crier for festivals.",
+    "themes": []
+   },
+   {
+    "w": "chimney sweep",
+    "pos": "noun",
+    "def": "A worker who cleans soot out of chimneys.",
+    "ex": "The chimney sweep came out covered in black soot.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "milkman",
+    "pos": "noun",
+    "def": "A person who brought milk to people's doors each morning.",
+    "ex": "The milkman left two glass bottles on the step.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "iceman",
+    "pos": "noun",
+    "def": "A person who delivered blocks of ice for iceboxes, before fridges.",
+    "ex": "The iceman carried the block with big tongs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "innkeeper",
+    "pos": "noun",
+    "def": "A person who runs an inn where travellers sleep and eat.",
+    "ex": "The innkeeper gave the travellers a warm room.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "seamstress",
+    "pos": "noun",
+    "def": "A woman who sews for a living.",
+    "ex": "The seamstress sewed buttons on the dress.",
+    "say": "SEEM-stris",
+    "note": "",
+    "themes": [
+     "cloth"
+    ]
+   },
+   {
+    "w": "lumberjack",
+    "pos": "noun",
+    "def": "A worker who cuts down trees for wood.",
+    "ex": "The lumberjack worked in the forests of New Brunswick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wood",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "voyageur",
+    "pos": "noun",
+    "def": "A canoe paddler who carried furs and goods for the fur trade.",
+    "ex": "The voyageurs sang as they paddled across Lake Superior.",
+    "say": "voy-uh-ZHUR",
+    "note": "French for traveller.",
+    "themes": [
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "telegraph operator",
+    "pos": "noun",
+    "def": "A person who sent and received messages by tapping out Morse code.",
+    "ex": "The telegraph operator tapped out the news.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "communication"
+    ]
+   },
+   {
+    "w": "switchboard operator",
+    "pos": "noun",
+    "def": "A person who connected phone calls by plugging in cords.",
+    "ex": "The switchboard operator said, \"Number, please.\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "communication"
+    ]
+   },
+   {
+    "w": "tinsmith",
+    "pos": "noun",
+    "def": "A worker who makes pots, pails and lanterns from thin metal.",
+    "ex": "The tinsmith made a punched-tin lantern.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "metal"
+    ]
+   },
+   {
+    "w": "log driver",
+    "pos": "noun",
+    "def": "A worker who guided floating logs down a river to the mill.",
+    "ex": "The log driver hopped from log to log.",
+    "say": "",
+    "note": "A famous National Film Board cartoon is called The Log Driver's Waltz.",
+    "themes": [
+     "wood",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "pinsetter",
+    "pos": "noun",
+    "def": "A person who set the pins back up in a bowling alley.",
+    "ex": "The pinsetter jumped out of the way of the ball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "games"
+    ]
+   },
+   {
+    "w": "sawyer",
+    "pos": "noun",
+    "def": "A person who saws logs into boards.",
+    "ex": "The sawyer cut planks at the mill.",
+    "say": "SOY-er",
+    "note": "",
+    "themes": [
+     "wood"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "cooper",
+    "pos": "noun",
+    "def": "A craftsperson who makes barrels, tubs and casks from wooden strips held with hoops.",
+    "ex": "The cooper made barrels for salt fish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wood"
+    ]
+   },
+   {
+    "w": "chandler",
+    "pos": "noun",
+    "def": "A maker or seller of candles; a ship chandler sells supplies for ships.",
+    "ex": "The chandler dipped wicks in hot wax.",
+    "say": "",
+    "note": "From an old French word for a candle seller.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "fletcher",
+    "pos": "noun",
+    "def": "A maker of arrows.",
+    "ex": "The fletcher glued feathers onto each arrow.",
+    "say": "",
+    "note": "From the old French word for arrow, flèche.",
+    "themes": []
+   },
+   {
+    "w": "bowyer",
+    "pos": "noun",
+    "def": "A maker of archery bows.",
+    "ex": "The bowyer carved a bow from yew wood.",
+    "say": "BOH-yer",
+    "note": "",
+    "themes": [
+     "wood"
+    ]
+   },
+   {
+    "w": "wainwright",
+    "pos": "noun",
+    "def": "A builder of wagons and carts.",
+    "ex": "The wainwright fitted a new axle to the cart.",
+    "say": "WAYN-ryte",
+    "note": "A wain is a wagon, and a wright is a maker.",
+    "themes": [
+     "wood",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "wheelwright",
+    "pos": "noun",
+    "def": "A maker and mender of wooden wheels.",
+    "ex": "The wheelwright fitted the iron rim to the wheel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wood",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "millwright",
+    "pos": "noun",
+    "def": "A builder of mills and their machinery; today, a trade that installs and repairs factory machines.",
+    "ex": "The millwright fixed the gears on the water wheel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "ostler",
+    "pos": "noun",
+    "def": "A worker at an inn who looked after travellers' horses.",
+    "ex": "The ostler watered the tired horses.",
+    "say": "OS-ler",
+    "note": "Also spelled hostler.",
+    "themes": [
+     "horses"
+    ]
+   },
+   {
+    "w": "farrier",
+    "pos": "noun",
+    "def": "A person who trims horses' hooves and fits horseshoes.",
+    "ex": "The farrier still visits the riding stable every six weeks.",
+    "say": "FAIR-ee-er",
+    "note": "From the Latin word for iron, ferrum.",
+    "themes": [
+     "horses",
+     "metal"
+    ]
+   },
+   {
+    "w": "drover",
+    "pos": "noun",
+    "def": "A person who drove herds of cattle or sheep to market.",
+    "ex": "The drovers moved the herd along the dusty trail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ]
+   },
+   {
+    "w": "tanner",
+    "pos": "noun",
+    "def": "A worker who turns animal hides into leather.",
+    "ex": "The tanner soaked the hides in tree bark and water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "leather"
+    ]
+   },
+   {
+    "w": "cordwainer",
+    "pos": "noun",
+    "def": "A shoemaker who made new shoes from fine leather.",
+    "ex": "The cordwainer stitched a pair of riding boots.",
+    "say": "KORD-way-ner",
+    "note": "Named after fine leather from Córdoba in Spain.",
+    "themes": [
+     "leather",
+     "clothing"
+    ]
+   },
+   {
+    "w": "saddler",
+    "pos": "noun",
+    "def": "A maker of saddles and harness.",
+    "ex": "The saddler oiled the new leather saddle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "leather",
+     "horses"
+    ]
+   },
+   {
+    "w": "thatcher",
+    "pos": "noun",
+    "def": "A worker who covers roofs with straw or reeds.",
+    "ex": "The thatcher laid bundles of reed on the cottage roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "building"
+    ]
+   },
+   {
+    "w": "glazier",
+    "pos": "noun",
+    "def": "A worker who cuts and fits glass in windows.",
+    "ex": "The glazier replaced the cracked window.",
+    "say": "GLAY-zher",
+    "note": "",
+    "themes": [
+     "building"
+    ]
+   },
+   {
+    "w": "milliner",
+    "pos": "noun",
+    "def": "A maker or seller of women's hats.",
+    "ex": "The milliner trimmed the hat with silk flowers.",
+    "say": "MIL-ih-ner",
+    "note": "From Milan, the Italian city once famous for fine goods.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "haberdasher",
+    "pos": "noun",
+    "def": "A seller of sewing goods such as buttons, ribbons and thread; in North America, a seller of men's clothing.",
+    "ex": "The haberdasher measured out a metre of ribbon.",
+    "say": "HAB-er-dash-er",
+    "note": "",
+    "themes": [
+     "clothing",
+     "shops"
+    ]
+   },
+   {
+    "w": "scrivener",
+    "pos": "noun",
+    "def": "A person paid to write or copy letters and documents by hand.",
+    "ex": "The scrivener copied the will in neat handwriting.",
+    "say": "SKRIV-ih-ner",
+    "note": "",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "apothecary",
+    "pos": "noun",
+    "def": "A person who prepared and sold medicines; an old word for a pharmacist.",
+    "ex": "The apothecary kept herbs in rows of jars.",
+    "say": "uh-POTH-uh-kair-ee",
+    "note": "",
+    "themes": [
+     "health",
+     "shops"
+    ]
+   },
+   {
+    "w": "costermonger",
+    "pos": "noun",
+    "def": "A person who sold fruit and vegetables from a cart in the street.",
+    "ex": "The costermonger called out, \"Apples, fresh apples!\"",
+    "say": "KOS-ter-mung-ger",
+    "note": "A costard was a kind of apple, and a monger is a seller.",
+    "themes": [
+     "food",
+     "shops"
+    ]
+   },
+   {
+    "w": "tinker",
+    "pos": "noun",
+    "def": "A travelling mender of pots, pans and kettles.",
+    "ex": "The tinker patched the hole in the kettle.",
+    "say": "",
+    "note": "To tinker now means to fiddle with something to fix it.",
+    "themes": [
+     "metal"
+    ]
+   },
+   {
+    "w": "factor",
+    "pos": "noun",
+    "def": "In the fur trade, the officer in charge of a trading post.",
+    "ex": "The factor at York Factory traded blankets for furs.",
+    "say": "",
+    "note": "A trading post run by a factor was called a factory, as in York Factory on Hudson Bay.",
+    "themes": [
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "collier",
+    "pos": "noun",
+    "def": "A coal miner; also a ship that carried coal.",
+    "ex": "The colliers of Cape Breton worked deep under the sea.",
+    "say": "KOL-yer",
+    "note": "",
+    "themes": []
+   }
+  ],
+  "treasure": [
+   {
+    "w": "knocker-upper",
+    "pos": "noun",
+    "def": "A person paid to tap on windows with a long pole to wake workers before alarm clocks.",
+    "ex": "The knocker-upper tapped on our window at five o'clock.",
+    "say": "",
+    "note": "Common in English mill towns in the 1800s and early 1900s.",
+    "themes": [
+     "time"
+    ]
+   },
+   {
+    "w": "link-boy",
+    "pos": "noun",
+    "def": "A boy who carried a flaming torch to light people's way through dark streets.",
+    "ex": "A link-boy walked ahead of us with his torch.",
+    "say": "",
+    "note": "A link was a torch made of rope dipped in tar or wax.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "crossing sweeper",
+    "pos": "noun",
+    "def": "A person who swept a clean path across a muddy street for walkers, hoping for a coin.",
+    "ex": "The crossing sweeper cleared the way for the lady.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "mudlark",
+    "pos": "noun",
+    "def": "A person who searched river mud for things to sell.",
+    "ex": "The mudlark found an old coin in the riverbank.",
+    "say": "",
+    "note": "People still go mudlarking on the Thames in London, looking for history.",
+    "themes": []
+   },
+   {
+    "w": "chapman",
+    "pos": "noun",
+    "def": "A travelling seller of small goods.",
+    "ex": "The chapman sold ribbons and songbooks from his pack.",
+    "say": "",
+    "note": "The word comes from an Old English word for trade, which also gave us cheap.",
+    "themes": [
+     "shops"
+    ]
+   },
+   {
+    "w": "fuller",
+    "pos": "noun",
+    "def": "A worker who cleaned and thickened woollen cloth by beating and soaking it.",
+    "ex": "The fuller pounded the wet wool until it was thick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "cloth"
+    ]
+   },
+   {
+    "w": "hayward",
+    "pos": "noun",
+    "def": "A village officer who kept fences in repair and kept animals out of the crops.",
+    "ex": "The hayward chased the cows out of the wheat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ]
+   },
+   {
+    "w": "reeve",
+    "pos": "noun",
+    "def": "An officer who looked after a manor or village; in parts of Canada, the head of a rural municipality.",
+    "ex": "The reeve opened the township fair.",
+    "say": "",
+    "note": "Sheriff comes from shire-reeve, the reeve of a shire.",
+    "themes": [
+     "Canadian words",
+     "government"
+    ]
+   },
+   {
+    "w": "pinder",
+    "pos": "noun",
+    "def": "A village officer who shut stray animals in a pen called a pound.",
+    "ex": "The pinder led the runaway pig to the pound.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ]
+   },
+   {
+    "w": "lorimer",
+    "pos": "noun",
+    "def": "A maker of bits, spurs and small metal parts for horse harness.",
+    "ex": "The lorimer polished a brass buckle.",
+    "say": "LOR-ih-mer",
+    "note": "",
+    "themes": [
+     "horses",
+     "metal"
+    ]
+   },
+   {
+    "w": "bodger",
+    "pos": "noun",
+    "def": "A woodworker who turned chair legs on a simple lathe in the woods.",
+    "ex": "The bodger turned beech legs on his pole lathe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "wood"
+    ]
+   },
+   {
+    "w": "coureur des bois",
+    "pos": "noun",
+    "def": "A French-Canadian fur trader who travelled into the woods to trade, often without a licence.",
+    "ex": "The coureur des bois learned to paddle and trap from his Anishinaabe hosts.",
+    "say": "koo-RUR day BWAH",
+    "note": "French for runner of the woods.",
+    "themes": [
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "ice cutter",
+    "pos": "noun",
+    "def": "A worker who sawed big blocks of ice from frozen lakes and rivers to store for summer.",
+    "ex": "Ice cutters stacked the blocks in sawdust in the icehouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "Canadian history"
+    ]
+   },
+   {
+    "w": "muffin man",
+    "pos": "noun",
+    "def": "A street seller who carried a tray of muffins door to door.",
+    "ex": "The muffin man rang his bell down our lane.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "pedlar",
+    "pos": "noun",
+    "def": "A person who travelled from place to place selling small goods.",
+    "ex": "The pedlar opened his case of needles and buttons.",
+    "say": "",
+    "note": "Also spelled peddler.",
+    "themes": [
+     "shops"
+    ]
+   },
+   {
+    "w": "webster",
+    "pos": "noun",
+    "def": "An old word for a weaver.",
+    "ex": "The webster worked at the loom all day.",
+    "say": "",
+    "note": "Survives as the family name Webster.",
+    "themes": [
+     "cloth"
+    ]
+   },
+   {
+    "w": "wright",
+    "pos": "noun",
+    "def": "An old word for a maker or builder, as in playwright or shipwright.",
+    "ex": "Every village needed a good wright.",
+    "say": "RYTE",
+    "note": "Survives as the family name Wright.",
+    "themes": []
+   },
+   {
+    "w": "shipwright",
+    "pos": "noun",
+    "def": "A builder of ships.",
+    "ex": "The shipwrights of Saint John built tall wooden ships.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sea",
+     "wood"
+    ]
+   },
+   {
+    "w": "gong farmer",
+    "pos": "noun",
+    "def": "A worker who emptied privies and cesspits, usually at night, long ago.",
+    "ex": "The gong farmer worked by lantern light while the town slept.",
+    "say": "",
+    "note": "Tudor England; \"gong\" was an old word for a privy.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "tosher",
+    "pos": "noun",
+    "def": "Someone who searched the sewers of old London for coins and scraps to sell.",
+    "ex": "The tosher found a silver spoon in the tunnel.",
+    "say": "TOSH-er",
+    "note": "Victorian London, 1800s.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "pure-finder",
+    "pos": "noun",
+    "def": "Someone who collected dog droppings from the streets to sell to leather tanners.",
+    "ex": "The pure-finder carried a bucket through the lanes every morning.",
+    "say": "",
+    "note": "Victorian London, 1800s; tanners used it to soften leather.",
+    "themes": [
+     "history"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online etymologies)",
+  "Online Etymology Dictionary (fact checks only)",
+  "Canadian Encyclopedia (voyageur, coureur des bois, York Factory, reeve)"
+ ],
+ "notes": "No Phrontistery glossary covers jobs, so overlap is 0. Left out and logged: alewife, tapster, vintner, ale-conner (D); pure-finder, gong farmer (B); resurrectionist (G); tosher, leech collector, brewer, whipping boy (Your call). Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: gong farmer, tosher, pure-finder."
+}

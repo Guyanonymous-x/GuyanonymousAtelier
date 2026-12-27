@@ -1,0 +1,948 @@
+{
+ "id": "weather-clouds-sky",
+ "title": "Weather, Clouds and Sky",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "Look up! These words name the weather, the clouds and the things you can see in the sky, from a sunny day to a Prairie blizzard.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "sun",
+    "pos": "noun",
+    "def": "The bright star that warms Earth.",
+    "ex": "The sun is shining today.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ]
+   },
+   {
+    "w": "sky",
+    "pos": "noun",
+    "def": "The space above us, where clouds are.",
+    "ex": "The sky is bright blue.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "cloud",
+    "pos": "noun",
+    "def": "A puffy white or grey shape in the sky.",
+    "ex": "That cloud looks like a bunny.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "rain",
+    "pos": "noun",
+    "def": "Drops of water falling from clouds.",
+    "ex": "The rain tapped on the window.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "snow",
+    "pos": "noun",
+    "def": "Soft white flakes of frozen water.",
+    "ex": "We made a fort out of snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "wind",
+    "pos": "noun",
+    "def": "Moving air you can feel.",
+    "ex": "The wind blew my hat away.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "fog",
+    "pos": "noun",
+    "def": "A low cloud that makes it hard to see.",
+    "ex": "The fog hid the boats.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "storm",
+    "pos": "noun",
+    "def": "Strong wind with rain or snow.",
+    "ex": "The storm knocked down a branch.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "rainbow",
+    "pos": "noun",
+    "def": "A curve of colours in the sky.",
+    "ex": "We saw a rainbow after the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "colours"
+    ]
+   },
+   {
+    "w": "puddle",
+    "pos": "noun",
+    "def": "A small pool of water on the ground.",
+    "ex": "I jumped in every puddle.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "thunder",
+    "pos": "noun",
+    "def": "The loud boom in a storm.",
+    "ex": "The thunder made the dog hide.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sounds"
+    ]
+   },
+   {
+    "w": "lightning",
+    "pos": "noun",
+    "def": "A bright flash in a storm.",
+    "ex": "Lightning lit up the whole sky.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "hail",
+    "pos": "noun",
+    "def": "Little balls of ice that fall from the sky.",
+    "ex": "Hail bounced on the car roof.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "frost",
+    "pos": "noun",
+    "def": "Thin white ice on cold things.",
+    "ex": "There was frost on the grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "icicle",
+    "pos": "noun",
+    "def": "A long stick of ice that hangs down.",
+    "ex": "An icicle hung from the roof.",
+    "say": "EYE-sik-ul",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "sunny",
+    "pos": "adjective",
+    "def": "Full of sunshine.",
+    "ex": "It is a sunny day for the picnic.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "windy",
+    "pos": "adjective",
+    "def": "With lots of wind.",
+    "ex": "It is too windy to fly the kite.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "cloudy",
+    "pos": "adjective",
+    "def": "Covered with clouds.",
+    "ex": "It is cloudy and grey.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "hot",
+    "pos": "adjective",
+    "def": "Very warm.",
+    "ex": "It was a hot day at the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "opposites"
+    ]
+   },
+   {
+    "w": "cold",
+    "pos": "adjective",
+    "def": "Not warm at all.",
+    "ex": "It is cold, so wear your toque.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "opposites"
+    ]
+   },
+   {
+    "w": "moon",
+    "pos": "noun",
+    "def": "The big bright ball in the night sky.",
+    "ex": "The moon is full tonight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ]
+   },
+   {
+    "w": "star",
+    "pos": "noun",
+    "def": "A tiny light in the night sky.",
+    "ex": "I wished on the first star.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "forecast",
+    "pos": "noun",
+    "def": "A report saying what the weather will probably be.",
+    "ex": "The forecast calls for snow on Tuesday.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "temperature",
+    "pos": "noun",
+    "def": "How hot or cold something is.",
+    "ex": "The temperature dropped to minus 20 degrees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "measurement"
+    ]
+   },
+   {
+    "w": "Celsius",
+    "pos": "noun",
+    "def": "The temperature scale where water freezes at 0 degrees and boils at 100.",
+    "ex": "Canada measures temperature in degrees Celsius.",
+    "say": "SEL-see-us",
+    "note": "Named after Anders Celsius, a Swedish astronomer.",
+    "themes": [
+     "measurement"
+    ]
+   },
+   {
+    "w": "thermometer",
+    "pos": "noun",
+    "def": "A tool that measures temperature.",
+    "ex": "The thermometer on the porch read 30 degrees.",
+    "say": "ther-MOM-uh-ter",
+    "note": "",
+    "themes": [
+     "tools",
+     "measurement"
+    ]
+   },
+   {
+    "w": "drizzle",
+    "pos": "noun",
+    "def": "Light rain with tiny drops.",
+    "ex": "A cool drizzle fell all morning in Vancouver.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "sleet",
+    "pos": "noun",
+    "def": "Rain that freezes into ice pellets as it falls.",
+    "ex": "Sleet made the sidewalk crunchy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "freezing rain",
+    "pos": "noun",
+    "def": "Rain that turns to ice when it lands on cold ground.",
+    "ex": "Freezing rain coated every tree in ice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "flurries",
+    "pos": "noun",
+    "def": "Light snow that falls for a short time.",
+    "ex": "A few flurries drifted past the window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "blizzard",
+    "pos": "noun",
+    "def": "A long snowstorm with strong winds.",
+    "ex": "The blizzard closed the highway.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "breeze",
+    "pos": "noun",
+    "def": "A light, gentle wind.",
+    "ex": "A warm breeze came off the lake.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "gust",
+    "pos": "noun",
+    "def": "A sudden, strong rush of wind.",
+    "ex": "A gust flipped my umbrella inside out.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "humid",
+    "pos": "adjective",
+    "def": "Damp and sticky because the air holds a lot of water.",
+    "ex": "Toronto summers can be hot and humid.",
+    "say": "HYOO-mid",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "dew",
+    "pos": "noun",
+    "def": "Tiny drops of water that form on cool surfaces overnight.",
+    "ex": "Dew sparkled on the spider web.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "thunderstorm",
+    "pos": "noun",
+    "def": "A storm with thunder, lightning and heavy rain.",
+    "ex": "We came in from the lake when the thunderstorm began.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "tornado",
+    "pos": "noun",
+    "def": "A spinning funnel of wind that reaches down from a storm cloud.",
+    "ex": "The tornado touched down in an empty field.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "hurricane",
+    "pos": "noun",
+    "def": "A huge storm with very strong winds that forms over warm ocean water.",
+    "ex": "The hurricane weakened before it reached Nova Scotia.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "drought",
+    "pos": "noun",
+    "def": "A long time with little or no rain.",
+    "ex": "The drought left the farm fields dry and brown.",
+    "say": "DROWT",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "season",
+    "pos": "noun",
+    "def": "One of the four parts of the year: spring, summer, fall and winter.",
+    "ex": "Fall is my favourite season.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "time"
+    ]
+   },
+   {
+    "w": "cumulus",
+    "pos": "noun",
+    "def": "A puffy white cloud with a flat bottom, like cotton balls.",
+    "ex": "Cumulus clouds floated over the wheat fields.",
+    "say": "KYOOM-yuh-lus",
+    "note": "Latin for heap or pile.",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "stratus",
+    "pos": "noun",
+    "def": "A flat, grey cloud that covers the sky like a blanket.",
+    "ex": "A sheet of stratus made the day dull.",
+    "say": "STRAY-tus",
+    "note": "Latin for spread out.",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "cirrus",
+    "pos": "noun",
+    "def": "A thin, wispy cloud high in the sky, made of ice crystals.",
+    "ex": "Feathery cirrus clouds streaked the sky.",
+    "say": "SEER-us",
+    "note": "Latin for a curl of hair.",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "aurora",
+    "pos": "noun",
+    "def": "Waving bands of coloured light in the night sky near the poles.",
+    "ex": "We watched the green aurora dance over Yellowknife.",
+    "say": "uh-ROR-uh",
+    "note": "",
+    "themes": [
+     "space",
+     "light"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "meteorologist",
+    "pos": "noun",
+    "def": "A scientist who studies the atmosphere and forecasts the weather.",
+    "ex": "The meteorologist warned of a storm moving in from Alberta.",
+    "say": "mee-tee-uh-ROL-uh-jist",
+    "note": "",
+    "themes": [
+     "jobs",
+     "science"
+    ]
+   },
+   {
+    "w": "atmosphere",
+    "pos": "noun",
+    "def": "The layer of gases that surrounds Earth.",
+    "ex": "Weather happens in the lowest layer of the atmosphere.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "precipitation",
+    "pos": "noun",
+    "def": "Water that falls from clouds as rain, snow, sleet or hail.",
+    "ex": "Most of the city's precipitation falls as snow in winter.",
+    "say": "prih-sip-ih-TAY-shun",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "humidity",
+    "pos": "noun",
+    "def": "The amount of water vapour in the air.",
+    "ex": "High humidity makes hot days feel even hotter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "humidex",
+    "pos": "noun",
+    "def": "A Canadian scale that shows how hot humid air feels to the body.",
+    "ex": "It was 31 degrees, but the humidex made it feel like 40.",
+    "say": "HYOO-mih-deks",
+    "note": "Created by Canadian weather scientists in 1965.",
+    "themes": [
+     "Canadian words",
+     "measurement"
+    ]
+   },
+   {
+    "w": "wind chill",
+    "pos": "noun",
+    "def": "How much colder the air feels on skin because of the wind.",
+    "ex": "With the wind chill, it felt like minus 40.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "measurement"
+    ]
+   },
+   {
+    "w": "barometer",
+    "pos": "noun",
+    "def": "An instrument that measures air pressure, which helps predict weather.",
+    "ex": "A falling barometer warned that a storm was coming.",
+    "say": "buh-ROM-uh-ter",
+    "note": "",
+    "themes": [
+     "tools",
+     "science"
+    ]
+   },
+   {
+    "w": "anemometer",
+    "pos": "noun",
+    "def": "An instrument with spinning cups that measures wind speed.",
+    "ex": "The anemometer on the school roof spun fast.",
+    "say": "an-uh-MOM-uh-ter",
+    "note": "From the Greek word anemos, wind.",
+    "themes": [
+     "tools",
+     "science"
+    ]
+   },
+   {
+    "w": "cold front",
+    "pos": "noun",
+    "def": "The edge of a mass of cold air pushing under warmer air.",
+    "ex": "A cold front brought thunderstorms, then clear skies.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "jet stream",
+    "pos": "noun",
+    "def": "A fast river of wind high in the atmosphere that steers weather systems.",
+    "ex": "The jet stream dipped south and brought Arctic air.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "cumulonimbus",
+    "pos": "noun",
+    "def": "A huge, towering thundercloud, often with a flat, anvil-shaped top.",
+    "ex": "A cumulonimbus rose above the Prairies by late afternoon.",
+    "say": "kyoom-yuh-loh-NIM-bus",
+    "note": "Nimbus is Latin for rain cloud.",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "nimbostratus",
+    "pos": "noun",
+    "def": "A thick, dark, grey cloud layer that brings steady rain or snow.",
+    "ex": "Nimbostratus hid the mountains all day.",
+    "say": "nim-boh-STRAY-tus",
+    "note": "",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "altostratus",
+    "pos": "noun",
+    "def": "A grey or bluish middle-level cloud sheet through which the sun looks dim.",
+    "ex": "The sun was a pale disc behind the altostratus.",
+    "say": "al-toh-STRAY-tus",
+    "note": "",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "cirrocumulus",
+    "pos": "noun",
+    "def": "High clouds in small rows of white puffs or ripples.",
+    "ex": "Cirrocumulus covered the sky in tiny ripples.",
+    "say": "seer-oh-KYOOM-yuh-lus",
+    "note": "",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "chinook",
+    "pos": "noun",
+    "def": "A warm, dry wind that blows down the eastern side of the Rocky Mountains in winter.",
+    "ex": "A chinook melted the snow in Calgary overnight.",
+    "say": "shih-NOOK",
+    "note": "Named after the Chinook people of the Pacific Northwest.",
+    "themes": [
+     "winds",
+     "Canadian words"
+    ]
+   },
+   {
+    "w": "whiteout",
+    "pos": "noun",
+    "def": "Weather in which blowing snow makes everything look white, so you cannot see.",
+    "ex": "The bus stopped during the whiteout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "lake-effect snow",
+    "pos": "noun",
+    "def": "Heavy snow made when cold air passes over a warmer lake and picks up moisture.",
+    "ex": "Lake-effect snow buried towns near Lake Huron.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "Canadian words"
+    ]
+   },
+   {
+    "w": "polar vortex",
+    "pos": "noun",
+    "def": "A huge swirl of very cold air over the North or South Pole.",
+    "ex": "When the polar vortex slipped south, schools stayed cold all week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "dew point",
+    "pos": "noun",
+    "def": "The temperature at which air becomes full of water vapour and dew or fog forms.",
+    "ex": "When the air cooled to the dew point, fog rolled in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "isobar",
+    "pos": "noun",
+    "def": "A line on a weather map joining places with the same air pressure.",
+    "ex": "Tightly packed isobars mean strong winds.",
+    "say": "EYE-soh-bar",
+    "note": "From Greek isos, equal, and baros, weight.",
+    "themes": [
+     "maps",
+     "science"
+    ]
+   },
+   {
+    "w": "equinox",
+    "pos": "noun",
+    "def": "One of two days a year when day and night are about the same length.",
+    "ex": "The spring equinox falls around March 20.",
+    "say": "EE-kwuh-noks",
+    "note": "From Latin for equal night.",
+    "themes": [
+     "time",
+     "space"
+    ]
+   },
+   {
+    "w": "solstice",
+    "pos": "noun",
+    "def": "The longest or shortest day of the year.",
+    "ex": "On the summer solstice, the sun barely sets in Iqaluit.",
+    "say": "SOL-stis",
+    "note": "",
+    "themes": [
+     "time",
+     "space"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "petrichor",
+    "pos": "noun",
+    "def": "The fresh, earthy smell when rain falls on dry ground.",
+    "ex": "After the dry spell, the petrichor smelled wonderful.",
+    "say": "PET-rih-kor",
+    "note": "Made up by two Australian scientists in 1964, from Greek words for stone and the fluid in the veins of the gods.",
+    "themes": [
+     "smells"
+    ]
+   },
+   {
+    "w": "sun dog",
+    "pos": "noun",
+    "def": "A bright spot of light beside the sun, made by ice crystals in the air.",
+    "ex": "On the frosty morning, a sun dog glowed on each side of the sun.",
+    "say": "",
+    "note": "The science name is parhelion.",
+    "themes": [
+     "light",
+     "winter"
+    ]
+   },
+   {
+    "w": "mackerel sky",
+    "pos": "noun",
+    "def": "A sky covered in rows of small clouds that look like fish scales.",
+    "ex": "Grandpa pointed at the mackerel sky and said rain was coming.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clouds",
+     "sayings"
+    ]
+   },
+   {
+    "w": "mares' tails",
+    "pos": "noun",
+    "def": "Long, wispy cirrus clouds that look like horses' tails.",
+    "ex": "Mares' tails stretched across the evening sky.",
+    "say": "",
+    "note": "An old sailor's rhyme says mackerel sky and mares' tails warn of wind.",
+    "themes": [
+     "clouds",
+     "sayings"
+    ]
+   },
+   {
+    "w": "virga",
+    "pos": "noun",
+    "def": "Streaks of rain or snow hanging from a cloud that dry up before reaching the ground.",
+    "ex": "Grey virga hung under the clouds but our garden stayed dry.",
+    "say": "VER-guh",
+    "note": "",
+    "themes": [
+     "clouds"
+    ]
+   },
+   {
+    "w": "fogbow",
+    "pos": "noun",
+    "def": "A pale, white rainbow made by tiny fog drops.",
+    "ex": "We saw a ghostly fogbow over the harbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "crepuscular rays",
+    "pos": "noun",
+    "def": "Beams of sunlight that fan out through gaps in clouds.",
+    "ex": "Crepuscular rays streamed down over the hills.",
+    "say": "krih-PUS-kyuh-ler",
+    "note": "Crepuscular means having to do with twilight.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "noctilucent",
+    "pos": "adjective",
+    "def": "Describes very high, thin clouds that glow blue at night in summer.",
+    "ex": "Noctilucent clouds shimmered after midnight.",
+    "say": "nok-tih-LOO-sent",
+    "note": "From Latin for night-shining.",
+    "themes": [
+     "clouds",
+     "light"
+    ]
+   },
+   {
+    "w": "gloaming",
+    "pos": "noun",
+    "def": "The dim light after sunset; dusk.",
+    "ex": "Fireflies came out in the gloaming.",
+    "say": "GLOH-ming",
+    "note": "",
+    "themes": [
+     "time"
+    ]
+   },
+   {
+    "w": "zephyr",
+    "pos": "noun",
+    "def": "A soft, gentle breeze.",
+    "ex": "A zephyr stirred the curtains.",
+    "say": "ZEF-er",
+    "note": "From Zephyrus, the ancient Greek god of the west wind.",
+    "themes": [
+     "winds"
+    ]
+   },
+   {
+    "w": "graupel",
+    "pos": "noun",
+    "def": "Soft little balls of snow, like tiny foam beads.",
+    "ex": "Graupel bounced off my mittens.",
+    "say": "GROW-pul",
+    "note": "From a German word.",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "rime",
+    "pos": "noun",
+    "def": "A white crust of ice that forms when fog freezes onto cold things.",
+    "ex": "Rime coated every branch along the river.",
+    "say": "RYME",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "hoarfrost",
+    "pos": "noun",
+    "def": "Feathery white ice crystals that grow on grass and twigs on cold, clear nights.",
+    "ex": "The fence was furry with hoarfrost.",
+    "say": "HOR-frost",
+    "note": "",
+    "themes": [
+     "winter"
+    ]
+   },
+   {
+    "w": "diamond dust",
+    "pos": "noun",
+    "def": "Tiny ice crystals that glitter in clear, very cold air.",
+    "ex": "Diamond dust sparkled in the sunlight at minus 35.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "light"
+    ]
+   },
+   {
+    "w": "silver thaw",
+    "pos": "noun",
+    "def": "In Newfoundland, a coat of clear ice left on everything by freezing rain.",
+    "ex": "After the silver thaw, the trees tinkled like glass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "Canadian words"
+    ]
+   },
+   {
+    "w": "mauzy",
+    "pos": "adjective",
+    "def": "A Newfoundland word for mild, damp and foggy weather.",
+    "ex": "It was a mauzy day in St. John's.",
+    "say": "MAW-zee",
+    "note": "",
+    "themes": [
+     "Canadian words"
+    ]
+   },
+   {
+    "w": "haboob",
+    "pos": "noun",
+    "def": "A great wall of blowing dust or sand pushed ahead of a storm.",
+    "ex": "A haboob turned the desert sky orange.",
+    "say": "huh-BOOB",
+    "note": "From an Arabic word for blowing.",
+    "themes": [
+     "winds"
+    ]
+   },
+   {
+    "w": "nephology",
+    "pos": "noun",
+    "def": "The study of clouds.",
+    "ex": "Nephology starts with looking up.",
+    "say": "neh-FOL-uh-jee",
+    "note": "Luke Howard, an English chemist, gave clouds their Latin names in the early 1800s.",
+    "themes": [
+     "-ology",
+     "clouds"
+    ]
+   },
+   {
+    "w": "nor'easter",
+    "pos": "noun",
+    "def": "A strong storm on the Atlantic coast with winds from the northeast.",
+    "ex": "The nor'easter dumped snow on Halifax.",
+    "say": "nor-EES-ter",
+    "note": "",
+    "themes": [
+     "winds"
+    ]
+   },
+   {
+    "w": "halo",
+    "pos": "noun",
+    "def": "A ring of light around the sun or moon, made by ice crystals in high clouds.",
+    "ex": "A halo around the moon often means snow is coming.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "sayings"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Environment and Climate Change Canada (MSC glossary, humidex, wind chill)",
+  "World Meteorological Organization International Cloud Atlas",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Merriam-Webster online",
+  "Dictionary of Newfoundland English (silver thaw, mauzy)",
+  "Nature, 1964 (Bear and Thomas, petrichor)"
+ ],
+ "notes": "No Phrontistery glossary covers weather, so overlap is 0 (nephology is on its -ology glossary, one word). Mammatus clouds left out as a Your call: harmless science term, but the name comes from the Latin for breast."
+}

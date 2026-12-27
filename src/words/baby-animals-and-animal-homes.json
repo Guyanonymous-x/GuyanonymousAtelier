@@ -1,0 +1,985 @@
+{
+ "id": "baby-animals-and-animal-homes",
+ "title": "Baby Animals and Animal Homes",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "A baby swan is a cygnet, a baby beaver is a kit, and a squirrel sleeps in a drey. Here are the names of baby animals and the homes animals build or find, from puppy and nest to eyrie and holt.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "puppy",
+    "pos": "noun",
+    "def": "A baby dog.",
+    "ex": "The puppy chewed my slipper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "pets"
+    ]
+   },
+   {
+    "w": "kitten",
+    "pos": "noun",
+    "def": "A baby cat.",
+    "ex": "The kitten chased a ball of yarn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "pets"
+    ]
+   },
+   {
+    "w": "calf",
+    "pos": "noun",
+    "def": "A baby cow, moose, whale or elephant.",
+    "ex": "The moose calf stayed close to its mother.",
+    "say": "KAF",
+    "note": "The plural is calves.",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "lamb",
+    "pos": "noun",
+    "def": "A baby sheep.",
+    "ex": "The lamb wobbled on its new legs.",
+    "say": "LAM",
+    "note": "The b is silent.",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "chick",
+    "pos": "noun",
+    "def": "A baby chicken or other baby bird.",
+    "ex": "The fluffy yellow chick said peep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds",
+     "farm"
+    ]
+   },
+   {
+    "w": "duckling",
+    "pos": "noun",
+    "def": "A baby duck.",
+    "ex": "Five ducklings followed their mother to the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "foal",
+    "pos": "noun",
+    "def": "A baby horse.",
+    "ex": "The foal ran beside its mother in the field.",
+    "say": "FOHL",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "piglet",
+    "pos": "noun",
+    "def": "A baby pig.",
+    "ex": "The piglet squealed and rolled in the straw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "bunny",
+    "pos": "noun",
+    "def": "A baby rabbit, or any rabbit.",
+    "ex": "A little bunny hopped across the lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "cub",
+    "pos": "noun",
+    "def": "A baby bear, lion, tiger or wolf.",
+    "ex": "Two bear cubs climbed a tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "tadpole",
+    "pos": "noun",
+    "def": "A baby frog that lives in water and has a tail.",
+    "ex": "The tadpole grew legs and became a frog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "pond"
+    ]
+   },
+   {
+    "w": "caterpillar",
+    "pos": "noun",
+    "def": "A baby butterfly or moth that looks like a fuzzy worm.",
+    "ex": "The caterpillar munched on a milkweed leaf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "insects"
+    ]
+   },
+   {
+    "w": "nest",
+    "pos": "noun",
+    "def": "A home a bird builds for its eggs and babies.",
+    "ex": "The robin built a nest in our tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "birds"
+    ]
+   },
+   {
+    "w": "den",
+    "pos": "noun",
+    "def": "A wild animal's hidden home, such as a cave or hole.",
+    "ex": "The fox slept in its den all day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "hive",
+    "pos": "noun",
+    "def": "A home where bees live and make honey.",
+    "ex": "Bees buzzed in and out of the hive.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "insects"
+    ]
+   },
+   {
+    "w": "web",
+    "pos": "noun",
+    "def": "A net of silk threads a spider spins.",
+    "ex": "Dew sparkled on the spider's web.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "patterns"
+    ]
+   },
+   {
+    "w": "burrow",
+    "pos": "noun",
+    "def": "A hole or tunnel an animal digs to live in.",
+    "ex": "The groundhog popped out of its burrow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "kennel",
+    "pos": "noun",
+    "def": "A small house or shelter for a dog.",
+    "ex": "Our dog sleeps in a kennel in the yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "pets"
+    ]
+   },
+   {
+    "w": "barn",
+    "pos": "noun",
+    "def": "A big farm building where animals live.",
+    "ex": "The calves are warm in the barn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "farm"
+    ]
+   },
+   {
+    "w": "pond",
+    "pos": "noun",
+    "def": "A small, still pool where frogs, fish and ducks live.",
+    "ex": "Frogs croaked all night in the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "water"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "fawn",
+    "pos": "noun",
+    "def": "A baby deer, often with white spots.",
+    "ex": "A spotted fawn lay hidden in the tall grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "gosling",
+    "pos": "noun",
+    "def": "A baby goose.",
+    "ex": "Canada goose goslings followed their parents in a line.",
+    "say": "GOZ-ling",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds",
+     "Canada"
+    ]
+   },
+   {
+    "w": "owlet",
+    "pos": "noun",
+    "def": "A baby owl.",
+    "ex": "Three fluffy owlets peered out of the tree hole.",
+    "say": "OW-lit",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "kid",
+    "pos": "noun",
+    "def": "A baby goat.",
+    "ex": "The kid jumped onto a hay bale.",
+    "say": "",
+    "note": "That is why soft goat leather is called kid leather, and why we call children kids.",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "kit",
+    "pos": "noun",
+    "def": "A baby beaver, fox, ferret or rabbit.",
+    "ex": "The beaver kits swam behind their mother.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "Canada"
+    ]
+   },
+   {
+    "w": "pup",
+    "pos": "noun",
+    "def": "A baby seal, wolf, bat or dog.",
+    "ex": "A white seal pup lay on the ice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "joey",
+    "pos": "noun",
+    "def": "A baby kangaroo, wallaby or koala.",
+    "ex": "The joey peeked out of its mother's pouch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "hatchling",
+    "pos": "noun",
+    "def": "A baby animal that has just come out of its egg.",
+    "ex": "The turtle hatchlings scurried toward the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "fledgling",
+    "pos": "noun",
+    "def": "A young bird that has just grown the feathers it needs to fly.",
+    "ex": "The fledgling hopped along the branch before its first flight.",
+    "say": "",
+    "note": "It also means a beginner: a fledgling writer.",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "eaglet",
+    "pos": "noun",
+    "def": "A baby eagle.",
+    "ex": "The eaglet stretched its wings in the giant nest.",
+    "say": "EE-glit",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "lodge",
+    "pos": "noun",
+    "def": "A beaver's home of sticks and mud in a pond.",
+    "ex": "The beaver lodge has an underwater door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "Canada"
+    ]
+   },
+   {
+    "w": "dam",
+    "pos": "noun",
+    "def": "A wall of sticks and mud that beavers build across a stream.",
+    "ex": "The beavers' dam turned the stream into a pond.",
+    "say": "",
+    "note": "The largest known beaver dam, in Wood Buffalo National Park, Alberta, is about 850 metres long.",
+    "themes": [
+     "animal homes",
+     "Canada"
+    ]
+   },
+   {
+    "w": "anthill",
+    "pos": "noun",
+    "def": "A mound of dirt that ants pile up over their tunnels.",
+    "ex": "Ants marched in and out of the anthill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "insects"
+    ]
+   },
+   {
+    "w": "hutch",
+    "pos": "noun",
+    "def": "A wooden cage for rabbits.",
+    "ex": "The rabbit's hutch had a ramp and a bed of straw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "pets"
+    ]
+   },
+   {
+    "w": "stable",
+    "pos": "noun",
+    "def": "A building where horses are kept.",
+    "ex": "The foal slept in the stable.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "farm"
+    ]
+   },
+   {
+    "w": "coop",
+    "pos": "noun",
+    "def": "A small house for chickens.",
+    "ex": "Gather the eggs from the coop each morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "farm"
+    ]
+   },
+   {
+    "w": "sty",
+    "pos": "noun",
+    "def": "A pen where pigs are kept.",
+    "ex": "The piglets slept in a heap in the sty.",
+    "say": "",
+    "note": "A messy room is sometimes called a pigsty.",
+    "themes": [
+     "animal homes",
+     "farm"
+    ]
+   },
+   {
+    "w": "cocoon",
+    "pos": "noun",
+    "def": "A silky case a moth caterpillar spins around itself before it changes.",
+    "ex": "The moth will come out of its cocoon in spring.",
+    "say": "kuh-KOON",
+    "note": "",
+    "themes": [
+     "insects"
+    ]
+   },
+   {
+    "w": "chrysalis",
+    "pos": "noun",
+    "def": "The hard case a butterfly caterpillar forms while it turns into a butterfly.",
+    "ex": "The monarch chrysalis was green with gold dots.",
+    "say": "KRIS-uh-lis",
+    "note": "From Greek for gold.",
+    "themes": [
+     "insects",
+     "colours"
+    ]
+   },
+   {
+    "w": "aquarium",
+    "pos": "noun",
+    "def": "A glass tank of water where fish and other water animals live.",
+    "ex": "Our goldfish swim in an aquarium in the classroom.",
+    "say": "uh-KWAIR-ee-um",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "pets"
+    ]
+   },
+   {
+    "w": "cave",
+    "pos": "noun",
+    "def": "A large hole in rock or a hillside where bats and bears may live.",
+    "ex": "Thousands of bats sleep in the cave all winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "whelp",
+    "pos": "noun",
+    "def": "A puppy or a young wolf, still with its mother.",
+    "ex": "The wolf carried her whelp back to the den.",
+    "say": "",
+    "note": "Calling a person a whelp is rude.",
+    "themes": [
+     "baby animals"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "cygnet",
+    "pos": "noun",
+    "def": "A baby swan.",
+    "ex": "The grey cygnets swam behind the white swans.",
+    "say": "SIG-nit",
+    "note": "Cygnets are grey-brown; they turn white as they grow.",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "leveret",
+    "pos": "noun",
+    "def": "A young hare in its first year.",
+    "ex": "A leveret crouched still in the meadow.",
+    "say": "LEV-er-it",
+    "note": "Hares are born with fur and open eyes, unlike baby rabbits.",
+    "themes": [
+     "baby animals"
+    ]
+   },
+   {
+    "w": "cria",
+    "pos": "noun",
+    "def": "A baby llama or alpaca.",
+    "ex": "The fuzzy cria stood up an hour after it was born.",
+    "say": "KREE-uh",
+    "note": "Spanish for a young animal.",
+    "themes": [
+     "baby animals",
+     "farm"
+    ]
+   },
+   {
+    "w": "poult",
+    "pos": "noun",
+    "def": "A young turkey or other game bird.",
+    "ex": "Wild turkey poults followed the hen across the field.",
+    "say": "POHLT",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "squab",
+    "pos": "noun",
+    "def": "A young pigeon that has not yet left the nest.",
+    "ex": "The squab had soft feathers and a wide beak.",
+    "say": "SKWOB",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "elver",
+    "pos": "noun",
+    "def": "A young eel.",
+    "ex": "Tiny see-through elvers swim up Nova Scotia rivers in spring.",
+    "say": "EL-ver",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "fish",
+     "Canada"
+    ]
+   },
+   {
+    "w": "fry",
+    "pos": "noun",
+    "def": "Very young fish just hatched.",
+    "ex": "The trout fry darted in the shallow water.",
+    "say": "",
+    "note": "Small fry also means small, unimportant people or things.",
+    "themes": [
+     "baby animals",
+     "fish"
+    ]
+   },
+   {
+    "w": "nestling",
+    "pos": "noun",
+    "def": "A baby bird too young to leave the nest.",
+    "ex": "The nestlings opened their beaks wide for food.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "larva",
+    "pos": "noun",
+    "def": "The young stage of an insect, frog or other animal that changes form as it grows.",
+    "ex": "A mosquito larva wriggles in still water.",
+    "say": "LAR-vuh",
+    "note": "The plural is larvae.",
+    "themes": [
+     "insects",
+     "science"
+    ]
+   },
+   {
+    "w": "pupa",
+    "pos": "noun",
+    "def": "The resting stage of an insect between larva and adult.",
+    "ex": "Inside the pupa, the insect's body is rebuilt.",
+    "say": "PYOO-puh",
+    "note": "The plural is pupae.",
+    "themes": [
+     "insects",
+     "science"
+    ]
+   },
+   {
+    "w": "metamorphosis",
+    "pos": "noun",
+    "def": "A complete change of form as an animal grows, as from tadpole to frog.",
+    "ex": "The class watched the metamorphosis of painted lady butterflies.",
+    "say": "met-uh-MOR-fuh-sis",
+    "note": "",
+    "themes": [
+     "science",
+     "insects"
+    ]
+   },
+   {
+    "w": "litter",
+    "pos": "noun",
+    "def": "A group of babies born to one mother at the same time.",
+    "ex": "The cat had a litter of five kittens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "collective nouns"
+    ]
+   },
+   {
+    "w": "clutch",
+    "pos": "noun",
+    "def": "A set of eggs laid at one time.",
+    "ex": "The loon laid a clutch of two eggs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "collective nouns"
+    ]
+   },
+   {
+    "w": "brood",
+    "pos": "noun",
+    "def": "A family of young birds or insects hatched together.",
+    "ex": "The hen gathered her brood under her wings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "collective nouns"
+    ]
+   },
+   {
+    "w": "lair",
+    "pos": "noun",
+    "def": "The resting place or den of a wild animal.",
+    "ex": "The wolf returned to its lair in the rocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "roost",
+    "pos": "noun",
+    "def": "A place where birds or bats rest or sleep.",
+    "ex": "Hundreds of crows gathered at their winter roost.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "birds"
+    ]
+   },
+   {
+    "w": "rookery",
+    "pos": "noun",
+    "def": "A breeding place of many birds or seals together.",
+    "ex": "Thousands of gannets nest in the rookery on Bonaventure Island.",
+    "say": "ROOK-er-ee",
+    "note": "First named for colonies of rooks, a kind of crow.",
+    "themes": [
+     "animal homes",
+     "birds",
+     "Canada"
+    ]
+   },
+   {
+    "w": "aviary",
+    "pos": "noun",
+    "def": "A large cage or building for keeping birds.",
+    "ex": "Finches flew around inside the zoo's aviary.",
+    "say": "AY-vee-air-ee",
+    "note": "From Latin avis, bird.",
+    "themes": [
+     "animal homes",
+     "birds"
+    ]
+   },
+   {
+    "w": "terrarium",
+    "pos": "noun",
+    "def": "A glass box for keeping small land animals or plants.",
+    "ex": "Our class gecko lives in a terrarium.",
+    "say": "tuh-RAIR-ee-um",
+    "note": "From Latin terra, earth.",
+    "themes": [
+     "animal homes",
+     "pets"
+    ]
+   },
+   {
+    "w": "warren",
+    "pos": "noun",
+    "def": "A network of connected rabbit burrows.",
+    "ex": "The meadow was full of holes from a rabbit warren.",
+    "say": "WOR-un",
+    "note": "Any maze of crowded rooms or passages can be called a warren.",
+    "themes": [
+     "animal homes"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "drey",
+    "pos": "noun",
+    "def": "A squirrel's nest of twigs and leaves high in a tree.",
+    "ex": "A round drey was wedged in the fork of the oak.",
+    "say": "DRAY",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "sett",
+    "pos": "noun",
+    "def": "A badger's underground home of tunnels and rooms.",
+    "ex": "Some badger setts have been used for a hundred years.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "holt",
+    "pos": "noun",
+    "def": "An otter's den, often among tree roots by a river.",
+    "ex": "The otter slipped into its holt under the willow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "eyrie",
+    "pos": "noun",
+    "def": "The nest of an eagle or hawk, built high on a cliff or tree.",
+    "ex": "The eagles' eyrie sat on a ledge above the sea.",
+    "say": "EER-ee",
+    "note": "Also spelled aerie. A house high on a hill is sometimes called an eyrie too.",
+    "themes": [
+     "animal homes",
+     "birds"
+    ]
+   },
+   {
+    "w": "form",
+    "pos": "noun",
+    "def": "A shallow hollow in the grass where a hare rests.",
+    "ex": "The hare lay flat in its form, hoping not to be seen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "earth",
+    "pos": "noun",
+    "def": "A fox's underground den.",
+    "ex": "The fox cubs played outside the earth at dusk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "push-up",
+    "pos": "noun",
+    "def": "A small heap of plants a muskrat builds over a hole in the ice, to rest and breathe.",
+    "ex": "Dozens of muskrat push-ups dotted the frozen marsh.",
+    "say": "",
+    "note": "A Canadian and northern word.",
+    "themes": [
+     "animal homes",
+     "Canada",
+     "winter"
+    ]
+   },
+   {
+    "w": "formicary",
+    "pos": "noun",
+    "def": "An ant nest or ant colony.",
+    "ex": "The glass formicary showed the ants' tunnels.",
+    "say": "FOR-mih-kair-ee",
+    "note": "From Latin formica, ant.",
+    "themes": [
+     "animal homes",
+     "insects"
+    ]
+   },
+   {
+    "w": "vespiary",
+    "pos": "noun",
+    "def": "A wasps' nest.",
+    "ex": "A papery vespiary hung under the eaves.",
+    "say": "VES-pee-air-ee",
+    "note": "From Latin vespa, wasp.",
+    "themes": [
+     "animal homes",
+     "insects"
+    ]
+   },
+   {
+    "w": "termitarium",
+    "pos": "noun",
+    "def": "A termite nest, often a tall mound of hardened earth.",
+    "ex": "The termitarium in Australia was taller than a person.",
+    "say": "ter-mih-TAIR-ee-um",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "insects"
+    ]
+   },
+   {
+    "w": "dovecote",
+    "pos": "noun",
+    "def": "A small house or tower for doves and pigeons.",
+    "ex": "White doves flew out of the dovecote.",
+    "say": "DUV-kote",
+    "note": "Cote is an old word for a small shelter for animals.",
+    "themes": [
+     "animal homes",
+     "birds"
+    ]
+   },
+   {
+    "w": "mews",
+    "pos": "noun",
+    "def": "A building where hawks for hunting were kept.",
+    "ex": "The falconer fed the hawks in the mews.",
+    "say": "MYOOZ",
+    "note": "Later, royal horse stables were built where the hawk mews had been, so mews came to mean a row of stables.",
+    "themes": [
+     "animal homes",
+     "castle"
+    ]
+   },
+   {
+    "w": "redd",
+    "pos": "noun",
+    "def": "A nest of gravel that a salmon or trout digs in a stream bed to lay eggs.",
+    "ex": "The salmon swept out a redd with her tail.",
+    "say": "RED",
+    "note": "",
+    "themes": [
+     "animal homes",
+     "fish"
+    ]
+   },
+   {
+    "w": "alevin",
+    "pos": "noun",
+    "def": "A newly hatched salmon or trout still carrying its yolk sac.",
+    "ex": "The alevins hid among the gravel stones.",
+    "say": "AL-uh-vin",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "fish"
+    ]
+   },
+   {
+    "w": "smolt",
+    "pos": "noun",
+    "def": "A young salmon ready to swim from the river out to the sea.",
+    "ex": "Silver smolts headed down the Fraser River toward the Pacific.",
+    "say": "SMOHLT",
+    "note": "Salmon grow from alevin to fry to parr to smolt.",
+    "themes": [
+     "baby animals",
+     "fish",
+     "Canada"
+    ]
+   },
+   {
+    "w": "parr",
+    "pos": "noun",
+    "def": "A young salmon with dark marks on its sides, living in a river.",
+    "ex": "The parr had a row of dark spots like thumbprints.",
+    "say": "PAR",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "fish"
+    ]
+   },
+   {
+    "w": "eyas",
+    "pos": "noun",
+    "def": "A young hawk taken from the nest to be trained.",
+    "ex": "The falconer raised the eyas by hand.",
+    "say": "EYE-us",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "spat",
+    "pos": "noun",
+    "def": "A young oyster that has settled on a rock or shell.",
+    "ex": "Oyster spat cling to old shells in PEI's bays.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "baby animals",
+     "sea",
+     "Canada"
+    ]
+   },
+   {
+    "w": "puggle",
+    "pos": "noun",
+    "def": "A baby echidna, a spiny egg-laying mammal of Australia.",
+    "ex": "The tiny puggle lived in its mother's pouch.",
+    "say": "PUG-ul",
+    "note": "Echidnas and platypuses are the only mammals that lay eggs.",
+    "themes": [
+     "baby animals"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; drey, sett, holt, eyas, mews, redd, alevin, puggle)",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Fisheries and Oceans Canada (salmon life cycle)",
+  "Parks Canada (Wood Buffalo beaver dam)",
+  "Dictionary of Canadianisms on Historical Principles (DCHP-2; push-up)"
+ ],
+ "notes": "No Phrontistery glossary covers baby animals or animal homes (a few words such as formicary and vespiary may be in its A-Z dictionary), so overlap is under 5%. Barn, coop, stable and calf also appear on the farm list; they fit both. Left out and logged: bitch (R, Removed: the female dog word); whelp (Your call: fine, but often used as an insult); stud, sire, dam in its mother-animal sense (Your call; dam is used here only as the beaver wall); squab kept only in the young-pigeon sense, not as food (Your call). Puggle is an informal Australian word, confirmed in two dictionaries. Put back in: whelp. Dave, 17 Dec 2026: put back in."
+}

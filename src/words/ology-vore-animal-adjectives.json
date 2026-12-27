@@ -1,0 +1,751 @@
+{
+ "id": "ology-vore-animal-adjectives",
+ "title": "Word-Building: -ology, -vore and Animal Words",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Sciences (-ology) and Feeding (-vore)",
+ "intro": "Three word endings build hundreds of words. -ology means the study of (biology is the study of life). -vore means eater (a carnivore eats meat). And -ine means like or belonging to, so feline means cat-like. Learn the first part and you can work out the word!",
+ "tiers": {
+  "starter": [],
+  "stretch": [
+   {
+    "w": "biology",
+    "pos": "noun",
+    "def": "The study of living things.",
+    "ex": "In biology we learned how seeds sprout.",
+    "say": "by-OL-uh-jee",
+    "note": "From Greek bios, life.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "zoology",
+    "pos": "noun",
+    "def": "The study of animals.",
+    "ex": "She wants to study zoology and work with polar bears.",
+    "say": "zoh-OL-uh-jee",
+    "note": "From Greek zoion, animal.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "paleontology",
+    "pos": "noun",
+    "def": "The study of fossils and ancient life.",
+    "ex": "Alberta's dinosaur fossils make it a great place for paleontology.",
+    "say": "pay-lee-on-TOL-uh-jee",
+    "note": "From Greek words for old and beings.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "herbivore",
+    "pos": "noun",
+    "def": "An animal that eats only plants.",
+    "ex": "A moose is a herbivore that loves water plants.",
+    "say": "HER-bih-vor",
+    "note": "",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "carnivore",
+    "pos": "noun",
+    "def": "An animal that eats mainly meat.",
+    "ex": "The lynx is a carnivore that hunts snowshoe hares.",
+    "say": "KAR-nih-vor",
+    "note": "From Latin caro, flesh.",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "omnivore",
+    "pos": "noun",
+    "def": "An animal that eats both plants and animals.",
+    "ex": "Black bears are omnivores: they eat berries, fish and insects.",
+    "say": "OM-nih-vor",
+    "note": "From Latin omnis, all.",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "insectivore",
+    "pos": "noun",
+    "def": "An animal that eats mainly insects.",
+    "ex": "Bats are insectivores that catch mosquitoes at night.",
+    "say": "in-SEK-tih-vor",
+    "note": "",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "feline",
+    "pos": "adjective",
+    "def": "Of or like a cat.",
+    "ex": "She moved with feline grace.",
+    "say": "FEE-lyne",
+    "note": "From Latin felis, cat.",
+    "themes": [
+     "animal adjectives",
+     "cats"
+    ]
+   },
+   {
+    "w": "canine",
+    "pos": "adjective",
+    "def": "Of or like a dog.",
+    "ex": "The police have a canine unit.",
+    "say": "KAY-nyne",
+    "note": "From Latin canis, dog. Your pointy canine teeth are named after dogs' teeth.",
+    "themes": [
+     "animal adjectives",
+     "dogs"
+    ]
+   },
+   {
+    "w": "equine",
+    "pos": "adjective",
+    "def": "Of or like a horse.",
+    "ex": "The farm has an equine vet.",
+    "say": "EE-kwyne",
+    "note": "From Latin equus, horse.",
+    "themes": [
+     "animal adjectives",
+     "horses"
+    ]
+   },
+   {
+    "w": "bovine",
+    "pos": "adjective",
+    "def": "Of or like a cow or ox.",
+    "ex": "The calf gave me a calm, bovine stare.",
+    "say": "BOH-vyne",
+    "note": "From Latin bos, ox or cow.",
+    "themes": [
+     "animal adjectives",
+     "cows"
+    ]
+   },
+   {
+    "w": "porcine",
+    "pos": "adjective",
+    "def": "Of or like a pig.",
+    "ex": "The piglet gave a porcine squeal.",
+    "say": "POR-syne",
+    "note": "From Latin porcus, pig. Porcupine means spiny pig.",
+    "themes": [
+     "animal adjectives",
+     "pigs"
+    ]
+   },
+   {
+    "w": "ursine",
+    "pos": "adjective",
+    "def": "Of or like a bear.",
+    "ex": "He gave me an ursine hug.",
+    "say": "UR-syne",
+    "note": "From Latin ursus, bear.",
+    "themes": [
+     "animal adjectives",
+     "bears"
+    ]
+   },
+   {
+    "w": "avian",
+    "pos": "adjective",
+    "def": "Of or about birds.",
+    "ex": "Avian visitors crowded our feeder.",
+    "say": "AY-vee-un",
+    "note": "From Latin avis, bird.",
+    "themes": [
+     "animal adjectives",
+     "birds"
+    ]
+   },
+   {
+    "w": "serpentine",
+    "pos": "adjective",
+    "def": "Twisting and winding like a snake.",
+    "ex": "The serpentine river wound across the prairie.",
+    "say": "SER-pun-teen",
+    "note": "From Latin serpens, snake.",
+    "themes": [
+     "animal adjectives",
+     "snakes"
+    ]
+   },
+   {
+    "w": "simian",
+    "pos": "adjective",
+    "def": "Of or like a monkey or ape.",
+    "ex": "He swung on the bars with simian ease.",
+    "say": "SIM-ee-un",
+    "note": "From Latin simia, ape.",
+    "themes": [
+     "animal adjectives",
+     "apes"
+    ]
+   },
+   {
+    "w": "leonine",
+    "pos": "adjective",
+    "def": "Of or like a lion.",
+    "ex": "The old man had a leonine mane of white hair.",
+    "say": "LEE-uh-nyne",
+    "note": "From Latin leo, lion.",
+    "themes": [
+     "animal adjectives",
+     "lions"
+    ]
+   },
+   {
+    "w": "reptilian",
+    "pos": "adjective",
+    "def": "Of or like a reptile.",
+    "ex": "The iguana blinked its reptilian eyes.",
+    "say": "rep-TIL-ee-un",
+    "note": "",
+    "themes": [
+     "animal adjectives",
+     "reptiles"
+    ]
+   },
+   {
+    "w": "mammalian",
+    "pos": "adjective",
+    "def": "Of or about mammals.",
+    "ex": "Whales are mammalian, so they breathe air.",
+    "say": "muh-MAY-lee-un",
+    "note": "",
+    "themes": [
+     "animal adjectives",
+     "mammals"
+    ]
+   },
+   {
+    "w": "elephantine",
+    "pos": "adjective",
+    "def": "Huge and heavy, like an elephant.",
+    "ex": "The elephantine snowplow rumbled past.",
+    "say": "el-uh-FAN-teen",
+    "note": "",
+    "themes": [
+     "animal adjectives",
+     "elephants"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "ornithology",
+    "pos": "noun",
+    "def": "The scientific study of birds.",
+    "ex": "Her love of chickadees led her to ornithology.",
+    "say": "or-nih-THOL-uh-jee",
+    "note": "From Greek ornis, bird.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "entomology",
+    "pos": "noun",
+    "def": "The scientific study of insects.",
+    "ex": "In entomology class we pinned beetles.",
+    "say": "en-tuh-MOL-uh-jee",
+    "note": "From Greek entomon, insect. Not to be mixed up with etymology, the study of word origins.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "ichthyology",
+    "pos": "noun",
+    "def": "The scientific study of fish.",
+    "ex": "His ichthyology project tracked salmon in the Fraser River.",
+    "say": "ik-thee-OL-uh-jee",
+    "note": "From Greek ichthys, fish.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "herpetology",
+    "pos": "noun",
+    "def": "The scientific study of reptiles and amphibians.",
+    "ex": "Herpetology students counted salamanders in the pond.",
+    "say": "her-puh-TOL-uh-jee",
+    "note": "From Greek herpeton, a creeping thing.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "frugivore",
+    "pos": "noun",
+    "def": "An animal that eats mainly fruit.",
+    "ex": "Many tropical bats are frugivores.",
+    "say": "FROO-jih-vor",
+    "note": "From Latin frux, fruit.",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "piscivore",
+    "pos": "noun",
+    "def": "An animal that eats mainly fish.",
+    "ex": "The osprey is a piscivore that dives for its food.",
+    "say": "PIS-ih-vor",
+    "note": "",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "lupine",
+    "pos": "adjective",
+    "def": "Of or like a wolf.",
+    "ex": "The husky had a lupine look.",
+    "say": "LOO-pyne",
+    "note": "From Latin lupus, wolf. The lupin flower shares the name.",
+    "themes": [
+     "animal adjectives",
+     "wolves"
+    ]
+   },
+   {
+    "w": "vulpine",
+    "pos": "adjective",
+    "def": "Of or like a fox; sly and clever.",
+    "ex": "He gave a vulpine grin.",
+    "say": "VUL-pyne",
+    "note": "From Latin vulpes, fox.",
+    "themes": [
+     "animal adjectives",
+     "foxes"
+    ]
+   },
+   {
+    "w": "ovine",
+    "pos": "adjective",
+    "def": "Of or like sheep.",
+    "ex": "The barn was full of ovine bleating.",
+    "say": "OH-vyne",
+    "note": "From Latin ovis, sheep.",
+    "themes": [
+     "animal adjectives",
+     "sheep"
+    ]
+   },
+   {
+    "w": "caprine",
+    "pos": "adjective",
+    "def": "Of or like a goat.",
+    "ex": "The mountain goat leapt with caprine skill.",
+    "say": "KAP-ryne",
+    "note": "From Latin capra, goat.",
+    "themes": [
+     "animal adjectives",
+     "goats"
+    ]
+   },
+   {
+    "w": "cervine",
+    "pos": "adjective",
+    "def": "Of or like a deer.",
+    "ex": "The fawn had large, cervine eyes.",
+    "say": "SER-vyne",
+    "note": "From Latin cervus, deer.",
+    "themes": [
+     "animal adjectives",
+     "deer"
+    ]
+   },
+   {
+    "w": "corvine",
+    "pos": "adjective",
+    "def": "Of or like a crow or raven.",
+    "ex": "The raven gave a corvine croak.",
+    "say": "KOR-vyne",
+    "note": "From Latin corvus, raven.",
+    "themes": [
+     "animal adjectives",
+     "crows"
+    ]
+   },
+   {
+    "w": "aquiline",
+    "pos": "adjective",
+    "def": "Of or like an eagle; also describes a hooked nose like an eagle's beak.",
+    "ex": "The statue had a proud, aquiline nose.",
+    "say": "AK-wih-lyne",
+    "note": "From Latin aquila, eagle.",
+    "themes": [
+     "animal adjectives",
+     "eagles"
+    ]
+   },
+   {
+    "w": "anserine",
+    "pos": "adjective",
+    "def": "Of or like a goose; also, silly.",
+    "ex": "The geese made an anserine racket on the lawn.",
+    "say": "AN-suh-ryne",
+    "note": "From Latin anser, goose.",
+    "themes": [
+     "animal adjectives",
+     "geese"
+    ]
+   },
+   {
+    "w": "apian",
+    "pos": "adjective",
+    "def": "Of or about bees.",
+    "ex": "The hive buzzed with apian activity.",
+    "say": "AY-pee-un",
+    "note": "From Latin apis, bee.",
+    "themes": [
+     "animal adjectives",
+     "bees"
+    ]
+   },
+   {
+    "w": "murine",
+    "pos": "adjective",
+    "def": "Of or about mice and rats.",
+    "ex": "Murine footprints crossed the flour.",
+    "say": "MYOOR-yne",
+    "note": "From Latin mus, mouse.",
+    "themes": [
+     "animal adjectives",
+     "mice"
+    ]
+   },
+   {
+    "w": "leporine",
+    "pos": "adjective",
+    "def": "Of or like a hare or rabbit.",
+    "ex": "The bunny twitched its leporine nose.",
+    "say": "LEP-uh-ryne",
+    "note": "From Latin lepus, hare.",
+    "themes": [
+     "animal adjectives",
+     "hares"
+    ]
+   },
+   {
+    "w": "piscine",
+    "pos": "adjective",
+    "def": "Of or like fish.",
+    "ex": "The pond had a piscine smell.",
+    "say": "PIS-yne",
+    "note": "From Latin piscis, fish.",
+    "themes": [
+     "animal adjectives",
+     "fish"
+    ]
+   },
+   {
+    "w": "taurine",
+    "pos": "adjective",
+    "def": "Of or like a bull.",
+    "ex": "The wrestler had a taurine neck.",
+    "say": "TOR-yne",
+    "note": "From Latin taurus, bull.",
+    "themes": [
+     "animal adjectives",
+     "bulls"
+    ]
+   },
+   {
+    "w": "ophidian",
+    "pos": "adjective",
+    "def": "Of or like a snake.",
+    "ex": "The garter snake flicked its ophidian tongue.",
+    "say": "oh-FID-ee-un",
+    "note": "From Greek ophis, snake.",
+    "themes": [
+     "animal adjectives",
+     "snakes"
+    ]
+   },
+   {
+    "w": "cetacean",
+    "pos": "adjective",
+    "def": "Of or about whales, dolphins and porpoises.",
+    "ex": "Cetacean researchers study belugas in Hudson Bay.",
+    "say": "sih-TAY-shun",
+    "note": "From Greek ketos, whale.",
+    "themes": [
+     "animal adjectives",
+     "whales"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "vexillology",
+    "pos": "noun",
+    "def": "The study of flags.",
+    "ex": "Vexillology fans love the red maple leaf.",
+    "say": "vek-sih-LOL-uh-jee",
+    "note": "From Latin vexillum, a flag or banner.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "speleology",
+    "pos": "noun",
+    "def": "The scientific study and exploring of caves.",
+    "ex": "Speleology took them deep into caves on Vancouver Island.",
+    "say": "spee-lee-OL-uh-jee",
+    "note": "From Greek spelaion, cave.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "campanology",
+    "pos": "noun",
+    "def": "The art and study of bell-ringing.",
+    "ex": "The church bell-ringers practise campanology every Tuesday.",
+    "say": "kam-puh-NOL-uh-jee",
+    "note": "From Latin campana, bell.",
+    "themes": [
+     "-ology"
+    ]
+   },
+   {
+    "w": "nectarivore",
+    "pos": "noun",
+    "def": "An animal that feeds mainly on nectar from flowers.",
+    "ex": "The ruby-throated hummingbird is a nectarivore.",
+    "say": "NEK-tuh-rih-vor",
+    "note": "",
+    "themes": [
+     "-vore"
+    ]
+   },
+   {
+    "w": "pavonine",
+    "pos": "adjective",
+    "def": "Of or like a peacock; showy, with shimmering colours.",
+    "ex": "The dancer's costume was pavonine blue and green.",
+    "say": "PAV-uh-nyne",
+    "note": "From Latin pavo, peacock.",
+    "themes": [
+     "animal adjectives",
+     "peacocks"
+    ]
+   },
+   {
+    "w": "psittacine",
+    "pos": "adjective",
+    "def": "Of or like a parrot.",
+    "ex": "Our budgie has a psittacine love of chatter.",
+    "say": "SIT-uh-syne",
+    "note": "From Latin psittacus, parrot. The p is silent.",
+    "themes": [
+     "animal adjectives",
+     "parrots"
+    ]
+   },
+   {
+    "w": "passerine",
+    "pos": "adjective",
+    "def": "Of or about perching birds, such as sparrows, robins and jays.",
+    "ex": "Most birds at our feeder are passerine birds.",
+    "say": "PAS-uh-ryne",
+    "note": "From Latin passer, sparrow.",
+    "themes": [
+     "animal adjectives",
+     "birds"
+    ]
+   },
+   {
+    "w": "columbine",
+    "pos": "adjective",
+    "def": "Of or like a dove.",
+    "ex": "She spoke in a soft, columbine coo.",
+    "say": "KOL-um-byne",
+    "note": "From Latin columba, dove. The columbine flower is named for it.",
+    "themes": [
+     "animal adjectives",
+     "doves"
+    ]
+   },
+   {
+    "w": "strigine",
+    "pos": "adjective",
+    "def": "Of or like an owl.",
+    "ex": "He peered over his glasses with a strigine stare.",
+    "say": "STRIJ-yne",
+    "note": "From Latin strix, owl.",
+    "themes": [
+     "animal adjectives",
+     "owls"
+    ]
+   },
+   {
+    "w": "accipitrine",
+    "pos": "adjective",
+    "def": "Of or like a hawk.",
+    "ex": "The goalie watched the puck with accipitrine focus.",
+    "say": "ak-SIP-ih-tryne",
+    "note": "From Latin accipiter, hawk.",
+    "themes": [
+     "animal adjectives",
+     "hawks"
+    ]
+   },
+   {
+    "w": "anatine",
+    "pos": "adjective",
+    "def": "Of or like a duck.",
+    "ex": "The toddler's anatine waddle made us smile.",
+    "say": "AN-uh-tyne",
+    "note": "From Latin anas, duck.",
+    "themes": [
+     "animal adjectives",
+     "ducks"
+    ]
+   },
+   {
+    "w": "struthious",
+    "pos": "adjective",
+    "def": "Of or like an ostrich.",
+    "ex": "He had long, struthious legs.",
+    "say": "STROO-thee-us",
+    "note": "From Latin struthio, ostrich.",
+    "themes": [
+     "animal adjectives",
+     "ostriches"
+    ]
+   },
+   {
+    "w": "hirundine",
+    "pos": "adjective",
+    "def": "Of or like a swallow.",
+    "ex": "The kite made swooping, hirundine turns.",
+    "say": "hih-RUN-dyne",
+    "note": "From Latin hirundo, swallow.",
+    "themes": [
+     "animal adjectives",
+     "swallows"
+    ]
+   },
+   {
+    "w": "sciurine",
+    "pos": "adjective",
+    "def": "Of or like a squirrel.",
+    "ex": "He stuffed his cheeks with sciurine speed.",
+    "say": "SY-yoo-ryne",
+    "note": "From Latin sciurus, squirrel.",
+    "themes": [
+     "animal adjectives",
+     "squirrels"
+    ]
+   },
+   {
+    "w": "lutrine",
+    "pos": "adjective",
+    "def": "Of or like an otter.",
+    "ex": "The swimmers played with lutrine joy.",
+    "say": "LOO-tryne",
+    "note": "From Latin lutra, otter.",
+    "themes": [
+     "animal adjectives",
+     "otters"
+    ]
+   },
+   {
+    "w": "phocine",
+    "pos": "adjective",
+    "def": "Of or like a seal.",
+    "ex": "The swimmer had a sleek, phocine shape.",
+    "say": "FOH-syne",
+    "note": "From Latin phoca, seal.",
+    "themes": [
+     "animal adjectives",
+     "seals"
+    ]
+   },
+   {
+    "w": "ranine",
+    "pos": "adjective",
+    "def": "Of or like a frog.",
+    "ex": "He made a ranine leap over the puddle.",
+    "say": "RAY-nyne",
+    "note": "From Latin rana, frog.",
+    "themes": [
+     "animal adjectives",
+     "frogs"
+    ]
+   },
+   {
+    "w": "vespine",
+    "pos": "adjective",
+    "def": "Of or like a wasp.",
+    "ex": "A vespine buzz came from the eaves.",
+    "say": "VES-pyne",
+    "note": "From Latin vespa, wasp.",
+    "themes": [
+     "animal adjectives",
+     "wasps"
+    ]
+   },
+   {
+    "w": "formicine",
+    "pos": "adjective",
+    "def": "Of or like an ant.",
+    "ex": "The busy kitchen had a formicine hum.",
+    "say": "FOR-mih-syne",
+    "note": "From Latin formica, ant.",
+    "themes": [
+     "animal adjectives",
+     "ants"
+    ]
+   },
+   {
+    "w": "soricine",
+    "pos": "adjective",
+    "def": "Of or like a shrew.",
+    "ex": "The tiny animal had a pointed, soricine nose.",
+    "say": "SOR-ih-syne",
+    "note": "From Latin sorex, shrew.",
+    "themes": [
+     "animal adjectives",
+     "shrews"
+    ]
+   },
+   {
+    "w": "lacertilian",
+    "pos": "adjective",
+    "def": "Of or like a lizard.",
+    "ex": "The gecko flicked its lacertilian tail.",
+    "say": "las-er-TIL-ee-un",
+    "note": "From Latin lacerta, lizard.",
+    "themes": [
+     "animal adjectives",
+     "lizards"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; animal adjectives)",
+  "Lewis and Short Latin Dictionary (Latin roots)",
+  "Liddell and Scott Greek Lexicon (Greek roots)"
+ ],
+ "notes": "No Starter tier: Latin and Greek roots suit grade 3 and up; a K-2 page could use plain words (plant-eater, meat-eater) instead. Root notes: -ology from Greek logos (word, reason); -vore from Latin vorare (to swallow up); -ine from the Latin adjective ending -inus. Overlap: the -ology and -vore words (10 and 7, 17 of 62, about 27%) are probably all on the Phrontistery Sciences and Feeding glossaries; the 45 animal adjectives are our own family. Left out and logged: turdine (thrush-like; R). The Your-call -vore words already logged in the survey (sanguivorous etc.) were not used."
+}

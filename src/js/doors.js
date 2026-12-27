@@ -12,6 +12,8 @@
         has: it => it.shelf.id === 'art' || it.shelf.id === 'patterns' },
       { id: 'paper', icon: '📄', name: 'Paper, Templates, and more', desc: 'Graph and lined paper, music paper, planners, maps, braille and more', first: ['paper'],
         has: it => it.shelf.id === 'paper' || it.section.id === 'maps' || (it.type === 'sheet' && (it.kind === 'blank' || it.kind === 'form')) },
+      { id: 'words', icon: '📖', name: 'Words', desc: 'A dictionary of lost, old and less used words, and word collections for everyone', first: ['words'],
+        has: it => it.shelf.id === 'words' },
       { id: 'all', icon: '✦', name: 'Everything', desc: 'Every tool and every template in the atelier', first: [], has: () => true }
     ];
     let DOOR = null;

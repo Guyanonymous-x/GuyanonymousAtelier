@@ -1,0 +1,957 @@
+{
+ "id": "shapes",
+ "title": "Shapes",
+ "shelf": "B",
+ "inspiredBy": "Phrontistery: Shapes (-iform) (for the Treasure -iform words only)",
+ "intro": "Shapes are everywhere: in stop signs, honeycombs, snowflakes and stars. Here are flat shapes, solid shapes, shape words for geometry and art, and some old shape adjectives ending in -iform, which means shaped like.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "circle",
+    "pos": "noun",
+    "def": "A round, flat shape like a coin or a plate.",
+    "ex": "We sat in a circle on the rug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "square",
+    "pos": "noun",
+    "def": "A shape with four equal sides and four square corners.",
+    "ex": "Each window pane is a square.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "triangle",
+    "pos": "noun",
+    "def": "A shape with three sides and three corners.",
+    "ex": "I cut my sandwich into two triangles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "music"
+    ]
+   },
+   {
+    "w": "rectangle",
+    "pos": "noun",
+    "def": "A shape with four sides and four square corners, like a door.",
+    "ex": "Our classroom door is a tall rectangle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "oval",
+    "pos": "noun",
+    "def": "A stretched-out circle, like an egg.",
+    "ex": "The mirror in the hall is an oval.",
+    "say": "OH-vul",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "star",
+    "pos": "noun",
+    "def": "A shape with points sticking out all around.",
+    "ex": "I drew a star with five points.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ]
+   },
+   {
+    "w": "heart",
+    "pos": "noun",
+    "def": "A shape with two round bumps at the top and a point below.",
+    "ex": "She cut a red heart out of paper.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "diamond",
+    "pos": "noun",
+    "def": "A shape like a square turned on its corner.",
+    "ex": "The kite was shaped like a diamond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "line",
+    "pos": "noun",
+    "def": "A long, thin mark.",
+    "ex": "Draw a line from the dog to its bone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "art"
+    ]
+   },
+   {
+    "w": "dot",
+    "pos": "noun",
+    "def": "A tiny round spot.",
+    "ex": "Put a dot over the letter i.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "curve",
+    "pos": "noun",
+    "def": "A line that bends smoothly, with no corners.",
+    "ex": "The road made a big curve around the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "zigzag",
+    "pos": "noun",
+    "def": "A line that goes sharply up and down, up and down.",
+    "ex": "Lightning made a zigzag across the sky.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "patterns"
+    ]
+   },
+   {
+    "w": "corner",
+    "pos": "noun",
+    "def": "The point where two sides or edges meet.",
+    "ex": "A square has four corners.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "side",
+    "pos": "noun",
+    "def": "One of the straight lines that make the outside of a shape.",
+    "ex": "A triangle has three sides.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "cube",
+    "pos": "noun",
+    "def": "A solid shape with six square faces, like a number cube.",
+    "ex": "An ice cube melted in my juice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "ball",
+    "pos": "noun",
+    "def": "A round thing for throwing, bouncing or kicking.",
+    "ex": "A ball is round in every direction.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ]
+   },
+   {
+    "w": "cone",
+    "pos": "noun",
+    "def": "A solid shape with a round bottom and a pointed top.",
+    "ex": "My ice cream came in a crunchy cone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "food"
+    ]
+   },
+   {
+    "w": "box",
+    "pos": "noun",
+    "def": "A container with flat sides and corners.",
+    "ex": "The new boots came in a big box.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "round",
+    "pos": "adjective",
+    "def": "Shaped like a circle or a ball.",
+    "ex": "The table in our kitchen is round.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "straight",
+    "pos": "adjective",
+    "def": "Not bent or curved.",
+    "ex": "Use a ruler to draw a straight line.",
+    "say": "",
+    "note": "",
+    "themes": []
+   }
+  ],
+  "stretch": [
+   {
+    "w": "pentagon",
+    "pos": "noun",
+    "def": "A flat shape with five sides.",
+    "ex": "The house in my drawing is a pentagon: a square with a pointed roof.",
+    "say": "PEN-tuh-gon",
+    "note": "Greek pente means five.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "hexagon",
+    "pos": "noun",
+    "def": "A flat shape with six sides.",
+    "ex": "Bees build their honeycomb out of hexagons.",
+    "say": "HEK-suh-gon",
+    "note": "",
+    "themes": [
+     "math",
+     "patterns",
+     "insects"
+    ]
+   },
+   {
+    "w": "octagon",
+    "pos": "noun",
+    "def": "A flat shape with eight sides.",
+    "ex": "A stop sign is a red octagon.",
+    "say": "OK-tuh-gon",
+    "note": "Octo means eight, as in octopus.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "polygon",
+    "pos": "noun",
+    "def": "Any flat shape with three or more straight sides.",
+    "ex": "Triangles, squares and hexagons are all polygons.",
+    "say": "POL-ee-gon",
+    "note": "Greek for many angles.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "quadrilateral",
+    "pos": "noun",
+    "def": "Any flat shape with four straight sides.",
+    "ex": "A kite and a rectangle are both quadrilaterals.",
+    "say": "kwod-rih-LAT-er-ul",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "parallelogram",
+    "pos": "noun",
+    "def": "A four-sided shape whose opposite sides are parallel.",
+    "ex": "Push a rectangle sideways and it becomes a parallelogram.",
+    "say": "pair-uh-LEL-uh-gram",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "rhombus",
+    "pos": "noun",
+    "def": "A four-sided shape with all sides equal, often called a diamond.",
+    "ex": "The argyle socks had a pattern of rhombuses.",
+    "say": "ROM-bus",
+    "note": "",
+    "themes": [
+     "math",
+     "patterns"
+    ]
+   },
+   {
+    "w": "trapezoid",
+    "pos": "noun",
+    "def": "A four-sided shape with just one pair of parallel sides.",
+    "ex": "The red block in the pattern set is a trapezoid.",
+    "say": "TRAP-uh-zoyd",
+    "note": "In Britain this shape is usually called a trapezium.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "semicircle",
+    "pos": "noun",
+    "def": "Half of a circle.",
+    "ex": "We sat in a semicircle around the storyteller.",
+    "say": "SEM-ee-sur-kul",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "crescent",
+    "pos": "noun",
+    "def": "The curved shape of a thin moon, wide in the middle and pointed at both ends.",
+    "ex": "A silver crescent moon hung over the trees.",
+    "say": "KRES-unt",
+    "note": "",
+    "themes": [
+     "space"
+    ]
+   },
+   {
+    "w": "spiral",
+    "pos": "noun",
+    "def": "A line that winds around and around a centre, getting wider.",
+    "ex": "The snail's shell is a spiral.",
+    "say": "SPY-rul",
+    "note": "",
+    "themes": [
+     "patterns"
+    ]
+   },
+   {
+    "w": "sphere",
+    "pos": "noun",
+    "def": "A perfectly round solid shape, like a ball.",
+    "ex": "Earth is nearly a sphere.",
+    "say": "SFEER",
+    "note": "",
+    "themes": [
+     "math",
+     "space"
+    ]
+   },
+   {
+    "w": "cylinder",
+    "pos": "noun",
+    "def": "A solid shape with two flat circle ends and a curved side, like a can.",
+    "ex": "The paper towel tube is a cylinder.",
+    "say": "SIL-in-der",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "pyramid",
+    "pos": "noun",
+    "def": "A solid shape with a flat base and triangle sides that meet at a point.",
+    "ex": "The ancient Egyptians built huge stone pyramids.",
+    "say": "PEER-uh-mid",
+    "note": "",
+    "themes": [
+     "math",
+     "history"
+    ]
+   },
+   {
+    "w": "prism",
+    "pos": "noun",
+    "def": "A solid shape with two matching ends and flat sides joining them.",
+    "ex": "A pup tent is shaped like a triangular prism.",
+    "say": "PRIZ-um",
+    "note": "A glass prism also splits light into a rainbow.",
+    "themes": [
+     "math",
+     "colours",
+     "science"
+    ]
+   },
+   {
+    "w": "angle",
+    "pos": "noun",
+    "def": "The space between two lines that meet at a point, measured in degrees.",
+    "ex": "A square corner is a 90-degree angle.",
+    "say": "ANG-gul",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "edge",
+    "pos": "noun",
+    "def": "A line where two faces of a solid shape meet.",
+    "ex": "A cube has twelve edges.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "face",
+    "pos": "noun",
+    "def": "One of the flat surfaces of a solid shape.",
+    "ex": "A cube has six faces.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "vertex",
+    "pos": "noun",
+    "def": "A corner point where sides or edges meet.",
+    "ex": "A triangle has three vertices.",
+    "say": "VUR-teks",
+    "note": "The plural is vertices.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "symmetry",
+    "pos": "noun",
+    "def": "When one half of a shape is a mirror image of the other.",
+    "ex": "A butterfly's wings show symmetry.",
+    "say": "SIM-uh-tree",
+    "note": "",
+    "themes": [
+     "math",
+     "patterns",
+     "art"
+    ]
+   },
+   {
+    "w": "diagonal",
+    "pos": "noun",
+    "def": "A straight line joining two corners that are not next to each other.",
+    "ex": "Fold the square along its diagonal to make a triangle.",
+    "say": "dy-AG-uh-nul",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "arc",
+    "pos": "noun",
+    "def": "A part of the curved line of a circle.",
+    "ex": "The ball flew through the air in a high arc.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "ellipse",
+    "pos": "noun",
+    "def": "A smooth oval curve, like a circle seen at a slant.",
+    "ex": "Planets travel around the sun in ellipses.",
+    "say": "ih-LIPS",
+    "note": "",
+    "themes": [
+     "math",
+     "space"
+    ]
+   },
+   {
+    "w": "parabola",
+    "pos": "noun",
+    "def": "A U-shaped curve, like the path of a thrown ball.",
+    "ex": "The water from the fountain fell in a parabola.",
+    "say": "puh-RAB-uh-luh",
+    "note": "",
+    "themes": [
+     "math",
+     "science"
+    ]
+   },
+   {
+    "w": "helix",
+    "pos": "noun",
+    "def": "A shape that coils like a spring or a corkscrew.",
+    "ex": "DNA is shaped like a double helix.",
+    "say": "HEE-liks",
+    "note": "",
+    "themes": [
+     "math",
+     "science"
+    ]
+   },
+   {
+    "w": "torus",
+    "pos": "noun",
+    "def": "A solid ring shape, like a doughnut or an inner tube.",
+    "ex": "A bagel is a torus you can eat.",
+    "say": "TOR-us",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "polyhedron",
+    "pos": "noun",
+    "def": "A solid shape whose faces are all flat polygons.",
+    "ex": "A cube and a pyramid are both polyhedrons.",
+    "say": "pol-ee-HEE-drun",
+    "note": "The plural can be polyhedra.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "tetrahedron",
+    "pos": "noun",
+    "def": "A solid shape with four triangle faces.",
+    "ex": "Some old milk cartons were shaped like tetrahedrons.",
+    "say": "tet-ruh-HEE-drun",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "octahedron",
+    "pos": "noun",
+    "def": "A solid shape with eight triangle faces, like two pyramids joined at their bases.",
+    "ex": "Some diamond crystals grow as octahedrons.",
+    "say": "ok-tuh-HEE-drun",
+    "note": "",
+    "themes": [
+     "math",
+     "rocks"
+    ]
+   },
+   {
+    "w": "dodecahedron",
+    "pos": "noun",
+    "def": "A solid shape with twelve pentagon faces.",
+    "ex": "A twelve-sided game die is a dodecahedron.",
+    "say": "doh-dek-uh-HEE-drun",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "icosahedron",
+    "pos": "noun",
+    "def": "A solid shape with twenty triangle faces.",
+    "ex": "A twenty-sided game die is an icosahedron.",
+    "say": "eye-koh-suh-HEE-drun",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "Platonic solid",
+    "pos": "noun",
+    "def": "One of the five solids whose faces are all the same regular polygon.",
+    "ex": "The five Platonic solids are the tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+    "say": "pluh-TON-ik",
+    "note": "Named after the Greek thinker Plato, who wrote about them.",
+    "themes": [
+     "math",
+     "sacred geometry"
+    ]
+   },
+   {
+    "w": "tessellation",
+    "pos": "noun",
+    "def": "A pattern of shapes that fit together with no gaps or overlaps.",
+    "ex": "Islamic tiles often show beautiful tessellations of stars.",
+    "say": "tes-uh-LAY-shun",
+    "note": "From Latin tessella, a small square tile.",
+    "themes": [
+     "math",
+     "patterns",
+     "art"
+    ]
+   },
+   {
+    "w": "congruent",
+    "pos": "adjective",
+    "def": "Exactly the same shape and size.",
+    "ex": "The two triangles are congruent, so one fits perfectly on the other.",
+    "say": "KONG-groo-unt",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "concave",
+    "pos": "adjective",
+    "def": "Curving inward, like the inside of a bowl.",
+    "ex": "The inside of a spoon is concave.",
+    "say": "kon-KAYV",
+    "note": "A trick: concave goes in like a cave.",
+    "themes": [
+     "math",
+     "science"
+    ]
+   },
+   {
+    "w": "convex",
+    "pos": "adjective",
+    "def": "Curving outward, like the outside of a ball.",
+    "ex": "The back of a spoon is convex.",
+    "say": "kon-VEKS",
+    "note": "",
+    "themes": [
+     "math",
+     "science"
+    ]
+   },
+   {
+    "w": "annulus",
+    "pos": "noun",
+    "def": "A flat ring shape between two circles with the same centre.",
+    "ex": "A washer for a bolt is an annulus.",
+    "say": "AN-yuh-lus",
+    "note": "Latin for little ring.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "frustum",
+    "pos": "noun",
+    "def": "A cone or pyramid with its top sliced off flat.",
+    "ex": "A lampshade is often shaped like a frustum.",
+    "say": "FRUS-tum",
+    "note": "",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "vesica piscis",
+    "pos": "noun",
+    "def": "The almond shape where two equal circles overlap through each other's centres.",
+    "ex": "Draw two circles with your compass and shade the vesica piscis between them.",
+    "say": "VES-ih-kuh PIS-kis",
+    "note": "Latin, linked to a fish. A key shape in sacred geometry and Gothic windows.",
+    "themes": [
+     "math",
+     "sacred geometry",
+     "art"
+    ]
+   },
+   {
+    "w": "golden rectangle",
+    "pos": "noun",
+    "def": "A rectangle whose long side is about 1.618 times its short side.",
+    "ex": "Cut a square from a golden rectangle and another golden rectangle is left.",
+    "say": "",
+    "note": "That number is called the golden ratio, or phi.",
+    "themes": [
+     "math",
+     "sacred geometry"
+    ]
+   },
+   {
+    "w": "circumference",
+    "pos": "noun",
+    "def": "The distance all the way around a circle.",
+    "ex": "We measured the circumference of the tree trunk with a string.",
+    "say": "ser-KUM-fer-uns",
+    "note": "",
+    "themes": [
+     "math",
+     "measuring"
+    ]
+   },
+   {
+    "w": "radius",
+    "pos": "noun",
+    "def": "The distance from the centre of a circle to its edge.",
+    "ex": "Set your compass to a radius of five centimetres.",
+    "say": "RAY-dee-us",
+    "note": "Twice the radius is the diameter.",
+    "themes": [
+     "math",
+     "measuring"
+    ]
+   },
+   {
+    "w": "tangent",
+    "pos": "noun",
+    "def": "A straight line that touches a curve at just one point.",
+    "ex": "Draw a tangent that just kisses the edge of the circle.",
+    "say": "TAN-junt",
+    "note": "To go off on a tangent means to wander off the topic.",
+    "themes": [
+     "math"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "cruciform",
+    "pos": "adjective",
+    "def": "Shaped like a cross.",
+    "ex": "The old stone church has a cruciform plan.",
+    "say": "KROO-sih-form",
+    "note": "From Latin crux, cross. The ending -iform means shaped like.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "cordiform",
+    "pos": "adjective",
+    "def": "Heart-shaped.",
+    "ex": "Some maps from the 1500s show the world in a cordiform shape.",
+    "say": "KOR-dih-form",
+    "note": "From Latin cor, heart.",
+    "themes": [
+     "maps"
+    ]
+   },
+   {
+    "w": "stelliform",
+    "pos": "adjective",
+    "def": "Star-shaped.",
+    "ex": "Snowflakes form stelliform crystals.",
+    "say": "STEL-ih-form",
+    "note": "From Latin stella, star.",
+    "themes": [
+     "space",
+     "snow"
+    ]
+   },
+   {
+    "w": "pyriform",
+    "pos": "adjective",
+    "def": "Pear-shaped.",
+    "ex": "The pyriform gourd wobbled on the table.",
+    "say": "PIR-ih-form",
+    "note": "From Latin pirum, pear.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "oviform",
+    "pos": "adjective",
+    "def": "Egg-shaped.",
+    "ex": "The sculptor carved an oviform stone.",
+    "say": "OH-vih-form",
+    "note": "From Latin ovum, egg.",
+    "themes": []
+   },
+   {
+    "w": "napiform",
+    "pos": "adjective",
+    "def": "Shaped like a turnip: round on top and tapering below.",
+    "ex": "The radish had a napiform root.",
+    "say": "NAY-pih-form",
+    "note": "From Latin napus, a turnip.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "fusiform",
+    "pos": "adjective",
+    "def": "Spindle-shaped: thick in the middle and tapering at both ends.",
+    "ex": "A tuna's fusiform body slices through the water.",
+    "say": "FYOO-zih-form",
+    "note": "From Latin fusus, a spindle.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "falciform",
+    "pos": "adjective",
+    "def": "Curved like a sickle.",
+    "ex": "The swift has falciform wings.",
+    "say": "FAL-sih-form",
+    "note": "From Latin falx, a sickle.",
+    "themes": [
+     "birds",
+     "tools"
+    ]
+   },
+   {
+    "w": "cuneiform",
+    "pos": "adjective",
+    "def": "Wedge-shaped; also the wedge-shaped writing of ancient Mesopotamia.",
+    "ex": "The clay tablet was covered in cuneiform marks.",
+    "say": "kyoo-NEE-ih-form",
+    "note": "One of the oldest kinds of writing, pressed into clay with a reed over 5,000 years ago.",
+    "themes": [
+     "writing",
+     "history"
+    ]
+   },
+   {
+    "w": "dendriform",
+    "pos": "adjective",
+    "def": "Branching like a tree.",
+    "ex": "Frost made dendriform patterns on the window.",
+    "say": "DEN-drih-form",
+    "note": "From Greek dendron, tree.",
+    "themes": [
+     "plants",
+     "patterns"
+    ]
+   },
+   {
+    "w": "filiform",
+    "pos": "adjective",
+    "def": "Thread-like; long and very thin.",
+    "ex": "The moth had filiform feelers.",
+    "say": "FIL-ih-form",
+    "note": "From Latin filum, a thread.",
+    "themes": [
+     "insects"
+    ]
+   },
+   {
+    "w": "cymbiform",
+    "pos": "adjective",
+    "def": "Shaped like a boat.",
+    "ex": "The seed pod was cymbiform, like a tiny canoe.",
+    "say": "SIM-bih-form",
+    "note": "From Latin cymba, a small boat.",
+    "themes": [
+     "boats",
+     "plants"
+    ]
+   },
+   {
+    "w": "scutiform",
+    "pos": "adjective",
+    "def": "Shaped like a shield.",
+    "ex": "The beetle had a scutiform back.",
+    "say": "SKYOO-tih-form",
+    "note": "From Latin scutum, a shield.",
+    "themes": [
+     "castle",
+     "insects"
+    ]
+   },
+   {
+    "w": "lune",
+    "pos": "noun",
+    "def": "A crescent-shaped figure made between two overlapping circular arcs.",
+    "ex": "Shade the lune where the two circles do not overlap.",
+    "say": "LOON",
+    "note": "From Latin luna, moon.",
+    "themes": [
+     "math",
+     "space"
+    ]
+   },
+   {
+    "w": "trefoil",
+    "pos": "noun",
+    "def": "A shape of three rounded lobes, like a clover leaf.",
+    "ex": "The cathedral window had a stone trefoil at its top.",
+    "say": "TREF-oyl",
+    "note": "A quatrefoil has four lobes.",
+    "themes": [
+     "patterns",
+     "buildings",
+     "plants"
+    ]
+   },
+   {
+    "w": "ogee",
+    "pos": "noun",
+    "def": "An S-shaped curve, or an arch made of two S-curves meeting in a point.",
+    "ex": "The mosque doorway was topped with an ogee arch.",
+    "say": "OH-jee",
+    "note": "",
+    "themes": [
+     "buildings",
+     "patterns"
+    ]
+   },
+   {
+    "w": "Reuleaux triangle",
+    "pos": "noun",
+    "def": "A curved triangle that is the same width in every direction, so it rolls smoothly.",
+    "ex": "A Reuleaux triangle rolls between two boards as smoothly as a circle.",
+    "say": "ruh-LOH",
+    "note": "Named after the German engineer Franz Reuleaux of the 1800s.",
+    "themes": [
+     "math",
+     "eponyms"
+    ]
+   },
+   {
+    "w": "hendecagon",
+    "pos": "noun",
+    "def": "A flat shape with eleven sides.",
+    "ex": "The Canadian loonie is a hendecagon.",
+    "say": "hen-DEK-uh-gon",
+    "note": "Also called an undecagon. The loonie's eleven sides make it easy to tell apart from other coins by touch.",
+    "themes": [
+     "math",
+     "Canada"
+    ]
+   },
+   {
+    "w": "chevron",
+    "pos": "noun",
+    "def": "A V-shaped mark or stripe.",
+    "ex": "Chevrons on the road sign showed the sharp bend.",
+    "say": "SHEV-run",
+    "note": "",
+    "themes": [
+     "patterns",
+     "castle"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Oxford English Dictionary (online; -iform words, ogee, lune)",
+  "Royal Canadian Mint (loonie design)",
+  "Wolfram MathWorld (fact checks: Reuleaux triangle, Platonic solids, annulus, frustum)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "Inspired by the Phrontistery Shapes (-iform) glossary for the Treasure tier only; its definitions were not read. Our -iform words: cruciform, cordiform, stelliform, pyriform, oviform, napiform, fusiform, falciform, cuneiform, dendriform, filiform, cymbiform, scutiform (13). Assuming all are on that glossary, and perhaps lune or trefoil, overlap is about 13 to 15 of 82 words (16 to 18%). Several -iform words were passed over as Your call or not child-friendly: vermiform (worm-shaped; best known from a body part), reniform (kidney-shaped), securiform (axe-shaped), and any -iform word naming body parts (M). Trapezoid is the term used in Canadian schools."
+}

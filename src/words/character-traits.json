@@ -1,0 +1,887 @@
+{
+ "id": "character-traits",
+ "title": "Character Traits",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "A feeling comes and goes, but a trait is what a person is usually like. Use these words to describe the people in your stories, both the heroes and the grumps.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "kind",
+    "pos": "adjective",
+    "def": "Nice and caring to others.",
+    "ex": "A kind boy helped me pick up my crayons.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "brave",
+    "pos": "adjective",
+    "def": "Ready to do something even when you are scared.",
+    "ex": "The brave girl climbed down to save the kitten.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "funny",
+    "pos": "adjective",
+    "def": "Able to make people laugh.",
+    "ex": "My funny uncle tells the best jokes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "friendly",
+    "pos": "adjective",
+    "def": "Nice to others and easy to get to know.",
+    "ex": "The friendly bus driver says hi every day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "helpful",
+    "pos": "adjective",
+    "def": "Glad to help others.",
+    "ex": "Sam is helpful when we clean up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "honest",
+    "pos": "adjective",
+    "def": "Always telling the truth.",
+    "ex": "Mia was honest and said she broke the vase.",
+    "say": "ON-ist",
+    "note": "The H is silent.",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "smart",
+    "pos": "adjective",
+    "def": "Quick to learn and understand.",
+    "ex": "The smart crow figured out the puzzle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "gentle",
+    "pos": "adjective",
+    "def": "Soft and careful, not rough.",
+    "ex": "Be gentle with the baby bunny.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "caring",
+    "pos": "adjective",
+    "def": "Showing that you want others to be okay.",
+    "ex": "Our caring nurse gave me a sticker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "careful",
+    "pos": "adjective",
+    "def": "Taking care not to make mistakes or get hurt.",
+    "ex": "Ava is careful when she crosses the street.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "polite",
+    "pos": "adjective",
+    "def": "Using good manners, like saying please and thank you.",
+    "ex": "The polite boy held the door open.",
+    "say": "puh-LITE",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "fair",
+    "pos": "adjective",
+    "def": "Treating everyone the same way.",
+    "ex": "Our coach is fair and lets everyone play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "neat",
+    "pos": "adjective",
+    "def": "Keeping things tidy and in order.",
+    "ex": "Leo is neat and always puts his toys away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "quiet",
+    "pos": "adjective",
+    "def": "Not talking very much.",
+    "ex": "My quiet friend likes to read.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "loud",
+    "pos": "adjective",
+    "def": "Making lots of noise.",
+    "ex": "My loud cousin sings everywhere he goes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "messy",
+    "pos": "adjective",
+    "def": "Not keeping things tidy.",
+    "ex": "My messy brother leaves socks everywhere.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "bossy",
+    "pos": "adjective",
+    "def": "Always telling others what to do.",
+    "ex": "The bossy hen told every chick where to stand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "lazy",
+    "pos": "adjective",
+    "def": "Not wanting to work or try.",
+    "ex": "The lazy cat would not chase the mouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "rude",
+    "pos": "adjective",
+    "def": "Not polite; using bad manners.",
+    "ex": "It is rude to interrupt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "mean",
+    "pos": "adjective",
+    "def": "Not kind; hurting others on purpose.",
+    "ex": "The troll was mean to everyone who crossed his bridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "generous",
+    "pos": "adjective",
+    "def": "Happy to give and share.",
+    "ex": "Our generous neighbour shovels everyone's driveway.",
+    "say": "JEN-er-us",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "selfish",
+    "pos": "adjective",
+    "def": "Caring only about yourself.",
+    "ex": "The selfish giant kept the garden to himself.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "patient",
+    "pos": "adjective",
+    "def": "Able to wait calmly without getting upset.",
+    "ex": "Our patient teacher explained it a third time.",
+    "say": "PAY-shunt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "stubborn",
+    "pos": "adjective",
+    "def": "Refusing to change your mind.",
+    "ex": "The stubborn goat would not move off the path.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "loyal",
+    "pos": "adjective",
+    "def": "Sticking by your friends no matter what.",
+    "ex": "A loyal friend stands up for you.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "responsible",
+    "pos": "adjective",
+    "def": "Able to be trusted to do what you should.",
+    "ex": "Raj is responsible for feeding the class fish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "cautious",
+    "pos": "adjective",
+    "def": "Very careful to avoid danger or mistakes.",
+    "ex": "The cautious deer stepped slowly onto the road.",
+    "say": "KAW-shus",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "creative",
+    "pos": "adjective",
+    "def": "Full of new ideas and good at making things.",
+    "ex": "Zoe is so creative; she made a castle from boxes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "daring",
+    "pos": "adjective",
+    "def": "Bold and willing to take risks.",
+    "ex": "The daring pilot flew through the storm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "determined",
+    "pos": "adjective",
+    "def": "Not giving up until you reach your goal.",
+    "ex": "Determined to finish, she skied the last kilometre.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "thoughtful",
+    "pos": "adjective",
+    "def": "Thinking about what others need or feel.",
+    "ex": "It was thoughtful of you to bring me soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "reliable",
+    "pos": "adjective",
+    "def": "Someone others can always count on.",
+    "ex": "Our reliable goalie never misses practice.",
+    "say": "rih-LY-uh-bul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "sneaky",
+    "pos": "adjective",
+    "def": "Doing things in a secret, tricky way.",
+    "ex": "The sneaky fox crept into the henhouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "arrogant",
+    "pos": "adjective",
+    "def": "Acting as if you are better than everyone else.",
+    "ex": "The arrogant knight laughed at the squire.",
+    "say": "AIR-uh-gunt",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "humble",
+    "pos": "adjective",
+    "def": "Not boasting, even when you do well.",
+    "ex": "The humble champion thanked her team first.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "cooperative",
+    "pos": "adjective",
+    "def": "Willing to work well with others.",
+    "ex": "Our group was cooperative and finished early.",
+    "say": "koh-OP-er-uh-tiv",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "mischievous",
+    "pos": "adjective",
+    "def": "Playfully fond of causing a little trouble.",
+    "ex": "The mischievous squirrel stole our sandwich crusts.",
+    "say": "MIS-chuh-vus",
+    "note": "Say it with three syllables, not four.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "timid",
+    "pos": "adjective",
+    "def": "Easily frightened and not very bold.",
+    "ex": "The timid rabbit hid in the long grass.",
+    "say": "TIM-id",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "trustworthy",
+    "pos": "adjective",
+    "def": "Able to be trusted with secrets and jobs.",
+    "ex": "She is trustworthy, so I told her my secret.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "impatient",
+    "pos": "adjective",
+    "def": "Not able to wait calmly.",
+    "ex": "The impatient driver honked at the geese.",
+    "say": "im-PAY-shunt",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "conscientious",
+    "pos": "adjective",
+    "def": "Careful to do your work well and do the right thing.",
+    "ex": "A conscientious student checks her answers twice.",
+    "say": "kon-shee-EN-shus",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "empathetic",
+    "pos": "adjective",
+    "def": "Able to understand and share another person's feelings.",
+    "ex": "An empathetic friend notices when you are down.",
+    "say": "em-puh-THET-ik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "diligent",
+    "pos": "adjective",
+    "def": "Hard-working and steady.",
+    "ex": "The diligent volunteer sorted every can at the food bank.",
+    "say": "DIL-ih-junt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "gregarious",
+    "pos": "adjective",
+    "def": "Loving to be with other people.",
+    "ex": "Gregarious Aunt Lucy knows everyone on her street.",
+    "say": "grih-GAIR-ee-us",
+    "note": "From a Latin word for a flock.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "introverted",
+    "pos": "adjective",
+    "def": "Recharged by quiet time alone more than by crowds.",
+    "ex": "Being introverted, he enjoyed a book after the party.",
+    "say": "IN-truh-ver-tid",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "extroverted",
+    "pos": "adjective",
+    "def": "Recharged by being around other people.",
+    "ex": "My extroverted sister makes friends everywhere.",
+    "say": "EK-struh-ver-tid",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "meticulous",
+    "pos": "adjective",
+    "def": "Paying very close attention to every detail.",
+    "ex": "The meticulous painter cleaned each brush.",
+    "say": "meh-TIK-yoo-lus",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "resilient",
+    "pos": "adjective",
+    "def": "Able to recover and keep going after hard times.",
+    "ex": "The resilient town rebuilt after the flood.",
+    "say": "rih-ZIL-yunt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "tenacious",
+    "pos": "adjective",
+    "def": "Holding on firmly and refusing to quit.",
+    "ex": "The tenacious terrier would not let go of the rope.",
+    "say": "tuh-NAY-shus",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "impulsive",
+    "pos": "adjective",
+    "def": "Acting quickly without thinking first.",
+    "ex": "In an impulsive moment, he jumped into the cold lake.",
+    "say": "im-PUL-siv",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "optimistic",
+    "pos": "adjective",
+    "def": "Expecting good things to happen.",
+    "ex": "The optimistic farmer planted early.",
+    "say": "op-tih-MIS-tik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "pessimistic",
+    "pos": "adjective",
+    "def": "Expecting bad things to happen.",
+    "ex": "The pessimistic camper packed three raincoats.",
+    "say": "pes-ih-MIS-tik",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "candid",
+    "pos": "adjective",
+    "def": "Honest and open, even when it is hard to hear.",
+    "ex": "My coach gave me candid advice.",
+    "say": "KAN-did",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "compassionate",
+    "pos": "adjective",
+    "def": "Feeling for others who suffer and wanting to help.",
+    "ex": "The compassionate vet stayed late with the injured owl.",
+    "say": "kum-PASH-uh-nit",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "belligerent",
+    "pos": "adjective",
+    "def": "Ready to argue or fight.",
+    "ex": "The belligerent goose chased everyone off the dock.",
+    "say": "buh-LIJ-er-unt",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "magnanimous",
+    "pos": "adjective",
+    "def": "Generous and forgiving, especially to a rival.",
+    "ex": "The magnanimous winner shook hands with every player.",
+    "say": "mag-NAN-ih-mus",
+    "note": "From Latin words meaning \"great soul\".",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "pragmatic",
+    "pos": "adjective",
+    "def": "Practical; dealing with things in a sensible way.",
+    "ex": "A pragmatic leader packs extra paddles.",
+    "say": "prag-MAT-ik",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "eccentric",
+    "pos": "adjective",
+    "def": "Odd in a harmless, interesting way.",
+    "ex": "The eccentric inventor wore two hats at once.",
+    "say": "ek-SEN-trik",
+    "note": "From Greek words meaning \"off centre\".",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "aloof",
+    "pos": "adjective",
+    "def": "Cool and distant; keeping apart from others.",
+    "ex": "The aloof cat watched us from the top shelf.",
+    "say": "uh-LOOF",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "gullible",
+    "pos": "adjective",
+    "def": "Easily tricked into believing things.",
+    "ex": "The gullible prince bought a \"magic\" bean.",
+    "say": "GUL-ih-bul",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "intrepid",
+    "pos": "adjective",
+    "def": "Fearless and adventurous.",
+    "ex": "The intrepid explorers crossed the Arctic ice.",
+    "say": "in-TREP-id",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "dauntless",
+    "pos": "adjective",
+    "def": "Not put off by danger or difficulty.",
+    "ex": "The dauntless sailor steered into the gale.",
+    "say": "DAWNT-lis",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "sagacious",
+    "pos": "adjective",
+    "def": "Wise and good at judging.",
+    "ex": "The sagacious owl gave the forest animals advice.",
+    "say": "suh-GAY-shus",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "garrulous",
+    "pos": "adjective",
+    "def": "Talking a great deal, often about small things.",
+    "ex": "The garrulous parrot never stopped chattering.",
+    "say": "GAIR-uh-lus",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "taciturn",
+    "pos": "adjective",
+    "def": "Saying very little; quiet by habit.",
+    "ex": "The taciturn lighthouse keeper nodded but said nothing.",
+    "say": "TASS-ih-turn",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "obstreperous",
+    "pos": "adjective",
+    "def": "Noisy and hard to control.",
+    "ex": "The obstreperous puppy knocked over the chairs.",
+    "say": "ub-STREP-er-us",
+    "note": "",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "pusillanimous",
+    "pos": "adjective",
+    "def": "Lacking courage; timid.",
+    "ex": "The pusillanimous lion hid behind the scarecrow.",
+    "say": "pyoo-sih-LAN-ih-mus",
+    "note": "From Latin words meaning \"very small spirit\"; the opposite of magnanimous.",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "indefatigable",
+    "pos": "adjective",
+    "def": "Never seeming to get tired.",
+    "ex": "The indefatigable beaver worked all night on the dam.",
+    "say": "in-dih-FAT-ih-guh-bul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "punctilious",
+    "pos": "adjective",
+    "def": "Very careful about rules and small details of behaviour.",
+    "ex": "The punctilious butler set every fork exactly straight.",
+    "say": "punk-TIL-ee-us",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "fastidious",
+    "pos": "adjective",
+    "def": "Very fussy about getting things clean and just right.",
+    "ex": "The fastidious cat licked each paw ten times.",
+    "say": "fa-STID-ee-us",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "munificent",
+    "pos": "adjective",
+    "def": "Splendidly generous.",
+    "ex": "A munificent donor paid for the new library.",
+    "say": "myoo-NIF-ih-sunt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "quixotic",
+    "pos": "adjective",
+    "def": "Full of grand, dreamy ideals that are hard to carry out.",
+    "ex": "His quixotic plan was to plant a tree for every person in Canada.",
+    "say": "kwik-SOT-ik",
+    "note": "From Don Quixote, a hero in a Spanish novel who fought windmills he thought were giants.",
+    "themes": [
+     "neutral",
+     "eponyms"
+    ]
+   },
+   {
+    "w": "mercurial",
+    "pos": "adjective",
+    "def": "Changing mood quickly and often.",
+    "ex": "The mercurial king laughed one moment and shouted the next.",
+    "say": "mer-KYOOR-ee-ul",
+    "note": "From the speedy Roman messenger god Mercury.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "phlegmatic",
+    "pos": "adjective",
+    "def": "Calm and hard to excite.",
+    "ex": "The phlegmatic cow kept chewing through the storm.",
+    "say": "fleg-MAT-ik",
+    "note": "Old doctors thought a calm nature came from one of the body's four \"humours\".",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "persnickety",
+    "pos": "adjective",
+    "def": "Fussy about small details.",
+    "ex": "The persnickety baker measured every sprinkle.",
+    "say": "per-SNIK-uh-tee",
+    "note": "",
+    "themes": [
+     "neutral",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "cantankerous",
+    "pos": "adjective",
+    "def": "Grumpy and quick to argue.",
+    "ex": "The cantankerous old moose glared at the hikers.",
+    "say": "kan-TANK-er-us",
+    "note": "",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "feckless",
+    "pos": "adjective",
+    "def": "Lacking purpose or the drive to get things done.",
+    "ex": "The feckless squire forgot to feed the horses again.",
+    "say": "FEK-lis",
+    "note": "From the Scots word feck, meaning effect or strength.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "curmudgeonly",
+    "pos": "adjective",
+    "def": "Bad-tempered and full of complaints, especially in old age.",
+    "ex": "The curmudgeonly troll grumbled at every goat.",
+    "say": "ker-MUJ-un-lee",
+    "note": "A curmudgeon is a grumpy person; nobody knows where the word came from.",
+    "themes": [
+     "negative"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; quixotic, phlegmatic, mercurial, curmudgeonly)",
+  "Canadian Oxford Dictionary",
+  "Webster's Revised Unabridged Dictionary (1913)"
+ ],
+ "notes": "Each tier mixes good and not-so-good traits, so writers can build both heroes and villains; the themes field marks each word as positive, negative or neutral. A few words also appear on the Feelings list in other forms (curious, shy), so they were kept off this one. Left out and logged: none needed for safety. Considered and dropped: two-faced and spineless (Your call: fine, but name-calling in tone); ninnyhammer (kept for a word-play list instead)."
+}

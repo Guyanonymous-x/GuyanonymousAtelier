@@ -1,0 +1,945 @@
+{
+ "id": "meter-scope-graph",
+ "title": "Measuring and Looking: -meter, -scope and -graph",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Scientific Instruments",
+ "intro": "Three word endings from Greek do a lot of work. -meter (from metron) means measure: a thermometer measures heat. -scope (from skopein) means look: a telescope lets you look far. -graph (from graphein) means write or draw: an autograph is your name written by you. In Canada we spell the unit of length metre, but a measuring tool is a meter.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "metre",
+    "pos": "noun",
+    "def": "A unit for measuring length, a little more than a big step.",
+    "ex": "The pool is 25 metres long.",
+    "say": "MEE-ter",
+    "note": "From Greek metron, measure.",
+    "themes": [
+     "measuring",
+     "math"
+    ]
+   },
+   {
+    "w": "centimetre",
+    "pos": "noun",
+    "def": "A small unit of length; 100 make a metre.",
+    "ex": "My eraser is 4 centimetres long.",
+    "say": "SEN-tih-mee-ter",
+    "note": "Centi means hundredth.",
+    "themes": [
+     "measuring",
+     "math"
+    ]
+   },
+   {
+    "w": "kilometre",
+    "pos": "noun",
+    "def": "A unit for long distances; 1,000 metres make a kilometre.",
+    "ex": "We biked 5 kilometres along the river.",
+    "say": "kih-LOM-ih-ter",
+    "note": "Kilo means thousand. Many Canadians also say KIL-uh-mee-ter.",
+    "themes": [
+     "measuring",
+     "math"
+    ]
+   },
+   {
+    "w": "millimetre",
+    "pos": "noun",
+    "def": "A tiny unit of length; 1,000 make a metre.",
+    "ex": "An ant is about 5 millimetres long.",
+    "say": "MIL-ih-mee-ter",
+    "note": "Milli means thousandth.",
+    "themes": [
+     "measuring",
+     "math"
+    ]
+   },
+   {
+    "w": "thermometer",
+    "pos": "noun",
+    "def": "A tool that measures how hot or cold something is.",
+    "ex": "The thermometer said minus 20 degrees!",
+    "say": "ther-MOM-ih-ter",
+    "note": "Greek therme, heat, plus meter, measure.",
+    "themes": [
+     "measuring",
+     "weather"
+    ]
+   },
+   {
+    "w": "speedometer",
+    "pos": "noun",
+    "def": "A dial in a car that shows how fast you are going.",
+    "ex": "Dad checked the speedometer in the school zone.",
+    "say": "spee-DOM-ih-ter",
+    "note": "Speed plus meter.",
+    "themes": [
+     "measuring",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "telescope",
+    "pos": "noun",
+    "def": "A tube with lenses that makes faraway things look closer.",
+    "ex": "We saw Saturn's rings through the telescope.",
+    "say": "",
+    "note": "Greek tele, far, plus scope, look.",
+    "themes": [
+     "looking",
+     "space"
+    ]
+   },
+   {
+    "w": "microscope",
+    "pos": "noun",
+    "def": "A tool that makes tiny things look much bigger.",
+    "ex": "Under the microscope, the leaf was full of cells.",
+    "say": "",
+    "note": "Greek mikros, small, plus scope, look.",
+    "themes": [
+     "looking",
+     "science"
+    ]
+   },
+   {
+    "w": "periscope",
+    "pos": "noun",
+    "def": "A tube with mirrors for seeing over or around things.",
+    "ex": "The submarine raised its periscope.",
+    "say": "PAIR-ih-skope",
+    "note": "Greek peri, around, plus scope.",
+    "themes": [
+     "looking",
+     "boats"
+    ]
+   },
+   {
+    "w": "kaleidoscope",
+    "pos": "noun",
+    "def": "A tube with mirrors and coloured bits that make patterns.",
+    "ex": "Every turn of the kaleidoscope made a new star.",
+    "say": "kuh-LY-duh-skope",
+    "note": "Greek for looking at beautiful shapes. Invented by David Brewster in 1816.",
+    "themes": [
+     "looking",
+     "patterns",
+     "toys"
+    ]
+   },
+   {
+    "w": "photograph",
+    "pos": "noun",
+    "def": "A picture taken with a camera.",
+    "ex": "We took a photograph of the whole family.",
+    "say": "FOH-tuh-graf",
+    "note": "Greek phos, light, plus graph: drawing with light.",
+    "themes": [
+     "writing and drawing",
+     "art"
+    ]
+   },
+   {
+    "w": "graph",
+    "pos": "noun",
+    "def": "A drawing that shows numbers, such as a bar graph.",
+    "ex": "Our class made a graph of favourite fruits.",
+    "say": "",
+    "note": "From Greek graphein, to write or draw.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "paragraph",
+    "pos": "noun",
+    "def": "A group of sentences about one idea.",
+    "ex": "Start a new paragraph for each new idea.",
+    "say": "PAIR-uh-graf",
+    "note": "Greek for written beside: a mark in the margin showed where a new part began.",
+    "themes": [
+     "writing and drawing",
+     "writing"
+    ]
+   },
+   {
+    "w": "autograph",
+    "pos": "noun",
+    "def": "A famous person's name, written by that person.",
+    "ex": "I got the goalie's autograph on my jersey!",
+    "say": "AW-tuh-graf",
+    "note": "Greek autos, self, plus graph.",
+    "themes": [
+     "writing and drawing"
+    ]
+   },
+   {
+    "w": "pictograph",
+    "pos": "noun",
+    "def": "A picture that stands for a word; also, a graph made of little pictures.",
+    "ex": "Our pictograph used apples to show how many we picked.",
+    "say": "PIK-tuh-graf",
+    "note": "",
+    "themes": [
+     "math",
+     "writing"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "barometer",
+    "pos": "noun",
+    "def": "A tool that measures air pressure to help forecast weather.",
+    "ex": "The barometer is falling, so rain may come.",
+    "say": "buh-ROM-ih-ter",
+    "note": "Greek baros, weight.",
+    "themes": [
+     "measuring",
+     "weather"
+    ]
+   },
+   {
+    "w": "odometer",
+    "pos": "noun",
+    "def": "A dial in a car that shows how far it has travelled.",
+    "ex": "The odometer passed 100,000 kilometres.",
+    "say": "oh-DOM-ih-ter",
+    "note": "Greek hodos, road or way.",
+    "themes": [
+     "measuring",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "pedometer",
+    "pos": "noun",
+    "def": "A small device that counts your steps.",
+    "ex": "My pedometer counted 12,000 steps today.",
+    "say": "peh-DOM-ih-ter",
+    "note": "Latin pes, foot.",
+    "themes": [
+     "measuring",
+     "health"
+    ]
+   },
+   {
+    "w": "anemometer",
+    "pos": "noun",
+    "def": "A tool with spinning cups that measures wind speed.",
+    "ex": "The anemometer spun fast in the storm.",
+    "say": "an-ih-MOM-ih-ter",
+    "note": "Greek anemos, wind.",
+    "themes": [
+     "measuring",
+     "weather"
+    ]
+   },
+   {
+    "w": "altimeter",
+    "pos": "noun",
+    "def": "A tool that measures how high up you are.",
+    "ex": "The pilot watched the altimeter as the plane climbed.",
+    "say": "al-TIM-ih-ter",
+    "note": "Latin altus, high.",
+    "themes": [
+     "measuring",
+     "flight"
+    ]
+   },
+   {
+    "w": "seismograph",
+    "pos": "noun",
+    "def": "A machine that records earthquakes.",
+    "ex": "The seismograph drew wild zigzags during the quake.",
+    "say": "SIZE-muh-graf",
+    "note": "Greek seismos, shaking.",
+    "themes": [
+     "science",
+     "writing and drawing"
+    ]
+   },
+   {
+    "w": "diameter",
+    "pos": "noun",
+    "def": "A straight line across a circle through its centre.",
+    "ex": "The diameter of the pizza was 30 centimetres.",
+    "say": "dy-AM-ih-ter",
+    "note": "Greek dia, across, plus meter.",
+    "themes": [
+     "math",
+     "geometry"
+    ]
+   },
+   {
+    "w": "perimeter",
+    "pos": "noun",
+    "def": "The distance all the way around a shape.",
+    "ex": "We measured the perimeter of the garden.",
+    "say": "puh-RIM-ih-ter",
+    "note": "Greek peri, around, plus meter.",
+    "themes": [
+     "math",
+     "geometry"
+    ]
+   },
+   {
+    "w": "geometry",
+    "pos": "noun",
+    "def": "The part of math about shapes, lines and angles.",
+    "ex": "In geometry we drew triangles with a compass.",
+    "say": "jee-OM-ih-tree",
+    "note": "Greek for earth-measuring. Early geometry was used to measure fields.",
+    "themes": [
+     "math",
+     "geometry"
+    ]
+   },
+   {
+    "w": "symmetry",
+    "pos": "noun",
+    "def": "When one half of something matches the other half.",
+    "ex": "A butterfly's wings show symmetry.",
+    "say": "SIM-ih-tree",
+    "note": "Greek for measured together.",
+    "themes": [
+     "math",
+     "patterns"
+    ]
+   },
+   {
+    "w": "metric",
+    "pos": "adjective",
+    "def": "Using the system of metres, litres and grams.",
+    "ex": "Canada switched to metric in the 1970s.",
+    "say": "MET-rik",
+    "note": "",
+    "themes": [
+     "measuring",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "microscopic",
+    "pos": "adjective",
+    "def": "So small you need a microscope to see it.",
+    "ex": "Pond water is full of microscopic creatures.",
+    "say": "my-kruh-SKOP-ik",
+    "note": "",
+    "themes": [
+     "looking",
+     "science"
+    ]
+   },
+   {
+    "w": "telescopic",
+    "pos": "adjective",
+    "def": "Able to slide out longer, like a telescope; or seeing far.",
+    "ex": "The selfie stick is telescopic.",
+    "say": "tel-uh-SKOP-ik",
+    "note": "",
+    "themes": [
+     "looking"
+    ]
+   },
+   {
+    "w": "geography",
+    "pos": "noun",
+    "def": "The study of the Earth's land, water, places and people.",
+    "ex": "In geography we labelled the provinces.",
+    "say": "jee-OG-ruh-fee",
+    "note": "Greek for earth-writing.",
+    "themes": [
+     "school",
+     "maps"
+    ]
+   },
+   {
+    "w": "biography",
+    "pos": "noun",
+    "def": "The true story of a person's life, written by someone else.",
+    "ex": "I read a biography of Terry Fox.",
+    "say": "by-OG-ruh-fee",
+    "note": "Greek bios, life, plus graphy.",
+    "themes": [
+     "reading",
+     "writing"
+    ]
+   },
+   {
+    "w": "autobiography",
+    "pos": "noun",
+    "def": "The story of your own life, written by you.",
+    "ex": "Grandma is writing her autobiography.",
+    "say": "aw-toh-by-OG-ruh-fee",
+    "note": "",
+    "themes": [
+     "reading",
+     "writing"
+    ]
+   },
+   {
+    "w": "photographer",
+    "pos": "noun",
+    "def": "A person who takes photographs.",
+    "ex": "The photographer asked us to say \"cheese\".",
+    "say": "fuh-TOG-ruh-fer",
+    "note": "",
+    "themes": [
+     "jobs",
+     "art"
+    ]
+   },
+   {
+    "w": "calligraphy",
+    "pos": "noun",
+    "def": "Beautiful, decorative handwriting.",
+    "ex": "She wrote our names in calligraphy.",
+    "say": "kuh-LIG-ruh-fee",
+    "note": "Greek kallos, beauty.",
+    "themes": [
+     "art",
+     "writing"
+    ]
+   },
+   {
+    "w": "choreographer",
+    "pos": "noun",
+    "def": "A person who makes up the steps for a dance.",
+    "ex": "The choreographer taught us the routine.",
+    "say": "kor-ee-OG-ruh-fer",
+    "note": "Greek choreia, dance.",
+    "themes": [
+     "jobs",
+     "arts"
+    ]
+   },
+   {
+    "w": "digraph",
+    "pos": "noun",
+    "def": "Two letters that make one sound, like sh or ch.",
+    "ex": "Ship starts with the digraph sh.",
+    "say": "DY-graf",
+    "note": "Greek di, two.",
+    "themes": [
+     "writing",
+     "phonics"
+    ]
+   },
+   {
+    "w": "homograph",
+    "pos": "noun",
+    "def": "A word spelled the same as another but with a different meaning.",
+    "ex": "Bat (the animal) and bat (for baseball) are homographs.",
+    "say": "HOM-uh-graf",
+    "note": "Greek homos, same.",
+    "themes": [
+     "writing",
+     "word play"
+    ]
+   },
+   {
+    "w": "graphic novel",
+    "pos": "noun",
+    "def": "A book that tells a story in comic-style pictures and words.",
+    "ex": "My favourite graphic novel is about a girl and her dragon.",
+    "say": "",
+    "note": "Graphic comes from Greek graphein, to write or draw.",
+    "themes": [
+     "reading",
+     "art"
+    ]
+   },
+   {
+    "w": "graphite",
+    "pos": "noun",
+    "def": "The soft grey material in pencils.",
+    "ex": "Graphite smudged all over my hand.",
+    "say": "GRAF-ite",
+    "note": "Named in 1789 from Greek graphein, to write, because it writes so well.",
+    "themes": [
+     "science",
+     "writing and drawing"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "hygrometer",
+    "pos": "noun",
+    "def": "A tool that measures how much moisture is in the air.",
+    "ex": "The museum uses a hygrometer to protect old paintings.",
+    "say": "hy-GROM-ih-ter",
+    "note": "Greek hygros, wet.",
+    "themes": [
+     "measuring",
+     "weather"
+    ]
+   },
+   {
+    "w": "chronometer",
+    "pos": "noun",
+    "def": "A very accurate clock, especially one used at sea.",
+    "ex": "Sailors used a chronometer to find their longitude.",
+    "say": "kruh-NOM-ih-ter",
+    "note": "Greek chronos, time. John Harrison's chronometers of the 1700s solved the problem of finding longitude at sea.",
+    "themes": [
+     "measuring",
+     "time",
+     "boats"
+    ]
+   },
+   {
+    "w": "tachometer",
+    "pos": "noun",
+    "def": "A dial that shows how fast an engine is turning.",
+    "ex": "The tachometer needle jumped as the engine roared.",
+    "say": "tuh-KOM-ih-ter",
+    "note": "Greek tachos, speed.",
+    "themes": [
+     "measuring",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "metronome",
+    "pos": "noun",
+    "def": "A device that ticks at a steady beat to help musicians keep time.",
+    "ex": "Set the metronome slower for this tricky part.",
+    "say": "MET-ruh-nome",
+    "note": "Greek metron, measure, plus nomos, rule. Patented by Johann Maelzel in 1815.",
+    "themes": [
+     "music",
+     "measuring"
+    ]
+   },
+   {
+    "w": "spectroscope",
+    "pos": "noun",
+    "def": "An instrument that splits light into its colours to study it.",
+    "ex": "A spectroscope shows what a star is made of.",
+    "say": "SPEK-truh-skope",
+    "note": "",
+    "themes": [
+     "looking",
+     "science",
+     "space"
+    ]
+   },
+   {
+    "w": "oscilloscope",
+    "pos": "noun",
+    "def": "A machine that shows electric signals as wavy lines on a screen.",
+    "ex": "The oscilloscope showed the sound wave of my whistle.",
+    "say": "uh-SIL-uh-skope",
+    "note": "Latin oscillare, to swing.",
+    "themes": [
+     "science",
+     "sound"
+    ]
+   },
+   {
+    "w": "polygraph",
+    "pos": "noun",
+    "def": "A machine that records breathing and heartbeat, sometimes used as a lie detector.",
+    "ex": "Scientists say a polygraph cannot truly spot lies.",
+    "say": "POL-ee-graf",
+    "note": "Greek polys, many. In 1800, a polygraph was a machine that copied handwriting with two linked pens; Thomas Jefferson used one.",
+    "themes": [
+     "science",
+     "writing and drawing"
+    ]
+   },
+   {
+    "w": "isometric",
+    "pos": "adjective",
+    "def": "Drawn so that a solid shape is shown at an angle, with all three sides the same scale.",
+    "ex": "We drew an isometric cube on dot paper.",
+    "say": "eye-suh-MET-rik",
+    "note": "Greek isos, equal, plus metron, measure.",
+    "themes": [
+     "drawing",
+     "geometry",
+     "perspective"
+    ]
+   },
+   {
+    "w": "trigonometry",
+    "pos": "noun",
+    "def": "The part of math about the sides and angles of triangles.",
+    "ex": "Surveyors use trigonometry to measure mountains.",
+    "say": "trig-uh-NOM-ih-tree",
+    "note": "Greek trigonon, triangle.",
+    "themes": [
+     "math",
+     "geometry"
+    ]
+   },
+   {
+    "w": "scope",
+    "pos": "noun",
+    "def": "The range or extent of something.",
+    "ex": "The project grew beyond its first scope.",
+    "say": "SKOPE",
+    "note": "From Greek skopos, a target to look at.",
+    "themes": [
+     "thinking"
+    ]
+   },
+   {
+    "w": "parameter",
+    "pos": "noun",
+    "def": "A limit or rule that sets how something can be done.",
+    "ex": "The teacher set the parameters for our project.",
+    "say": "puh-RAM-ih-ter",
+    "note": "Greek para, beside, plus meter.",
+    "themes": [
+     "math",
+     "thinking"
+    ]
+   },
+   {
+    "w": "asymmetry",
+    "pos": "noun",
+    "def": "When two halves do not match.",
+    "ex": "The asymmetry of the tree came from years of wind.",
+    "say": "ay-SIM-ih-tree",
+    "note": "A- means not.",
+    "themes": [
+     "math",
+     "patterns"
+    ]
+   },
+   {
+    "w": "pentameter",
+    "pos": "noun",
+    "def": "A line of poetry with five strong beats.",
+    "ex": "Shakespeare often wrote in iambic pentameter.",
+    "say": "pen-TAM-ih-ter",
+    "note": "Greek pente, five.",
+    "themes": [
+     "poetry"
+    ]
+   },
+   {
+    "w": "horoscope",
+    "pos": "noun",
+    "def": "A prediction about someone's life based on the stars and planets.",
+    "ex": "Astrology is not a science, but some people read their horoscope for fun.",
+    "say": "HOR-uh-skope",
+    "note": "Greek hora, hour, plus skopos, watcher.",
+    "themes": [
+     "stars and planets"
+    ]
+   },
+   {
+    "w": "kaleidoscopic",
+    "pos": "adjective",
+    "def": "Full of changing colours and patterns.",
+    "ex": "The northern lights were kaleidoscopic.",
+    "say": "kuh-ly-duh-SKOP-ik",
+    "note": "",
+    "themes": [
+     "describing words",
+     "patterns"
+    ]
+   },
+   {
+    "w": "cartographer",
+    "pos": "noun",
+    "def": "A person who makes maps.",
+    "ex": "The cartographer drew the coastline of Labrador.",
+    "say": "kar-TOG-ruh-fer",
+    "note": "Greek chartes, a sheet of papyrus.",
+    "themes": [
+     "maps",
+     "jobs"
+    ]
+   },
+   {
+    "w": "topography",
+    "pos": "noun",
+    "def": "The shape of the land: its hills, valleys and rivers.",
+    "ex": "The topography of the Rockies is steep and rugged.",
+    "say": "tuh-POG-ruh-fee",
+    "note": "Greek topos, place.",
+    "themes": [
+     "maps",
+     "geography"
+    ]
+   },
+   {
+    "w": "typography",
+    "pos": "noun",
+    "def": "The art of arranging printed letters and choosing fonts.",
+    "ex": "Good typography makes a poster easy to read.",
+    "say": "ty-POG-ruh-fee",
+    "note": "Greek typos, a mark or stamp.",
+    "themes": [
+     "art",
+     "writing"
+    ]
+   },
+   {
+    "w": "orthography",
+    "pos": "noun",
+    "def": "The way the words of a language are spelled.",
+    "ex": "English orthography has many odd rules.",
+    "say": "or-THOG-ruh-fee",
+    "note": "Greek orthos, correct.",
+    "themes": [
+     "writing",
+     "spelling"
+    ]
+   },
+   {
+    "w": "lithograph",
+    "pos": "noun",
+    "def": "A print made from a design drawn on flat stone or metal.",
+    "ex": "The gallery sold a lithograph of a lighthouse.",
+    "say": "LITH-uh-graf",
+    "note": "Greek lithos, stone. Invented around 1796.",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "monograph",
+    "pos": "noun",
+    "def": "A detailed piece of writing on one subject.",
+    "ex": "The scientist wrote a monograph on beavers.",
+    "say": "MON-uh-graf",
+    "note": "Greek monos, one.",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "graffiti",
+    "pos": "noun",
+    "def": "Writing or drawings made on walls in public places.",
+    "ex": "Ancient Romans scratched graffiti on walls in Pompeii.",
+    "say": "gruh-FEE-tee",
+    "note": "From Italian graffiare, to scratch, which goes back to Greek graphein.",
+    "themes": [
+     "art",
+     "writing"
+    ]
+   },
+   {
+    "w": "stenographer",
+    "pos": "noun",
+    "def": "A person whose job is to write down speech quickly in shorthand.",
+    "ex": "The stenographer typed every word said in court.",
+    "say": "steh-NOG-ruh-fer",
+    "note": "Greek stenos, narrow.",
+    "themes": [
+     "jobs",
+     "writing"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "harmonograph",
+    "pos": "noun",
+    "def": "A machine with swinging pendulums that draws looping patterns.",
+    "ex": "The harmonograph drew a perfect spiral.",
+    "say": "har-MON-uh-graf",
+    "note": "Victorian parlour science of the 1840s onward. It draws the same curves as Lissajous figures in harmonics.",
+    "themes": [
+     "patterns",
+     "harmonics",
+     "art"
+    ]
+   },
+   {
+    "w": "pantograph",
+    "pos": "noun",
+    "def": "A jointed frame that copies a drawing larger or smaller.",
+    "ex": "With a pantograph, I copied the map at double size.",
+    "say": "PAN-tuh-graf",
+    "note": "Greek pan, all. Described by Christoph Scheiner in 1631.",
+    "themes": [
+     "art",
+     "drawing tools"
+    ]
+   },
+   {
+    "w": "Spirograph",
+    "pos": "noun",
+    "def": "A toy of toothed plastic wheels for drawing looping patterns.",
+    "ex": "My Spirograph drawing looked like a flower.",
+    "say": "SPY-ruh-graf",
+    "note": "A brand name; invented by Denys Fisher in 1965.",
+    "themes": [
+     "patterns",
+     "toys"
+    ]
+   },
+   {
+    "w": "phenakistiscope",
+    "pos": "noun",
+    "def": "An early spinning-disc toy that made pictures seem to move.",
+    "ex": "The phenakistiscope made a horse gallop.",
+    "say": "fen-uh-KIS-tih-skope",
+    "note": "Greek for deceiving viewer. Invented by Joseph Plateau in 1833, long before movies.",
+    "themes": [
+     "toys",
+     "movies"
+    ]
+   },
+   {
+    "w": "praxinoscope",
+    "pos": "noun",
+    "def": "An early animation toy using mirrors in a spinning drum.",
+    "ex": "In the praxinoscope, a girl skipped rope forever.",
+    "say": "prak-SIN-uh-skope",
+    "note": "Invented by Emile Reynaud in 1877.",
+    "themes": [
+     "toys",
+     "movies"
+    ]
+   },
+   {
+    "w": "seismoscope",
+    "pos": "noun",
+    "def": "A device that shows that an earthquake has happened.",
+    "ex": "The seismoscope dropped a bronze ball when the ground shook.",
+    "say": "SIZE-muh-skope",
+    "note": "In 132 CE, Zhang Heng of China built one where dragons dropped balls into the mouths of bronze toads.",
+    "themes": [
+     "science",
+     "history"
+    ]
+   },
+   {
+    "w": "heliograph",
+    "pos": "noun",
+    "def": "A mirror device that sends signals with flashes of sunlight.",
+    "ex": "Soldiers flashed messages across the valley with a heliograph.",
+    "say": "HEE-lee-uh-graf",
+    "note": "Greek helios, sun.",
+    "themes": [
+     "communication",
+     "history"
+    ]
+   },
+   {
+    "w": "sphygmomanometer",
+    "pos": "noun",
+    "def": "The cuff and gauge a nurse uses to measure blood pressure.",
+    "ex": "The sphygmomanometer squeezed my arm.",
+    "say": "sfig-moh-muh-NOM-ih-ter",
+    "note": "Greek sphygmos, pulse.",
+    "themes": [
+     "health",
+     "measuring"
+    ]
+   },
+   {
+    "w": "hexameter",
+    "pos": "noun",
+    "def": "A line of poetry with six strong beats.",
+    "ex": "Homer's long poems were written in hexameter.",
+    "say": "hek-SAM-ih-ter",
+    "note": "Greek hex, six.",
+    "themes": [
+     "poetry"
+    ]
+   },
+   {
+    "w": "epigraph",
+    "pos": "noun",
+    "def": "A short quotation at the start of a book or chapter.",
+    "ex": "The novel began with an epigraph from a song.",
+    "say": "EP-ih-graf",
+    "note": "Greek epi, upon.",
+    "themes": [
+     "writing",
+     "reading"
+    ]
+   },
+   {
+    "w": "cacography",
+    "pos": "noun",
+    "def": "Bad handwriting or bad spelling.",
+    "ex": "The doctor's cacography made the note impossible to read.",
+    "say": "kuh-KOG-ruh-fee",
+    "note": "Greek kakos, bad. In Webster (1913).",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "graphology",
+    "pos": "noun",
+    "def": "The study of handwriting, once believed to show a person's character.",
+    "ex": "Graphology is fun, but science does not support it.",
+    "say": "gruh-FOL-uh-jee",
+    "note": "",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "lexicographer",
+    "pos": "noun",
+    "def": "A person who writes dictionaries.",
+    "ex": "The lexicographer added new words every year.",
+    "say": "lek-sih-KOG-ruh-fer",
+    "note": "Samuel Johnson joked in his 1755 dictionary that a lexicographer was \"a harmless drudge\".",
+    "themes": [
+     "jobs",
+     "words"
+    ]
+   },
+   {
+    "w": "geometer",
+    "pos": "noun",
+    "def": "A person skilled in geometry; also, the inchworm caterpillar of certain moths.",
+    "ex": "The inchworm, or geometer, looped along the twig.",
+    "say": "jee-OM-ih-ter",
+    "note": "Greek for earth-measurer. The caterpillar seems to measure the ground as it loops.",
+    "themes": [
+     "geometry",
+     "animals"
+    ]
+   },
+   {
+    "w": "metrology",
+    "pos": "noun",
+    "def": "The science of measurement.",
+    "ex": "Metrology keeps a kilogram the same everywhere in the world.",
+    "say": "meh-TROL-uh-jee",
+    "note": "Not to be mixed up with meteorology, the study of weather.",
+    "themes": [
+     "measuring",
+     "science"
+    ]
+   },
+   {
+    "w": "chirography",
+    "pos": "noun",
+    "def": "Handwriting; the art of writing by hand.",
+    "ex": "Her chirography was neat and flowing.",
+    "say": "ky-ROG-ruh-fee",
+    "note": "Greek cheir, hand.",
+    "themes": [
+     "writing"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online etymologies)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Liddell and Scott Greek Lexicon (Greek roots)",
+  "Canadian Oxford Dictionary (metre and meter)",
+  "Webster's Revised Unabridged Dictionary (1913; cacography, ellipsograph, heliograph)",
+  "Science Museum Group collection, London (harmonograph, phenakistiscope, praxinoscope)",
+  "Royal Museums Greenwich (Harrison's chronometers)"
+ ],
+ "notes": "Everyday tools and units make a full Starter tier for K-2. Spelling: the unit is metre (centimetre, kilometre), the tool is meter (thermometer), as in the Canadian Oxford. Overlap: about 24 of the 77 words are instruments that may be on the Phrontistery Scientific Instruments glossary (about 31%; 34% if the two animation toys are on it too); the rest are our own -metre, -metry, -scopic and -graph words, and the drawing machines link to the Atelier's own harmonograph and pattern tools. Spirograph is a trademark; it is kept because the toy is so well known, but Dave may prefer to drop it. Horoscope is kept with a note that astrology is not a science. Left out: nothing for the work-safe rule. Not used: medical scopes with bodily uses (for example proctoscope, M, Removed)."
+}

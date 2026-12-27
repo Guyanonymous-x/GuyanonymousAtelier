@@ -1,0 +1,863 @@
+{
+ "id": "very-long-words",
+ "title": "Very Long Words (and the Stories Behind Them)",
+ "shelf": "D",
+ "inspiredBy": "Phrontistery: Long Words",
+ "intro": "Some words are so long they take a whole breath to say! Many long words are built from smaller parts, and every one has a story. Start with butterfly and hippopotamus, and work your way up to a word with 45 letters.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "butterfly",
+    "pos": "noun",
+    "def": "An insect with large, often colourful wings.",
+    "ex": "A butterfly landed on my hand.",
+    "say": "",
+    "note": "Nobody knows for sure why it is called a butterfly.",
+    "themes": [
+     "animals",
+     "compound words"
+    ]
+   },
+   {
+    "w": "caterpillar",
+    "pos": "noun",
+    "def": "A small, wormlike creature that turns into a butterfly or moth.",
+    "ex": "The caterpillar munched a leaf.",
+    "say": "",
+    "note": "Probably from old French words meaning hairy cat.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "grasshopper",
+    "pos": "noun",
+    "def": "A green or brown insect that jumps with its long back legs.",
+    "ex": "A grasshopper hopped across the path.",
+    "say": "",
+    "note": "A compound word: grass plus hopper.",
+    "themes": [
+     "animals",
+     "compound words"
+    ]
+   },
+   {
+    "w": "watermelon",
+    "pos": "noun",
+    "def": "A big green fruit that is red and juicy inside.",
+    "ex": "We ate watermelon at the beach.",
+    "say": "",
+    "note": "A compound word: water plus melon.",
+    "themes": [
+     "food",
+     "compound words"
+    ]
+   },
+   {
+    "w": "hippopotamus",
+    "pos": "noun",
+    "def": "A huge African animal that spends much of its day in rivers.",
+    "ex": "The hippopotamus yawned a giant yawn.",
+    "say": "hip-uh-POT-uh-mus",
+    "note": "From Greek for river horse.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "rhinoceros",
+    "pos": "noun",
+    "def": "A big, heavy animal with one or two horns on its nose.",
+    "ex": "A rhinoceros has thick grey skin.",
+    "say": "ry-NOS-er-us",
+    "note": "From Greek for nose horn.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "kindergarten",
+    "pos": "noun",
+    "def": "The school year before grade 1.",
+    "ex": "My brother is in kindergarten.",
+    "say": "",
+    "note": "German for children's garden. Friedrich Froebel opened the first one in 1837.",
+    "themes": [
+     "school"
+    ]
+   },
+   {
+    "w": "dinosaur",
+    "pos": "noun",
+    "def": "A reptile that lived millions of years ago.",
+    "ex": "The dinosaur skeleton was taller than our house.",
+    "say": "",
+    "note": "From Greek for terrible lizard. Richard Owen made up the word in 1842.",
+    "themes": [
+     "animals",
+     "dinosaurs"
+    ]
+   },
+   {
+    "w": "alligator",
+    "pos": "noun",
+    "def": "A big reptile with strong jaws and a long tail.",
+    "ex": "The alligator floated like a log.",
+    "say": "",
+    "note": "From Spanish el lagarto, the lizard.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "helicopter",
+    "pos": "noun",
+    "def": "An aircraft with spinning blades on top.",
+    "ex": "The helicopter landed on the hospital roof.",
+    "say": "",
+    "note": "From Greek helix, spiral, and pteron, wing.",
+    "themes": [
+     "vehicles"
+    ]
+   },
+   {
+    "w": "macaroni",
+    "pos": "noun",
+    "def": "Small tubes of pasta.",
+    "ex": "Macaroni and cheese is my favourite lunch.",
+    "say": "",
+    "note": "In the 1700s a macaroni was also a young man who wore very fancy clothes.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "motorcycle",
+    "pos": "noun",
+    "def": "A heavy bicycle with an engine.",
+    "ex": "The motorcycle roared down the road.",
+    "say": "",
+    "note": "A compound word: motor plus cycle.",
+    "themes": [
+     "vehicles",
+     "compound words"
+    ]
+   },
+   {
+    "w": "wheelbarrow",
+    "pos": "noun",
+    "def": "A small cart with one wheel and two handles.",
+    "ex": "We pushed the wheelbarrow full of leaves.",
+    "say": "",
+    "note": "A barrow was a frame for carrying loads.",
+    "themes": [
+     "garden",
+     "compound words"
+    ]
+   },
+   {
+    "w": "trampoline",
+    "pos": "noun",
+    "def": "A stretchy mat on springs for bouncing on.",
+    "ex": "We bounced on the trampoline all afternoon.",
+    "say": "",
+    "note": "From Italian trampoli, stilts.",
+    "themes": [
+     "play"
+    ]
+   },
+   {
+    "w": "spaghetti",
+    "pos": "noun",
+    "def": "Long, thin strings of pasta.",
+    "ex": "I twirled my spaghetti on a fork.",
+    "say": "",
+    "note": "Italian for little strings.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "ladybug",
+    "pos": "noun",
+    "def": "A small round beetle, often red with black spots.",
+    "ex": "A ladybug crawled up my sleeve.",
+    "say": "",
+    "note": "Also called a ladybird.",
+    "themes": [
+     "animals",
+     "compound words"
+    ]
+   },
+   {
+    "w": "strawberry",
+    "pos": "noun",
+    "def": "A sweet red berry with tiny seeds on the outside.",
+    "ex": "We picked strawberries in June.",
+    "say": "",
+    "note": "No one is sure why it is called a straw berry.",
+    "themes": [
+     "food",
+     "compound words"
+    ]
+   },
+   {
+    "w": "snowmobile",
+    "pos": "noun",
+    "def": "A machine with skis and a track for riding over snow.",
+    "ex": "We rode a snowmobile across the frozen lake.",
+    "say": "",
+    "note": "Joseph-Armand Bombardier of Quebec built famous snow machines; his Ski-Doo came out in 1959.",
+    "themes": [
+     "Canadian",
+     "winter",
+     "vehicles"
+    ]
+   },
+   {
+    "w": "refrigerator",
+    "pos": "noun",
+    "def": "A cold box that keeps food fresh.",
+    "ex": "Put the milk back in the refrigerator.",
+    "say": "rih-FRIJ-er-ay-ter",
+    "note": "From Latin for to make cool again. Fridge is the short form.",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "hamburger",
+    "pos": "noun",
+    "def": "A patty of ground meat served in a bun.",
+    "ex": "We grilled hamburgers on Canada Day.",
+    "say": "",
+    "note": "Named after the city of Hamburg in Germany.",
+    "themes": [
+     "food"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "encyclopedia",
+    "pos": "noun",
+    "def": "A book or website with facts on many subjects.",
+    "ex": "I looked up narwhals in the encyclopedia.",
+    "say": "en-sy-kluh-PEE-dee-uh",
+    "note": "From Greek for all-round education.",
+    "themes": [
+     "reading"
+    ]
+   },
+   {
+    "w": "extraordinary",
+    "pos": "adjective",
+    "def": "Very unusual or amazing.",
+    "ex": "The magician did an extraordinary trick.",
+    "say": "ek-STROR-dih-nair-ee",
+    "note": "Extra plus ordinary: beyond the ordinary.",
+    "themes": [
+     "describing words"
+    ]
+   },
+   {
+    "w": "imagination",
+    "pos": "noun",
+    "def": "The power to picture things in your mind.",
+    "ex": "Use your imagination to invent a creature.",
+    "say": "",
+    "note": "From Latin imago, picture.",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "multiplication",
+    "pos": "noun",
+    "def": "Adding the same number many times; for example, 3 times 4.",
+    "ex": "We practised multiplication tables.",
+    "say": "",
+    "note": "From Latin for making many.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "photosynthesis",
+    "pos": "noun",
+    "def": "The way green plants use sunlight to make their food.",
+    "ex": "Photosynthesis happens in leaves.",
+    "say": "foh-toh-SIN-thuh-sis",
+    "note": "From Greek for putting together with light.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "onomatopoeia",
+    "pos": "noun",
+    "def": "A word that sounds like what it names, such as buzz or splash.",
+    "ex": "Sizzle is an example of onomatopoeia.",
+    "say": "on-uh-mat-uh-PEE-uh",
+    "note": "From Greek for name-making. It is hard to spell, even for grown-ups.",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "kaleidoscope",
+    "pos": "noun",
+    "def": "A tube with mirrors and coloured bits that make patterns as you turn it.",
+    "ex": "Each turn of the kaleidoscope made a new star.",
+    "say": "kuh-LY-duh-skope",
+    "note": "Invented by David Brewster in 1816; from Greek for seeing beautiful shapes.",
+    "themes": [
+     "patterns",
+     "toys"
+    ]
+   },
+   {
+    "w": "archaeologist",
+    "pos": "noun",
+    "def": "A scientist who studies the past by digging up old objects.",
+    "ex": "The archaeologist found an old clay pot.",
+    "say": "ar-kee-OL-uh-jist",
+    "note": "From Greek archaios, ancient.",
+    "themes": [
+     "science",
+     "jobs"
+    ]
+   },
+   {
+    "w": "paleontologist",
+    "pos": "noun",
+    "def": "A scientist who studies fossils.",
+    "ex": "The paleontologist brushed dirt off a dinosaur bone.",
+    "say": "pay-lee-on-TOL-uh-jist",
+    "note": "Also spelled palaeontologist, as in the Royal Tyrrell Museum of Palaeontology in Alberta.",
+    "themes": [
+     "science",
+     "jobs",
+     "dinosaurs"
+    ]
+   },
+   {
+    "w": "congratulations",
+    "pos": "noun",
+    "def": "Words that tell someone you are happy about their success.",
+    "ex": "Congratulations on your new baby sister!",
+    "say": "",
+    "note": "From Latin for to wish joy together.",
+    "themes": [
+     "talking"
+    ]
+   },
+   {
+    "w": "misunderstanding",
+    "pos": "noun",
+    "def": "A mix-up about what someone meant.",
+    "ex": "The fight was just a misunderstanding.",
+    "say": "",
+    "note": "Built from parts: mis plus under plus standing.",
+    "themes": [
+     "feelings"
+    ]
+   },
+   {
+    "w": "international",
+    "pos": "adjective",
+    "def": "Between or among different countries.",
+    "ex": "Our school held an international food fair.",
+    "say": "",
+    "note": "The philosopher Jeremy Bentham made up this word in 1780.",
+    "themes": [
+     "world"
+    ]
+   },
+   {
+    "w": "unbelievable",
+    "pos": "adjective",
+    "def": "So surprising that it is hard to believe.",
+    "ex": "The goalie made an unbelievable save.",
+    "say": "",
+    "note": "Built from parts: un plus believe plus able.",
+    "themes": [
+     "describing words"
+    ]
+   },
+   {
+    "w": "responsibility",
+    "pos": "noun",
+    "def": "A duty or job that you are trusted to do.",
+    "ex": "Feeding the fish is my responsibility.",
+    "say": "",
+    "note": "Seven syllables long!",
+    "themes": [
+     "behaviour"
+    ]
+   },
+   {
+    "w": "abracadabra",
+    "pos": "interjection",
+    "def": "A magic word said when doing a trick.",
+    "ex": "\"Abracadabra!\" said the magician, and the rabbit vanished.",
+    "say": "ab-ruh-kuh-DAB-ruh",
+    "note": "It appears in a Roman poem on medicine from about 1,800 years ago.",
+    "themes": [
+     "magic"
+    ]
+   },
+   {
+    "w": "supercalifragilisticexpialidocious",
+    "pos": "adjective",
+    "def": "A made-up word meaning wonderful.",
+    "ex": "That carnival ride was supercalifragilisticexpialidocious!",
+    "say": "soo-per-kal-ih-FRAJ-ih-lis-tik-eks-pee-al-ih-DOH-shus",
+    "note": "34 letters. Made famous by the 1964 film Mary Poppins.",
+    "themes": [
+     "made-up words"
+    ]
+   },
+   {
+    "w": "ventriloquist",
+    "pos": "noun",
+    "def": "A performer who talks without moving their lips, making a puppet seem to speak.",
+    "ex": "The ventriloquist's puppet told jokes.",
+    "say": "ven-TRIL-uh-kwist",
+    "note": "From Latin for belly speaker.",
+    "themes": [
+     "jobs",
+     "theatre"
+    ]
+   },
+   {
+    "w": "bookkeeper",
+    "pos": "noun",
+    "def": "A person who keeps records of money for a business.",
+    "ex": "The bookkeeper checked the store's accounts.",
+    "say": "",
+    "note": "It has three double letters in a row: oo, kk, ee.",
+    "themes": [
+     "jobs",
+     "word puzzles"
+    ]
+   },
+   {
+    "w": "Newfoundland",
+    "pos": "noun",
+    "def": "The island part of the province of Newfoundland and Labrador.",
+    "ex": "We saw icebergs off Newfoundland.",
+    "say": "NOO-fun-land",
+    "note": "Simply new found land. Locals say it to rhyme with understand.",
+    "themes": [
+     "Canadian",
+     "place names"
+    ]
+   },
+   {
+    "w": "chrysanthemum",
+    "pos": "noun",
+    "def": "A garden flower with many petals, often blooming in autumn.",
+    "ex": "Mom planted yellow chrysanthemums.",
+    "say": "krih-SAN-thuh-mum",
+    "note": "From Greek for golden flower.",
+    "themes": [
+     "garden"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "sesquipedalian",
+    "pos": "adjective",
+    "def": "Using very long words; also, very long, as a word.",
+    "ex": "His sesquipedalian speech put the class to sleep.",
+    "say": "ses-kwih-pih-DAY-lee-un",
+    "note": "From the Roman poet Horace, who joked about words a foot and a half long.",
+    "themes": [
+     "word words"
+    ]
+   },
+   {
+    "w": "polysyllabic",
+    "pos": "adjective",
+    "def": "Having many syllables.",
+    "ex": "Hippopotamus is a polysyllabic word.",
+    "say": "pol-ee-sih-LAB-ik",
+    "note": "From Greek poly, many.",
+    "themes": [
+     "word words"
+    ]
+   },
+   {
+    "w": "electroencephalograph",
+    "pos": "noun",
+    "def": "A machine that records the electrical activity of the brain.",
+    "ex": "The electroencephalograph traced wavy lines.",
+    "say": "ih-lek-troh-en-SEF-uh-luh-graf",
+    "note": "21 letters. Usually called an EEG.",
+    "themes": [
+     "science",
+     "health"
+    ]
+   },
+   {
+    "w": "otorhinolaryngologist",
+    "pos": "noun",
+    "def": "A doctor who treats the ear, nose and throat.",
+    "ex": "The otorhinolaryngologist looked in my ears.",
+    "say": "oh-toh-ry-noh-lair-in-GOL-uh-jist",
+    "note": "21 letters, from Greek ear plus nose plus throat. Most people say ENT doctor.",
+    "themes": [
+     "health",
+     "jobs"
+    ]
+   },
+   {
+    "w": "counterrevolutionary",
+    "pos": "noun",
+    "def": "A person who works against a revolution.",
+    "ex": "The counterrevolutionaries wanted the old king back.",
+    "say": "kown-ter-rev-uh-LOO-shuh-nair-ee",
+    "note": "20 letters.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "internationalization",
+    "pos": "noun",
+    "def": "Making a product work in many languages and countries.",
+    "ex": "Internationalization let the app speak French and Cree.",
+    "say": "in-ter-nash-uh-nuh-lih-ZAY-shun",
+    "note": "20 letters. Computer programmers shorten it to i18n, because 18 letters sit between the i and the n.",
+    "themes": [
+     "computers"
+    ]
+   },
+   {
+    "w": "incomprehensibilities",
+    "pos": "noun",
+    "def": "Things that cannot be understood.",
+    "ex": "The puzzle was full of incomprehensibilities.",
+    "say": "in-kom-prih-hen-sih-BIL-ih-teez",
+    "note": "21 letters, often listed among the longest everyday English words.",
+    "themes": [
+     "word words"
+    ]
+   },
+   {
+    "w": "uncharacteristically",
+    "pos": "adverb",
+    "def": "In a way that is not usual for someone.",
+    "ex": "My uncharacteristically quiet brother was sleepy.",
+    "say": "un-kair-ik-ter-IS-tik-lee",
+    "note": "20 letters.",
+    "themes": [
+     "describing words"
+    ]
+   },
+   {
+    "w": "interdisciplinary",
+    "pos": "adjective",
+    "def": "Joining two or more subjects of study.",
+    "ex": "Our interdisciplinary project mixed art and science.",
+    "say": "in-ter-DIS-ih-plih-nair-ee",
+    "note": "",
+    "themes": [
+     "school"
+    ]
+   },
+   {
+    "w": "compartmentalization",
+    "pos": "noun",
+    "def": "Dividing something into separate sections.",
+    "ex": "Compartmentalization keeps a ship afloat if one section floods.",
+    "say": "kom-part-men-tuh-lih-ZAY-shun",
+    "note": "20 letters.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "counterintuitive",
+    "pos": "adjective",
+    "def": "Different from what you would expect.",
+    "ex": "It is counterintuitive, but hot water can sometimes freeze faster than cold.",
+    "say": "kown-ter-in-TOO-ih-tiv",
+    "note": "",
+    "themes": [
+     "science",
+     "thinking"
+    ]
+   },
+   {
+    "w": "anthropomorphism",
+    "pos": "noun",
+    "def": "Giving human feelings or actions to animals or objects.",
+    "ex": "A talking teapot is an example of anthropomorphism.",
+    "say": "an-throh-puh-MOR-fiz-um",
+    "note": "From Greek for human shape.",
+    "themes": [
+     "writing"
+    ]
+   },
+   {
+    "w": "acknowledgement",
+    "pos": "noun",
+    "def": "A sign or statement that you have noticed or thank someone.",
+    "ex": "She nodded in acknowledgement.",
+    "say": "ak-NOL-ij-ment",
+    "note": "Also spelled acknowledgment.",
+    "themes": [
+     "talking"
+    ]
+   },
+   {
+    "w": "uncopyrightable",
+    "pos": "adjective",
+    "def": "Not able to be protected by copyright.",
+    "ex": "A single word is uncopyrightable.",
+    "say": "un-KOP-ee-ry-tuh-bul",
+    "note": "15 letters and none of them repeats.",
+    "themes": [
+     "word puzzles"
+    ]
+   },
+   {
+    "w": "dermatoglyphics",
+    "pos": "noun",
+    "def": "The study of the ridges on fingertips and palms.",
+    "ex": "Dermatoglyphics helps detectives match fingerprints.",
+    "say": "der-mat-uh-GLIF-iks",
+    "note": "Another 15-letter word in which no letter repeats.",
+    "themes": [
+     "science",
+     "word puzzles"
+    ]
+   },
+   {
+    "w": "strengths",
+    "pos": "noun",
+    "def": "Things a person is good at.",
+    "ex": "Drawing and swimming are my strengths.",
+    "say": "",
+    "note": "Nine letters, but only one vowel.",
+    "themes": [
+     "word puzzles"
+    ]
+   },
+   {
+    "w": "queueing",
+    "pos": "verb",
+    "def": "Waiting in a line.",
+    "ex": "We were queueing for the Ferris wheel.",
+    "say": "KYOO-ing",
+    "note": "It has five vowels in a row: ueuei. Also spelled queuing.",
+    "themes": [
+     "word puzzles"
+    ]
+   },
+   {
+    "w": "unimaginatively",
+    "pos": "adverb",
+    "def": "Without using imagination; in a dull way.",
+    "ex": "The room was unimaginatively painted beige.",
+    "say": "un-ih-MAJ-ih-nuh-tiv-lee",
+    "note": "",
+    "themes": [
+     "describing words"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "antidisestablishmentarianism",
+    "pos": "noun",
+    "def": "Opposition to cutting the official link between a church and the government.",
+    "ex": "Antidisestablishmentarianism is a famous long word.",
+    "say": "an-tee-dis-es-tab-lish-men-TAIR-ee-un-iz-um",
+    "note": "28 letters. In 1800s Britain, some people wanted to separate the Church of England from the state; their opponents held this view.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "floccinaucinihilipilification",
+    "pos": "noun",
+    "def": "Judging something to be worthless.",
+    "ex": "His floccinaucinihilipilification of my comic book hurt my feelings.",
+    "say": "flok-sih-naw-sih-nih-hil-ih-pil-ih-fih-KAY-shun",
+    "note": "29 letters. Made up as a joke about 1741 by students at Eton, who strung together four Latin words that all meant worth nothing.",
+    "themes": [
+     "made-up words"
+    ]
+   },
+   {
+    "w": "pneumonoultramicroscopicsilicovolcanoconiosis",
+    "pos": "noun",
+    "def": "A lung disease caused by breathing in very fine dust from a volcano.",
+    "ex": "Pneumonoultramicroscopicsilicovolcanoconiosis is often called the longest word in English dictionaries.",
+    "say": "NOO-muh-noh-ul-truh-my-kruh-SKOP-ik-sil-ih-koh-vol-KAY-noh-koh-nee-OH-sis",
+    "note": "45 letters. Invented in 1935 by Everett M. Smith of the National Puzzlers' League, just to be long. Doctors do not use it.",
+    "themes": [
+     "made-up words",
+     "science"
+    ]
+   },
+   {
+    "w": "hippopotomonstrosesquippedaliophobia",
+    "pos": "noun",
+    "def": "A joke word for the fear of long words.",
+    "ex": "Hippopotomonstrosesquippedaliophobia is a cruel name for that fear.",
+    "say": "hip-uh-pot-uh-mon-stroh-ses-kwih-puh-dal-ee-oh-FOH-bee-uh",
+    "note": "36 letters, built from hippopotamus, monster and sesquipedalian.",
+    "themes": [
+     "made-up words",
+     "phobias"
+    ]
+   },
+   {
+    "w": "honorificabilitudinitatibus",
+    "pos": "noun",
+    "def": "A Latin word meaning roughly the state of being able to receive honours.",
+    "ex": "Costard shows off by saying honorificabilitudinitatibus.",
+    "say": "on-er-if-ih-kuh-bil-ih-too-dih-nih-TAT-ih-bus",
+    "note": "27 letters. Shakespeare used it in Love's Labour's Lost, about 1595. It is his longest word.",
+    "themes": [
+     "Shakespeare"
+    ]
+   },
+   {
+    "w": "zenzizenzizenzic",
+    "pos": "noun",
+    "def": "An old word for a number raised to the eighth power.",
+    "ex": "Two zenzizenzizenzic is 256.",
+    "say": "ZEN-zih-ZEN-zih-ZEN-zik",
+    "note": "Used by Robert Recorde in 1557, the same book that invented the equals sign. It has six z's.",
+    "themes": [
+     "math"
+    ]
+   },
+   {
+    "w": "pseudopseudohypoparathyroidism",
+    "pos": "noun",
+    "def": "A rare condition that looks like a gland problem but is not quite the same one.",
+    "ex": "Pseudopseudohypoparathyroidism has 30 letters.",
+    "say": "soo-doh-soo-doh-hy-poh-pair-uh-THY-roy-diz-um",
+    "note": "30 letters, with pseudo (false) twice.",
+    "themes": [
+     "science",
+     "health"
+    ]
+   },
+   {
+    "w": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch",
+    "pos": "noun",
+    "def": "A village in Wales with one of the longest place names in the world.",
+    "ex": "The train station sign for Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch is very wide.",
+    "say": "hlan-vire-pooh-gwin-gih-go-ger-uh-kwern-drob-ool-hlan-tuh-sil-ee-oh-gog-oh-GOHK",
+    "note": "58 letters. In Welsh it describes a church by a hazel tree near a whirlpool. The long form was made up in the 1860s to attract visitors. A hill in New Zealand has an even longer Maori name.",
+    "themes": [
+     "place names"
+    ]
+   },
+   {
+    "w": "Saint-Louis-du-Ha! Ha!",
+    "pos": "noun",
+    "def": "A village in Quebec, and the only town name with two exclamation marks.",
+    "ex": "We sent a postcard from Saint-Louis-du-Ha! Ha!",
+    "say": "san-loo-ee-doo-HA-HA",
+    "note": "A haha is an old French word for an unexpected dead end or barrier, such as a lake blocking a path.",
+    "themes": [
+     "Canadian",
+     "place names"
+    ]
+   },
+   {
+    "w": "Pekwachnamaykoskwaskwaypinwanik Lake",
+    "pos": "noun",
+    "def": "A lake in Manitoba with one of the longest place names in Canada.",
+    "ex": "Try to say Pekwachnamaykoskwaskwaypinwanik Lake three times fast!",
+    "say": "",
+    "note": "31 letters, from the Cree language.",
+    "themes": [
+     "Canadian",
+     "place names",
+     "from Indigenous languages"
+    ]
+   },
+   {
+    "w": "Kouchibouguac",
+    "pos": "noun",
+    "def": "A national park on the coast of New Brunswick.",
+    "ex": "We biked through Kouchibouguac to the beach.",
+    "say": "KOO-shee-boo-gwack",
+    "note": "From the Mi'kmaq language, meaning river of the long tides.",
+    "themes": [
+     "Canadian",
+     "place names",
+     "from Indigenous languages"
+    ]
+   },
+   {
+    "w": "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz",
+    "pos": "noun",
+    "def": "A German law about checking the labels on beef.",
+    "ex": "Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz is a mouthful in any language.",
+    "say": "",
+    "note": "63 letters. German builds long words by joining shorter ones. The law ended in 2013, and the word went with it.",
+    "themes": [
+     "languages",
+     "compound words"
+    ]
+   },
+   {
+    "w": "titin",
+    "pos": "noun",
+    "def": "A giant protein that helps muscles stretch.",
+    "ex": "Titin keeps your muscles springy.",
+    "say": "TY-tin",
+    "note": "A short name with a long secret: its full chemical name has 189,819 letters and would take hours to read aloud.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "smiles",
+    "pos": "noun",
+    "def": "Happy curved faces; more than one smile.",
+    "ex": "Our class photo was full of smiles.",
+    "say": "",
+    "note": "An old riddle says smiles is the longest word, because there is a mile between its first and last letters.",
+    "themes": [
+     "word puzzles",
+     "jokes"
+    ]
+   },
+   {
+    "w": "Brobdingnagian",
+    "pos": "adjective",
+    "def": "Gigantic.",
+    "ex": "The cake was Brobdingnagian!",
+    "say": "brob-ding-NAG-ee-un",
+    "note": "From Brobdingnag, the land of giants in Jonathan Swift's Gulliver's Travels (1726).",
+    "themes": [
+     "stories",
+     "big and small"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Oxford English Dictionary (online)",
+  "Merriam-Webster online",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Guinness World Records (longest words and place names)",
+  "Natural Resources Canada, Canadian Geographical Names Database",
+  "Commission de toponymie du Quebec (Saint-Louis-du-Ha! Ha!)",
+  "Parks Canada (Kouchibouguac)",
+  "Shakespeare, Love's Labour's Lost (honorificabilitudinitatibus)"
+ ],
+ "notes": "Letter counts were checked by counting each word. Overlap with the Phrontistery Long Words glossary: probably the famous Treasure words only (about 8 of 73, about 11%); the Starter, Stretch and Canadian words are our own choice. Place names are included because they hold many of the world's longest names. Two words too long to print well were mentioned in notes instead of listed: the full chemical name of titin and the Maori name of a hill in New Zealand (Taumata...). Left out: nothing for the work-safe rule; no long word found was rude. Not sure: the Cree meaning of Pekwachnamaykoskwaskwaypinwanik Lake, so no meaning is given."
+}

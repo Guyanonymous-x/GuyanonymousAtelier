@@ -1,0 +1,969 @@
+{
+ "id": "tiny-amounts-and-hullabaloo",
+ "title": "Tiny Amounts and Noisy Fuss",
+ "shelf": "D",
+ "inspiredBy": "our own",
+ "intro": "Two kinds of words in one list. First, words for very small amounts: a crumb, a smidgen, an iota, a soupçon. Then words for a big noisy fuss: a ruckus, a kerfuffle, a hullabaloo! Each tier mixes both, so you can describe the tiniest crumb and the loudest uproar.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "bit",
+    "pos": "noun",
+    "def": "A small piece or amount.",
+    "ex": "Can I have a bit of your orange?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "crumb",
+    "pos": "noun",
+    "def": "A very small piece of bread, cookie or cake.",
+    "ex": "There were crumbs all over the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "drop",
+    "pos": "noun",
+    "def": "A tiny bit of liquid, round like a bead.",
+    "ex": "A drop of rain fell on my nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "weather"
+    ]
+   },
+   {
+    "w": "dot",
+    "pos": "noun",
+    "def": "A very small round spot.",
+    "ex": "Put a dot over the letter i.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "writing"
+    ]
+   },
+   {
+    "w": "speck",
+    "pos": "noun",
+    "def": "A tiny spot or piece of something.",
+    "ex": "There is a speck of dirt on your glasses.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "pinch",
+    "pos": "noun",
+    "def": "The small amount you can hold between your finger and thumb.",
+    "ex": "Add a pinch of salt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "cooking"
+    ]
+   },
+   {
+    "w": "dash",
+    "pos": "noun",
+    "def": "A small amount of something added to food or drink.",
+    "ex": "Add a dash of cinnamon to the apples.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "cooking"
+    ]
+   },
+   {
+    "w": "sip",
+    "pos": "noun",
+    "def": "A very small drink.",
+    "ex": "Take a sip of hot cocoa.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "dab",
+    "pos": "noun",
+    "def": "A small amount put on lightly.",
+    "ex": "Put a dab of glue on the paper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "crafts"
+    ]
+   },
+   {
+    "w": "sprinkle",
+    "pos": "noun",
+    "def": "A few tiny bits scattered over something.",
+    "ex": "The cupcake had a sprinkle of sugar on top.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "nibble",
+    "pos": "noun",
+    "def": "A very small bite.",
+    "ex": "The mouse took a nibble of cheese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "taste",
+    "pos": "noun",
+    "def": "A tiny amount of food to see what it is like.",
+    "ex": "Can I have a taste of your soup?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "tiny",
+    "pos": "adjective",
+    "def": "Very, very small.",
+    "ex": "A tiny ant carried a crumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "describing words"
+    ]
+   },
+   {
+    "w": "wee",
+    "pos": "adjective",
+    "def": "Very small.",
+    "ex": "The kitten gave a wee meow.",
+    "say": "",
+    "note": "A Scottish word.",
+    "themes": [
+     "tiny amounts",
+     "describing words"
+    ]
+   },
+   {
+    "w": "smidge",
+    "pos": "noun",
+    "def": "A very small amount.",
+    "ex": "I'll have just a smidge of ketchup.",
+    "say": "",
+    "note": "Short for smidgen.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "noise",
+    "pos": "noun",
+    "def": "A sound, often a loud or unpleasant one.",
+    "ex": "What is that noise in the attic?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ]
+   },
+   {
+    "w": "racket",
+    "pos": "noun",
+    "def": "A loud, unpleasant noise.",
+    "ex": "The crows made a racket at dawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ]
+   },
+   {
+    "w": "fuss",
+    "pos": "noun",
+    "def": "Too much worry or excitement about something small.",
+    "ex": "Don't make a fuss about a little scratch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "rumpus",
+    "pos": "noun",
+    "def": "A noisy, wild time.",
+    "ex": "The puppies had a rumpus in the hall.",
+    "say": "RUM-pus",
+    "note": "First recorded in the 1760s; nobody knows where it came from.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "ruckus",
+    "pos": "noun",
+    "def": "A noisy disturbance.",
+    "ex": "The raccoons caused a ruckus in the garbage.",
+    "say": "RUK-us",
+    "note": "Probably a mix of ruction and rumpus, from about 1890.",
+    "themes": [
+     "noisy fuss"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "smidgen",
+    "pos": "noun",
+    "def": "A very small amount.",
+    "ex": "Just a smidgen of maple syrup, please.",
+    "say": "SMIJ-in",
+    "note": "First recorded in the 1840s; perhaps from a Scottish word, smitch.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "morsel",
+    "pos": "noun",
+    "def": "A small bite or piece of food.",
+    "ex": "The chickadee pecked every morsel from my hand.",
+    "say": "MOR-sul",
+    "note": "From Latin morsus, a bite.",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "sliver",
+    "pos": "noun",
+    "def": "A thin, narrow piece cut or broken off.",
+    "ex": "I'd like a sliver of pie.",
+    "say": "SLIV-er",
+    "note": "In Canada, a sliver is also a splinter in your skin.",
+    "themes": [
+     "tiny amounts",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "shred",
+    "pos": "noun",
+    "def": "A thin strip torn off; also, the smallest bit.",
+    "ex": "There was not a shred of proof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "trace",
+    "pos": "noun",
+    "def": "A very small amount that is hard to notice.",
+    "ex": "There was a trace of snow on the ground.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "hint",
+    "pos": "noun",
+    "def": "A tiny amount, especially of a flavour.",
+    "ex": "The cookies have a hint of lemon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "food"
+    ]
+   },
+   {
+    "w": "fragment",
+    "pos": "noun",
+    "def": "A small piece broken off something.",
+    "ex": "We found a fragment of blue pottery.",
+    "say": "FRAG-ment",
+    "note": "From Latin frangere, to break.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "particle",
+    "pos": "noun",
+    "def": "A tiny piece of something.",
+    "ex": "Dust particles floated in the sunbeam.",
+    "say": "PAR-tih-kul",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "science"
+    ]
+   },
+   {
+    "w": "droplet",
+    "pos": "noun",
+    "def": "A very small drop.",
+    "ex": "Droplets of dew sparkled on the web.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "water"
+    ]
+   },
+   {
+    "w": "scrap",
+    "pos": "noun",
+    "def": "A small leftover piece.",
+    "ex": "Use the scraps of paper for your collage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "crafts"
+    ]
+   },
+   {
+    "w": "tad",
+    "pos": "noun",
+    "def": "A small amount; a little.",
+    "ex": "Your drawing is a tad crooked.",
+    "say": "",
+    "note": "Possibly from tadpole, around 1940.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "mite",
+    "pos": "noun",
+    "def": "A tiny amount; also, a very small creature.",
+    "ex": "That sweater is a mite too big.",
+    "say": "MITE",
+    "note": "A mite was once a tiny Flemish coin.",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "jot",
+    "pos": "noun",
+    "def": "The smallest amount.",
+    "ex": "I don't care a jot about the score.",
+    "say": "",
+    "note": "From iota, the smallest letter in the Greek alphabet.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "touch",
+    "pos": "noun",
+    "def": "A small amount added.",
+    "ex": "Add a touch of red to the sunset.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "art"
+    ]
+   },
+   {
+    "w": "commotion",
+    "pos": "noun",
+    "def": "Noisy, excited confusion.",
+    "ex": "The moose on the playground caused a commotion.",
+    "say": "kuh-MOH-shun",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "uproar",
+    "pos": "noun",
+    "def": "Loud, angry or excited noise from many people.",
+    "ex": "The fans were in an uproar after the goal.",
+    "say": "",
+    "note": "From Dutch oproer, an uprising. It was not about roaring at first, but sounds like it!",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "hubbub",
+    "pos": "noun",
+    "def": "The loud mix of many voices.",
+    "ex": "The hubbub of the market made it hard to hear.",
+    "say": "HUB-ub",
+    "note": "Probably from an old Irish shout, from the 1550s.",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ]
+   },
+   {
+    "w": "hullabaloo",
+    "pos": "noun",
+    "def": "A big noisy fuss.",
+    "ex": "There was a hullabaloo when the gerbil escaped.",
+    "say": "HUL-uh-buh-loo",
+    "note": "From the 1760s, from northern England or Scotland.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "kerfuffle",
+    "pos": "noun",
+    "def": "A small fuss or commotion.",
+    "ex": "There was a kerfuffle over who got the window seat.",
+    "say": "ker-FUF-ul",
+    "note": "From Scots carfuffle: car- meant wrong-way, and fuffle meant to mess up.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "to-do",
+    "pos": "noun",
+    "def": "A fuss or bother.",
+    "ex": "What a to-do over a lost mitten!",
+    "say": "tuh-DOO",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "hoopla",
+    "pos": "noun",
+    "def": "Noisy excitement or showy fuss.",
+    "ex": "The hoopla over the new mall died down fast.",
+    "say": "HOOP-lah",
+    "note": "From a French cry, houp-la, in the 1870s.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "stir",
+    "pos": "noun",
+    "def": "Excitement or a fuss.",
+    "ex": "The new student caused quite a stir.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "iota",
+    "pos": "noun",
+    "def": "A very small amount.",
+    "ex": "There is not one iota of truth in that rumour.",
+    "say": "eye-OH-tuh",
+    "note": "Iota is the smallest letter of the Greek alphabet.",
+    "themes": [
+     "tiny amounts",
+     "Greek"
+    ]
+   },
+   {
+    "w": "modicum",
+    "pos": "noun",
+    "def": "A small, modest amount.",
+    "ex": "Show a modicum of respect.",
+    "say": "MOD-ih-kum",
+    "note": "Latin for a small measure.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "scintilla",
+    "pos": "noun",
+    "def": "A tiny trace or spark.",
+    "ex": "Not a scintilla of evidence was found.",
+    "say": "sin-TIL-uh",
+    "note": "Latin for spark.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "soupçon",
+    "pos": "noun",
+    "def": "A very small amount; a hint.",
+    "ex": "Add a soupçon of garlic.",
+    "say": "soop-SAWN",
+    "note": "French for suspicion.",
+    "themes": [
+     "tiny amounts",
+     "French"
+    ]
+   },
+   {
+    "w": "whit",
+    "pos": "noun",
+    "def": "The least bit.",
+    "ex": "The rain didn't bother the ducks a whit.",
+    "say": "WIT",
+    "note": "From Old English wiht, a thing.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "mote",
+    "pos": "noun",
+    "def": "A tiny speck, especially of dust.",
+    "ex": "Motes of dust danced in the light.",
+    "say": "MOHT",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "granule",
+    "pos": "noun",
+    "def": "A very small grain.",
+    "ex": "Sugar granules stuck to my fingers.",
+    "say": "GRAN-yool",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "vestige",
+    "pos": "noun",
+    "def": "A last small trace of something that is disappearing.",
+    "ex": "A vestige of snow lingered in the shade.",
+    "say": "VES-tij",
+    "note": "From Latin vestigium, a footprint.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "infinitesimal",
+    "pos": "adjective",
+    "def": "So small it can hardly be measured.",
+    "ex": "The change in weight was infinitesimal.",
+    "say": "in-fin-ih-TES-ih-mul",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "math"
+    ]
+   },
+   {
+    "w": "negligible",
+    "pos": "adjective",
+    "def": "So small it does not matter.",
+    "ex": "The cost of the extra paper was negligible.",
+    "say": "NEG-lih-jih-bul",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "smattering",
+    "pos": "noun",
+    "def": "A small amount, especially of knowledge.",
+    "ex": "He speaks a smattering of Cree.",
+    "say": "SMAT-er-ing",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "wisp",
+    "pos": "noun",
+    "def": "A thin, light bit of something, like smoke or hair.",
+    "ex": "A wisp of steam rose from my mug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "brouhaha",
+    "pos": "noun",
+    "def": "A noisy fuss over something.",
+    "ex": "The brouhaha over the new school colours lasted a week.",
+    "say": "BROO-hah-hah",
+    "note": "French, in English from about 1890; possibly from a Hebrew greeting.",
+    "themes": [
+     "noisy fuss",
+     "French"
+    ]
+   },
+   {
+    "w": "pandemonium",
+    "pos": "noun",
+    "def": "Wild, noisy disorder.",
+    "ex": "Pandemonium broke out when the bell rang early.",
+    "say": "pan-deh-MOH-nee-um",
+    "note": "Made up by John Milton in his poem Paradise Lost (1667) as the name of the demons' capital: all demons.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "bedlam",
+    "pos": "noun",
+    "def": "A scene of noisy confusion.",
+    "ex": "The cafeteria was bedlam on pizza day.",
+    "say": "BED-lum",
+    "note": "From Bethlem Hospital in London, where people with mental illness were once kept in harsh conditions.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "tumult",
+    "pos": "noun",
+    "def": "Loud, confused noise, often of a crowd.",
+    "ex": "The tumult of the crowd filled the arena.",
+    "say": "TOO-mult",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "fracas",
+    "pos": "noun",
+    "def": "A noisy quarrel or scuffle.",
+    "ex": "A fracas broke out over the last swing.",
+    "say": "FRAK-us",
+    "note": "French, from Italian fracassare, to smash.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "furor",
+    "pos": "noun",
+    "def": "An angry or excited public fuss.",
+    "ex": "The new rule caused a furor at school.",
+    "say": "FYOOR-or",
+    "note": "Latin for rage. Also spelled furore.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "turmoil",
+    "pos": "noun",
+    "def": "A state of great confusion or disturbance.",
+    "ex": "Moving day left the house in turmoil.",
+    "say": "TER-moyl",
+    "note": "First recorded in the 1520s; its origin is unknown.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "ado",
+    "pos": "noun",
+    "def": "Fuss or trouble.",
+    "ex": "Without further ado, here is our play!",
+    "say": "uh-DOO",
+    "note": "From at do, to do. Shakespeare wrote Much Ado About Nothing.",
+    "themes": [
+     "noisy fuss",
+     "Shakespeare"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "farthing",
+    "pos": "noun",
+    "def": "An old coin worth a quarter of a penny; a tiny amount.",
+    "ex": "I wouldn't give a farthing for that broken kite.",
+    "say": "FAR-thing",
+    "note": "From Old English for a fourth part.",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "scruple",
+    "pos": "noun",
+    "def": "A tiny old weight used by chemists; also, a feeling of doubt about doing wrong.",
+    "ex": "A scruple of powder was all the recipe needed.",
+    "say": "SKROO-pul",
+    "note": "From Latin scrupulus, a small sharp pebble. It equalled 20 grains, about 1.3 grams.",
+    "themes": [
+     "tiny amounts",
+     "measuring"
+    ]
+   },
+   {
+    "w": "minim",
+    "pos": "noun",
+    "def": "A tiny measure of liquid, about a drop.",
+    "ex": "The old recipe called for ten minims of oil.",
+    "say": "MIN-im",
+    "note": "Also the British name for a half note in music.",
+    "themes": [
+     "tiny amounts",
+     "measuring"
+    ]
+   },
+   {
+    "w": "groat",
+    "pos": "noun",
+    "def": "An old English silver coin worth four pennies.",
+    "ex": "\"Not worth a groat,\" grumbled the merchant.",
+    "say": "GROHT",
+    "note": "",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "doit",
+    "pos": "noun",
+    "def": "A tiny old Dutch copper coin; a very small amount.",
+    "ex": "I don't care a doit for gossip.",
+    "say": "DOYT",
+    "note": "In Webster (1913) and the OED.",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "picayune",
+    "pos": "adjective",
+    "def": "Small and unimportant.",
+    "ex": "Let's not argue over picayune details.",
+    "say": "pik-ee-YOON",
+    "note": "A picayune was a small Spanish coin used in old Louisiana.",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "skerrick",
+    "pos": "noun",
+    "def": "The tiniest bit.",
+    "ex": "There wasn't a skerrick of cake left.",
+    "say": "SKAIR-ik",
+    "note": "Used in Australia and New Zealand; from an old English dialect word.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "smithereens",
+    "pos": "noun",
+    "def": "Tiny broken pieces.",
+    "ex": "The vase smashed to smithereens.",
+    "say": "smith-uh-REENZ",
+    "note": "From Irish smidirin, a small fragment, in the 1820s.",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "ha'porth",
+    "pos": "noun",
+    "def": "A halfpenny's worth; a tiny amount.",
+    "ex": "It doesn't make a ha'porth of difference.",
+    "say": "HAY-puth",
+    "note": "British.",
+    "themes": [
+     "tiny amounts",
+     "money"
+    ]
+   },
+   {
+    "w": "whisker",
+    "pos": "noun",
+    "def": "A very small distance or amount.",
+    "ex": "Our team won by a whisker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tiny amounts"
+    ]
+   },
+   {
+    "w": "callithumpian",
+    "pos": "adjective",
+    "def": "Noisy, like a parade banging pots and blowing horns.",
+    "ex": "A callithumpian band clanged down Main Street.",
+    "say": "kal-ih-THUMP-ee-un",
+    "note": "From the 1800s. In Webster (1913) and the OED.",
+    "themes": [
+     "noisy fuss",
+     "parades"
+    ]
+   },
+   {
+    "w": "charivari",
+    "pos": "noun",
+    "def": "A noisy mock serenade with pots and pans, once given to newlyweds.",
+    "ex": "The neighbours held a charivari outside the farmhouse.",
+    "say": "shiv-uh-REE",
+    "note": "From French. In rural Canada and the US it was called a shivaree.",
+    "themes": [
+     "noisy fuss",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "tintamarre",
+    "pos": "noun",
+    "def": "A noisy Acadian parade held on National Acadian Day, 15 August.",
+    "ex": "We banged pots at the tintamarre in Caraquet.",
+    "say": "tan-tah-MAR",
+    "note": "French for a racket. The parade began in Caraquet, New Brunswick, in 1955.",
+    "themes": [
+     "noisy fuss",
+     "Canadian",
+     "French"
+    ]
+   },
+   {
+    "w": "stramash",
+    "pos": "noun",
+    "def": "An uproar or noisy scramble.",
+    "ex": "There was a stramash when the doors opened for the sale.",
+    "say": "struh-MASH",
+    "note": "Scots. In Webster (1913) and the Dictionary of the Scots Language.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "collieshangie",
+    "pos": "noun",
+    "def": "A noisy squabble.",
+    "ex": "The gulls had a collieshangie over a french fry.",
+    "say": "kol-ee-SHANG-ee",
+    "note": "Scots; Robert Burns used it.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "foofaraw",
+    "pos": "noun",
+    "def": "A big fuss over something small; also, flashy decoration.",
+    "ex": "All that foofaraw over a lost sock!",
+    "say": "FOO-fuh-raw",
+    "note": "American, from the early 1900s.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "donnybrook",
+    "pos": "noun",
+    "def": "A wild, noisy free-for-all.",
+    "ex": "The meeting turned into a donnybrook over parking.",
+    "say": "DON-ee-brook",
+    "note": "From Donnybrook Fair near Dublin, famous for its rowdiness until 1855.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "ballyhoo",
+    "pos": "noun",
+    "def": "Loud, showy publicity.",
+    "ex": "The ballyhoo for the movie was everywhere.",
+    "say": "BAL-ee-hoo",
+    "note": "American circus slang from about 1900.",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "pother",
+    "pos": "noun",
+    "def": "A fuss or commotion.",
+    "ex": "Such a pother over a spilled glass of milk!",
+    "say": "POTH-er",
+    "note": "In Johnson (1755) and Webster (1913).",
+    "themes": [
+     "noisy fuss"
+    ]
+   },
+   {
+    "w": "bobbery",
+    "pos": "noun",
+    "def": "A noisy row.",
+    "ex": "The monkeys raised a bobbery in the trees.",
+    "say": "BOB-er-ee",
+    "note": "Probably from a Hindi cry, Bap re! (Oh father!). Listed in Hobson-Jobson (1886).",
+    "themes": [
+     "noisy fuss"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online etymologies)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Canadian Oxford Dictionary (furor, tintamarre)",
+  "Dictionary of the Scots Language (stramash, collieshangie, kerfuffle)",
+  "Hobson-Jobson (1886; bobbery)",
+  "The Canadian Encyclopedia (tintamarre, charivari)"
+ ],
+ "notes": "Our own theme from the plan's section 4b (tiny amounts; noise and fuss). Some words also appear in pilot lists 07 and 09 (hullabaloo, kerfuffle, brouhaha, hubbub); they are kept because they are the heart of this theme. Bedlam is kept, but its note explains it came from a London hospital where patients with mental illness were once treated cruelly; Dave may wish to review it. Left out and logged: tittynope (R, Removed); piddling (B, Your call: means trifling, but comes from a childish word for peeing); dram, katzenjammer, snootful (D, Removed); titchy (R, Your call); melee (G, Your call)."
+}

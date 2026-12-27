@@ -1,0 +1,854 @@
+{
+ "id": "eponyms",
+ "title": "Words Named After People",
+ "shelf": "D",
+ "inspiredBy": "our own",
+ "intro": "Some words began as people's names. An earl gave us the sandwich, a Belgian instrument maker gave us the saxophone, and a California rink owner gave us the Zamboni. Here are the people hiding inside everyday words.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "sandwich",
+    "pos": "noun",
+    "def": "Food such as meat or cheese between two slices of bread.",
+    "ex": "I packed a peanut butter sandwich.",
+    "say": "",
+    "note": "Named after John Montagu, the 4th Earl of Sandwich, in the 1760s. Stories say he ate them so he would not have to leave his work or his card game; no one knows for sure.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "teddy bear",
+    "pos": "noun",
+    "def": "A soft, cuddly toy bear.",
+    "ex": "I sleep with my teddy bear.",
+    "say": "",
+    "note": "Named after US President Theodore \"Teddy\" Roosevelt, after a 1902 newspaper cartoon showed him sparing a bear.",
+    "themes": [
+     "toys"
+    ]
+   },
+   {
+    "w": "Ferris wheel",
+    "pos": "noun",
+    "def": "A giant wheel with seats that carries people up high.",
+    "ex": "From the top of the Ferris wheel, we could see the whole fair.",
+    "say": "FAIR-iss",
+    "note": "Named after George Ferris, who built the first one for a world's fair in Chicago in 1893.",
+    "themes": [
+     "fair"
+    ]
+   },
+   {
+    "w": "jumbo",
+    "pos": "adjective",
+    "def": "Very big.",
+    "ex": "We shared a jumbo bag of popcorn.",
+    "say": "",
+    "note": "Made popular by Jumbo, a huge circus elephant of the 1880s. A life-size statue of him stands in St. Thomas, Ontario.",
+    "themes": [
+     "big",
+     "canada"
+    ]
+   },
+   {
+    "w": "Braille",
+    "pos": "noun",
+    "def": "Raised dots that blind people read with their fingers.",
+    "ex": "The elevator buttons had Braille on them.",
+    "say": "BRAYL",
+    "note": "Named after Louis Braille, a blind French boy who invented it at about age fifteen, in the 1820s.",
+    "themes": [
+     "reading"
+    ]
+   },
+   {
+    "w": "cardigan",
+    "pos": "noun",
+    "def": "A sweater that opens down the front.",
+    "ex": "Grandma knitted me a blue cardigan.",
+    "say": "KAR-dih-gun",
+    "note": "Named after the 7th Earl of Cardigan, a British army officer of the 1850s.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "saxophone",
+    "pos": "noun",
+    "def": "A curved, shiny instrument you blow into.",
+    "ex": "Dad plays the saxophone in a band.",
+    "say": "SAX-uh-fone",
+    "note": "Named after Adolphe Sax, the Belgian instrument maker who invented it in the 1840s.",
+    "themes": [
+     "music"
+    ]
+   },
+   {
+    "w": "nachos",
+    "pos": "noun",
+    "def": "Tortilla chips with melted cheese on top.",
+    "ex": "We ate nachos at the game.",
+    "say": "NAH-chohz",
+    "note": "Named after Ignacio \"Nacho\" Anaya, a Mexican cook who first made them for guests in 1943.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "Celsius",
+    "pos": "noun",
+    "def": "The scale we use in Canada to measure how hot or cold it is.",
+    "ex": "It is minus ten degrees Celsius today.",
+    "say": "SEL-see-us",
+    "note": "Named after Anders Celsius, a Swedish scientist. In his first scale, water boiled at 0 and froze at 100!",
+    "themes": [
+     "measurement",
+     "canada"
+    ]
+   },
+   {
+    "w": "leotard",
+    "pos": "noun",
+    "def": "A tight, stretchy outfit for dance or gymnastics.",
+    "ex": "Maya wore a purple leotard to gymnastics.",
+    "say": "LEE-uh-tard",
+    "note": "Named after Jules Léotard, a French acrobat who did the first flying trapeze act in 1859.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "graham cracker",
+    "pos": "noun",
+    "def": "A sweet, brown, crunchy cracker.",
+    "ex": "We made s'mores with graham crackers.",
+    "say": "GRAM",
+    "note": "Named after Sylvester Graham, an American who promoted whole-wheat flour in the 1830s.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "magnolia",
+    "pos": "noun",
+    "def": "A tree with big, sweet-smelling flowers.",
+    "ex": "The magnolia bloomed pink in the spring.",
+    "say": "mag-NOH-lee-uh",
+    "note": "Named after Pierre Magnol, a French plant scientist of the 1600s.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "dahlia",
+    "pos": "noun",
+    "def": "A garden flower with many layers of petals.",
+    "ex": "Grandpa grows dahlias as big as plates.",
+    "say": "DAL-yuh",
+    "note": "Named after Anders Dahl, a Swedish plant scientist.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "fuchsia",
+    "pos": "noun",
+    "def": "A bright purple-pink colour, and the flower it comes from.",
+    "ex": "Her boots were bright fuchsia.",
+    "say": "FYOO-shuh",
+    "note": "The flower is named after Leonhart Fuchs, a German plant scientist of the 1500s.",
+    "themes": [
+     "colours",
+     "plants"
+    ]
+   },
+   {
+    "w": "Zamboni",
+    "pos": "noun",
+    "def": "A machine that makes the ice smooth at a rink.",
+    "ex": "Everyone cheered when the Zamboni came out.",
+    "say": "zam-BOH-nee",
+    "note": "Named after Frank Zamboni, who invented it in California in 1949. It is a brand name.",
+    "themes": [
+     "hockey"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "Fahrenheit",
+    "pos": "noun",
+    "def": "A temperature scale on which water freezes at 32 degrees.",
+    "ex": "The American recipe said to bake at 350 degrees Fahrenheit.",
+    "say": "FAIR-un-hite",
+    "note": "Named after Daniel Fahrenheit, a German-born scientist, in 1724.",
+    "themes": [
+     "measurement"
+    ]
+   },
+   {
+    "w": "diesel",
+    "pos": "noun",
+    "def": "A kind of engine, or the fuel it uses.",
+    "ex": "The big truck ran on diesel.",
+    "say": "DEE-zul",
+    "note": "Named after Rudolf Diesel, the German engineer who invented the engine in the 1890s.",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "sideburns",
+    "pos": "noun",
+    "def": "Hair growing down the sides of a man's face in front of the ears.",
+    "ex": "The old fiddler had bushy grey sideburns.",
+    "say": "",
+    "note": "Named after Ambrose Burnside, an American general famous for his whiskers. \"Burnsides\" got turned around into sideburns.",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "watt",
+    "pos": "noun",
+    "def": "A unit for measuring power.",
+    "ex": "This light bulb uses only nine watts.",
+    "say": "WOT",
+    "note": "Named after James Watt, the Scottish engineer who improved the steam engine.",
+    "themes": [
+     "measurement",
+     "science"
+    ]
+   },
+   {
+    "w": "volt",
+    "pos": "noun",
+    "def": "A unit for measuring the push of electricity.",
+    "ex": "A small battery gives 1.5 volts.",
+    "say": "VOHLT",
+    "note": "Named after Alessandro Volta, the Italian scientist who made the first battery in 1800.",
+    "themes": [
+     "measurement",
+     "science"
+    ]
+   },
+   {
+    "w": "decibel",
+    "pos": "noun",
+    "def": "A unit for measuring how loud a sound is.",
+    "ex": "A loud concert can reach 110 decibels.",
+    "say": "DESS-ih-bel",
+    "note": "The bel is named after Alexander Graham Bell, who did much of his early telephone work in Brantford, Ontario.",
+    "themes": [
+     "measurement",
+     "canada"
+    ]
+   },
+   {
+    "w": "pasteurize",
+    "pos": "verb",
+    "def": "To heat milk or juice to kill germs.",
+    "ex": "Milk is pasteurized before it is sold.",
+    "say": "PAS-chur-ize",
+    "note": "Named after Louis Pasteur, the French scientist who found the method in the 1860s.",
+    "themes": [
+     "science",
+     "food"
+    ]
+   },
+   {
+    "w": "Bunsen burner",
+    "pos": "noun",
+    "def": "A small gas burner used in science labs.",
+    "ex": "The teacher lit the Bunsen burner.",
+    "say": "BUN-sun",
+    "note": "Named after Robert Bunsen, a German chemist, in the 1850s.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Rubik's Cube",
+    "pos": "noun",
+    "def": "A twisting puzzle cube with coloured squares.",
+    "ex": "Owen can solve a Rubik's Cube in a minute.",
+    "say": "ROO-biks",
+    "note": "Named after Erno Rubik, the Hungarian teacher who invented it in 1974.",
+    "themes": [
+     "toys",
+     "puzzles"
+    ]
+   },
+   {
+    "w": "Granny Smith",
+    "pos": "noun",
+    "def": "A crisp, green, tart apple.",
+    "ex": "Mom uses Granny Smiths in her apple crisp.",
+    "say": "",
+    "note": "Named after Maria Ann Smith, who grew the first one in Australia in the 1860s.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "McIntosh",
+    "pos": "noun",
+    "def": "A red Canadian apple with soft, white flesh.",
+    "ex": "We picked McIntosh apples at the orchard.",
+    "say": "MAK-in-tosh",
+    "note": "Named after John McIntosh, who found the first tree on his farm in Ontario in 1811.",
+    "themes": [
+     "food",
+     "canada"
+    ]
+   },
+   {
+    "w": "pavlova",
+    "pos": "noun",
+    "def": "A dessert of crisp meringue topped with cream and fruit.",
+    "ex": "We had pavlova with strawberries for dessert.",
+    "say": "pav-LOH-vuh",
+    "note": "Named after Anna Pavlova, a Russian ballet dancer, in the 1920s. Australia and New Zealand both say they invented it.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "peach Melba",
+    "pos": "noun",
+    "def": "A dessert of peaches, raspberry sauce and ice cream.",
+    "ex": "The restaurant served peach Melba.",
+    "say": "MEL-buh",
+    "note": "Named after Nellie Melba, an Australian opera singer, by the chef Auguste Escoffier in the 1890s.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "Petri dish",
+    "pos": "noun",
+    "def": "A shallow, round glass or plastic dish used in science labs.",
+    "ex": "We grew mould in a Petri dish.",
+    "say": "PEE-tree",
+    "note": "Named after Julius Petri, a German scientist, in 1887.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Jacuzzi",
+    "pos": "noun",
+    "def": "A hot tub with bubbling jets of water.",
+    "ex": "The hotel had a Jacuzzi by the pool.",
+    "say": "juh-KOO-zee",
+    "note": "Named after the Jacuzzi brothers, Italian immigrants to California. It is a brand name.",
+    "themes": [
+     "home"
+    ]
+   },
+   {
+    "w": "Doberman",
+    "pos": "noun",
+    "def": "A large, sleek dog with a black-and-tan coat.",
+    "ex": "The Doberman stood guard at the gate.",
+    "say": "DOH-ber-mun",
+    "note": "Named after Louis Dobermann, a German tax collector who bred them in the 1890s.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "Stetson",
+    "pos": "noun",
+    "def": "A tall cowboy hat with a wide brim.",
+    "ex": "At the Calgary Stampede, everyone wore a Stetson.",
+    "say": "STET-sun",
+    "note": "Named after John B. Stetson, an American hat maker, in the 1860s.",
+    "themes": [
+     "clothing",
+     "canada"
+    ]
+   },
+   {
+    "w": "Mason jar",
+    "pos": "noun",
+    "def": "A glass jar with a screw-top lid, used for preserving food.",
+    "ex": "Grandma fills Mason jars with strawberry jam.",
+    "say": "",
+    "note": "Named after John Landis Mason, who patented it in 1858.",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "Caesar salad",
+    "pos": "noun",
+    "def": "A salad of romaine lettuce, croutons, cheese and a creamy dressing.",
+    "ex": "I ordered a Caesar salad with my soup.",
+    "say": "SEE-zer",
+    "note": "Named after Caesar Cardini, a restaurant owner in Tijuana, Mexico, in the 1920s, not after Julius Caesar.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "loganberry",
+    "pos": "noun",
+    "def": "A dark red berry, a cross between a raspberry and a blackberry.",
+    "ex": "We made loganberry jam.",
+    "say": "LOH-gun-bair-ee",
+    "note": "Named after James Logan, the California judge who grew the first one in 1881.",
+    "themes": [
+     "food",
+     "plants"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "boycott",
+    "pos": "verb",
+    "def": "To refuse to buy from or deal with someone as a protest.",
+    "ex": "The students boycotted the cafeteria until it offered healthier food.",
+    "say": "BOY-kot",
+    "note": "Named after Charles Boycott, a land agent in Ireland whose neighbours refused to deal with him in 1880.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "mesmerize",
+    "pos": "verb",
+    "def": "To hold someone's attention completely, as if under a spell.",
+    "ex": "The northern lights mesmerized us.",
+    "say": "MEZ-mer-ize",
+    "note": "Named after Franz Mesmer, an Austrian doctor of the 1700s who claimed he could heal by a kind of magnetism.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "silhouette",
+    "pos": "noun",
+    "def": "A dark outline of something against a light background.",
+    "ex": "The moose's silhouette stood against the sunset.",
+    "say": "sil-oo-ET",
+    "note": "Named after Étienne de Silhouette, a French minister of 1759. Why is not certain: perhaps because he made cheap paper cut-outs, or because he was known for being thrifty.",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "galvanize",
+    "pos": "verb",
+    "def": "To shock or stir someone into action; also, to coat iron with zinc.",
+    "ex": "The flood galvanized the town to build a new dike.",
+    "say": "GAL-vuh-nize",
+    "note": "Named after Luigi Galvani, an Italian scientist who studied electricity in living things in the 1780s.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "bowdlerize",
+    "pos": "verb",
+    "def": "To remove the parts of a book thought to be improper.",
+    "ex": "The old school edition of the play had been bowdlerized.",
+    "say": "BOWD-ler-ize",
+    "note": "Named after Thomas Bowdler, who published a \"family\" Shakespeare in 1818.",
+    "themes": [
+     "books"
+    ]
+   },
+   {
+    "w": "Machiavellian",
+    "pos": "adjective",
+    "def": "Cunning and scheming, willing to trick others to get power.",
+    "ex": "The villain's Machiavellian plan fooled the whole court.",
+    "say": "mak-ee-uh-VEL-ee-un",
+    "note": "Named after Niccolò Machiavelli, who wrote a famous book on power, The Prince, in 1513.",
+    "themes": [
+     "character"
+    ]
+   },
+   {
+    "w": "mentor",
+    "pos": "noun",
+    "def": "A wise, trusted adviser and teacher.",
+    "ex": "Her hockey coach became her mentor.",
+    "say": "MEN-tor",
+    "note": "From Mentor, an old friend of Odysseus in Homer's Odyssey, who guided Odysseus's son.",
+    "themes": [
+     "myths"
+    ]
+   },
+   {
+    "w": "odyssey",
+    "pos": "noun",
+    "def": "A long, adventurous journey.",
+    "ex": "Driving across Canada was a true odyssey.",
+    "say": "OD-ih-see",
+    "note": "From Odysseus, the Greek hero who took ten years to sail home in Homer's Odyssey.",
+    "themes": [
+     "myths"
+    ]
+   },
+   {
+    "w": "Herculean",
+    "pos": "adjective",
+    "def": "Needing huge strength or effort.",
+    "ex": "Shovelling the driveway after the blizzard was a Herculean task.",
+    "say": "her-kyoo-LEE-un",
+    "note": "From Hercules, the hero of Greek and Roman myth who did twelve great labours.",
+    "themes": [
+     "myths"
+    ]
+   },
+   {
+    "w": "cereal",
+    "pos": "noun",
+    "def": "A grain such as wheat or oats, or a breakfast food made from it.",
+    "ex": "Oats and barley are cereals grown on the Prairies.",
+    "say": "SEER-ee-ul",
+    "note": "From Ceres, the Roman goddess of grain and harvests.",
+    "themes": [
+     "myths",
+     "food"
+    ]
+   },
+   {
+    "w": "atlas",
+    "pos": "noun",
+    "def": "A book of maps.",
+    "ex": "We found Nunavut in the atlas.",
+    "say": "AT-lus",
+    "note": "Gerardus Mercator named his book of maps after Atlas, a giant of Greek myth who held up the sky.",
+    "themes": [
+     "myths",
+     "maps"
+    ]
+   },
+   {
+    "w": "macadam",
+    "pos": "noun",
+    "def": "A road surface made of layers of small broken stones.",
+    "ex": "The old macadam road was bumpy.",
+    "say": "muh-KAD-um",
+    "note": "Named after John McAdam, a Scottish road builder of the early 1800s. Tarmac is short for tar macadam.",
+    "themes": [
+     "roads"
+    ]
+   },
+   {
+    "w": "kelvin",
+    "pos": "noun",
+    "def": "A unit of temperature used in science, starting at absolute zero.",
+    "ex": "Water freezes at about 273 kelvins.",
+    "say": "KEL-vin",
+    "note": "Named after Lord Kelvin, a scientist who took his title from the River Kelvin in Glasgow.",
+    "themes": [
+     "measurement",
+     "science"
+    ]
+   },
+   {
+    "w": "newton",
+    "pos": "noun",
+    "def": "A unit for measuring force.",
+    "ex": "It takes about one newton to hold up a small apple.",
+    "say": "NOO-tun",
+    "note": "Named after Isaac Newton, who described the laws of motion.",
+    "themes": [
+     "measurement",
+     "science"
+    ]
+   },
+   {
+    "w": "ampere",
+    "pos": "noun",
+    "def": "A unit for measuring how much electricity flows; often called an amp.",
+    "ex": "The toaster uses about eight amperes.",
+    "say": "AM-peer",
+    "note": "Named after André-Marie Ampère, a French scientist of the early 1800s.",
+    "themes": [
+     "measurement",
+     "science"
+    ]
+   },
+   {
+    "w": "Mercator projection",
+    "pos": "noun",
+    "def": "A way of drawing the round Earth on a flat map, which makes lands near the poles look too big.",
+    "ex": "On a Mercator projection, Greenland looks as big as Africa.",
+    "say": "mer-KAY-ter",
+    "note": "Named after Gerardus Mercator, a Flemish mapmaker, in 1569.",
+    "themes": [
+     "maps"
+    ]
+   },
+   {
+    "w": "Fibonacci sequence",
+    "pos": "noun",
+    "def": "The number pattern 1, 1, 2, 3, 5, 8, 13, where each number is the sum of the two before.",
+    "ex": "The seeds of a sunflower spiral in Fibonacci numbers.",
+    "say": "fib-uh-NAH-chee",
+    "note": "Named after Leonardo of Pisa, nicknamed Fibonacci, who wrote about it in 1202.",
+    "themes": [
+     "maths",
+     "patterns"
+    ]
+   },
+   {
+    "w": "Doppler effect",
+    "pos": "noun",
+    "def": "The change in pitch you hear as a sound moves toward or away from you.",
+    "ex": "The siren's drop in pitch as it passed was the Doppler effect.",
+    "say": "DOP-ler",
+    "note": "Named after Christian Doppler, an Austrian scientist, in 1842.",
+    "themes": [
+     "science",
+     "sound"
+    ]
+   },
+   {
+    "w": "Richter scale",
+    "pos": "noun",
+    "def": "A scale once used to measure the strength of earthquakes.",
+    "ex": "The earthquake measured 6 on the Richter scale.",
+    "say": "RIK-ter",
+    "note": "Named after Charles Richter, an American scientist, in 1935. Scientists now use a newer scale.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Kafkaesque",
+    "pos": "adjective",
+    "def": "Strange, confusing and nightmarish, like a maze of rules with no way out.",
+    "ex": "Getting a new library card was a Kafkaesque adventure in forms.",
+    "say": "kahf-kuh-ESK",
+    "note": "Named after Franz Kafka, a Czech writer of the early 1900s.",
+    "themes": [
+     "books"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "spoonerism",
+    "pos": "noun",
+    "def": "A slip of the tongue that swaps the first sounds of two words.",
+    "ex": "Saying \"tease my ears\" for \"ease my tears\" is a spoonerism.",
+    "say": "SPOO-ner-iz-um",
+    "note": "Named after William Spooner, an Oxford teacher of the late 1800s, famous for slips like these; many stories about him were made up.",
+    "themes": [
+     "word-play"
+    ]
+   },
+   {
+    "w": "malapropism",
+    "pos": "noun",
+    "def": "The funny mistake of using the wrong word that sounds like the right one.",
+    "ex": "Saying \"the fire distinguisher\" is a malapropism.",
+    "say": "MAL-uh-prop-iz-um",
+    "note": "From Mrs. Malaprop, a character in a 1775 play who mixed up words.",
+    "themes": [
+     "word-play"
+    ]
+   },
+   {
+    "w": "dunce",
+    "pos": "noun",
+    "def": "A slow learner (an old, unkind word).",
+    "ex": "In old school stories, the dunce sat in the corner.",
+    "say": "DUNSS",
+    "note": "From John Duns Scotus, a clever scholar of the 1200s. Later people mocked his followers as dull, and his name became an insult.",
+    "themes": [
+     "school",
+     "history"
+    ]
+   },
+   {
+    "w": "tawdry",
+    "pos": "adjective",
+    "def": "Cheap and showy.",
+    "ex": "The costume was covered in tawdry plastic jewels.",
+    "say": "TAW-dree",
+    "note": "From \"St. Audrey's lace\", cheap lace sold at a fair in her honour in England.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "maudlin",
+    "pos": "adjective",
+    "def": "Weepy and too sentimental.",
+    "ex": "The movie's maudlin ending made us roll our eyes.",
+    "say": "MAWD-lin",
+    "note": "From Mary Magdalene, who was often painted weeping.",
+    "themes": [
+     "feelings"
+    ]
+   },
+   {
+    "w": "martinet",
+    "pos": "noun",
+    "def": "A very strict person who insists on every rule.",
+    "ex": "The new coach was a martinet about being on time.",
+    "say": "mar-tih-NET",
+    "note": "Named after Jean Martinet, a French army officer of the 1600s famous for his drills.",
+    "themes": [
+     "character"
+    ]
+   },
+   {
+    "w": "gerrymander",
+    "pos": "verb",
+    "def": "To draw voting areas unfairly so one side wins.",
+    "ex": "The council was accused of trying to gerrymander the map.",
+    "say": "JAIR-ee-man-der",
+    "note": "From Elbridge Gerry, a governor of Massachusetts, and salamander, because one voting area drawn in 1812 looked like one.",
+    "themes": [
+     "history",
+     "blends"
+    ]
+   },
+   {
+    "w": "Pollyanna",
+    "pos": "noun",
+    "def": "A person who is cheerful and hopeful no matter what.",
+    "ex": "Even in the rain, my sister is a Pollyanna.",
+    "say": "pol-ee-AN-uh",
+    "note": "From the girl in a 1913 novel who always played \"the glad game\".",
+    "themes": [
+     "character",
+     "books"
+    ]
+   },
+   {
+    "w": "scrooge",
+    "pos": "noun",
+    "def": "A mean, stingy person.",
+    "ex": "Don't be a scrooge; share your candy!",
+    "say": "SKROOJ",
+    "note": "From Ebenezer Scrooge in Charles Dickens's A Christmas Carol (1843).",
+    "themes": [
+     "character",
+     "books"
+    ]
+   },
+   {
+    "w": "guppy",
+    "pos": "noun",
+    "def": "A small, colourful aquarium fish.",
+    "ex": "Our classroom guppy had babies.",
+    "say": "GUP-ee",
+    "note": "Named after Robert Guppy, who sent the fish from Trinidad to the British Museum in the 1860s.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "mausoleum",
+    "pos": "noun",
+    "def": "A large, grand stone tomb.",
+    "ex": "The old mausoleum stood on the hill.",
+    "say": "maw-zuh-LEE-um",
+    "note": "From the tomb of King Mausolus, one of the Seven Wonders of the Ancient World.",
+    "themes": [
+     "history",
+     "buildings"
+    ]
+   },
+   {
+    "w": "bobby",
+    "pos": "noun",
+    "def": "A British police officer (informal).",
+    "ex": "The bobby gave us directions to the museum.",
+    "say": "",
+    "note": "From Sir Robert \"Bobby\" Peel, who set up the London police in 1829.",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "bloomers",
+    "pos": "noun",
+    "def": "Loose, baggy trousers gathered at the ankle, once worn by women under a short skirt.",
+    "ex": "In old photos, the cyclists wore bloomers.",
+    "say": "",
+    "note": "Named after Amelia Bloomer, who promoted them in the 1850s.",
+    "themes": [
+     "clothing",
+     "history"
+    ]
+   },
+   {
+    "w": "doily",
+    "pos": "noun",
+    "def": "A small, lacy mat put under a plate or vase.",
+    "ex": "Grandma set the teapot on a doily.",
+    "say": "DOY-lee",
+    "note": "Named after Doiley, a London cloth seller of the late 1600s.",
+    "themes": [
+     "home"
+    ]
+   },
+   {
+    "w": "mackintosh",
+    "pos": "noun",
+    "def": "A raincoat.",
+    "ex": "He buttoned his mackintosh against the rain.",
+    "say": "MAK-in-tosh",
+    "note": "Named after Charles Macintosh, a Scottish chemist who made waterproof cloth in the 1820s. The coat got an extra k.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "chesterfield",
+    "pos": "noun",
+    "def": "A sofa or couch.",
+    "ex": "We all squeezed onto the chesterfield to watch the game.",
+    "say": "CHES-ter-feeld",
+    "note": "Named after an Earl of Chesterfield; which one is not known. Many Canadians call any sofa a chesterfield.",
+    "themes": [
+     "home",
+     "canada"
+    ]
+   },
+   {
+    "w": "ritzy",
+    "pos": "adjective",
+    "def": "Fancy and expensive.",
+    "ex": "They stayed in a ritzy hotel.",
+    "say": "RIT-see",
+    "note": "From César Ritz, a Swiss hotel owner of the 1890s.",
+    "themes": [
+     "fancy"
+    ]
+   },
+   {
+    "w": "braggadocio",
+    "pos": "noun",
+    "def": "Loud, empty boasting.",
+    "ex": "The pirate's braggadocio fooled no one.",
+    "say": "brag-uh-DOH-see-oh",
+    "note": "From Braggadocchio, a boastful character in a 1590 English poem, The Faerie Queene.",
+    "themes": [
+     "character"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; every word's origin checked)",
+  "Online Etymology Dictionary (etymonline.com, facts only)",
+  "Canadian Oxford Dictionary (chesterfield, McIntosh)",
+  "Encyclopaedia Britannica online (biographies)",
+  "Canadian Encyclopedia (McIntosh apple, Alexander Graham Bell)"
+ ],
+ "notes": "Every origin story was checked in at least two sources. Where a story is told but not proven, the note says so (sandwich, silhouette, chesterfield). A Starter tier is included because several eponyms are everyday words for young children (sandwich, teddy bear, Zamboni); their definitions are simple and the person is named in the note. People from myths and stories (Mentor, Ceres, Scrooge, Pollyanna) count as eponyms too. Left out and logged: guillotine, shrapnel, lynch, derrick (G, Removed: named after killing or a hangman); Molotov cocktail (G, D, Removed); sadism, masochism, Lothario, Casanova, pander (S, Removed); nicotine (D, Removed); quisling (Removed: named after a Nazi collaborator); draconian (G, Your call: Draco's laws were famously cruel); tantalize (G, Your call: the myth of Tantalus is gruesome); maverick and Morse code (Your call: Samuel Maverick and Samuel Morse both defended or took part in slavery); Dewey Decimal (Your call: Melvil Dewey was forced out for harassing women and excluding Jewish people); poinsettia (Your call: Joel Poinsett, as US Secretary of War, carried out the forced removal of First Nations); pompadour (S, Your call: Madame de Pompadour was a king's mistress); Ponzi scheme (Your call: named after a swindler). Sequoia was left out because its link to Sequoyah, the Cherokee scholar, is widely told but not proven."
+}

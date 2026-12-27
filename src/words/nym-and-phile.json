@@ -1,0 +1,858 @@
+{
+ "id": "nym-and-phile",
+ "title": "Name Words (-nym) and Fans of Things (-phile)",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Names for Names (the -phile set is our own)",
+ "intro": "Two Greek word parts in one list. -nym comes from onyma, name: a synonym is a word with the same meaning, and a pseudonym is a false name. -phile comes from philos, loving: a bibliophile loves books. Learn the first part of the word and you can work out the rest!",
+ "tiers": {
+  "starter": [
+   {
+    "w": "name",
+    "pos": "noun",
+    "def": "The word that someone or something is called.",
+    "ex": "My dog's name is Biscuit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "nickname",
+    "pos": "noun",
+    "def": "A fun, short or friendly name used instead of a real name.",
+    "ex": "Robert's nickname is Bobby.",
+    "say": "",
+    "note": "From an eke name, an extra name.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "first name",
+    "pos": "noun",
+    "def": "The name chosen for you, said before your family name.",
+    "ex": "My first name is Aisha.",
+    "say": "",
+    "note": "Also called a given name.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "last name",
+    "pos": "noun",
+    "def": "Your family name.",
+    "ex": "Our last name is Tremblay.",
+    "say": "",
+    "note": "Tremblay is one of the most common last names in Quebec.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "middle name",
+    "pos": "noun",
+    "def": "A name between your first and last names.",
+    "ex": "My middle name is after my grandma.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "initials",
+    "pos": "noun",
+    "def": "The first letters of your names.",
+    "ex": "My initials are J. L. M.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names",
+     "writing"
+    ]
+   },
+   {
+    "w": "signature",
+    "pos": "noun",
+    "def": "Your name written your own special way.",
+    "ex": "Put your signature on the card.",
+    "say": "SIG-nuh-cher",
+    "note": "",
+    "themes": [
+     "names",
+     "writing"
+    ]
+   },
+   {
+    "w": "pet name",
+    "pos": "noun",
+    "def": "A loving name for someone.",
+    "ex": "Grandpa's pet name for me is Sunshine.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "title",
+    "pos": "noun",
+    "def": "A word before a name, such as Ms., Mr. or Dr.",
+    "ex": "Her title is Dr. because she is a doctor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "fan",
+    "pos": "noun",
+    "def": "Someone who likes a team, singer or hobby very much.",
+    "ex": "I am a big fan of the Blue Jays.",
+    "say": "",
+    "note": "Short for fanatic.",
+    "themes": [
+     "fans"
+    ]
+   },
+   {
+    "w": "bookworm",
+    "pos": "noun",
+    "def": "Someone who loves to read.",
+    "ex": "My sister is a bookworm who reads every night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "reading"
+    ]
+   },
+   {
+    "w": "collector",
+    "pos": "noun",
+    "def": "A person who gathers many things of one kind.",
+    "ex": "The stamp collector showed us her album.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "hobbies"
+    ]
+   },
+   {
+    "w": "hobby",
+    "pos": "noun",
+    "def": "Something you love to do in your free time.",
+    "ex": "My hobby is building model planes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "hobbies"
+    ]
+   },
+   {
+    "w": "favourite",
+    "pos": "adjective",
+    "def": "Liked the most.",
+    "ex": "Blue is my favourite colour.",
+    "say": "FAY-vrit",
+    "note": "",
+    "themes": [
+     "fans"
+    ]
+   },
+   {
+    "w": "cat person",
+    "pos": "noun",
+    "def": "Someone who loves cats.",
+    "ex": "Mom is a cat person; she has three.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "animals"
+    ]
+   },
+   {
+    "w": "dog person",
+    "pos": "noun",
+    "def": "Someone who loves dogs.",
+    "ex": "My uncle is a dog person and walks five dogs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "animals"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "synonym",
+    "pos": "noun",
+    "def": "A word that means the same, or almost the same, as another word.",
+    "ex": "Happy and glad are synonyms.",
+    "say": "SIN-uh-nim",
+    "note": "Greek syn, together, plus onyma, name.",
+    "themes": [
+     "-nym",
+     "writing"
+    ]
+   },
+   {
+    "w": "antonym",
+    "pos": "noun",
+    "def": "A word that means the opposite of another word.",
+    "ex": "Hot is an antonym of cold.",
+    "say": "AN-tuh-nim",
+    "note": "Greek anti, against.",
+    "themes": [
+     "-nym",
+     "writing"
+    ]
+   },
+   {
+    "w": "homonym",
+    "pos": "noun",
+    "def": "A word spelled or sounded the same as another but with a different meaning.",
+    "ex": "Bear (the animal) and bear (to carry) are homonyms.",
+    "say": "HOM-uh-nim",
+    "note": "Greek homos, same.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "acronym",
+    "pos": "noun",
+    "def": "A word made from the first letters of other words.",
+    "ex": "Scuba is an acronym for self-contained underwater breathing apparatus.",
+    "say": "AK-ruh-nim",
+    "note": "Greek akros, tip.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "pseudonym",
+    "pos": "noun",
+    "def": "A made-up name an author uses instead of their real name.",
+    "ex": "Dr. Seuss was the pseudonym of Theodor Geisel.",
+    "say": "SOO-duh-nim",
+    "note": "Greek pseudes, false.",
+    "themes": [
+     "-nym",
+     "writing"
+    ]
+   },
+   {
+    "w": "pen name",
+    "pos": "noun",
+    "def": "A made-up name used by a writer.",
+    "ex": "Mark Twain was the pen name of Samuel Clemens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names",
+     "writing"
+    ]
+   },
+   {
+    "w": "surname",
+    "pos": "noun",
+    "def": "A family name; a last name.",
+    "ex": "Smith is a common surname in Canada.",
+    "say": "SUR-name",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "alias",
+    "pos": "noun",
+    "def": "A false name, often used to hide who someone is.",
+    "ex": "The spy used an alias at the hotel.",
+    "say": "AY-lee-us",
+    "note": "Latin for at another time, or otherwise.",
+    "themes": [
+     "names",
+     "mystery"
+    ]
+   },
+   {
+    "w": "anonymous",
+    "pos": "adjective",
+    "def": "With no name given; unknown.",
+    "ex": "An anonymous donor gave the library 500 books.",
+    "say": "uh-NON-ih-mus",
+    "note": "Greek an-, without, plus onyma, name.",
+    "themes": [
+     "-nym"
+    ]
+   },
+   {
+    "w": "namesake",
+    "pos": "noun",
+    "def": "A person or thing named after someone else.",
+    "ex": "My baby brother is my grandfather's namesake.",
+    "say": "NAME-sake",
+    "note": "",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "bibliophile",
+    "pos": "noun",
+    "def": "A person who loves books.",
+    "ex": "The bibliophile had books stacked on every chair.",
+    "say": "BIB-lee-uh-file",
+    "note": "Greek biblion, book.",
+    "themes": [
+     "-phile",
+     "reading"
+    ]
+   },
+   {
+    "w": "logophile",
+    "pos": "noun",
+    "def": "A person who loves words.",
+    "ex": "Every logophile will enjoy this list!",
+    "say": "LOG-uh-file",
+    "note": "Greek logos, word.",
+    "themes": [
+     "-phile",
+     "words"
+    ]
+   },
+   {
+    "w": "Francophile",
+    "pos": "noun",
+    "def": "A person who loves France or French culture.",
+    "ex": "The Francophile spent her summer in Quebec City and Paris.",
+    "say": "FRANK-uh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "languages"
+    ]
+   },
+   {
+    "w": "Anglophile",
+    "pos": "noun",
+    "def": "A person who loves England or English culture.",
+    "ex": "The Anglophile drank tea at four every day.",
+    "say": "ANG-gluh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "languages"
+    ]
+   },
+   {
+    "w": "cinephile",
+    "pos": "noun",
+    "def": "A person who loves films.",
+    "ex": "The cinephile went to every show at the film festival.",
+    "say": "SIN-uh-file",
+    "note": "From cinema.",
+    "themes": [
+     "-phile",
+     "movies"
+    ]
+   },
+   {
+    "w": "technophile",
+    "pos": "noun",
+    "def": "A person who loves new technology.",
+    "ex": "The technophile lined up for the newest phone.",
+    "say": "TEK-nuh-file",
+    "note": "The opposite of a technophobe.",
+    "themes": [
+     "-phile",
+     "computers"
+    ]
+   },
+   {
+    "w": "audiophile",
+    "pos": "noun",
+    "def": "A person who loves high-quality sound.",
+    "ex": "The audiophile built his own speakers.",
+    "say": "AW-dee-oh-file",
+    "note": "Latin audire, to hear.",
+    "themes": [
+     "-phile",
+     "music"
+    ]
+   },
+   {
+    "w": "philosopher",
+    "pos": "noun",
+    "def": "A person who thinks deeply about big questions, like what is true and what is fair.",
+    "ex": "The philosopher asked, \"What makes a good friend?\"",
+    "say": "fih-LOS-uh-fer",
+    "note": "Greek for lover of wisdom.",
+    "themes": [
+     "-phile",
+     "thinking"
+    ]
+   },
+   {
+    "w": "philharmonic",
+    "pos": "adjective",
+    "def": "Loving music; used in the names of orchestras.",
+    "ex": "We heard the Calgary Philharmonic Orchestra.",
+    "say": "fil-har-MON-ik",
+    "note": "Greek philos, loving, plus harmonia, harmony.",
+    "themes": [
+     "-phile",
+     "music"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "eponym",
+    "pos": "noun",
+    "def": "A person whose name is given to something, or the word made from it.",
+    "ex": "The Earl of Sandwich is the eponym of the sandwich.",
+    "say": "EP-uh-nim",
+    "note": "Greek epi, upon.",
+    "themes": [
+     "-nym"
+    ]
+   },
+   {
+    "w": "toponym",
+    "pos": "noun",
+    "def": "A place name.",
+    "ex": "Many Canadian toponyms come from Indigenous languages.",
+    "say": "TOP-uh-nim",
+    "note": "Greek topos, place.",
+    "themes": [
+     "-nym",
+     "place names",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "demonym",
+    "pos": "noun",
+    "def": "A name for the people who live in a place.",
+    "ex": "Haligonian is the demonym for someone from Halifax.",
+    "say": "DEM-uh-nim",
+    "note": "Greek demos, people. Other Canadian demonyms: Manitoban, Edmontonian, Newfoundlander.",
+    "themes": [
+     "-nym",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "patronymic",
+    "pos": "noun",
+    "def": "A name taken from a father's name.",
+    "ex": "Johnson, son of John, is a patronymic.",
+    "say": "pat-ruh-NIM-ik",
+    "note": "Greek pater, father. In Iceland most people still use patronymics.",
+    "themes": [
+     "-nym",
+     "families"
+    ]
+   },
+   {
+    "w": "retronym",
+    "pos": "noun",
+    "def": "A new name for an old thing, needed because a newer kind came along.",
+    "ex": "Landline is a retronym coined after cellphones appeared.",
+    "say": "RET-ruh-nim",
+    "note": "Latin retro, backward. Made popular by William Safire in 1980.",
+    "themes": [
+     "-nym"
+    ]
+   },
+   {
+    "w": "heteronym",
+    "pos": "noun",
+    "def": "A word spelled like another but said differently, with a different meaning.",
+    "ex": "Wind (a breeze) and wind (to turn) are heteronyms.",
+    "say": "HET-er-uh-nim",
+    "note": "Greek heteros, other.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "capitonym",
+    "pos": "noun",
+    "def": "A word whose meaning changes when it has a capital letter.",
+    "ex": "Polish and polish are capitonyms.",
+    "say": "kuh-PIT-uh-nim",
+    "note": "Latin caput, head.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "exonym",
+    "pos": "noun",
+    "def": "A name for a place or people used by outsiders.",
+    "ex": "Germany is the English exonym for Deutschland.",
+    "say": "EK-suh-nim",
+    "note": "Greek exo, outside.",
+    "themes": [
+     "-nym",
+     "place names"
+    ]
+   },
+   {
+    "w": "endonym",
+    "pos": "noun",
+    "def": "The name a people or place uses for itself.",
+    "ex": "Inuit is an endonym meaning the people.",
+    "say": "EN-duh-nim",
+    "note": "Greek endon, within.",
+    "themes": [
+     "-nym",
+     "place names"
+    ]
+   },
+   {
+    "w": "metonym",
+    "pos": "noun",
+    "def": "A word used for something closely linked to it.",
+    "ex": "\"Ottawa\" is a metonym for Canada's federal government.",
+    "say": "MET-uh-nim",
+    "note": "Greek meta, change.",
+    "themes": [
+     "-nym",
+     "writing"
+    ]
+   },
+   {
+    "w": "cryptonym",
+    "pos": "noun",
+    "def": "A code name.",
+    "ex": "Operation Overlord was a cryptonym.",
+    "say": "KRIP-tuh-nim",
+    "note": "Greek kryptos, hidden.",
+    "themes": [
+     "-nym",
+     "mystery"
+    ]
+   },
+   {
+    "w": "philanthropist",
+    "pos": "noun",
+    "def": "A person who gives money or time to help others.",
+    "ex": "The philanthropist paid for the new community centre.",
+    "say": "fih-LAN-thruh-pist",
+    "note": "Greek for lover of people.",
+    "themes": [
+     "-phile",
+     "citizenship"
+    ]
+   },
+   {
+    "w": "philology",
+    "pos": "noun",
+    "def": "The study of the history of languages.",
+    "ex": "J. R. R. Tolkien was a professor of philology.",
+    "say": "fih-LOL-uh-jee",
+    "note": "Greek for love of words.",
+    "themes": [
+     "-phile",
+     "languages"
+    ]
+   },
+   {
+    "w": "ailurophile",
+    "pos": "noun",
+    "def": "A person who loves cats.",
+    "ex": "The ailurophile had cat pictures on every wall.",
+    "say": "eye-LOOR-uh-file",
+    "note": "Greek ailouros, cat.",
+    "themes": [
+     "-phile",
+     "animals"
+    ]
+   },
+   {
+    "w": "cynophile",
+    "pos": "noun",
+    "def": "A person who loves dogs.",
+    "ex": "The cynophile volunteered at the animal shelter.",
+    "say": "SY-nuh-file",
+    "note": "Greek kyon, dog.",
+    "themes": [
+     "-phile",
+     "animals"
+    ]
+   },
+   {
+    "w": "hippophile",
+    "pos": "noun",
+    "def": "A person who loves horses.",
+    "ex": "The hippophile rode every day at the stables.",
+    "say": "HIP-uh-file",
+    "note": "Greek hippos, horse.",
+    "themes": [
+     "-phile",
+     "animals"
+    ]
+   },
+   {
+    "w": "xenophile",
+    "pos": "noun",
+    "def": "A person who loves foreign people, places and things.",
+    "ex": "The xenophile tried food from every country.",
+    "say": "ZEN-uh-file",
+    "note": "Greek xenos, stranger. The opposite of a xenophobe.",
+    "themes": [
+     "-phile"
+    ]
+   },
+   {
+    "w": "hydrophilic",
+    "pos": "adjective",
+    "def": "Attracted to water; mixing easily with water.",
+    "ex": "Sugar is hydrophilic, so it dissolves in tea.",
+    "say": "hy-druh-FIL-ik",
+    "note": "Greek hydor, water.",
+    "themes": [
+     "-phile",
+     "science"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "aptronym",
+    "pos": "noun",
+    "def": "A name that suits its owner's job.",
+    "ex": "A baker named Mr. Bunn has an aptronym.",
+    "say": "AP-truh-nim",
+    "note": "Made from apt plus -onym; credited to the writer Franklin P. Adams.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "inaptronym",
+    "pos": "noun",
+    "def": "A name that does not suit its owner's job at all.",
+    "ex": "A lifeguard named Mr. Sinker has an inaptronym.",
+    "say": "in-AP-truh-nim",
+    "note": "",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "charactonym",
+    "pos": "noun",
+    "def": "A character's name that hints at their personality.",
+    "ex": "Scrooge is a charactonym for a stingy man.",
+    "say": "kuh-RAK-tuh-nim",
+    "note": "Charles Dickens loved them.",
+    "themes": [
+     "-nym",
+     "writing",
+     "stories"
+    ]
+   },
+   {
+    "w": "hypocorism",
+    "pos": "noun",
+    "def": "A pet name or short, friendly form of a name.",
+    "ex": "Billy is a hypocorism for William.",
+    "say": "hy-POK-uh-riz-um",
+    "note": "Greek for to talk like a child.",
+    "themes": [
+     "-nym",
+     "names"
+    ]
+   },
+   {
+    "w": "tautonym",
+    "pos": "noun",
+    "def": "A scientific name in which both parts are the same.",
+    "ex": "Bison bison is a tautonym.",
+    "say": "TAW-tuh-nim",
+    "note": "Greek tauto, the same. Also Vulpes vulpes, the red fox.",
+    "themes": [
+     "-nym",
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "numeronym",
+    "pos": "noun",
+    "def": "A word shortened with numbers.",
+    "ex": "K9, for canine, is a numeronym.",
+    "say": "NOO-mer-uh-nim",
+    "note": "Programmers write i18n for internationalization.",
+    "themes": [
+     "-nym",
+     "word play"
+    ]
+   },
+   {
+    "w": "mononym",
+    "pos": "noun",
+    "def": "A one-word name that a person is known by.",
+    "ex": "Michelangelo is famous by a mononym.",
+    "say": "MON-uh-nim",
+    "note": "Greek monos, one.",
+    "themes": [
+     "-nym",
+     "names"
+    ]
+   },
+   {
+    "w": "nom de plume",
+    "pos": "noun",
+    "def": "A pen name.",
+    "ex": "George Eliot was the nom de plume of Mary Ann Evans.",
+    "say": "nom-duh-PLOOM",
+    "note": "Made in English from French words meaning name of the feather (quill pen).",
+    "themes": [
+     "names",
+     "writing",
+     "French"
+    ]
+   },
+   {
+    "w": "arctophile",
+    "pos": "noun",
+    "def": "A person who loves or collects teddy bears.",
+    "ex": "The arctophile owned over 300 teddy bears.",
+    "say": "ARK-tuh-file",
+    "note": "Greek arktos, bear.",
+    "themes": [
+     "-phile",
+     "toys"
+    ]
+   },
+   {
+    "w": "pluviophile",
+    "pos": "noun",
+    "def": "A person who loves rain.",
+    "ex": "The pluviophile danced in the downpour.",
+    "say": "PLOO-vee-uh-file",
+    "note": "Latin pluvia, rain. A new word of the Internet age, not yet in most dictionaries.",
+    "themes": [
+     "-phile",
+     "weather"
+    ]
+   },
+   {
+    "w": "chionophile",
+    "pos": "noun",
+    "def": "A living thing that thrives in snow; also, a snow lover.",
+    "ex": "Every Canadian skier is a chionophile.",
+    "say": "ky-ON-uh-file",
+    "note": "Greek chion, snow. Scientists use it for snow-loving plants and animals.",
+    "themes": [
+     "-phile",
+     "winter",
+     "Canadian"
+    ]
+   },
+   {
+    "w": "heliophile",
+    "pos": "noun",
+    "def": "A plant, animal or person that loves the sun.",
+    "ex": "Sunflowers are heliophiles.",
+    "say": "HEE-lee-uh-file",
+    "note": "Greek helios, sun.",
+    "themes": [
+     "-phile",
+     "science"
+    ]
+   },
+   {
+    "w": "turophile",
+    "pos": "noun",
+    "def": "A person who loves cheese.",
+    "ex": "The turophile tasted every cheese at the market.",
+    "say": "TOOR-uh-file",
+    "note": "Greek tyros, cheese. Coined about 1938.",
+    "themes": [
+     "-phile",
+     "food"
+    ]
+   },
+   {
+    "w": "nyctophile",
+    "pos": "noun",
+    "def": "A person who loves the night.",
+    "ex": "The nyctophile stargazed until dawn.",
+    "say": "NIK-tuh-file",
+    "note": "Greek nyx, night. A new Internet-age word, not yet in most dictionaries.",
+    "themes": [
+     "-phile",
+     "night"
+    ]
+   },
+   {
+    "w": "anthophilous",
+    "pos": "adjective",
+    "def": "Loving flowers; feeding on flowers.",
+    "ex": "Bees are anthophilous insects.",
+    "say": "an-THOF-ih-lus",
+    "note": "Greek anthos, flower. In Webster (1913).",
+    "themes": [
+     "-phile",
+     "insects",
+     "science"
+    ]
+   },
+   {
+    "w": "philomath",
+    "pos": "noun",
+    "def": "A lover of learning.",
+    "ex": "The philomath studied stars, birds and history.",
+    "say": "FIL-uh-math",
+    "note": "Greek manthanein, to learn. In Webster (1913).",
+    "themes": [
+     "-phile",
+     "learning"
+    ]
+   },
+   {
+    "w": "philhellene",
+    "pos": "noun",
+    "def": "A lover of Greece and Greek culture.",
+    "ex": "The poet Lord Byron was a famous philhellene.",
+    "say": "fil-HEL-een",
+    "note": "Greek Hellen, a Greek.",
+    "themes": [
+     "-phile",
+     "history"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Liddell and Scott Greek Lexicon (Greek roots)",
+  "Webster's Revised Unabridged Dictionary (1913; philomath, anthophilous, hypocorism)",
+  "Canadian Oxford Dictionary (demonyms, Francophile)",
+  "William Safire, On Language columns (retronym)"
+ ],
+ "notes": "The Starter tier uses plain name words and plain words for fans, so K-2 classes can join in. About 29 of the 70 words are name words that could be on the Phrontistery Names for Names glossary; many of these (synonym, antonym, homonym, acronym) are school words the glossary may not list, so the real overlap is probably well under a third. The -phile words are a clean, hand-picked set, as the plan asks. Pluviophile and nyctophile are new words of the Internet age, found in Wiktionary and word blogs but not yet in most dictionaries; their notes say so. Selenophile was not used because in science it names a plant that takes up selenium, not a Moon lover. Left out and logged: pedophile, zoophile, necrophile (S, Removed); oenophile (D, Removed); dendrophile (S, Your call: harmless as tree lover, but its -philia form has an adult meaning); necronym (G, Your call)."
+}

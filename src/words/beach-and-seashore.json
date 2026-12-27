@@ -1,0 +1,928 @@
+{
+ "id": "beach-and-seashore",
+ "title": "At the Beach and the Seashore",
+ "shelf": "A",
+ "inspiredBy": "our own",
+ "intro": "Canada has the longest coastline in the world, on three oceans. Here are words for sand, waves, tide pools and the creatures that live where the land meets the sea, from sandcastle to spindrift.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "beach",
+    "pos": "noun",
+    "def": "Sandy or stony land beside the sea or a lake.",
+    "ex": "We spent the whole day at the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "sand",
+    "pos": "noun",
+    "def": "Tiny bits of rock that cover a beach.",
+    "ex": "The sand was warm under my feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "sea",
+    "pos": "noun",
+    "def": "The big salty water that covers much of Earth.",
+    "ex": "We watched boats sail on the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "wave",
+    "pos": "noun",
+    "def": "A moving bump of water that rolls toward the shore.",
+    "ex": "A big wave knocked over my sandcastle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "shell",
+    "pos": "noun",
+    "def": "The hard outside covering of a sea animal.",
+    "ex": "I found a pink shell by the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "crab",
+    "pos": "noun",
+    "def": "A sea animal with a hard shell and big claws that walks sideways.",
+    "ex": "A little crab hid under a rock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "fish",
+    "pos": "noun",
+    "def": "An animal with fins and scales that lives in water.",
+    "ex": "A silver fish swam past my legs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "pail",
+    "pos": "noun",
+    "def": "A bucket with a handle.",
+    "ex": "I filled my pail with wet sand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ]
+   },
+   {
+    "w": "shovel",
+    "pos": "noun",
+    "def": "A tool with a scoop for digging.",
+    "ex": "I dug a hole with my red shovel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "toys"
+    ]
+   },
+   {
+    "w": "sandcastle",
+    "pos": "noun",
+    "def": "A castle you build out of wet sand.",
+    "ex": "Our sandcastle had four towers and a moat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "castle",
+     "play"
+    ]
+   },
+   {
+    "w": "swim",
+    "pos": "verb",
+    "def": "To move through water using your arms and legs.",
+    "ex": "I can swim to the dock and back.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ways to move"
+    ]
+   },
+   {
+    "w": "towel",
+    "pos": "noun",
+    "def": "A big soft cloth for drying off.",
+    "ex": "Lie on your towel in the sun.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "sunscreen",
+    "pos": "noun",
+    "def": "A cream that protects your skin from sunburn.",
+    "ex": "Put on sunscreen before you play outside.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety"
+    ]
+   },
+   {
+    "w": "seagull",
+    "pos": "noun",
+    "def": "A grey and white bird that lives by the sea.",
+    "ex": "A seagull grabbed my sandwich crust.",
+    "say": "",
+    "note": "Scientists just say gull, since many live far from the sea.",
+    "themes": [
+     "birds"
+    ]
+   },
+   {
+    "w": "boat",
+    "pos": "noun",
+    "def": "Something that floats and carries people on water.",
+    "ex": "A fishing boat came into the harbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "boats"
+    ]
+   },
+   {
+    "w": "rock",
+    "pos": "noun",
+    "def": "A hard piece of stone.",
+    "ex": "We climbed on the big rocks by the shore.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "starfish",
+    "pos": "noun",
+    "def": "A sea animal shaped like a star.",
+    "ex": "A purple starfish clung to the rock.",
+    "say": "",
+    "note": "Scientists call it a sea star, since it is not a fish.",
+    "themes": [
+     "animals",
+     "shapes"
+    ]
+   },
+   {
+    "w": "splash",
+    "pos": "verb",
+    "def": "To make water fly up in drops.",
+    "ex": "We splashed in the shallow water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sounds"
+    ]
+   },
+   {
+    "w": "lighthouse",
+    "pos": "noun",
+    "def": "A tall tower with a bright light that warns ships.",
+    "ex": "The lighthouse at Peggy's Cove is white and red.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "Canada"
+    ]
+   },
+   {
+    "w": "kite",
+    "pos": "noun",
+    "def": "A light frame covered in cloth that flies on a string.",
+    "ex": "The wind lifted my kite high over the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "tide",
+    "pos": "noun",
+    "def": "The daily rise and fall of the sea along the shore.",
+    "ex": "At low tide we walked out on the sandbar.",
+    "say": "",
+    "note": "The Bay of Fundy has the highest tides in the world, up to about 16 metres.",
+    "themes": [
+     "water",
+     "Canada"
+    ]
+   },
+   {
+    "w": "tide pool",
+    "pos": "noun",
+    "def": "A pool of seawater left in the rocks when the tide goes out.",
+    "ex": "We found sea anemones in a tide pool.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "shore",
+    "pos": "noun",
+    "def": "The land along the edge of a sea or lake.",
+    "ex": "We walked along the shore collecting sea glass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "coast",
+    "pos": "noun",
+    "def": "The land next to the sea.",
+    "ex": "We drove along the coast of Newfoundland.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ]
+   },
+   {
+    "w": "dune",
+    "pos": "noun",
+    "def": "A hill of sand piled up by the wind.",
+    "ex": "Sand dunes line the beaches of Prince Edward Island.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "seaweed",
+    "pos": "noun",
+    "def": "Plant-like living things that grow in the sea.",
+    "ex": "Slippery seaweed covered the rocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "kelp",
+    "pos": "noun",
+    "def": "A large brown seaweed that can grow very tall.",
+    "ex": "Sea otters wrap themselves in kelp to sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "jellyfish",
+    "pos": "noun",
+    "def": "A soft, see-through sea animal with trailing tentacles.",
+    "ex": "Do not touch a jellyfish, even on the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "sea anemone",
+    "pos": "noun",
+    "def": "A soft sea animal with waving tentacles, like a flower.",
+    "ex": "The sea anemone closed up when I touched it gently.",
+    "say": "uh-NEM-uh-nee",
+    "note": "Named after the anemone flower.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "sea urchin",
+    "pos": "noun",
+    "def": "A small round sea animal covered in spines.",
+    "ex": "A purple sea urchin sat in the tide pool.",
+    "say": "",
+    "note": "Urchin is an old word for a hedgehog.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "barnacle",
+    "pos": "noun",
+    "def": "A small shellfish that glues itself to rocks and boats.",
+    "ex": "Barnacles covered the bottom of the dock.",
+    "say": "BAR-nuh-kul",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "mussel",
+    "pos": "noun",
+    "def": "A shellfish with a long dark-blue shell.",
+    "ex": "Mussels clung to the rocks in clusters.",
+    "say": "MUS-ul",
+    "note": "Sounds like muscle.",
+    "themes": [
+     "animals",
+     "food"
+    ]
+   },
+   {
+    "w": "clam",
+    "pos": "noun",
+    "def": "A shellfish with two shells that close tightly.",
+    "ex": "We dug for clams at low tide.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "food"
+    ]
+   },
+   {
+    "w": "lobster",
+    "pos": "noun",
+    "def": "A sea animal with a hard shell, long feelers and big claws.",
+    "ex": "Lobster boats leave the wharf before sunrise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "Canada"
+    ]
+   },
+   {
+    "w": "pebble",
+    "pos": "noun",
+    "def": "A small, smooth stone.",
+    "ex": "I skipped a flat pebble across the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "driftwood",
+    "pos": "noun",
+    "def": "Wood washed up on the shore by the sea.",
+    "ex": "We built a fort from driftwood.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "sea glass",
+    "pos": "noun",
+    "def": "Bits of broken glass worn smooth and frosty by waves.",
+    "ex": "She keeps her green sea glass in a jar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "colours"
+    ]
+   },
+   {
+    "w": "lifeguard",
+    "pos": "noun",
+    "def": "A person who watches swimmers and rescues them if needed.",
+    "ex": "The lifeguard blew her whistle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "safety"
+    ]
+   },
+   {
+    "w": "snorkel",
+    "pos": "noun",
+    "def": "A bent tube that lets you breathe with your face underwater.",
+    "ex": "With a snorkel and mask I watched the fish.",
+    "say": "",
+    "note": "From German Schnorchel, a breathing tube used on submarines.",
+    "themes": []
+   },
+   {
+    "w": "harbour",
+    "pos": "noun",
+    "def": "A sheltered place where boats can stay safely.",
+    "ex": "Fishing boats rocked gently in the harbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "boats"
+    ]
+   },
+   {
+    "w": "wharf",
+    "pos": "noun",
+    "def": "A platform built along the shore where boats load and unload.",
+    "ex": "We bought fresh fish at the wharf.",
+    "say": "WORF",
+    "note": "",
+    "themes": [
+     "boats",
+     "Canada"
+    ]
+   },
+   {
+    "w": "cove",
+    "pos": "noun",
+    "def": "A small, sheltered bay.",
+    "ex": "We anchored in a quiet cove.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "intertidal zone",
+    "pos": "noun",
+    "def": "The strip of shore covered at high tide and uncovered at low tide.",
+    "ex": "Sea stars and mussels live in the intertidal zone.",
+    "say": "in-ter-TY-dul",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "erosion",
+    "pos": "noun",
+    "def": "The slow wearing away of land by water, wind or ice.",
+    "ex": "Erosion is eating away the red cliffs of PEI.",
+    "say": "ih-ROH-zhun",
+    "note": "",
+    "themes": [
+     "science",
+     "land"
+    ]
+   },
+   {
+    "w": "estuary",
+    "pos": "noun",
+    "def": "The wide mouth of a river where fresh water meets the sea.",
+    "ex": "The St. Lawrence estuary is home to beluga whales.",
+    "say": "ES-choo-air-ee",
+    "note": "",
+    "themes": [
+     "water",
+     "Canada"
+    ]
+   },
+   {
+    "w": "lagoon",
+    "pos": "noun",
+    "def": "A shallow body of salt water cut off from the sea by a sandbar or reef.",
+    "ex": "The calm lagoon was perfect for kayaking.",
+    "say": "luh-GOON",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "headland",
+    "pos": "noun",
+    "def": "A high point of land that sticks out into the sea.",
+    "ex": "A lighthouse stood on the rocky headland.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "sandbar",
+    "pos": "noun",
+    "def": "A long ridge of sand in shallow water.",
+    "ex": "At low tide the sandbar joined the island to the shore.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "undertow",
+    "pos": "noun",
+    "def": "A strong current under the surface that pulls water back out to sea.",
+    "ex": "The lifeguard warned us about the undertow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety",
+     "water"
+    ]
+   },
+   {
+    "w": "rip current",
+    "pos": "noun",
+    "def": "A narrow, fast current flowing straight out from the shore.",
+    "ex": "If caught in a rip current, swim parallel to the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety",
+     "water"
+    ]
+   },
+   {
+    "w": "breakwater",
+    "pos": "noun",
+    "def": "A wall built out into the sea to protect a harbour from waves.",
+    "ex": "Waves crashed against the breakwater.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "salinity",
+    "pos": "noun",
+    "def": "How salty water is.",
+    "ex": "The salinity of the ocean is higher than that of the estuary.",
+    "say": "suh-LIN-ih-tee",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "mollusc",
+    "pos": "noun",
+    "def": "A soft-bodied animal, often with a shell, such as a snail, clam or octopus.",
+    "ex": "A scallop is a mollusc that swims by clapping its shells.",
+    "say": "MOL-usk",
+    "note": "Also spelled mollusk.",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "crustacean",
+    "pos": "noun",
+    "def": "An animal with a hard outer shell and jointed legs, such as a crab or lobster.",
+    "ex": "Barnacles are crustaceans, related to crabs.",
+    "say": "krus-TAY-shun",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "plankton",
+    "pos": "noun",
+    "def": "Tiny plants and animals that drift in the sea.",
+    "ex": "Huge whales eat tiny plankton.",
+    "say": "PLANK-tun",
+    "note": "From Greek for drifter.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "bioluminescence",
+    "pos": "noun",
+    "def": "Light made by living things such as some plankton and jellyfish.",
+    "ex": "The waves sparkled blue with bioluminescence.",
+    "say": "by-oh-loo-mih-NES-ens",
+    "note": "",
+    "themes": [
+     "science",
+     "colours"
+    ]
+   },
+   {
+    "w": "archipelago",
+    "pos": "noun",
+    "def": "A group of islands.",
+    "ex": "Haida Gwaii is an archipelago off the coast of British Columbia.",
+    "say": "ar-kih-PEL-uh-goh",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ]
+   },
+   {
+    "w": "sea stack",
+    "pos": "noun",
+    "def": "A tall pillar of rock standing in the sea, cut off from the cliff by waves.",
+    "ex": "The Hopewell Rocks are sea stacks shaped like flowerpots.",
+    "say": "",
+    "note": "The Hopewell Rocks are in New Brunswick, on the Bay of Fundy.",
+    "themes": [
+     "rocks",
+     "Canada"
+    ]
+   },
+   {
+    "w": "littoral",
+    "pos": "adjective",
+    "def": "On or near the shore.",
+    "ex": "Littoral plants can live in salt spray.",
+    "say": "LIT-er-ul",
+    "note": "Do not mix it up with literal.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "riptide",
+    "pos": "noun",
+    "def": "Rough water where tides or currents meet; often used to mean a rip current.",
+    "ex": "Red flags warned swimmers of a riptide.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety",
+     "water"
+    ]
+   },
+   {
+    "w": "tsunami",
+    "pos": "noun",
+    "def": "A huge sea wave caused by an earthquake or landslide under the ocean.",
+    "ex": "Signs on the BC coast show tsunami escape routes.",
+    "say": "tsoo-NAH-mee",
+    "note": "Japanese for harbour wave.",
+    "themes": [
+     "weather",
+     "science"
+    ]
+   },
+   {
+    "w": "sewage",
+    "pos": "noun",
+    "def": "Dirty water from toilets and drains, carried away in pipes to be cleaned.",
+    "ex": "The beach was closed after heavy rain washed sewage into the bay.",
+    "say": "SOO-ij",
+    "note": "",
+    "themes": [
+     "environment"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "spindrift",
+    "pos": "noun",
+    "def": "Spray blown from the tops of waves.",
+    "ex": "Spindrift stung our faces on the ferry deck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather",
+     "water"
+    ]
+   },
+   {
+    "w": "spume",
+    "pos": "noun",
+    "def": "Foam or froth on the sea.",
+    "ex": "The rocks were white with spume.",
+    "say": "SPYOOM",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "flotsam",
+    "pos": "noun",
+    "def": "Wreckage or goods found floating on the sea.",
+    "ex": "We found flotsam from an old ship on the shore.",
+    "say": "FLOT-sum",
+    "note": "Flotsam and jetsam is still used to mean odds and ends.",
+    "themes": [
+     "pirates"
+    ]
+   },
+   {
+    "w": "jetsam",
+    "pos": "noun",
+    "def": "Goods thrown overboard to lighten a ship, often washed ashore.",
+    "ex": "Barrels of jetsam bobbed in the waves.",
+    "say": "JET-sum",
+    "note": "",
+    "themes": [
+     "pirates"
+    ]
+   },
+   {
+    "w": "strand",
+    "pos": "noun",
+    "def": "An old word for a beach or shore.",
+    "ex": "They walked the strand at sunset.",
+    "say": "",
+    "note": "To be stranded first meant to be stuck on the shore.",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "shingle",
+    "pos": "noun",
+    "def": "A beach of small, round pebbles instead of sand.",
+    "ex": "The shingle crunched under our feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "wrack",
+    "pos": "noun",
+    "def": "Seaweed washed up on the shore.",
+    "ex": "The beach was edged with a line of wrack.",
+    "say": "RAK",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "wrackline",
+    "pos": "noun",
+    "def": "The line of seaweed and shells left at the high-tide mark.",
+    "ex": "Sandpipers hunted along the wrackline.",
+    "say": "RAK-line",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "mermaid's purse",
+    "pos": "noun",
+    "def": "The empty egg case of a skate, often found on beaches.",
+    "ex": "I found a mermaid's purse with four curly corners.",
+    "say": "",
+    "note": "Skates are flat fish related to sharks.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "sand dollar",
+    "pos": "noun",
+    "def": "A flat, round sea animal whose white skeleton is found on beaches.",
+    "ex": "We found a sand dollar with a star on top.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "shapes"
+    ]
+   },
+   {
+    "w": "periwinkle",
+    "pos": "noun",
+    "def": "A small sea snail with a spiral shell.",
+    "ex": "Periwinkles slid slowly across the wet rock.",
+    "say": "PAIR-ee-wink-ul",
+    "note": "Also the name of a blue-violet flower and colour.",
+    "themes": [
+     "animals",
+     "colours"
+    ]
+   },
+   {
+    "w": "whelk",
+    "pos": "noun",
+    "def": "A large sea snail with a pointed spiral shell.",
+    "ex": "She held the whelk shell to her ear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "limpet",
+    "pos": "noun",
+    "def": "A sea snail with a cone-shaped shell that clings tightly to rocks.",
+    "ex": "He clung to his mother like a limpet.",
+    "say": "",
+    "note": "To cling like a limpet means to hold on and not let go.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "dulse",
+    "pos": "noun",
+    "def": "A red seaweed that people dry and eat as a salty snack.",
+    "ex": "At the Saint John market we tried a bag of dulse.",
+    "say": "DULS",
+    "note": "A favourite snack in New Brunswick and Nova Scotia.",
+    "themes": [
+     "food",
+     "Canada",
+     "plants"
+    ]
+   },
+   {
+    "w": "aboiteau",
+    "pos": "noun",
+    "def": "A dike with a one-way gate that lets river water out but keeps the tide from flooding fields.",
+    "ex": "The Acadians built aboiteaux to farm the salt marshes.",
+    "say": "ah-bwah-TOH",
+    "note": "An Acadian French word. The plural is aboiteaux.",
+    "themes": [
+     "Canada",
+     "history",
+     "farm"
+    ]
+   },
+   {
+    "w": "tombolo",
+    "pos": "noun",
+    "def": "A strip of sand or gravel that joins an island to the mainland.",
+    "ex": "At low tide you can walk the tombolo to the island.",
+    "say": "TOM-buh-loh",
+    "note": "From Italian.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "thalassic",
+    "pos": "adjective",
+    "def": "Having to do with the sea.",
+    "ex": "The poet wrote a thalassic ode to the Atlantic.",
+    "say": "thuh-LAS-ik",
+    "note": "From Thalassa, the Greek word for sea.",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "briny",
+    "pos": "noun",
+    "def": "An old, jokey name for the sea.",
+    "ex": "\"Let's take a dip in the briny!\" said Grandpa.",
+    "say": "BRY-nee",
+    "note": "Brine is very salty water.",
+    "themes": [
+     "water"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Canadian Oxford Dictionary",
+  "Fisheries and Oceans Canada (Bay of Fundy tides, intertidal life)",
+  "Dictionary of Canadianisms on Historical Principles (DCHP-2; aboiteau, dulse)",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Wiktionary (fact checks only)"
+ ],
+ "notes": "No Phrontistery glossary covers the seashore (a few words such as littoral and thalassic may be in its A-Z dictionary), so overlap is under 5%. Left out and logged: bikini, swimsuit-type words and nude beach (S, Removed); sewage, outfall (B, Removed); shark attack (G, Removed); Portuguese man o' war kept out (Your call: harmless, but stings badly and the name is military). Starfish and seagull are kept as everyday words, with notes on the scientific names. Bay of Fundy tide height is the commonly given maximum (about 16 metres at Burntcoat Head). Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: sewage."
+}

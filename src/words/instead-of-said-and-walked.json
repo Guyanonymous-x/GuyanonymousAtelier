@@ -1,0 +1,1025 @@
+{
+ "id": "instead-of-said-and-walked",
+ "title": "Instead of \"Said\" and \"Walked\"",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "\"Said\" and \"walked\" are fine words, but they do not tell us much. Swap them for one of these to show HOW someone spoke or moved.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "asked",
+    "pos": "verb",
+    "def": "Said a question.",
+    "ex": "\"Can I play?\" asked Ben.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "answered",
+    "pos": "verb",
+    "def": "Said something back to a question.",
+    "ex": "\"Yes, you can,\" answered Mia.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "shouted",
+    "pos": "verb",
+    "def": "Said very loudly.",
+    "ex": "\"Look out!\" shouted Dad.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "yelled",
+    "pos": "verb",
+    "def": "Said in a loud voice.",
+    "ex": "\"Goal!\" yelled the kids.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "whispered",
+    "pos": "verb",
+    "def": "Said very softly.",
+    "ex": "\"The baby is asleep,\" whispered Mom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "called",
+    "pos": "verb",
+    "def": "Said loudly to someone far away.",
+    "ex": "\"Supper time!\" called Grandma.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "cried",
+    "pos": "verb",
+    "def": "Said in a sad or upset way.",
+    "ex": "\"My balloon!\" cried Sam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "laughed",
+    "pos": "verb",
+    "def": "Said while laughing.",
+    "ex": "\"That is so silly!\" laughed Ava.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "told",
+    "pos": "verb",
+    "def": "Said something to someone.",
+    "ex": "\"Wash your hands,\" Mr. Lee told us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "sang",
+    "pos": "verb",
+    "def": "Said it like a song.",
+    "ex": "\"Good morning!\" sang the teacher.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "ran",
+    "pos": "verb",
+    "def": "Moved very fast on your feet.",
+    "ex": "We ran to the swings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "hopped",
+    "pos": "verb",
+    "def": "Jumped on one foot or like a bunny.",
+    "ex": "Lily hopped down the hall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "skipped",
+    "pos": "verb",
+    "def": "Moved with little hops and steps.",
+    "ex": "She skipped all the way home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "marched",
+    "pos": "verb",
+    "def": "Walked with big, even steps.",
+    "ex": "The band marched down the street.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "stomped",
+    "pos": "verb",
+    "def": "Walked with loud, heavy steps.",
+    "ex": "He stomped the snow off his boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "tiptoed",
+    "pos": "verb",
+    "def": "Walked quietly on your toes.",
+    "ex": "We tiptoed past the sleeping cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "crawled",
+    "pos": "verb",
+    "def": "Moved on hands and knees.",
+    "ex": "The baby crawled to the toy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "jogged",
+    "pos": "verb",
+    "def": "Ran slowly.",
+    "ex": "Dad jogged around the park.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "raced",
+    "pos": "verb",
+    "def": "Ran as fast as you can.",
+    "ex": "We raced to the finish line.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "slid",
+    "pos": "verb",
+    "def": "Moved smoothly over something slippery.",
+    "ex": "I slid across the icy rink.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "replied",
+    "pos": "verb",
+    "def": "Said in answer.",
+    "ex": "\"I finished it yesterday,\" she replied.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "exclaimed",
+    "pos": "verb",
+    "def": "Said suddenly, with strong feeling.",
+    "ex": "\"We won the cup!\" exclaimed Noah.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "muttered",
+    "pos": "verb",
+    "def": "Said quietly and unclearly, often in a grumpy way.",
+    "ex": "\"Not homework again,\" he muttered.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "mumbled",
+    "pos": "verb",
+    "def": "Said in a low voice that is hard to understand.",
+    "ex": "\"Sorry,\" mumbled Owen, looking at his shoes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "giggled",
+    "pos": "verb",
+    "def": "Said with small, silly laughs.",
+    "ex": "\"Your hat is on backward,\" giggled Zoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "sighed",
+    "pos": "verb",
+    "def": "Said with a long, tired or sad breath.",
+    "ex": "\"It's still raining,\" sighed Grace.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "groaned",
+    "pos": "verb",
+    "def": "Said with a low, unhappy sound.",
+    "ex": "\"Not more snow,\" groaned Dad.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "gasped",
+    "pos": "verb",
+    "def": "Said with a quick, surprised breath.",
+    "ex": "\"A moose!\" gasped Ella.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "explained",
+    "pos": "verb",
+    "def": "Said in a way that makes something clear.",
+    "ex": "\"The ice has to be ten centimetres thick,\" explained the ranger.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "suggested",
+    "pos": "verb",
+    "def": "Said an idea for others to think about.",
+    "ex": "\"Let's build a snow fort,\" suggested Raj.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "announced",
+    "pos": "verb",
+    "def": "Said something important for everyone to hear.",
+    "ex": "\"School is closed for the storm!\" announced the principal.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "complained",
+    "pos": "verb",
+    "def": "Said that you are unhappy about something.",
+    "ex": "\"My mittens are wet,\" complained Leo.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "begged",
+    "pos": "verb",
+    "def": "Asked again and again, very much wanting something.",
+    "ex": "\"Please, just five more minutes,\" begged Maya.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "insisted",
+    "pos": "verb",
+    "def": "Said firmly, not giving in.",
+    "ex": "\"I did brush my teeth,\" insisted Jack.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "stammered",
+    "pos": "verb",
+    "def": "Said with stops and repeated sounds, often from nerves.",
+    "ex": "\"I-I-I forgot my lines,\" stammered the actor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "strolled",
+    "pos": "verb",
+    "def": "Walked in a slow, relaxed way.",
+    "ex": "We strolled along the seawall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "wandered",
+    "pos": "verb",
+    "def": "Walked around with no special place to go.",
+    "ex": "The puppy wandered around the yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "trudged",
+    "pos": "verb",
+    "def": "Walked slowly with heavy, tired steps.",
+    "ex": "We trudged home through the deep snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "shuffled",
+    "pos": "verb",
+    "def": "Walked by sliding your feet without lifting them.",
+    "ex": "Grandpa shuffled to the door in his slippers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "crept",
+    "pos": "verb",
+    "def": "Moved slowly and quietly so as not to be noticed.",
+    "ex": "The cat crept toward the bird feeder.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "dashed",
+    "pos": "verb",
+    "def": "Ran quickly for a short way.",
+    "ex": "She dashed to catch the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "limped",
+    "pos": "verb",
+    "def": "Walked unevenly because one leg hurt.",
+    "ex": "He limped off the field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "strutted",
+    "pos": "verb",
+    "def": "Walked in a proud, showing-off way.",
+    "ex": "The rooster strutted across the barnyard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "paced",
+    "pos": "verb",
+    "def": "Walked back and forth, often while worried.",
+    "ex": "Mom paced the hall, waiting for the phone to ring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "hiked",
+    "pos": "verb",
+    "def": "Walked a long way, often outdoors on trails.",
+    "ex": "We hiked up to the lookout in Banff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "scurried",
+    "pos": "verb",
+    "def": "Moved quickly with short, hurried steps.",
+    "ex": "A chipmunk scurried under the deck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "retorted",
+    "pos": "verb",
+    "def": "Replied quickly and sharply, often turning someone's words back on them.",
+    "ex": "\"At least I can skate backward,\" she retorted.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "murmured",
+    "pos": "verb",
+    "def": "Said in a soft, low, continuous voice.",
+    "ex": "\"It's beautiful,\" he murmured, watching the aurora.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "remarked",
+    "pos": "verb",
+    "def": "Said as a passing comment.",
+    "ex": "\"The lake froze early this year,\" Grandpa remarked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "declared",
+    "pos": "verb",
+    "def": "Said firmly and officially.",
+    "ex": "\"This fort is now a kingdom,\" declared Hana.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "admitted",
+    "pos": "verb",
+    "def": "Said that something is true, often unwillingly.",
+    "ex": "\"Fine, I ate the last butter tart,\" admitted Sam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "conceded",
+    "pos": "verb",
+    "def": "Agreed, often reluctantly, that someone else is right.",
+    "ex": "\"Your plan is better,\" he conceded.",
+    "say": "kun-SEE-did",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "interjected",
+    "pos": "verb",
+    "def": "Broke into a conversation with a remark.",
+    "ex": "\"But we haven't voted yet,\" interjected Priya.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "implored",
+    "pos": "verb",
+    "def": "Begged someone urgently and earnestly.",
+    "ex": "\"Please stay for one more song,\" the crowd implored.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "quipped",
+    "pos": "verb",
+    "def": "Said something quick and clever as a joke.",
+    "ex": "\"Nice weather for ducks,\" quipped the bus driver.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "protested",
+    "pos": "verb",
+    "def": "Said strongly that you object or disagree.",
+    "ex": "\"That's not fair!\" protested the team.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "snapped",
+    "pos": "verb",
+    "def": "Said in a quick, irritated way.",
+    "ex": "\"I'm busy,\" snapped the clerk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "pleaded",
+    "pos": "verb",
+    "def": "Asked in an emotional, urgent way.",
+    "ex": "\"Let me keep the kitten,\" she pleaded.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "reassured",
+    "pos": "verb",
+    "def": "Said something to make someone feel less worried.",
+    "ex": "\"You'll be fine,\" the nurse reassured him.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "meandered",
+    "pos": "verb",
+    "def": "Wandered slowly along a winding path.",
+    "ex": "We meandered through the farmers' market.",
+    "say": "mee-AN-derd",
+    "note": "Named after the Meander, a winding river in Türkiye.",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "plodded",
+    "pos": "verb",
+    "def": "Walked heavily and steadily, as if tired.",
+    "ex": "The horse plodded up the muddy hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "lumbered",
+    "pos": "verb",
+    "def": "Moved in a slow, heavy, clumsy way.",
+    "ex": "A bear lumbered across the campground.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "sauntered",
+    "pos": "verb",
+    "def": "Walked in a slow, easy, carefree way.",
+    "ex": "He sauntered in late, smiling.",
+    "say": "SAWN-terd",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "swaggered",
+    "pos": "verb",
+    "def": "Walked in a bold, overconfident way.",
+    "ex": "The champion swaggered onto the stage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "traipsed",
+    "pos": "verb",
+    "def": "Walked about wearily or without much purpose.",
+    "ex": "We traipsed from store to store looking for boots.",
+    "say": "TRAYPST",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "trekked",
+    "pos": "verb",
+    "def": "Made a long, hard journey on foot.",
+    "ex": "They trekked across the tundra for days.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "waddled",
+    "pos": "verb",
+    "def": "Walked with short steps, swaying from side to side.",
+    "ex": "The geese waddled to the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "hobbled",
+    "pos": "verb",
+    "def": "Walked awkwardly because of pain or stiffness.",
+    "ex": "She hobbled off the ice with a sore ankle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "prowled",
+    "pos": "verb",
+    "def": "Moved about quietly, as if hunting.",
+    "ex": "A lynx prowled along the edge of the woods.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "slunk",
+    "pos": "verb",
+    "def": "Moved away quietly, as if ashamed.",
+    "ex": "The dog slunk away from the torn pillow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "bustled",
+    "pos": "verb",
+    "def": "Moved about busily and energetically.",
+    "ex": "Cooks bustled around the kitchen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "quoth",
+    "pos": "verb",
+    "def": "An old word meaning said, placed before the speaker.",
+    "ex": "\"More bannock, please,\" quoth the knight.",
+    "say": "KWOTH",
+    "note": "Used only in the past tense, and always before the speaker's name.",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "chortled",
+    "pos": "verb",
+    "def": "Laughed and spoke in a gleeful, chuckling way.",
+    "ex": "\"I fooled you!\" chortled Uncle Ray.",
+    "say": "",
+    "note": "Lewis Carroll made up chortle in Through the Looking-Glass (1871), blending chuckle and snort.",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "harrumphed",
+    "pos": "verb",
+    "def": "Said in a grumpy, disapproving way, as if clearing the throat.",
+    "ex": "\"Young people today,\" harrumphed the old man.",
+    "say": "huh-RUMFT",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "averred",
+    "pos": "verb",
+    "def": "Stated firmly that something is true.",
+    "ex": "\"I saw the Ogopogo,\" she averred.",
+    "say": "uh-VERD",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "opined",
+    "pos": "verb",
+    "def": "Gave an opinion.",
+    "ex": "\"Ketchup chips are the finest food,\" he opined.",
+    "say": "oh-PYND",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "expostulated",
+    "pos": "verb",
+    "def": "Argued strongly against something, in a reasoning way.",
+    "ex": "\"But the rules clearly say otherwise!\" she expostulated.",
+    "say": "ek-SPOS-chuh-lay-tid",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "vociferated",
+    "pos": "verb",
+    "def": "Shouted noisily and insistently.",
+    "ex": "\"Refund! Refund!\" the crowd vociferated.",
+    "say": "voh-SIF-er-ay-tid",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "piped",
+    "pos": "verb",
+    "def": "Said in a high, thin voice.",
+    "ex": "\"Me too!\" piped the smallest camper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "warbled",
+    "pos": "verb",
+    "def": "Said in a trilling, sing-song voice.",
+    "ex": "\"Happy birthday, darling,\" warbled Aunt Edna.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "blustered",
+    "pos": "verb",
+    "def": "Spoke in a loud, boastful or bullying way that hides being unsure.",
+    "ex": "\"I meant to fall,\" blustered the clown.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "said"
+    ]
+   },
+   {
+    "w": "perambulated",
+    "pos": "verb",
+    "def": "Walked about, especially through or around a place.",
+    "ex": "The mayor perambulated the town square.",
+    "say": "per-AM-byuh-lay-tid",
+    "note": "A pram, or baby carriage, is short for perambulator.",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "peregrinated",
+    "pos": "verb",
+    "def": "Travelled from place to place, especially on foot.",
+    "ex": "The poet peregrinated across Europe.",
+    "say": "PAIR-uh-grih-nay-tid",
+    "note": "The peregrine falcon's name comes from the same Latin word for wandering.",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "moseyed",
+    "pos": "verb",
+    "def": "Walked along in a slow, easygoing way.",
+    "ex": "We moseyed down to the general store.",
+    "say": "MOH-zeed",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "toddled",
+    "pos": "verb",
+    "def": "Walked with short, unsteady steps like a small child.",
+    "ex": "The baby toddled after the cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "shambled",
+    "pos": "verb",
+    "def": "Walked in a slow, shuffling, awkward way.",
+    "ex": "The sleepy teenager shambled into the kitchen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "gallivanted",
+    "pos": "verb",
+    "def": "Went from place to place looking for fun.",
+    "ex": "They gallivanted around Montreal all weekend.",
+    "say": "GAL-ih-van-tid",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "promenaded",
+    "pos": "verb",
+    "def": "Took a slow, leisurely walk in public, often to be seen.",
+    "ex": "Families promenaded along the boardwalk.",
+    "say": "prom-uh-NAH-did",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "sashayed",
+    "pos": "verb",
+    "def": "Walked in a showy, gliding way.",
+    "ex": "She sashayed across the stage in her costume.",
+    "say": "sa-SHAYD",
+    "note": "From the French dance step chassé.",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "skedaddled",
+    "pos": "verb",
+    "def": "Ran away in a hurry.",
+    "ex": "When the dog barked, the raccoons skedaddled.",
+    "say": "skih-DAD-uld",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   },
+   {
+    "w": "tramped",
+    "pos": "verb",
+    "def": "Walked heavily or for a long way.",
+    "ex": "We tramped through the bush all afternoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "walked"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Oxford English Dictionary (online; chortle, quoth, sashay, meander)",
+  "Collins English Dictionary"
+ ],
+ "notes": "Two groups in one list; the target word is in themes (said / walked). Words are given in the past tense, as they are used in stories. The Phrontistery has no list for this; overlap estimated at 0-2 words (perambulate, peregrinate may be in its main dictionary). Left out and logged: ejaculated (R, old sense 'exclaimed'), cursed and swore (R)."
+}

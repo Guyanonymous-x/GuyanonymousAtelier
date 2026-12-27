@@ -1,0 +1,805 @@
+{
+ "id": "old-exclamations-and-polite-insults",
+ "title": "Old Exclamations and Polite Insults",
+ "shelf": "E",
+ "inspiredBy": "Phrontistery: Forsoothery (exclamations only)",
+ "intro": "Long ago, people shouted \"Gadzooks!\" when surprised and called a lazy friend a \"slugabed.\" Here are cries and playful name-calling words, all gentle and funny, to try in your stories.",
+ "tiers": {
+  "starter": [],
+  "stretch": [
+   {
+    "w": "golly",
+    "pos": "interjection",
+    "def": "A mild cry of surprise.",
+    "ex": "Golly, look at all that snow!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "gosh",
+    "pos": "interjection",
+    "def": "A mild cry of surprise or wonder.",
+    "ex": "Gosh, that moose is huge!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "crikey",
+    "pos": "interjection",
+    "def": "A cry of surprise or alarm.",
+    "ex": "Crikey, the canoe is leaking!",
+    "say": "KRY-kee",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "drat",
+    "pos": "interjection",
+    "def": "A mild cry when something goes wrong.",
+    "ex": "Drat! I forgot my skates.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "fiddlesticks",
+    "pos": "interjection",
+    "def": "Nonsense! Or: oh, bother.",
+    "ex": "\"Fiddlesticks,\" said Gran. \"You're not too old to sled.\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "phooey",
+    "pos": "interjection",
+    "def": "A word showing you don't like or believe something.",
+    "ex": "Phooey! It's raining on Canada Day.",
+    "say": "FOO-ee",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "shucks",
+    "pos": "interjection",
+    "def": "A mild word for being disappointed or shy.",
+    "ex": "Aw, shucks, it was nothing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "gee whiz",
+    "pos": "interjection",
+    "def": "An old cry of surprise or amazement.",
+    "ex": "Gee whiz, you built that by yourself?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "good grief",
+    "pos": "interjection",
+    "def": "A cry of surprise or annoyance.",
+    "ex": "Good grief, who tracked mud on the carpet?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "holy mackerel",
+    "pos": "interjection",
+    "def": "A funny cry of great surprise.",
+    "ex": "Holy mackerel, that's a big pumpkin!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "great Scott",
+    "pos": "interjection",
+    "def": "An old cry of shock or surprise.",
+    "ex": "Great Scott! The cake is on fire!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "heavens to Betsy",
+    "pos": "interjection",
+    "def": "An old-fashioned cry of surprise.",
+    "ex": "Heavens to Betsy, you've grown a foot!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "doggone",
+    "pos": "adjective",
+    "def": "A mild word for annoying or surprising.",
+    "ex": "That doggone squirrel ate the birdseed again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "jiminy",
+    "pos": "interjection",
+    "def": "An old cry of surprise.",
+    "ex": "Jiminy, that was close!",
+    "say": "JIM-ih-nee",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "blimey",
+    "pos": "interjection",
+    "def": "A British cry of surprise.",
+    "ex": "Blimey, it's cold in here!",
+    "say": "BLY-mee",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "huzzah",
+    "pos": "interjection",
+    "def": "An old cheer of joy, like hooray.",
+    "ex": "Huzzah! The ice is ready for skating!",
+    "say": "huh-ZAH",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "nitwit",
+    "pos": "noun",
+    "def": "A silly, scatterbrained person.",
+    "ex": "Some nitwit left the gate open.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "numbskull",
+    "pos": "noun",
+    "def": "A foolish person.",
+    "ex": "\"I'm such a numbskull, I forgot my lunch,\" laughed Dad.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "nincompoop",
+    "pos": "noun",
+    "def": "A silly, foolish person.",
+    "ex": "Only a nincompoop would wear sandals in a snowstorm.",
+    "say": "NIN-kum-poop",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "ninny",
+    "pos": "noun",
+    "def": "A foolish, silly person.",
+    "ex": "Don't be a ninny; the dog won't bite.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "rascal",
+    "pos": "noun",
+    "def": "A mischievous person, often a cheeky child.",
+    "ex": "That little rascal hid my slippers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "ragamuffin",
+    "pos": "noun",
+    "def": "A child in messy, ragged clothes.",
+    "ex": "After the mud fight, we looked like ragamuffins.",
+    "say": "RAG-uh-muf-in",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "whippersnapper",
+    "pos": "noun",
+    "def": "A young person who acts too big for their boots.",
+    "ex": "\"Listen here, you young whippersnapper,\" said Grandpa, grinning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "slowpoke",
+    "pos": "noun",
+    "def": "Someone who is very slow.",
+    "ex": "Hurry up, slowpoke!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "chatterbox",
+    "pos": "noun",
+    "def": "Someone who talks and talks.",
+    "ex": "My little sister is a chatterbox.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "fussbudget",
+    "pos": "noun",
+    "def": "Someone who fusses over small things.",
+    "ex": "Don't be a fussbudget about your peas.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "dunderhead",
+    "pos": "noun",
+    "def": "A slow-witted person.",
+    "ex": "What dunderhead put the milk in the cupboard?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "egad",
+    "pos": "interjection",
+    "def": "An old, mild cry of surprise.",
+    "ex": "Egad! The pudding has exploded!",
+    "say": "ee-GAD",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "gadzooks",
+    "pos": "interjection",
+    "def": "An old cry of surprise or annoyance.",
+    "ex": "Gadzooks, the horse has eaten my hat!",
+    "say": "gad-ZOOKS",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "zounds",
+    "pos": "interjection",
+    "def": "An old cry of surprise or anger.",
+    "ex": "\"Zounds!\" cried the captain as the sail tore.",
+    "say": "ZOWNDZ",
+    "note": "Short for God's wounds; once a strong oath, now just old-fashioned.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "forsooth",
+    "pos": "adverb",
+    "def": "An old word meaning in truth or indeed, often used jokingly now.",
+    "ex": "Forsooth, this is the finest poutine in the land.",
+    "say": "for-SOOTH",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "prithee",
+    "pos": "interjection",
+    "def": "An old way to say please.",
+    "ex": "Prithee, pass the salt.",
+    "say": "PRITH-ee",
+    "note": "Short for I pray thee.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "gramercy",
+    "pos": "interjection",
+    "def": "An old way to say thank you very much.",
+    "ex": "\"Gramercy, kind sir,\" said the knight.",
+    "say": "gruh-MER-see",
+    "note": "From the French grand merci, great thanks.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "alas",
+    "pos": "interjection",
+    "def": "A cry of sadness or regret.",
+    "ex": "Alas, the last butter tart is gone.",
+    "say": "uh-LAS",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "alack",
+    "pos": "interjection",
+    "def": "An old cry of sorrow.",
+    "ex": "Alack, my kite is stuck in the tree!",
+    "say": "uh-LAK",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "fie",
+    "pos": "interjection",
+    "def": "An old cry meaning shame on you!",
+    "ex": "Fie, sir! You cheated at checkers.",
+    "say": "FYE",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "pshaw",
+    "pos": "interjection",
+    "def": "An old sound of scorn or impatience.",
+    "ex": "\"Pshaw! A little rain never hurt anyone.\"",
+    "say": "SHAW",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "hark",
+    "pos": "verb",
+    "def": "Listen! (an old command).",
+    "ex": "Hark! Do you hear the sleigh bells?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "avaunt",
+    "pos": "interjection",
+    "def": "An old command meaning go away!",
+    "ex": "\"Avaunt, you pesky mosquitoes!\"",
+    "say": "uh-VAWNT",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "heigh-ho",
+    "pos": "interjection",
+    "def": "A sigh showing tiredness or that you accept something.",
+    "ex": "Heigh-ho, back to school tomorrow.",
+    "say": "HY-hoh",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "lackaday",
+    "pos": "interjection",
+    "def": "An old cry of sorrow.",
+    "ex": "Lackaday! The ice cream has melted.",
+    "say": "LAK-uh-day",
+    "note": "Short for alack the day.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "popinjay",
+    "pos": "noun",
+    "def": "A vain person who talks too much and shows off.",
+    "ex": "The popinjay strutted about in his velvet coat.",
+    "say": "POP-in-jay",
+    "note": "Popinjay was an old word for a parrot.",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "jackanapes",
+    "pos": "noun",
+    "def": "A cheeky, conceited person.",
+    "ex": "That young jackanapes cut the line again.",
+    "say": "JAK-uh-nayps",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "poltroon",
+    "pos": "noun",
+    "def": "A complete coward.",
+    "ex": "Only a poltroon would leave his friends behind.",
+    "say": "pol-TROON",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "milksop",
+    "pos": "noun",
+    "def": "A timid, weak person.",
+    "ex": "Don't be a milksop; the water's warm!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "mooncalf",
+    "pos": "noun",
+    "def": "A foolish, dreamy person.",
+    "ex": "He wandered about like a mooncalf, staring at the sky.",
+    "say": "",
+    "note": "Shakespeare's characters call Caliban a mooncalf in The Tempest.",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "ninnyhammer",
+    "pos": "noun",
+    "def": "A fool.",
+    "ex": "You ninnyhammer, you put salt in the lemonade!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "blatherskite",
+    "pos": "noun",
+    "def": "A person who talks a lot of nonsense.",
+    "ex": "The blatherskite at the bus stop never stopped talking.",
+    "say": "BLATH-er-skyte",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "muttonhead",
+    "pos": "noun",
+    "def": "A dull, stupid person.",
+    "ex": "The muttonhead painted himself into a corner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "clodpate",
+    "pos": "noun",
+    "def": "A dull, thick-headed person.",
+    "ex": "Even a clodpate could follow these directions.",
+    "say": "KLOD-payt",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "pettifogger",
+    "pos": "noun",
+    "def": "A person who argues over tiny, unimportant details.",
+    "ex": "Don't be a pettifogger about whose turn it is.",
+    "say": "PET-ee-fog-er",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "toady",
+    "pos": "noun",
+    "def": "A person who flatters important people to get favours.",
+    "ex": "The king was surrounded by toadies.",
+    "say": "TOH-dee",
+    "note": "Short for toadeater.",
+    "themes": [
+     "polite insults"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "odsbodikins",
+    "pos": "interjection",
+    "def": "An old, mild oath of surprise.",
+    "ex": "\"Odsbodikins!\" shouted the jester.",
+    "say": "odz-BOD-ih-kinz",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "zooks",
+    "pos": "interjection",
+    "def": "An old, mild cry of surprise or annoyance.",
+    "ex": "Zooks! The goat has eaten my mitten!",
+    "say": "ZOOKS",
+    "note": "Short for gadzooks.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "welladay",
+    "pos": "interjection",
+    "def": "An old cry of sorrow, like alas.",
+    "ex": "Welladay, our team lost again.",
+    "say": "WEL-uh-day",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "strewth",
+    "pos": "interjection",
+    "def": "A cry of surprise or dismay, still used in Australia.",
+    "ex": "Strewth, that's a big spider!",
+    "say": "STROOTH",
+    "note": "Short for God's truth.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "lawks",
+    "pos": "interjection",
+    "def": "An old cry of surprise.",
+    "ex": "\"Lawks!\" squeaked the maid.",
+    "say": "LAWKS",
+    "note": "A form of Lord.",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "jumping Jehoshaphat",
+    "pos": "interjection",
+    "def": "An old, funny cry of surprise.",
+    "ex": "Jumping Jehoshaphat, it's a bear!",
+    "say": "juh-HOSH-uh-fat",
+    "note": "",
+    "themes": [
+     "exclamations"
+    ]
+   },
+   {
+    "w": "snollygoster",
+    "pos": "noun",
+    "def": "A clever but dishonest person, especially a politician.",
+    "ex": "The snollygoster promised everyone everything.",
+    "say": "SNOL-ee-gos-ter",
+    "note": "US President Harry Truman used the word in a 1952 speech.",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "fopdoodle",
+    "pos": "noun",
+    "def": "A foolish, unimportant person.",
+    "ex": "The fopdoodle could not even tie his own cravat.",
+    "say": "FOP-doo-dul",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "cumberworld",
+    "pos": "noun",
+    "def": "A useless person who just takes up space in the world.",
+    "ex": "Get off the couch, you cumberworld, and help shovel!",
+    "say": "KUM-ber-wurld",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "lubberwort",
+    "pos": "noun",
+    "def": "A lazy, dull person; first the name of an imaginary plant said to make people lazy.",
+    "ex": "Wake up, lubberwort, the chores won't do themselves.",
+    "say": "LUB-er-wurt",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "smellfungus",
+    "pos": "noun",
+    "def": "A grump who finds fault with everything.",
+    "ex": "The smellfungus complained about the sunshine.",
+    "say": "SMEL-fung-gus",
+    "note": "Laurence Sterne gave this nickname to a grumbling travel writer in A Sentimental Journey (1768).",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "slubberdegullion",
+    "pos": "noun",
+    "def": "A messy, worthless good-for-nothing.",
+    "ex": "Tidy your room, you slubberdegullion!",
+    "say": "slub-er-dee-GUL-yun",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "hobbledehoy",
+    "pos": "noun",
+    "def": "A clumsy, awkward young person.",
+    "ex": "The hobbledehoy tripped over his own feet at the dance.",
+    "say": "HOB-ul-dee-hoy",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "gowk",
+    "pos": "noun",
+    "def": "A Scottish word for a fool; also a cuckoo.",
+    "ex": "Only a gowk would believe that tale.",
+    "say": "GOWK",
+    "note": "In Scotland, April Fools' Day was called Hunt-the-Gowk Day.",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "gaby",
+    "pos": "noun",
+    "def": "A simple, silly person.",
+    "ex": "Don't be a gaby; that's a paper moustache.",
+    "say": "GAY-bee",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "saucebox",
+    "pos": "noun",
+    "def": "A cheeky, back-talking person.",
+    "ex": "\"You little saucebox!\" laughed Aunt May.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "dandiprat",
+    "pos": "noun",
+    "def": "A small or unimportant person; also an old coin.",
+    "ex": "The dandiprat thought he ran the whole town.",
+    "say": "DAN-dee-prat",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "slugabed",
+    "pos": "noun",
+    "def": "Someone who stays in bed late.",
+    "ex": "Get up, slugabed, it's almost noon!",
+    "say": "SLUG-uh-bed",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   },
+   {
+    "w": "windbag",
+    "pos": "noun",
+    "def": "A person who talks too much and says little.",
+    "ex": "The windbag talked through the whole movie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "polite insults"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online; zounds, gramercy, lubberwort, smellfungus, snollygoster)",
+  "Chambers Dictionary (gowk, gaby)",
+  "Grose, Dictionary of the Vulgar Tongue (1785), checked only, nothing copied"
+ ],
+ "notes": "No Starter tier: insults, even gentle ones, are not a good fit for K-2, and old exclamations need reading skills. Teachers may want to frame the insults as words for story characters. Overlap with the Forsoothery glossary: only exclamations can be on it, about 15 of 72 words (about 20%). Several exclamations began as softened oaths (zounds, strewth, crikey, gosh, golly); these are now mild and are in children's books, but Dave may wish to review. Left out and logged: bedswerver (S); 'sblood, gorblimey (Your call, G-ish oaths); lickspittle, coxcomb (Your call); tally-ho, yoicks (Your call, fox-hunting cries); fustilugs (body-shaming, Removed). Woundikins and zooterkins were dropped because I could not confirm them in two dictionaries."
+}
