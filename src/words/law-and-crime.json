@@ -1,0 +1,2294 @@
+{
+ "id": "law-and-crime",
+ "title": "Law, Rules and Crime",
+ "shelf": "G",
+ "inspiredBy": "our own",
+ "intro": "Take turns, tell the truth, stop at the red light: every group needs rules. Here are words for rules and fairness, police and courts, rights and laws, crimes and what comes after them, and laws of long ago. Canada comes first; a word used mostly in another country says so.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "rule",
+    "pos": "noun",
+    "def": "A thing that tells you what you may and may not do.",
+    "ex": "One rule at the pool is no running.",
+    "say": "ROOL",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "fair",
+    "pos": "adjective",
+    "def": "The same for everybody; right.",
+    "ex": "It is fair if we each get two turns.",
+    "say": "FAIR",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "unfair",
+    "pos": "adjective",
+    "def": "Not the same for everybody; not right.",
+    "ex": "It is unfair if she gets three turns and I get one.",
+    "say": "un-FAIR",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "right",
+    "pos": "adjective",
+    "def": "Good and fair; the way it should be.",
+    "ex": "Giving back the lost toy was the right thing to do.",
+    "say": "RYT",
+    "note": "The gh is silent.",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "wrong",
+    "pos": "adjective",
+    "def": "Bad or not fair; not the way it should be.",
+    "ex": "It is wrong to take what is not yours.",
+    "say": "RONG",
+    "note": "The w is silent.",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "police",
+    "pos": "noun",
+    "def": "The people whose job is to keep everybody safe and to see that laws are followed.",
+    "ex": "The police helped us when we were lost.",
+    "say": "puh-LEESS",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "police officer",
+    "pos": "noun",
+    "def": "A person who works for the police.",
+    "ex": "The police officer waved the cars past.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sorry",
+    "pos": "adjective",
+    "def": "Feeling bad about something you did.",
+    "ex": "I am sorry that I broke your crayon.",
+    "say": "SOR-ee",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "promise",
+    "pos": "noun",
+    "def": "Words that say you will surely do something.",
+    "ex": "I made a promise to feed the fish.",
+    "say": "PROM-iss",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "truth",
+    "pos": "noun",
+    "def": "What really happened; what is so.",
+    "ex": "She told the truth about the broken cup.",
+    "say": "TROOTH",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "lie",
+    "pos": "noun",
+    "def": "Something you say that you know is not true.",
+    "ex": "He told a lie, and then he felt bad.",
+    "say": "LY",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "stop sign",
+    "pos": "noun",
+    "def": "A red road sign with eight sides. Drivers must stop there.",
+    "ex": "The bus stopped at the stop sign.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "badge",
+    "pos": "noun",
+    "def": "A small sign that shows who somebody is or what job they do.",
+    "ex": "The officer let me look at her shiny badge.",
+    "say": "BAJ",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "crosswalk",
+    "pos": "noun",
+    "def": "The place marked with lines where people cross the road.",
+    "ex": "We wait at the crosswalk until the cars stop.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "law",
+    "pos": "noun",
+    "def": "A rule for everybody in a town or a country.",
+    "ex": "It is the law to wear a seat belt.",
+    "say": "LAW",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "steal",
+    "pos": "verb",
+    "def": "To take something that is not yours.",
+    "ex": "It is wrong to steal, even a small thing.",
+    "say": "STEEL",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "thief",
+    "pos": "noun",
+    "def": "A person who steals.",
+    "ex": "The thief was a crow with a taste for shiny buttons.",
+    "say": "THEEF",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "robber",
+    "pos": "noun",
+    "def": "A person who takes things from others by force or fear.",
+    "ex": "In the game, one child was the robber and the others were the police.",
+    "say": "ROB-ur",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cheat",
+    "pos": "verb",
+    "def": "To break the rules in order to win or get something.",
+    "ex": "You cannot peek at my cards, because that is how people cheat.",
+    "say": "CHEET",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "blame",
+    "pos": "verb",
+    "def": "To say that somebody did a bad thing.",
+    "ex": "Do not blame the dog if you did not see it.",
+    "say": "BLAYM",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "judge",
+    "pos": "noun",
+    "def": "The person who decides in a court. Also, a person who picks the winner of a contest.",
+    "ex": "The judge listened to both sides.",
+    "say": "JUJ",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "jail",
+    "pos": "noun",
+    "def": "A place where people who broke the law are locked up for a time.",
+    "ex": "In the board game I had to go to jail and miss a turn.",
+    "say": "JAYL",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "bully",
+    "pos": "noun",
+    "def": "A person who hurts or scares others again and again.",
+    "ex": "We told a teacher about the bully.",
+    "say": "BUUL-ee",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "clue",
+    "pos": "noun",
+    "def": "A small thing that helps you find an answer.",
+    "ex": "The feather on the floor was our first clue.",
+    "say": "KLOO",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "agree",
+    "pos": "verb",
+    "def": "To think the same or to say yes.",
+    "ex": "We all agree to share the ball.",
+    "say": "uh-GREE",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "allow",
+    "pos": "verb",
+    "def": "To let somebody do something.",
+    "ex": "Our teacher will allow us to eat outside.",
+    "say": "uh-LOW",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "detective",
+    "pos": "noun",
+    "def": "A person who looks for clues to find out who did something.",
+    "ex": "The detective looked at the footprints.",
+    "say": "dih-TEK-tiv",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "punish",
+    "pos": "verb",
+    "def": "To make somebody pay for doing wrong.",
+    "ex": "The king said he would punish whoever ate the tarts.",
+    "say": "PUN-ish",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "forgive",
+    "pos": "verb",
+    "def": "To stop being angry with somebody who did wrong.",
+    "ex": "I forgive you for losing my kite.",
+    "say": "for-GIV",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fine",
+    "pos": "noun",
+    "def": "Money you must pay because you broke a rule.",
+    "ex": "The library asks for a small fine if a book is lost.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "ticket",
+    "pos": "noun",
+    "def": "A paper that says a driver broke a rule and must pay.",
+    "ex": "He got a ticket for driving too fast.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "fair play",
+    "pos": "noun",
+    "def": "Following the rules and being kind when you play.",
+    "ex": "Both teams got a prize for fair play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "crime",
+    "pos": "noun",
+    "def": "Something bad that is against the law.",
+    "ex": "Breaking into a shop is a crime.",
+    "say": "KRYM",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "criminal",
+    "pos": "noun",
+    "def": "A person who has done a crime.",
+    "ex": "The criminal left a glove behind.",
+    "say": "KRIM-ih-nul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "court",
+    "pos": "noun",
+    "def": "The place where a judge listens and decides about the law.",
+    "ex": "The two neighbours went to court about the fence.",
+    "say": "KORT",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "guilty",
+    "pos": "adjective",
+    "def": "Having done the wrong thing you are blamed for.",
+    "ex": "The puppy looked guilty beside the torn pillow.",
+    "say": "GIL-tee",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "innocent",
+    "pos": "adjective",
+    "def": "Not having done the wrong thing you are blamed for.",
+    "ex": "The cat was innocent: the wind had knocked over the vase.",
+    "say": "IN-uh-sunt",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "arrest",
+    "pos": "verb",
+    "def": "When the police take somebody and hold them because they may have broken the law.",
+    "ex": "The officer had to arrest the man who took the car.",
+    "say": "uh-REST",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "justice",
+    "pos": "noun",
+    "def": "Treating people in a fair and right way.",
+    "ex": "The villagers asked the queen for justice.",
+    "say": "JUS-tiss",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "lawyer",
+    "pos": "noun",
+    "def": "A person who knows the law and speaks for people in court.",
+    "ex": "Her lawyer explained every page to her.",
+    "say": "LOY-ur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prison",
+    "pos": "noun",
+    "def": "A place where people are locked up for a long time because of a crime.",
+    "ex": "The old prison is now a museum.",
+    "say": "PRIZ-un",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "witness",
+    "pos": "noun",
+    "def": "A person who saw or heard what happened.",
+    "ex": "A witness told the police the colour of the car.",
+    "say": "WIT-nus",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "evidence",
+    "pos": "noun",
+    "def": "Things that help to show what really happened.",
+    "ex": "The crumbs on his chin were good evidence.",
+    "say": "EV-ih-duns",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "vote",
+    "pos": "noun",
+    "def": "A choice you make together with others, with hands or on paper.",
+    "ex": "We had a vote about the name of the hamster.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "permission",
+    "pos": "noun",
+    "def": "When somebody says that you may do something.",
+    "ex": "You need permission to use the kiln.",
+    "say": "pur-MISH-un",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "obey",
+    "pos": "verb",
+    "def": "To do what a rule or a person tells you.",
+    "ex": "Drivers must obey the signs.",
+    "say": "oh-BAY",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "vandalism",
+    "pos": "noun",
+    "def": "Breaking or spoiling things on purpose.",
+    "ex": "The broken swings were an act of vandalism.",
+    "say": "VAN-duh-liz-um",
+    "note": "From the Vandals, a people who took Rome in the year 455.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "fingerprint",
+    "pos": "noun",
+    "def": "The mark of the tiny lines on your fingertip. No two people have the same.",
+    "ex": "The detective found a fingerprint on the glass.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "robbery",
+    "pos": "noun",
+    "def": "Taking money or things from somebody by force or by scaring them.",
+    "ex": "Nobody was hurt in the bank robbery.",
+    "say": "ROB-uh-ree",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "burglar",
+    "pos": "noun",
+    "def": "A person who breaks into a building to steal.",
+    "ex": "The barking dog scared the burglar away.",
+    "say": "BUR-glur",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "shoplifter",
+    "pos": "noun",
+    "def": "A person who steals from a shop.",
+    "ex": "The guard saw the shoplifter hide a hat under his coat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "pickpocket",
+    "pos": "noun",
+    "def": "A thief who takes things out of people's pockets.",
+    "ex": "Watch out for a pickpocket in the crowd.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "graffiti",
+    "pos": "noun",
+    "def": "Words or pictures painted on walls, often without permission.",
+    "ex": "The town asked artists to paint over the graffiti.",
+    "say": "gruh-FEE-tee",
+    "note": "From the Italian for scratching.",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "suspect",
+    "pos": "noun",
+    "def": "A person who may have done a crime.",
+    "ex": "Every suspect in the story had a secret.",
+    "say": "SUS-pekt",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "alibi",
+    "pos": "noun",
+    "def": "Proof that you were somewhere else when a crime was done.",
+    "ex": "His alibi was good: he was at the dentist.",
+    "say": "AL-ih-by",
+    "note": "It is Latin for elsewhere.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "trial",
+    "pos": "noun",
+    "def": "A meeting in court to find out if somebody broke the law.",
+    "ex": "The trial lasted three days.",
+    "say": "TRY-ul",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "jury",
+    "pos": "noun",
+    "def": "A group of ordinary people, usually twelve, who listen in court and decide what is true.",
+    "ex": "The jury talked for two days before it agreed.",
+    "say": "JOOR-ee",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "verdict",
+    "pos": "noun",
+    "def": "What a judge or jury decides: guilty or not guilty.",
+    "ex": "Everybody stood up to hear the verdict.",
+    "say": "VUR-dikt",
+    "note": "From old French words for true and said.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "right",
+    "pos": "noun",
+    "def": "Something that you must be allowed to have or do, such as going to school.",
+    "ex": "Every child has a right to learn.",
+    "say": "RYT",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "sheriff",
+    "pos": "noun",
+    "def": "In Canada, a person who keeps order in court and carries out its orders. In the United States, the head of the police in a county.",
+    "ex": "The sheriff led the way into the courtroom.",
+    "say": "SHAIR-if",
+    "note": "From the old words shire and reeve: an officer who looked after a shire (a county).",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Mountie",
+    "pos": "noun",
+    "def": "A member of the Royal Canadian Mounted Police, the police of the whole country.",
+    "ex": "A Mountie in a red coat posed for photos.",
+    "say": "MOWN-tee",
+    "note": "",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "outlaw",
+    "pos": "noun",
+    "def": "A person hiding because of crimes. Long ago, a person whom the law no longer protected.",
+    "ex": "Robin Hood was an outlaw who lived in the forest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "curfew",
+    "pos": "noun",
+    "def": "A rule that people must be indoors by a certain time.",
+    "ex": "The town had a curfew during the flood.",
+    "say": "KUR-fyoo",
+    "note": "From old French for cover the fire: a bell once told people to cover their fires for the night.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "bylaw",
+    "pos": "noun",
+    "def": "A rule made by a town or city.",
+    "ex": "A bylaw says that dogs must be on a leash.",
+    "say": "BY-law",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "copyright",
+    "pos": "noun",
+    "def": "The right of a writer, artist or musician to decide who may copy their work.",
+    "ex": "The photo is under copyright, so we asked before we used it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "patent",
+    "pos": "noun",
+    "def": "A right that stops others from making or selling your invention for some years.",
+    "ex": "She got a patent for her folding canoe.",
+    "say": "PAT-unt or PAY-tunt",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "prosecutor",
+    "pos": "noun",
+    "def": "The lawyer who tries to show in court that somebody is guilty.",
+    "ex": "The prosecutor held up the broken lock.",
+    "say": "PROSS-ih-kyoo-tur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "defendant",
+    "pos": "noun",
+    "def": "The person who is said to have done wrong and must answer in court.",
+    "ex": "The defendant said that she had never seen the necklace.",
+    "say": "dih-FEN-dunt",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "testify",
+    "pos": "verb",
+    "def": "To tell a court what you know, after you promise to tell the truth.",
+    "ex": "Two people came to testify about the crash.",
+    "say": "TESS-tih-fy",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "oath",
+    "pos": "noun",
+    "def": "A very serious promise to tell the truth or do your duty.",
+    "ex": "The witness took an oath before she spoke.",
+    "say": "OHTH",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "sentence",
+    "pos": "noun",
+    "def": "The punishment a judge gives.",
+    "ex": "His sentence was 50 hours of work for the town.",
+    "say": "SEN-tuns",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "bail",
+    "pos": "noun",
+    "def": "Money or a promise that lets a person wait at home for the trial.",
+    "ex": "She was let out on bail until spring.",
+    "say": "BAYL",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "warrant",
+    "pos": "noun",
+    "def": "A paper from a judge that lets the police search a place or arrest somebody.",
+    "ex": "The police needed a warrant to look in the garage.",
+    "say": "WOR-unt",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "parole",
+    "pos": "noun",
+    "def": "Leaving prison early if you keep certain rules.",
+    "ex": "He got parole and found a job in a bakery.",
+    "say": "puh-ROHL",
+    "note": "From the French for word: a prisoner gave his word.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "pardon",
+    "pos": "noun",
+    "def": "An official act that forgives a crime.",
+    "ex": "The queen signed a pardon for the old poacher.",
+    "say": "PAR-dun",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "legal",
+    "pos": "adjective",
+    "def": "Allowed by law, or having to do with the law.",
+    "ex": "Is it legal to fish here?",
+    "say": "LEE-gul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "illegal",
+    "pos": "adjective",
+    "def": "Not allowed by law.",
+    "ex": "It is illegal to pick flowers in a national park.",
+    "say": "ih-LEE-gul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "contract",
+    "pos": "noun",
+    "def": "A written promise between two people or groups that the law protects.",
+    "ex": "The band signed a contract to play every Friday.",
+    "say": "KON-trakt",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "fraud",
+    "pos": "noun",
+    "def": "Cheating people in order to get their money.",
+    "ex": "The letter about a prize was a fraud.",
+    "say": "FRAWD",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "scam",
+    "pos": "noun",
+    "def": "A trick to get money or secrets from people.",
+    "ex": "The phone call was a scam, so Grandma hung up.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "forgery",
+    "pos": "noun",
+    "def": "A false copy, made to fool people.",
+    "ex": "The famous painting was a forgery.",
+    "say": "FOR-juh-ree",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "poacher",
+    "pos": "noun",
+    "def": "A person who hunts or fishes where or when it is not allowed.",
+    "ex": "The ranger caught a poacher by the river.",
+    "say": "POH-chur",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "swindler",
+    "pos": "noun",
+    "def": "A person who cheats others out of money.",
+    "ex": "The swindler sold tickets to a show that did not exist.",
+    "say": "SWIN-dlur",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "jaywalking",
+    "pos": "noun",
+    "def": "Crossing the street in the wrong place.",
+    "ex": "She got a warning for jaywalking.",
+    "say": "",
+    "note": "Jay was once an American word for a silly person from the country.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "kidnapper",
+    "pos": "noun",
+    "def": "A person who takes somebody away by force and hides them.",
+    "ex": "In the film, the clever children outwit the kidnapper.",
+    "say": "KID-nap-ur",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "Amber Alert",
+    "pos": "noun",
+    "def": "A message sent to phones, radio and signs to ask everyone to help find a missing child.",
+    "ex": "The Amber Alert ended happily after an hour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "equality",
+    "pos": "noun",
+    "def": "Having the same rights and being treated with the same respect.",
+    "ex": "The law promises equality to everyone.",
+    "say": "ih-KWOL-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "human rights",
+    "pos": "noun",
+    "def": "The rights that every person has, everywhere, just for being human.",
+    "ex": "Having enough food and being safe are human rights.",
+    "say": "",
+    "note": "The United Nations listed them in a famous declaration in 1948.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Charter of Rights and Freedoms",
+    "pos": "noun",
+    "def": "The part of Canada's constitution (its highest law) that protects the rights of people in Canada.",
+    "ex": "The Charter of Rights and Freedoms protects what you say, write and believe.",
+    "say": "",
+    "note": "It became law in 1982.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Supreme Court",
+    "pos": "noun",
+    "def": "The highest court of a country. In Canada it has nine judges.",
+    "ex": "The Supreme Court had the last word on the case.",
+    "say": "soo-PREEM KORT",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Crown attorney",
+    "pos": "noun",
+    "def": "In parts of Canada, the lawyer who takes a person to court for the government.",
+    "ex": "The Crown attorney called the first witness.",
+    "say": "uh-TUR-nee",
+    "note": "Some provinces say Crown prosecutor or Crown counsel instead.",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Criminal Code",
+    "pos": "noun",
+    "def": "The law that lists most of the crimes in Canada and what happens after them.",
+    "ex": "The Criminal Code is the same in every province.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "civil law",
+    "pos": "noun",
+    "def": "The part of the law about quarrels between people, such as over a contract or a broken fence.",
+    "ex": "Their quarrel over the roof was a matter of civil law.",
+    "say": "",
+    "note": "In Quebec, civil law is also the name of the whole French way of making laws for such quarrels.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "plaintiff",
+    "pos": "noun",
+    "def": "A person who takes somebody to court to ask for money or for something to be put right.",
+    "ex": "The plaintiff said the builder had never finished the job.",
+    "say": "PLAYN-tif",
+    "note": "From the old French for complaining.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "lawsuit",
+    "pos": "noun",
+    "def": "A quarrel that somebody brings to a court.",
+    "ex": "The lawsuit about the noisy factory took two years.",
+    "say": "LAW-soot",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "sue",
+    "pos": "verb",
+    "def": "To take a person or a company to court to ask for money or a change.",
+    "ex": "He decided to sue the airline that lost his cello.",
+    "say": "SOO",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "appeal",
+    "pos": "verb",
+    "def": "To ask a higher court to look at a decision again.",
+    "ex": "Her lawyer will appeal, because one witness was never heard.",
+    "say": "uh-PEEL",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "presumption of innocence",
+    "pos": "noun",
+    "def": "The rule that a person counts as innocent until the court is sure that they are guilty.",
+    "ex": "Because of the presumption of innocence, the paper wrote accused, not thief.",
+    "say": "prih-ZUMP-shun",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "reasonable doubt",
+    "pos": "noun",
+    "def": "A real question left in your mind about whether somebody is guilty. If there is one, the person must go free.",
+    "ex": "The jury had a reasonable doubt and said not guilty.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "probation",
+    "pos": "noun",
+    "def": "A time when a guilty person stays out of prison but must keep rules and report to an officer.",
+    "ex": "He was on probation for a year.",
+    "say": "proh-BAY-shun",
+    "note": "From the Latin for testing.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "community service",
+    "pos": "noun",
+    "def": "Useful work without pay. A judge can order it in place of prison.",
+    "ex": "She did her community service at the food bank.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "restorative justice",
+    "pos": "noun",
+    "def": "A way of dealing with a crime in which the people who were hurt and the one who did it talk and try to repair the harm.",
+    "ex": "Through restorative justice, the boy met the baker whose window he broke, and he helped to paint the shop.",
+    "say": "rih-STOR-uh-tiv",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "rehabilitation",
+    "pos": "noun",
+    "def": "Helping somebody to live a good, ordinary life again, after a crime or an illness.",
+    "ex": "The prison farm is meant for rehabilitation.",
+    "say": "ree-uh-bil-ih-TAY-shun",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "young offender",
+    "pos": "noun",
+    "def": "A teenager who has broken the law. In Canada, special law covers people from 12 to 17.",
+    "ex": "The name of a young offender is usually kept secret.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "legal aid",
+    "pos": "noun",
+    "def": "Free or cheap help from a lawyer for people who cannot pay.",
+    "ex": "Legal aid found a lawyer for the family.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "justice of the peace",
+    "pos": "noun",
+    "def": "A person who is not always a lawyer but does some of the work of a judge, such as signing warrants or marrying couples.",
+    "ex": "They were married by a justice of the peace.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "notary",
+    "pos": "noun",
+    "def": "A person who can make papers official. In Quebec and British Columbia, notaries do more of the work of lawyers.",
+    "ex": "We signed the papers for the house in front of a notary.",
+    "say": "NOH-tuh-ree",
+    "note": "",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ombudsman",
+    "pos": "noun",
+    "def": "A person who looks into complaints about the government or a large company.",
+    "ex": "She wrote to the ombudsman about the late cheques.",
+    "say": "OM-budz-mun",
+    "note": "From Swedish. Many places now say ombudsperson.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mediator",
+    "pos": "noun",
+    "def": "A person who helps two sides to settle a quarrel without a court.",
+    "ex": "The mediator asked each of them what they really needed.",
+    "say": "MEE-dee-ay-tur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "whistle-blower",
+    "pos": "noun",
+    "def": "A worker who tells the public or the police about wrong things done inside a company or office.",
+    "ex": "A whistle-blower showed that the factory had dirtied the river.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "bribery",
+    "pos": "noun",
+    "def": "Giving money or gifts to make somebody do what they should not.",
+    "ex": "The inspector was fired for bribery.",
+    "say": "BRY-buh-ree",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "corruption",
+    "pos": "noun",
+    "def": "Dishonest use of power, usually to get money.",
+    "ex": "The newspaper wrote about corruption in the city office.",
+    "say": "kuh-RUP-shun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "embezzlement",
+    "pos": "noun",
+    "def": "Stealing money that you were trusted to look after.",
+    "ex": "The club's treasurer was charged with embezzlement.",
+    "say": "em-BEZ-ul-munt",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "money laundering",
+    "pos": "noun",
+    "def": "Hiding where stolen or dirty money came from, so that it looks clean.",
+    "ex": "The empty restaurant was a front for money laundering.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "blackmail",
+    "pos": "noun",
+    "def": "Making somebody pay by saying you will tell a secret or do harm.",
+    "ex": "It was blackmail: pay, or the letters go to the newspaper.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "arson",
+    "pos": "noun",
+    "def": "Setting fire to a building or a forest on purpose.",
+    "ex": "The police said the barn fire was arson.",
+    "say": "AR-sun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "perjury",
+    "pos": "noun",
+    "def": "Lying in court after promising to tell the truth.",
+    "ex": "He changed his story and was charged with perjury.",
+    "say": "PUR-juh-ree",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "treason",
+    "pos": "noun",
+    "def": "Turning against your own country, for example by helping its enemies.",
+    "ex": "The general was accused of treason.",
+    "say": "TREE-zun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "contempt of court",
+    "pos": "noun",
+    "def": "Not obeying or not respecting a court.",
+    "ex": "She was fined for contempt of court when she shouted at the judge.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "subpoena",
+    "pos": "noun",
+    "def": "An order to come to court and tell what you know.",
+    "ex": "The witness got a subpoena in the mail.",
+    "say": "suh-PEE-nuh",
+    "note": "From the Latin for under penalty.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "affidavit",
+    "pos": "noun",
+    "def": "A written statement that you swear is true.",
+    "ex": "He signed an affidavit about what he had seen.",
+    "say": "af-ih-DAY-vit",
+    "note": "From the Latin for he has sworn.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "indictable offence",
+    "pos": "noun",
+    "def": "In Canada, a more serious crime, such as breaking into a house.",
+    "ex": "Because it was an indictable offence, she could ask for a jury.",
+    "say": "in-DY-tuh-bul",
+    "note": "The c is silent. A less serious one is called a summary offence.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "summary offence",
+    "pos": "noun",
+    "def": "In Canada, a less serious crime that is dealt with quickly by one judge.",
+    "ex": "Making a loud disturbance in the street is a summary offence.",
+    "say": "SUM-uh-ree",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "felony",
+    "pos": "noun",
+    "def": "In the United States, a serious crime.",
+    "ex": "The American paper called the bank robbery a felony.",
+    "say": "FEL-uh-nee",
+    "note": "Canada does not use this word in its law today.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "misdemeanour",
+    "pos": "noun",
+    "def": "In the United States, a crime that is not very serious.",
+    "ex": "In that state, stealing a pie is a misdemeanour.",
+    "say": "miss-dih-MEE-nur",
+    "note": "Americans spell it misdemeanor.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "tort",
+    "pos": "noun",
+    "def": "A wrong that is not always a crime, but for which you can be made to pay in court.",
+    "ex": "Leaving a deep hole beside the sidewalk may be a tort.",
+    "say": "TORT",
+    "note": "From an old French word for wrong.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "negligence",
+    "pos": "noun",
+    "def": "Not taking the care that you should, so that somebody is harmed.",
+    "ex": "The ride broke because of the owner's negligence.",
+    "say": "NEG-lih-juns",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "double jeopardy",
+    "pos": "noun",
+    "def": "Being put on trial twice for the same thing, which the law usually forbids.",
+    "ex": "He could not be tried again, because that would be double jeopardy.",
+    "say": "JEP-ur-dee",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "habeas corpus",
+    "pos": "noun",
+    "def": "The right to be brought before a judge who asks whether you are being held lawfully.",
+    "ex": "Her lawyer used habeas corpus to get her out of the cell.",
+    "say": "HAY-bee-us KOR-pus",
+    "note": "Latin for you should have the body: bring the person here.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "plea bargain",
+    "pos": "noun",
+    "def": "A deal in which somebody admits a smaller crime and gets a lighter punishment.",
+    "ex": "The driver took a plea bargain and lost his licence for two years.",
+    "say": "PLEE",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "Miranda warning",
+    "pos": "noun",
+    "def": "In the United States, words that police say to a person they arrest: you have the right to keep silent and to have a lawyer.",
+    "ex": "On American television, the officer always gives the Miranda warning.",
+    "say": "mih-RAN-duh",
+    "note": "Police in Canada also tell people of their right to a lawyer, in other words.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "asylum",
+    "pos": "noun",
+    "def": "Safety given by one country to a person who is in danger in another.",
+    "ex": "The writer asked for asylum in Canada.",
+    "say": "uh-SY-lum",
+    "note": "From the Greek for a place that may not be robbed.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "amnesty",
+    "pos": "noun",
+    "def": "A decision to forgive a whole group of people for something against the law.",
+    "ex": "The new government gave an amnesty to those who had protested.",
+    "say": "AM-nuh-stee",
+    "note": "From the Greek for forgetting.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "recidivist",
+    "pos": "noun",
+    "def": "A person who keeps going back to crime.",
+    "ex": "The museum's most famous recidivist stole the same painting twice.",
+    "say": "rih-SID-ih-vist",
+    "note": "From the Latin for falling back.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "pro bono",
+    "pos": "adjective",
+    "def": "Done for free, for the public good, most of all by a lawyer.",
+    "ex": "She does pro bono work for people who rent their homes.",
+    "say": "PROH BOH-noh",
+    "note": "Latin, short for for the public good.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "barrister",
+    "pos": "noun",
+    "def": "A lawyer who speaks for people in court, most of all in Britain. In most of Canada, a lawyer may do this and other law work too.",
+    "ex": "The barrister put on a white wig.",
+    "say": "BAIR-iss-tur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "solicitor",
+    "pos": "noun",
+    "def": "In Britain, a lawyer who gives advice and writes papers.",
+    "ex": "The solicitor read the will to the family.",
+    "say": "suh-LISS-ih-tur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hate crime",
+    "pos": "noun",
+    "def": "A crime against people because of who they are, such as their religion, colour or whom they love.",
+    "ex": "The painted insults on the temple were treated as a hate crime.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "loophole",
+    "pos": "noun",
+    "def": "A gap in a rule that lets people get around it.",
+    "ex": "He found a loophole: the sign said no dogs, but nothing about goats.",
+    "say": "",
+    "note": "It was first a narrow slit in a castle wall, for looking or shooting out.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "draconian",
+    "pos": "adjective",
+    "def": "Extremely strict and harsh.",
+    "ex": "A week without recess for one giggle is a draconian rule.",
+    "say": "druh-KOH-nee-un",
+    "note": "From Draco, who wrote very hard laws for ancient Athens.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kangaroo court",
+    "pos": "noun",
+    "def": "A false court that has already decided and does not care about fairness.",
+    "ex": "The angry crowd held a kangaroo court in the square.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "precedent",
+    "pos": "noun",
+    "def": "An earlier decision that later judges follow.",
+    "ex": "The case set a precedent for everyone who shares music online.",
+    "say": "PRESS-ih-dunt",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "jurisdiction",
+    "pos": "noun",
+    "def": "The area or the matters over which a court or police force has power.",
+    "ex": "The robbers crossed the border, out of the sheriff's jurisdiction.",
+    "say": "joor-iss-DIK-shun",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "cross-examine",
+    "pos": "verb",
+    "def": "To question a witness of the other side in court.",
+    "ex": "The lawyer began to cross-examine the gardener.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "murder",
+    "pos": "noun",
+    "def": "The crime of killing a person on purpose.",
+    "ex": "The court found him guilty of murder.",
+    "say": "MUR-dur",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "manslaughter",
+    "pos": "noun",
+    "def": "The crime of killing a person without having planned or meant to kill.",
+    "ex": "The charge was changed from murder to manslaughter.",
+    "say": "MAN-slaw-tur",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "homicide",
+    "pos": "noun",
+    "def": "The killing of one person by another. It is not always a crime, for example when it could not be helped.",
+    "ex": "The police treated the death as a homicide.",
+    "say": "HOM-ih-syd",
+    "note": "From the Latin for person and killing.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "genocide",
+    "pos": "noun",
+    "def": "Killing or trying to destroy a whole people because of who they are.",
+    "ex": "The museum tells the story of the genocide so that it is never forgotten.",
+    "say": "JEN-uh-syd",
+    "note": "The lawyer Raphael Lemkin made the word in the 1940s from the Greek for people and the Latin for killing.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "sexual assault",
+    "pos": "noun",
+    "def": "Any sexual touching or act that a person did not agree to. It is a serious crime.",
+    "ex": "In Canada, sexual assault is a crime even between married people.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "impaired driving",
+    "pos": "noun",
+    "def": "In Canada, the crime of driving after too much alcohol or after taking a drug.",
+    "ex": "He lost his licence for impaired driving.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "drug trafficking",
+    "pos": "noun",
+    "def": "The crime of selling or carrying illegal drugs.",
+    "ex": "The ring was charged with drug trafficking.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "assassination",
+    "pos": "noun",
+    "def": "The planned killing of a leader or another well-known person.",
+    "ex": "The assassination of the president shook the whole country.",
+    "say": "uh-sass-ih-NAY-shun",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "capital punishment",
+    "pos": "noun",
+    "def": "Punishing a crime by death. Canada ended it for murder in 1976.",
+    "ex": "Many countries have given up capital punishment.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "human trafficking",
+    "pos": "noun",
+    "def": "The crime of moving or holding people by force or tricks, to make them work or for sex.",
+    "ex": "The police freed six people from human trafficking.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "terrorism",
+    "pos": "noun",
+    "def": "Violence meant to frighten many people, to reach a political or religious goal.",
+    "ex": "The new law was meant to stop terrorism.",
+    "say": "TAIR-ur-iz-um",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   }
+  ],
+  "treasure": [
+   {
+    "w": "hue and cry",
+    "pos": "noun",
+    "def": "Long ago, the shouting of everybody who chased a thief. Now, a loud public fuss.",
+    "ex": "There was a hue and cry when the park was closed.",
+    "say": "HYOO",
+    "note": "In old England, all who heard it had to join the chase.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "highwayman",
+    "pos": "noun",
+    "def": "A robber on a horse who stopped travellers on the road.",
+    "ex": "The highwayman wore a mask and very fine boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "footpad",
+    "pos": "noun",
+    "def": "A robber on foot who waited for travellers on the road.",
+    "ex": "A footpad sprang out from behind the hedge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cutpurse",
+    "pos": "noun",
+    "def": "A thief who cut the strings of a purse hanging from a belt.",
+    "ex": "The cutpurse was gone before the lady noticed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Bow Street Runner",
+    "pos": "noun",
+    "def": "A member of one of London's first police groups, started in 1749.",
+    "ex": "The Bow Street Runner followed the coach on foot.",
+    "say": "BOH street",
+    "note": "Named after the street of their court.",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gaol",
+    "pos": "noun",
+    "def": "An old British spelling of jail.",
+    "ex": "The sheep thief sat in the village gaol.",
+    "say": "JAYL",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "thief-taker",
+    "pos": "noun",
+    "def": "In old England, a person paid to catch thieves.",
+    "ex": "The thief-taker knew every back street in the city.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "treasure trove",
+    "pos": "noun",
+    "def": "Gold or silver found hidden, whose owner is not known.",
+    "ex": "The farmer's plough hit a treasure trove.",
+    "say": "TROHV",
+    "note": "From an old French word for found. In England, it belonged to the king or queen.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pillory",
+    "pos": "noun",
+    "def": "A wooden frame on a post that held a person's head and hands, as a punishment in public.",
+    "ex": "A baker who sold light loaves might be put in the pillory.",
+    "say": "PIL-uh-ree",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "debtors' prison",
+    "pos": "noun",
+    "def": "A prison for people who could not pay what they owed.",
+    "ex": "The father of the writer Charles Dickens was sent to a debtors' prison.",
+    "say": "DET-urz",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Magna Carta",
+    "pos": "noun",
+    "def": "A list of rights that English lords made King John accept in 1215. It said that even a king must obey the law.",
+    "ex": "In the Magna Carta, the king promised not to lock up free men without a fair judgment.",
+    "say": "MAG-nuh KAR-tuh",
+    "note": "Latin for great charter.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Code of Hammurabi",
+    "pos": "noun",
+    "def": "One of the oldest lists of laws, carved in stone in Babylon (in today's Iraq) more than 3700 years ago.",
+    "ex": "The Code of Hammurabi has rules about builders, boats and barbers.",
+    "say": "hah-muu-RAH-bee",
+    "note": "Hammurabi was the king.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Twelve Tables",
+    "pos": "noun",
+    "def": "The first written laws of ancient Rome, from about 450 BC.",
+    "ex": "Roman schoolboys had to learn the Twelve Tables by heart.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lawspeaker",
+    "pos": "noun",
+    "def": "In old Scandinavia, a person who knew the laws by heart and said them aloud to the people.",
+    "ex": "The lawspeaker stood on a rock so that all could hear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Althing",
+    "pos": "noun",
+    "def": "The parliament of Iceland, begun in the year 930. In old times, people met there in the open air to make laws.",
+    "ex": "Families rode for days to reach the Althing.",
+    "say": "ALL-thing",
+    "note": "Thing was an old word for a meeting.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "moot",
+    "pos": "noun",
+    "def": "A meeting of the people in old England to settle quarrels and choose what to do.",
+    "ex": "The whole village came to the moot under the oak.",
+    "say": "MOOT",
+    "note": "A moot point is a question still open for argument.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "court of piepowders",
+    "pos": "noun",
+    "def": "A quick court held at a fair in old England, for quarrels between traders.",
+    "ex": "The juggler took the pie seller to the court of piepowders.",
+    "say": "PY-pow-durz",
+    "note": "From the old French for dusty feet: the feet of travellers.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "deemster",
+    "pos": "noun",
+    "def": "A judge on the Isle of Man, an island between Britain and Ireland.",
+    "ex": "The deemster read the new laws from the hill.",
+    "say": "DEEM-stur",
+    "note": "From deem, to judge.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "beadle",
+    "pos": "noun",
+    "def": "A minor officer of a church district who kept order.",
+    "ex": "The beadle woke the sleepers in church with a long stick.",
+    "say": "BEE-dul",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "assizes",
+    "pos": "noun",
+    "def": "Courts that travelled around England to judge serious crimes, until 1972.",
+    "ex": "The judge rode into town for the spring assizes.",
+    "say": "uh-SY-ziz",
+    "note": "From the old French for sitting.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tithing",
+    "pos": "noun",
+    "def": "In old England, a group of about ten households who had to answer for one another.",
+    "ex": "When one man ran off, his whole tithing was fined.",
+    "say": "TY-thing",
+    "note": "It is related to ten.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "frankpledge",
+    "pos": "noun",
+    "def": "The old English rule that neighbours in a group had to see that each of them kept the law.",
+    "ex": "Under frankpledge, everybody watched everybody.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "wergild",
+    "pos": "noun",
+    "def": "In very old laws of northern Europe, money paid to the family of a person who was killed.",
+    "ex": "The wergild of a noble was far higher than that of a farmer.",
+    "say": "WUR-gild",
+    "note": "Wer meant man, and gild meant payment.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "trial by combat",
+    "pos": "noun",
+    "def": "In the Middle Ages, a fight between two people to decide who was right.",
+    "ex": "The knight asked for a trial by combat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trial by ordeal",
+    "pos": "noun",
+    "def": "A very old way to decide guilt by a painful or dangerous test, in the belief that God would protect the innocent.",
+    "ex": "The Church stopped helping with trial by ordeal in 1215.",
+    "say": "or-DEEL",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sumptuary law",
+    "pos": "noun",
+    "def": "An old law about what people of each rank were allowed to wear or eat.",
+    "ex": "Under the sumptuary law, only nobles could wear purple silk.",
+    "say": "SUMP-choo-air-ee",
+    "note": "From the Latin for expense.",
+    "themes": [
+     "history",
+     "clothing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "letter of marque",
+    "pos": "noun",
+    "def": "A paper from a government that let a ship's captain attack enemy ships and keep what he took.",
+    "ex": "Without a letter of marque, the captain was only a pirate.",
+    "say": "MARK",
+    "note": "",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 8
+   },
+   {
+    "w": "transportation",
+    "pos": "noun",
+    "def": "In old Britain, the punishment of being sent across the sea, for example to Australia.",
+    "ex": "For stealing a sheep, he was given seven years of transportation.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Riot Act",
+    "pos": "noun",
+    "def": "An old British law, read aloud to a crowd to make it go home.",
+    "ex": "The mayor stood on the steps and read the Riot Act.",
+    "say": "",
+    "note": "To read somebody the riot act now means to scold them loudly.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Star Chamber",
+    "pos": "noun",
+    "def": "A secret and much feared court of the English kings, closed in 1641.",
+    "ex": "He was called before the Star Chamber for a rude poem.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "primogeniture",
+    "pos": "noun",
+    "def": "The rule that the oldest child, or the oldest son, gets all the land.",
+    "ex": "Because of primogeniture, the younger brothers had to go to sea.",
+    "say": "pry-moh-JEN-ih-chur",
+    "note": "From the Latin for first and birth.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mortmain",
+    "pos": "noun",
+    "def": "Land held for ever by a church or other body, so that it could never be sold or taxed.",
+    "ex": "The king made a law against mortmain.",
+    "say": "MORT-mayn",
+    "note": "From the old French for dead hand.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "replevin",
+    "pos": "noun",
+    "def": "A court action to get back things that were wrongly taken.",
+    "ex": "She used replevin to get her piano back.",
+    "say": "rih-PLEV-in",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "simony",
+    "pos": "noun",
+    "def": "The buying or selling of holy things or church offices.",
+    "ex": "The bishop was accused of simony.",
+    "say": "SY-muh-nee or SIM-uh-nee",
+    "note": "Named after Simon Magus, who in the Bible tries to buy holy power.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pettifogger",
+    "pos": "noun",
+    "def": "A small, tricky lawyer who argues about tiny things.",
+    "ex": "The pettifogger spent an hour on the meaning of the word porch.",
+    "say": "PET-ee-fog-ur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "John Doe",
+    "pos": "noun",
+    "def": "A name used in law for a man whose real name is not known or is kept secret.",
+    "ex": "The form said John Doe until they found out who he was.",
+    "say": "DOH",
+    "note": "For a woman, it is Jane Doe.",
+    "themes": [
+     "names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sub judice",
+    "pos": "adjective",
+    "def": "Still being decided by a court, so that people should not discuss it in public.",
+    "ex": "The minister would not answer, because the matter was sub judice.",
+    "say": "sub JOO-dih-see",
+    "note": "Latin for under a judge.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "caveat emptor",
+    "pos": "noun",
+    "def": "The old rule that a buyer must check things before paying.",
+    "ex": "The horse had only three good legs: caveat emptor!",
+    "say": "KAV-ee-at EMP-tor",
+    "note": "Latin for let the buyer beware.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "amicus curiae",
+    "pos": "noun",
+    "def": "A person or group who is not part of a case but gives the court helpful advice.",
+    "ex": "The nature club joined the case as an amicus curiae.",
+    "say": "uh-MEE-kus KYOOR-ee-ay",
+    "note": "Latin for a friend of the court.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "gibbet",
+    "pos": "noun",
+    "def": "A post on which the bodies of executed criminals were hung up as a warning.",
+    "ex": "The old map marks the hill where the gibbet stood.",
+    "say": "JIB-it",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "gallows",
+    "pos": "noun",
+    "def": "A wooden frame on which people were put to death by hanging.",
+    "ex": "The museum has a drawing of the town gallows.",
+    "say": "GAL-ohz",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "ducking stool",
+    "pos": "noun",
+    "def": "A chair in which people, mostly women, were tied and dipped in water as a punishment.",
+    "ex": "A ducking stool still hangs in the old church.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "regicide",
+    "pos": "noun",
+    "def": "The killing of a king or queen, or the person who does it.",
+    "ex": "After the regicide of Charles I, England had no king for eleven years.",
+    "say": "REJ-ih-syd",
+    "note": "From the Latin for king and killing.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "fratricide",
+    "pos": "noun",
+    "def": "The killing of one's own brother or sister.",
+    "ex": "The old story of Cain and Abel tells of a fratricide.",
+    "say": "FRAT-rih-syd",
+    "note": "From the Latin for brother and killing.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "patricide",
+    "pos": "noun",
+    "def": "The killing of one's own father.",
+    "ex": "The Greek tale of Oedipus turns on a patricide.",
+    "say": "PAT-rih-syd",
+    "note": "From the Latin for father and killing.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "matricide",
+    "pos": "noun",
+    "def": "The killing of one's own mother.",
+    "ex": "In the Greek play, Orestes is guilty of matricide.",
+    "say": "MAT-rih-syd",
+    "note": "From the Latin for mother and killing.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "infanticide",
+    "pos": "noun",
+    "def": "The killing of a baby.",
+    "ex": "The history book explains how poverty and shame led to infanticide.",
+    "say": "in-FAN-tih-syd",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "strappado",
+    "pos": "noun",
+    "def": "An old torture in which a person was hung up by the arms.",
+    "ex": "The prisoner was threatened with the strappado.",
+    "say": "struh-PAH-doh",
+    "note": "From the Italian for pull.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bastinado",
+    "pos": "noun",
+    "def": "An old punishment of beating the soles of the feet.",
+    "ex": "The traveller wrote about the bastinado with horror.",
+    "say": "bass-tih-NAY-doh",
+    "note": "From the Spanish for stick.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "thumbscrew",
+    "pos": "noun",
+    "def": "An old torture tool that crushed the thumbs.",
+    "ex": "The castle museum shows a rusty thumbscrew.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "peine forte et dure",
+    "pos": "noun",
+    "def": "An old English torture: pressing a person under heavy stones until they agreed to answer the court.",
+    "ex": "English law gave up peine forte et dure in the 1700s.",
+    "say": "PEN fort ay DOOR",
+    "note": "Old law French for strong and hard punishment.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "rumrunner",
+    "pos": "noun",
+    "def": "A person or boat that carried alcohol secretly when it was against the law.",
+    "ex": "The rumrunner slipped out of the harbour without lights.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings and origins)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Department of Justice Canada, Canada's System of Justice (civil and criminal cases, youth justice)",
+  "Wikipedia (Canadian Charter, Supreme Court of Canada, Magna Carta, Althing, court of piepowders and others)"
+ ],
+ "notes": "New collection, December 2026. Rules and fairness for small children, police and courts, rights, crimes, and old laws. Canadian terms come first; terms of other countries are named as such. Killing, sexual crimes, drug crimes, torture and execution are marked adult: true. This collection explains words; it does not give legal advice. No outside list was used."
+}

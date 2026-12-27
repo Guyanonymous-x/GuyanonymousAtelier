@@ -1,0 +1,2435 @@
+{
+ "id": "government-and-rule",
+ "title": "Who Rules? Leaders and Voting",
+ "shelf": "G",
+ "inspiredBy": "Phrontistery: Forms of Government (for ideas for some of the -cracy and -archy words only)",
+ "intro": "Who decides, and how? Here are words for leaders, voting, towns and countries, and for the many ways to rule: words in -cracy (from a Greek word for power) and -archy (from a Greek word for rule). At the end wait the old titles, from pharaoh and tsar to the wise men of the witan.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "king",
+    "pos": "noun",
+    "def": "A man who rules a country.",
+    "ex": "The king wore a red cloak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "queen",
+    "pos": "noun",
+    "def": "A woman who rules a country, or a king's wife.",
+    "ex": "The queen waved from the balcony.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "prince",
+    "pos": "noun",
+    "def": "The son of a king or queen.",
+    "ex": "The prince liked muddy boots better than shiny ones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "princess",
+    "pos": "noun",
+    "def": "The daughter of a king or queen.",
+    "ex": "The princess fixed the broken gate herself.",
+    "say": "PRIN-sess",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crown",
+    "pos": "noun",
+    "def": "A ring of gold and jewels worn on a ruler's head.",
+    "ex": "The crown was so heavy that he took it off for lunch.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "flag",
+    "pos": "noun",
+    "def": "A piece of cloth with colours and shapes that stands for a country or a group.",
+    "ex": "The flag of Canada has a red maple leaf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "leader",
+    "pos": "noun",
+    "def": "The person who goes first or tells others what to do.",
+    "ex": "Today I am the line leader.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "choose",
+    "pos": "verb",
+    "def": "To pick what you want.",
+    "ex": "You may choose the story tonight.",
+    "say": "CHOOZ",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "town",
+    "pos": "noun",
+    "def": "A place where many people live, smaller than a city.",
+    "ex": "Our town has one big hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "place"
+    ],
+    "g": 0
+   },
+   {
+    "w": "city",
+    "pos": "noun",
+    "def": "A very big town.",
+    "ex": "The city has tall buildings and a subway.",
+    "say": "SIT-ee",
+    "note": "",
+    "themes": [
+     "place"
+    ],
+    "g": 0
+   },
+   {
+    "w": "country",
+    "pos": "noun",
+    "def": "A land with its own people, flag and laws.",
+    "ex": "Canada is a very big country.",
+    "say": "KUN-tree",
+    "note": "",
+    "themes": [
+     "place"
+    ],
+    "g": 1
+   },
+   {
+    "w": "group",
+    "pos": "noun",
+    "def": "Some people or things together.",
+    "ex": "A group of us built a snow fort.",
+    "say": "GROOP",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "team",
+    "pos": "noun",
+    "def": "People who work or play together.",
+    "ex": "Our team picked a frog as its sign.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "boss",
+    "pos": "noun",
+    "def": "The person who tells the workers what to do.",
+    "ex": "My mom's boss let us visit the bakery.",
+    "say": "",
+    "note": "From the Dutch word for master.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "map",
+    "pos": "noun",
+    "def": "A drawing that shows where places are.",
+    "ex": "Find our town on the map.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "chief",
+    "pos": "noun",
+    "def": "The leader of a group, such as a fire department.",
+    "ex": "The fire chief let us sit in the truck.",
+    "say": "CHEEF",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "throne",
+    "pos": "noun",
+    "def": "A special chair for a king or queen.",
+    "ex": "The cat sat on the pillow like a queen on her throne.",
+    "say": "THROHN",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "palace",
+    "pos": "noun",
+    "def": "The large, grand home of a king, queen or other ruler.",
+    "ex": "The palace has a hundred windows.",
+    "say": "PAL-iss",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "castle",
+    "pos": "noun",
+    "def": "A strong old building with thick walls where a lord or king lived.",
+    "ex": "We climbed to the top of the castle.",
+    "say": "KASS-ul",
+    "note": "The t is silent.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "vote",
+    "pos": "verb",
+    "def": "To help choose by raising your hand or marking a paper.",
+    "ex": "Let's vote: who wants to go to the pond?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "decide",
+    "pos": "verb",
+    "def": "To make up your mind.",
+    "ex": "We have to decide on a name for the kitten.",
+    "say": "dih-SYD",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "mayor",
+    "pos": "noun",
+    "def": "The leader of a town or city.",
+    "ex": "The mayor cut the ribbon at the new library.",
+    "say": "MAY-ur",
+    "note": "From the Latin for greater.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "meeting",
+    "pos": "noun",
+    "def": "A time when people come together to talk.",
+    "ex": "We had a class meeting about the garden.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "empress",
+    "pos": "noun",
+    "def": "A woman who rules many lands, or an emperor's wife.",
+    "ex": "The empress sent a ship full of oranges.",
+    "say": "EM-priss",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "emperor",
+    "pos": "noun",
+    "def": "A man who rules many lands.",
+    "ex": "The emperor built a long, straight road.",
+    "say": "EM-pur-ur",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "national",
+    "pos": "adjective",
+    "def": "Belonging to a whole country.",
+    "ex": "The beaver is a national animal of Canada.",
+    "say": "NASH-uh-nul",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "anthem",
+    "pos": "noun",
+    "def": "The special song of a country.",
+    "ex": "We stood up for the anthem.",
+    "say": "AN-thum",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "capital",
+    "pos": "noun",
+    "def": "The city where a country's government meets.",
+    "ex": "Ottawa is the capital of Canada.",
+    "say": "KAP-ih-tul",
+    "note": "",
+    "themes": [
+     "Canada",
+     "place"
+    ],
+    "g": 3
+   },
+   {
+    "w": "border",
+    "pos": "noun",
+    "def": "The line where one country ends and the next begins.",
+    "ex": "We stopped at the border to show our papers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "place"
+    ],
+    "g": 3
+   }
+  ],
+  "stretch": [
+   {
+    "w": "government",
+    "pos": "noun",
+    "def": "The people who run a country, a province or a town.",
+    "ex": "The government is building a new bridge.",
+    "say": "GUV-urn-munt",
+    "note": "From the Latin for steer, as you steer a ship.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "election",
+    "pos": "noun",
+    "def": "A time when people vote to choose their leaders.",
+    "ex": "There were long lines on election day.",
+    "say": "ih-LEK-shun",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "citizen",
+    "pos": "noun",
+    "def": "A person who belongs to a country, with its rights and duties.",
+    "ex": "She became a citizen of Canada last week.",
+    "say": "SIT-ih-zun",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "council",
+    "pos": "noun",
+    "def": "A group of people chosen to make decisions together.",
+    "ex": "The town council voted for a new skating rink.",
+    "say": "KOWN-sul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "candidate",
+    "pos": "noun",
+    "def": "A person who wants to be chosen in an election.",
+    "ex": "Each candidate gave a short speech.",
+    "say": "KAN-dih-dayt",
+    "note": "From the Latin for dressed in white: in Rome they wore bright white robes.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ballot",
+    "pos": "noun",
+    "def": "The paper on which you mark your vote.",
+    "ex": "She folded her ballot and dropped it in the box.",
+    "say": "BAL-ut",
+    "note": "From the Italian for little ball: people once voted with small balls.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "poll",
+    "pos": "noun",
+    "def": "A question put to many people to find out what they think. In the plural, the place where people vote.",
+    "ex": "In our poll, most children liked mango best.",
+    "say": "POHL",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "province",
+    "pos": "noun",
+    "def": "One of the ten large parts of Canada, each with its own government.",
+    "ex": "Prince Edward Island is the smallest province.",
+    "say": "PROV-inss",
+    "note": "",
+    "themes": [
+     "Canada",
+     "place"
+    ],
+    "g": 3
+   },
+   {
+    "w": "territory",
+    "pos": "noun",
+    "def": "Land that belongs to a country or people. In Canada, one of the three large areas in the north.",
+    "ex": "Nunavut is the newest territory of Canada.",
+    "say": "TAIR-ih-tor-ee",
+    "note": "",
+    "themes": [
+     "Canada",
+     "place"
+    ],
+    "g": 4
+   },
+   {
+    "w": "president",
+    "pos": "noun",
+    "def": "The head of many countries, such as France and the United States, or of a club.",
+    "ex": "The president of the chess club rang the bell.",
+    "say": "PREZ-ih-dunt",
+    "note": "From the Latin for sit in front.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prime minister",
+    "pos": "noun",
+    "def": "The head of the government in Canada and many other countries.",
+    "ex": "The prime minister lives in the same city where Parliament meets.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "premier",
+    "pos": "noun",
+    "def": "The head of the government of a Canadian province or territory.",
+    "ex": "The premier opened the new hospital.",
+    "say": "PREEM-yur or PREM-eer",
+    "note": "It means first in French.",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "parliament",
+    "pos": "noun",
+    "def": "The group of people who make the laws of a country such as Canada.",
+    "ex": "Parliament meets in Ottawa.",
+    "say": "PAR-luh-munt",
+    "note": "From the French for speak.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "minister",
+    "pos": "noun",
+    "def": "A person who runs one part of the government, such as health or fishing.",
+    "ex": "The minister of health visited our school.",
+    "say": "MIN-iss-tur",
+    "note": "From the Latin for servant.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "speech",
+    "pos": "noun",
+    "def": "A talk given to many people.",
+    "ex": "His speech was short, and everybody clapped.",
+    "say": "SPEECH",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "majority",
+    "pos": "noun",
+    "def": "More than half.",
+    "ex": "A majority voted for the blue shirts.",
+    "say": "muh-JOR-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "democracy",
+    "pos": "noun",
+    "def": "A way of ruling in which the people choose their leaders by voting.",
+    "ex": "In a democracy, everyone's vote counts the same.",
+    "say": "dih-MOK-ruh-see",
+    "note": "From the Greek for people and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "monarch",
+    "pos": "noun",
+    "def": "A king, queen, emperor or empress.",
+    "ex": "The monarch's face is on many coins.",
+    "say": "MON-ark",
+    "note": "From the Greek for one and rule.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "monarchy",
+    "pos": "noun",
+    "def": "A country that has a king or queen.",
+    "ex": "Canada, Japan and Sweden are each a monarchy.",
+    "say": "MON-ar-kee",
+    "note": "From the Greek for one and rule.",
+    "themes": [
+     "-archy",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "republic",
+    "pos": "noun",
+    "def": "A country with no king or queen, where the head is usually a president.",
+    "ex": "Ireland became a republic.",
+    "say": "rih-PUB-lik",
+    "note": "From the Latin for a public matter.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "empire",
+    "pos": "noun",
+    "def": "Many lands under one ruler.",
+    "ex": "The Roman Empire reached from Scotland to Egypt.",
+    "say": "EM-pyr",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "colony",
+    "pos": "noun",
+    "def": "A land ruled by a faraway country that sends people to settle there. Often other people already lived there.",
+    "ex": "Newfoundland was once a British colony.",
+    "say": "KOL-uh-nee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ruler",
+    "pos": "noun",
+    "def": "A person who rules a country.",
+    "ex": "The young ruler asked the farmers for advice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "reign",
+    "pos": "noun",
+    "def": "The time during which a king or queen rules.",
+    "ex": "Queen Victoria's reign lasted more than 63 years.",
+    "say": "RAYN",
+    "note": "The g is silent.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "heir",
+    "pos": "noun",
+    "def": "The person who will get the crown, the house or the money next.",
+    "ex": "The king's oldest daughter is his heir.",
+    "say": "AIR",
+    "note": "The h is silent.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "petition",
+    "pos": "noun",
+    "def": "A letter that many people sign to ask for something.",
+    "ex": "Four hundred people signed the petition for a bike path.",
+    "say": "puh-TISH-un",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "protest",
+    "pos": "noun",
+    "def": "A gathering of people who show that they are against something.",
+    "ex": "The children made signs for the protest about the park.",
+    "say": "PROH-test",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "campaign",
+    "pos": "noun",
+    "def": "All the work done to win votes or to reach a goal.",
+    "ex": "Her campaign had yellow buttons and a song.",
+    "say": "kam-PAYN",
+    "note": "From a word for open field, where armies once moved.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "embassy",
+    "pos": "noun",
+    "def": "The office of one country in another country's capital.",
+    "ex": "We went to the embassy to get a new passport.",
+    "say": "EM-buh-see",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "ambassador",
+    "pos": "noun",
+    "def": "A person who speaks for their country in another country.",
+    "ex": "The ambassador learned to say good morning in Finnish.",
+    "say": "am-BASS-uh-dur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "passport",
+    "pos": "noun",
+    "def": "A little book that shows which country you belong to and lets you travel.",
+    "ex": "They stamped my passport at the airport.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "treaty",
+    "pos": "noun",
+    "def": "A written promise between countries or peoples.",
+    "ex": "The two countries signed a treaty to end the war.",
+    "say": "TREE-tee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tyrant",
+    "pos": "noun",
+    "def": "A cruel and unfair ruler.",
+    "ex": "The people feared the tyrant and his spies.",
+    "say": "TY-runt",
+    "note": "From Greek, where at first it meant only a ruler who had taken power.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "politics",
+    "pos": "noun",
+    "def": "The work of deciding how a country or town is run, and of winning the power to do it.",
+    "ex": "She went into politics to clean up the river.",
+    "say": "POL-ih-tiks",
+    "note": "From the Greek for city.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "politician",
+    "pos": "noun",
+    "def": "A person whose job is in politics.",
+    "ex": "The politician answered questions for two hours.",
+    "say": "pol-ih-TISH-un",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "political party",
+    "pos": "noun",
+    "def": "A group of people with similar ideas who try to win elections together.",
+    "ex": "She joined a political party when she was 18.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "member of Parliament",
+    "pos": "noun",
+    "def": "A person chosen by the voters of one area to speak for them in Parliament. Short: MP.",
+    "ex": "Our member of Parliament came to the fall fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "senator",
+    "pos": "noun",
+    "def": "A member of a senate, one of the two parts of some parliaments.",
+    "ex": "The senator read the new law with a red pencil in hand.",
+    "say": "SEN-uh-tur",
+    "note": "From the Latin for old man: Rome's senate was a council of elders.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "governor general",
+    "pos": "noun",
+    "def": "The person who stands in for the king or queen in Canada and some other countries.",
+    "ex": "The governor general gave her a medal for bravery.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "alderman",
+    "pos": "noun",
+    "def": "An old word for a member of a town council.",
+    "ex": "The alderman promised to mend the bridge.",
+    "say": "AWL-dur-mun",
+    "note": "From the Old English for older man. Today people say councillor.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "municipal",
+    "pos": "adjective",
+    "def": "Having to do with a town or city.",
+    "ex": "The municipal pool opens in June.",
+    "say": "myoo-NISS-ih-pul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "federal",
+    "pos": "adjective",
+    "def": "Having to do with a whole country that is made up of provinces or states.",
+    "ex": "Money and the army are federal matters in Canada.",
+    "say": "FED-ur-ul",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "constitution",
+    "pos": "noun",
+    "def": "The highest law of a country. It says how the country is ruled and what rights people have.",
+    "ex": "The constitution says that everyone may believe what they like.",
+    "say": "kon-stih-TOO-shun",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "Confederation",
+    "pos": "noun",
+    "def": "The joining of provinces in 1867 to make the country of Canada.",
+    "ex": "Canada Day marks the anniversary of Confederation.",
+    "say": "kun-fed-uh-RAY-shun",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "independence",
+    "pos": "noun",
+    "def": "Being free to rule yourself.",
+    "ex": "India won its independence in 1947.",
+    "say": "in-dih-PEN-duns",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "United Nations",
+    "pos": "noun",
+    "def": "A group of nearly all the countries of the world that works for peace. It began in 1945.",
+    "ex": "The United Nations sent tents after the earthquake.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "legislature",
+    "pos": "noun",
+    "def": "The group of people who make the laws of a country or a province.",
+    "ex": "Our class visited the legislature and sat in the gallery.",
+    "say": "LEJ-iss-lay-chur",
+    "note": "From the Latin for law.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "cabinet",
+    "pos": "noun",
+    "def": "The small group of ministers who run the government with the prime minister or president.",
+    "ex": "The cabinet met until midnight.",
+    "say": "KAB-ih-nit",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "riding",
+    "pos": "noun",
+    "def": "In Canada, an area that elects one member of Parliament.",
+    "ex": "Our riding is as big as a small country.",
+    "say": "",
+    "note": "It has nothing to do with horses. It comes from an old Norse word for a third part.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "reeve",
+    "pos": "noun",
+    "def": "In parts of Canada, the elected head of a township or rural area, much like a mayor.",
+    "ex": "The reeve knows every gravel road in the township.",
+    "say": "REEV",
+    "note": "Long ago it was an officer of a lord or king in England.",
+    "themes": [
+     "Canada",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "opposition",
+    "pos": "noun",
+    "def": "The members of a parliament who do not belong to the government and who question it.",
+    "ex": "The leader of the opposition asked about the cost.",
+    "say": "op-uh-ZISH-un",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "House of Commons",
+    "pos": "noun",
+    "def": "The part of Parliament in Canada or Britain whose members are elected.",
+    "ex": "The House of Commons was noisy that afternoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Question Period",
+    "pos": "noun",
+    "def": "The time each day when members of Canada's Parliament ask the government questions.",
+    "ex": "She was sharp and funny in Question Period.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "debate",
+    "pos": "noun",
+    "def": "A talk with rules in which people argue for and against something.",
+    "ex": "The debate about school uniforms was lively.",
+    "say": "dih-BAYT",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "policy",
+    "pos": "noun",
+    "def": "A plan or set of rules that a government or group follows.",
+    "ex": "The new policy is to plant two trees for each one cut.",
+    "say": "POL-ih-see",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "bill",
+    "pos": "noun",
+    "def": "A plan for a new law, before it has been voted on.",
+    "ex": "The bill about clean water passed by six votes.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "veto",
+    "pos": "noun",
+    "def": "The power of one person or group to say no and stop a decision.",
+    "ex": "The mayor used her veto to stop the plan.",
+    "say": "VEE-toh",
+    "note": "It is Latin for I forbid.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "referendum",
+    "pos": "noun",
+    "def": "A vote in which all the people answer one question.",
+    "ex": "The island held a referendum about the bridge.",
+    "say": "ref-uh-REN-dum",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "plebiscite",
+    "pos": "noun",
+    "def": "A vote by all the people on one question, often only to give advice.",
+    "ex": "The town held a plebiscite on the casino.",
+    "say": "PLEB-ih-syt",
+    "note": "From the Latin for a decision of the common people.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "suffrage",
+    "pos": "noun",
+    "def": "The right to vote.",
+    "ex": "She marched for women's suffrage.",
+    "say": "SUF-rij",
+    "note": "In Canada, most women could vote for Parliament from 1918, but many First Nations people only from 1960.",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "suffragette",
+    "pos": "noun",
+    "def": "A woman in Britain who fought for votes for women in the early 1900s.",
+    "ex": "The suffragette chained herself to the fence.",
+    "say": "suf-ruh-JET",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "coalition",
+    "pos": "noun",
+    "def": "Two or more parties that join to govern together.",
+    "ex": "After the election, three parties formed a coalition.",
+    "say": "koh-uh-LISH-un",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "quorum",
+    "pos": "noun",
+    "def": "The number of members who must be there before a meeting can decide anything.",
+    "ex": "Two people were ill, so there was no quorum.",
+    "say": "KWOR-um",
+    "note": "It is Latin for of whom.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "backbencher",
+    "pos": "noun",
+    "def": "A member of Parliament who is not a minister and sits in the rows behind.",
+    "ex": "The backbencher made one good speech a year.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "whip",
+    "pos": "noun",
+    "def": "The member of a party who makes sure that the others come and vote.",
+    "ex": "The whip counted heads before the vote.",
+    "say": "",
+    "note": "From whipper-in, the hunter's helper who kept the hounds together.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "prorogue",
+    "pos": "verb",
+    "def": "To end one session (a long run of meetings) of a parliament without an election.",
+    "ex": "The prime minister asked the governor general to prorogue Parliament.",
+    "say": "pruh-ROHG",
+    "note": "From the Latin for put off.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Hansard",
+    "pos": "noun",
+    "def": "The printed record of everything said in Parliament.",
+    "ex": "Her first speech is in Hansard.",
+    "say": "HAN-surd",
+    "note": "Named after a London printer, Thomas Hansard.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Speech from the Throne",
+    "pos": "noun",
+    "def": "The speech that opens a session of Parliament and tells what the government plans.",
+    "ex": "The Speech from the Throne promised more trains.",
+    "say": "",
+    "note": "In Canada, the governor general usually reads it for the monarch.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "minority government",
+    "pos": "noun",
+    "def": "A government whose party has fewer than half of the seats, so that it needs help from others.",
+    "ex": "A minority government has to listen carefully.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "Crown corporation",
+    "pos": "noun",
+    "def": "In Canada, a company that belongs to the government, such as Canada Post.",
+    "ex": "He drives a truck for a Crown corporation.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bureaucracy",
+    "pos": "noun",
+    "def": "Government by many offices, rules and forms.",
+    "ex": "It took months to get a permit through the bureaucracy.",
+    "say": "byoo-ROK-ruh-see",
+    "note": "From the French for desk and the Greek for power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hierarchy",
+    "pos": "noun",
+    "def": "A system in which people or things are ranked one above another.",
+    "ex": "In the hierarchy of the ship, the cook came above the cabin boy.",
+    "say": "HY-ur-ar-kee",
+    "note": "From the Greek for sacred and rule.",
+    "themes": [
+     "-archy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "anarchy",
+    "pos": "noun",
+    "def": "No rule at all. Often it means disorder; some thinkers mean people living together freely without rulers.",
+    "ex": "When the teacher left, there was anarchy for a minute.",
+    "say": "AN-ur-kee",
+    "note": "From the Greek for without a ruler.",
+    "themes": [
+     "-archy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dictator",
+    "pos": "noun",
+    "def": "A ruler with total power whom nobody can vote out.",
+    "ex": "The dictator closed every newspaper.",
+    "say": "DIK-tay-tur",
+    "note": "In ancient Rome, it was a leader chosen for a short time in an emergency.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dictatorship",
+    "pos": "noun",
+    "def": "A country or time in which one person has total power.",
+    "ex": "They fled from the dictatorship on foot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "autocracy",
+    "pos": "noun",
+    "def": "Rule by one person with unlimited power.",
+    "ex": "Under the tsars, Russia was an autocracy.",
+    "say": "aw-TOK-ruh-see",
+    "note": "From the Greek for self and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aristocracy",
+    "pos": "noun",
+    "def": "Rule by nobles, or the noble families themselves.",
+    "ex": "The aristocracy came to the ball in golden coaches.",
+    "say": "air-iss-TOK-ruh-see",
+    "note": "From the Greek for best and power.",
+    "themes": [
+     "-cracy",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oligarchy",
+    "pos": "noun",
+    "def": "Rule by a small group of people.",
+    "ex": "A few rich families ran the city as an oligarchy.",
+    "say": "OL-ih-gar-kee",
+    "note": "From the Greek for few and rule.",
+    "themes": [
+     "-archy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "plutocracy",
+    "pos": "noun",
+    "def": "Rule by the rich.",
+    "ex": "If only the wealthy can afford to run, the country becomes a plutocracy.",
+    "say": "ploo-TOK-ruh-see",
+    "note": "From the Greek for wealth and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "theocracy",
+    "pos": "noun",
+    "def": "Rule in the name of God, by priests or other religious leaders.",
+    "ex": "In a theocracy, religious law is the law of the land.",
+    "say": "thee-OK-ruh-see",
+    "note": "From the Greek for god and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "meritocracy",
+    "pos": "noun",
+    "def": "A system in which people rise because of skill and hard work, not family or money.",
+    "ex": "The orchestra is a meritocracy: players try out behind a screen.",
+    "say": "mair-ih-TOK-ruh-see",
+    "note": "A word of the 1950s, from merit.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "technocracy",
+    "pos": "noun",
+    "def": "Rule by experts in science and technology.",
+    "ex": "In his novel, engineers run the planet as a technocracy.",
+    "say": "tek-NOK-ruh-see",
+    "note": "",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "matriarchy",
+    "pos": "noun",
+    "def": "A family, group or society led by women.",
+    "ex": "An elephant herd is a matriarchy, led by an old female.",
+    "say": "MAY-tree-ar-kee",
+    "note": "From the Latin for mother and the Greek for rule.",
+    "themes": [
+     "-archy",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "patriarchy",
+    "pos": "noun",
+    "def": "A family, group or society led by men, or one in which men have most of the power.",
+    "ex": "Women in the old patriarchy could not own land.",
+    "say": "PAY-tree-ar-kee",
+    "note": "From the Greek for father and rule.",
+    "themes": [
+     "-archy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kleptocracy",
+    "pos": "noun",
+    "def": "Rule by people who use their power to steal.",
+    "ex": "The country's gold vanished under the kleptocracy.",
+    "say": "klep-TOK-ruh-see",
+    "note": "From the Greek for thief and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gerontocracy",
+    "pos": "noun",
+    "def": "Rule by old people.",
+    "ex": "With every minister over 80, it was a gerontocracy.",
+    "say": "jair-un-TOK-ruh-see",
+    "note": "From the Greek for old man and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kakistocracy",
+    "pos": "noun",
+    "def": "Rule by the worst or least able people.",
+    "ex": "The satirist called the pirate island a kakistocracy.",
+    "say": "kak-iss-TOK-ruh-see",
+    "note": "From the Greek for worst and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 8
+   },
+   {
+    "w": "totalitarian",
+    "pos": "adjective",
+    "def": "Controlling every part of people's lives, even what they read and say.",
+    "ex": "In the totalitarian state, neighbours were told to spy on one another.",
+    "say": "toh-tal-ih-TAIR-ee-un",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "coup d'état",
+    "pos": "noun",
+    "def": "A sudden taking of power by a small group, often from the army.",
+    "ex": "The president was at the seaside when the coup d'état began.",
+    "say": "koo day-TAH",
+    "note": "French for blow against the state.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "junta",
+    "pos": "noun",
+    "def": "A group of army officers who rule after taking power.",
+    "ex": "The junta promised elections but kept putting them off.",
+    "say": "HUUN-tuh or JUN-tuh",
+    "note": "From the Spanish for joined together.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sovereignty",
+    "pos": "noun",
+    "def": "The full right of a country or people to rule itself.",
+    "ex": "The small island guards its sovereignty.",
+    "say": "SOV-run-tee",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "diplomacy",
+    "pos": "noun",
+    "def": "The work of keeping good relations between countries by talking.",
+    "ex": "Quiet diplomacy ended the quarrel over fish.",
+    "say": "dih-PLOH-muh-see",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "sanctions",
+    "pos": "noun",
+    "def": "Limits on trade or travel meant to make a country change what it does.",
+    "ex": "The sanctions stopped the sale of oil.",
+    "say": "SANK-shunz",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "lobbyist",
+    "pos": "noun",
+    "def": "A person paid to talk politicians into helping a company or cause.",
+    "ex": "The lobbyist knew every member by first name.",
+    "say": "LOB-ee-ist",
+    "note": "From the lobby, the hall where people wait to speak to them.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gerrymander",
+    "pos": "verb",
+    "def": "To draw the lines of voting areas unfairly so that one side wins.",
+    "ex": "They tried to gerrymander the map, and one area looked like a snake.",
+    "say": "JAIR-ee-man-dur",
+    "note": "From the American governor Elbridge Gerry and the word salamander.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "filibuster",
+    "pos": "noun",
+    "def": "A very long speech made to stop or delay a vote.",
+    "ex": "During the filibuster, one member read out a cookbook.",
+    "say": "FIL-ih-bus-tur",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "lame duck",
+    "pos": "noun",
+    "def": "A leader who is still in office but will soon be replaced, and so has little power.",
+    "ex": "After losing the election, he was a lame duck for two months.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "pork barrel",
+    "pos": "noun",
+    "def": "Government money spent on local projects just to win votes there.",
+    "ex": "Critics called the bridge to nowhere pork barrel spending.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "manifesto",
+    "pos": "noun",
+    "def": "A public paper that tells what a party or group believes and wants.",
+    "ex": "The painters wrote a manifesto and nailed it to the door.",
+    "say": "man-ih-FESS-toh",
+    "note": "From Italian.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "devolution",
+    "pos": "noun",
+    "def": "Handing down of power from a central government to smaller areas.",
+    "ex": "Devolution gave Scotland its own parliament again.",
+    "say": "dev-uh-LOO-shun",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "bicameral",
+    "pos": "adjective",
+    "def": "Having two houses, as a parliament with a senate and a house of commons.",
+    "ex": "Canada has a bicameral parliament.",
+    "say": "by-KAM-ur-ul",
+    "note": "From the Latin for two rooms.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "proportional representation",
+    "pos": "noun",
+    "def": "A way of voting in which each party gets seats to match its share of the votes.",
+    "ex": "With proportional representation, a tenth of the votes means about a tenth of the seats.",
+    "say": "pruh-POR-shuh-nul rep-rih-zen-TAY-shun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "first past the post",
+    "pos": "noun",
+    "def": "A way of voting in which the person with the most votes in an area wins, even with less than half.",
+    "ex": "Canada elects its members of Parliament by first past the post.",
+    "say": "",
+    "note": "The name comes from horse racing.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "notwithstanding clause",
+    "pos": "noun",
+    "def": "A part of Canada's constitution that lets a government pass a law for five years even if it goes against some rights.",
+    "ex": "The province used the notwithstanding clause, and many people protested.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "law"
+    ],
+    "g": 10
+   }
+  ],
+  "treasure": [
+   {
+    "w": "pharaoh",
+    "pos": "noun",
+    "def": "A king or queen of ancient Egypt.",
+    "ex": "The pharaoh sailed down the Nile.",
+    "say": "FAIR-oh",
+    "note": "It comes from Egyptian words for great house.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shogun",
+    "pos": "noun",
+    "def": "A general who ruled Japan in the emperor's name.",
+    "ex": "The shogun lived behind a moat.",
+    "say": "SHOH-gun",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "daimyo",
+    "pos": "noun",
+    "def": "A great lord in old Japan.",
+    "ex": "The daimyo travelled with a thousand men.",
+    "say": "DY-myoh",
+    "note": "From Japanese words for great name.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mikado",
+    "pos": "noun",
+    "def": "An old word, used mostly by foreigners, for the emperor of Japan.",
+    "ex": "The traveller hoped to see the mikado.",
+    "say": "mih-KAH-doh",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tsar",
+    "pos": "noun",
+    "def": "The ruler of Russia until 1917. Also spelled czar.",
+    "ex": "The tsar had a summer palace by the sea.",
+    "say": "ZAR",
+    "note": "It comes from the name Caesar.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tsarina",
+    "pos": "noun",
+    "def": "A tsar's wife, or a woman who ruled Russia.",
+    "ex": "The tsarina collected clocks.",
+    "say": "zah-REE-nuh",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kaiser",
+    "pos": "noun",
+    "def": "The emperor of Germany or Austria.",
+    "ex": "The kaiser wore a helmet with a spike.",
+    "say": "KY-zur",
+    "note": "It comes from the name Caesar.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sultan",
+    "pos": "noun",
+    "def": "The title of some Muslim kings.",
+    "ex": "The sultan gave the poet a robe of honour.",
+    "say": "SUL-tun",
+    "note": "From the Arabic for power.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "caliph",
+    "pos": "noun",
+    "def": "A leader of the Muslim world who was seen as following after the Prophet Muhammad.",
+    "ex": "The caliph in Baghdad founded a house of learning.",
+    "say": "KAY-lif",
+    "note": "From the Arabic for one who comes after.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "emir",
+    "pos": "noun",
+    "def": "A ruler or commander in some Muslim countries.",
+    "ex": "The emir is fond of falcons.",
+    "say": "eh-MEER",
+    "note": "From the Arabic for commander.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "khan",
+    "pos": "noun",
+    "def": "A ruler of the Mongols and other peoples of Central Asia.",
+    "ex": "The khan moved his court of tents with the seasons.",
+    "say": "KAHN",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shah",
+    "pos": "noun",
+    "def": "The king of Persia, now Iran.",
+    "ex": "The shah sat on a throne set with jewels.",
+    "say": "SHAH",
+    "note": "Our word chess comes from it, because the piece to catch is the king.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "maharaja",
+    "pos": "noun",
+    "def": "A great king or prince in India.",
+    "ex": "The maharaja rode in on an elephant.",
+    "say": "mah-huh-RAH-juh",
+    "note": "From Sanskrit words for great and king.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nawab",
+    "pos": "noun",
+    "def": "A Muslim governor or prince in old India.",
+    "ex": "The nawab built a garden with forty fountains.",
+    "say": "nuh-WAHB",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vizier",
+    "pos": "noun",
+    "def": "The chief helper of a sultan or other ruler.",
+    "ex": "The wise vizier told the sultan to wait until morning.",
+    "say": "vih-ZEER",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "viceroy",
+    "pos": "noun",
+    "def": "A person who rules a land in the name of a faraway king or queen.",
+    "ex": "The viceroy waited months for the king's letters.",
+    "say": "VYSS-roy",
+    "note": "From the Latin for in place of and the French for king.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "regent",
+    "pos": "noun",
+    "def": "A person who rules while the true king or queen is too young, ill or away.",
+    "ex": "His aunt was regent until he turned 18.",
+    "say": "REE-junt",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "interregnum",
+    "pos": "noun",
+    "def": "The time between one ruler and the next, when nobody is on the throne.",
+    "ex": "During the interregnum, a council ran the country.",
+    "say": "in-tur-REG-num",
+    "note": "Latin for between reigns.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dauphin",
+    "pos": "noun",
+    "def": "The oldest son of the king of France.",
+    "ex": "The dauphin was only four years old.",
+    "say": "DAW-fin",
+    "note": "It means dolphin: there were dolphins on the family's shield.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "infanta",
+    "pos": "noun",
+    "def": "A daughter of the king of Spain or Portugal.",
+    "ex": "The painter showed the little infanta with her dog.",
+    "say": "in-FAN-tuh",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "duke",
+    "pos": "noun",
+    "def": "A nobleman just below a prince.",
+    "ex": "The duke lent his horses to the farmers.",
+    "say": "",
+    "note": "From the Latin for leader.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "margrave",
+    "pos": "noun",
+    "def": "A German lord who guarded the land along a border.",
+    "ex": "The margrave kept watch from a stone tower.",
+    "say": "MAR-grayv",
+    "note": "From old words for border and count.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "elector",
+    "pos": "noun",
+    "def": "One of the few German princes who chose the emperor.",
+    "ex": "Each elector arrived with a train of wagons.",
+    "say": "ih-LEK-tur",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "doge",
+    "pos": "noun",
+    "def": "The head of the old republic of Venice, chosen for life.",
+    "ex": "Every year the doge threw a gold ring into the sea.",
+    "say": "DOHJ",
+    "note": "From the Latin for leader, like duke.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "podesta",
+    "pos": "noun",
+    "def": "A chief judge or governor of an Italian city in the Middle Ages, often brought in from outside so that he would be fair.",
+    "ex": "The podesta was not allowed to dine with the townspeople.",
+    "say": "poh-DESS-tuh",
+    "note": "From the Latin for power.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "voivode",
+    "pos": "noun",
+    "def": "A governor or prince in old Romania, Poland and nearby lands.",
+    "ex": "The voivode ruled from a castle in the hills.",
+    "say": "VOY-vohd",
+    "note": "From Slavic words for war and lead.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stadtholder",
+    "pos": "noun",
+    "def": "The chief officer of the old Dutch republic.",
+    "ex": "The stadtholder led both the army and the fleet.",
+    "say": "STAT-hohl-dur",
+    "note": "From the Dutch for place holder.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "satrap",
+    "pos": "noun",
+    "def": "A governor of a part of the old Persian Empire.",
+    "ex": "Each satrap sent gold and horses to the king.",
+    "say": "SAT-rap or SAY-trap",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "archon",
+    "pos": "noun",
+    "def": "One of the chief officers of ancient Athens.",
+    "ex": "The archon settled quarrels about land.",
+    "say": "AR-kon",
+    "note": "From the Greek for rule, like the ending -archy.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ephor",
+    "pos": "noun",
+    "def": "One of the five officers who watched over even the kings of ancient Sparta.",
+    "ex": "The ephor held his office for one year.",
+    "say": "EF-or",
+    "note": "From the Greek for overseer.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "consul",
+    "pos": "noun",
+    "def": "One of the two heads of ancient Rome, chosen for a year. Today, an officer who helps citizens in a foreign city.",
+    "ex": "The consul lost his sandals on the way to the senate.",
+    "say": "KON-sul",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tribune",
+    "pos": "noun",
+    "def": "An officer of ancient Rome who protected the common people.",
+    "ex": "The tribune shouted veto, and the plan was dead.",
+    "say": "TRIB-yoon",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "praetor",
+    "pos": "noun",
+    "def": "A high officer of ancient Rome, often a judge.",
+    "ex": "The praetor heard the case in the open square.",
+    "say": "PREE-tur",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aedile",
+    "pos": "noun",
+    "def": "An officer of ancient Rome who looked after streets, buildings, markets and games.",
+    "ex": "The aedile fined the baker for blocking the street.",
+    "say": "EE-dyl",
+    "note": "From the Latin for building.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quaestor",
+    "pos": "noun",
+    "def": "An officer of ancient Rome who looked after public money.",
+    "ex": "The quaestor counted the coins twice.",
+    "say": "KWESS-tur",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lictor",
+    "pos": "noun",
+    "def": "A guard who walked before a high officer of ancient Rome with a bundle of rods.",
+    "ex": "The lictor called out for people to make way.",
+    "say": "LIK-tur",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "triumvirate",
+    "pos": "noun",
+    "def": "A group of three people who rule together.",
+    "ex": "Three sisters ran the hotel as a triumvirate.",
+    "say": "try-UM-vur-it",
+    "note": "From the Latin for three men.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tetrarchy",
+    "pos": "noun",
+    "def": "Rule by four people. The Roman Empire was split among four rulers in the year 293.",
+    "ex": "A statue in Venice shows the tetrarchy as four men holding on to one another.",
+    "say": "TET-rar-kee",
+    "note": "From the Greek for four and rule.",
+    "themes": [
+     "-archy",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "heptarchy",
+    "pos": "noun",
+    "def": "Seven kingdoms side by side, as in very old England.",
+    "ex": "Kent was one kingdom of the heptarchy.",
+    "say": "HEP-tar-kee",
+    "note": "From the Greek for seven and rule.",
+    "themes": [
+     "-archy",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "diarchy",
+    "pos": "noun",
+    "def": "Rule by two people together.",
+    "ex": "Sparta was a diarchy, with two kings at once.",
+    "say": "DY-ar-kee",
+    "note": "From the Greek for two and rule.",
+    "themes": [
+     "-archy",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "thalassocracy",
+    "pos": "noun",
+    "def": "Power over the seas, or a country that has it.",
+    "ex": "With its fleet of merchant ships, Venice was a thalassocracy.",
+    "say": "thal-uh-SOK-ruh-see",
+    "note": "From the Greek for sea and power.",
+    "themes": [
+     "-cracy",
+     "boats"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stratocracy",
+    "pos": "noun",
+    "def": "Rule by the army.",
+    "ex": "When the generals took over, the land became a stratocracy.",
+    "say": "struh-TOK-ruh-see",
+    "note": "From the Greek for army and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ochlocracy",
+    "pos": "noun",
+    "def": "Rule by a mob (an angry crowd).",
+    "ex": "The mayor feared that the protest would end in ochlocracy.",
+    "say": "ok-LOK-ruh-see",
+    "note": "From the Greek for crowd and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "timocracy",
+    "pos": "noun",
+    "def": "Rule by people who love honour, or by those who own enough land.",
+    "ex": "Plato wrote about timocracy as a land led by proud soldiers.",
+    "say": "ty-MOK-ruh-see",
+    "note": "From the Greek for honour or worth, and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 8
+   },
+   {
+    "w": "isocracy",
+    "pos": "noun",
+    "def": "Rule in which all have equal power.",
+    "ex": "Our tree house was an isocracy: every vote counted the same.",
+    "say": "eye-SOK-ruh-see",
+    "note": "From the Greek for equal and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "pantisocracy",
+    "pos": "noun",
+    "def": "A dream village in which all rule and all share the work.",
+    "ex": "The young poets dreamed of founding a pantisocracy in America.",
+    "say": "pan-tih-SOK-ruh-see",
+    "note": "From the Greek for all, equal and power. The poet Coleridge and his friends planned one in the 1790s.",
+    "themes": [
+     "-cracy",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "adhocracy",
+    "pos": "noun",
+    "def": "A way of working with few fixed rules, where groups form for each new job.",
+    "ex": "The film studio is an adhocracy that changes with every movie.",
+    "say": "ad-HOK-ruh-see",
+    "note": "From the Latin ad hoc, for this.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "logocracy",
+    "pos": "noun",
+    "def": "Rule by words, or by people who talk well.",
+    "ex": "With all those speeches, he joked, we live in a logocracy.",
+    "say": "loh-GOK-ruh-see",
+    "note": "From the Greek for word and power.",
+    "themes": [
+     "-cracy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "squirearchy",
+    "pos": "noun",
+    "def": "Rule by country landowners, or those landowners as a group.",
+    "ex": "The squirearchy met at the hunt and settled everything over cake.",
+    "say": "SKWYR-ar-kee",
+    "note": "",
+    "themes": [
+     "-archy",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sortition",
+    "pos": "noun",
+    "def": "Choosing people for an office by drawing lots, as in ancient Athens.",
+    "ex": "By sortition, a potter became a judge for a day.",
+    "say": "sor-TISH-un",
+    "note": "We still choose juries (the people who decide in court) in this way.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "ostracism",
+    "pos": "noun",
+    "def": "In ancient Athens, a vote to send somebody away for ten years. Today, shutting a person out of a group.",
+    "ex": "The proud general was sent off by ostracism.",
+    "say": "OSS-truh-siz-um",
+    "note": "From the Greek for the broken pieces of pot on which people wrote the name.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "witenagemot",
+    "pos": "noun",
+    "def": "The council of wise men that advised the kings of very old England. Also called the witan.",
+    "ex": "The king asked the witenagemot whether to fight or pay.",
+    "say": "WIT-un-uh-guh-moht",
+    "note": "Old English for meeting of wise men.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "thane",
+    "pos": "noun",
+    "def": "A man in old England or Scotland who held land from the king.",
+    "ex": "The thane brought twenty men to the battle.",
+    "say": "THAYN",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ealdorman",
+    "pos": "noun",
+    "def": "The chief man of a shire (an old English county) long ago.",
+    "ex": "The ealdorman called his men together.",
+    "say": "AWL-dur-mun",
+    "note": "Our word alderman comes from it.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "burgess",
+    "pos": "noun",
+    "def": "A free citizen of a town, or a person who spoke for a town in parliament.",
+    "ex": "Each burgess paid a penny toward the wall.",
+    "say": "BUR-jiss",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "suzerain",
+    "pos": "noun",
+    "def": "A lord above other lords, or a country that controls the foreign affairs of another.",
+    "ex": "The duke bowed to his suzerain, the king.",
+    "say": "SOO-zur-un",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bailiwick",
+    "pos": "noun",
+    "def": "The area under a bailiff (an old officer of the king). Today, the thing a person knows or is in charge of.",
+    "ex": "Ask Rosa about bees, because that is her bailiwick.",
+    "say": "BAY-lih-wik",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wapentake",
+    "pos": "noun",
+    "def": "An old name for a part of a county in the north of England.",
+    "ex": "The men of the wapentake met at a stone by the river.",
+    "say": "WOP-un-tayk",
+    "note": "From old Norse for weapon take: people may have raised their weapons to vote.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "intendant",
+    "pos": "noun",
+    "def": "The officer who ran daily life in New France, now Quebec: courts, money and new farms.",
+    "ex": "The intendant ordered hemp seeds and looms.",
+    "say": "in-TEN-dunt",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "seigneur",
+    "pos": "noun",
+    "def": "A lord in New France who held a long strip of land and rented it to farmers.",
+    "ex": "The seigneur had to build a mill for his farmers.",
+    "say": "sayn-YUR",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "condominium",
+    "pos": "noun",
+    "def": "A land ruled by two or more countries together. Today it is mostly a word for a flat you own.",
+    "ex": "An island in the river between France and Spain is a condominium: each looks after it for six months of the year.",
+    "say": "kon-duh-MIN-ee-um",
+    "note": "From the Latin for rule together.",
+    "themes": [
+     "place"
+    ],
+    "g": 9
+   },
+   {
+    "w": "microstate",
+    "pos": "noun",
+    "def": "A very small country.",
+    "ex": "San Marino is a microstate surrounded by Italy.",
+    "say": "MY-kroh-stayt",
+    "note": "",
+    "themes": [
+     "place"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hustings",
+    "pos": "noun",
+    "def": "The places where people make speeches before an election.",
+    "ex": "She was hoarse after a month on the hustings.",
+    "say": "HUSS-tingz",
+    "note": "From an old Norse word for a meeting in a house.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "rotten borough",
+    "pos": "noun",
+    "def": "In old Britain, a place with hardly any voters that could still send a member to parliament.",
+    "ex": "One rotten borough had only a few empty fields and a hill.",
+    "say": "BUR-uh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "psephology",
+    "pos": "noun",
+    "def": "The study of elections and how people vote.",
+    "ex": "On election night, an expert in psephology explained the map.",
+    "say": "seh-FOL-uh-jee",
+    "note": "From the Greek for pebble, because the Greeks voted with pebbles.",
+    "themes": [
+     "-ology"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cabal",
+    "pos": "noun",
+    "def": "A small group that makes secret plans.",
+    "ex": "A cabal of ministers wanted a new king.",
+    "say": "kuh-BAL",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "camarilla",
+    "pos": "noun",
+    "def": "A small group of secret advisers around a ruler.",
+    "ex": "The king listened only to his camarilla.",
+    "say": "kam-uh-RIL-uh",
+    "note": "From the Spanish for little room.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "apparatchik",
+    "pos": "noun",
+    "def": "A loyal official who does whatever the party says, at first in the Soviet Union.",
+    "ex": "A grey apparatchik stamped the form without reading it.",
+    "say": "ah-puh-RAH-chik",
+    "note": "From Russian.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "quisling",
+    "pos": "noun",
+    "def": "A traitor who helps the enemy that has taken over the country.",
+    "ex": "After the war, the quisling was put on trial.",
+    "say": "KWIZ-ling",
+    "note": "Named after a Norwegian politician who did so in the Second World War.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "snollygoster",
+    "pos": "noun",
+    "def": "A clever but dishonest politician.",
+    "ex": "The old snollygoster promised every village its own railway.",
+    "say": "SNOL-ee-goss-tur",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tyrannicide",
+    "pos": "noun",
+    "def": "The killing of a tyrant, or the person who does it.",
+    "ex": "The ancient writers argued about whether tyrannicide could ever be right.",
+    "say": "tih-RAN-ih-syd",
+    "note": "From the Greek for tyrant and the Latin for killing.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings and origins)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Wikipedia (Parliament of Canada, suffrage, heptarchy, tetrarchy, ostracism, intendant of New France and others)"
+ ],
+ "notes": "New collection, December 2026. Leaders, voting, the government of Canada, words in -cracy and -archy, and old titles from many lands. No political party and no living politician is used as an example. Mugwump and caucus are left out, because the first comes from an Indigenous language and the second may do so. The Phrontistery list of forms of government was used for ideas only; 29 of its 169 words are here (17%), counted by word only; its definitions were not used. Tyrannicide is marked adult: true."
+}

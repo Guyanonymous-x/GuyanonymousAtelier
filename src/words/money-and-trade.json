@@ -1,0 +1,2295 @@
+{
+ "id": "money-and-trade",
+ "title": "Money, Shops and Markets",
+ "shelf": "G",
+ "inspiredBy": "our own",
+ "intro": "From the coins in a piggy bank to the doubloons in a treasure chest, money has a language of its own. Here are words for buying and selling, saving and owing, shops and markets, coins from many lands, and the lively old traders who shouted their goods in the street.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "money",
+    "pos": "noun",
+    "def": "The coins and bills that you pay with.",
+    "ex": "I put my birthday money in a jar.",
+    "say": "MUN-ee",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "coin",
+    "pos": "noun",
+    "def": "A small round piece of metal used as money.",
+    "ex": "She dropped a coin into the fountain.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "penny",
+    "pos": "noun",
+    "def": "A small coin worth one cent.",
+    "ex": "I found an old penny under the couch.",
+    "say": "",
+    "note": "Canada stopped making pennies in 2012, but a few other countries still use them.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shop",
+    "pos": "noun",
+    "def": "A place where you can buy things.",
+    "ex": "We went to the shop for bread.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "store",
+    "pos": "noun",
+    "def": "A place where you can buy things.",
+    "ex": "The toy store has a train in the window.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "buy",
+    "pos": "verb",
+    "def": "To get something by paying for it.",
+    "ex": "Can we buy some apples?",
+    "say": "BY",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "sell",
+    "pos": "verb",
+    "def": "To give something to somebody who pays you for it.",
+    "ex": "We sell lemonade in the summer.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "pay",
+    "pos": "verb",
+    "def": "To give money for something.",
+    "ex": "Dad will pay for the milk.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "free",
+    "pos": "adjective",
+    "def": "Costing no money.",
+    "ex": "The library is free for everybody.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "piggy bank",
+    "pos": "noun",
+    "def": "A little box, often shaped like a pig, for saving coins.",
+    "ex": "I shook my piggy bank and it rattled.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "save",
+    "pos": "verb",
+    "def": "To keep money for later.",
+    "ex": "I will save my coins for a kite.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "share",
+    "pos": "verb",
+    "def": "To let others have some of what you have.",
+    "ex": "Let's share the cookies.",
+    "say": "SHAIR",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "swap",
+    "pos": "verb",
+    "def": "To give one thing and get another.",
+    "ex": "Will you swap your red marble for my blue one?",
+    "say": "SWOP",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "market",
+    "pos": "noun",
+    "def": "A place with many stands where people sell food and other things.",
+    "ex": "We bought corn and honey at the market.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wallet",
+    "pos": "noun",
+    "def": "A small, flat, folded case for money and cards.",
+    "ex": "Mom keeps a photo of us in her wallet.",
+    "say": "WOL-it",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "purse",
+    "pos": "noun",
+    "def": "A small bag for money and other little things.",
+    "ex": "Grandma has mints in her purse.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "price",
+    "pos": "noun",
+    "def": "How much money something costs.",
+    "ex": "The price is on the little sticker.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cost",
+    "pos": "verb",
+    "def": "To have a price.",
+    "ex": "How much does the ball cost?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cent",
+    "pos": "noun",
+    "def": "A small amount of money. In Canada a hundred of them make a dollar.",
+    "ex": "A nickel is five cents, so one cent is not much.",
+    "say": "SENT",
+    "note": "From the Latin word for a hundred.",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dollar",
+    "pos": "noun",
+    "def": "The money used in Canada, the United States, Australia and other countries. It is worth 100 cents.",
+    "ex": "This muffin costs one dollar.",
+    "say": "DOL-ur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nickel",
+    "pos": "noun",
+    "def": "A coin worth five cents.",
+    "ex": "The nickel in Canada has a beaver on it.",
+    "say": "NIK-ul",
+    "note": "Named after the metal nickel.",
+    "themes": [
+     "Canada",
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dime",
+    "pos": "noun",
+    "def": "A coin worth ten cents.",
+    "ex": "The dime is our smallest coin.",
+    "say": "DYM",
+    "note": "From an old French word for a tenth.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "loonie",
+    "pos": "noun",
+    "def": "The Canadian one dollar coin.",
+    "ex": "I got a loonie for the shopping cart.",
+    "say": "LOO-nee",
+    "note": "Named after the loon, the water bird on one side of it.",
+    "themes": [
+     "Canada",
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "toonie",
+    "pos": "noun",
+    "def": "The Canadian two dollar coin.",
+    "ex": "The tooth fairy left a toonie.",
+    "say": "TOO-nee",
+    "note": "Made by joining two and loonie.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bill",
+    "pos": "noun",
+    "def": "A piece of paper or plastic money. Also, a paper that tells what you must pay.",
+    "ex": "The five dollar bill is blue.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cash",
+    "pos": "noun",
+    "def": "Money in coins and bills.",
+    "ex": "The ice cream stand takes only cash.",
+    "say": "KASH",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "change",
+    "pos": "noun",
+    "def": "The money you get back when you pay too much. Also, coins.",
+    "ex": "She paid with a ten, and I counted the change.",
+    "say": "CHAYNJ",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "customer",
+    "pos": "noun",
+    "def": "A person who buys something in a shop.",
+    "ex": "The baker knows every customer by name.",
+    "say": "KUS-tuh-mur",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cashier",
+    "pos": "noun",
+    "def": "The person who takes the money in a shop.",
+    "ex": "The cashier gave my brother a sticker.",
+    "say": "kash-EER",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bank",
+    "pos": "noun",
+    "def": "A place that keeps people's money safe.",
+    "ex": "We took my coins to the bank.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "sale",
+    "pos": "noun",
+    "def": "A time when things in a shop cost less.",
+    "ex": "The boots are on sale this week.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "lend",
+    "pos": "verb",
+    "def": "To let somebody use something and then give it back.",
+    "ex": "I will lend you my umbrella.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "borrow",
+    "pos": "verb",
+    "def": "To use something that is not yours and then give it back.",
+    "ex": "May I borrow your eraser?",
+    "say": "BOR-oh",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "gift",
+    "pos": "noun",
+    "def": "Something you give to somebody without being paid.",
+    "ex": "The scarf was a gift from my aunt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "allowance",
+    "pos": "noun",
+    "def": "Money that a child gets from the family, often every week.",
+    "ex": "I am saving my allowance for a skateboard.",
+    "say": "uh-LOW-uns",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "yard sale",
+    "pos": "noun",
+    "def": "A sale of used things in front of somebody's home.",
+    "ex": "We found a sled at the yard sale.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "bakery",
+    "pos": "noun",
+    "def": "A shop that makes and sells bread and cakes.",
+    "ex": "The bakery smells best in the morning.",
+    "say": "BAY-kuh-ree",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "cheap",
+    "pos": "adjective",
+    "def": "Not costing much.",
+    "ex": "The used bike was cheap.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "expensive",
+    "pos": "adjective",
+    "def": "Costing a lot of money.",
+    "ex": "That telescope is too expensive for me.",
+    "say": "ek-SPEN-siv",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "earn",
+    "pos": "verb",
+    "def": "To get money for work.",
+    "ex": "She walks dogs to earn a little money.",
+    "say": "URN",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "spend",
+    "pos": "verb",
+    "def": "To use money to buy things.",
+    "ex": "He wants to spend it all on stickers.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "owe",
+    "pos": "verb",
+    "def": "To have to give something back or pay it later.",
+    "ex": "I owe you two dollars.",
+    "say": "OH",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "receipt",
+    "pos": "noun",
+    "def": "A paper that shows what you bought and paid.",
+    "ex": "Keep the receipt in case the boots do not fit.",
+    "say": "rih-SEET",
+    "note": "The p is silent.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "quarter",
+    "pos": "noun",
+    "def": "A coin worth 25 cents.",
+    "ex": "The quarter in Canada has a caribou on it.",
+    "say": "KWOR-tur",
+    "note": "It is a quarter of a dollar.",
+    "themes": [
+     "Canada",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coupon",
+    "pos": "noun",
+    "def": "A small piece of paper or a code that lets you pay less.",
+    "ex": "This coupon is for a free drink.",
+    "say": "KOO-pon",
+    "note": "From a French word for a piece cut off.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "discount",
+    "pos": "noun",
+    "def": "An amount taken off the price.",
+    "ex": "Children get a discount at the zoo.",
+    "say": "DISS-kownt",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "bargain",
+    "pos": "noun",
+    "def": "Something good that costs less than usual.",
+    "ex": "This coat was a bargain.",
+    "say": "BAR-gun",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "refund",
+    "pos": "noun",
+    "def": "Money that you get back.",
+    "ex": "The toy was broken, so the shop gave us a refund.",
+    "say": "REE-fund",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "trade",
+    "pos": "verb",
+    "def": "To give one thing for another, or to buy and sell.",
+    "ex": "I will trade my hockey card for yours.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "barter",
+    "pos": "verb",
+    "def": "To trade things without using money.",
+    "ex": "The farmer will barter eggs for firewood.",
+    "say": "BAR-tur",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "haggle",
+    "pos": "verb",
+    "def": "To talk back and forth about a price until both people agree.",
+    "ex": "At the flea market you can haggle over an old lamp.",
+    "say": "HAG-ul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "flea market",
+    "pos": "noun",
+    "def": "A big outdoor market for old and used things.",
+    "ex": "He found a brass telescope at the flea market.",
+    "say": "",
+    "note": "It may come from a French name for such a market in Paris.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "merchant",
+    "pos": "noun",
+    "def": "A person who buys and sells things for a living.",
+    "ex": "The spice merchant had a hundred little drawers.",
+    "say": "MUR-chunt",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "goods",
+    "pos": "noun",
+    "def": "Things that are made to be sold.",
+    "ex": "The goods came by ship.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "budget",
+    "pos": "noun",
+    "def": "A plan for how to use your money.",
+    "ex": "We made a budget for the class party.",
+    "say": "BUJ-it",
+    "note": "From an old French word for a small leather bag.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "savings",
+    "pos": "noun",
+    "def": "The money you have kept and not spent.",
+    "ex": "She used her savings to buy a guitar.",
+    "say": "SAY-vingz",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "debt",
+    "pos": "noun",
+    "def": "Money that you owe to somebody.",
+    "ex": "He paid his debt with his first wages.",
+    "say": "DET",
+    "note": "The b is silent.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "wages",
+    "pos": "noun",
+    "def": "Money paid for work, often by the hour or the week.",
+    "ex": "The workers get their wages on Friday.",
+    "say": "WAY-jiz",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "salary",
+    "pos": "noun",
+    "def": "Money paid for a job, set as an amount for the whole year.",
+    "ex": "A nurse earns a salary.",
+    "say": "SAL-uh-ree",
+    "note": "From Latin, where it had to do with salt (sal). Nobody is sure exactly how.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "profit",
+    "pos": "noun",
+    "def": "The money left over when you have paid all the costs.",
+    "ex": "The bake sale made a profit of 80 dollars.",
+    "say": "PROF-it",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "loss",
+    "pos": "noun",
+    "def": "The money you are short when the costs are higher than what you earn.",
+    "ex": "It rained, and the lemonade stand made a loss.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "loan",
+    "pos": "noun",
+    "def": "Money that is lent and must be paid back.",
+    "ex": "They took out a loan to buy the farm.",
+    "say": "LOHN",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "interest",
+    "pos": "noun",
+    "def": "Extra money paid for the use of money that is borrowed or saved.",
+    "ex": "The bank paid me three dollars in interest.",
+    "say": "IN-trist",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tax",
+    "pos": "noun",
+    "def": "Money that everybody pays to the government for roads, schools, hospitals and so on.",
+    "ex": "The tax makes the price at the till a little higher.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "donate",
+    "pos": "verb",
+    "def": "To give money or things to help others.",
+    "ex": "We donate our old coats every fall.",
+    "say": "DOH-nayt",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "charity",
+    "pos": "noun",
+    "def": "A group that helps people, animals or nature with money and work that people give.",
+    "ex": "The charity cooks hot meals in winter.",
+    "say": "CHAIR-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "currency",
+    "pos": "noun",
+    "def": "The kind of money that a country uses.",
+    "ex": "The currency of Japan is the yen.",
+    "say": "KUR-un-see",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "exchange rate",
+    "pos": "noun",
+    "def": "How much of one country's money you get for another's.",
+    "ex": "The exchange rate was good, so our trip cost less.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "euro",
+    "pos": "noun",
+    "def": "The money used in France, Germany, Ireland, Spain and many other countries of Europe.",
+    "ex": "The ice cream cost one euro.",
+    "say": "YOOR-oh",
+    "note": "Its coins and bills came into use in 2002.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "peso",
+    "pos": "noun",
+    "def": "The money of Mexico, the Philippines and several other countries.",
+    "ex": "He kept one shiny peso from his trip to Mexico.",
+    "say": "PAY-soh",
+    "note": "The Spanish word means weight.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "yen",
+    "pos": "noun",
+    "def": "The money of Japan.",
+    "ex": "One yen is a very small amount.",
+    "say": "YEN",
+    "note": "From a word for round.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "rupee",
+    "pos": "noun",
+    "def": "The money of India, Pakistan, Nepal and some other countries.",
+    "ex": "He kept a silver rupee from his grandmother.",
+    "say": "ROO-pee",
+    "note": "From an old Indian word for shaped silver.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "auction",
+    "pos": "noun",
+    "def": "A sale where people call out prices and the highest one wins.",
+    "ex": "The old tractor was sold at an auction.",
+    "say": "AWK-shun",
+    "note": "From the Latin for increase.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "bid",
+    "pos": "noun",
+    "def": "A price that you offer at an auction.",
+    "ex": "Her bid was the highest, so she got the painting.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "vendor",
+    "pos": "noun",
+    "def": "A person who sells things, often from a stand.",
+    "ex": "The vendor handed me a hot pretzel.",
+    "say": "VEN-dur",
+    "note": "From the Latin for sell.",
+    "themes": [
+     "jobs",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stall",
+    "pos": "noun",
+    "def": "A stand or small open shop at a market.",
+    "ex": "Her stall sells only garlic.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "bazaar",
+    "pos": "noun",
+    "def": "A market street with many small shops, or a sale to raise money.",
+    "ex": "Lamps of coloured glass shone in the bazaar.",
+    "say": "buh-ZAR",
+    "note": "From the Persian word for market.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "wholesale",
+    "pos": "adjective",
+    "def": "Sold in large amounts to shops, not to single buyers.",
+    "ex": "The corner shop buys its apples at a wholesale market.",
+    "say": "HOHL-sayl",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "retail",
+    "pos": "adjective",
+    "def": "Sold in small amounts to the people who will use the goods.",
+    "ex": "The retail price is higher than the price the shop paid.",
+    "say": "REE-tayl",
+    "note": "From an old French word for cutting off a piece.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "import",
+    "pos": "verb",
+    "def": "To bring in goods from another country.",
+    "ex": "We import bananas because they do not grow here.",
+    "say": "im-PORT",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "export",
+    "pos": "verb",
+    "def": "To send goods to another country to be sold.",
+    "ex": "Many farms in Canada export their wheat.",
+    "say": "ek-SPORT",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cargo",
+    "pos": "noun",
+    "def": "The goods carried by a ship, plane or truck.",
+    "ex": "The cargo was ten thousand crates of oranges.",
+    "say": "KAR-goh",
+    "note": "",
+    "themes": [
+     "boats"
+    ],
+    "g": 3
+   },
+   {
+    "w": "customs",
+    "pos": "noun",
+    "def": "The office at a border that checks goods coming into a country.",
+    "ex": "At customs, an officer asked what was in our bags.",
+    "say": "KUS-tumz",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "credit card",
+    "pos": "noun",
+    "def": "A card that lets you buy now and pay the bank later.",
+    "ex": "She paid for the train tickets with a credit card.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "cheque",
+    "pos": "noun",
+    "def": "A paper that tells your bank to pay somebody.",
+    "ex": "Grandpa sent me a cheque for ten dollars.",
+    "say": "CHEK",
+    "note": "In the United States it is spelled check.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "advertisement",
+    "pos": "noun",
+    "def": "A picture, film or message that tries to make you buy something.",
+    "ex": "The advertisement made the cereal look like treasure.",
+    "say": "ad-VUR-tiss-munt or AD-vur-tyz-munt",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "demand",
+    "pos": "noun",
+    "def": "How much people want to buy something.",
+    "ex": "On hot days there is a big demand for popsicles.",
+    "say": "dih-MAND",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "mint",
+    "pos": "noun",
+    "def": "A place where coins are made.",
+    "ex": "The Royal Canadian Mint has a mint in Winnipeg.",
+    "say": "",
+    "note": "It goes back to the name of the Roman goddess Juno Moneta: coins were made at her temple. The word money does too.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "counterfeit",
+    "pos": "adjective",
+    "def": "Made to look real in order to cheat.",
+    "ex": "The shop found a counterfeit bill, printed on the wrong paper.",
+    "say": "KOWN-tur-fit",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "thrifty",
+    "pos": "adjective",
+    "def": "Careful with money and not wasteful.",
+    "ex": "Thrifty cooks make soup from leftovers.",
+    "say": "THRIF-tee",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "frugal",
+    "pos": "adjective",
+    "def": "Living simply and spending little.",
+    "ex": "They led a frugal life and grew their own beans.",
+    "say": "FROO-gul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "penny-pincher",
+    "pos": "noun",
+    "def": "A person who hates to spend even a little.",
+    "ex": "The old penny-pincher washed and reused his string.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "spendthrift",
+    "pos": "noun",
+    "def": "A person who spends money too fast.",
+    "ex": "The spendthrift had nothing left by Tuesday.",
+    "say": "SPEND-thrift",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "co-op",
+    "pos": "noun",
+    "def": "A shop or business that belongs to the people who use it.",
+    "ex": "The farmers sell their milk through the co-op.",
+    "say": "KOH-op",
+    "note": "Short for co-operative: working together.",
+    "themes": [
+     "farm"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fair trade",
+    "pos": "noun",
+    "def": "A way of trading that pays the farmers and makers properly.",
+    "ex": "This cocoa is fair trade, and the label shows it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "invest",
+    "pos": "verb",
+    "def": "To put money into something, hoping that it will grow.",
+    "ex": "Her uncle wants to invest in a wind farm.",
+    "say": "in-VEST",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "share",
+    "pos": "noun",
+    "def": "One of the small equal parts of a company that people can buy.",
+    "ex": "She owns one share of the train company.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "stock market",
+    "pos": "noun",
+    "def": "The place or system where shares (small parts of companies) are bought and sold.",
+    "ex": "Prices on the stock market fell after the bad news.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "dividend",
+    "pos": "noun",
+    "def": "A part of a company's profit paid to the people who own shares in it.",
+    "ex": "The company paid a dividend of ten cents for each share.",
+    "say": "DIV-ih-dend",
+    "note": "From the Latin for a thing to be divided.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "inflation",
+    "pos": "noun",
+    "def": "A general rise in prices, so that the same money buys less.",
+    "ex": "Because of inflation, a loaf costs twice what it did when Mom was small.",
+    "say": "in-FLAY-shun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "hyperinflation",
+    "pos": "noun",
+    "def": "A rise in prices so fast that money loses its worth in weeks or days.",
+    "ex": "In the hyperinflation of 1923, Germans carried their pay home in baskets.",
+    "say": "hy-pur-in-FLAY-shun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "recession",
+    "pos": "noun",
+    "def": "A time when a country makes and sells less and many people lose their jobs.",
+    "ex": "The car factory closed during the recession.",
+    "say": "rih-SESH-un",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "mortgage",
+    "pos": "noun",
+    "def": "A large loan to buy a home. If it is not paid back, the bank can take the home.",
+    "ex": "They paid off the mortgage after 25 years and had a party.",
+    "say": "MOR-gij",
+    "note": "The t is silent. From old French for dead pledge (a promise that has ended).",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "pension",
+    "pos": "noun",
+    "def": "Money paid regularly to people who are too old to work or have stopped working.",
+    "ex": "Grandma gets a pension from the hospital where she was a nurse.",
+    "say": "PEN-shun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "insurance",
+    "pos": "noun",
+    "def": "A plan where you pay a little each month, and the company pays if something goes wrong.",
+    "ex": "The insurance paid for the roof after the storm.",
+    "say": "in-SHOOR-uns",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "collateral",
+    "pos": "noun",
+    "def": "Something valuable you promise to give up if you cannot pay back a loan.",
+    "ex": "He put up his boat as collateral for the loan.",
+    "say": "kuh-LAT-ur-ul",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "asset",
+    "pos": "noun",
+    "def": "Something you own that is worth money, or a useful person or quality.",
+    "ex": "The farm's best asset is its deep, dark soil.",
+    "say": "ASS-et",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "liability",
+    "pos": "noun",
+    "def": "Something you owe or may have to pay for. Also, a person or thing that causes trouble.",
+    "ex": "The old truck had become a liability.",
+    "say": "ly-uh-BIL-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "bankrupt",
+    "pos": "adjective",
+    "def": "Not able to pay what you owe, with a court dealing with your debts.",
+    "ex": "The toy company went bankrupt and closed its shops.",
+    "say": "BANK-rupt",
+    "note": "From the Italian for broken bench: bankers once worked at a bench.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "arrears",
+    "pos": "noun",
+    "def": "Money that should have been paid already.",
+    "ex": "The family was two months in arrears with the rent.",
+    "say": "uh-REERZ",
+    "note": "From an old French word for behind.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "monopoly",
+    "pos": "noun",
+    "def": "When one company is the only one to sell something, so that it can ask what it likes.",
+    "ex": "For years one company had a monopoly on the ferry.",
+    "say": "muh-NOP-uh-lee",
+    "note": "From the Greek for alone and sell.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "tariff",
+    "pos": "noun",
+    "def": "A tax on goods that come in from another country.",
+    "ex": "The new tariff made foreign cheese cost more.",
+    "say": "TAIR-if",
+    "note": "It comes from Arabic.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "excise",
+    "pos": "noun",
+    "def": "A tax on certain goods made and sold inside a country.",
+    "ex": "Fuel is dearer because of the excise on it.",
+    "say": "EK-syz",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "entrepreneur",
+    "pos": "noun",
+    "def": "A person who starts a business and takes the risk.",
+    "ex": "The young entrepreneur sells soap made in her kitchen.",
+    "say": "on-truh-pruh-NUR",
+    "note": "From the French for undertake.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "revenue",
+    "pos": "noun",
+    "def": "All the money that comes in, before the costs are taken off.",
+    "ex": "The museum gets half of its revenue from tickets.",
+    "say": "REV-uh-noo",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "commodity",
+    "pos": "noun",
+    "def": "A thing that is bought and sold in large amounts, such as wheat, oil or copper.",
+    "ex": "Coffee is a commodity traded all over the world.",
+    "say": "kuh-MOD-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "supply and demand",
+    "pos": "noun",
+    "def": "The idea that prices go up when many want something and little is for sale, and down when there is plenty.",
+    "ex": "Strawberries are dear in winter because of supply and demand.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "arbitrage",
+    "pos": "noun",
+    "def": "Buying a thing in one place and selling it at once in another where the price is higher.",
+    "ex": "Gold cost more in London that day, so traders made money by arbitrage.",
+    "say": "AR-bih-trahzh",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "escrow",
+    "pos": "noun",
+    "def": "Money or papers kept by a third person until both sides have done what they promised.",
+    "ex": "The money for the house stayed in escrow until the roof was fixed.",
+    "say": "ES-kroh",
+    "note": "From an old French word for a strip or scroll.",
+    "themes": [
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "lien",
+    "pos": "noun",
+    "def": "A right to keep or sell somebody's property if a debt on it is not paid.",
+    "ex": "The garage put a lien on the car until the bill was paid.",
+    "say": "LEEN",
+    "note": "From the Latin for a bond or tie.",
+    "themes": [
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "solvent",
+    "pos": "adjective",
+    "def": "Able to pay all your debts.",
+    "ex": "The theatre is small, but it is solvent.",
+    "say": "SOL-vunt",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "austerity",
+    "pos": "noun",
+    "def": "A time when a government spends much less and people have to manage with little.",
+    "ex": "After years of austerity, the library was open only on Mondays.",
+    "say": "aw-STAIR-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "pecuniary",
+    "pos": "adjective",
+    "def": "Having to do with money.",
+    "ex": "She helped out of kindness, with no pecuniary reward.",
+    "say": "pih-KYOO-nee-air-ee",
+    "note": "From the Latin pecunia, money, which is related to pecus, cattle.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "impecunious",
+    "pos": "adjective",
+    "def": "Having little or no money.",
+    "ex": "The impecunious painter paid his rent with pictures.",
+    "say": "im-pih-KYOO-nee-us",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "affluent",
+    "pos": "adjective",
+    "def": "Rich, with plenty of money.",
+    "ex": "They moved to an affluent part of the city.",
+    "say": "AF-loo-unt",
+    "note": "From the Latin for flowing toward.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "parsimonious",
+    "pos": "adjective",
+    "def": "So unwilling to spend that it is almost mean.",
+    "ex": "The parsimonious landlord turned off the heat in March.",
+    "say": "par-sih-MOH-nee-us",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "prodigal",
+    "pos": "adjective",
+    "def": "Spending in a wild, wasteful way.",
+    "ex": "The prodigal prince gave away his last horse.",
+    "say": "PROD-ih-gul",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "munificent",
+    "pos": "adjective",
+    "def": "Very generous.",
+    "ex": "A munificent gift paid for the new wing of the hospital.",
+    "say": "myoo-NIF-ih-sunt",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "philanthropist",
+    "pos": "noun",
+    "def": "A rich person who gives a lot of money to help others.",
+    "ex": "A philanthropist paid for the town's first library.",
+    "say": "fih-LAN-thruh-pist",
+    "note": "From the Greek for loving people.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "penury",
+    "pos": "noun",
+    "def": "Being very poor.",
+    "ex": "The composer died in penury, and now his music is played everywhere.",
+    "say": "PEN-yuh-ree",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "lucrative",
+    "pos": "adjective",
+    "def": "Bringing in a lot of money.",
+    "ex": "Selling umbrellas is lucrative in a rainy city.",
+    "say": "LOO-kruh-tiv",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "numismatics",
+    "pos": "noun",
+    "def": "The study and collecting of coins and paper money.",
+    "ex": "His interest in numismatics began with one Roman coin.",
+    "say": "noo-miz-MAT-iks",
+    "note": "",
+    "themes": [
+     "treasure",
+     "-ology"
+    ],
+    "g": 5
+   },
+   {
+    "w": "numismatist",
+    "pos": "noun",
+    "def": "A person who studies or collects coins.",
+    "ex": "The numismatist looked at the edge of the coin with a magnifying glass.",
+    "say": "noo-MIZ-muh-tist",
+    "note": "",
+    "themes": [
+     "treasure",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "exonumia",
+    "pos": "noun",
+    "def": "Things that look like coins but are not money, such as tokens and medals.",
+    "ex": "Old bus tokens are the pride of her exonumia.",
+    "say": "ek-soh-NOO-mee-uh",
+    "note": "From Greek and Latin words for outside and coin.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 7
+   },
+   {
+    "w": "obverse",
+    "pos": "noun",
+    "def": "The front, or heads side, of a coin.",
+    "ex": "On Canadian coins the king or queen is on the obverse.",
+    "say": "OB-vurss",
+    "note": "The tails side is called the reverse.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 5
+   },
+   {
+    "w": "exergue",
+    "pos": "noun",
+    "def": "The small space below the picture on a coin, often with the date.",
+    "ex": "The year was hidden under dirt in the exergue.",
+    "say": "EK-surg",
+    "note": "From French.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 7
+   },
+   {
+    "w": "reeding",
+    "pos": "noun",
+    "def": "The little ridges around the edge of a coin.",
+    "ex": "A dime has reeding, but a nickel is smooth.",
+    "say": "REE-ding",
+    "note": "On old gold and silver coins, it showed at once if somebody had shaved metal off the edge.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 5
+   },
+   {
+    "w": "seigniorage",
+    "pos": "noun",
+    "def": "The profit a government makes when a coin is worth more than it costs to make.",
+    "ex": "Every coin that a collector keeps brings the mint a little seigniorage.",
+    "say": "SAYN-yur-ij",
+    "note": "From an old French word for the rights of a lord.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "debase",
+    "pos": "verb",
+    "def": "To make coins worth less by mixing cheap metal into the silver or gold.",
+    "ex": "The king decided to debase the coins to pay for his wars.",
+    "say": "dih-BAYSS",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cryptocurrency",
+    "pos": "noun",
+    "def": "Money that exists only on computers and is not run by any bank or country.",
+    "ex": "He bought a cryptocurrency and watched its price jump up and down.",
+    "say": "KRIP-toh-kur-un-see",
+    "note": "The best known, bitcoin, was thought up in 2008.",
+    "themes": [
+     "machines"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Ponzi scheme",
+    "pos": "noun",
+    "def": "A money cheat: the first people to pay in are paid with the money of the next ones, until it all breaks down.",
+    "ex": "The famous fund turned out to be a Ponzi scheme.",
+    "say": "PON-zee skeem",
+    "note": "Named after Charles Ponzi, who became known for it.",
+    "themes": [
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "black market",
+    "pos": "noun",
+    "def": "Buying and selling in secret, against the law.",
+    "ex": "During the war, sugar was sold on the black market.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bull market",
+    "pos": "noun",
+    "def": "A time when share prices keep going up (a share is a small part of a company).",
+    "ex": "In the bull market everyone thought they were clever.",
+    "say": "",
+    "note": "When prices keep falling, it is called a bear market.",
+    "themes": [
+     "animals"
+    ],
+    "g": 7
+   },
+   {
+    "w": "boycott",
+    "pos": "noun",
+    "def": "When many people agree not to buy something, in order to protest.",
+    "ex": "The boycott lasted until the company paid its workers fairly.",
+    "say": "BOY-kot",
+    "note": "Named after Charles Boycott, an Irish land agent whose neighbours refused to deal with him.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   }
+  ],
+  "treasure": [
+   {
+    "w": "doubloon",
+    "pos": "noun",
+    "def": "An old Spanish gold coin.",
+    "ex": "The diver found a gold doubloon in the sand.",
+    "say": "duh-BLOON",
+    "note": "From the Spanish for double: it was worth two escudos (an older gold coin).",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "piece of eight",
+    "pos": "noun",
+    "def": "An old Spanish silver coin, used all over the world and loved by pirates in stories.",
+    "ex": "The parrot sat on a piece of eight.",
+    "say": "",
+    "note": "It was worth eight smaller coins called reales, and was sometimes cut into bits.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ducat",
+    "pos": "noun",
+    "def": "An old gold coin, first made in Venice, that was used in much of Europe.",
+    "ex": "The merchant paid a ducat for the silk.",
+    "say": "DUK-ut",
+    "note": "From the Latin for a duke's land.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "florin",
+    "pos": "noun",
+    "def": "A gold coin of the city of Florence. Later, the name of coins in several other countries.",
+    "ex": "A single florin bought a pair of fine boots.",
+    "say": "FLOR-in",
+    "note": "From the Italian for little flower, for the lily on it.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "farthing",
+    "pos": "noun",
+    "def": "The smallest old British coin: a quarter of a penny.",
+    "ex": "The bun cost one farthing.",
+    "say": "FAR-thing",
+    "note": "From an old word for a fourth part.",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shilling",
+    "pos": "noun",
+    "def": "An old British coin worth twelve pennies. Several countries in East Africa still use money with this name.",
+    "ex": "He earned one shilling for a day of picking apples.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "guinea",
+    "pos": "noun",
+    "def": "An old British gold coin, in the end worth 21 shillings.",
+    "ex": "The prize was one guinea.",
+    "say": "GIN-ee",
+    "note": "Its gold came from a part of West Africa that Europeans called Guinea.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "groat",
+    "pos": "noun",
+    "def": "An old silver coin worth four pennies.",
+    "ex": "I would not give a groat for that lame horse.",
+    "say": "GROHT",
+    "note": "From a word for great or thick.",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sixpence",
+    "pos": "noun",
+    "def": "A little silver British coin worth six pennies.",
+    "ex": "The cook hid a sixpence in the pudding.",
+    "say": "SIKS-puns",
+    "note": "",
+    "themes": [
+     "history",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ha'penny",
+    "pos": "noun",
+    "def": "An old British coin worth half a penny.",
+    "ex": "A ha'penny would buy a handful of sweets.",
+    "say": "HAYP-nee",
+    "note": "Short for halfpenny.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crown",
+    "pos": "noun",
+    "def": "A big silver British coin worth five shillings (a quarter of a pound).",
+    "ex": "The squire paid with a silver crown.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bawbee",
+    "pos": "noun",
+    "def": "A small old Scottish coin.",
+    "ex": "She had not a bawbee left in her pocket.",
+    "say": "BAW-bee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sovereign",
+    "pos": "noun",
+    "def": "A British gold coin worth one pound.",
+    "ex": "He sewed a gold sovereign into the hem of his coat.",
+    "say": "SOV-rin",
+    "note": "",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bezant",
+    "pos": "noun",
+    "def": "A gold coin from the East that was used in Europe in the Middle Ages.",
+    "ex": "The knight brought home one gold bezant.",
+    "say": "BEZ-unt",
+    "note": "Named after Byzantium, the old name of Istanbul.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sceat",
+    "pos": "noun",
+    "def": "A small, thick silver coin of very old England.",
+    "ex": "The plough turned up a silver sceat.",
+    "say": "SHAT or SHAY-at",
+    "note": "",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "denarius",
+    "pos": "noun",
+    "def": "A silver coin of ancient Rome.",
+    "ex": "A denarius was about one day's pay for a worker.",
+    "say": "dih-NAIR-ee-us",
+    "note": "The letter d was used for British pennies until 1971 because of it.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "drachma",
+    "pos": "noun",
+    "def": "A silver coin of ancient Greece, and the money of modern Greece until the euro came.",
+    "ex": "A silver drachma often had an owl on it.",
+    "say": "DRAK-muh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "obol",
+    "pos": "noun",
+    "def": "A small coin of ancient Greece, a sixth of a drachma.",
+    "ex": "The bath cost one obol.",
+    "say": "OB-ul",
+    "note": "From the Greek for a metal spit (a rod for roasting): people once used iron rods as money.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sou",
+    "pos": "noun",
+    "def": "A small old French coin.",
+    "ex": "The baker would not give him a roll without a sou.",
+    "say": "SOO",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "louis d'or",
+    "pos": "noun",
+    "def": "A gold coin first made for King Louis XIII of France in 1640.",
+    "ex": "One louis d'or lay at the bottom of the chest.",
+    "say": "LOO-ee DOR",
+    "note": "French for gold Louis.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "card money",
+    "pos": "noun",
+    "def": "Playing cards that were signed and used as money in New France, now Quebec.",
+    "ex": "When no ship brought coins, the soldiers were paid in card money.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "made beaver",
+    "pos": "noun",
+    "def": "The unit of trade of the Hudson's Bay Company: the worth of one good winter beaver skin.",
+    "ex": "At the trading post, a kettle cost more than one made beaver.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cowrie",
+    "pos": "noun",
+    "def": "A small, shiny sea shell, once used as money in parts of Africa and Asia.",
+    "ex": "Her necklace had one large cowrie in the middle.",
+    "say": "KOW-ree",
+    "note": "",
+    "themes": [
+     "beach",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rai stone",
+    "pos": "noun",
+    "def": "A huge stone ring used as money on the Yap islands in the Pacific.",
+    "ex": "A rai stone may be taller than a person, so it stays where it is even when it changes owner.",
+    "say": "RY",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tally stick",
+    "pos": "noun",
+    "def": "A stick with notches cut in it to show how much was owed.",
+    "ex": "They split the tally stick, and each kept one half as proof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hawker",
+    "pos": "noun",
+    "def": "A person who sells things in the street, calling out loudly. In Singapore, a cook at a food stall.",
+    "ex": "The hawker sang about his hot chestnuts.",
+    "say": "HAW-kur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peddler",
+    "pos": "noun",
+    "def": "A person who goes from house to house selling small things.",
+    "ex": "The peddler had pins and ribbons in his pack.",
+    "say": "PED-lur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "costermonger",
+    "pos": "noun",
+    "def": "A person who sells fruit and vegetables from a cart in the street.",
+    "ex": "The costermonger polished his apples until they shone.",
+    "say": "KOS-tur-mung-gur",
+    "note": "From costard, an old kind of big apple, and monger, seller.",
+    "themes": [
+     "jobs",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fishmonger",
+    "pos": "noun",
+    "def": "A person who sells fish.",
+    "ex": "The fishmonger packed the cod in ice.",
+    "say": "FISH-mung-gur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chandler",
+    "pos": "noun",
+    "def": "A person who makes or sells candles, or who sells things for ships.",
+    "ex": "The ship's chandler sold rope, lamps and tar.",
+    "say": "CHAND-lur",
+    "note": "From an old French word for candle maker.",
+    "themes": [
+     "jobs",
+     "boats"
+    ],
+    "g": 4
+   },
+   {
+    "w": "haberdasher",
+    "pos": "noun",
+    "def": "A person who sells buttons, ribbons and thread, or in North America, men's clothes.",
+    "ex": "The haberdasher found a button that matched.",
+    "say": "HAB-ur-dash-ur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mercer",
+    "pos": "noun",
+    "def": "A person who sells fine cloth, such as silk.",
+    "ex": "The mercer unrolled a length of green silk.",
+    "say": "MUR-sur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chapman",
+    "pos": "noun",
+    "def": "A travelling trader of long ago.",
+    "ex": "The chapman brought songs, needles and news.",
+    "say": "CHAP-mun",
+    "note": "From an old word for trade that also gave us cheap.",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "huckster",
+    "pos": "noun",
+    "def": "A pushy seller, or a person who sells small things in the street.",
+    "ex": "A huckster tried to sell us a watch with no hands.",
+    "say": "HUK-stur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "higgler",
+    "pos": "noun",
+    "def": "A person who travelled about buying eggs, butter and hens to sell at the market. In Jamaica, a market seller today.",
+    "ex": "The higgler knew the price of an egg in every village.",
+    "say": "HIG-lur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "emporium",
+    "pos": "noun",
+    "def": "A grand name for a large shop with all kinds of goods.",
+    "ex": "The emporium sold everything from kites to pianos.",
+    "say": "em-POR-ee-um",
+    "note": "From the Greek for a trading place.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "souk",
+    "pos": "noun",
+    "def": "A market in North Africa or the Middle East.",
+    "ex": "We bought dates and saffron in the souk.",
+    "say": "SOOK",
+    "note": "From Arabic.",
+    "themes": [
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bourse",
+    "pos": "noun",
+    "def": "A stock exchange (a place where shares in companies are traded), especially in France. Also, a fair for coins or stamps.",
+    "ex": "He bought the rare stamp at a bourse.",
+    "say": "BOORSS",
+    "note": "From the French for purse.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "handsel",
+    "pos": "noun",
+    "def": "A small gift for good luck at a new start, or the first money a shop takes in a day.",
+    "ex": "She put a silver coin in the baby's hand as a handsel.",
+    "say": "HAN-sul",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "luckpenny",
+    "pos": "noun",
+    "def": "A coin that the seller gives back to the buyer for good luck.",
+    "ex": "When the horse was sold, the farmer handed over a luckpenny.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chaffer",
+    "pos": "verb",
+    "def": "An old word for arguing about a price.",
+    "ex": "They would chaffer for an hour over one goat.",
+    "say": "CHAF-ur",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "earnest money",
+    "pos": "noun",
+    "def": "A first small payment that shows you really mean to buy.",
+    "ex": "She left 50 dollars as earnest money for the piano.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "boodle",
+    "pos": "noun",
+    "def": "A joking word for a lot of money, often money got in a bad way.",
+    "ex": "The robbers in the film buried their boodle under a tree.",
+    "say": "BOO-dul",
+    "note": "From a Dutch word for goods.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "skinflint",
+    "pos": "noun",
+    "def": "A person who hates to spend anything.",
+    "ex": "The old skinflint used each tea bag four times.",
+    "say": "",
+    "note": "It pictures somebody so mean that he would try to peel the skin off a stone.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spondulicks",
+    "pos": "noun",
+    "def": "A funny old word for money.",
+    "ex": "I have no spondulicks left for popcorn.",
+    "say": "spon-DOO-liks",
+    "note": "Nobody knows where it comes from.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "simoleon",
+    "pos": "noun",
+    "def": "A funny old American word for a dollar.",
+    "ex": "That hat cost me one simoleon.",
+    "say": "sih-MOH-lee-un",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "quid",
+    "pos": "noun",
+    "def": "A British word for one pound.",
+    "ex": "The bus costs two quid.",
+    "say": "KWID",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "pelf",
+    "pos": "noun",
+    "def": "An old scornful word for money.",
+    "ex": "He cared only for power and pelf.",
+    "say": "PELF",
+    "note": "It may be a cousin of the word pilfer, to steal small things.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "lucre",
+    "pos": "noun",
+    "def": "Money or profit, spoken of as something a bit dirty.",
+    "ex": "She painted for love, not for lucre.",
+    "say": "LOO-kur",
+    "note": "From the Latin for profit.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "mammon",
+    "pos": "noun",
+    "def": "Money thought of as a false god.",
+    "ex": "The preacher said they had bowed to mammon.",
+    "say": "MAM-un",
+    "note": "It comes from the Bible, from an Aramaic word for riches.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "usury",
+    "pos": "noun",
+    "def": "Lending money and asking far too much interest (extra money) for it.",
+    "ex": "The law puts a limit on interest to stop usury.",
+    "say": "YOO-zhuh-ree",
+    "note": "Long ago it meant lending for any interest at all.",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tontine",
+    "pos": "noun",
+    "def": "A plan in which people pay into a fund and share its money each year; those who live longest get the most.",
+    "ex": "The last member of the tontine was a lady of ninety-six.",
+    "say": "TON-teen",
+    "note": "Named after Lorenzo de Tonti, an Italian banker.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "scrip",
+    "pos": "noun",
+    "def": "Paper that is used in place of real money.",
+    "ex": "The miners were paid in scrip that was good only at the mine's own store.",
+    "say": "SKRIP",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "company store",
+    "pos": "noun",
+    "def": "The only shop in some mining or factory towns, owned by the employer, where workers often fell into debt.",
+    "ex": "Flour cost more at the company store.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "remittance man",
+    "pos": "noun",
+    "def": "A man sent to live far away, often in Canada or Australia, and paid by his family to stay there.",
+    "ex": "The remittance man wore a silk tie on the prairie.",
+    "say": "rih-MIT-uns",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "scot-free",
+    "pos": "adverb",
+    "def": "Without having to pay or be punished.",
+    "ex": "The fox stole the pie and got away scot-free.",
+    "say": "",
+    "note": "From scot, an old English tax. It has nothing to do with Scotland.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Danegeld",
+    "pos": "noun",
+    "def": "A tax in very old England to pay Viking raiders to go away.",
+    "ex": "The village sold its cows to pay the Danegeld.",
+    "say": "DAYN-geld",
+    "note": "Geld was an old word for payment.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gabelle",
+    "pos": "noun",
+    "def": "A hated old French tax on salt.",
+    "ex": "To escape the gabelle, some people carried salt over the hills at night.",
+    "say": "guh-BEL",
+    "note": "",
+    "themes": [
+     "history",
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "window tax",
+    "pos": "noun",
+    "def": "An old British tax on houses with many windows.",
+    "ex": "Because of the window tax, some owners bricked up a few of their windows.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "murage",
+    "pos": "noun",
+    "def": "A tax in the Middle Ages to build or mend town walls.",
+    "ex": "Every cart that came through the gate paid murage.",
+    "say": "MYOOR-ij",
+    "note": "From the old French for wall.",
+    "themes": [
+     "castle",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "regrater",
+    "pos": "noun",
+    "def": "In old markets, a person who bought up food early in order to sell it again there at a higher price.",
+    "ex": "The regrater was fined for buying all the eggs before the bell rang.",
+    "say": "rih-GRAY-tur",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings and origins)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Wikipedia (coins, card money in New France, made beaver, tally sticks, taxes and others)"
+ ],
+ "notes": "New collection, December 2026. Everyday money words, shops and trading, saving and owing, coins of Canada and the world, old coins, old traders and old taxes. Every word has a grade by its meaning. Wampum is left out, because words and customs of Indigenous peoples wait for a check by their own speakers. No outside list was used."
+}

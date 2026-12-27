@@ -1,0 +1,2090 @@
+{
+ "id": "isms-and-ideas",
+ "title": "Isms and Big Ideas",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Philosophical Isms (for ideas for some of the words only)",
+ "intro": "An -ism can be a habit (heroism), a way of seeing things (optimism), a belief (Buddhism), a style of art (cubism) or a plan for how people should live (socialism). Here they are with other words for thinking and wondering. Each idea is told in a way that people who hold it could accept.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "idea",
+    "pos": "noun",
+    "def": "A thought about what to do or how something could be.",
+    "ex": "I have an idea: let's build a boat out of boxes!",
+    "say": "eye-DEE-uh",
+    "note": "From a Greek word for how a thing looks.",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "think",
+    "pos": "verb",
+    "def": "To use your mind.",
+    "ex": "Think before you jump.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "know",
+    "pos": "verb",
+    "def": "To have something in your mind and be sure of it.",
+    "ex": "I know where the key is.",
+    "say": "NOH",
+    "note": "The k is silent.",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "wonder",
+    "pos": "verb",
+    "def": "To want to know something.",
+    "ex": "I wonder what clouds feel like.",
+    "say": "WUN-dur",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "guess",
+    "pos": "verb",
+    "def": "To give an answer when you are not sure.",
+    "ex": "Guess what is in the bag.",
+    "say": "GES",
+    "note": "The u is silent.",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "dream",
+    "pos": "noun",
+    "def": "Pictures and stories in your mind while you sleep. Also, something you hope for.",
+    "ex": "In my dream I could fly.",
+    "say": "DREEM",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "hope",
+    "pos": "verb",
+    "def": "To want something good to happen.",
+    "ex": "I hope it snows tonight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "why",
+    "pos": "adverb",
+    "def": "The word you use to ask for a reason.",
+    "ex": "Why is the sky blue?",
+    "say": "WY",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "true",
+    "pos": "adjective",
+    "def": "Right and real.",
+    "ex": "It is true that whales can sing.",
+    "say": "TROO",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "kindness",
+    "pos": "noun",
+    "def": "Being good and helpful to others.",
+    "ex": "He showed kindness to the new boy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "share",
+    "pos": "verb",
+    "def": "To let others have some of what you have.",
+    "ex": "We share the swing, because that is fair.",
+    "say": "SHAIR",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "peace",
+    "pos": "noun",
+    "def": "A time with no fighting.",
+    "ex": "After the pillow fight, there was peace.",
+    "say": "PEESS",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "brave",
+    "pos": "adjective",
+    "def": "Doing something even when you are scared.",
+    "ex": "She was brave at the dentist.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "friend",
+    "pos": "noun",
+    "def": "Somebody you like and who likes you.",
+    "ex": "My friend saved me a seat.",
+    "say": "FREND",
+    "note": "The i is silent.",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "love",
+    "pos": "noun",
+    "def": "A very strong, warm feeling for somebody.",
+    "ex": "Grandpa's letter was full of love.",
+    "say": "LUV",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "believe",
+    "pos": "verb",
+    "def": "To think that something is true.",
+    "ex": "I believe that our cat understands us.",
+    "say": "bih-LEEV",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "imagine",
+    "pos": "verb",
+    "def": "To make a picture in your mind.",
+    "ex": "Imagine a dog as big as a bus.",
+    "say": "ih-MAJ-in",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "question",
+    "pos": "noun",
+    "def": "Words you say when you want to know something.",
+    "ex": "That is a very good question.",
+    "say": "KWES-chun",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "answer",
+    "pos": "noun",
+    "def": "What you say when somebody asks you something.",
+    "ex": "The answer was under the bed.",
+    "say": "AN-sur",
+    "note": "The w is silent.",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "reason",
+    "pos": "noun",
+    "def": "Why something happens or why you do it.",
+    "ex": "What is the reason for all this noise?",
+    "say": "REE-zun",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "plan",
+    "pos": "noun",
+    "def": "What you want to do and how you will do it.",
+    "ex": "Our plan is to leave before sunrise.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "wish",
+    "pos": "noun",
+    "def": "Something you want very much.",
+    "ex": "I made a wish and blew out the candles.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "wise",
+    "pos": "adjective",
+    "def": "Knowing what is right and good to do.",
+    "ex": "The wise old farmer looked at the sky and closed the barn.",
+    "say": "WYZ",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "prefer",
+    "pos": "verb",
+    "def": "To like one thing better than another.",
+    "ex": "I prefer pears to plums.",
+    "say": "prih-FUR",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "opinion",
+    "pos": "noun",
+    "def": "What you think about something. Other people may think differently.",
+    "ex": "In my opinion, winter is the best season.",
+    "say": "uh-PIN-yun",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "secret",
+    "pos": "noun",
+    "def": "Something that only a few people know.",
+    "ex": "The path to the cave was a secret.",
+    "say": "SEE-krit",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "respect",
+    "pos": "noun",
+    "def": "Treating others as people who matter.",
+    "ex": "We listen with respect, even when we do not agree.",
+    "say": "rih-SPEKT",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "religion",
+    "pos": "noun",
+    "def": "A set of beliefs and ways to live, often about God, gods or what is holy.",
+    "ex": "People of every religion live in our city.",
+    "say": "rih-LIJ-un",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "tourism",
+    "pos": "noun",
+    "def": "Travelling for fun, and the work of looking after the travellers.",
+    "ex": "Tourism brings many people to Niagara Falls.",
+    "say": "TOOR-iz-um",
+    "note": "",
+    "themes": [
+     "place",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "criticism",
+    "pos": "noun",
+    "def": "Saying what is good or bad about something.",
+    "ex": "Kind criticism helped me to fix my story.",
+    "say": "KRIT-ih-siz-um",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "baptism",
+    "pos": "noun",
+    "def": "A Christian ceremony in which water is used to welcome a person into the church.",
+    "ex": "The whole family came for the baby's baptism.",
+    "say": "BAP-tiz-um",
+    "note": "From the Greek for dip in water.",
+    "themes": [],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "heroism",
+    "pos": "noun",
+    "def": "Very great bravery.",
+    "ex": "The firefighter got a medal for heroism.",
+    "say": "HAIR-oh-iz-um",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "optimism",
+    "pos": "noun",
+    "def": "The habit of expecting good things to happen.",
+    "ex": "With great optimism, he packed his sunglasses in a rainstorm.",
+    "say": "OP-tih-miz-um",
+    "note": "From the Latin for best.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pessimism",
+    "pos": "noun",
+    "def": "The habit of expecting bad things to happen.",
+    "ex": "Her pessimism made her carry three umbrellas.",
+    "say": "PESS-ih-miz-um",
+    "note": "From the Latin for worst.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "perfectionism",
+    "pos": "noun",
+    "def": "Wanting everything to be perfect, and not being happy with less.",
+    "ex": "His perfectionism made him start the drawing nine times.",
+    "say": "pur-FEK-shuh-niz-um",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "magnetism",
+    "pos": "noun",
+    "def": "The pull of a magnet. Also, a charm that draws people to somebody.",
+    "ex": "Magnetism holds the note on the fridge.",
+    "say": "MAG-nuh-tiz-um",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "journalism",
+    "pos": "noun",
+    "def": "The work of finding out news and telling it.",
+    "ex": "She went into journalism because she loves questions.",
+    "say": "JUR-nuh-liz-um",
+    "note": "",
+    "themes": [
+     "jobs",
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "patriotism",
+    "pos": "noun",
+    "def": "Love for your country.",
+    "ex": "He showed his patriotism by planting trees along the river.",
+    "say": "PAY-tree-uh-tiz-um",
+    "note": "From the Greek for fatherland.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "volunteerism",
+    "pos": "noun",
+    "def": "Helping without being paid.",
+    "ex": "Volunteerism keeps the food bank open.",
+    "say": "vol-un-TEER-iz-um",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "teamwork",
+    "pos": "noun",
+    "def": "Working well together.",
+    "ex": "It took teamwork to roll the giant snowball.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "vegetarianism",
+    "pos": "noun",
+    "def": "Eating no meat or fish.",
+    "ex": "Vegetarianism is common in many parts of India.",
+    "say": "vej-uh-TAIR-ee-uh-niz-um",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "veganism",
+    "pos": "noun",
+    "def": "Using nothing that comes from animals: no meat, eggs, milk, wool or leather.",
+    "ex": "Because of her veganism, she puts oat milk on her cereal.",
+    "say": "VEE-guh-niz-um",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "environmentalism",
+    "pos": "noun",
+    "def": "Working to protect nature.",
+    "ex": "His environmentalism began with one dirty creek.",
+    "say": "en-vy-run-MEN-tuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "favouritism",
+    "pos": "noun",
+    "def": "Being nicer to one person than to the others without a good reason.",
+    "ex": "The coach was careful to avoid favouritism toward his own son.",
+    "say": "FAY-vuh-rih-tiz-um",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "realism",
+    "pos": "noun",
+    "def": "Seeing or showing things as they really are.",
+    "ex": "The painter's realism was so good that a bird pecked at the grapes.",
+    "say": "REE-uh-liz-um",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "idealism",
+    "pos": "noun",
+    "def": "Believing that people can make the world much better, and trying to live that way.",
+    "ex": "Full of idealism, the students started a free bike shop.",
+    "say": "eye-DEE-uh-liz-um",
+    "note": "In philosophy, it is the view that the mind comes first and things second.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "activism",
+    "pos": "noun",
+    "def": "Working hard, often in public, to change something in the world.",
+    "ex": "Her activism helped to save the forest.",
+    "say": "AK-tih-viz-um",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "bilingualism",
+    "pos": "noun",
+    "def": "Being able to use two languages.",
+    "ex": "Bilingualism is an official policy (plan) of Canada.",
+    "say": "by-LING-gwuh-liz-um",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "multiculturalism",
+    "pos": "noun",
+    "def": "The idea that people of many cultures can live side by side, each keeping what they treasure.",
+    "ex": "Our street fair is a fine example of multiculturalism.",
+    "say": "mul-tee-KUL-chur-uh-liz-um",
+    "note": "Canada's government took it up as a plan in the 1970s.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sportsmanship",
+    "pos": "noun",
+    "def": "Being fair and polite whether you win or lose.",
+    "ex": "He showed good sportsmanship and shook her hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "golden rule",
+    "pos": "noun",
+    "def": "The idea that you should treat others as you want to be treated.",
+    "ex": "If everybody kept the golden rule, there would be fewer fights.",
+    "say": "",
+    "note": "Many religions and thinkers around the world teach it in their own words.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "philosophy",
+    "pos": "noun",
+    "def": "Thinking hard about big questions, such as what is good, what is real and how we know.",
+    "ex": "In philosophy class we asked whether a robot could have feelings.",
+    "say": "fih-LOSS-uh-fee",
+    "note": "From the Greek for love of wisdom.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "philosopher",
+    "pos": "noun",
+    "def": "A person who thinks and writes about big questions.",
+    "ex": "The philosopher forgot his lunch again.",
+    "say": "fih-LOSS-uh-fur",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "principle",
+    "pos": "noun",
+    "def": "A rule or belief that guides what you do.",
+    "ex": "It is a principle of hers never to waste food.",
+    "say": "PRIN-sih-pul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "theory",
+    "pos": "noun",
+    "def": "An idea that explains something, which people test. In science, one that has been tested very well.",
+    "ex": "My theory is that the raccoon opens the bin with its left hand.",
+    "say": "THEER-ee",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "proof",
+    "pos": "noun",
+    "def": "Something that shows for sure that a thing is true.",
+    "ex": "The footprints were proof that the fox had been here.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "belief",
+    "pos": "noun",
+    "def": "Something that a person holds to be true.",
+    "ex": "It was a common belief that the comet brought bad luck.",
+    "say": "bih-LEEF",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "superstition",
+    "pos": "noun",
+    "def": "A belief about good or bad luck that has no real reason behind it.",
+    "ex": "One superstition says never to walk under a ladder.",
+    "say": "soo-pur-STISH-un",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "tradition",
+    "pos": "noun",
+    "def": "Something a family or a people has done for a long time.",
+    "ex": "It is our tradition to eat soup on New Year's Day.",
+    "say": "truh-DISH-un",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "symbol",
+    "pos": "noun",
+    "def": "A thing or picture that stands for an idea.",
+    "ex": "The dove is a symbol of peace.",
+    "say": "SIM-bul",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "ideal",
+    "pos": "noun",
+    "def": "The best way something could be, which you try to reach.",
+    "ex": "Her ideal is a town without cars.",
+    "say": "eye-DEE-ul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "logic",
+    "pos": "noun",
+    "def": "Clear thinking in which one step follows from another.",
+    "ex": "The detective used logic to find the missing pie.",
+    "say": "LOJ-ik",
+    "note": "From the Greek for word or reason.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "curiosity",
+    "pos": "noun",
+    "def": "The wish to know and learn.",
+    "ex": "Curiosity led her up the attic stairs.",
+    "say": "kyoor-ee-OSS-ih-tee",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "riddle",
+    "pos": "noun",
+    "def": "A question that is a puzzle.",
+    "ex": "The sphinx asked every traveller a riddle.",
+    "say": "RID-ul",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "Christianity",
+    "pos": "noun",
+    "def": "The religion of Christians, who believe in God and follow Jesus, whom they see as the Son of God.",
+    "ex": "Easter is the most important feast of Christianity.",
+    "say": "kriss-chee-AN-ih-tee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Islam",
+    "pos": "noun",
+    "def": "The religion of Muslims, who believe in one God (Allah) and follow the Quran and the teachings of the Prophet Muhammad.",
+    "ex": "Fasting in the month of Ramadan is part of Islam.",
+    "say": "iz-LAHM or ISS-lahm",
+    "note": "From an Arabic word for giving yourself to God.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Judaism",
+    "pos": "noun",
+    "def": "The religion of the Jewish people, who believe in one God and follow the teachings of the Torah.",
+    "ex": "The Sabbath, a day of rest each week, is at the heart of Judaism.",
+    "say": "JOO-day-iz-um",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Hinduism",
+    "pos": "noun",
+    "def": "A very old family of beliefs and ways of life from India. Many Hindus see one great spirit in many gods and goddesses.",
+    "ex": "Diwali, the festival of lights, is loved in Hinduism.",
+    "say": "HIN-doo-iz-um",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Buddhism",
+    "pos": "noun",
+    "def": "A way of life begun in India by the Buddha, who taught how to end suffering through kindness, calm and a clear mind.",
+    "ex": "Quiet sitting, called meditation, is important in Buddhism.",
+    "say": "BUUD-iz-um",
+    "note": "Buddha means the one who woke up.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Sikhism",
+    "pos": "noun",
+    "def": "A religion from the Punjab in South Asia that teaches one God, honest work, sharing and the equal worth of all people.",
+    "ex": "In Sikhism, everyone who visits the temple is given a free meal.",
+    "say": "SEEK-iz-um or SIK-iz-um",
+    "note": "It began about 500 years ago with Guru Nanak. Sikhs also call it Sikhi.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Taoism",
+    "pos": "noun",
+    "def": "A Chinese way of thinking and a religion that teaches people to live simply and in harmony with the Tao, the way of all things.",
+    "ex": "Taoism says that soft water wears away hard stone.",
+    "say": "DOW-iz-um",
+    "note": "Also spelled Daoism.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Confucianism",
+    "pos": "noun",
+    "def": "A Chinese way of thinking that teaches respect for parents, learning, good manners and fair rule.",
+    "ex": "Confucianism sees the family as the root of a good country.",
+    "say": "kun-FYOO-shuh-niz-um",
+    "note": "Named after Confucius, who lived about 2500 years ago.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Jainism",
+    "pos": "noun",
+    "def": "A religion from India that teaches people to harm no living thing.",
+    "ex": "Some monks of Jainism sweep the path before them so as not to step on insects.",
+    "say": "JYN-iz-um",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Shinto",
+    "pos": "noun",
+    "def": "The old religion of Japan, which honours spirits in nature, in places and in ancestors.",
+    "ex": "A red gate often marks a shrine of Shinto.",
+    "say": "SHIN-toh",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Bahá'í Faith",
+    "pos": "noun",
+    "def": "A religion begun in Persia (now Iran) in the 1800s, which teaches that all people are one family.",
+    "ex": "The Bahá'í Faith teaches that all religions come from the same God.",
+    "say": "bah-HY",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "humanism",
+    "pos": "noun",
+    "def": "A way of thinking that puts human beings, their reason and their kindness first.",
+    "ex": "The humanism of the poet shows in his love for plain people.",
+    "say": "HYOO-muh-niz-um",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "atheism",
+    "pos": "noun",
+    "def": "Not believing that there is any god.",
+    "ex": "He explained his atheism calmly to his religious friend.",
+    "say": "AY-thee-iz-um",
+    "note": "From the Greek for without god.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "agnosticism",
+    "pos": "noun",
+    "def": "The view that we do not know, or cannot know, whether there is a god.",
+    "ex": "Her agnosticism comes from thinking, not from laziness.",
+    "say": "ag-NOSS-tih-siz-um",
+    "note": "From the Greek for not knowing.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "monotheism",
+    "pos": "noun",
+    "def": "Belief in one God.",
+    "ex": "Judaism, Christianity and Islam all teach monotheism.",
+    "say": "MON-oh-thee-iz-um",
+    "note": "From the Greek for one and god.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "polytheism",
+    "pos": "noun",
+    "def": "Belief in many gods.",
+    "ex": "The polytheism of ancient Greece had a god for every river.",
+    "say": "POL-ee-thee-iz-um",
+    "note": "From the Greek for many and god.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "animism",
+    "pos": "noun",
+    "def": "The view that animals, plants, rivers and stones have a spirit or life of their own.",
+    "ex": "In many forms of animism, people thank the tree before they cut it.",
+    "say": "AN-ih-miz-um",
+    "note": "From the Latin for breath or spirit.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "pacifism",
+    "pos": "noun",
+    "def": "The belief that war and violence are always wrong.",
+    "ex": "Because of his pacifism, he drove an ambulance and carried no gun.",
+    "say": "PASS-ih-fiz-um",
+    "note": "From the Latin for making peace.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "feminism",
+    "pos": "noun",
+    "def": "The belief that women and men should have the same rights and chances.",
+    "ex": "Feminism helped to win women the vote.",
+    "say": "FEM-ih-niz-um",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "liberalism",
+    "pos": "noun",
+    "def": "A political idea that puts the freedom and equal rights of each person first.",
+    "ex": "The liberalism of the 1800s fought for a free press.",
+    "say": "LIB-ur-uh-liz-um",
+    "note": "From the Latin for free. It does not mean the same in every country.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "conservatism",
+    "pos": "noun",
+    "def": "A political idea that values tradition, order and slow, careful change.",
+    "ex": "Her conservatism made her ask what we would lose.",
+    "say": "kun-SUR-vuh-tiz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "socialism",
+    "pos": "noun",
+    "def": "The idea that a community should own or guide the most important businesses, so that wealth is shared more equally.",
+    "ex": "Under socialism, he argued, the mines would belong to everyone.",
+    "say": "SOH-shuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "capitalism",
+    "pos": "noun",
+    "def": "A system in which people and companies own businesses and trade freely to make a profit.",
+    "ex": "Under capitalism, anyone with money and an idea may open a shop.",
+    "say": "KAP-ih-tuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "communism",
+    "pos": "noun",
+    "def": "The idea of a society without rich or poor, in which everything important is owned together. Also, the rule of parties that claimed this goal.",
+    "ex": "The book compares the promises of communism with life in the Soviet Union.",
+    "say": "KOM-yuh-niz-um",
+    "note": "From the Latin for shared by all.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "anarchism",
+    "pos": "noun",
+    "def": "The idea that people could live together freely, by agreement, with no government over them.",
+    "ex": "His anarchism did not mean chaos: he believed in helping neighbours.",
+    "say": "AN-ur-kiz-um",
+    "note": "From the Greek for without a ruler.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "nationalism",
+    "pos": "noun",
+    "def": "Strong loyalty to your own nation. It can mean the wish to be free, or the belief that your nation is better than others.",
+    "ex": "Nationalism helped to build new countries and also helped to start wars.",
+    "say": "NASH-uh-nuh-liz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "secularism",
+    "pos": "noun",
+    "def": "The idea that government and religion should be kept apart.",
+    "ex": "Under secularism, the state favours no faith.",
+    "say": "SEK-yuh-luh-riz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "pluralism",
+    "pos": "noun",
+    "def": "The idea that groups with different beliefs can live in one society, and that this is good.",
+    "ex": "Pluralism means more than putting up with your neighbours.",
+    "say": "PLOOR-uh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "consumerism",
+    "pos": "noun",
+    "def": "The habit of always buying more, or the idea that buying is good for everyone.",
+    "ex": "The artist made a mountain of old phones to show the cost of consumerism.",
+    "say": "kun-SOO-muh-riz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "colonialism",
+    "pos": "noun",
+    "def": "Taking over other peoples' lands, ruling them and using their riches.",
+    "ex": "Colonialism took land and languages from many peoples.",
+    "say": "kuh-LOH-nee-uh-liz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "imperialism",
+    "pos": "noun",
+    "def": "A strong country's rule or wish to rule over other countries.",
+    "ex": "The map of Africa was redrawn by European imperialism.",
+    "say": "im-PEER-ee-uh-liz-um",
+    "note": "From the Latin for command or empire.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "racism",
+    "pos": "noun",
+    "def": "The false and harmful belief that some groups of people are worth less because of their skin colour or origin, and unfair treatment that comes from it.",
+    "ex": "The players spoke up against racism.",
+    "say": "RAY-siz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "sexism",
+    "pos": "noun",
+    "def": "Treating somebody unfairly because they are a woman or a man.",
+    "ex": "It was sexism to say that girls could not be engineers.",
+    "say": "SEK-siz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "ageism",
+    "pos": "noun",
+    "def": "Treating people unfairly because of their age.",
+    "ex": "Not hiring her because she was 60 was ageism.",
+    "say": "AY-jiz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "ableism",
+    "pos": "noun",
+    "def": "Treating people unfairly because they have a disability.",
+    "ex": "Building a school with only stairs is a kind of ableism.",
+    "say": "AY-bul-iz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "antisemitism",
+    "pos": "noun",
+    "def": "Hatred of Jewish people or unfair treatment of them.",
+    "ex": "The museum teaches how antisemitism grew step by step.",
+    "say": "an-tee-SEM-ih-tiz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Islamophobia",
+    "pos": "noun",
+    "def": "Hatred or fear of Muslims, and unfair treatment that comes from it.",
+    "ex": "The city marched together against Islamophobia.",
+    "say": "iz-lah-moh-FOH-bee-uh",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "xenophobia",
+    "pos": "noun",
+    "def": "Fear or dislike of people from other countries.",
+    "ex": "New neighbours met xenophobia at first, and later friendship.",
+    "say": "zen-uh-FOH-bee-uh",
+    "note": "From the Greek for stranger and fear.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "fascism",
+    "pos": "noun",
+    "def": "A political movement that worships the nation and one strong leader, and crushes freedom and everyone who disagrees.",
+    "ex": "He left Italy in the 1920s to escape fascism.",
+    "say": "FASH-iz-um",
+    "note": "From the Italian for bundle or group.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Nazism",
+    "pos": "noun",
+    "def": "The racist and violent ideas of Hitler's party, which ruled Germany from 1933 to 1945 and murdered millions of Jews and others.",
+    "ex": "She wrote about her family's life under Nazism.",
+    "say": "NAHT-siz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "apartheid",
+    "pos": "noun",
+    "def": "The unjust laws that kept people apart by skin colour in South Africa from 1948 until the 1990s.",
+    "ex": "Nelson Mandela spent 27 years in prison for his fight against apartheid.",
+    "say": "uh-PAR-tayt or uh-PAR-tyt",
+    "note": "Afrikaans for being apart.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "eugenics",
+    "pos": "noun",
+    "def": "The false and cruel idea that people should be bred like farm animals and that some should not have children.",
+    "ex": "The laws based on eugenics are now seen as a great wrong.",
+    "say": "yoo-JEN-iks",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "abolitionism",
+    "pos": "noun",
+    "def": "The movement to end slavery.",
+    "ex": "Abolitionism grew in churches, in newspapers and in secret meetings.",
+    "say": "ab-uh-LISH-uh-niz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "nepotism",
+    "pos": "noun",
+    "def": "Giving jobs to your own family.",
+    "ex": "The new captain was the owner's nephew, and people whispered about nepotism.",
+    "say": "NEP-uh-tiz-um",
+    "note": "From the Italian for nephew: some popes gave high posts to theirs.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "cynicism",
+    "pos": "noun",
+    "def": "The feeling that people only act for themselves and cannot be trusted.",
+    "ex": "After so many broken promises, his cynicism was no surprise.",
+    "say": "SIN-ih-siz-um",
+    "note": "From the Cynics of ancient Greece, who lived simply and scorned money and manners.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stoicism",
+    "pos": "noun",
+    "def": "Bearing pain or trouble calmly. Also, an ancient school that taught people to care only about what they can control.",
+    "ex": "She waited for the ambulance with stoicism.",
+    "say": "STOH-ih-siz-um",
+    "note": "Named after the painted porch (stoa) in Athens where its teachers met.",
+    "themes": [
+     "feelings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "skepticism",
+    "pos": "noun",
+    "def": "Doubt; not believing a thing until there are good reasons.",
+    "ex": "We heard his tale of the giant fish with skepticism.",
+    "say": "SKEP-tih-siz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "altruism",
+    "pos": "noun",
+    "def": "Caring about others and helping them without thinking of yourself.",
+    "ex": "Giving a kidney to a stranger is an act of altruism.",
+    "say": "AL-troo-iz-um",
+    "note": "From the Latin for other.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "egalitarianism",
+    "pos": "noun",
+    "def": "The belief that all people are equal and should have equal rights.",
+    "ex": "The club's egalitarianism meant that even the founder washed dishes.",
+    "say": "ih-gal-ih-TAIR-ee-uh-niz-um",
+    "note": "From the French for equal.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "elitism",
+    "pos": "noun",
+    "def": "The belief that a small group is better and should lead or get the best.",
+    "ex": "They called it elitism to sell the tickets only to members.",
+    "say": "ih-LEE-tiz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "materialism",
+    "pos": "noun",
+    "def": "Caring more about things and money than about people or ideas.",
+    "ex": "Tired of materialism, they gave away half of what they owned.",
+    "say": "muh-TEER-ee-uh-liz-um",
+    "note": "In philosophy, it is the view that everything is made of matter.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "fatalism",
+    "pos": "noun",
+    "def": "The belief that everything is already decided, so that nothing we do will change it.",
+    "ex": "With calm fatalism, he sat down to wait for the flood.",
+    "say": "FAY-tuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "hedonism",
+    "pos": "noun",
+    "def": "The belief that pleasure is the most important thing in life.",
+    "ex": "A week of cake and sleeping late was her idea of hedonism.",
+    "say": "HEE-duh-niz-um",
+    "note": "From the Greek for pleasure.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "asceticism",
+    "pos": "noun",
+    "def": "A hard, simple life with few comforts, often for religious reasons.",
+    "ex": "The monk's asceticism left him one bowl and one blanket.",
+    "say": "uh-SET-ih-siz-um",
+    "note": "From the Greek for training.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "existentialism",
+    "pos": "noun",
+    "def": "The view that life has no ready-made meaning, so that each of us is free, and has to choose who to be.",
+    "ex": "Existentialism asks what you will do with your freedom.",
+    "say": "eg-ziss-TEN-shuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "nihilism",
+    "pos": "noun",
+    "def": "The view that nothing has any meaning or value.",
+    "ex": "The film's hero moves from nihilism to hope.",
+    "say": "NY-uh-liz-um",
+    "note": "From the Latin for nothing.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "absurdism",
+    "pos": "noun",
+    "def": "The view that we look for a meaning in a world that gives no answer, and must live with that, even laughing.",
+    "ex": "In a play of absurdism, two men wait for somebody who never comes.",
+    "say": "ub-SUR-diz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "utilitarianism",
+    "pos": "noun",
+    "def": "The view that the right act is the one that brings the most happiness to the most people.",
+    "ex": "Utilitarianism would build the hospital where it helps the greatest number.",
+    "say": "yoo-til-ih-TAIR-ee-uh-niz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "pragmatism",
+    "pos": "noun",
+    "def": "Judging ideas by how well they work.",
+    "ex": "With her usual pragmatism, she fixed the boat with chewing gum.",
+    "say": "PRAG-muh-tiz-um",
+    "note": "From the Greek for deed.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "empiricism",
+    "pos": "noun",
+    "def": "The view that knowledge comes from what we see, hear, touch and test.",
+    "ex": "Empiricism says: do not argue about the horse's teeth, go and count them.",
+    "say": "em-PEER-ih-siz-um",
+    "note": "From the Greek for experience.",
+    "themes": [
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "rationalism",
+    "pos": "noun",
+    "def": "The view that reason is the best way to knowledge.",
+    "ex": "His rationalism had no room for ghosts.",
+    "say": "RASH-uh-nuh-liz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "determinism",
+    "pos": "noun",
+    "def": "The view that everything that happens, even what we choose, is caused by what came before.",
+    "ex": "If determinism is true, he said, I had to be late.",
+    "say": "dih-TUR-mih-niz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "free will",
+    "pos": "noun",
+    "def": "The power to choose for yourself what you do.",
+    "ex": "The philosophers argued about free will until dinner, which they chose to eat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "relativism",
+    "pos": "noun",
+    "def": "The view that what is true or right depends on the person, the time or the culture.",
+    "ex": "His relativism ended when somebody took his bicycle.",
+    "say": "REL-uh-tuh-viz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "dualism",
+    "pos": "noun",
+    "def": "The view that there are two basic kinds of things, such as mind and body or good and evil.",
+    "ex": "In his dualism, the mind steers the body like a sailor in a ship.",
+    "say": "DOO-uh-liz-um",
+    "note": "From the Latin for two.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "ethics",
+    "pos": "noun",
+    "def": "The study of what is right and wrong, or a set of rules about it.",
+    "ex": "The doctors met to talk about the ethics of the test.",
+    "say": "ETH-iks",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "metaphysics",
+    "pos": "noun",
+    "def": "The part of philosophy that asks what is real and why anything exists.",
+    "ex": "He turned from physics to metaphysics when he was 60.",
+    "say": "met-uh-FIZ-iks",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "epistemology",
+    "pos": "noun",
+    "def": "The part of philosophy that asks what knowledge is and how we can be sure.",
+    "ex": "How do you know you are not dreaming? That is a question for epistemology.",
+    "say": "ih-piss-tuh-MOL-uh-jee",
+    "note": "From the Greek for knowledge.",
+    "themes": [
+     "-ology"
+    ],
+    "g": 9
+   },
+   {
+    "w": "paradox",
+    "pos": "noun",
+    "def": "A statement that seems to fight with itself and yet may be true.",
+    "ex": "It is a paradox that the more you learn, the less you feel you know.",
+    "say": "PAIR-uh-doks",
+    "note": "From the Greek for against what people expect.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "utopia",
+    "pos": "noun",
+    "def": "A perfect place that exists only in dreams or books.",
+    "ex": "In her utopia, nobody has homework.",
+    "say": "yoo-TOH-pee-uh",
+    "note": "Thomas More made up the word in 1516 from the Greek for no place.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "dystopia",
+    "pos": "noun",
+    "def": "An imagined place where life is terrible.",
+    "ex": "The novel shows a dystopia where books are forbidden.",
+    "say": "diss-TOH-pee-uh",
+    "note": "From the Greek for bad place.",
+    "themes": [
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ideology",
+    "pos": "noun",
+    "def": "A set of ideas about how society should work.",
+    "ex": "Each of the two parties had its own ideology and its own songs.",
+    "say": "eye-dee-OL-uh-jee",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "dogma",
+    "pos": "noun",
+    "def": "A belief that people are told to accept without question.",
+    "ex": "She treated her grandmother's cooking rules as dogma.",
+    "say": "DOG-muh",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "surrealism",
+    "pos": "noun",
+    "def": "A style of art and writing that looks like a dream.",
+    "ex": "In a painting of surrealism, clocks may melt like cheese.",
+    "say": "suh-REE-uh-liz-um",
+    "note": "From the French for above the real. It began in the 1920s.",
+    "themes": [
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "impressionism",
+    "pos": "noun",
+    "def": "A style of painting that shows light and a passing moment with quick dabs of colour.",
+    "ex": "Up close, impressionism looks like spots; from far away, it is a pond.",
+    "say": "im-PRESH-uh-niz-um",
+    "note": "From the name of a painting by Claude Monet.",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cubism",
+    "pos": "noun",
+    "def": "A style of art that shows things in flat shapes and from several sides at once.",
+    "ex": "In cubism, a face may have both eyes on one side.",
+    "say": "KYOO-biz-um",
+    "note": "",
+    "themes": [
+     "art",
+     "geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Dadaism",
+    "pos": "noun",
+    "def": "A joking, angry kind of art that broke all the rules, begun in the First World War.",
+    "ex": "A poem of Dadaism could be made from words pulled out of a hat.",
+    "say": "DAH-dah-iz-um",
+    "note": "",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "minimalism",
+    "pos": "noun",
+    "def": "Using as little as possible, in art, music or the way you live.",
+    "ex": "His minimalism goes so far that he owns two forks.",
+    "say": "MIN-ih-muh-liz-um",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "modernism",
+    "pos": "noun",
+    "def": "New ways of making art, buildings and books in the early 1900s that broke with the past.",
+    "ex": "The glass tower is a child of modernism.",
+    "say": "MOD-ur-niz-um",
+    "note": "",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "postmodernism",
+    "pos": "noun",
+    "def": "A way of making and thinking about art and ideas that distrusts big, simple answers and likes to mix and play.",
+    "ex": "The building with a column from Greece and a roof like a hat is postmodernism.",
+    "say": "pohst-MOD-ur-niz-um",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Romanticism",
+    "pos": "noun",
+    "def": "A movement in art, music and books around 1800 that loved strong feeling and wild nature.",
+    "ex": "Stormy seas and lonely towers were dear to Romanticism.",
+    "say": "roh-MAN-tih-siz-um",
+    "note": "",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "feudalism",
+    "pos": "noun",
+    "def": "The order of the Middle Ages, in which lords gave land in return for loyal service.",
+    "ex": "Under feudalism, a knight fought for the lord who gave him land.",
+    "say": "FYOO-duh-liz-um",
+    "note": "",
+    "themes": [
+     "history",
+     "castle"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "geocentrism",
+    "pos": "noun",
+    "def": "The old belief that the Earth is the centre of everything.",
+    "ex": "Geocentrism seemed right, since the Sun appears to go around us.",
+    "say": "jee-oh-SEN-triz-um",
+    "note": "From the Greek for earth and centre.",
+    "themes": [
+     "space",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "heliocentrism",
+    "pos": "noun",
+    "def": "The idea, now known to be right, that the Earth and the other planets go around the Sun.",
+    "ex": "Copernicus wrote a famous book on heliocentrism.",
+    "say": "hee-lee-oh-SEN-triz-um",
+    "note": "From the Greek for sun and centre. The book by Copernicus that explained it came out in 1543.",
+    "themes": [
+     "space",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "anthropomorphism",
+    "pos": "noun",
+    "def": "Giving animals or things the feelings and ways of people.",
+    "ex": "A teapot that sings is an example of anthropomorphism.",
+    "say": "an-thruh-puh-MOR-fiz-um",
+    "note": "From the Greek for human and shape.",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "anthropocentrism",
+    "pos": "noun",
+    "def": "Thinking that human beings are the centre of everything and that nature is there for them.",
+    "ex": "The whale book is a cure for anthropocentrism.",
+    "say": "an-thruh-poh-SEN-triz-um",
+    "note": "From the Greek for human and centre.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "catastrophism",
+    "pos": "noun",
+    "def": "The idea that sudden disasters, such as great floods, shaped the Earth.",
+    "ex": "The crater gave new life to catastrophism.",
+    "say": "kuh-TASS-truh-fiz-um",
+    "note": "",
+    "themes": [
+     "rocks",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "uniformitarianism",
+    "pos": "noun",
+    "def": "The idea that the Earth was shaped slowly by the same forces we see today, such as rain, rivers and wind.",
+    "ex": "Uniformitarianism sees a canyon as the work of a patient river.",
+    "say": "yoo-nih-for-mih-TAIR-ee-uh-niz-um",
+    "note": "",
+    "themes": [
+     "rocks",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Lamarckism",
+    "pos": "noun",
+    "def": "The old idea that animals pass on what they gained in life, such as a neck made longer by stretching.",
+    "ex": "Lamarckism would say that a blacksmith's children are born with strong arms.",
+    "say": "luh-MAR-kiz-um",
+    "note": "Named after the French scientist Lamarck. Most of the idea has turned out to be wrong.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vitalism",
+    "pos": "noun",
+    "def": "The old idea that living things have a special life force that science cannot explain.",
+    "ex": "Vitalism faded as chemists learned more about cells.",
+    "say": "VY-tuh-liz-um",
+    "note": "From the Latin for life.",
+    "themes": [
+     "science",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "atomism",
+    "pos": "noun",
+    "def": "The idea of some ancient thinkers in Greece and India that everything is made of tiny bits that cannot be cut.",
+    "ex": "Atomism was a clever guess, 2000 years before microscopes.",
+    "say": "AT-uh-miz-um",
+    "note": "From the Greek for that cannot be cut.",
+    "themes": [
+     "science",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Luddism",
+    "pos": "noun",
+    "def": "Being against new machines.",
+    "ex": "Call it Luddism if you like, but I write my letters by hand.",
+    "say": "LUD-iz-um",
+    "note": "From the Luddites, English cloth workers who broke machines in the 1810s to save their work and pay.",
+    "themes": [
+     "history",
+     "machines"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Chartism",
+    "pos": "noun",
+    "def": "A movement of British workers, from 1838 to 1857, for the right to vote.",
+    "ex": "Chartism gathered a petition with more than a million names.",
+    "say": "CHAR-tiz-um",
+    "note": "Named after the People's Charter.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mercantilism",
+    "pos": "noun",
+    "def": "The old idea that a country grows rich by selling more than it buys and piling up gold.",
+    "ex": "Under mercantilism, a colony had to sell its fur only to the home country.",
+    "say": "MUR-kun-tee-liz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "jingoism",
+    "pos": "noun",
+    "def": "Loud, boastful love of your country, with a wish for war.",
+    "ex": "The newspaper's jingoism frightened the poet.",
+    "say": "JING-goh-iz-um",
+    "note": "From the words by jingo in a British song of the 1870s.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chauvinism",
+    "pos": "noun",
+    "def": "Blind belief that your own group is better than others.",
+    "ex": "The travel book is full of chauvinism about food.",
+    "say": "SHOH-vih-niz-um",
+    "note": "From Nicolas Chauvin, a French soldier, perhaps only a legend, who adored Napoleon.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "Machiavellianism",
+    "pos": "noun",
+    "def": "Using tricks and lies to get and keep power.",
+    "ex": "The chess club election was won by pure Machiavellianism.",
+    "say": "mak-ee-uh-VEL-ee-uh-niz-um",
+    "note": "From the Italian writer Machiavelli, who wrote a book of advice for princes.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "quixotism",
+    "pos": "noun",
+    "def": "Chasing noble dreams that cannot come true.",
+    "ex": "It was sheer quixotism to row across the ocean for a bet.",
+    "say": "KWIK-suh-tiz-um",
+    "note": "From Don Quixote, who fought windmills because he took them for giants.",
+    "themes": [
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "meliorism",
+    "pos": "noun",
+    "def": "The belief that people can make the world better, step by step.",
+    "ex": "Her meliorism lies between optimism and pessimism.",
+    "say": "MEE-lee-uh-riz-um",
+    "note": "From the Latin for better.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "eudaemonism",
+    "pos": "noun",
+    "def": "The view that a good life is the road to true happiness.",
+    "ex": "By eudaemonism, being honest is part of being happy.",
+    "say": "yoo-DEE-muh-niz-um",
+    "note": "From the Greek for happy.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "Epicureanism",
+    "pos": "noun",
+    "def": "The teaching of Epicurus of ancient Greece: seek quiet pleasures, good friends and a mind free from fear.",
+    "ex": "Bread, cheese and a garden full of friends: that was Epicureanism.",
+    "say": "ep-ih-kyoo-REE-uh-niz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Platonism",
+    "pos": "noun",
+    "def": "The teaching of Plato that behind the things we see there are perfect forms that never change.",
+    "ex": "In Platonism, every drawn circle is a poor copy of the perfect one.",
+    "say": "PLAY-tuh-niz-um",
+    "note": "",
+    "themes": [
+     "history",
+     "geometry"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Pyrrhonism",
+    "pos": "noun",
+    "def": "A very strong kind of doubt, taught in ancient Greece: hold back your judgment about everything, and be calm.",
+    "ex": "His Pyrrhonism was so strong that he would not even say it was raining.",
+    "say": "PEER-uh-niz-um",
+    "note": "Named after Pyrrho.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sophism",
+    "pos": "noun",
+    "def": "A clever argument that sounds right but is meant to fool you.",
+    "ex": "It is a sophism to say that no cat has two tails, one cat has one more tail than no cat, so one cat has three tails.",
+    "say": "SOF-iz-um",
+    "note": "From the Sophists, paid teachers in ancient Greece.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "solipsism",
+    "pos": "noun",
+    "def": "The idea that the only thing you can be sure of is your own mind.",
+    "ex": "She joked that she liked solipsism and wondered why nobody else did.",
+    "say": "SOL-ip-siz-um",
+    "note": "From the Latin for alone and self.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "monism",
+    "pos": "noun",
+    "def": "The view that everything is, deep down, one thing.",
+    "ex": "For his monism, the wave and the sea are the same.",
+    "say": "MON-iz-um",
+    "note": "From the Greek for single.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "pantheism",
+    "pos": "noun",
+    "def": "The belief that God and the universe are one and the same.",
+    "ex": "She found her pantheism in the forest.",
+    "say": "PAN-thee-iz-um",
+    "note": "From the Greek for all and god.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "panentheism",
+    "pos": "noun",
+    "def": "The belief that the whole world is in God, but that God is more than the world.",
+    "ex": "He explained panentheism with a sponge in the sea.",
+    "say": "pan-EN-thee-iz-um",
+    "note": "From the Greek for all in god.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "deism",
+    "pos": "noun",
+    "def": "The belief in a God who made the world but does not step in.",
+    "ex": "In deism, God is like a clockmaker who has wound up the clock.",
+    "say": "DEE-iz-um",
+    "note": "From the Latin for god.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "henotheism",
+    "pos": "noun",
+    "def": "The worship of one god without saying that there are no others.",
+    "ex": "The scholar found signs of henotheism in the old hymns.",
+    "say": "HEN-oh-thee-iz-um",
+    "note": "From the Greek for one and god.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tychism",
+    "pos": "noun",
+    "def": "The view that pure chance is a real force in the universe.",
+    "ex": "If tychism is right, even the stars sometimes toss a coin.",
+    "say": "TY-kiz-um",
+    "note": "From the Greek for chance. The American thinker Charles Peirce named it.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "quietism",
+    "pos": "noun",
+    "def": "A religious life of stillness, in which the soul stops striving and waits for God.",
+    "ex": "The nun was drawn to quietism.",
+    "say": "KWY-uh-tiz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mysticism",
+    "pos": "noun",
+    "def": "The search for a direct feeling of being one with God or with all things.",
+    "ex": "The poems of Rumi are full of mysticism.",
+    "say": "MISS-tih-siz-um",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "Gnosticism",
+    "pos": "noun",
+    "def": "A group of early beliefs, many of them Christian, that secret knowledge sets the soul free.",
+    "ex": "A jar full of old books about Gnosticism was found in Egypt in 1945.",
+    "say": "NOSS-tih-siz-um",
+    "note": "From the Greek for knowledge. The g is silent.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Manichaeism",
+    "pos": "noun",
+    "def": "A religion founded by Mani in Persia in the 200s, which saw the world as a battle between light and dark.",
+    "ex": "Manichaeism once had followers from Rome to China.",
+    "say": "MAN-ih-kee-iz-um",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Zoroastrianism",
+    "pos": "noun",
+    "def": "One of the oldest living religions, from Persia, which teaches good thoughts, good words and good deeds.",
+    "ex": "A holy fire burns in the temples of Zoroastrianism.",
+    "say": "zor-oh-ASS-tree-uh-niz-um",
+    "note": "Named after its prophet, Zarathustra, called Zoroaster in Greek.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ecumenism",
+    "pos": "noun",
+    "def": "The movement to bring the different Christian churches closer together.",
+    "ex": "In the spirit of ecumenism, the three churches shared one choir.",
+    "say": "ih-KYOO-muh-niz-um",
+    "note": "From the Greek for the whole inhabited world.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "iconoclasm",
+    "pos": "noun",
+    "def": "The breaking of holy pictures because people think they are wrong. Also, an attack on ideas that others treasure.",
+    "ex": "After the iconoclasm, the church walls were bare and white.",
+    "say": "eye-KON-uh-klaz-um",
+    "note": "From the Greek for picture and breaking.",
+    "themes": [
+     "history",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "transcendentalism",
+    "pos": "noun",
+    "def": "An American movement of the 1830s that found truth in nature and in each person's own heart.",
+    "ex": "Thoreau's cabin by the pond is a symbol of transcendentalism.",
+    "say": "tran-sen-DEN-tuh-liz-um",
+    "note": "",
+    "themes": [
+     "history",
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "autodidacticism",
+    "pos": "noun",
+    "def": "Teaching yourself.",
+    "ex": "By autodidacticism and library books, she learned Greek.",
+    "say": "aw-toh-dy-DAK-tih-siz-um",
+    "note": "From the Greek for self and taught.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "Occam's razor",
+    "pos": "noun",
+    "def": "The rule that the simplest explanation that fits the facts should be tried first.",
+    "ex": "By Occam's razor, the cat ate the fish, not a burglar.",
+    "say": "OK-umz",
+    "note": "Named after William of Ockham, an English monk of the 1300s. The razor shaves away what is not needed.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ship of Theseus",
+    "pos": "noun",
+    "def": "An old puzzle: if you replace every plank of a ship, one by one, is it still the same ship?",
+    "ex": "My bicycle has new wheels, a new seat and a new frame, like the ship of Theseus.",
+    "say": "THEE-see-us",
+    "note": "Theseus is a hero of Greek stories.",
+    "themes": [
+     "boats",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Socratic method",
+    "pos": "noun",
+    "def": "Teaching by asking one question after another until people see the answer, or the hole in their thinking, for themselves.",
+    "ex": "Our science teacher uses the Socratic method and never just tells us.",
+    "say": "suh-KRAT-ik",
+    "note": "Named after Socrates of ancient Athens.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings and origins)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Wikipedia (articles on the religions, schools of philosophy, political ideas and art movements)"
+ ],
+ "notes": "New collection, December 2026. Thinking words for small children, habits and qualities in -ism, religions, political ideas, schools of philosophy, art movements and old ideas. Religions and political ideas are described in words their followers could accept, and none is ranked above another. Hateful ideas are named as what they are and graded 7 and up. The Phrontistery list of isms was used for ideas only; 55 of its 236 words are here (23%), counted by word only; its definitions were not used."
+}

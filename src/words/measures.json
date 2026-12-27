@@ -1,0 +1,2192 @@
+{
+ "id": "measures",
+ "title": "Measures: How Long, Heavy and Hot?",
+ "shelf": "G",
+ "inspiredBy": "Phrontistery: Units of Measurement (for ideas for the Treasure tier only)",
+ "intro": "How long is a snake? How heavy is a whale? How hot is the soup? Here are words for sizes, weights, amounts and temperatures: everyday ones, metric ones used in Canada and most of the world, and old ones such as the cubit and the hogshead, with what each is worth.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "big",
+    "pos": "adjective",
+    "def": "Large in size.",
+    "ex": "An elephant is a big animal.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "small",
+    "pos": "adjective",
+    "def": "Little in size.",
+    "ex": "A ladybug is so small that it can sit on my fingertip.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "long",
+    "pos": "adjective",
+    "def": "Measuring a lot from one end to the other.",
+    "ex": "The snake was as long as a skipping rope.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "short",
+    "pos": "adjective",
+    "def": "Not long, or not tall.",
+    "ex": "My pencil is too short to hold now.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "tall",
+    "pos": "adjective",
+    "def": "Measuring a lot from bottom to top.",
+    "ex": "A giraffe is tall enough to eat from the treetops.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "wide",
+    "pos": "adjective",
+    "def": "Measuring a lot from side to side.",
+    "ex": "The river was too wide to jump over.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "heavy",
+    "pos": "adjective",
+    "def": "Hard to lift because it weighs a lot.",
+    "ex": "The bag of potatoes was heavy.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "light",
+    "pos": "adjective",
+    "def": "Easy to lift because it weighs very little.",
+    "ex": "A feather is so light that you can blow it away.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "hot",
+    "pos": "adjective",
+    "def": "Having a lot of heat.",
+    "ex": "Wait a bit, because the soup is still hot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "warm",
+    "pos": "adjective",
+    "def": "A little bit hot, in a nice way.",
+    "ex": "My mittens were warm from the heater.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "cold",
+    "pos": "adjective",
+    "def": "Having very little heat.",
+    "ex": "The lake was cold, so we ran out again.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "full",
+    "pos": "adjective",
+    "def": "Holding as much as it can.",
+    "ex": "My cup is full, so please stop pouring.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "empty",
+    "pos": "adjective",
+    "def": "With nothing inside.",
+    "ex": "The cookie jar was empty.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "more",
+    "pos": "adjective",
+    "def": "A bigger number or amount.",
+    "ex": "May I have more peas, please?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "less",
+    "pos": "adjective",
+    "def": "A smaller amount.",
+    "ex": "I want less milk in my cup today.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "deep",
+    "pos": "adjective",
+    "def": "Going a long way down.",
+    "ex": "We dug a hole so deep that I could stand in it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "near",
+    "pos": "adjective",
+    "def": "Only a little way off.",
+    "ex": "The park is near, so we can walk there.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "far",
+    "pos": "adjective",
+    "def": "A long way off.",
+    "ex": "Grandma lives far from here, so we take the train.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "step",
+    "pos": "noun",
+    "def": "How far you go when you move one foot in front of the other.",
+    "ex": "It takes me one big step to get over the puddle.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "handful",
+    "pos": "noun",
+    "def": "As much as you can hold in one hand.",
+    "ex": "She gave the hen a handful of seeds.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "spoonful",
+    "pos": "noun",
+    "def": "As much as a spoon holds.",
+    "ex": "I put a spoonful of jam on my porridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "half",
+    "pos": "noun",
+    "def": "One of two parts that are the same size.",
+    "ex": "You take one half of the apple, and I will take the other.",
+    "say": "HAF",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "quarter",
+    "pos": "noun",
+    "def": "One of four parts that are the same size.",
+    "ex": "We cut the pizza in four, and each of us ate a quarter.",
+    "say": "KWOR-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "enough",
+    "pos": "adjective",
+    "def": "As much as you need.",
+    "ex": "There is enough soup for everybody.",
+    "say": "ih-NUF",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "measure",
+    "pos": "verb",
+    "def": "To find out how long, how big or how much something is.",
+    "ex": "Let's measure the table with a ruler.",
+    "say": "MEZH-ur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "weigh",
+    "pos": "verb",
+    "def": "To find out how heavy something is.",
+    "ex": "We used the kitchen scale to weigh the flour.",
+    "say": "WAY",
+    "note": "The gh is silent.",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "weight",
+    "pos": "noun",
+    "def": "How heavy something is.",
+    "ex": "The vet wrote down the weight of our puppy.",
+    "say": "WAYT",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "height",
+    "pos": "noun",
+    "def": "How tall something is.",
+    "ex": "Dad marks my height on the door frame every birthday.",
+    "say": "HYT",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "length",
+    "pos": "noun",
+    "def": "How long something is from end to end.",
+    "ex": "Cut a length of string as long as your arm.",
+    "say": "LENGKTH",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "width",
+    "pos": "noun",
+    "def": "How wide something is from side to side.",
+    "ex": "We measured the width of the window before we made the curtains.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "size",
+    "pos": "noun",
+    "def": "How big or small something is.",
+    "ex": "What size are your boots?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "shallow",
+    "pos": "adjective",
+    "def": "Not deep.",
+    "ex": "Little children splashed in the shallow end of the pool.",
+    "say": "SHAL-oh",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "high",
+    "pos": "adjective",
+    "def": "A long way up from the ground.",
+    "ex": "The kite flew as high as the rooftops.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "low",
+    "pos": "adjective",
+    "def": "Close to the ground, or not high.",
+    "ex": "The branch was so low that I could sit on it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "thick",
+    "pos": "adjective",
+    "def": "Measuring a lot from one side through to the other.",
+    "ex": "I spread a thick layer of peanut butter on my toast.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "thin",
+    "pos": "adjective",
+    "def": "Measuring very little from one side through to the other.",
+    "ex": "The ice was too thin to walk on.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "metre",
+    "pos": "noun",
+    "def": "A length of 100 centimetres, about as long as one very big step.",
+    "ex": "The snowbank was one metre high.",
+    "say": "MEE-tur",
+    "note": "It comes through French from a Greek word for measure.",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "centimetre",
+    "pos": "noun",
+    "def": "A small length, about as wide as your little fingernail. There are 100 in a metre.",
+    "ex": "The bean sprout is one centimetre tall today.",
+    "say": "SEN-tih-mee-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "litre",
+    "pos": "noun",
+    "def": "An amount of something you can pour. One big carton of milk holds one litre.",
+    "ex": "We drank a litre of orange juice at breakfast.",
+    "say": "LEE-tur",
+    "note": "",
+    "themes": [
+     "math",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gram",
+    "pos": "noun",
+    "def": "A very small weight. One large paper clip weighs about one gram.",
+    "ex": "A blueberry weighs about one gram.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kilogram",
+    "pos": "noun",
+    "def": "A weight of 1000 grams, about as heavy as a litre of water.",
+    "ex": "The bag of sugar weighs one kilogram.",
+    "say": "KIL-uh-gram",
+    "note": "Kilo comes from the Greek word for a thousand.",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "degree",
+    "pos": "noun",
+    "def": "One small step on a scale of heat or cold.",
+    "ex": "It is only one degree above freezing today.",
+    "say": "dih-GREE",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cup",
+    "pos": "noun",
+    "def": "A drinking cup, or the amount a measuring cup holds when you cook.",
+    "ex": "Stir one cup of oats into the bowl.",
+    "say": "",
+    "note": "A Canadian measuring cup holds 250 millilitres.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pinch",
+    "pos": "noun",
+    "def": "The tiny amount you can pick up between your finger and thumb.",
+    "ex": "Add a pinch of salt to the dough.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pace",
+    "pos": "noun",
+    "def": "One walking step, used to measure roughly.",
+    "ex": "The treasure was ten paces from the old oak, and I counted every pace.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "armful",
+    "pos": "noun",
+    "def": "As much as you can carry in your arms.",
+    "ex": "He came in with an armful of firewood.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "bucketful",
+    "pos": "noun",
+    "def": "As much as a bucket holds.",
+    "ex": "The pony drank a whole bucketful of water.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "kilometre",
+    "pos": "noun",
+    "def": "A distance of 1000 metres. Walking it takes about 12 to 15 minutes.",
+    "ex": "The library is one kilometre from our school.",
+    "say": "kih-LOM-ih-tur or KIL-uh-mee-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "millimetre",
+    "pos": "noun",
+    "def": "A tiny length. There are 10 in a centimetre.",
+    "ex": "An ant's leg is thinner than a millimetre.",
+    "say": "MIL-ih-mee-tur",
+    "note": "Milli comes from the Latin word for a thousand: there are 1000 in a metre.",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "millilitre",
+    "pos": "noun",
+    "def": "A tiny amount of liquid. There are 1000 in a litre.",
+    "ex": "The nurse gave the kitten one millilitre of medicine.",
+    "say": "MIL-ih-lee-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tonne",
+    "pos": "noun",
+    "def": "A weight of 1000 kilograms, about as heavy as a small car.",
+    "ex": "The truck carried one tonne of gravel.",
+    "say": "TUN",
+    "note": "The ton without -ne is a different weight: 2000 pounds in Canada and the United States.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "distance",
+    "pos": "noun",
+    "def": "How far it is from one place to another.",
+    "ex": "The distance from my house to yours is only 60 steps.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "speed",
+    "pos": "noun",
+    "def": "How fast something moves.",
+    "ex": "A cheetah's top speed is faster than a car in town.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "temperature",
+    "pos": "noun",
+    "def": "How hot or cold something is.",
+    "ex": "The temperature dropped to minus 20 last night.",
+    "say": "TEM-pruh-chur",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "area",
+    "pos": "noun",
+    "def": "How much flat space something covers.",
+    "ex": "We need enough carpet for the area of the whole floor.",
+    "say": "AIR-ee-uh",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "volume",
+    "pos": "noun",
+    "def": "How much space something fills. Also, how loud a sound is.",
+    "ex": "The volume of the fish tank is 60 litres.",
+    "say": "VOL-yoom",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "perimeter",
+    "pos": "noun",
+    "def": "The distance all the way around the edge of a shape.",
+    "ex": "We walked the perimeter of the field.",
+    "say": "puh-RIM-ih-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "capacity",
+    "pos": "noun",
+    "def": "The most that something can hold.",
+    "ex": "The bus has a capacity of 48 people.",
+    "say": "kuh-PASS-ih-tee",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "depth",
+    "pos": "noun",
+    "def": "How deep something is.",
+    "ex": "The diver checked the depth of the water before she jumped.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "estimate",
+    "pos": "verb",
+    "def": "To make a careful guess about a number or a size.",
+    "ex": "Can you estimate how many beans are in the jar?",
+    "say": "ES-tih-mayt",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "unit",
+    "pos": "noun",
+    "def": "A fixed amount that people agree to measure with, such as a metre or a gram.",
+    "ex": "The litre is a unit for things you can pour.",
+    "say": "YOO-nit",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "metric",
+    "pos": "adjective",
+    "def": "Using metres, grams and litres, which go up and down by tens.",
+    "ex": "Road signs in Canada are metric, so they show kilometres.",
+    "say": "MET-rik",
+    "note": "Canada began changing to metric measures in 1970.",
+    "themes": [
+     "math",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "imperial",
+    "pos": "adjective",
+    "def": "Using the old British measures, such as feet, pounds and gallons.",
+    "ex": "Grandpa still knows his height in imperial units: six feet.",
+    "say": "im-PEER-ee-ul",
+    "note": "",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Celsius",
+    "pos": "adjective",
+    "def": "Measured on the scale where water freezes at 0 degrees and boils at 100.",
+    "ex": "It was 25 degrees Celsius, just right for swimming.",
+    "say": "SEL-see-us",
+    "note": "Named after Anders Celsius, a Swedish astronomer (a scientist who studies the stars).",
+    "themes": [
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Fahrenheit",
+    "pos": "adjective",
+    "def": "Measured on the scale where water freezes at 32 degrees and boils at 212.",
+    "ex": "In the United States, a hot day is 90 degrees Fahrenheit.",
+    "say": "FAIR-un-hyt",
+    "note": "Named after Daniel Gabriel Fahrenheit, who proposed his scale in 1724.",
+    "themes": [
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "freezing point",
+    "pos": "noun",
+    "def": "The temperature at which a liquid turns to ice.",
+    "ex": "The freezing point of water is 0 degrees Celsius.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "boiling point",
+    "pos": "noun",
+    "def": "The temperature at which a liquid bubbles and turns to steam.",
+    "ex": "Water reaches its boiling point at 100 degrees Celsius at the seaside.",
+    "say": "",
+    "note": "High on a mountain, water boils at a lower temperature.",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "room temperature",
+    "pos": "noun",
+    "def": "The heat of an ordinary room, about 20 degrees Celsius.",
+    "ex": "Let the butter warm up to room temperature.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "inch",
+    "pos": "noun",
+    "def": "A length of about two and a half centimetres. There are 12 in a foot.",
+    "ex": "The nail was one inch long.",
+    "say": "",
+    "note": "From the Latin uncia, a twelfth part.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "foot",
+    "pos": "noun",
+    "def": "A length of about 30 centimetres, or 12 inches.",
+    "ex": "The baby alligator was one foot long.",
+    "say": "",
+    "note": "The plural is feet.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "yard",
+    "pos": "noun",
+    "def": "A length of three feet, a bit shorter than a metre.",
+    "ex": "She bought a yard of blue cloth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mile",
+    "pos": "noun",
+    "def": "A distance of about 1.6 kilometres, or 5280 feet.",
+    "ex": "We walked a mile along the beach.",
+    "say": "",
+    "note": "From the Latin for a thousand: a Roman mile was a thousand double steps.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pound",
+    "pos": "noun",
+    "def": "A weight of almost half a kilogram.",
+    "ex": "The baby rabbit weighed less than a pound.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ounce",
+    "pos": "noun",
+    "def": "A small weight of about 28 grams. There are 16 in a pound.",
+    "ex": "The letter weighed one ounce.",
+    "say": "OWNSS",
+    "note": "From the same Latin word as inch: uncia, a twelfth part.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "teaspoon",
+    "pos": "noun",
+    "def": "A small cooking measure that holds 5 millilitres.",
+    "ex": "The recipe needs one teaspoon of cinnamon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tablespoon",
+    "pos": "noun",
+    "def": "A cooking measure that holds 15 millilitres, as much as three teaspoons.",
+    "ex": "Melt a tablespoon of butter in the pan.",
+    "say": "",
+    "note": "In Australia it holds 20 millilitres.",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dash",
+    "pos": "noun",
+    "def": "A very small amount of something, quickly added.",
+    "ex": "Add a dash of lemon juice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pint",
+    "pos": "noun",
+    "def": "A measure for liquids, a bit more than half a litre in Britain and Canada.",
+    "ex": "We picked a pint of raspberries.",
+    "say": "PYNT",
+    "note": "The pint in the United States is smaller: a bit less than half a litre.",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quart",
+    "pos": "noun",
+    "def": "Two pints: a little more than a litre in Britain and Canada, a little less in the United States.",
+    "ex": "Great-Aunt Rose made a quart of soup for each of us.",
+    "say": "KWORT",
+    "note": "It means a quarter: there are four in a gallon.",
+    "themes": [
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gallon",
+    "pos": "noun",
+    "def": "Four quarts. The British and old Canadian one is about 4.5 litres; the one in the United States is about 3.8.",
+    "ex": "The old bucket held one gallon of water.",
+    "say": "GAL-un",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "decibel",
+    "pos": "noun",
+    "def": "A unit for how loud a sound is. A whisper is about 30, and a lawn mower about 90.",
+    "ex": "Our cheer was just one decibel louder than theirs.",
+    "say": "DESS-ih-bel",
+    "note": "Named after Alexander Graham Bell, the inventor.",
+    "themes": [
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "calorie",
+    "pos": "noun",
+    "def": "A unit for the energy that food gives you.",
+    "ex": "There is less than one calorie in a cup of plain tea.",
+    "say": "KAL-uh-ree",
+    "note": "From the Latin calor, heat.",
+    "themes": [
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hectare",
+    "pos": "noun",
+    "def": "A piece of land as big as a square with sides of 100 metres.",
+    "ex": "The new park covers one hectare.",
+    "say": "HEK-tair",
+    "note": "",
+    "themes": [
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "acre",
+    "pos": "noun",
+    "def": "An old measure of land, about 4000 square metres. It is a little more than half of a soccer field.",
+    "ex": "The farmer planted one acre of pumpkins.",
+    "say": "AY-kur",
+    "note": "In the Middle Ages it was thought of as the land that oxen could plough in a day.",
+    "themes": [
+     "farm"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bushel",
+    "pos": "noun",
+    "def": "A big basketful, about 36 litres, used to measure apples, grain and vegetables.",
+    "ex": "We picked a bushel of apples in the orchard.",
+    "say": "BUUSH-ul",
+    "note": "",
+    "themes": [
+     "farm"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peck",
+    "pos": "noun",
+    "def": "A quarter of a bushel, about 9 litres.",
+    "ex": "A peck of apples fills one big paper bag.",
+    "say": "",
+    "note": "Peter Piper picked a peck of pickled peppers in the old tongue twister.",
+    "themes": [
+     "farm"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fathom",
+    "pos": "noun",
+    "def": "A length of six feet (about 1.8 metres), used for the depth of the sea.",
+    "ex": "The anchor sank one fathom, then another, and still did not touch the bottom.",
+    "say": "FATH-um",
+    "note": "From an Old English word for two arms stretched wide.",
+    "themes": [
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hand",
+    "pos": "noun",
+    "def": "A length of 10 centimetres (four inches), used to tell how tall a horse is.",
+    "ex": "The foal grew by one hand in a year.",
+    "say": "",
+    "note": "Horses are measured up to the top of the shoulders.",
+    "themes": [
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "span",
+    "pos": "noun",
+    "def": "The width of your open hand, from the tip of the thumb to the tip of the little finger.",
+    "ex": "The toad was one span long.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "stone",
+    "pos": "noun",
+    "def": "A weight of 14 pounds (a little over 6 kilograms), still used for people in Britain and Ireland.",
+    "ex": "The knight's armour weighed more than one stone.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "speed limit",
+    "pos": "noun",
+    "def": "The fastest that drivers are allowed to go on a road.",
+    "ex": "The speed limit near our school is 30 kilometres per hour.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "knot",
+    "pos": "noun",
+    "def": "A speed used for ships and planes: 1.852 kilometres in an hour.",
+    "ex": "The ferry slowed down by one knot in the fog.",
+    "say": "NOT",
+    "note": "Sailors once let out a rope with knots in it and counted how many slipped by.",
+    "themes": [
+     "boats"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nautical mile",
+    "pos": "noun",
+    "def": "A distance at sea or in the air, 1.852 kilometres long.",
+    "ex": "The lighthouse was one nautical mile away.",
+    "say": "NAW-tih-kul",
+    "note": "It began as a tiny slice (one minute, a sixtieth of a degree) of the way around the Earth.",
+    "themes": [
+     "boats"
+    ],
+    "g": 5
+   },
+   {
+    "w": "league",
+    "pos": "noun",
+    "def": "An old distance, often about three miles or 5 kilometres, roughly an hour's walk.",
+    "ex": "The travellers were still one league from the inn.",
+    "say": "LEEG",
+    "note": "Its length changed from country to country.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cubit",
+    "pos": "noun",
+    "def": "A very old length, from the elbow to the tip of the middle finger, about half a metre.",
+    "ex": "The builder of the pyramid measured each stone with a cubit rod.",
+    "say": "KYOO-bit",
+    "note": "From the Latin word for elbow. The royal one of ancient Egypt was about 52 centimetres.",
+    "themes": [
+     "history",
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "light year",
+    "pos": "noun",
+    "def": "The distance that light travels in one year: about 9.5 trillion kilometres.",
+    "ex": "No spacecraft has ever gone as far as one light year.",
+    "say": "",
+    "note": "It sounds like a time, but it is a distance.",
+    "themes": [
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "watt",
+    "pos": "noun",
+    "def": "A unit for how fast something uses energy.",
+    "ex": "Each tiny light on the string uses less than one watt.",
+    "say": "WOT",
+    "note": "Named after James Watt, a Scottish engineer who improved the steam engine.",
+    "themes": [
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "volt",
+    "pos": "noun",
+    "def": "A unit for the push that makes electricity flow.",
+    "ex": "One small flashlight battery gives a little more than one volt.",
+    "say": "VOLT",
+    "note": "Named after Alessandro Volta of Italy, who made an early battery.",
+    "themes": [
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "horsepower",
+    "pos": "noun",
+    "def": "A unit for how strong an engine is.",
+    "ex": "A lawn mower may have an engine of five horsepower.",
+    "say": "",
+    "note": "James Watt used it to compare steam engines with working horses.",
+    "themes": [
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scale",
+    "pos": "noun",
+    "def": "A row of marks or numbers used for measuring, as on a thermometer.",
+    "ex": "The scale on this ruler shows millimetres.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "carat",
+    "pos": "noun",
+    "def": "A tiny weight for gems: one fifth of a gram.",
+    "ex": "The diamond in the ring weighed one carat.",
+    "say": "KAIR-ut",
+    "note": "",
+    "themes": [
+     "rocks"
+    ],
+    "g": 4
+   },
+   {
+    "w": "karat",
+    "pos": "noun",
+    "def": "A number that tells how pure gold is. Pure gold is 24.",
+    "ex": "Her bracelet is made of 14 karat gold.",
+    "say": "KAIR-ut",
+    "note": "Canada and the United States spell it with a k; Britain uses carat for gold and gems alike.",
+    "themes": [
+     "rocks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ream",
+    "pos": "noun",
+    "def": "A pack of 500 sheets of paper.",
+    "ex": "The teacher put a new ream in the printer.",
+    "say": "REEM",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cord",
+    "pos": "noun",
+    "def": "A big stack of firewood: 4 feet high, 4 feet deep and 8 feet long, about 3.6 cubic metres.",
+    "ex": "One cord of maple kept the cabin warm till spring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 5
+   },
+   {
+    "w": "truckload",
+    "pos": "noun",
+    "def": "As much as a truck can carry.",
+    "ex": "The city brought a truckload of sand for the playground.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "cubic metre",
+    "pos": "noun",
+    "def": "The space inside a box that is one metre long, wide and high.",
+    "ex": "A cubic metre of water weighs one tonne.",
+    "say": "KYOO-bik MEE-tur",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "barrel",
+    "pos": "noun",
+    "def": "A big round container, and a measure of what it holds. For oil, one is about 159 litres.",
+    "ex": "The price of a barrel of oil went up again.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "byte",
+    "pos": "noun",
+    "def": "A small piece of computer memory, enough for one letter or number.",
+    "ex": "The letter A takes up one byte.",
+    "say": "BYT",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "megabyte",
+    "pos": "noun",
+    "def": "About a million bytes (the small units of computer memory).",
+    "ex": "A photo from a phone may take up more than one megabyte.",
+    "say": "MEG-uh-byt",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kelvin",
+    "pos": "noun",
+    "def": "The unit of temperature used in science. It starts at the coldest cold possible, 0.",
+    "ex": "A rise of one kelvin is the same as a rise of one degree Celsius.",
+    "say": "KEL-vin",
+    "note": "Named after the scientist Lord Kelvin.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "absolute zero",
+    "pos": "noun",
+    "def": "The lowest temperature there can be: about minus 273 degrees Celsius.",
+    "ex": "Nothing can be cooled below absolute zero.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "density",
+    "pos": "noun",
+    "def": "How much matter is packed into a space.",
+    "ex": "Oil floats because its density is lower than that of water.",
+    "say": "DEN-sih-tee",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mass",
+    "pos": "noun",
+    "def": "How much matter is in a thing. It stays the same everywhere, even where the thing weighs less.",
+    "ex": "An astronaut has the same mass on the Moon as on Earth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "newton",
+    "pos": "noun",
+    "def": "A unit of force (a push or a pull), about the weight of a small apple in your hand.",
+    "ex": "You need about one newton to hold up a small apple.",
+    "say": "NOO-tun",
+    "note": "Named after Isaac Newton, who explained how forces move things.",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "joule",
+    "pos": "noun",
+    "def": "A small unit of energy, about what it takes to lift a small apple one metre.",
+    "ex": "Lifting the apple onto a shelf used about one joule.",
+    "say": "JOOL",
+    "note": "Named after the English scientist James Prescott Joule.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "pascal",
+    "pos": "noun",
+    "def": "A small unit of pressure (how hard something pushes on a surface).",
+    "ex": "A sheet of paper lying on a desk presses down with less than one pascal.",
+    "say": "pass-KAL",
+    "note": "Named after Blaise Pascal, a French scientist and thinker.",
+    "themes": [
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kilopascal",
+    "pos": "noun",
+    "def": "A thousand pascals: the unit for air pressure in Canadian weather reports.",
+    "ex": "The air pressure rose by one kilopascal, and the sky cleared.",
+    "say": "KIL-uh-pass-kal",
+    "note": "",
+    "themes": [
+     "weather",
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hertz",
+    "pos": "noun",
+    "def": "A unit for how often something happens in one second, such as the shaking of a sound wave.",
+    "ex": "A sound of one hertz would be far too low for us to hear.",
+    "say": "HURTS",
+    "note": "Named after the German scientist Heinrich Hertz.",
+    "themes": [
+     "sound",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "micron",
+    "pos": "noun",
+    "def": "A thousandth of a millimetre. A human hair is some 50 to 100 of them wide.",
+    "ex": "Many bacteria are only about one micron wide.",
+    "say": "MY-kron",
+    "note": "Scientists now call it a micrometre.",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "nanometre",
+    "pos": "noun",
+    "def": "A millionth of a millimetre.",
+    "ex": "One nanometre is only a few atoms wide.",
+    "say": "NAN-uh-mee-tur",
+    "note": "From the Greek nanos, dwarf.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "angstrom",
+    "pos": "noun",
+    "def": "A tenth of a nanometre, handy for measuring atoms.",
+    "ex": "A hydrogen atom is about one angstrom wide.",
+    "say": "ANG-strum",
+    "note": "Named after the Swedish scientist Anders Jonas Ångström.",
+    "themes": [
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "astronomical unit",
+    "pos": "noun",
+    "def": "The distance from the Earth to the Sun, about 150 million kilometres.",
+    "ex": "The Earth is one astronomical unit from the Sun, and Jupiter is about five.",
+    "say": "as-truh-NOM-ih-kul",
+    "note": "",
+    "themes": [
+     "space"
+    ],
+    "g": 6
+   },
+   {
+    "w": "parsec",
+    "pos": "noun",
+    "def": "A distance in space of about 3.26 light years.",
+    "ex": "No star except the Sun is within one parsec of us.",
+    "say": "PAR-sek",
+    "note": "Put together from parallax (the way a thing seems to shift when you move) and second.",
+    "themes": [
+     "space"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mole",
+    "pos": "noun",
+    "def": "In chemistry, a fixed huge number of tiny particles: about 602 billion trillion.",
+    "ex": "One mole of water is only about 18 millilitres.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 10
+   },
+   {
+    "w": "magnitude",
+    "pos": "noun",
+    "def": "How large or strong something is, such as an earthquake or the brightness of a star.",
+    "ex": "The earthquake had a magnitude of 4, enough to rattle the plates.",
+    "say": "MAG-nih-tood",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "order of magnitude",
+    "pos": "noun",
+    "def": "A step of ten times bigger or smaller.",
+    "ex": "A hundred is one order of magnitude more than ten.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Richter scale",
+    "pos": "noun",
+    "def": "A well-known scale for the strength of earthquakes. Each whole number means shaking about ten times as large.",
+    "ex": "The small quake measured 3 on the Richter scale.",
+    "say": "RIK-tur",
+    "note": "Charles Richter presented it in 1935. Scientists now mostly use a newer scale.",
+    "themes": [
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Beaufort scale",
+    "pos": "noun",
+    "def": "A scale of wind strength that starts at 0 for calm air.",
+    "ex": "A wind of 6 on the Beaufort scale makes umbrellas hard to hold.",
+    "say": "BOH-furt",
+    "note": "Devised in 1805 by Francis Beaufort of the British navy.",
+    "themes": [
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Scoville scale",
+    "pos": "noun",
+    "def": "A scale that tells how hot a chili pepper tastes.",
+    "ex": "A sweet bell pepper scores 0 on the Scoville scale.",
+    "say": "SKOH-vil",
+    "note": "Named after Wilbur Scoville, who made the test in 1912.",
+    "themes": [
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Mohs scale",
+    "pos": "noun",
+    "def": "A scale of hardness for minerals, from 1 for talc (very soft) to 10 for diamond.",
+    "ex": "Quartz is 7 on the Mohs scale, so it can scratch glass.",
+    "say": "MOHZ",
+    "note": "Friedrich Mohs of Germany introduced it in 1812.",
+    "themes": [
+     "rocks"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fluid ounce",
+    "pos": "noun",
+    "def": "A small measure for liquids, a little less than 30 millilitres.",
+    "ex": "The bottle of vanilla holds one fluid ounce.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "square metre",
+    "pos": "noun",
+    "def": "The space covered by a square with sides of one metre.",
+    "ex": "A small tabletop covers about one square metre.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "troy ounce",
+    "pos": "noun",
+    "def": "The weight used for gold and silver, about 31 grams.",
+    "ex": "A troy ounce of gold is smaller than you might think.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rocks",
+     "treasure"
+    ],
+    "g": 8
+   },
+   {
+    "w": "board foot",
+    "pos": "noun",
+    "def": "A measure for sawn wood: a piece one foot long, one foot wide and one inch thick.",
+    "ex": "The carpenter paid for the oak by the board foot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hundredweight",
+    "pos": "noun",
+    "def": "An old weight: 112 pounds in Britain, but 100 pounds in Canada and the United States.",
+    "ex": "The coal man delivered a hundredweight of coal.",
+    "say": "HUN-drud-wayt",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gauge",
+    "pos": "noun",
+    "def": "A measure of how thick or wide something is, such as wire, or the space between railway tracks.",
+    "ex": "The model train runs on a very narrow gauge.",
+    "say": "GAYJ",
+    "note": "The u comes after the a, though it is not heard.",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "metrology",
+    "pos": "noun",
+    "def": "The science of measuring.",
+    "ex": "People who work in metrology test the scales that shops use.",
+    "say": "muh-TROL-uh-jee",
+    "note": "From the Greek metron, measure. It is not the same as meteorology, the study of weather.",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   }
+  ],
+  "treasure": [
+   {
+    "w": "jiffy",
+    "pos": "noun",
+    "def": "A very short time.",
+    "ex": "Hold on, I will be back in a jiffy.",
+    "say": "JIF-ee",
+    "note": "Computer builders also use it for a tiny, fixed slice of a second.",
+    "themes": [
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "barleycorn",
+    "pos": "noun",
+    "def": "A third of an inch, about as long as a grain of barley (a plant grown for food).",
+    "ex": "My foot grew by one barleycorn this year.",
+    "say": "BAR-lee-korn",
+    "note": "Shoe sizes in Canada, Britain and the United States still go up by this length.",
+    "themes": [
+     "history",
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "smoot",
+    "pos": "noun",
+    "def": "A joking length: the height of a student named Oliver Smoot, about 1.7 metres.",
+    "ex": "Our garden shed is exactly one smoot wide.",
+    "say": "SMOOT",
+    "note": "In 1958 his friends used him to measure a bridge at Boston, in the United States.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "mickey",
+    "pos": "noun",
+    "def": "The smallest move that a computer mouse can notice.",
+    "ex": "The arrow crept over by one mickey.",
+    "say": "MIK-ee",
+    "note": "Named after a cartoon mouse.",
+    "themes": [
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "beard-second",
+    "pos": "noun",
+    "def": "A joking length: how much a beard grows in one second.",
+    "ex": "The scientist laughed and said the gap was only one beard-second wide.",
+    "say": "",
+    "note": "It copies the idea of the light year. Some say 5 nanometres (millionths of a millimetre), some 10.",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "garn",
+    "pos": "noun",
+    "def": "A joking unit for space sickness. One whole garn is as sick as anyone can be.",
+    "ex": "By lunch the new astronaut felt only a tenth of a garn.",
+    "say": "",
+    "note": "Named after Jake Garn, who was very ill on his space flight.",
+    "themes": [
+     "space"
+    ],
+    "g": 6
+   },
+   {
+    "w": "millihelen",
+    "pos": "noun",
+    "def": "A joking unit of beauty: just enough to launch one ship.",
+    "ex": "He said his new haircut was worth at least one millihelen.",
+    "say": "MIL-ih-hel-un",
+    "note": "In the old story, the face of Helen of Troy launched a thousand ships.",
+    "themes": [
+     "myths"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ell",
+    "pos": "noun",
+    "def": "An old length for cloth. The English one was 45 inches, about 114 centimetres.",
+    "ex": "The tailor cut one ell of red wool.",
+    "say": "EL",
+    "note": "It is hidden in the word elbow.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "furlong",
+    "pos": "noun",
+    "def": "An eighth of a mile, about 200 metres. It is still used in horse racing.",
+    "ex": "The grey mare took the lead with one furlong to go.",
+    "say": "FUR-long",
+    "note": "It means one furrow long: the length of the groove a plough cut across a field.",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chain",
+    "pos": "noun",
+    "def": "A land measurer's length of 66 feet, about 20 metres.",
+    "ex": "The road was marked out one chain wide.",
+    "say": "",
+    "note": "A cricket pitch is still this long. Many old Canadian roads were laid out this wide.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "link",
+    "pos": "noun",
+    "def": "One of the 100 parts of a land measurer's chain, about 20 centimetres.",
+    "ex": "The fence post was off by one link.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rod",
+    "pos": "noun",
+    "def": "A land measurer's length of 16 and a half feet, about 5 metres. Also called a pole or a perch.",
+    "ex": "The garden was one rod wide.",
+    "say": "",
+    "note": "Canoe trip maps still give the length of a portage (a path for carrying the canoe) in rods.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hide",
+    "pos": "noun",
+    "def": "In very old England, enough land to feed one household, often taken as 120 acres (about 49 hectares).",
+    "ex": "The king gave the farmer one hide of land.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oxgang",
+    "pos": "noun",
+    "def": "As much land as one ox could plough in a year, about 15 to 20 acres.",
+    "ex": "Her share of the village fields was one oxgang.",
+    "say": "OKS-gang",
+    "note": "",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "digit",
+    "pos": "noun",
+    "def": "An old length: the width of one finger, about 2 centimetres.",
+    "ex": "The Egyptian ruler was marked off digit by digit.",
+    "say": "DIJ-it",
+    "note": "From the Latin for finger. Numbers from 0 to 9 are digits too, because people counted on their fingers.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "palm",
+    "pos": "noun",
+    "def": "An old length: the width of four fingers, about 7 to 8 centimetres.",
+    "ex": "The carved stone cat was one palm high.",
+    "say": "PAHM",
+    "note": "In ancient Egypt, seven of them made a royal cubit (about 52 centimetres).",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stadion",
+    "pos": "noun",
+    "def": "An old Greek distance of 600 feet, about 180 metres, and a running race of that length.",
+    "ex": "The runners sprinted one stadion along the sand.",
+    "say": "STAY-dee-on",
+    "note": "Our word stadium comes from it.",
+    "themes": [
+     "sports",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "parasang",
+    "pos": "noun",
+    "def": "An old Persian distance, about 5 or 6 kilometres, as far as you could walk in an hour or so.",
+    "ex": "The caravan had one parasang left before the well.",
+    "say": "PAIR-uh-sang",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "li",
+    "pos": "noun",
+    "def": "A Chinese distance. Today it is half a kilometre.",
+    "ex": "The village lay one li beyond the bridge.",
+    "say": "LEE",
+    "note": "Its length changed often through history.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "arpent",
+    "pos": "noun",
+    "def": "An old French measure of land, for length (about 58 metres) and for area. It was used in New France, now Quebec.",
+    "ex": "From the river to the barn was just one arpent.",
+    "say": "AR-pahn",
+    "note": "",
+    "themes": [
+     "Canada",
+     "farm",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "toise",
+    "pos": "noun",
+    "def": "An old French length of about 2 metres, used by the builders of New France.",
+    "ex": "The wall of the fort was one toise thick.",
+    "say": "TWAHZ",
+    "note": "",
+    "themes": [
+     "Canada",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gill",
+    "pos": "noun",
+    "def": "A quarter of a pint, a little more than half a cup.",
+    "ex": "The old recipe asks for one gill of cream.",
+    "say": "JIL",
+    "note": "The part of a fish is spelled the same, but starts with a hard g.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "noggin",
+    "pos": "noun",
+    "def": "A small mug, or a gill (a quarter of a pint) of a drink. Today it is a playful word for your head.",
+    "ex": "The traveller asked for a noggin of cider.",
+    "say": "NOG-in",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chopin",
+    "pos": "noun",
+    "def": "An old Scottish measure for drinks, a bit less than a litre.",
+    "ex": "He drank a chopin of water after the long climb.",
+    "say": "CHOP-in",
+    "note": "From the French chopine. It has nothing to do with the composer Chopin.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "firkin",
+    "pos": "noun",
+    "def": "A small wooden barrel of about 40 litres, a quarter of a full barrel.",
+    "ex": "The dairy sold butter by the firkin.",
+    "say": "FUR-kin",
+    "note": "From an old Dutch word for a fourth.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kilderkin",
+    "pos": "noun",
+    "def": "A barrel of two firkins, about 80 litres.",
+    "ex": "They rolled a kilderkin of vinegar into the cellar.",
+    "say": "KIL-dur-kin",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hogshead",
+    "pos": "noun",
+    "def": "A very large barrel of about 240 litres (52 imperial gallons), for wine, molasses or tobacco.",
+    "ex": "The ship brought one hogshead of molasses to Halifax.",
+    "say": "HOGZ-hed",
+    "note": "Nobody is sure why it was named after a hog's head.",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tierce",
+    "pos": "noun",
+    "def": "A barrel of about 160 litres, a third of a pipe (a very large barrel).",
+    "ex": "A tierce of salted salmon stood on the wharf.",
+    "say": "TEERSS",
+    "note": "From the Latin tertia, a third.",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 7
+   },
+   {
+    "w": "puncheon",
+    "pos": "noun",
+    "def": "A big barrel of about 320 litres, larger than a hogshead.",
+    "ex": "The cooper (barrel maker) needed two days to make one puncheon.",
+    "say": "PUN-chun",
+    "note": "",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 7
+   },
+   {
+    "w": "butt",
+    "pos": "noun",
+    "def": "A huge barrel of about 480 litres, as much as two hogsheads.",
+    "ex": "The rain from the roof ran into an old butt.",
+    "say": "",
+    "note": "Rain barrels are still called water butts in Britain.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tun",
+    "pos": "noun",
+    "def": "The biggest barrel of all, about 950 litres.",
+    "ex": "It took six people to move the empty tun.",
+    "say": "TUN",
+    "note": "The words ton and tonne come from it.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dram",
+    "pos": "noun",
+    "def": "A tiny old weight, a sixteenth of an ounce (nearly 2 grams). Druggists used one of about 4 grams.",
+    "ex": "The silk thread weighed less than a dram.",
+    "say": "DRAM",
+    "note": "From the drachma, a coin of ancient Greece.",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "scruple",
+    "pos": "noun",
+    "def": "A tiny weight that druggists used, about 1.3 grams.",
+    "ex": "Add one scruple of powdered ginger.",
+    "say": "SKROO-pul",
+    "note": "From the Latin for a small sharp stone. A worry about doing wrong, like a pebble in your shoe, is a scruple too.",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "grain",
+    "pos": "noun",
+    "def": "The smallest old weight, about as heavy as one seed of barley: 0.065 grams.",
+    "ex": "The jeweller's scale could weigh a single grain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "pennyweight",
+    "pos": "noun",
+    "def": "A weight for silver and gold of about 1.6 grams.",
+    "ex": "The silver button weighed one pennyweight.",
+    "say": "",
+    "note": "Once it was the weight of a real silver penny.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "talent",
+    "pos": "noun",
+    "def": "A very heavy ancient weight, often about 26 to 30 kilograms, and that much silver.",
+    "ex": "It took a strong man to lift one talent of silver.",
+    "say": "TAL-unt",
+    "note": "Through a story in the Bible, the word came to mean a gift for doing something well.",
+    "themes": [
+     "history",
+     "treasure"
+    ],
+    "g": 8
+   },
+   {
+    "w": "shekel",
+    "pos": "noun",
+    "def": "An ancient weight of about 8 to 14 grams, then a silver coin, and today the money of Israel.",
+    "ex": "The merchant weighed out one shekel of silver.",
+    "say": "SHEK-ul",
+    "note": "From a Hebrew word for weighing.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tola",
+    "pos": "noun",
+    "def": "A weight used in India and nearby lands for gold and spices, about 11.7 grams.",
+    "ex": "Her grandmother's earrings weigh one tola.",
+    "say": "TOH-luh",
+    "note": "",
+    "themes": [
+     "treasure"
+    ],
+    "g": 7
+   },
+   {
+    "w": "catty",
+    "pos": "noun",
+    "def": "A weight used in Chinese markets, about 500 to 600 grams.",
+    "ex": "She bought one catty of lychees.",
+    "say": "KAT-ee",
+    "note": "From the Malay word kati.",
+    "themes": [
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quintal",
+    "pos": "noun",
+    "def": "An old weight of about 50 kilograms, used in Newfoundland for dried cod, or 100 kilograms on farms in many countries.",
+    "ex": "The whole family worked to dry one more quintal of fish.",
+    "say": "KWIN-tul",
+    "note": "It was sometimes said and spelled kentle.",
+    "themes": [
+     "Canada",
+     "food",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cran",
+    "pos": "noun",
+    "def": "A Scottish measure of fresh herring (a small sea fish), some 1200 fish.",
+    "ex": "The boat came home with barely a cran.",
+    "say": "KRAN",
+    "note": "",
+    "themes": [
+     "boats",
+     "food",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fother",
+    "pos": "noun",
+    "def": "A cartload, once an official weight for lead, close to a tonne.",
+    "ex": "A fother of lead went onto the church roof.",
+    "say": "FUTH-ur or FOTH-ur",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "coomb",
+    "pos": "noun",
+    "def": "Four bushels of grain, about 145 litres.",
+    "ex": "The miller ground a coomb of wheat.",
+    "say": "KOOM",
+    "note": "",
+    "themes": [
+     "farm",
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quire",
+    "pos": "noun",
+    "def": "A small set of 24 or 25 sheets of paper, one twentieth of a ream.",
+    "ex": "She bought a quire of letter paper.",
+    "say": "KWYR",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "moment",
+    "pos": "noun",
+    "def": "In the Middle Ages, an exact time: one fortieth of an hour, about 90 seconds.",
+    "ex": "The monk waited one moment by the sundial, about 90 of our seconds.",
+    "say": "MOH-munt",
+    "note": "",
+    "themes": [
+     "time",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sverdrup",
+    "pos": "noun",
+    "def": "A unit for ocean currents: one million cubic metres of water every second.",
+    "ex": "All the rivers of the world together carry only a little more than one sverdrup.",
+    "say": "SVAIR-drup",
+    "note": "Named after the Norwegian ocean scientist Harald Sverdrup.",
+    "themes": [
+     "water",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "megalithic yard",
+    "pos": "noun",
+    "def": "A length of about 83 centimetres that one scholar thought the builders of ancient stone circles had used. Many doubt it.",
+    "ex": "If the megalithic yard was real, it is one of the oldest units in the world.",
+    "say": "meg-uh-LITH-ik",
+    "note": "Alexander Thom proposed it after measuring hundreds of sites in Britain and France.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Wikipedia articles on each unit (values checked against the definitions of the units)"
+ ],
+ "notes": "New collection, December 2026. Everyday, metric, imperial and old measures. Measuring tools (ruler, thermometer) are in the collection Meter, scope, graph. Values are rounded so that a reader can picture them; old units changed with time and place, and the text says about. Every word has a grade by its meaning. The Phrontistery list of units was used for ideas only; 50 of its 153 words are here (33%), counted by word only; its definitions were not used."
+}

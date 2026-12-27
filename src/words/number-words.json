@@ -1,0 +1,2382 @@
+{
+ "id": "number-words",
+ "title": "Number Words: How Many, How Often?",
+ "shelf": "G",
+ "inspiredBy": "our own",
+ "intro": "One nose, a pair of socks, a dozen eggs, a fortnight of rain: we use number words all day long. Here are words for how many and how often, number parts such as bi- and tri- that hide inside other words, giant numbers, and odd old ways of counting, even one for counting sheep.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "zero",
+    "pos": "number",
+    "def": "None at all; the number before one.",
+    "ex": "There were zero cookies left in the tin.",
+    "say": "ZEER-oh",
+    "note": "The word comes, by a long road, from an Arabic word for empty.",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "one",
+    "pos": "number",
+    "def": "A single thing. The first number when you count.",
+    "ex": "I have one nose.",
+    "say": "WUN",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "two",
+    "pos": "number",
+    "def": "One and one more.",
+    "ex": "You have two hands.",
+    "say": "TOO",
+    "note": "The w is silent, but you can still hear it in twin and twice.",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "three",
+    "pos": "number",
+    "def": "Two and one more.",
+    "ex": "The three bears went for a walk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "four",
+    "pos": "number",
+    "def": "Three and one more.",
+    "ex": "A horse has four legs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "five",
+    "pos": "number",
+    "def": "Four and one more.",
+    "ex": "I can count five fingers on my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "six",
+    "pos": "number",
+    "def": "Five and one more.",
+    "ex": "An ant has six legs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "seven",
+    "pos": "number",
+    "def": "Six and one more.",
+    "ex": "There are seven days in a week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eight",
+    "pos": "number",
+    "def": "Seven and one more.",
+    "ex": "A spider has eight legs.",
+    "say": "AYT",
+    "note": "The gh is silent.",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nine",
+    "pos": "number",
+    "def": "Eight and one more.",
+    "ex": "Our cat is said to have nine lives.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ten",
+    "pos": "number",
+    "def": "Nine and one more.",
+    "ex": "Hide while I count to ten!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "count",
+    "pos": "verb",
+    "def": "To say numbers in order, or to find out how many there are.",
+    "ex": "Can you count the ducks on the pond?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "number",
+    "pos": "noun",
+    "def": "A word or sign that tells how many.",
+    "ex": "My favourite number is five.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "first",
+    "pos": "adjective",
+    "def": "Before all the others.",
+    "ex": "Who wants to go first on the slide?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "second",
+    "pos": "adjective",
+    "def": "Next after the first.",
+    "ex": "Ben was first in line, and I was second.",
+    "say": "SEK-und",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "last",
+    "pos": "adjective",
+    "def": "After all the others.",
+    "ex": "The last duckling had to run to catch up.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "pair",
+    "pos": "noun",
+    "def": "Two things that go together.",
+    "ex": "I need a new pair of mittens.",
+    "say": "PAIR",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "both",
+    "pos": "pronoun",
+    "def": "The one and also the other.",
+    "ex": "I dropped my gloves, and both fell in the snow.",
+    "say": "BOHTH",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "many",
+    "pos": "adjective",
+    "def": "A big number of.",
+    "ex": "There are so many stars tonight!",
+    "say": "MEN-ee",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "few",
+    "pos": "adjective",
+    "def": "Not many.",
+    "ex": "Only a few leaves are left on the tree.",
+    "say": "FYOO",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "all",
+    "pos": "adjective",
+    "def": "Every one, with none left out.",
+    "ex": "We ate all the pancakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "none",
+    "pos": "pronoun",
+    "def": "Not one.",
+    "ex": "I looked for a red crayon, but there was none.",
+    "say": "NUN",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "twins",
+    "pos": "noun",
+    "def": "Two babies born to one mother at the same time.",
+    "ex": "The twins have the same curly hair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "again",
+    "pos": "adverb",
+    "def": "One more time.",
+    "ex": "Let's sing it again!",
+    "say": "uh-GEN",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "always",
+    "pos": "adverb",
+    "def": "Every time.",
+    "ex": "The sun always comes up in the morning.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "never",
+    "pos": "adverb",
+    "def": "Not at any time.",
+    "ex": "Our old dog never bites.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "every",
+    "pos": "adjective",
+    "def": "Each one, with none left out.",
+    "ex": "I brush my teeth every night.",
+    "say": "EV-ree",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "once",
+    "pos": "adverb",
+    "def": "One time.",
+    "ex": "I have been on a ferry only once.",
+    "say": "WUNSS",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "twice",
+    "pos": "adverb",
+    "def": "Two times.",
+    "ex": "He knocked twice on the door.",
+    "say": "TWYSS",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "double",
+    "pos": "adjective",
+    "def": "Two of the same, or two times as much.",
+    "ex": "She asked for a double scoop of ice cream.",
+    "say": "DUB-ul",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "single",
+    "pos": "adjective",
+    "def": "Only one.",
+    "ex": "A single feather lay on the path.",
+    "say": "SING-gul",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "eleven",
+    "pos": "number",
+    "def": "Ten and one more.",
+    "ex": "A soccer team has eleven players on the field.",
+    "say": "ih-LEV-un",
+    "note": "In very old English it meant one left, after counting to ten.",
+    "themes": [
+     "math",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "twelve",
+    "pos": "number",
+    "def": "Eleven and one more.",
+    "ex": "There are twelve months in a year.",
+    "say": "",
+    "note": "In very old English it meant two left, after counting to ten.",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "twenty",
+    "pos": "number",
+    "def": "Two tens.",
+    "ex": "If I count my fingers and my toes, I get to twenty.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dozen",
+    "pos": "noun",
+    "def": "Twelve of something.",
+    "ex": "We bought a dozen eggs.",
+    "say": "DUZ-un",
+    "note": "From an old French word for twelve.",
+    "themes": [
+     "food",
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hundred",
+    "pos": "number",
+    "def": "Ten tens.",
+    "ex": "The jar holds one hundred buttons.",
+    "say": "HUN-drud",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "plus",
+    "pos": "preposition",
+    "def": "And; added to. The sign is +.",
+    "ex": "Two plus three makes five.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "minus",
+    "pos": "preposition",
+    "def": "Take away. The sign looks like a short line.",
+    "ex": "Five minus one is four.",
+    "say": "MY-nus",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "add",
+    "pos": "verb",
+    "def": "To put numbers or things together.",
+    "ex": "If you add one more block, the tower will be taller.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "equal",
+    "pos": "adjective",
+    "def": "The same in number or size.",
+    "ex": "We cut the cake into six equal pieces.",
+    "say": "EE-kwul",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sum",
+    "pos": "noun",
+    "def": "What you get when you add numbers.",
+    "ex": "The sum of four and four is eight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "even",
+    "pos": "adjective",
+    "def": "A number that you can share between two people with none left over, such as 2, 4 or 6.",
+    "ex": "Ten is an even number.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "odd",
+    "pos": "adjective",
+    "def": "A number that leaves one over when you share between two, such as 1, 3 or 5.",
+    "ex": "Seven is an odd number, so one of us gets an extra berry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "triplets",
+    "pos": "noun",
+    "def": "Three babies born to one mother at the same time.",
+    "ex": "The triplets each had a different coloured hat.",
+    "say": "TRIP-lits",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "often",
+    "pos": "adverb",
+    "def": "Many times.",
+    "ex": "We often see deer behind the school.",
+    "say": "OF-un",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "sometimes",
+    "pos": "adverb",
+    "def": "Now and then, but not every time.",
+    "ex": "I sometimes walk to school and sometimes ride my bike.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "couple",
+    "pos": "noun",
+    "def": "Two, or just a few.",
+    "ex": "I'll be there in a couple of minutes.",
+    "say": "KUP-ul",
+    "note": "",
+    "themes": [],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "several",
+    "pos": "adjective",
+    "def": "More than two, but not a great many.",
+    "ex": "She tried on several hats before she chose one.",
+    "say": "SEV-rul",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "thousand",
+    "pos": "number",
+    "def": "Ten hundreds.",
+    "ex": "The arena holds four thousand people.",
+    "say": "THOW-zund",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "million",
+    "pos": "number",
+    "def": "A thousand thousands.",
+    "ex": "More than one million people live in Calgary.",
+    "say": "MIL-yun",
+    "note": "From Italian, where it meant a big thousand.",
+    "themes": [
+     "math",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "billion",
+    "pos": "number",
+    "def": "A thousand millions.",
+    "ex": "The Earth is more than four billion years old.",
+    "say": "BIL-yun",
+    "note": "In some languages, such as French and Spanish, the word that looks like it means a million millions.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trillion",
+    "pos": "number",
+    "def": "A thousand billions.",
+    "ex": "Light travels more than nine trillion kilometres in a year.",
+    "say": "TRIL-yun",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "digit",
+    "pos": "noun",
+    "def": "Any of the signs from 0 to 9 that we write numbers with.",
+    "ex": "The number 407 has three digits, and the middle digit is 0.",
+    "say": "DIJ-it",
+    "note": "From the Latin for finger, because people count on their fingers.",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "numeral",
+    "pos": "noun",
+    "def": "A sign or a group of signs that stands for a number, such as 8 or VIII.",
+    "ex": "The numeral on the oldest coin had worn away.",
+    "say": "NOO-mur-ul",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Roman numeral",
+    "pos": "noun",
+    "def": "A number written with letters, as the Romans did: I, V, X, L, C, D and M.",
+    "ex": "The Roman numeral for ten is X.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "baker's dozen",
+    "pos": "noun",
+    "def": "Thirteen of something.",
+    "ex": "The shop gave us a baker's dozen: twelve buns and one for free.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "triple",
+    "pos": "adjective",
+    "def": "Three of something, or three times as much.",
+    "ex": "She landed a triple jump on her skates.",
+    "say": "TRIP-ul",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "quadruple",
+    "pos": "adjective",
+    "def": "Four times as much, or with four parts.",
+    "ex": "After the storm there was a quadruple rainbow in the photo, or so he said.",
+    "say": "KWOD-roo-pul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "quadruplets",
+    "pos": "noun",
+    "def": "Four babies born to one mother at the same time.",
+    "ex": "The quadruplets needed four car seats.",
+    "say": "KWOD-roo-plits",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quintuplets",
+    "pos": "noun",
+    "def": "Five babies born to one mother at the same time.",
+    "ex": "The nurse put a different ribbon on each of the quintuplets.",
+    "say": "KWIN-tup-lits",
+    "note": "The five Dionne sisters, born in Ontario in 1934, were the first known to live past babyhood.",
+    "themes": [
+     "people",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trio",
+    "pos": "noun",
+    "def": "A group of three.",
+    "ex": "A trio of raccoons came to the back door.",
+    "say": "TREE-oh",
+    "note": "From Italian.",
+    "themes": [
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quartet",
+    "pos": "noun",
+    "def": "A group of four, often four musicians.",
+    "ex": "My aunt plays the cello in a quartet.",
+    "say": "kwor-TET",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quintet",
+    "pos": "noun",
+    "def": "A group of five, often five musicians.",
+    "ex": "The brass quintet played in the park.",
+    "say": "kwin-TET",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sextet",
+    "pos": "noun",
+    "def": "A group of six, often six musicians.",
+    "ex": "The jazz sextet squeezed onto the tiny stage.",
+    "say": "seks-TET",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "octet",
+    "pos": "noun",
+    "def": "A group of eight, often eight singers or musicians.",
+    "ex": "Eight cousins sang as an octet at the wedding.",
+    "say": "ok-TET",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "duo",
+    "pos": "noun",
+    "def": "Two people who do something together.",
+    "ex": "The skating duo won a silver medal.",
+    "say": "DOO-oh",
+    "note": "It is the Latin word for two.",
+    "themes": [
+     "music",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "duet",
+    "pos": "noun",
+    "def": "A song or a piece of music for two.",
+    "ex": "We played a duet on the piano.",
+    "say": "doo-ET",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "decade",
+    "pos": "noun",
+    "def": "Ten years.",
+    "ex": "Grandpa has lived in this house for more than a decade.",
+    "say": "DEK-ayd",
+    "note": "From the Greek word for ten.",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "century",
+    "pos": "noun",
+    "def": "One hundred years.",
+    "ex": "The oak tree is more than a century old.",
+    "say": "SEN-chur-ee",
+    "note": "From the Latin word for a hundred.",
+    "themes": [
+     "time",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "millennium",
+    "pos": "noun",
+    "def": "One thousand years.",
+    "ex": "The stone bridge has stood for a millennium.",
+    "say": "muh-LEN-ee-um",
+    "note": "Latin for a thousand years.",
+    "themes": [
+     "time",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fortnight",
+    "pos": "noun",
+    "def": "Two weeks.",
+    "ex": "We spent a fortnight at the lake.",
+    "say": "FORT-nyt",
+    "note": "Short for the old words fourteen nights.",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "weekly",
+    "pos": "adjective",
+    "def": "Happening once every week.",
+    "ex": "The weekly swimming lesson is on Tuesday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "daily",
+    "pos": "adjective",
+    "def": "Happening every day.",
+    "ex": "Walking the dog is my daily job.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yearly",
+    "pos": "adjective",
+    "def": "Happening once every year.",
+    "ex": "The yearly fair comes to town in August.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "annual",
+    "pos": "adjective",
+    "def": "Happening once every year.",
+    "ex": "The school held its annual book sale.",
+    "say": "AN-yoo-ul",
+    "note": "From the Latin annus, year.",
+    "themes": [
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "third",
+    "pos": "adjective",
+    "def": "Next after the second.",
+    "ex": "She came third in the sack race.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "rarely",
+    "pos": "adverb",
+    "def": "Not often at all.",
+    "ex": "It rarely snows in Mexico City.",
+    "say": "RAIR-lee",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "seldom",
+    "pos": "adverb",
+    "def": "Not often.",
+    "ex": "Moles are seldom seen above the ground.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "multiply",
+    "pos": "verb",
+    "def": "To add the same number again and again, such as 3 times 4.",
+    "ex": "If you multiply 5 by 2, you get 10.",
+    "say": "MUL-tih-ply",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "divide",
+    "pos": "verb",
+    "def": "To share or split into equal parts.",
+    "ex": "Let's divide the 12 stickers among the four of us.",
+    "say": "dih-VYD",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fraction",
+    "pos": "noun",
+    "def": "A number for part of a whole, such as one half or three quarters.",
+    "ex": "One slice is a fraction of the pizza.",
+    "say": "FRAK-shun",
+    "note": "From the Latin for breaking.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tally",
+    "pos": "noun",
+    "def": "A count kept with short marks, often in groups of five.",
+    "ex": "We kept a tally of the birds at the feeder.",
+    "say": "TAL-ee",
+    "note": "From a stick on which people once cut a notch for each thing counted.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "decimal",
+    "pos": "noun",
+    "def": "A number with a dot, such as 3.5, where the part after the dot is less than one.",
+    "ex": "The answer was a decimal, not a whole number.",
+    "say": "DESS-ih-mul",
+    "note": "From the Latin for a tenth.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "per cent",
+    "pos": "noun",
+    "def": "Out of every hundred. The sign is %.",
+    "ex": "Ninety per cent of the class likes pizza.",
+    "say": "pur SENT",
+    "note": "From the Latin per centum, by the hundred.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "average",
+    "pos": "noun",
+    "def": "The number you get when you add several numbers and then divide by how many there are.",
+    "ex": "The average of 2, 4 and 6 is 4.",
+    "say": "AV-rij",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "factor",
+    "pos": "noun",
+    "def": "A whole number that divides another number with nothing left over.",
+    "ex": "Three is a factor of twelve.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "prime number",
+    "pos": "noun",
+    "def": "A whole number bigger than one that can be divided only by itself and by one, such as 2, 3, 5 and 7.",
+    "ex": "Eleven is a prime number.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "square number",
+    "pos": "noun",
+    "def": "What you get when you multiply a whole number by itself, such as 9, which is 3 times 3.",
+    "ex": "Sixteen is a square number: four rows of four dots make a square.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "negative number",
+    "pos": "noun",
+    "def": "A number less than zero, such as minus 5.",
+    "ex": "On a cold day the thermometer shows a negative number.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "arithmetic",
+    "pos": "noun",
+    "def": "Adding, taking away, multiplying and dividing.",
+    "ex": "She does the arithmetic for the shop in her head.",
+    "say": "uh-RITH-muh-tik",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "calculate",
+    "pos": "verb",
+    "def": "To work out with numbers.",
+    "ex": "Can you calculate how many buses we need?",
+    "say": "KAL-kyuh-layt",
+    "note": "From the Latin for a small stone: the Romans counted with pebbles.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "infinity",
+    "pos": "noun",
+    "def": "Something with no end, larger than any number. The sign looks like an 8 lying down.",
+    "ex": "You can count for ever and never reach infinity.",
+    "say": "in-FIN-ih-tee",
+    "note": "From the Latin for without an end.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "zillion",
+    "pos": "noun",
+    "def": "A playful word for a huge number that nobody has counted.",
+    "ex": "I have told you a zillion times to shut the gate!",
+    "say": "ZIL-yun",
+    "note": "It copies million and billion.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "umpteen",
+    "pos": "adjective",
+    "def": "A playful word for very many.",
+    "ex": "We have read that story umpteen times.",
+    "say": "UMP-teen",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "myriad",
+    "pos": "noun",
+    "def": "A very large number.",
+    "ex": "A myriad of stars shone over the lake.",
+    "say": "MEER-ee-ud",
+    "note": "From the Greek word for ten thousand.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "countless",
+    "pos": "adjective",
+    "def": "Too many to count.",
+    "ex": "Countless snowflakes fell in the night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "uni-",
+    "pos": "prefix",
+    "def": "One. A unicycle has one wheel.",
+    "ex": "The word unicorn starts with uni-, because it has one horn.",
+    "say": "YOO-nee",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bi-",
+    "pos": "prefix",
+    "def": "Two. A bicycle has two wheels.",
+    "ex": "You can see bi- in the word bilingual: speaking two languages.",
+    "say": "BY",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tri-",
+    "pos": "prefix",
+    "def": "Three. A triangle has three corners.",
+    "ex": "The word tricycle starts with tri-, because it has three wheels.",
+    "say": "TRY",
+    "note": "From Latin and Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quad-",
+    "pos": "prefix",
+    "def": "Four. A quadruped is an animal with four feet.",
+    "ex": "You can see quad- in the word quadrilateral, a shape with four sides.",
+    "say": "KWOD",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "penta-",
+    "pos": "prefix",
+    "def": "Five. A pentagon has five sides.",
+    "ex": "The word pentathlon starts with penta-, because it has five sports.",
+    "say": "PEN-tuh",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hexa-",
+    "pos": "prefix",
+    "def": "Six. A hexagon has six sides, like a cell in a honeycomb.",
+    "ex": "You can see hexa- in the word hexapod, an animal with six feet.",
+    "say": "HEK-suh",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "octo-",
+    "pos": "prefix",
+    "def": "Eight. An octopus has eight arms.",
+    "ex": "You can see octo- in the word octopus.",
+    "say": "OK-toh",
+    "note": "From Greek and Latin. October was once the eighth month of the Roman year.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "deca-",
+    "pos": "prefix",
+    "def": "Ten. A decade is ten years.",
+    "ex": "The word decathlon begins with deca-, because it has ten contests.",
+    "say": "DEK-uh",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "centi-",
+    "pos": "prefix",
+    "def": "A hundred, or a hundredth part. A centimetre is a hundredth of a metre.",
+    "ex": "You can see centi- in the word centipede, though most of them do not have a hundred legs.",
+    "say": "SEN-tih",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kilo-",
+    "pos": "prefix",
+    "def": "A thousand. A kilogram is a thousand grams.",
+    "ex": "You can see kilo- in the word kilometre.",
+    "say": "KIL-oh",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "semi-",
+    "pos": "prefix",
+    "def": "Half. A semicircle is half of a circle.",
+    "ex": "The word semicolon starts with semi-, as if it were half a colon.",
+    "say": "SEM-ee",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "multi-",
+    "pos": "prefix",
+    "def": "Many.",
+    "ex": "You can see multi- in the word multicoloured.",
+    "say": "MUL-tee",
+    "note": "From Latin.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "poly-",
+    "pos": "prefix",
+    "def": "Many.",
+    "ex": "You can see poly- in the word polygon, a shape with many corners.",
+    "say": "POL-ee",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mono-",
+    "pos": "prefix",
+    "def": "One, or alone. A monorail train runs on one rail.",
+    "ex": "You can see mono- in the word monotone: all on one note.",
+    "say": "MON-oh",
+    "note": "From Greek.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "decathlon",
+    "pos": "noun",
+    "def": "A sports contest of ten track and field events (running, jumping and throwing) over two days.",
+    "ex": "The winner of the decathlon was good at everything.",
+    "say": "dih-KATH-lon",
+    "note": "From the Greek words for ten and contest.",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "heptathlon",
+    "pos": "noun",
+    "def": "A sports contest of seven track and field events, held over two days.",
+    "ex": "She won the heptathlon with a great long jump.",
+    "say": "hep-TATH-lon",
+    "note": "From the Greek words for seven and contest.",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "triathlon",
+    "pos": "noun",
+    "def": "A race in three parts: swimming, cycling and running.",
+    "ex": "After the swim, the hardest part of the triathlon is getting your wet socks on.",
+    "say": "try-ATH-lon",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trilogy",
+    "pos": "noun",
+    "def": "A set of three books, films or plays that belong together.",
+    "ex": "I cannot wait for the last book of the trilogy.",
+    "say": "TRIL-uh-jee",
+    "note": "From Greek words for three and story.",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hat trick",
+    "pos": "noun",
+    "def": "Three goals by one player in one game.",
+    "ex": "Fans threw their caps on the ice after her hat trick.",
+    "say": "",
+    "note": "In cricket, it is getting three batters out with three balls in a row.",
+    "themes": [
+     "sports",
+     "Canada"
+    ],
+    "g": 2
+   }
+  ],
+  "expert": [
+   {
+    "w": "cardinal number",
+    "pos": "noun",
+    "def": "A number that tells how many, such as one, two or three.",
+    "ex": "In the words five goats, five is a cardinal number.",
+    "say": "KAR-dih-nul",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ordinal number",
+    "pos": "noun",
+    "def": "A number that tells the place in a row, such as first, second or third.",
+    "ex": "Seventh is an ordinal number.",
+    "say": "OR-dih-nul",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "integer",
+    "pos": "noun",
+    "def": "Any whole number: above zero, below zero, or zero itself.",
+    "ex": "Minus four is an integer, but one half is not.",
+    "say": "IN-tih-jur",
+    "note": "From the Latin for whole.",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ratio",
+    "pos": "noun",
+    "def": "A way to compare two amounts, such as two parts water to one part rice.",
+    "ex": "The ratio of cats to dogs on our street is three to one.",
+    "say": "RAY-shee-oh",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "percentage",
+    "pos": "noun",
+    "def": "A part of a whole, told as so many out of a hundred.",
+    "ex": "A large percentage of the students walk to school.",
+    "say": "pur-SEN-tij",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "exponent",
+    "pos": "noun",
+    "def": "A small raised number that tells how many times to use a number when you multiply it by itself.",
+    "ex": "In five to the power of three, the exponent is three.",
+    "say": "ek-SPOH-nunt",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "median",
+    "pos": "noun",
+    "def": "The middle number when numbers are lined up by size.",
+    "ex": "The median of 1, 3 and 20 is 3.",
+    "say": "MEE-dee-un",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mode",
+    "pos": "noun",
+    "def": "The number that turns up most often in a list.",
+    "ex": "In the list 2, 5, 5, 7, the mode is 5.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "majority",
+    "pos": "noun",
+    "def": "More than half.",
+    "ex": "The majority of the class voted for the zoo.",
+    "say": "muh-JOR-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "minority",
+    "pos": "noun",
+    "def": "Less than half, or a smaller group within a larger one.",
+    "ex": "Only a minority of the birds stay for the winter.",
+    "say": "my-NOR-ih-tee",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "googol",
+    "pos": "noun",
+    "def": "The number written as a 1 with a hundred zeros after it.",
+    "ex": "There are not even a googol grains of sand on all the beaches of the Earth.",
+    "say": "GOO-gol",
+    "note": "Made up by the nine-year-old nephew of the American mathematician Edward Kasner.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "googolplex",
+    "pos": "noun",
+    "def": "A 1 with a googol of zeros after it. A googol has 100 zeros, so this number is too long to write down.",
+    "ex": "If you wrote out a googolplex, there would not be room for it in the universe.",
+    "say": "GOO-gol-pleks",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quadrillion",
+    "pos": "number",
+    "def": "A thousand trillions: a 1 with 15 zeros.",
+    "ex": "There may be around twenty quadrillion ants on Earth.",
+    "say": "kwod-RIL-yun",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "centillion",
+    "pos": "number",
+    "def": "A 1 with 303 zeros, as most people in Canada and the United States count.",
+    "ex": "Nothing we know of comes in a centillion pieces.",
+    "say": "sen-TIL-yun",
+    "note": "In the older long way of naming numbers, it has 600 zeros.",
+    "themes": [
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "binary",
+    "pos": "adjective",
+    "def": "Using only two digits, 0 and 1, as computers do.",
+    "ex": "In binary numbers, five is written 101.",
+    "say": "BY-nuh-ree",
+    "note": "From the Latin for two together.",
+    "themes": [
+     "math",
+     "machines"
+    ],
+    "g": 6
+   },
+   {
+    "w": "duodecimal",
+    "pos": "adjective",
+    "def": "Counting by twelves instead of tens.",
+    "ex": "A clock face with twelve hours is a little bit duodecimal.",
+    "say": "doo-oh-DESS-ih-mul",
+    "note": "From the Latin for twelfth.",
+    "themes": [
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "vigesimal",
+    "pos": "adjective",
+    "def": "Counting by twenties. The Maya of Central America wrote numbers this way.",
+    "ex": "French is partly vigesimal: its word for eighty means four twenties.",
+    "say": "vy-JESS-ih-mul",
+    "note": "From the Latin for twentieth.",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sexagesimal",
+    "pos": "adjective",
+    "def": "Counting by sixties, as we still do with minutes and seconds.",
+    "ex": "The Babylonians of ancient Iraq used sexagesimal numbers.",
+    "say": "sek-suh-JESS-ih-mul",
+    "note": "From the Latin for sixtieth. The system began with the Sumerians, some 5000 years ago.",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hexadecimal",
+    "pos": "adjective",
+    "def": "Counting by sixteens, with the letters A to F used as extra digits.",
+    "ex": "Web designers write colours as hexadecimal numbers.",
+    "say": "hek-suh-DESS-ih-mul",
+    "note": "Six (Greek) and ten (Latin) put together.",
+    "themes": [
+     "math",
+     "machines"
+    ],
+    "g": 8
+   },
+   {
+    "w": "irrational number",
+    "pos": "noun",
+    "def": "A number that cannot be written exactly as a fraction. Its decimals run on for ever without a repeating pattern.",
+    "ex": "The square root of two is an irrational number.",
+    "say": "ih-RASH-uh-nul",
+    "note": "Irrational means here that it is no ratio, not that it is silly.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "pi",
+    "pos": "noun",
+    "def": "The number you get when you divide the distance around a circle by the distance across it: about 3.14.",
+    "ex": "You need pi to work out the size of a round pizza.",
+    "say": "PY",
+    "note": "It is the name of a Greek letter.",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "perfect number",
+    "pos": "noun",
+    "def": "A number that equals the sum of all the smaller numbers that divide it, such as 6, which is 1 + 2 + 3.",
+    "ex": "After six, the next perfect number is 28.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "amicable numbers",
+    "pos": "noun",
+    "def": "Two numbers that are friends: the divisors of each one add up to the other.",
+    "ex": "The smallest pair of amicable numbers is 220 and 284.",
+    "say": "AM-ih-kuh-bul",
+    "note": "Amicable means friendly.",
+    "themes": [
+     "math"
+    ],
+    "g": 9
+   },
+   {
+    "w": "triangular number",
+    "pos": "noun",
+    "def": "A number of dots that can be set out in a triangle, such as 3, 6 or 10.",
+    "ex": "Ten bowling pins stand in a triangle, so ten is a triangular number.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Fibonacci numbers",
+    "pos": "noun",
+    "def": "The row 1, 1, 2, 3, 5, 8, 13, where each number is the sum of the two before it.",
+    "ex": "The spirals on many pine cones match the Fibonacci numbers.",
+    "say": "fib-uh-NAH-chee",
+    "note": "Named after Fibonacci, an Italian who wrote about them about 800 years ago.",
+    "themes": [
+     "math",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "emirp",
+    "pos": "noun",
+    "def": "A prime number that turns into a different prime number when you write it backwards, such as 13 and 31.",
+    "ex": "Seventeen is an emirp, because 71 is a prime too.",
+    "say": "EE-murp",
+    "note": "It is the word prime spelled backwards.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "taxicab number",
+    "pos": "noun",
+    "def": "A number that can be made in two different ways by adding two cubes (a number times itself, times itself again). The smallest is 1729.",
+    "ex": "She was thrilled when her locker was 1729, the famous taxicab number.",
+    "say": "",
+    "note": "The Indian mathematician Ramanujan spotted this about the number of a taxi.",
+    "themes": [
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "infinite",
+    "pos": "adjective",
+    "def": "Without any end.",
+    "ex": "My little sister has infinite questions at bedtime.",
+    "say": "IN-fih-nit",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "numeracy",
+    "pos": "noun",
+    "def": "Being able to understand and use numbers.",
+    "ex": "Shopping with a small budget is good practice in numeracy.",
+    "say": "NOO-mur-uh-see",
+    "note": "It copies the word literacy.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quotient",
+    "pos": "noun",
+    "def": "The answer when you divide one number by another.",
+    "ex": "Twelve divided by three gives a quotient of four.",
+    "say": "KWOH-shunt",
+    "note": "From the Latin for how many times.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "algorithm",
+    "pos": "noun",
+    "def": "A set of steps, in order, for solving a problem.",
+    "ex": "A computer follows an algorithm to sort the names.",
+    "say": "AL-guh-rith-um",
+    "note": "From the name of al-Khwarizmi, a scholar who worked in Baghdad about 1200 years ago.",
+    "themes": [
+     "math",
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "biannual",
+    "pos": "adjective",
+    "def": "Happening two times a year.",
+    "ex": "The dentist sends a card for our biannual visit.",
+    "say": "by-AN-yoo-ul",
+    "note": "Do not mix it up with biennial.",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "biennial",
+    "pos": "adjective",
+    "def": "Happening once every two years. Also, of a plant that lives for two years.",
+    "ex": "The biennial art show will not be back until the year after next.",
+    "say": "by-EN-ee-ul",
+    "note": "",
+    "themes": [
+     "time",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "centennial",
+    "pos": "noun",
+    "def": "The hundredth birthday of a town, a school or an event.",
+    "ex": "In 1967 Canada celebrated its centennial.",
+    "say": "sen-TEN-ee-ul",
+    "note": "",
+    "themes": [
+     "time",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bicentennial",
+    "pos": "noun",
+    "def": "The two hundredth birthday of a place or event.",
+    "ex": "The village baked a giant cake for its bicentennial.",
+    "say": "by-sen-TEN-ee-ul",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sesquicentennial",
+    "pos": "noun",
+    "def": "The hundred and fiftieth birthday of a place or event.",
+    "ex": "Canada marked its sesquicentennial in 2017.",
+    "say": "ses-kwih-sen-TEN-ee-ul",
+    "note": "Sesqui is Latin for one and a half.",
+    "themes": [
+     "time",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "centenarian",
+    "pos": "noun",
+    "def": "A person who is 100 years old or more.",
+    "ex": "The whole street sang for the centenarian on her birthday.",
+    "say": "sen-tuh-NAIR-ee-un",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "octogenarian",
+    "pos": "noun",
+    "def": "A person between 80 and 89 years old.",
+    "ex": "The octogenarian still skates every morning.",
+    "say": "ok-tuh-juh-NAIR-ee-un",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "septuagenarian",
+    "pos": "noun",
+    "def": "A person between 70 and 79 years old.",
+    "ex": "The septuagenarian ran the race faster than her grandson.",
+    "say": "sep-choo-uh-juh-NAIR-ee-un",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "supercentenarian",
+    "pos": "noun",
+    "def": "A person who is 110 years old or more.",
+    "ex": "The supercentenarian said her secret was laughing a lot.",
+    "say": "soo-pur-sen-tuh-NAIR-ee-un",
+    "note": "Jeanne Calment of France lived to be 122, the longest life on record.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "triad",
+    "pos": "noun",
+    "def": "A group of three things that belong together. In music, a chord of three notes.",
+    "ex": "Press these three keys together to play a triad.",
+    "say": "TRY-ad",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quatrain",
+    "pos": "noun",
+    "def": "A verse of four lines.",
+    "ex": "The first and third lines of this quatrain rhyme.",
+    "say": "KWOT-rayn",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "triplicate",
+    "pos": "noun",
+    "def": "Three copies of the same thing, usually a form.",
+    "ex": "The office wants the form in triplicate.",
+    "say": "TRIP-lih-kut",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dichotomy",
+    "pos": "noun",
+    "def": "A sharp split into two parts that seem to be opposites.",
+    "ex": "The film shows a simple dichotomy between good and evil.",
+    "say": "dy-KOT-uh-mee",
+    "note": "From the Greek for cutting in two.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "lakh",
+    "pos": "noun",
+    "def": "In India and nearby countries, one hundred thousand.",
+    "ex": "The new stadium in India seats more than one lakh of people.",
+    "say": "LAK",
+    "note": "It is written 1,00,000, with the first comma in a different place.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "crore",
+    "pos": "noun",
+    "def": "In India and nearby countries, ten million, or a hundred lakh (a lakh is 100,000).",
+    "ex": "The film was seen by a crore of people.",
+    "say": "KROR",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "score",
+    "pos": "noun",
+    "def": "An old word for twenty.",
+    "ex": "Two score is forty, and one score is twenty.",
+    "say": "",
+    "note": "Perhaps from cutting a notch in a stick for every twenty sheep.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "threescore",
+    "pos": "number",
+    "def": "An old word for sixty: three times twenty.",
+    "ex": "The old sailor was threescore years of age.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fourscore",
+    "pos": "number",
+    "def": "An old word for eighty: four times twenty.",
+    "ex": "The village had fourscore houses.",
+    "say": "",
+    "note": "Abraham Lincoln began his famous speech at Gettysburg with it.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "twain",
+    "pos": "number",
+    "def": "An old word for two.",
+    "ex": "The rope broke in twain.",
+    "say": "TWAYN",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thrice",
+    "pos": "adverb",
+    "def": "An old word for three times.",
+    "ex": "The owl called thrice and then was still.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "gross",
+    "pos": "noun",
+    "def": "Twelve dozen: 144.",
+    "ex": "The shop ordered a gross of pencils.",
+    "say": "GROHSS",
+    "note": "From the French grosse douzaine, big dozen.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "great gross",
+    "pos": "noun",
+    "def": "Twelve gross (a gross is 144): 1728.",
+    "ex": "The button factory sold a great gross every day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "long hundred",
+    "pos": "noun",
+    "def": "An old hundred that was really 120.",
+    "ex": "Fish and eggs were once sold by the long hundred.",
+    "say": "",
+    "note": "In very old English and Norse, the word hundred often meant 120.",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "yan tan tethera",
+    "pos": "noun",
+    "def": "One, two, three in the old way that shepherds of northern England counted sheep.",
+    "ex": "The shepherd leaned on the gate and murmured yan tan tethera.",
+    "say": "YAN TAN TETH-ur-uh",
+    "note": "The words may come from an old language related to Welsh.",
+    "themes": [
+     "farm",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bumfit",
+    "pos": "number",
+    "def": "Fifteen, in the old sheep counting of northern England.",
+    "ex": "When the shepherd got to bumfit, five sheep were still missing.",
+    "say": "BUM-fit",
+    "note": "It is a cousin of pymtheg, fifteen in Welsh.",
+    "themes": [
+     "farm",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eleventy",
+    "pos": "number",
+    "def": "A joking word for a very big number, or for 110.",
+    "ex": "He said he had eleventy chores to do.",
+    "say": "ih-LEV-un-tee",
+    "note": "Very old English really had such a word for 110.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "sennight",
+    "pos": "noun",
+    "def": "An old word for a week.",
+    "ex": "The snow lasted a sennight.",
+    "say": "SEN-yt or SEN-it",
+    "note": "Seven nights run together, just as fortnight is fourteen nights.",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "twelvemonth",
+    "pos": "noun",
+    "def": "An old word for a year.",
+    "ex": "The sailor was gone a twelvemonth.",
+    "say": "TWELV-munth",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hebdomad",
+    "pos": "noun",
+    "def": "A group of seven, or a week.",
+    "ex": "A hebdomad of rain had turned the path to mud.",
+    "say": "HEB-duh-mad",
+    "note": "From the Greek word for seven.",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hebdomadal",
+    "pos": "adjective",
+    "def": "Weekly.",
+    "ex": "The three old friends met for their hebdomadal game of chess.",
+    "say": "heb-DOM-uh-dul",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lustrum",
+    "pos": "noun",
+    "def": "A period of five years.",
+    "ex": "After one lustrum in the north, they moved back to the coast.",
+    "say": "LUSS-trum",
+    "note": "The Romans counted their people every five years and then held a solemn washing ceremony of that name.",
+    "themes": [
+     "time",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "olympiad",
+    "pos": "noun",
+    "def": "A period of four years, from one Olympic Games to the next.",
+    "ex": "The ancient Greeks named each olympiad after the winner of a running race.",
+    "say": "oh-LIM-pee-ad",
+    "note": "",
+    "themes": [
+     "time",
+     "sports",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quinquennial",
+    "pos": "adjective",
+    "def": "Happening once every five years.",
+    "ex": "The quinquennial count of the birds is due this spring.",
+    "say": "kwin-KWEN-ee-ul",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "decennial",
+    "pos": "adjective",
+    "def": "Happening once every ten years.",
+    "ex": "The families hold a decennial reunion in the old barn.",
+    "say": "dih-SEN-ee-ul",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "heptad",
+    "pos": "noun",
+    "def": "A group of seven.",
+    "ex": "A heptad of swans crossed the evening sky.",
+    "say": "HEP-tad",
+    "note": "From the Greek word for seven.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "ennead",
+    "pos": "noun",
+    "def": "A group of nine.",
+    "ex": "The museum showed an ennead of Egyptian gods in stone.",
+    "say": "EN-ee-ad",
+    "note": "From the Greek word for nine.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "moiety",
+    "pos": "noun",
+    "def": "A half, or one of two shares.",
+    "ex": "Each sister got a moiety of the farm.",
+    "say": "MOY-uh-tee",
+    "note": "From an old French word for half.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "quincunx",
+    "pos": "noun",
+    "def": "Five things set out like the dots on the five side of a dice: four corners and a middle.",
+    "ex": "The apple trees were planted in a quincunx.",
+    "say": "KWIN-kunks",
+    "note": "It was also the name of a Roman coin worth five twelfths of a larger one.",
+    "themes": [
+     "math",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "brace",
+    "pos": "noun",
+    "def": "Two of the same kind of animal or thing.",
+    "ex": "A brace of ducks slept under the willow.",
+    "say": "",
+    "note": "From an old French word for two arms.",
+    "themes": [
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "leash",
+    "pos": "noun",
+    "def": "An old hunters' word for three animals together.",
+    "ex": "A leash of hounds trotted behind the rider.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "deuce",
+    "pos": "noun",
+    "def": "The two in cards or dice. In tennis, an even score of 40 all.",
+    "ex": "I turned over a deuce and lost the round.",
+    "say": "DOOSS",
+    "note": "From an old French word for two.",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trey",
+    "pos": "noun",
+    "def": "The three in cards or dice.",
+    "ex": "She needed a trey to win, and there it was.",
+    "say": "TRAY",
+    "note": "From an old French word for three.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "naught",
+    "pos": "noun",
+    "def": "An old word for nothing, or zero.",
+    "ex": "All our digging was for naught.",
+    "say": "NAWT",
+    "note": "The word naughty comes from it.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "aught",
+    "pos": "noun",
+    "def": "An old word for anything at all. Some people also use it for zero.",
+    "ex": "Is there aught that I can carry for you?",
+    "say": "AWT",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "tithe",
+    "pos": "noun",
+    "def": "A tenth part, once paid each year to the church from the harvest.",
+    "ex": "The farmer brought his tithe of barley to the barn.",
+    "say": "TYTH",
+    "note": "It is an old form of the word tenth.",
+    "themes": [
+     "history",
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cipher",
+    "pos": "noun",
+    "def": "An old word for zero. Also, a secret way of writing.",
+    "ex": "Put a cipher after the 1 and you have ten.",
+    "say": "SY-fur",
+    "note": "It comes from the same Arabic word for empty as zero does.",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "octothorpe",
+    "pos": "noun",
+    "def": "The sign #, also called the number sign or hashtag.",
+    "ex": "Type an octothorpe before the number of the room.",
+    "say": "OK-tuh-thorp",
+    "note": "Telephone engineers used the word from about 1970. The octo- is for its eight ends.",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "obelus",
+    "pos": "noun",
+    "def": "The sign for dividing: a short line with a dot above and a dot below.",
+    "ex": "The printer had run out of the little metal obelus.",
+    "say": "OB-uh-lus",
+    "note": "From the Greek for a sharpened stick.",
+    "themes": [
+     "math",
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vinculum",
+    "pos": "noun",
+    "def": "The straight line in a fraction, or over a group of numbers in a sum.",
+    "ex": "Write three above the vinculum and four below it.",
+    "say": "VING-kyuh-lum",
+    "note": "It is Latin for a bond or tie.",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "casting out nines",
+    "pos": "noun",
+    "def": "An old trick for checking a sum by adding up the digits and dropping every nine.",
+    "ex": "Grandfather checked the shop's bills by casting out nines.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quarantine",
+    "pos": "noun",
+    "def": "A time of keeping apart people or animals who may carry an illness.",
+    "ex": "The new kitten spent two weeks in quarantine.",
+    "say": "KWOR-un-teen",
+    "note": "It comes from a word for forty: ships once had to wait forty days before anyone could land.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "decimate",
+    "pos": "verb",
+    "def": "To destroy a very large part of something.",
+    "ex": "A late frost can decimate a peach crop.",
+    "say": "DESS-ih-mayt",
+    "note": "From the Latin for tenth. At first it meant to take away one in every ten.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hapax legomenon",
+    "pos": "noun",
+    "def": "A word that turns up only once in a whole book or in all the old writings we have.",
+    "ex": "The scholars could only guess at the meaning of the hapax legomenon.",
+    "say": "HAP-aks luh-GOM-uh-non",
+    "note": "Greek for said only once.",
+    "themes": [
+     "writing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "zenzizenzizenzic",
+    "pos": "noun",
+    "def": "An old word for the eighth power of a number: the number is used eight times in a row and multiplied.",
+    "ex": "The zenzizenzizenzic of two is 256.",
+    "say": "zen-zee-zen-zee-ZEN-zik",
+    "note": "The Welsh writer Robert Recorde used it in the 1500s. It has more letters z than any other English word.",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 7
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (meanings and origins)",
+  "Webster's Revised Unabridged Dictionary (1913), in the GCIDE edition",
+  "Wikipedia (googol, perfect number, yan tan tethera, long hundred, sexagesimal, Dionne quintuplets, supercentenarian and others)"
+ ],
+ "notes": "New collection, December 2026. Numbers from zero to twelve, words for how many and how often, number prefixes, giant numbers, words for anniversaries and ages, and old counting words. Every word has a grade by its meaning. Large numbers are named in the short scale used in Canada and the United States. No outside list was used."
+}
