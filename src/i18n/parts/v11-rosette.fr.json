@@ -1,9 +1,9 @@
 {
  "{1} points: exact with compass and ruler.": "{1} branches : exact avec la règle et le compas.",
- "{1} points: not exact with compass and ruler. Use a protractor, {2}° each.": "{1} branches : pas exact avec la règle et le compas. Prends un rapporteur, {2}° chacune.",
+ "{1} points: not exact with compass and ruler. Use a protractor, {2}° each.": "{1} branches : pas exact avec la règle et le compas. Prenez un rapporteur, {2}° chacune.",
  "Rosette Designer": "Créateur de rosaces",
  "Petals round a centre star: length, width, shoulders and tips, with rings, frame or a repeating net": "Des pétales autour d'une étoile centrale : longueur, largeur, épaules et pointes, avec anneaux, cadre ou réseau répété",
- "Drag the round handles on the drawing, or use the settings: the tip of a petal, its shoulder, a point of the centre star and the valley between two points.": "Fais glisser les poignées rondes sur le dessin, ou utilise les réglages : la pointe d'un pétale, son épaule, une branche de l'étoile centrale et le creux entre deux branches.",
+ "Drag the round handles on the drawing, or use the settings: the tip of a petal, its shoulder, a point of the centre star and the valley between two points.": "Faites glisser les poignées rondes sur le dessin, ou utilisez les réglages : la pointe d'un pétale, son épaule, une branche de l'étoile centrale et le creux entre deux branches.",
  "How many petals and star points there are. The note under the drawing says whether compass and ruler can divide the circle exactly.": "Le nombre de pétales et de branches. La note sous le dessin dit si la règle et le compas peuvent diviser le cercle exactement.",
  "Petal length (% of the radius)": "Longueur des pétales (% du rayon)",
  "From the circle of the star points to the tip. Handle: the tip of a petal. What is too large is made to fit.": "Du cercle des branches de l'étoile à la pointe. Poignée : la pointe d'un pétale. Ce qui est trop grand est réduit pour tenir.",
@@ -76,7 +76,7 @@
  "A square net needs a number of points that 4 divides.": "Un réseau carré demande un nombre de branches divisible par 4.",
  "A hexagonal net needs a number of points that 6 divides.": "Un réseau hexagonal demande un nombre de branches divisible par 6.",
  "A triangular net needs a number of points that 3 divides.": "Un réseau triangulaire demande un nombre de branches divisible par 3.",
- "The tip lines meet too far out for an outer star: move the shoulder outwards or make the petals wider.": "Les lignes des pointes se rencontrent trop loin pour une étoile extérieure : déplace l'épaule vers l'extérieur ou élargis les pétales.",
+ "The tip lines meet too far out for an outer star: move the shoulder outwards or make the petals wider.": "Les lignes des pointes se rencontrent trop loin pour une étoile extérieure : déplacez l'épaule vers l'extérieur ou élargissez les pétales.",
  "The width was held where the petals would touch or the kites would close.": "La largeur a été retenue là où les pétales se toucheraient ou les cerfs-volants se fermeraient.",
  "12 and 9 (net up to 8.1° off)": "12 et 9 (réseau : écart jusqu'à 8,1°)",
  "10 and 8 (net up to 9° off)": "10 et 8 (réseau : écart jusqu'à 9°)",
@@ -136,5 +136,5 @@
  "Exact: every polygon is regular.": "Exact : chaque polygone est régulier.",
  "Stars exact. Small polygons: corners up to {1}° off regular, longest side {2} times the shortest.": "Étoiles exactes. Petits polygones : angles à {1}° au plus du régulier, le plus long côté fait {2} fois le plus court.",
  "These two stars share sides, so both take the mean angle, {1}°.": "Ces deux étoiles ont des côtés communs, les deux prennent donc l'angle moyen, {1}°.",
- "{1} pairs of lines do not meet inside their polygon and end at its corner: choose a larger angle.": "{1} paires de lignes ne se rencontrent pas dans leur polygone et finissent à son angle : choisis un angle plus grand."
+ "{1} pairs of lines do not meet inside their polygon and end at its corner: choose a larger angle.": "{1} paires de lignes ne se rencontrent pas dans leur polygone et finissent à son angle : choisissez un angle plus grand."
 }

@@ -8,6 +8,7 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
 ## Corrected
 - Sheet 1163 on screen: a line in Spanish showed a piece of code after "Kids Help Phone", and the title "Jeunesse, J’écoute" was missing in French and Spanish.
+- French: every page now says *tu* to students and *vous* to teachers, parents and other adults. In stories, letters and dialogues it depends on who is speaking to whom. About 1,350 lines were corrected.
 - A link with a language in it (`?lang=fr`, `?lang=es`) now opens in that language, also when another one was used at the last visit.
 
 # v11.4
