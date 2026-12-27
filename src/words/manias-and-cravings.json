@@ -1,0 +1,2414 @@
+{
+ "id": "manias-and-cravings",
+ "title": "Crazes, Collecting and Cravings",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Manias and Obsessions (-mania), for ideas only",
+ "intro": "From stickers to tulips, people love to collect, cheer and long for things. Here are words for hobbies, crazes and wishes. Many words that end in -mania were made up for fun. A few, such as kleptomania, name real illnesses; they are explained here with care, because an illness is never a joke.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "love",
+    "pos": "verb",
+    "def": "To like someone or something very, very much.",
+    "ex": "I love my big red boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "want",
+    "pos": "verb",
+    "def": "To wish to have or do something.",
+    "ex": "I want a turn on the swing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "more",
+    "pos": "adjective",
+    "def": "A bigger number or a bigger amount.",
+    "ex": "Can I have more peas, please?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "again",
+    "pos": "adverb",
+    "def": "One more time.",
+    "ex": "Read it again, Papa!",
+    "say": "uh-GEN",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "favourite",
+    "pos": "adjective",
+    "def": "Liked the most.",
+    "ex": "Green is my favourite colour.",
+    "say": "FAY-vuh-rit",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fan",
+    "pos": "noun",
+    "def": "A person who loves a team, a singer or a show.",
+    "ex": "My uncle is a big fan of the Blue Jays.",
+    "say": "",
+    "note": "Probably short for fanatic (someone who is far too excited about a thing).",
+    "themes": [
+     "sports",
+     "fans"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cheer",
+    "pos": "verb",
+    "def": "To shout because you are happy or want someone to win.",
+    "ex": "We cheer when our team scores.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "excited",
+    "pos": "adjective",
+    "def": "Very happy about something and not able to sit still.",
+    "ex": "The puppies get excited at dinner time.",
+    "say": "ek-SY-tid",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "collect",
+    "pos": "verb",
+    "def": "To find and keep many things of one kind.",
+    "ex": "I collect smooth stones from the beach.",
+    "say": "kuh-LEKT",
+    "note": "",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "collection",
+    "pos": "noun",
+    "def": "A group of things of one kind that somebody has gathered.",
+    "ex": "My collection has nine toy buses.",
+    "say": "kuh-LEK-shun",
+    "note": "",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "collector",
+    "pos": "noun",
+    "def": "A person who gathers many things of one kind.",
+    "ex": "The collector showed us his 200 teapots.",
+    "say": "kuh-LEK-ter",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sticker",
+    "pos": "noun",
+    "def": "A small picture with glue on the back.",
+    "ex": "I put a frog sticker on my book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "marbles",
+    "pos": "noun",
+    "def": "Little balls of coloured glass used for a game.",
+    "ex": "We played marbles in the sand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "trade",
+    "pos": "verb",
+    "def": "To give one thing and get another thing for it.",
+    "ex": "I will trade my lion card for your bear card.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "trading card",
+    "pos": "noun",
+    "def": "A small card with a picture, made to be collected and swapped with friends.",
+    "ex": "I have two of this trading card, so you can have one.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "toys"
+    ],
+    "g": 1
+   },
+   {
+    "w": "treasure",
+    "pos": "noun",
+    "def": "Something you love and keep safe.",
+    "ex": "This shell is my best treasure.",
+    "say": "TREZH-er",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "hobby",
+    "pos": "noun",
+    "def": "Something you love to do in your free time.",
+    "ex": "Her hobby is making paper boats.",
+    "say": "HOB-ee",
+    "note": "A hobby was once a small horse, then a toy horse on a stick, and then anything you ride just for fun.",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "club",
+    "pos": "noun",
+    "def": "A group of people who meet because they like the same thing.",
+    "ex": "We have a bug club at school.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sweet tooth",
+    "pos": "noun",
+    "def": "A love of sweet food.",
+    "ex": "Grandma has a sweet tooth, so we baked her a cake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bookworm",
+    "pos": "noun",
+    "def": "Someone who loves to read.",
+    "ex": "My sister is a bookworm and reads in the bathtub.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "teddy bear",
+    "pos": "noun",
+    "def": "A soft toy bear.",
+    "ex": "My teddy bear sleeps beside me.",
+    "say": "",
+    "note": "It is named after Theodore (Teddy) Roosevelt, a president of the United States.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eager",
+    "pos": "adjective",
+    "def": "Wanting very much to do something or to have it start.",
+    "ex": "The eager dog waited by the door with its leash.",
+    "say": "EE-ger",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wild about",
+    "pos": "adjective",
+    "def": "Loving something very much.",
+    "ex": "My cousin is wild about trains.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "long for",
+    "pos": "verb",
+    "def": "To want something very much, for a long time.",
+    "ex": "In January I long for summer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yo-yo",
+    "pos": "noun",
+    "def": "A round toy that rolls up and down on a string.",
+    "ex": "My yo-yo got stuck on a branch.",
+    "say": "YOH-yoh",
+    "note": "People have had toys like it for well over 2,000 years.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "keepsake",
+    "pos": "noun",
+    "def": "A small thing you keep so that you remember someone or something.",
+    "ex": "The shell is a keepsake from our trip.",
+    "say": "KEEP-sayk",
+    "note": "",
+    "themes": [
+     "memory"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crazy about",
+    "pos": "adjective",
+    "def": "Loving something very much.",
+    "ex": "Baby Noor is crazy about bananas.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "craze",
+    "pos": "noun",
+    "def": "Something that very many people suddenly love, for a short time.",
+    "ex": "The hula hoop craze began in 1958.",
+    "say": "KRAYZ",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fad",
+    "pos": "noun",
+    "def": "Something that is popular for a little while and is then forgotten.",
+    "ex": "Coloured shoelaces were a fad at our school.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trend",
+    "pos": "noun",
+    "def": "The way things are changing, or what more and more people are doing.",
+    "ex": "The trend this year is big hats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fan club",
+    "pos": "noun",
+    "def": "A group for people who love the same singer, team or star.",
+    "ex": "She started a fan club for the goalie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fandom",
+    "pos": "noun",
+    "def": "All the fans of a book, show, game or star, seen as one big group.",
+    "ex": "The fandom made hundreds of drawings of the dragon.",
+    "say": "FAN-dum",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fan fiction",
+    "pos": "noun",
+    "def": "Stories that fans write about characters from a book or show they love.",
+    "ex": "In her fan fiction, the villain opens a bakery.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cosplay",
+    "pos": "noun",
+    "def": "Dressing up as a character from a story, film or game.",
+    "ex": "His cosplay had cardboard wings.",
+    "say": "KOZ-play",
+    "note": "Made from costume and play.",
+    "themes": [
+     "fans",
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "souvenir",
+    "pos": "noun",
+    "def": "A thing you buy or keep to remember a place you visited.",
+    "ex": "I brought home a snow globe as a souvenir of Quebec City.",
+    "say": "soo-vuh-NEER",
+    "note": "From the French word for remember.",
+    "themes": [
+     "travel",
+     "memory"
+    ],
+    "g": 3
+   },
+   {
+    "w": "memento",
+    "pos": "noun",
+    "def": "A thing kept to remind you of a person or a time.",
+    "ex": "The ticket is a memento of our first concert.",
+    "say": "muh-MEN-toh",
+    "note": "",
+    "themes": [
+     "memory"
+    ],
+    "g": 5
+   },
+   {
+    "w": "autograph",
+    "pos": "noun",
+    "def": "A person's own signature, often a famous person's.",
+    "ex": "The skater wrote her autograph on my cast.",
+    "say": "AW-tuh-graf",
+    "note": "From Greek words for self and writing.",
+    "themes": [
+     "fans",
+     "writing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stamp collecting",
+    "pos": "noun",
+    "def": "The hobby of finding and keeping postage stamps.",
+    "ex": "Stamp collecting taught him where Mongolia is.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 3
+   },
+   {
+    "w": "philatelist",
+    "pos": "noun",
+    "def": "A person who collects and studies postage stamps.",
+    "ex": "The philatelist looked at the stamp through a magnifying glass.",
+    "say": "fih-LAT-uh-list",
+    "note": "From Greek words for loving and free of tax, because a stamp showed that the postage was paid.",
+    "themes": [
+     "hobbies",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "numismatist",
+    "pos": "noun",
+    "def": "A person who collects and studies coins and paper money.",
+    "ex": "A numismatist can tell you why this penny is worth so much.",
+    "say": "noo-MIZ-muh-tist",
+    "note": "",
+    "themes": [
+     "money",
+     "hobbies",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "birdwatcher",
+    "pos": "noun",
+    "def": "A person who loves to look for wild birds and learn their names.",
+    "ex": "The birdwatcher stood very still in the reeds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "hobbies",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "twitcher",
+    "pos": "noun",
+    "def": "A British word for a birdwatcher who will rush anywhere to see a rare bird.",
+    "ex": "The twitcher drove all night to see one lost sparrow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "hobbies",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trainspotter",
+    "pos": "noun",
+    "def": "A person whose hobby is watching trains and writing down their numbers.",
+    "ex": "The trainspotter waved at every driver.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pack rat",
+    "pos": "noun",
+    "def": "A person who keeps everything and throws nothing away.",
+    "ex": "Grandpa is a pack rat with 60 jam jars.",
+    "say": "",
+    "note": "Real pack rats are North American animals that carry bits and pieces back to their nests.",
+    "themes": [
+     "people",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "magpie",
+    "pos": "noun",
+    "def": "A black and white bird; also, a person who picks up and keeps all sorts of things.",
+    "ex": "Aunt Lin is a magpie for old buttons.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "enthusiasm",
+    "pos": "noun",
+    "def": "Great interest and joy in something.",
+    "ex": "He sang with more enthusiasm than skill.",
+    "say": "en-THOO-zee-az-um",
+    "note": "From the Greek for having a god inside you.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "enthusiast",
+    "pos": "noun",
+    "def": "Someone who is very interested in one thing.",
+    "ex": "The kite enthusiast owns 40 kites.",
+    "say": "en-THOO-zee-ast",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "keen",
+    "pos": "adjective",
+    "def": "Very interested and wanting to do something.",
+    "ex": "She is keen to learn the drums.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "devoted",
+    "pos": "adjective",
+    "def": "Giving a lot of love and time to someone or something.",
+    "ex": "Devoted fans slept outside in the snow to get tickets.",
+    "say": "dih-VOH-tid",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crave",
+    "pos": "verb",
+    "def": "To want something very badly, most often food.",
+    "ex": "After skating I crave hot soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "craving",
+    "pos": "noun",
+    "def": "A very strong wish for something, most often food.",
+    "ex": "A sudden craving for pickles sent him to the fridge.",
+    "say": "KRAY-ving",
+    "note": "",
+    "themes": [
+     "feelings",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "yearn",
+    "pos": "verb",
+    "def": "To want something deeply and a little sadly.",
+    "ex": "The sailors yearn for home.",
+    "say": "YURN",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hanker",
+    "pos": "verb",
+    "def": "To keep on wanting something.",
+    "ex": "On rainy days I hanker for a cabin in the woods.",
+    "say": "HANG-ker",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "yen",
+    "pos": "noun",
+    "def": "A strong wish for something.",
+    "ex": "I have a yen for spicy noodles.",
+    "say": "",
+    "note": "It probably comes from Chinese. The yen used as money in Japan is a different word.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "itch",
+    "pos": "noun",
+    "def": "Besides the tickle on your skin, a restless wish to do something.",
+    "ex": "Every spring he gets the itch to dig.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wanderlust",
+    "pos": "noun",
+    "def": "A strong wish to travel and see the world.",
+    "ex": "A map on the wall gave her wanderlust.",
+    "say": "WON-der-lust",
+    "note": "From German.",
+    "themes": [
+     "travel",
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "all the rage",
+    "pos": "adjective",
+    "def": "Very popular at the moment.",
+    "ex": "Yo-yos were all the rage last spring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bandwagon",
+    "pos": "noun",
+    "def": "To jump on the bandwagon is to join in something only because everyone else does.",
+    "ex": "When the team began to win, the whole town jumped on the bandwagon.",
+    "say": "BAND-wag-un",
+    "note": "It was a real wagon that carried the band in a parade.",
+    "themes": [
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bug",
+    "pos": "noun",
+    "def": "Besides an insect, a sudden strong interest.",
+    "ex": "He caught the skiing bug in Banff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "frenzy",
+    "pos": "noun",
+    "def": "Wild, excited action.",
+    "ex": "There was a frenzy when the cookies came out.",
+    "say": "FREN-zee",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "obsessed",
+    "pos": "adjective",
+    "def": "Thinking about one thing nearly all the time.",
+    "ex": "My brother is obsessed with volcanoes.",
+    "say": "ub-SEST",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fanatic",
+    "pos": "noun",
+    "def": "A person who is far too excited about something, or who will not listen to other ideas.",
+    "ex": "He is a soccer fanatic who wears his team's socks to bed.",
+    "say": "fuh-NAT-ik",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "souvenir spoon",
+    "pos": "noun",
+    "def": "A little spoon with the name or picture of a place on it, made for travellers to collect.",
+    "ex": "Nana has a souvenir spoon from every province.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "travel",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "binge",
+    "pos": "noun",
+    "def": "A short time when a person does or eats much too much of something.",
+    "ex": "After a binge of six episodes, my eyes hurt.",
+    "say": "BINJ",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "hoard",
+    "pos": "noun",
+    "def": "A secret store of things that somebody has saved.",
+    "ex": "The squirrel dug up its hoard of nuts.",
+    "say": "HORD",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "ferret out",
+    "pos": "verb",
+    "def": "To search until you find something hidden.",
+    "ex": "She can ferret out a rare comic in any shop.",
+    "say": "",
+    "note": "From the ferret, an animal once used to chase rabbits out of their holes.",
+    "themes": [
+     "hobbies",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "completist",
+    "pos": "noun",
+    "def": "A collector who is not happy until every single one is there.",
+    "ex": "A true completist, she needed the last two stickers.",
+    "say": "kum-PLEE-tist",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "otaku",
+    "pos": "noun",
+    "def": "A Japanese word for a person who is deeply into comics, cartoons, games or another hobby.",
+    "ex": "The otaku knew the name of every robot in the show.",
+    "say": "oh-TAH-koo",
+    "note": "",
+    "themes": [
+     "Japan",
+     "fans",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tsundoku",
+    "pos": "noun",
+    "def": "A Japanese word for buying books and letting them pile up unread.",
+    "ex": "The tower beside my bed is pure tsundoku.",
+    "say": "TSOON-doh-koo",
+    "note": "",
+    "themes": [
+     "Japan",
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "arctophile",
+    "pos": "noun",
+    "def": "A person who loves or collects teddy bears.",
+    "ex": "The arctophile has a bear from 1910.",
+    "say": "ARK-tuh-fyl",
+    "note": "From Greek arktos, bear.",
+    "themes": [
+     "toys",
+     "people",
+     "-phile"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Pet Rock",
+    "pos": "noun",
+    "def": "A plain stone sold in a box with straw and air holes, which was a craze in 1975.",
+    "ex": "My mother still has her Pet Rock, and it has never needed a walk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "fans"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Beatlemania",
+    "pos": "noun",
+    "def": "The wild excitement of fans of the Beatles, a rock band from England, in the 1960s.",
+    "ex": "At the height of Beatlemania, nobody could hear the songs over the screaming.",
+    "say": "bee-tul-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "music",
+     "fans",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bobby-soxer",
+    "pos": "noun",
+    "def": "A teenage girl of the 1940s who wore short white socks and loved popular singers.",
+    "ex": "Great-Grandma was a bobby-soxer who cried at Frank Sinatra's concert.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "music",
+     "fans",
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dinomania",
+    "pos": "noun",
+    "def": "A great love of dinosaurs.",
+    "ex": "Dinomania hits our house whenever we visit the museum.",
+    "say": "dy-noh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "dinosaurs",
+     "-mania"
+    ],
+    "g": 3
+   },
+   {
+    "w": "balloonomania",
+    "pos": "noun",
+    "def": "The craze for hot-air balloons that began in France in 1783.",
+    "ex": "In the days of balloonomania, people put balloons on plates, fans and hats.",
+    "say": "buh-loo-nuh-MAY-nee-uh",
+    "note": "It began with the first flights of the Montgolfier brothers.",
+    "themes": [
+     "flight",
+     "history",
+     "-mania"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "zeal",
+    "pos": "noun",
+    "def": "Strong energy and eagerness for a cause.",
+    "ex": "She cleaned up the river with great zeal.",
+    "say": "ZEEL",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "zealous",
+    "pos": "adjective",
+    "def": "Full of strong feeling for a cause, and working hard for it.",
+    "ex": "The zealous guard asked even the mayor for a ticket.",
+    "say": "ZEL-us",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "zealot",
+    "pos": "noun",
+    "def": "A person who goes too far for a belief.",
+    "ex": "He was a zealot about recycling and searched our bins.",
+    "say": "ZEL-ut",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ardour",
+    "pos": "noun",
+    "def": "Warm, strong feeling.",
+    "ex": "They argued about music with ardour.",
+    "say": "AR-der",
+    "note": "From the Latin word for burn.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "fervour",
+    "pos": "noun",
+    "def": "Very strong feeling about something, often a belief.",
+    "ex": "The crowd sang the anthem with fervour.",
+    "say": "FUR-ver",
+    "note": "From the Latin word for boil.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "passion",
+    "pos": "noun",
+    "def": "A very strong love for something, or any very strong feeling.",
+    "ex": "Her passion is old maps.",
+    "say": "PASH-un",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aficionado",
+    "pos": "noun",
+    "def": "Someone who loves something and knows it well.",
+    "ex": "A jazz aficionado can name the drummer after two beats.",
+    "say": "uh-fish-ee-uh-NAH-doh",
+    "note": "From Spanish.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "connoisseur",
+    "pos": "noun",
+    "def": "A person who knows a great deal about something fine, such as art, food or music, and can judge it.",
+    "ex": "A connoisseur of chocolate, she eats one square at a time.",
+    "say": "kon-uh-SUR",
+    "note": "From an old French word for someone who knows.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "buff",
+    "pos": "noun",
+    "def": "A person who knows a lot about a subject and loves it.",
+    "ex": "My aunt is a history buff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dilettante",
+    "pos": "noun",
+    "def": "Someone who plays at an art or subject without going deep.",
+    "ex": "A dilettante, he owned a violin, a potter's wheel and three unfinished novels.",
+    "say": "DIL-uh-tahnt",
+    "note": "From the Italian word for delight.",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "memorabilia",
+    "pos": "noun",
+    "def": "Things collected because they belong to a famous person, event or team.",
+    "ex": "The arena shop sells hockey memorabilia.",
+    "say": "mem-er-uh-BIL-ee-uh",
+    "note": "",
+    "themes": [
+     "fans",
+     "sports"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ephemera",
+    "pos": "noun",
+    "def": "Things made to be used for a short time and thrown away, such as tickets and posters, which some people collect.",
+    "ex": "The library keeps boxes of ephemera from the old fairground.",
+    "say": "ih-FEM-er-uh",
+    "note": "From a Greek word for lasting only a day.",
+    "themes": [
+     "hobbies",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "curio",
+    "pos": "noun",
+    "def": "A small, strange or rare thing that people like to look at.",
+    "ex": "The curio on his desk was a fossil shark's tooth.",
+    "say": "KYOOR-ee-oh",
+    "note": "Short for curiosity.",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cabinet of curiosities",
+    "pos": "noun",
+    "def": "A room or cupboard of wonders, such as shells, fossils and clocks, kept by rich collectors before there were museums.",
+    "ex": "Their cabinet of curiosities had a stuffed crocodile on the ceiling.",
+    "say": "",
+    "note": "In German it is a Wunderkammer, a room of wonders.",
+    "themes": [
+     "history",
+     "museum"
+    ],
+    "g": 6
+   },
+   {
+    "w": "infatuation",
+    "pos": "noun",
+    "def": "A strong, foolish love that often does not last.",
+    "ex": "His infatuation with the drummer was over by Friday.",
+    "say": "in-fach-oo-AY-shun",
+    "note": "From the Latin word for foolish.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "covet",
+    "pos": "verb",
+    "def": "To want badly something that belongs to someone else.",
+    "ex": "I must admit that I covet your bicycle.",
+    "say": "KUV-it",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "insatiable",
+    "pos": "adjective",
+    "def": "Never having enough.",
+    "ex": "Her insatiable curiosity led to a room full of maps.",
+    "say": "in-SAY-shuh-bul",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "avid",
+    "pos": "adjective",
+    "def": "Very eager and keen.",
+    "ex": "He is an avid reader of comics.",
+    "say": "AV-id",
+    "note": "From the Latin word for crave.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rabid",
+    "pos": "adjective",
+    "def": "Of an animal, sick with rabies (a deadly illness spread by bites). Of a person, much too extreme.",
+    "ex": "Rabid fans painted the whole bus in team colours.",
+    "say": "RAB-id",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 8
+   },
+   {
+    "w": "obsession",
+    "pos": "noun",
+    "def": "Something that a person cannot stop thinking about. In medicine, an unwanted thought that keeps coming back and causes worry.",
+    "ex": "Crosswords became his obsession that winter.",
+    "say": "ub-SESH-un",
+    "note": "",
+    "themes": [
+     "thinking",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "compulsion",
+    "pos": "noun",
+    "def": "A strong inner push to do something, even when you do not want to.",
+    "ex": "She felt a compulsion to check the lock a third time.",
+    "say": "kum-PUL-shun",
+    "note": "People who live with OCD (obsessive-compulsive disorder) have obsessions and compulsions. It is an illness, and treatment helps.",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "addiction",
+    "pos": "noun",
+    "def": "An illness in which a person cannot stop using or doing something, although it causes harm.",
+    "ex": "With help from her doctor, she got over her addiction to gambling.",
+    "say": "uh-DIK-shun",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hoarding disorder",
+    "pos": "noun",
+    "def": "An illness that makes it very painful to throw things away, so that a home fills up.",
+    "ex": "People with hoarding disorder need patience, not teasing.",
+    "say": "HOR-ding",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mania",
+    "pos": "noun",
+    "def": "An illness in which a person has far too much energy, hardly sleeps and may take risks. In everyday talk, a craze.",
+    "ex": "During her mania she painted all night and felt no need to sleep.",
+    "say": "MAY-nee-uh",
+    "note": "From the Greek word for madness. Mania is often part of bipolar disorder, and it can be treated.",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hypomania",
+    "pos": "noun",
+    "def": "A milder kind of mania (an illness that brings too much energy and too little sleep).",
+    "ex": "The doctor explained that his fast talking was a sign of hypomania.",
+    "say": "hy-poh-MAY-nee-uh",
+    "note": "From the Greek for under and madness.",
+    "themes": [
+     "health",
+     "-mania"
+    ],
+    "g": 10
+   },
+   {
+    "w": "kleptomania",
+    "pos": "noun",
+    "def": "A rare illness that gives a person a strong urge to steal things, even things they do not need.",
+    "ex": "Kleptomania is not the same as greed, and it can be treated.",
+    "say": "klep-tuh-MAY-nee-uh",
+    "note": "From the Greek word for thief.",
+    "themes": [
+     "health",
+     "-mania"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pyromania",
+    "pos": "noun",
+    "def": "A rare illness that gives a person a strong urge to set fires.",
+    "ex": "Most fires are accidents; very few come from pyromania.",
+    "say": "py-roh-MAY-nee-uh",
+    "note": "From the Greek word for fire.",
+    "themes": [
+     "health",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "trichotillomania",
+    "pos": "noun",
+    "def": "A condition in which a person feels a strong urge to pull out their own hair.",
+    "ex": "She told her class about her trichotillomania, and they were kind about it.",
+    "say": "trik-uh-til-uh-MAY-nee-uh",
+    "note": "From Greek words for hair and pull. Doctors also call it hair-pulling disorder.",
+    "themes": [
+     "health",
+     "body",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "pica",
+    "pos": "noun",
+    "def": "An illness in which a person eats things that are not food, such as clay or paper.",
+    "ex": "The doctor thought of pica when she saw the child eating chalk.",
+    "say": "PY-kuh",
+    "note": "From the Latin word for magpie, a bird that was believed to eat anything.",
+    "themes": [
+     "health"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bibliomania",
+    "pos": "noun",
+    "def": "A craze for owning more and more books.",
+    "ex": "His bibliomania filled the bathtub with atlases.",
+    "say": "bib-lee-oh-MAY-nee-uh",
+    "note": "From the Greek word for book.",
+    "themes": [
+     "books",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tulip mania",
+    "pos": "noun",
+    "def": "A time in the Netherlands, from 1634 to 1637, when people paid huge prices for tulip bulbs, until the prices crashed.",
+    "ex": "During the tulip mania, a single rare bulb could cost a fortune.",
+    "say": "",
+    "note": "Now also said of any price that climbs far too high.",
+    "themes": [
+     "plants",
+     "money",
+     "history",
+     "-mania"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Railway Mania",
+    "pos": "noun",
+    "def": "A rush in Britain in the 1840s to put money into new railways, in which many people lost their savings.",
+    "ex": "In the Railway Mania, even country vicars bought shares (small parts of a company).",
+    "say": "",
+    "note": "",
+    "themes": [
+     "trains",
+     "money",
+     "history",
+     "-mania"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Lisztomania",
+    "pos": "noun",
+    "def": "The wild excitement of fans at the concerts of the pianist Franz Liszt in the 1840s.",
+    "ex": "In the grip of Lisztomania, ladies fought over his gloves.",
+    "say": "list-uh-MAY-nee-uh",
+    "note": "The German poet Heinrich Heine made up the word in 1844.",
+    "themes": [
+     "music",
+     "history",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "egomania",
+    "pos": "noun",
+    "def": "Thinking far too much about yourself and how important you are.",
+    "ex": "The film star's egomania needed two mirrors in every room.",
+    "say": "ee-goh-MAY-nee-uh",
+    "note": "From the Latin word for I.",
+    "themes": [
+     "character",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "megalomania",
+    "pos": "noun",
+    "def": "A wild love of power, or a false belief that you are very great.",
+    "ex": "The dictator's megalomania could be seen in his 40 golden statues.",
+    "say": "meg-uh-loh-MAY-nee-uh",
+    "note": "From the Greek word for great.",
+    "themes": [
+     "character",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "megalomaniac",
+    "pos": "noun",
+    "def": "A person who thinks they are very great and wants power over everyone.",
+    "ex": "The villain is a megalomaniac with a plan to own the Moon.",
+    "say": "meg-uh-loh-MAY-nee-ak",
+    "note": "",
+    "themes": [
+     "character",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "monomania",
+    "pos": "noun",
+    "def": "Interest in one single thing and nothing else.",
+    "ex": "Captain Ahab's monomania is to catch one white whale.",
+    "say": "mon-oh-MAY-nee-uh",
+    "note": "From the Greek word for single. In the 1800s doctors used it as the name of an illness; they no longer do.",
+    "themes": [
+     "character",
+     "books",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "workaholic",
+    "pos": "noun",
+    "def": "A person who works too much and cannot stop.",
+    "ex": "The workaholic answered mail at his own birthday party.",
+    "say": "wur-kuh-HOL-ik",
+    "note": "",
+    "themes": [
+     "work",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "binge-watch",
+    "pos": "verb",
+    "def": "To watch many episodes of a show, one after another.",
+    "ex": "We plan to binge-watch the whole space series.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "TV"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philately",
+    "pos": "noun",
+    "def": "The study and collecting of postage stamps.",
+    "ex": "Philately taught her geography and history at once.",
+    "say": "fih-LAT-uh-lee",
+    "note": "",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 5
+   },
+   {
+    "w": "deltiology",
+    "pos": "noun",
+    "def": "The hobby of collecting postcards.",
+    "ex": "His deltiology began with one card from Niagara Falls.",
+    "say": "del-tee-OL-uh-jee",
+    "note": "From a Greek word for a small writing tablet.",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 4
+   }
+  ],
+  "treasure": [
+   {
+    "w": "bibliomane",
+    "pos": "noun",
+    "def": "A person who is crazy about owning books.",
+    "ex": "The bibliomane bought a second house for his library.",
+    "say": "BIB-lee-oh-mayn",
+    "note": "",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "melomania",
+    "pos": "noun",
+    "def": "A huge love of music.",
+    "ex": "Her melomania began with a borrowed tuba.",
+    "say": "mel-oh-MAY-nee-uh",
+    "note": "From the Greek word for song.",
+    "themes": [
+     "music",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "melomane",
+    "pos": "noun",
+    "def": "A person who is crazy about music.",
+    "ex": "A true melomane, he hums in the shower and in the dentist's chair.",
+    "say": "MEL-oh-mayn",
+    "note": "",
+    "themes": [
+     "music",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "balletomane",
+    "pos": "noun",
+    "def": "A person who is crazy about ballet.",
+    "ex": "The balletomane had seen Swan Lake 90 times.",
+    "say": "ba-LET-oh-mayn",
+    "note": "",
+    "themes": [
+     "dance",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "balletomania",
+    "pos": "noun",
+    "def": "A huge love of ballet.",
+    "ex": "Balletomania took her to a different theatre every night.",
+    "say": "ba-let-oh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "dance",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "theatromania",
+    "pos": "noun",
+    "def": "A great love of going to the theatre.",
+    "ex": "Because of his theatromania he owned no television.",
+    "say": "thee-at-roh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "theatre",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "choreomania",
+    "pos": "noun",
+    "def": "A wild urge to dance that spread from person to person in Europe hundreds of years ago.",
+    "ex": "In old reports of choreomania, whole crowds danced for days, and nobody knows quite why.",
+    "say": "kor-ee-oh-MAY-nee-uh",
+    "note": "From the Greek word for dance.",
+    "themes": [
+     "dance",
+     "history",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tarantism",
+    "pos": "noun",
+    "def": "An old name for a wild urge to dance, once blamed on the bite of a tarantula (a big hairy spider).",
+    "ex": "People in southern Italy played fast music as a cure for tarantism.",
+    "say": "TAIR-un-tiz-um",
+    "note": "Named after the city of Taranto, like the spider itself.",
+    "themes": [
+     "dance",
+     "history",
+     "Italy"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pteridomania",
+    "pos": "noun",
+    "def": "The craze for ferns in Britain in the 1800s.",
+    "ex": "In the days of pteridomania, there were ferns on cups, curtains and gravestones.",
+    "say": "tair-id-oh-MAY-nee-uh",
+    "note": "From the Greek word for fern. The p is silent.",
+    "themes": [
+     "plants",
+     "history",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "orchidomania",
+    "pos": "noun",
+    "def": "The craze for rare orchids (showy flowers that grow in warm forests).",
+    "ex": "Orchidomania sent plant hunters up rivers and over mountains.",
+    "say": "or-kid-oh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "plants",
+     "history",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tulipomania",
+    "pos": "noun",
+    "def": "Another name for the tulip craze in the Netherlands in the 1600s.",
+    "ex": "A painting from the time makes fun of tulipomania with monkeys buying bulbs.",
+    "say": "too-lip-oh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "plants",
+     "history",
+     "-mania"
+    ],
+    "g": 7
+   },
+   {
+    "w": "timbromania",
+    "pos": "noun",
+    "def": "An early name for stamp collecting.",
+    "ex": "Newspapers of the 1860s laughed at timbromania.",
+    "say": "tim-broh-MAY-nee-uh",
+    "note": "From timbre, French for stamp.",
+    "themes": [
+     "hobbies",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stampomania",
+    "pos": "noun",
+    "def": "A playful word for a great love of stamps.",
+    "ex": "A letter from Fiji set off his stampomania.",
+    "say": "stam-poh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "-mania"
+    ],
+    "g": 3
+   },
+   {
+    "w": "parkomania",
+    "pos": "noun",
+    "def": "A craze for making parks and gardens.",
+    "ex": "The duke's parkomania cost him his fortune in trees.",
+    "say": "par-koh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "plants",
+     "history",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "islomania",
+    "pos": "noun",
+    "def": "A love of islands.",
+    "ex": "Her islomania has taken her to Vancouver Island, Iceland and Zanzibar.",
+    "say": "y-loh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "travel",
+     "land",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dromomania",
+    "pos": "noun",
+    "def": "A strong urge to wander from place to place.",
+    "ex": "With his dromomania he never slept twice in the same town.",
+    "say": "drom-oh-MAY-nee-uh",
+    "note": "From the Greek word for running. Doctors in the 1800s thought that it was an illness.",
+    "themes": [
+     "travel",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "clinomania",
+    "pos": "noun",
+    "def": "A great wish to stay in bed.",
+    "ex": "On cold Monday mornings I suffer from clinomania.",
+    "say": "kly-noh-MAY-nee-uh",
+    "note": "From the Greek word for bed.",
+    "themes": [
+     "sleep",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ablutomania",
+    "pos": "noun",
+    "def": "A great urge to wash or bathe.",
+    "ex": "A bar of soap does not last long with his ablutomania.",
+    "say": "uh-bloo-toh-MAY-nee-uh",
+    "note": "From the Latin word for washing.",
+    "themes": [
+     "water",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hydromania",
+    "pos": "noun",
+    "def": "A great love of water.",
+    "ex": "Hydromania is common among otters and toddlers.",
+    "say": "hy-droh-MAY-nee-uh",
+    "note": "From the Greek word for water.",
+    "themes": [
+     "water",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hippomania",
+    "pos": "noun",
+    "def": "A great love of horses.",
+    "ex": "Her hippomania began on a small, grumpy pony.",
+    "say": "hip-oh-MAY-nee-uh",
+    "note": "From the Greek word for horse.",
+    "themes": [
+     "horses",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cynomania",
+    "pos": "noun",
+    "def": "A great love of dogs.",
+    "ex": "With his cynomania, he knew every dog in the park by name.",
+    "say": "sy-noh-MAY-nee-uh",
+    "note": "From the Greek word for dog.",
+    "themes": [
+     "dogs",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zoomania",
+    "pos": "noun",
+    "def": "A great love of animals.",
+    "ex": "Zoomania filled their house with rabbits, geckos and one goat.",
+    "say": "zoh-oh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "animals",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "logomania",
+    "pos": "noun",
+    "def": "A great love of words.",
+    "ex": "If you read dictionaries for fun, you have logomania.",
+    "say": "log-oh-MAY-nee-uh",
+    "note": "From the Greek word for word.",
+    "themes": [
+     "words",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "logolept",
+    "pos": "noun",
+    "def": "A person who is crazy about words.",
+    "ex": "The logolept clapped her hands at the word borborygmus.",
+    "say": "LOG-uh-lept",
+    "note": "From Greek words for word and seized.",
+    "themes": [
+     "words",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "onomatomania",
+    "pos": "noun",
+    "def": "Being stuck on one word that will not leave your mind.",
+    "ex": "Pumpernickel, pumpernickel: my onomatomania lasted all day.",
+    "say": "on-uh-mat-oh-MAY-nee-uh",
+    "note": "From the Greek word for name.",
+    "themes": [
+     "words",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "metromania",
+    "pos": "noun",
+    "def": "A great urge to write poems.",
+    "ex": "His metromania turned even the shopping list into rhyme.",
+    "say": "met-roh-MAY-nee-uh",
+    "note": "From the Greek word for measure, because poems have a beat you can count.",
+    "themes": [
+     "poetry",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "graphomania",
+    "pos": "noun",
+    "def": "A great urge to write and write.",
+    "ex": "Her graphomania used up a pencil a day.",
+    "say": "graf-oh-MAY-nee-uh",
+    "note": "From the Greek word for write.",
+    "themes": [
+     "writing",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cacoethes",
+    "pos": "noun",
+    "def": "A strong, bad habit or urge that is hard to stop.",
+    "ex": "He has a cacoethes for buying hats.",
+    "say": "kak-oh-EE-theez",
+    "note": "From Greek words for bad and habit.",
+    "themes": [
+     "character"
+    ],
+    "g": 9
+   },
+   {
+    "w": "typomania",
+    "pos": "noun",
+    "def": "A great love of letters and printing, or a great wish to see your own words in print.",
+    "ex": "Typomania makes her stop and stare at shop signs.",
+    "say": "ty-poh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "writing",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arithmomania",
+    "pos": "noun",
+    "def": "A strong urge to count everything.",
+    "ex": "In old stories, vampires have arithmomania and must stop to count spilled seeds.",
+    "say": "uh-rith-moh-MAY-nee-uh",
+    "note": "From the Greek word for number. In real life it can be part of an illness, OCD, that treatment helps.",
+    "themes": [
+     "numbers",
+     "-mania"
+    ],
+    "g": 8
+   },
+   {
+    "w": "opsomania",
+    "pos": "noun",
+    "def": "A longing for one special food.",
+    "ex": "It was opsomania: nothing but mango would do.",
+    "say": "op-soh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "food",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "oniomania",
+    "pos": "noun",
+    "def": "An urge to buy things that you do not need.",
+    "ex": "After the third blender we spoke gently about oniomania.",
+    "say": "oh-nee-oh-MAY-nee-uh",
+    "note": "From the Greek for for sale.",
+    "themes": [
+     "money",
+     "-mania"
+    ],
+    "g": 7
+   },
+   {
+    "w": "doromania",
+    "pos": "noun",
+    "def": "A great urge to give presents.",
+    "ex": "Thanks to Uncle Raj's doromania, we all have nine scarves.",
+    "say": "dor-oh-MAY-nee-uh",
+    "note": "From the Greek word for gift.",
+    "themes": [
+     "gifts",
+     "-mania"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plutomania",
+    "pos": "noun",
+    "def": "A great greed for money.",
+    "ex": "Plutomania had him counting coins at midnight.",
+    "say": "ploo-toh-MAY-nee-uh",
+    "note": "From the Greek word for wealth.",
+    "themes": [
+     "money",
+     "-mania"
+    ],
+    "g": 7
+   },
+   {
+    "w": "squandermania",
+    "pos": "noun",
+    "def": "A craze for wasting money, above all a government's money.",
+    "ex": "The newspaper called the golden bridge pure squandermania.",
+    "say": "skwon-der-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "money",
+     "government",
+     "-mania"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nostomania",
+    "pos": "noun",
+    "def": "A very strong wish to go home.",
+    "ex": "In her second week at camp, nostomania set in.",
+    "say": "nos-toh-MAY-nee-uh",
+    "note": "From the Greek word for a journey home, which is also in nostalgia.",
+    "themes": [
+     "home",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "eleutheromania",
+    "pos": "noun",
+    "def": "A burning wish for freedom.",
+    "ex": "The parrot's eleutheromania ended with an open window.",
+    "say": "ih-loo-ther-oh-MAY-nee-uh",
+    "note": "From the Greek word for freedom.",
+    "themes": [
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sophomania",
+    "pos": "noun",
+    "def": "The false belief that you are very wise.",
+    "ex": "It takes sophomania to correct the teacher, the coach and the dictionary.",
+    "say": "sof-oh-MAY-nee-uh",
+    "note": "From the Greek word for wise.",
+    "themes": [
+     "character",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mythomania",
+    "pos": "noun",
+    "def": "A strong urge to tell lies or to make life sound more exciting than it is.",
+    "ex": "We no longer believed his shark stories, or anything else from his mythomania.",
+    "say": "mith-oh-MAY-nee-uh",
+    "note": "From the Greek word for story.",
+    "themes": [
+     "character",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "ergomania",
+    "pos": "noun",
+    "def": "Being unable to stop working.",
+    "ex": "Even on the beach, her ergomania dug a perfect canal.",
+    "say": "ur-goh-MAY-nee-uh",
+    "note": "From the Greek word for work.",
+    "themes": [
+     "work",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "infomania",
+    "pos": "noun",
+    "def": "Checking messages and news so often that you cannot keep your mind on anything.",
+    "ex": "Put the phone in a drawer and your infomania will calm down.",
+    "say": "in-foh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "computers",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "decalcomania",
+    "pos": "noun",
+    "def": "Moving a picture from paper onto a plate, a wall or a toy by pressing or wetting it.",
+    "ex": "The model plane's stripes were done by decalcomania.",
+    "say": "dih-kal-kuh-MAY-nee-uh",
+    "note": "The short form is decal. It was a real craze in the 1800s.",
+    "themes": [
+     "art",
+     "-mania"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Anglomania",
+    "pos": "noun",
+    "def": "A great love of all things English.",
+    "ex": "His Anglomania demanded tea at four o'clock sharp.",
+    "say": "ang-gloh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "England",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Gallomania",
+    "pos": "noun",
+    "def": "A great love of all things French.",
+    "ex": "In her Gallomania, she named the cat Croissant.",
+    "say": "gal-oh-MAY-nee-uh",
+    "note": "From Gallia, the Latin name of old France.",
+    "themes": [
+     "France",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Italomania",
+    "pos": "noun",
+    "def": "A great love of all things Italian.",
+    "ex": "Their Italomania began with one perfect bowl of pasta.",
+    "say": "it-uh-loh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "Italy",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "xenomania",
+    "pos": "noun",
+    "def": "A great love of foreign people and things.",
+    "ex": "With her xenomania, she reads menus in eleven languages.",
+    "say": "zen-oh-MAY-nee-uh",
+    "note": "From the Greek word for stranger.",
+    "themes": [
+     "travel",
+     "-mania"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polemomania",
+    "pos": "noun",
+    "def": "A craze for war.",
+    "ex": "The old general's polemomania frightened his own soldiers.",
+    "say": "puh-lem-oh-MAY-nee-uh",
+    "note": "From the Greek word for war.",
+    "themes": [
+     "history",
+     "-mania"
+    ],
+    "g": 9
+   },
+   {
+    "w": "phillumeny",
+    "pos": "noun",
+    "def": "The hobby of collecting matchboxes and their labels.",
+    "ex": "Phillumeny is safest with the matches taken out.",
+    "say": "fih-LOO-muh-nee",
+    "note": "From Greek and Latin words for loving and light.",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cartophily",
+    "pos": "noun",
+    "def": "The hobby of collecting the small picture cards that once came in packets of cigarettes or tea.",
+    "ex": "His cartophily filled three albums with film stars and birds.",
+    "say": "kar-TOF-uh-lee",
+    "note": "",
+    "themes": [
+     "hobbies",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "notaphily",
+    "pos": "noun",
+    "def": "The hobby of collecting paper money.",
+    "ex": "In notaphily, a printing mistake is good news.",
+    "say": "noh-TAF-uh-lee",
+    "note": "",
+    "themes": [
+     "money",
+     "hobbies"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scripophily",
+    "pos": "noun",
+    "def": "The hobby of collecting old share papers (papers that prove you own part of a company).",
+    "ex": "A railway that was never built is a star of scripophily.",
+    "say": "skrih-POF-uh-lee",
+    "note": "",
+    "themes": [
+     "money",
+     "hobbies"
+    ],
+    "g": 9
+   },
+   {
+    "w": "exonumia",
+    "pos": "noun",
+    "def": "Things that look like coins but are not money, such as tokens and medals.",
+    "ex": "A box of old bus tokens started her on exonumia.",
+    "say": "ek-soh-NOO-mee-uh",
+    "note": "",
+    "themes": [
+     "money",
+     "hobbies"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tegestology",
+    "pos": "noun",
+    "def": "The hobby of collecting drink mats (the little mats under glasses).",
+    "ex": "For tegestology you need many friends and one big box.",
+    "say": "teg-es-TOL-uh-jee",
+    "note": "From the Latin word for a mat.",
+    "themes": [
+     "hobbies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sucrologist",
+    "pos": "noun",
+    "def": "A person who collects sugar packets.",
+    "ex": "The sucrologist never stirs before reading the label.",
+    "say": "soo-KROL-uh-jist",
+    "note": "",
+    "themes": [
+     "food",
+     "hobbies",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plangonologist",
+    "pos": "noun",
+    "def": "A person who collects dolls.",
+    "ex": "The plangonologist owns a wooden doll that is 200 years old.",
+    "say": "plang-guh-NOL-uh-jist",
+    "note": "From the Greek word for a wax doll.",
+    "themes": [
+     "toys",
+     "hobbies",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "grangerize",
+    "pos": "verb",
+    "def": "To add pictures to a book by cutting them out of other books.",
+    "ex": "Please do not grangerize the library's encyclopedia.",
+    "say": "GRAYN-jer-yz",
+    "note": "Named after James Granger, whose book of 1769 had blank pages for pictures.",
+    "themes": [
+     "books",
+     "hobbies"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bibliotaph",
+    "pos": "noun",
+    "def": "A person who hides books away and lets nobody read them.",
+    "ex": "The bibliotaph kept a first edition locked in a trunk.",
+    "say": "BIB-lee-oh-taf",
+    "note": "From Greek words for book and tomb.",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "esurient",
+    "pos": "adjective",
+    "def": "Very hungry or greedy.",
+    "ex": "Three esurient teenagers looked into the empty fridge.",
+    "say": "ih-SOOR-ee-unt",
+    "note": "",
+    "themes": [
+     "food",
+     "character"
+    ],
+    "g": 6
+   },
+   {
+    "w": "appetence",
+    "pos": "noun",
+    "def": "An old word for a strong wish or hunger.",
+    "ex": "He stared at the pie with silent appetence.",
+    "say": "AP-ih-tuns",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "perfervid",
+    "pos": "adjective",
+    "def": "Much too full of strong feeling.",
+    "ex": "The poet's perfervid letter ran to 40 pages.",
+    "say": "per-FUR-vid",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 10
+   },
+   {
+    "w": "maggot",
+    "pos": "noun",
+    "def": "Besides a baby fly, an old word for a strange idea that gets into your head.",
+    "ex": "He had a maggot in his brain about living in a windmill.",
+    "say": "MAG-ut",
+    "note": "Some old English dance tunes are called maggots too.",
+    "themes": [
+     "insects",
+     "thinking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "geophagy",
+    "pos": "noun",
+    "def": "Eating earth or clay, which many animals do, and some people too.",
+    "ex": "Parrots on river banks are known for their geophagy.",
+    "say": "jee-OF-uh-jee",
+    "note": "From Greek words for earth and eat.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "theomania",
+    "pos": "noun",
+    "def": "An old name for an illness in which a person believes that they are a god.",
+    "ex": "The asylum's records from 1850 list theomania beside sunstroke.",
+    "say": "thee-oh-MAY-nee-uh",
+    "note": "From the Greek word for god.",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 10
+   },
+   {
+    "w": "nymphomania",
+    "pos": "noun",
+    "def": "An old and unfair medical name for a very strong wish for sex in a woman.",
+    "ex": "Victorian doctors wrote nymphomania in the files of women who had done nothing wrong.",
+    "say": "nim-foh-MAY-nee-uh",
+    "note": "Doctors no longer use the word.",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "satyromania",
+    "pos": "noun",
+    "def": "An old medical name for a very strong wish for sex in a man.",
+    "ex": "The old textbook treats satyromania in a single line.",
+    "say": "sat-ih-roh-MAY-nee-uh",
+    "note": "From the satyrs, the wild goat-men of Greek myth.",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "erotomania",
+    "pos": "noun",
+    "def": "A rare illness in which a person is sure, wrongly, that somebody is in love with them.",
+    "ex": "Because of his erotomania, he believed that the newsreader was sending him signals.",
+    "say": "ih-rot-oh-MAY-nee-uh",
+    "note": "From the Greek word for love.",
+    "themes": [
+     "health",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "dipsomania",
+    "pos": "noun",
+    "def": "An old name for being unable to stop drinking alcohol.",
+    "ex": "In the 1800s a doctor might write dipsomania where we now say alcohol use disorder.",
+    "say": "dip-soh-MAY-nee-uh",
+    "note": "From the Greek word for thirst.",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "oenomania",
+    "pos": "noun",
+    "def": "A craving for wine that a person cannot control.",
+    "ex": "The Greeks blamed oenomania on the god of wine.",
+    "say": "ee-noh-MAY-nee-uh",
+    "note": "From the Greek word for wine.",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "opiomania",
+    "pos": "noun",
+    "def": "An old name for addiction to opium (a strong drug made from poppies).",
+    "ex": "The doctor's book of 1880 warns of opiomania among his own patients.",
+    "say": "oh-pee-oh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "morphinomania",
+    "pos": "noun",
+    "def": "An old name for addiction to morphine (a very strong painkiller).",
+    "ex": "After the war, many wounded soldiers suffered from morphinomania.",
+    "say": "mor-fee-noh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "narcomania",
+    "pos": "noun",
+    "def": "An old name for a craving for strong drugs that a person cannot control.",
+    "ex": "He was treated for narcomania with rest and sea air, which did little good.",
+    "say": "nar-koh-MAY-nee-uh",
+    "note": "",
+    "themes": [
+     "health",
+     "history",
+     "-mania"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "Wikipedia (facts in the notes)"
+ ],
+ "notes": "New collection, 27 December 2026. Every word has a grade (g). Real illnesses (mania, hypomania, kleptomania, pyromania, trichotillomania, OCD words, pica, hoarding, addiction) are explained calmly. Back from the left-out list with adult: true: nymphomania, satyromania, erotomania, dipsomania, opiomania, morphinomania, narcomania, oenomania. Left out for good: drapetomania (a racist false illness), and gephyromania, thalassomania, heliomania, uranomania, ornithomania, siderodromomania and others not found in an ordinary dictionary."
+}

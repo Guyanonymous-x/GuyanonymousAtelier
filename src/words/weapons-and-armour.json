@@ -1,0 +1,2485 @@
+{
+ "id": "weapons-and-armour",
+ "title": "Swords, Shields and Armour",
+ "shelf": "B",
+ "inspiredBy": "our own",
+ "intro": "Walk through the armour hall of a museum: swords and shields, helmets and gauntlets, longbows, cannons and siege engines (machines for attacking a castle), from every part of the world. These are words for looking, reading and storytelling. They come from history, and most of these things now hang quietly behind glass.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "sword",
+    "pos": "noun",
+    "def": "A long metal blade with a handle, carried by knights.",
+    "ex": "The knight in the story has a shiny sword.",
+    "say": "SORD",
+    "note": "The w is silent.",
+    "themes": [
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shield",
+    "pos": "noun",
+    "def": "A big flat piece of wood or metal held up for protection.",
+    "ex": "I made a shield out of cardboard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "armour",
+    "pos": "noun",
+    "def": "A metal suit that protects the body.",
+    "ex": "The suit of armour in the museum has a tiny door in its helmet.",
+    "say": "AR-mer",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "knight",
+    "pos": "noun",
+    "def": "A soldier in armour (a metal suit) who served a king long ago.",
+    "ex": "The knight rode a white horse.",
+    "say": "NYT",
+    "note": "The k is silent.",
+    "themes": [
+     "castles",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "helmet",
+    "pos": "noun",
+    "def": "A hard hat that protects the head.",
+    "ex": "I wear a helmet when I ride my bike.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "armour",
+     "safety"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bow",
+    "pos": "noun",
+    "def": "A bent stick with a string, used to shoot arrows.",
+    "ex": "Robin Hood carries a bow in every picture.",
+    "say": "BOH",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "arrow",
+    "pos": "noun",
+    "def": "A thin stick with a point at one end and feathers at the other, shot from a bow.",
+    "ex": "The arrow flew high over the tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "toy sword",
+    "pos": "noun",
+    "def": "A sword made for play, out of wood, foam or plastic.",
+    "ex": "My toy sword is made of foam and bends.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pirate sword",
+    "pos": "noun",
+    "def": "The short, curved sword of a pirate in stories.",
+    "ex": "The cook in the story cuts the cake with a pirate sword.",
+    "say": "",
+    "note": "Its real name is cutlass.",
+    "themes": [
+     "pirates"
+    ],
+    "g": 1
+   },
+   {
+    "w": "castle",
+    "pos": "noun",
+    "def": "A big, strong stone building where a king or lord lived.",
+    "ex": "The castle has four towers.",
+    "say": "KAS-ul",
+    "note": "The t is silent.",
+    "themes": [
+     "castles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "knight's horse",
+    "pos": "noun",
+    "def": "The big horse that a knight rode.",
+    "ex": "The knight's horse wore a blue blanket with stars.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "horses",
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "target",
+    "pos": "noun",
+    "def": "A round board with rings that you try to hit.",
+    "ex": "My beanbag hit the middle of the target.",
+    "say": "TAR-git",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "archer",
+    "pos": "noun",
+    "def": "A person who shoots arrows with a bow.",
+    "ex": "The archer stood very still before she let go.",
+    "say": "ARCH-er",
+    "note": "",
+    "themes": [
+     "people",
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "handle",
+    "pos": "noun",
+    "def": "The part of a thing that you hold.",
+    "ex": "The handle of the old sword is made of bone.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "sharp",
+    "pos": "adjective",
+    "def": "Having an edge or point that can cut.",
+    "ex": "Do not touch it, it is sharp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety"
+    ],
+    "g": 0
+   },
+   {
+    "w": "museum",
+    "pos": "noun",
+    "def": "A place where old and special things are kept for people to see.",
+    "ex": "At the museum we saw armour for a horse.",
+    "say": "myoo-ZEE-um",
+    "note": "",
+    "themes": [
+     "museum"
+    ],
+    "g": 0
+   },
+   {
+    "w": "guard",
+    "pos": "noun",
+    "def": "A person who watches over a place to keep it safe.",
+    "ex": "The guard at the palace gate never smiles.",
+    "say": "GARD",
+    "note": "",
+    "themes": [
+     "people",
+     "castles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dragon",
+    "pos": "noun",
+    "def": "A make-believe giant lizard with wings that breathes fire.",
+    "ex": "The dragon was afraid of the little knight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures"
+    ],
+    "g": 0
+   },
+   {
+    "w": "peace",
+    "pos": "noun",
+    "def": "A time with no fighting.",
+    "ex": "After the long war there was peace.",
+    "say": "PEES",
+    "note": "",
+    "themes": [
+     "peace"
+    ],
+    "g": 1
+   },
+   {
+    "w": "brave",
+    "pos": "adjective",
+    "def": "Not letting fear stop you.",
+    "ex": "The brave girl walked into the dark cave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "character"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cannon",
+    "pos": "noun",
+    "def": "A big, heavy gun on wheels that once fired iron balls.",
+    "ex": "Children climb on the old cannon in the park.",
+    "say": "KAN-un",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sling",
+    "pos": "noun",
+    "def": "A strap for throwing a stone.",
+    "ex": "In the Bible story, David has only a sling and five stones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "lance",
+    "pos": "noun",
+    "def": "A very long pole carried by a knight on horseback.",
+    "ex": "His lance was twice as long as his horse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spear",
+    "pos": "noun",
+    "def": "A long stick with a sharp point, used for hunting and in battle.",
+    "ex": "The hunter in the cave painting holds a spear.",
+    "say": "SPEER",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dagger",
+    "pos": "noun",
+    "def": "A short, pointed knife.",
+    "ex": "The dagger in the glass case has a gold handle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blade",
+    "pos": "noun",
+    "def": "The flat, sharp part of a sword or knife.",
+    "ex": "The smith put his mark on the blade.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "hilt",
+    "pos": "noun",
+    "def": "The handle end of a sword.",
+    "ex": "Two lions are carved on the hilt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "sheath",
+    "pos": "noun",
+    "def": "A cover for a blade.",
+    "ex": "She slid the knife back into its sheath.",
+    "say": "SHEETH",
+    "note": "",
+    "themes": [
+     "leather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scabbard",
+    "pos": "noun",
+    "def": "A long case for a sword.",
+    "ex": "The scabbard was covered in red velvet.",
+    "say": "SKAB-erd",
+    "note": "",
+    "themes": [
+     "leather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crossbow",
+    "pos": "noun",
+    "def": "A bow fixed across a wooden handle, fired by pulling a trigger.",
+    "ex": "The crossbow was slow to load.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "longbow",
+    "pos": "noun",
+    "def": "A tall bow, as long as the archer, used in England and Wales in the Middle Ages.",
+    "ex": "It took years to grow strong enough for the longbow.",
+    "say": "",
+    "note": "More than 130 of them were found in the Mary Rose, a warship that sank in 1545.",
+    "themes": [
+     "history",
+     "wood"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bowstring",
+    "pos": "noun",
+    "def": "The string of a bow.",
+    "ex": "She waxed the bowstring to keep out the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quiver",
+    "pos": "noun",
+    "def": "A long case for carrying arrows.",
+    "ex": "There was one arrow left in his quiver.",
+    "say": "KWIV-er",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "catapult",
+    "pos": "noun",
+    "def": "A machine that hurls big stones through the air.",
+    "ex": "We built a small catapult for marshmallows.",
+    "say": "KAT-uh-pult",
+    "note": "",
+    "themes": [
+     "machines",
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trebuchet",
+    "pos": "noun",
+    "def": "A huge machine that throws stones with a long swinging arm and a heavy weight.",
+    "ex": "The trebuchet was as tall as a house.",
+    "say": "TREB-yuh-shet",
+    "note": "",
+    "themes": [
+     "machines",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "battering ram",
+    "pos": "noun",
+    "def": "A heavy log swung again and again to break down a gate.",
+    "ex": "Twenty men carried the battering ram.",
+    "say": "",
+    "note": "It is named after the ram, a male sheep, which butts with its head.",
+    "themes": [
+     "machines",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "siege tower",
+    "pos": "noun",
+    "def": "A tall wooden tower on wheels, rolled up to a castle wall so that soldiers could climb over.",
+    "ex": "The siege tower got stuck in the mud.",
+    "say": "SEEJ",
+    "note": "",
+    "themes": [
+     "machines",
+     "castles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "siege",
+    "pos": "noun",
+    "def": "A time when an army surrounds a castle or town so that nobody can get in or out.",
+    "ex": "The siege lasted all winter.",
+    "say": "SEEJ",
+    "note": "",
+    "themes": [
+     "castles",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chain mail",
+    "pos": "noun",
+    "def": "Armour made of thousands of small metal rings linked together.",
+    "ex": "A shirt of chain mail weighs as much as a small child.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gauntlet",
+    "pos": "noun",
+    "def": "A glove made of metal plates, part of a suit of armour.",
+    "ex": "Each finger of the gauntlet can bend.",
+    "say": "GAWNT-lit",
+    "note": "To throw down the gauntlet is to dare someone to a contest.",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "visor",
+    "pos": "noun",
+    "def": "The front part of a helmet that moves up and down over the eyes.",
+    "ex": "He lifted his visor to take a breath.",
+    "say": "VY-zer",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "breastplate",
+    "pos": "noun",
+    "def": "The piece of armour that covers the chest.",
+    "ex": "The breastplate shone like a mirror.",
+    "say": "BREST-playt",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plate armour",
+    "pos": "noun",
+    "def": "Armour made of large, shaped pieces of metal.",
+    "ex": "A knight in good plate armour could run and even jump on a horse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 4
+   },
+   {
+    "w": "suit of armour",
+    "pos": "noun",
+    "def": "All the metal pieces that covered a knight from head to toe.",
+    "ex": "A suit of armour stands in the hall and scares the cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cutlass",
+    "pos": "noun",
+    "def": "A short, curved sword once carried by sailors.",
+    "ex": "The captain hung his cutlass over the stove.",
+    "say": "KUT-lus",
+    "note": "",
+    "themes": [
+     "pirates",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sabre",
+    "pos": "noun",
+    "def": "A sword with one sharp edge, often curved, carried by soldiers on horses.",
+    "ex": "The general pointed his sabre at the hill.",
+    "say": "SAY-ber",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "broadsword",
+    "pos": "noun",
+    "def": "A sword with a wide, straight blade.",
+    "ex": "It took both hands to lift the broadsword.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "katana",
+    "pos": "noun",
+    "def": "The long, gently curved sword of the samurai (warriors of old Japan).",
+    "ex": "The maker folded the steel of the katana many times.",
+    "say": "kuh-TAH-nuh",
+    "note": "",
+    "themes": [
+     "Japan",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "samurai",
+    "pos": "noun",
+    "def": "A warrior of old Japan.",
+    "ex": "The samurai wrote poems as well as he fought.",
+    "say": "SAM-uh-ry",
+    "note": "",
+    "themes": [
+     "Japan",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gladiator",
+    "pos": "noun",
+    "def": "A fighter in ancient Rome who fought in front of crowds.",
+    "ex": "The gladiator waved to the crowd before he went in.",
+    "say": "GLAD-ee-ay-ter",
+    "note": "From gladius, the Latin word for sword.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fencing",
+    "pos": "noun",
+    "def": "A sport in which two people in masks try to touch each other with thin, blunt swords.",
+    "ex": "In fencing you must be quick on your feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foil",
+    "pos": "noun",
+    "def": "The lightest of the three swords used in the sport of fencing.",
+    "ex": "The tip of a foil has a little button on it.",
+    "say": "FOYL",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "swordsmith",
+    "pos": "noun",
+    "def": "A person who makes swords.",
+    "ex": "The swordsmith worked by the colour of the glowing steel.",
+    "say": "SORD-smith",
+    "note": "",
+    "themes": [
+     "jobs",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "armourer",
+    "pos": "noun",
+    "def": "A person who makes or mends armour and weapons.",
+    "ex": "The armourer measured the king's knees.",
+    "say": "AR-mer-er",
+    "note": "",
+    "themes": [
+     "jobs",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "armoury",
+    "pos": "noun",
+    "def": "A room where armour and weapons are kept.",
+    "ex": "The armoury was locked with three keys.",
+    "say": "AR-mer-ee",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fletcher",
+    "pos": "noun",
+    "def": "A person who makes arrows.",
+    "ex": "The fletcher saved every good goose feather.",
+    "say": "FLECH-er",
+    "note": "From flèche, French for arrow. It is now a common family name.",
+    "themes": [
+     "jobs",
+     "names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bowyer",
+    "pos": "noun",
+    "def": "A person who makes bows.",
+    "ex": "The bowyer looked for a yew tree with a straight trunk.",
+    "say": "BOH-yer",
+    "note": "",
+    "themes": [
+     "jobs",
+     "names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "javelin",
+    "pos": "noun",
+    "def": "A light spear for throwing, now used in sports.",
+    "ex": "Her javelin flew half the length of the field.",
+    "say": "JAV-uh-lin",
+    "note": "",
+    "themes": [
+     "sports",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trident",
+    "pos": "noun",
+    "def": "A spear with three points.",
+    "ex": "The sea god Neptune carries a trident.",
+    "say": "TRY-dent",
+    "note": "From the Latin for three teeth.",
+    "themes": [
+     "myths",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mace",
+    "pos": "noun",
+    "def": "A heavy club with a metal head. Today a golden one is carried into Parliament as a sign of its power.",
+    "ex": "The mace lies on the table while the House of Commons is at work.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "government",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Excalibur",
+    "pos": "noun",
+    "def": "The magic sword of King Arthur.",
+    "ex": "In one story, a lady in a lake gives Excalibur to the king.",
+    "say": "ek-SKAL-ih-ber",
+    "note": "",
+    "themes": [
+     "stories",
+     "myths"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Viking helmet",
+    "pos": "noun",
+    "def": "A round iron cap worn by Vikings. Real ones had no horns.",
+    "ex": "The Viking helmet in Oslo has a guard for the eyes, like glasses.",
+    "say": "",
+    "note": "The horns were added by artists in the 1800s.",
+    "themes": [
+     "history",
+     "armour"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cannonball",
+    "pos": "noun",
+    "def": "A round iron ball shot from a cannon (a big old gun).",
+    "ex": "A cannonball is still stuck in the wall of the old fort.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "musket",
+    "pos": "noun",
+    "def": "A long gun that soldiers used before the rifle.",
+    "ex": "At the fort, a guide in a red coat showed us his musket.",
+    "say": "MUS-kit",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bolt",
+    "pos": "noun",
+    "def": "A short, thick arrow for a crossbow.",
+    "ex": "The bolt hit the oak door and stuck.",
+    "say": "BOHLT",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tilting",
+    "pos": "noun",
+    "def": "Another word for jousting: riding at each other with long poles, as a sport.",
+    "ex": "Rain stopped the tilting, and the knights went in to dinner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "castles"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "rapier",
+    "pos": "noun",
+    "def": "A long, thin sword for thrusting, worn by gentlemen in the 1500s and 1600s.",
+    "ex": "The actor learned to fight with a rapier for the play.",
+    "say": "RAY-pee-er",
+    "note": "",
+    "themes": [
+     "history",
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "claymore",
+    "pos": "noun",
+    "def": "A large sword from the Highlands of Scotland, held with two hands.",
+    "ex": "The claymore on the wall is longer than my little brother.",
+    "say": "KLAY-mor",
+    "note": "From the Gaelic for great sword.",
+    "themes": [
+     "Scotland",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scimitar",
+    "pos": "noun",
+    "def": "A sword with a deep curve, from the Middle East.",
+    "ex": "The silver scimitar has a poem written along the blade.",
+    "say": "SIM-ih-ter",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "épée",
+    "pos": "noun",
+    "def": "The heaviest of the three swords used in the sport of fencing.",
+    "ex": "With the épée you may touch any part of the body.",
+    "say": "EP-ay",
+    "note": "French for sword.",
+    "themes": [
+     "sports",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gladius",
+    "pos": "noun",
+    "def": "The short sword of the Roman foot soldier.",
+    "ex": "The gladius was hardly longer than his arm.",
+    "say": "GLAD-ee-us",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hoplite",
+    "pos": "noun",
+    "def": "A foot soldier of ancient Greece with a long spear and a round shield.",
+    "ex": "Each hoplite helped to cover the man on his left.",
+    "say": "HOP-lyt",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "musketeer",
+    "pos": "noun",
+    "def": "A soldier who carried a musket (a long old gun).",
+    "ex": "The best-known musketeer in books is d'Artagnan.",
+    "say": "mus-kuh-TEER",
+    "note": "",
+    "themes": [
+     "history",
+     "people",
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "flintlock",
+    "pos": "noun",
+    "def": "An old kind of gun, set off by a spark from a stone called flint.",
+    "ex": "The flintlock would not fire in the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "blunderbuss",
+    "pos": "noun",
+    "def": "An old short gun with a wide mouth like a trumpet.",
+    "ex": "A blunderbuss hung over the fireplace of the inn.",
+    "say": "BLUN-der-bus",
+    "note": "From the Dutch for thunder and gun.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bayonet",
+    "pos": "noun",
+    "def": "A blade that fits on the end of a gun.",
+    "ex": "The guards at the parade had a bayonet on each rifle.",
+    "say": "BAY-uh-nit",
+    "note": "Probably named after Bayonne, a town in France.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gorget",
+    "pos": "noun",
+    "def": "A piece of armour that covers the throat.",
+    "ex": "The gorget left red marks on his chin.",
+    "say": "GOR-jit",
+    "note": "From gorge, French for throat.",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cuirass",
+    "pos": "noun",
+    "def": "Armour for the chest and back, made to fit like a vest.",
+    "ex": "The Roman general's cuirass is shaped like a very strong chest.",
+    "say": "kwih-RAS",
+    "note": "From the French word for leather, because the first ones were leather.",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pauldron",
+    "pos": "noun",
+    "def": "A piece of armour that covers the shoulder.",
+    "ex": "One pauldron is bigger than the other, to leave room for the lance.",
+    "say": "PAWL-drun",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vambrace",
+    "pos": "noun",
+    "def": "A piece of armour for the lower arm.",
+    "ex": "He strapped on the left vambrace first.",
+    "say": "VAM-brays",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rerebrace",
+    "pos": "noun",
+    "def": "A piece of armour for the upper arm.",
+    "ex": "The rerebrace rubbed holes in his shirt.",
+    "say": "REER-brays",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "greave",
+    "pos": "noun",
+    "def": "A piece of armour that covers the shin.",
+    "ex": "A Greek vase shows a boy tying on a greave.",
+    "say": "GREEV",
+    "note": "",
+    "themes": [
+     "armour",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sabaton",
+    "pos": "noun",
+    "def": "A shoe made of metal plates, part of a suit of armour.",
+    "ex": "A sabaton clanks on every stair.",
+    "say": "SAB-uh-tun",
+    "note": "",
+    "themes": [
+     "armour",
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hauberk",
+    "pos": "noun",
+    "def": "A long shirt of chain mail (small metal rings linked together).",
+    "ex": "The hauberk was cleaned by rolling it in a barrel of sand.",
+    "say": "HAW-berk",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gambeson",
+    "pos": "noun",
+    "def": "A thick padded jacket worn under or instead of armour.",
+    "ex": "In winter he was glad of his gambeson.",
+    "say": "GAM-bih-sun",
+    "note": "",
+    "themes": [
+     "armour",
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "great helm",
+    "pos": "noun",
+    "def": "A big helmet shaped like a bucket, with a slit for the eyes.",
+    "ex": "Inside the great helm he could hear only his own breath.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "armour",
+     "castles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bascinet",
+    "pos": "noun",
+    "def": "A helmet with a pointed top, often with a visor that sticks out like a dog's nose.",
+    "ex": "The bascinet looked like a snout made of steel.",
+    "say": "BAS-ih-net",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sallet",
+    "pos": "noun",
+    "def": "A smooth helmet of the 1400s with a tail at the back to cover the neck.",
+    "ex": "A sallet sits on the head like a steel cap with a brim.",
+    "say": "SAL-it",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "morion",
+    "pos": "noun",
+    "def": "An open helmet with a curved brim and a high ridge on top, worn in Spain in the 1500s.",
+    "ex": "Every explorer in our old picture book wears a morion.",
+    "say": "MOR-ee-un",
+    "note": "",
+    "themes": [
+     "armour",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "buckler",
+    "pos": "noun",
+    "def": "A small round shield held in the fist.",
+    "ex": "The buckler was no bigger than a dinner plate.",
+    "say": "BUK-ler",
+    "note": "A swashbuckler was someone who made a loud noise by hitting one.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "targe",
+    "pos": "noun",
+    "def": "A round Scottish shield of wood covered with leather.",
+    "ex": "Brass nails made a star on the leather targe.",
+    "say": "TARJ",
+    "note": "The word target comes from it.",
+    "themes": [
+     "Scotland",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "testudo",
+    "pos": "noun",
+    "def": "A way for Roman soldiers to stand close together with their shields on all sides, like the shell of a tortoise.",
+    "ex": "Stones bounced off the testudo like hail off a roof.",
+    "say": "teh-STOO-doh",
+    "note": "Latin for tortoise.",
+    "themes": [
+     "history",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "phalanx",
+    "pos": "noun",
+    "def": "A block of soldiers standing shoulder to shoulder, with shields and long spears.",
+    "ex": "From the hill, the phalanx looked like a walking hedgehog.",
+    "say": "FAY-lanks",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "halberd",
+    "pos": "noun",
+    "def": "A long pole with an axe blade, a hook and a spike at the end.",
+    "ex": "A Swiss Guard still stands with a halberd outside the Pope's palace.",
+    "say": "HAL-berd",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pike",
+    "pos": "noun",
+    "def": "A very long spear carried by foot soldiers.",
+    "ex": "A pike could be as long as three tall men lying in a row.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quarterstaff",
+    "pos": "noun",
+    "def": "A strong wooden pole, taller than a person, held in two hands.",
+    "ex": "Robin Hood and Little John fight with a quarterstaff on a bridge.",
+    "say": "KWOR-ter-staf",
+    "note": "",
+    "themes": [
+     "stories",
+     "wood"
+    ],
+    "g": 5
+   },
+   {
+    "w": "flail",
+    "pos": "noun",
+    "def": "A tool for beating grain out of straw. A weapon on the same plan had a spiked ball on a chain.",
+    "ex": "The flail came from the farm before it came to the battlefield.",
+    "say": "FLAYL",
+    "note": "",
+    "themes": [
+     "farm",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "war hammer",
+    "pos": "noun",
+    "def": "A hammer on a long handle, made to dent armour.",
+    "ex": "The war hammer has a flat face on one side and a beak on the other.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ballista",
+    "pos": "noun",
+    "def": "An ancient machine like a giant crossbow that shot heavy bolts or stones.",
+    "ex": "The Romans could take a ballista apart and put it on a cart.",
+    "say": "buh-LIS-tuh",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mangonel",
+    "pos": "noun",
+    "def": "A war machine that threw stones from a kind of giant spoon.",
+    "ex": "The rope on the mangonel snapped with a bang.",
+    "say": "MANG-guh-nel",
+    "note": "",
+    "themes": [
+     "machines",
+     "castles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "onager",
+    "pos": "noun",
+    "def": "A Roman stone-throwing machine that kicked back when it was fired.",
+    "ex": "The onager jumped at every shot.",
+    "say": "ON-uh-jer",
+    "note": "Named after a wild ass, because of its kick.",
+    "themes": [
+     "machines",
+     "history",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "caltrop",
+    "pos": "noun",
+    "def": "A spiky piece of metal scattered on the ground to stop horses and soldiers.",
+    "ex": "However a caltrop falls, one point sticks up.",
+    "say": "KAL-trup",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "arsenal",
+    "pos": "noun",
+    "def": "A store of weapons, or the place where they are made.",
+    "ex": "The old arsenal is now a concert hall.",
+    "say": "AR-suh-nul",
+    "note": "It comes from an Arabic word for workshop, by way of Venice.",
+    "themes": [
+     "history",
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "artillery",
+    "pos": "noun",
+    "def": "Large guns that need a team to move and fire them, and the soldiers who use them.",
+    "ex": "He could not hear well after his years in the artillery.",
+    "say": "ar-TIL-uh-ree",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ammunition",
+    "pos": "noun",
+    "def": "The things that are fired from guns and other weapons.",
+    "ex": "The fort had plenty of flour but no ammunition.",
+    "say": "am-yuh-NISH-un",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "parry",
+    "pos": "verb",
+    "def": "To turn aside a blow.",
+    "ex": "She learned to parry before she learned to lunge.",
+    "say": "PAIR-ee",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 6
+   },
+   {
+    "w": "riposte",
+    "pos": "noun",
+    "def": "A quick thrust back after you have blocked a blow; also, a quick, clever answer.",
+    "ex": "His riposte came before I had even moved.",
+    "say": "rih-POST",
+    "note": "",
+    "themes": [
+     "sports",
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "en garde",
+    "pos": "phrase",
+    "def": "What fencers call before they start: be ready!",
+    "ex": "En garde, he cried, and waved his umbrella.",
+    "say": "ahn GARD",
+    "note": "French for on guard.",
+    "themes": [
+     "sports",
+     "France"
+    ],
+    "g": 5
+   },
+   {
+    "w": "touché",
+    "pos": "exclamation",
+    "def": "Said in fencing when you have been touched, and in talk when someone has made a good point against you.",
+    "ex": "Touché, said Dad, when I showed him his own messy desk.",
+    "say": "too-SHAY",
+    "note": "French for touched.",
+    "themes": [
+     "sports",
+     "sayings",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "naginata",
+    "pos": "noun",
+    "def": "A Japanese weapon with a curved blade on a long pole, now used in a sport too.",
+    "ex": "Her grandmother teaches naginata in Kyoto.",
+    "say": "nah-gih-NAH-tah",
+    "note": "Women of samurai families trained with it.",
+    "themes": [
+     "Japan",
+     "sports"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Mjölnir",
+    "pos": "noun",
+    "def": "The hammer of Thor, the Norse god of thunder.",
+    "ex": "However far he throws it, Mjölnir always comes back.",
+    "say": "MYOL-neer",
+    "note": "",
+    "themes": [
+     "Norse myths"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sword in the stone",
+    "pos": "noun",
+    "def": "The sword that only the true king could pull out, in the tales of King Arthur.",
+    "ex": "Every knight tried to pull the sword in the stone, but only the boy Arthur could do it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "truce",
+    "pos": "noun",
+    "def": "An agreement to stop fighting for a while.",
+    "ex": "During the truce, both sides played football in the snow.",
+    "say": "TROOS",
+    "note": "",
+    "themes": [
+     "peace"
+    ],
+    "g": 5
+   },
+   {
+    "w": "disarm",
+    "pos": "verb",
+    "def": "To take away or give up weapons.",
+    "ex": "Both countries agreed to disarm.",
+    "say": "dis-ARM",
+    "note": "A smile that makes an angry person friendly is called disarming.",
+    "themes": [
+     "peace"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ploughshare",
+    "pos": "noun",
+    "def": "The blade of a plough, which cuts the earth. Beating swords into ploughshares means turning from war to peace.",
+    "ex": "The statue shows a man hammering a sword into a ploughshare.",
+    "say": "PLOW-shair",
+    "note": "The words come from the Bible, and the statue stands at the United Nations in New York.",
+    "themes": [
+     "farm",
+     "peace"
+    ],
+    "g": 6
+   }
+  ],
+  "treasure": [
+   {
+    "w": "toxophilite",
+    "pos": "noun",
+    "def": "A lover of archery.",
+    "ex": "The toxophilite practises in the rain.",
+    "say": "tok-SOF-uh-lyt",
+    "note": "From Greek words for bow and loving.",
+    "themes": [
+     "sports",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "arbalest",
+    "pos": "noun",
+    "def": "A strong crossbow with a bow made of steel.",
+    "ex": "It took a small crank to pull back the string of the arbalest.",
+    "say": "AR-buh-list",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quarrel",
+    "pos": "noun",
+    "def": "Besides an argument, a short, square-headed arrow for a crossbow.",
+    "ex": "The quarrel went through the hat and into the door.",
+    "say": "KWOR-ul",
+    "note": "From the French word for square.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bodkin",
+    "pos": "noun",
+    "def": "A plain, narrow arrowhead; also a small dagger, or a thick blunt needle.",
+    "ex": "The bodkin had no barbs, only a long, thin point.",
+    "say": "BOD-kin",
+    "note": "",
+    "themes": [
+     "history",
+     "sewing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nock",
+    "pos": "noun",
+    "def": "The little slot at the end of an arrow where the string fits.",
+    "ex": "Turn the arrow until the string sits in the nock.",
+    "say": "NOK",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bracer",
+    "pos": "noun",
+    "def": "A leather guard for the arm that holds the bow.",
+    "ex": "Without a bracer, the string will sting your arm.",
+    "say": "BRAY-ser",
+    "note": "",
+    "themes": [
+     "sports",
+     "leather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pommel",
+    "pos": "noun",
+    "def": "The round knob at the end of a sword handle.",
+    "ex": "The pommel is a ball of clear crystal.",
+    "say": "PUM-ul",
+    "note": "From an old French word for a little apple.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quillon",
+    "pos": "noun",
+    "def": "One of the two arms of the cross-shaped guard on a sword.",
+    "ex": "One quillon is bent, as if someone had used it to open a jar.",
+    "say": "kee-YOHN",
+    "note": "",
+    "themes": [
+     "history",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ricasso",
+    "pos": "noun",
+    "def": "The part of a sword blade just above the handle, left unsharpened.",
+    "ex": "The maker stamped a tiny crown on the ricasso.",
+    "say": "rih-KAH-soh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "forte",
+    "pos": "noun",
+    "def": "The strong half of a sword blade, near the handle; also, the thing you do best.",
+    "ex": "He caught the blow on the forte of his blade.",
+    "say": "FOR-tay",
+    "note": "The weaker half is the foible, which now means a small weakness.",
+    "themes": [
+     "history",
+     "sports"
+    ],
+    "g": 6
+   },
+   {
+    "w": "foible",
+    "pos": "noun",
+    "def": "The weaker half of a sword blade, near the tip; also, a small, harmless weakness in a person.",
+    "ex": "Buying hats is his only foible.",
+    "say": "FOY-bul",
+    "note": "From an old French word for weak.",
+    "themes": [
+     "history",
+     "character"
+    ],
+    "g": 7
+   },
+   {
+    "w": "falchion",
+    "pos": "noun",
+    "def": "A short, broad sword with one sharp edge, a bit like a big kitchen knife.",
+    "ex": "Only a handful of old falchions are left, and one falchion is kept in Durham, in England.",
+    "say": "FAWL-chun",
+    "note": "From the Latin word for sickle.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "zweihander",
+    "pos": "noun",
+    "def": "A huge German sword that needs two hands.",
+    "ex": "The zweihander is as tall as the guard who stands beside it.",
+    "say": "TSVY-hen-der",
+    "note": "German for two-hander.",
+    "themes": [
+     "Germany",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "snickersnee",
+    "pos": "noun",
+    "def": "A large knife, or a fight with knives.",
+    "ex": "In the comic opera The Mikado, a man sings of his snickersnee.",
+    "say": "SNIK-er-snee",
+    "note": "From Dutch words for thrust and cut.",
+    "themes": [
+     "theatre"
+    ],
+    "g": 5
+   },
+   {
+    "w": "poniard",
+    "pos": "noun",
+    "def": "A small, thin dagger.",
+    "ex": "In the opera, the letter is pinned to the door with a poniard.",
+    "say": "PON-yerd",
+    "note": "From the French word for fist.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stiletto",
+    "pos": "noun",
+    "def": "A thin dagger with a needle point. The high, thin heel on a shoe is named after it.",
+    "ex": "The stiletto was hidden in the handle of her fan.",
+    "say": "stih-LET-oh",
+    "note": "Italian for little stylus (a pointed writing stick).",
+    "themes": [
+     "Italy",
+     "history",
+     "clothing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dirk",
+    "pos": "noun",
+    "def": "A long Scottish dagger.",
+    "ex": "The piper wears a dirk on his belt.",
+    "say": "DURK",
+    "note": "",
+    "themes": [
+     "Scotland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sgian-dubh",
+    "pos": "noun",
+    "def": "The small knife that is tucked into the top of the sock with Highland dress.",
+    "ex": "He cuts the haggis with his sgian-dubh.",
+    "say": "SKEE-un-DOO",
+    "note": "Gaelic for black knife.",
+    "themes": [
+     "Scotland",
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kukri",
+    "pos": "noun",
+    "def": "A knife with a bent blade, used by the Gurkhas (soldiers from Nepal) and on farms in Nepal.",
+    "ex": "A kukri will also chop wood and peel onions.",
+    "say": "KUUK-ree",
+    "note": "",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kris",
+    "pos": "noun",
+    "def": "A dagger from Indonesia, often with a wavy blade, handed down as a family treasure.",
+    "ex": "At the wedding the groom wears his grandfather's kris.",
+    "say": "KREES",
+    "note": "",
+    "themes": [
+     "world",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wakizashi",
+    "pos": "noun",
+    "def": "The shorter of the two swords worn by a samurai (a warrior of old Japan).",
+    "ex": "He left the long sword at the door but kept his wakizashi.",
+    "say": "wah-kee-ZAH-shee",
+    "note": "",
+    "themes": [
+     "Japan",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tsuba",
+    "pos": "noun",
+    "def": "The metal guard between the handle and the blade of a Japanese sword, often a small work of art.",
+    "ex": "On this tsuba, two geese fly past the moon.",
+    "say": "TSOO-bah",
+    "note": "",
+    "themes": [
+     "Japan",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kabuto",
+    "pos": "noun",
+    "def": "The helmet of a samurai (a warrior of old Japan).",
+    "ex": "His kabuto had golden horns shaped like the new moon.",
+    "say": "kah-BOO-toh",
+    "note": "",
+    "themes": [
+     "Japan",
+     "armour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "xiphos",
+    "pos": "noun",
+    "def": "A short, leaf-shaped sword of ancient Greece.",
+    "ex": "The xiphos hung under his left arm.",
+    "say": "ZY-fos",
+    "note": "The swordfish has it in its scientific name, Xiphias.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "shamshir",
+    "pos": "noun",
+    "def": "A Persian sword with a very deep curve.",
+    "ex": "The museum in Tehran has a shamshir with a handle of ivory.",
+    "say": "sham-SHEER",
+    "note": "",
+    "themes": [
+     "Persia",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chakram",
+    "pos": "noun",
+    "def": "A flat steel ring with a sharp outer edge, thrown by warriors in India.",
+    "ex": "Some warriors wore more than one chakram on a tall turban.",
+    "say": "CHUK-rum",
+    "note": "From the Sanskrit word for wheel.",
+    "themes": [
+     "India",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bolas",
+    "pos": "noun",
+    "def": "Cords with weights at the ends, thrown to tangle the legs of an animal.",
+    "ex": "The gaucho (a South American cowboy) brought down the calf with his bolas.",
+    "say": "BOH-lus",
+    "note": "From the Spanish word for balls.",
+    "themes": [
+     "world",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shuriken",
+    "pos": "noun",
+    "def": "A small throwing blade from Japan, sometimes in the shape of a star.",
+    "ex": "The film ninja never runs out of shuriken.",
+    "say": "SHUUR-ih-ken",
+    "note": "",
+    "themes": [
+     "Japan"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pilum",
+    "pos": "noun",
+    "def": "The heavy throwing spear of a Roman soldier.",
+    "ex": "Each soldier carried a pilum over his shoulder.",
+    "say": "PY-lum",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sarissa",
+    "pos": "noun",
+    "def": "The huge spear of the soldiers of Alexander the Great.",
+    "ex": "A sarissa was more than four metres long.",
+    "say": "suh-RIS-uh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "glaive",
+    "pos": "noun",
+    "def": "A long pole with a single-edged blade like a big knife.",
+    "ex": "The prince's guards each held a glaive with his crest.",
+    "say": "GLAYV",
+    "note": "In old poems it can also mean a sword.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "partisan",
+    "pos": "noun",
+    "def": "Besides a strong supporter, a spear with a broad head and two small wings.",
+    "ex": "A Yeoman of the Guard carries a partisan on state days.",
+    "say": "PAR-tih-zun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ranseur",
+    "pos": "noun",
+    "def": "A long spear with two curved side blades.",
+    "ex": "The ranseur looks like a fork with a very bossy middle.",
+    "say": "RAHN-sur",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "spontoon",
+    "pos": "noun",
+    "def": "A short pike (a kind of spear) once carried by officers.",
+    "ex": "The sergeant leaned on his spontoon and sighed.",
+    "say": "spon-TOON",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Lochaber axe",
+    "pos": "noun",
+    "def": "A Scottish axe on a long pole, with a hook at the back.",
+    "ex": "A Lochaber axe was as useful for climbing walls as for fighting.",
+    "say": "lok-AH-ber",
+    "note": "",
+    "themes": [
+     "Scotland",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "morning star",
+    "pos": "noun",
+    "def": "A club with a round head full of spikes.",
+    "ex": "The morning star looks like a chestnut on a stick.",
+    "say": "",
+    "note": "It is also a name for the planet Venus.",
+    "themes": [
+     "history",
+     "space"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arquebus",
+    "pos": "noun",
+    "def": "An early long gun, so heavy that it was often held up by a forked stick.",
+    "ex": "It took half a minute to load an arquebus.",
+    "say": "AR-kwih-bus",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "matchlock",
+    "pos": "noun",
+    "def": "An old gun that was set off by a slowly burning string.",
+    "ex": "On a windy night the matchlock gave him away with its little red glow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "culverin",
+    "pos": "noun",
+    "def": "A long, thin old cannon.",
+    "ex": "The culverin at Dover Castle is named Queen Elizabeth's Pocket Pistol.",
+    "say": "KUL-ver-in",
+    "note": "From the French word for grass snake.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bombard",
+    "pos": "noun",
+    "def": "A very large, early cannon that shot stone balls.",
+    "ex": "The bombard called Mons Meg sits on the wall of Edinburgh Castle.",
+    "say": "BOM-bard",
+    "note": "",
+    "themes": [
+     "history",
+     "Scotland"
+    ],
+    "g": 7
+   },
+   {
+    "w": "petard",
+    "pos": "noun",
+    "def": "A small bomb once used to blow open a gate. To be hoist with your own petard is to be caught in your own trap.",
+    "ex": "He was hoist with his own petard when he slipped on his own banana peel.",
+    "say": "puh-TARD",
+    "note": "Shakespeare used the saying in Hamlet.",
+    "themes": [
+     "history",
+     "Shakespeare"
+    ],
+    "g": 8
+   },
+   {
+    "w": "carronade",
+    "pos": "noun",
+    "def": "A short, heavy ship's cannon.",
+    "ex": "The carronade was made for ships that fought close together.",
+    "say": "kair-uh-NAYD",
+    "note": "Named after the ironworks at Carron, in Scotland.",
+    "themes": [
+     "boats",
+     "history",
+     "Scotland"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Greek fire",
+    "pos": "noun",
+    "def": "A secret weapon of the old Byzantine navy: a liquid that burned even on water.",
+    "ex": "The recipe for Greek fire was kept so secret that it was lost.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 7
+   },
+   {
+    "w": "barbute",
+    "pos": "noun",
+    "def": "An Italian helmet of the 1400s with a T-shaped opening for the eyes and mouth.",
+    "ex": "From the front, a barbute looks like an ancient Greek helmet.",
+    "say": "BAR-byoot",
+    "note": "",
+    "themes": [
+     "armour",
+     "Italy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "burgonet",
+    "pos": "noun",
+    "def": "A light helmet with a brim over the eyes and flaps for the cheeks.",
+    "ex": "The rider's burgonet was painted black to keep out rust.",
+    "say": "BUR-guh-net",
+    "note": "From Burgundy, a part of France.",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "armet",
+    "pos": "noun",
+    "def": "A helmet that closes all around the head, with doors for the cheeks.",
+    "ex": "The armet shut with a click.",
+    "say": "AR-met",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aventail",
+    "pos": "noun",
+    "def": "A curtain of chain mail (linked metal rings) that hangs from a helmet over the neck.",
+    "ex": "Snow collected in the links of his aventail.",
+    "say": "AV-un-tayl",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bevor",
+    "pos": "noun",
+    "def": "A piece of armour for the chin and lower face.",
+    "ex": "He pushed down the bevor to eat a pear.",
+    "say": "BEE-ver",
+    "note": "From an old French word for a baby's bib.",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "couter",
+    "pos": "noun",
+    "def": "A piece of armour that covers the elbow.",
+    "ex": "The couter is shaped like a small shell.",
+    "say": "KOO-ter",
+    "note": "From the old French word for elbow.",
+    "themes": [
+     "armour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "poleyn",
+    "pos": "noun",
+    "def": "A piece of armour that covers the knee.",
+    "ex": "He knelt, and the poleyn scraped on the stone floor.",
+    "say": "POH-layn",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cuisse",
+    "pos": "noun",
+    "def": "A piece of armour that covers the thigh.",
+    "ex": "A cuisse was tied to the belt so that it would not slide down.",
+    "say": "KWIS",
+    "note": "From the French word for thigh.",
+    "themes": [
+     "armour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tasset",
+    "pos": "noun",
+    "def": "A piece of armour that hangs from the waist to cover the top of the leg.",
+    "ex": "Each tasset swung when he walked.",
+    "say": "TAS-it",
+    "note": "",
+    "themes": [
+     "armour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "brigandine",
+    "pos": "noun",
+    "def": "A jacket with small steel plates riveted (pinned with metal) between layers of cloth.",
+    "ex": "From the outside, the brigandine looked like velvet with gold dots.",
+    "say": "BRIG-un-deen",
+    "note": "",
+    "themes": [
+     "armour",
+     "clothing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lamellar",
+    "pos": "adjective",
+    "def": "Of armour, made of many small plates laced together in rows.",
+    "ex": "The lamellar armour of a samurai was laced with silk.",
+    "say": "luh-MEL-er",
+    "note": "",
+    "themes": [
+     "armour",
+     "Japan"
+    ],
+    "g": 8
+   },
+   {
+    "w": "barding",
+    "pos": "noun",
+    "def": "Armour for a horse.",
+    "ex": "In full barding, the horse looked like a small castle.",
+    "say": "BAR-ding",
+    "note": "",
+    "themes": [
+     "armour",
+     "horses"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chamfron",
+    "pos": "noun",
+    "def": "A piece of armour for a horse's face.",
+    "ex": "The chamfron had a spike like a unicorn's horn.",
+    "say": "SHAM-frun",
+    "note": "",
+    "themes": [
+     "armour",
+     "horses"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crinet",
+    "pos": "noun",
+    "def": "Armour for a horse's neck.",
+    "ex": "The plates of the crinet slide over each other as the horse nods.",
+    "say": "KRIN-it",
+    "note": "",
+    "themes": [
+     "armour",
+     "horses"
+    ],
+    "g": 6
+   },
+   {
+    "w": "peytral",
+    "pos": "noun",
+    "def": "Armour for a horse's chest.",
+    "ex": "Bells hung from the edge of the peytral.",
+    "say": "PAY-trul",
+    "note": "",
+    "themes": [
+     "armour",
+     "horses"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scutum",
+    "pos": "noun",
+    "def": "The large, curved shield of a Roman soldier.",
+    "ex": "A scutum covered a man from chin to knee.",
+    "say": "SKYOO-tum",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pavise",
+    "pos": "noun",
+    "def": "A shield so big that a crossbowman could stand behind it to load.",
+    "ex": "Rain drummed on the painted pavise.",
+    "say": "PAV-is",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "umbo",
+    "pos": "noun",
+    "def": "The round metal bump in the middle of a shield, which protects the hand.",
+    "ex": "All that was left of the Viking's shield was the iron umbo.",
+    "say": "UM-boh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aegis",
+    "pos": "noun",
+    "def": "The shield or cloak of Zeus and Athena in Greek myth. Under the aegis of means protected or supported by.",
+    "ex": "The races are run under the aegis of the city.",
+    "say": "EE-jis",
+    "note": "",
+    "themes": [
+     "myths"
+    ],
+    "g": 8
+   },
+   {
+    "w": "panoply",
+    "pos": "noun",
+    "def": "A full suit of armour, or a splendid show of things.",
+    "ex": "The knight rode out in full panoply.",
+    "say": "PAN-uh-plee",
+    "note": "From Greek words for all and weapons.",
+    "themes": [
+     "armour",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "baldric",
+    "pos": "noun",
+    "def": "A belt worn over one shoulder to hold a sword or a horn.",
+    "ex": "A silver whistle hung from her baldric.",
+    "say": "BAWL-drik",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "byrnie",
+    "pos": "noun",
+    "def": "A very old word for a shirt of chain mail (linked metal rings).",
+    "ex": "In Beowulf, the hero's byrnie saves him under the water.",
+    "say": "BUR-nee",
+    "note": "",
+    "themes": [
+     "armour",
+     "Old English"
+    ],
+    "g": 6
+   },
+   {
+    "w": "seax",
+    "pos": "noun",
+    "def": "The long knife of the Saxons.",
+    "ex": "The seax was used at table and in battle.",
+    "say": "SAKS",
+    "note": "The Saxons may be named after it. Three of them are on the coat of arms of Essex, in England.",
+    "themes": [
+     "history",
+     "Old English"
+    ],
+    "g": 6
+   },
+   {
+    "w": "francisca",
+    "pos": "noun",
+    "def": "A throwing axe of the Franks, the people who gave France its name.",
+    "ex": "A rusty francisca turned up in the farmer's field.",
+    "say": "fran-SIS-kuh",
+    "note": "",
+    "themes": [
+     "history",
+     "France"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cataphract",
+    "pos": "noun",
+    "def": "A soldier in heavy armour on a horse in armour.",
+    "ex": "Against the sun, the cataphract looked like a statue of scales.",
+    "say": "KAT-uh-frakt",
+    "note": "",
+    "themes": [
+     "history",
+     "people",
+     "horses"
+    ],
+    "g": 8
+   },
+   {
+    "w": "retiarius",
+    "pos": "noun",
+    "def": "A Roman gladiator who fought with a net and a trident (a spear with three points).",
+    "ex": "The retiarius had no helmet, only quick feet.",
+    "say": "ree-tee-AIR-ee-us",
+    "note": "From the Latin word for net.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "halberdier",
+    "pos": "noun",
+    "def": "A guard or soldier with a halberd (an axe on a long pole).",
+    "ex": "A bored halberdier leaned on the palace door.",
+    "say": "hal-ber-DEER",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cuirassier",
+    "pos": "noun",
+    "def": "A horse soldier who wore a cuirass (armour for chest and back).",
+    "ex": "The cuirassier in the painting has a horsehair tail on his helmet.",
+    "say": "kweer-uh-SEER",
+    "note": "",
+    "themes": [
+     "history",
+     "people",
+     "horses"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hoplology",
+    "pos": "noun",
+    "def": "The study of how people fight and of the weapons they use.",
+    "ex": "She wrote a paper on Bronze Age swords for her hoplology course.",
+    "say": "hop-LOL-uh-jee",
+    "note": "From the Greek word for a tool or weapon.",
+    "themes": [
+     "science",
+     "-ology"
+    ],
+    "g": 7
+   },
+   {
+    "w": "xiphoid",
+    "pos": "adjective",
+    "def": "Shaped like a sword.",
+    "ex": "The iris has xiphoid leaves.",
+    "say": "ZIF-oyd",
+    "note": "From the Greek word for sword. The small tip at the bottom of your breastbone is called the xiphoid too.",
+    "themes": [
+     "shapes",
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ensiform",
+    "pos": "adjective",
+    "def": "Shaped like a sword blade.",
+    "ex": "Gladioli have stiff, ensiform leaves.",
+    "say": "EN-sih-form",
+    "note": "From the Latin word for sword.",
+    "themes": [
+     "shapes",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Durendal",
+    "pos": "noun",
+    "def": "The sword of the hero Roland in an old French poem.",
+    "ex": "Roland tried to break Durendal on a rock, but the rock broke.",
+    "say": "DOOR-un-dahl",
+    "note": "",
+    "themes": [
+     "stories",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Joyeuse",
+    "pos": "noun",
+    "def": "The sword of the emperor Charlemagne, whose name means joyful.",
+    "ex": "A sword called Joyeuse was used when French kings were crowned.",
+    "say": "zhwah-YUZ",
+    "note": "",
+    "themes": [
+     "stories",
+     "France",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Tizona",
+    "pos": "noun",
+    "def": "The sword of El Cid, a hero of Spain.",
+    "ex": "A blade said to be Tizona is shown in the city of Burgos.",
+    "say": "tee-THOH-nah",
+    "note": "",
+    "themes": [
+     "stories",
+     "Spain"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cheval de frise",
+    "pos": "noun",
+    "def": "A log with spikes on all sides, laid across a road to stop horses.",
+    "ex": "The road to the camp was closed by a cheval de frise.",
+    "say": "shuh-VAL duh FREEZ",
+    "note": "French for horse from Friesland, a place that had few horses.",
+    "themes": [
+     "history",
+     "France"
+    ],
+    "g": 8
+   },
+   {
+    "w": "misericorde",
+    "pos": "noun",
+    "def": "A long, thin dagger that knights used to end the life of a badly wounded man.",
+    "ex": "The misericorde in the case is as thin as a knitting needle.",
+    "say": "mih-ZAIR-ih-kord",
+    "note": "From the French word for mercy.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "coup de grâce",
+    "pos": "noun",
+    "def": "A last blow that ends the life of someone who is already badly hurt; also, any final, finishing act.",
+    "ex": "The rain was the coup de grâce for our picnic.",
+    "say": "koo duh GRAHSS",
+    "note": "French for blow of mercy.",
+    "themes": [
+     "history",
+     "France"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "garrotte",
+    "pos": "noun",
+    "def": "A cord or metal collar for strangling, once used in Spain to carry out death sentences.",
+    "ex": "The garrotte was last used in Spain in 1974.",
+    "say": "guh-ROT",
+    "note": "",
+    "themes": [
+     "history",
+     "Spain"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "Wikipedia (facts in the notes)"
+ ],
+ "notes": "New collection, 27 December 2026. Every word has a grade (g). Museum words are graded for what they are; only garrotte, coup de grâce and misericorde carry adult: true, because killing is their subject. No instructions. Left out: tomahawk, atlatl and boomerang (words from Indigenous languages), modern guns and bombs. Castle words stay in the castle list, except the ones that are armour or weapons themselves; these have the same grade and a new sentence."
+}

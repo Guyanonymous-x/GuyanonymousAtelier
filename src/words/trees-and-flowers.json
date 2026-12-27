@@ -548,7 +548,7 @@
     "def": "A small, cup-shaped flower that blooms in early spring, sometimes in the snow.",
     "ex": "One purple crocus came up by the front steps.",
     "say": "KROH-kus",
-    "note": "",
+    "note": "The autumn crocus looks much the same but is a different plant, and it is very poisonous.",
     "themes": [
      "plants"
     ],
@@ -661,7 +661,7 @@
     "def": "A climbing plant with shiny leaves that clings to walls and trees.",
     "ex": "The ivy covered the old library up to the roof.",
     "say": "",
-    "note": "Its berries are poisonous.",
+    "note": "Its leaves and berries are poisonous to eat, and its juice can give you a rash.",
     "themes": [
      "plants"
     ],
@@ -830,7 +830,7 @@
    {
     "w": "bulb",
     "pos": "noun",
-    "def": "A round root like an onion that a flower grows from.",
+    "def": "A round part like an onion, under the ground, that a flower such as a tulip grows from.",
     "ex": "Plant each tulip bulb in the fall with the pointed end up.",
     "say": "",
     "note": "",
@@ -1150,7 +1150,7 @@
     "def": "A round, white mushroom that puffs out a brown cloud when it is old.",
     "ex": "I poked the old puffball and it smoked.",
     "say": "",
-    "note": "",
+    "note": "Do not breathe in the dust: a lot of it can make you ill. Some very poisonous mushrooms look like small puffballs when they are young, so never eat one that you find.",
     "themes": [
      "plants"
     ],
@@ -1648,7 +1648,7 @@
     "def": "A poisonous plant with purple flowers and shiny black berries.",
     "ex": "The berries of deadly nightshade look sweet, but a few can kill.",
     "say": "",
-    "note": "Its other name, belladonna, is Italian for beautiful lady.",
+    "note": "All of it is poisonous. Its other name, belladonna, is Italian for beautiful lady.",
     "themes": [
      "plants"
     ],
@@ -1725,7 +1725,7 @@
     "def": "A tall plant with a row of pink or purple bells, each big enough for a fingertip.",
     "ex": "A bumblebee backed out of the foxglove.",
     "say": "",
-    "note": "All of it is poisonous, yet doctors make a heart medicine from it.",
+    "note": "All of it is poisonous, yet a heart medicine is made from foxgloves.",
     "themes": [
      "plants"
     ],
@@ -1749,7 +1749,7 @@
     "def": "An old name for the wild pansy, a small flower of purple, yellow and white.",
     "ex": "Heartsease grew between the stones of the old wall.",
     "say": "HARTS-eez",
-    "note": "People believed that a drink made from it could cure a broken heart.",
+    "note": "The name means a heart at rest. Long ago people put the flower in love charms.",
     "themes": [
      "plants",
      "old words"
@@ -1775,7 +1775,7 @@
     "def": "A blue garden flower that sits in a cloud of fine green threads.",
     "ex": "The love-in-a-mist seeded itself all along the path.",
     "say": "",
-    "note": "Its seeds can make you ill.",
+    "note": "Do not eat its seeds. The black seeds that bakers put on bread look like them but come from a cousin of this plant.",
     "themes": [
      "plants"
     ],
@@ -1799,7 +1799,7 @@
     "def": "A climbing wild plant whose fluffy white seeds cover the hedges in winter.",
     "ex": "Traveller's joy hung over the lane like smoke.",
     "say": "",
-    "note": "It is also called old man's beard. Its juice can sting the skin.",
+    "note": "It is also called old man's beard. Its juice can sting the skin, and it is poisonous to eat.",
     "themes": [
      "plants",
      "old words"
@@ -1812,7 +1812,7 @@
     "def": "A European woodland plant with one leaf like a hood and bright orange berries.",
     "ex": "The children found lords-and-ladies under the hedge and left it alone.",
     "say": "",
-    "note": "Its berries are poisonous.",
+    "note": "All of it is poisonous, and the bright berries can fool small children.",
     "themes": [
      "plants",
      "old words"
@@ -1838,7 +1838,7 @@
     "def": "An old name for the columbine, a flower that looks like a frilly hat.",
     "ex": "A bee crept right inside the granny's bonnet.",
     "say": "",
-    "note": "It can make you ill if you eat it.",
+    "note": "It is poisonous to eat, the seeds and roots most of all.",
     "themes": [
      "plants",
      "old words"
@@ -1877,7 +1877,7 @@
     "def": "An old name for the marsh marigold, a shiny yellow flower of wet places.",
     "ex": "The first kingcup of spring shone in the ditch.",
     "say": "",
-    "note": "It is poisonous to eat raw.",
+    "note": "It is poisonous to eat, and its juice can sting the skin.",
     "themes": [
      "plants",
      "old words"
@@ -1954,7 +1954,7 @@
     "def": "A tiny white wildflower that people once used to treat sore eyes.",
     "ex": "You must kneel down to see the eyebright in the grass.",
     "say": "",
-    "note": "",
+    "note": "This is history, not advice: never put a plant in your eye.",
     "themes": [
      "plants",
      "health",
@@ -1968,7 +1968,7 @@
     "def": "A spring plant with spotted leaves. People thought the spots looked like lungs, so they used it for coughs.",
     "ex": "The lungwort has pink flowers that turn blue.",
     "say": "LUNG-wurt",
-    "note": "Wort is an old word for a useful plant.",
+    "note": "Wort is an old word for a useful plant. This old cure is history, not advice.",
     "themes": [
      "plants",
      "health",

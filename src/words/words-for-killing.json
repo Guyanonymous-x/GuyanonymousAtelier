@@ -1,0 +1,1084 @@
+{
+ "id": "words-for-killing",
+ "title": "Words for Killing: the Ending -cide",
+ "shelf": "G",
+ "fullOnly": true,
+ "inspiredBy": "Phrontistery: Killers and Killing (-cide), for ideas only",
+ "intro": "The ending -cide comes from a Latin word for cut or kill. It is in the names of things that kill weeds, germs and insects, and in the words that law and history use when people are killed. The words are explained calmly, without details, because we need them to understand the news and the past.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "weedkiller",
+    "pos": "noun",
+    "def": "Something that is put on weeds to make them die.",
+    "ex": "Keep the dog off the grass where the weedkiller was used.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "garden",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "insecticide",
+    "pos": "noun",
+    "def": "Something that kills insects.",
+    "ex": "The farmer used no insecticide, because of the bees.",
+    "say": "in-SEK-tih-syd",
+    "note": "",
+    "themes": [
+     "insects",
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pesticide",
+    "pos": "noun",
+    "def": "A chemical used to kill insects or other pests on crops.",
+    "ex": "Wash the apple in case there is pesticide on the skin.",
+    "say": "PES-tih-syd",
+    "note": "",
+    "themes": [
+     "farm",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "herbicide",
+    "pos": "noun",
+    "def": "A chemical that kills unwanted plants such as weeds.",
+    "ex": "The town stopped using herbicide in its parks.",
+    "say": "UR-bih-syd",
+    "note": "From the Latin word for grass or plant.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "germicide",
+    "pos": "noun",
+    "def": "Something that kills germs.",
+    "ex": "The nurse wiped the table with a germicide.",
+    "say": "JUR-mih-syd",
+    "note": "",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fungicide",
+    "pos": "noun",
+    "def": "Something that kills fungus (mould, mildew and the like).",
+    "ex": "A fungicide kept the roses free of black spots.",
+    "say": "FUN-jih-syd",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 6
+   }
+  ],
+  "stretch": [
+   {
+    "w": "bactericide",
+    "pos": "noun",
+    "def": "Something that kills bacteria (one kind of germ).",
+    "ex": "Copper is a natural bactericide.",
+    "say": "bak-TEER-ih-syd",
+    "note": "",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "virucide",
+    "pos": "noun",
+    "def": "Something that destroys viruses (the smallest kind of germ).",
+    "ex": "The hospital tested a new virucide for door handles.",
+    "say": "VY-ruh-syd",
+    "note": "",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rodenticide",
+    "pos": "noun",
+    "def": "Poison for mice and rats.",
+    "ex": "Owls can fall ill when they eat a mouse full of rodenticide.",
+    "say": "roh-DEN-tih-syd",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "larvicide",
+    "pos": "noun",
+    "def": "Something that kills larvae (young insects), used above all against mosquitoes.",
+    "ex": "The city puts larvicide in ponds to stop West Nile virus.",
+    "say": "LAR-vih-syd",
+    "note": "",
+    "themes": [
+     "insects",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "miticide",
+    "pos": "noun",
+    "def": "Something that kills mites (tiny cousins of the spider).",
+    "ex": "The beekeeper used a miticide to save the hive.",
+    "say": "MY-tih-syd",
+    "note": "",
+    "themes": [
+     "insects",
+     "farm"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vermicide",
+    "pos": "noun",
+    "def": "A medicine that kills worms inside the body.",
+    "ex": "The vet gave the puppy a vermicide.",
+    "say": "VUR-mih-syd",
+    "note": "From the Latin word for worm.",
+    "themes": [
+     "health",
+     "animals"
+    ],
+    "g": 7
+   },
+   {
+    "w": "molluscicide",
+    "pos": "noun",
+    "def": "Something that kills slugs and snails.",
+    "ex": "A ring of eggshells is kinder to the garden than a molluscicide.",
+    "say": "muh-LUS-kih-syd",
+    "note": "",
+    "themes": [
+     "garden",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "piscicide",
+    "pos": "noun",
+    "def": "A chemical that kills fish, used to clear a lake of a kind that does not belong there.",
+    "ex": "The lake was closed while the piscicide did its work.",
+    "say": "PIS-ih-syd",
+    "note": "From the Latin word for fish.",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "verbicide",
+    "pos": "noun",
+    "def": "The killing of a word, by using it so badly or so often that it means nothing.",
+    "ex": "Calling every sandwich epic is verbicide.",
+    "say": "VUR-bih-syd",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stillicide",
+    "pos": "noun",
+    "def": "Water dripping from a roof. In old law, the right to let it drip on a neighbour's land.",
+    "ex": "We fell asleep to the slow stillicide of melting snow.",
+    "say": "STIL-ih-syd",
+    "note": "A false friend: this -cide comes from the Latin word for fall, not for kill.",
+    "themes": [
+     "water",
+     "law"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ecocide",
+    "pos": "noun",
+    "def": "Great and lasting harm to nature, done by people.",
+    "ex": "Some lawyers want ecocide to be a crime in every country.",
+    "say": "EE-koh-syd",
+    "note": "",
+    "themes": [
+     "environment",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "linguicide",
+    "pos": "noun",
+    "def": "The killing of a language, by forbidding it or keeping children from learning it.",
+    "ex": "Punishing children for speaking their own language at school was linguicide.",
+    "say": "LING-gwih-syd",
+    "note": "",
+    "themes": [
+     "languages",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "urbicide",
+    "pos": "noun",
+    "def": "The wrecking of a city on purpose, in war or by careless building.",
+    "ex": "The bombing of the old town was called urbicide.",
+    "say": "UR-bih-syd",
+    "note": "From the Latin word for city.",
+    "themes": [
+     "cities",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "domicide",
+    "pos": "noun",
+    "def": "The destruction of people's homes on purpose.",
+    "ex": "The report used the word domicide for what was done to the valley.",
+    "say": "DOM-ih-syd",
+    "note": "From the Latin word for home.",
+    "themes": [
+     "homes",
+     "history"
+    ],
+    "g": 10
+   }
+  ],
+  "expert": [
+   {
+    "w": "murder",
+    "pos": "noun",
+    "def": "The crime of killing a person on purpose.",
+    "ex": "The detective in the novel solves a murder on a train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "manslaughter",
+    "pos": "noun",
+    "def": "The crime of killing a person without having planned or meant to kill.",
+    "ex": "The driver was found guilty of manslaughter.",
+    "say": "MAN-slaw-ter",
+    "note": "",
+    "themes": [
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "homicide",
+    "pos": "noun",
+    "def": "The killing of one person by another. It is not always a crime.",
+    "ex": "The police treated the death as a homicide until they knew more.",
+    "say": "HOM-ih-syd",
+    "note": "From Latin words for human being and kill.",
+    "themes": [
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "self-defence",
+    "pos": "noun",
+    "def": "Protecting yourself from an attack. The law may excuse a person who had no other way to stay alive.",
+    "ex": "The judge accepted that she had acted in self-defence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "foul play",
+    "pos": "noun",
+    "def": "Violence or a crime behind a death.",
+    "ex": "The police said that there was no sign of foul play.",
+    "say": "",
+    "note": "In sport it simply means breaking the rules.",
+    "themes": [
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "fatality",
+    "pos": "noun",
+    "def": "A death in an accident, a disaster or a war.",
+    "ex": "The new crossing has not had a single fatality.",
+    "say": "fay-TAL-ih-tee",
+    "note": "",
+    "themes": [
+     "safety"
+    ],
+    "g": 8
+   },
+   {
+    "w": "casualty",
+    "pos": "noun",
+    "def": "A person hurt or killed in a war or an accident.",
+    "ex": "Each casualty was carried to the field hospital.",
+    "say": "KAZH-ul-tee",
+    "note": "",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "suicide",
+    "pos": "noun",
+    "def": "A person ending their own life.",
+    "ex": "Talking openly and kindly about suicide can help a person to stay safe.",
+    "say": "SOO-ih-syd",
+    "note": "Help is there for anyone who thinks about it or worries about someone. In Canada, call or text 9-8-8, day or night. In danger right now, call 9-1-1.",
+    "themes": [
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "euthanasia",
+    "pos": "noun",
+    "def": "Ending the life of a very sick person or animal, so that they do not suffer.",
+    "ex": "The vet explained euthanasia gently before the family said goodbye to their old dog.",
+    "say": "yoo-thuh-NAY-zhuh",
+    "note": "From Greek words for good and death. In Canada the law allows medical assistance in dying under strict rules.",
+    "themes": [
+     "health",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "assassin",
+    "pos": "noun",
+    "def": "A person who murders someone important, for money or for a cause.",
+    "ex": "The assassin of President Lincoln was an actor.",
+    "say": "uh-SAS-in",
+    "note": "From an Arabic nickname for members of a religious group in the time of the Crusades.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "assassination",
+    "pos": "noun",
+    "def": "The planned killing of a leader or another well-known person.",
+    "ex": "The assassination of Julius Caesar took place on March 15 in the year 44 BCE.",
+    "say": "uh-sas-ih-NAY-shun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "execution",
+    "pos": "noun",
+    "def": "The killing of a person as a punishment ordered by a court or a ruler.",
+    "ex": "The king signed the order for the execution.",
+    "say": "ek-sih-KYOO-shun",
+    "note": "",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "capital punishment",
+    "pos": "noun",
+    "def": "Punishing a crime by death.",
+    "ex": "Canada ended capital punishment for murder in 1976.",
+    "say": "",
+    "note": "Capital comes from the Latin word for head.",
+    "themes": [
+     "law",
+     "Canada"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "massacre",
+    "pos": "noun",
+    "def": "The killing of many people who cannot defend themselves.",
+    "ex": "A stone on the hill remembers the victims of the massacre.",
+    "say": "MAS-uh-ker",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bloodshed",
+    "pos": "noun",
+    "def": "The wounding and killing of people.",
+    "ex": "The two sides made peace to stop the bloodshed.",
+    "say": "BLUD-shed",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "carnage",
+    "pos": "noun",
+    "def": "The killing of a great many people.",
+    "ex": "The poet had seen the carnage of the war and could not forget it.",
+    "say": "KAR-nij",
+    "note": "From an old word for meat or flesh.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "genocide",
+    "pos": "noun",
+    "def": "Killing people in order to destroy a whole people, or part of it, because of who they are.",
+    "ex": "In Rwanda in 1994, about 100 days of genocide took hundreds of thousands of lives, most of them Tutsi.",
+    "say": "JEN-uh-syd",
+    "note": "The lawyer Raphael Lemkin made the word, from Greek genos, a people, and -cide. It first appeared in print in his book of 1944. It is a crime under international law.",
+    "themes": [
+     "history",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Holocaust",
+    "pos": "noun",
+    "def": "The murder of about six million Jews by Nazi Germany and its helpers, from 1941 to 1945.",
+    "ex": "Survivors of the Holocaust came to our town to tell what they had seen.",
+    "say": "HOL-uh-kawst",
+    "note": "In Hebrew it is called the Shoah, which means catastrophe. The Nazis also murdered Roma, disabled people and many others.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Holodomor",
+    "pos": "noun",
+    "def": "The famine (a time when people starve) in Soviet Ukraine in 1932 and 1933. It was caused by the government, and millions died.",
+    "ex": "On a Saturday in November, Ukrainian families in Canada light a candle for the victims of the Holodomor.",
+    "say": "hol-uh-duh-MOR",
+    "note": "From Ukrainian holod, hunger, and mor, death or plague. Canada calls it a genocide.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pogrom",
+    "pos": "noun",
+    "def": "A violent attack by a mob on a whole community, most often on Jews.",
+    "ex": "Her great-grandparents came to Winnipeg after a pogrom in Russia.",
+    "say": "POH-grum",
+    "note": "From Russian.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "ethnic cleansing",
+    "pos": "noun",
+    "def": "Driving a whole people from their homes by force and fear, often with killing.",
+    "ex": "The court heard how the ethnic cleansing of the valley was planned.",
+    "say": "",
+    "note": "The name came from those who did it, and it hides the truth: nothing about it is clean.",
+    "themes": [
+     "history",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "war crime",
+    "pos": "noun",
+    "def": "A cruel act that breaks the laws of war, such as killing prisoners.",
+    "ex": "To shoot at a hospital on purpose is a war crime.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "crime against humanity",
+    "pos": "noun",
+    "def": "A terrible crime that is part of a large attack on ordinary people.",
+    "ex": "Slavery is a crime against humanity.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cultural genocide",
+    "pos": "noun",
+    "def": "The destruction of a people's language, beliefs and way of life.",
+    "ex": "In 2015 the Truth and Reconciliation Commission of Canada wrote that the residential schools were part of a cultural genocide.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "lynching",
+    "pos": "noun",
+    "def": "The killing of a person by a mob, without a trial.",
+    "ex": "She wrote in her newspaper against lynching, although it put her own life at risk.",
+    "say": "LIN-ching",
+    "note": "In the United States most of the victims were Black people. The journalist Ida B. Wells fought it all her life.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "collateral damage",
+    "pos": "noun",
+    "def": "A cold army term for ordinary people killed, or homes destroyed, by accident in an attack on something else.",
+    "ex": "The general spoke of collateral damage; the reporter spoke of a family of five.",
+    "say": "kuh-LAT-er-ul",
+    "note": "",
+    "themes": [
+     "history",
+     "words"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "friendly fire",
+    "pos": "noun",
+    "def": "Shots or bombs that hit soldiers of your own side by mistake.",
+    "ex": "Four Canadian soldiers were killed by friendly fire in Afghanistan in 2002.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "regicide",
+    "pos": "noun",
+    "def": "The killing of a king or queen, or the person who does it.",
+    "ex": "Shakespeare's Macbeth is a play about a regicide.",
+    "say": "REJ-ih-syd",
+    "note": "From the Latin word for king.",
+    "themes": [
+     "history",
+     "Shakespeare"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "tyrannicide",
+    "pos": "noun",
+    "def": "The killing of a tyrant (a cruel ruler), or the person who does it.",
+    "ex": "The Greeks argued about whether tyrannicide could ever be right.",
+    "say": "tih-RAN-ih-syd",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "fratricide",
+    "pos": "noun",
+    "def": "The killing of one's own brother or sister.",
+    "ex": "The story of Cain and Abel is about a fratricide.",
+    "say": "FRAT-rih-syd",
+    "note": "From the Latin word for brother.",
+    "themes": [
+     "law",
+     "stories"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "patricide",
+    "pos": "noun",
+    "def": "The killing of one's own father.",
+    "ex": "In the Greek play, Oedipus commits patricide without knowing it.",
+    "say": "PAT-rih-syd",
+    "note": "From the Latin word for father.",
+    "themes": [
+     "law",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "matricide",
+    "pos": "noun",
+    "def": "The killing of one's own mother.",
+    "ex": "The crime of Orestes in the old play is matricide.",
+    "say": "MAT-rih-syd",
+    "note": "From the Latin word for mother.",
+    "themes": [
+     "law",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "infanticide",
+    "pos": "noun",
+    "def": "The killing of a baby.",
+    "ex": "In Canadian law, infanticide is a crime of its own, separate from murder.",
+    "say": "in-FAN-tih-syd",
+    "note": "",
+    "themes": [
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "femicide",
+    "pos": "noun",
+    "def": "The killing of a woman or girl because she is female.",
+    "ex": "On December 6, people across Canada light candles against femicide and other violence against women.",
+    "say": "FEM-ih-syd",
+    "note": "December 6 is the day of the attack at École Polytechnique in Montreal in 1989, in which 14 women were killed.",
+    "themes": [
+     "law",
+     "Canada"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "exterminate",
+    "pos": "verb",
+    "def": "To kill off completely.",
+    "ex": "The plan to exterminate the wolves was stopped just in time.",
+    "say": "ek-STUR-mih-nayt",
+    "note": "From the Latin for beyond the border: first it meant to drive out.",
+    "themes": [
+     "animals",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "decimate",
+    "pos": "verb",
+    "def": "To destroy a very large part of something.",
+    "ex": "An early frost can decimate the grape harvest.",
+    "say": "DES-ih-mayt",
+    "note": "In the Roman army it was a punishment that struck one man in every ten.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vendetta",
+    "pos": "noun",
+    "def": "A long fight between families, in which each wrong is paid back with another.",
+    "ex": "The vendetta went on long after anyone could say how it began.",
+    "say": "ven-DET-uh",
+    "note": "From the Italian word for revenge.",
+    "themes": [
+     "history",
+     "Italy"
+    ],
+    "g": 9
+   },
+   {
+    "w": "martyr",
+    "pos": "noun",
+    "def": "A person who dies or suffers rather than give up a belief.",
+    "ex": "The church is named after an early martyr.",
+    "say": "MAR-ter",
+    "note": "From the Greek word for witness.",
+    "themes": [
+     "religion",
+     "history"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "parricide",
+    "pos": "noun",
+    "def": "The killing of a parent or another close relative, or the person who does it.",
+    "ex": "Roman law had a special punishment for parricide.",
+    "say": "PAIR-ih-syd",
+    "note": "",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "sororicide",
+    "pos": "noun",
+    "def": "The killing of one's own sister.",
+    "ex": "The old ballad of the two sisters ends in sororicide.",
+    "say": "suh-ROR-ih-syd",
+    "note": "From the Latin word for sister.",
+    "themes": [
+     "law",
+     "music"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "filicide",
+    "pos": "noun",
+    "def": "The killing of one's own son or daughter.",
+    "ex": "The Greek play Medea turns on filicide.",
+    "say": "FIL-ih-syd",
+    "note": "From the Latin words for son and daughter.",
+    "themes": [
+     "law",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "uxoricide",
+    "pos": "noun",
+    "def": "The killing of one's own wife.",
+    "ex": "Othello is a tragedy of jealousy and uxoricide.",
+    "say": "uk-SOR-ih-syd",
+    "note": "From the Latin word for wife.",
+    "themes": [
+     "law",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "mariticide",
+    "pos": "noun",
+    "def": "The killing of one's own husband.",
+    "ex": "Clytemnestra is remembered for mariticide.",
+    "say": "muh-RIT-ih-syd",
+    "note": "From the Latin word for husband.",
+    "themes": [
+     "law",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "siblicide",
+    "pos": "noun",
+    "def": "The killing of a young animal by its brothers or sisters.",
+    "ex": "Siblicide is known among eagles and herons when there is too little food.",
+    "say": "SIB-lih-syd",
+    "note": "",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "senicide",
+    "pos": "noun",
+    "def": "The killing of old people.",
+    "ex": "The historian found no proof for the old tales of senicide.",
+    "say": "SEN-ih-syd",
+    "note": "From the Latin word for an old person.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "deicide",
+    "pos": "noun",
+    "def": "The killing of a god.",
+    "ex": "Many myths have a deicide in them, and often the god comes back.",
+    "say": "DEE-ih-syd",
+    "note": "From the Latin word for god. The false charge that Jews were guilty of it caused centuries of suffering.",
+    "themes": [
+     "religion",
+     "myths"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "democide",
+    "pos": "noun",
+    "def": "The killing of unarmed people by a government, most often its own people.",
+    "ex": "The book counts the victims of democide in the 20th century.",
+    "say": "DEM-uh-syd",
+    "note": "Made up by the scholar R. J. Rummel.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "omnicide",
+    "pos": "noun",
+    "def": "The killing of everyone, as nuclear war might do.",
+    "ex": "The scientists warned that such a war would be omnicide.",
+    "say": "OM-nih-syd",
+    "note": "From the Latin word for all.",
+    "themes": [
+     "history",
+     "science"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "giganticide",
+    "pos": "noun",
+    "def": "The killing of a giant, as in fairy tales.",
+    "ex": "Jack climbed down the beanstalk and got away with giganticide.",
+    "say": "jy-GAN-tih-syd",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vulpicide",
+    "pos": "noun",
+    "def": "The killing of a fox in a way other than hunting it with hounds, once thought very bad manners in England.",
+    "ex": "The squire never spoke to a man guilty of vulpicide.",
+    "say": "VUL-pih-syd",
+    "note": "From the Latin word for fox.",
+    "themes": [
+     "animals",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bane",
+    "pos": "noun",
+    "def": "Now, something that spoils your life. In Old English, it meant a killer.",
+    "ex": "Mosquitoes are the bane of our summer.",
+    "say": "BAYN",
+    "note": "It is still in the names of poisonous plants, such as wolfsbane.",
+    "themes": [
+     "plants",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "manqueller",
+    "pos": "noun",
+    "def": "A very old word for a murderer.",
+    "ex": "The law of the village drove the manqueller into the forest.",
+    "say": "MAN-kwel-er",
+    "note": "From man and quell, which once meant to kill.",
+    "themes": [
+     "law",
+     "Old English"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "wergild",
+    "pos": "noun",
+    "def": "In very old laws of northern Europe, money paid to the family of a person who was killed.",
+    "ex": "The wergild for a nobleman was far higher than for a farmer.",
+    "say": "WUR-gild",
+    "note": "From Old English words for man and payment.",
+    "themes": [
+     "law",
+     "history",
+     "Old English"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bloodwite",
+    "pos": "noun",
+    "def": "In Old English law, a fine for spilling blood.",
+    "ex": "The bloodwite went to the king, not to the wounded man.",
+    "say": "BLUD-wyt",
+    "note": "",
+    "themes": [
+     "law",
+     "Old English"
+    ],
+    "g": 9
+   },
+   {
+    "w": "deodand",
+    "pos": "noun",
+    "def": "In old English law, a thing that had caused a person's death, such as a cart, and so had to be given up to the king.",
+    "ex": "The runaway wagon was declared a deodand.",
+    "say": "DEE-uh-dand",
+    "note": "From the Latin for to be given to God. The law was ended in 1846.",
+    "themes": [
+     "law",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "hecatomb",
+    "pos": "noun",
+    "def": "In ancient Greece, a gift to the gods of 100 oxen; now, a very great number of deaths.",
+    "ex": "The poet called the battle a hecatomb.",
+    "say": "HEK-uh-tohm",
+    "note": "From Greek words for hundred and ox.",
+    "themes": [
+     "history",
+     "religion"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "quietus",
+    "pos": "noun",
+    "def": "A final end; in old books, death.",
+    "ex": "The letter gave the quietus to his plan.",
+    "say": "kwy-EE-tus",
+    "note": "It once meant that a debt was fully paid. Hamlet uses the word.",
+    "themes": [
+     "Shakespeare"
+    ],
+    "g": 10
+   },
+   {
+    "w": "defenestration",
+    "pos": "noun",
+    "def": "The act of throwing someone or something out of a window.",
+    "ex": "The defenestration of my alarm clock felt very good.",
+    "say": "dee-fen-ih-STRAY-shun",
+    "note": "It became known through Prague, where in 1618 two governors and a clerk were thrown out and lived.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "internecine",
+    "pos": "adjective",
+    "def": "Of a fight, inside one group, and harmful to everyone in it.",
+    "ex": "Internecine quarrels broke up the band.",
+    "say": "in-ter-NES-een",
+    "note": "In Latin it meant fought to the death.",
+    "themes": [
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "extirpate",
+    "pos": "verb",
+    "def": "To destroy completely, down to the roots. When an animal is extirpated, it is gone from one place but lives on elsewhere.",
+    "ex": "Fur hunters managed to extirpate the sea otter from the coast of British Columbia, but today it is back.",
+    "say": "EK-ster-payt",
+    "note": "From the Latin for a tree stump or root.",
+    "themes": [
+     "animals",
+     "Canada"
+    ],
+    "g": 9
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "Wikipedia (facts in the notes)",
+  "988.ca (Suicide Crisis Helpline, Canada)"
+ ],
+ "notes": "New collection, 27 December 2026, meant for the full version. Words about the killing of people or of animals carry adult: true; words about weeds, germs and insects, and a few that are only pictures (verbicide, linguicide, urbicide, domicide, stillicide), are graded. No methods and no details. The entry suicide follows safe-messaging advice (no method, no blame, where to find help); the 9-8-8 facts were read on 988.ca on 27 December 2026 and must be read again before each release. Left out: famicide, papicide, episcopicide and other joke words, names for hunting, and slurs."
+}

@@ -1,0 +1,2607 @@
+{
+ "id": "drink-and-revelry",
+ "title": "Drinks, Parties and Feasts",
+ "shelf": "G",
+ "fullOnly": true,
+ "inspiredBy": "our own",
+ "intro": "Pour the lemonade, light the candles and turn up the music. Here are words for parties and feasts, for drinks hot and cold, and for the cups, jugs and barrels that hold them. Old inns and old customs are here too. A good party needs friends and food; it does not need anything stronger.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "party",
+    "pos": "noun",
+    "def": "A time when people meet to have fun together.",
+    "ex": "We played games at the party.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 0
+   },
+   {
+    "w": "birthday",
+    "pos": "noun",
+    "def": "The day you were born, and the same day every year after.",
+    "ex": "My birthday is in March.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cake",
+    "pos": "noun",
+    "def": "A sweet, soft food baked for special days.",
+    "ex": "There were six candles on my cake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "balloon",
+    "pos": "noun",
+    "def": "A bag of thin rubber that you fill with air.",
+    "ex": "My balloon flew up to the ceiling.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 0
+   },
+   {
+    "w": "candle",
+    "pos": "noun",
+    "def": "A stick of wax with a string inside that burns to give light.",
+    "ex": "Blow out the candle and make a wish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 0
+   },
+   {
+    "w": "treat",
+    "pos": "noun",
+    "def": "Something nice that you do not get every day.",
+    "ex": "Popcorn is my favourite treat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cup",
+    "pos": "noun",
+    "def": "A small thing to drink from.",
+    "ex": "The baby holds her cup with two hands.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mug",
+    "pos": "noun",
+    "def": "A big cup with a handle.",
+    "ex": "Dad's mug has a fish on it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "straw",
+    "pos": "noun",
+    "def": "A thin tube to drink through.",
+    "ex": "My straw makes a funny noise at the end.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "thirsty",
+    "pos": "adjective",
+    "def": "Needing a drink.",
+    "ex": "I am thirsty after running.",
+    "say": "THUR-stee",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sip",
+    "pos": "noun",
+    "def": "A very small drink.",
+    "ex": "Take a sip, it is hot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 0
+   },
+   {
+    "w": "gulp",
+    "pos": "verb",
+    "def": "To swallow a lot at once.",
+    "ex": "Do not gulp your milk!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "juice",
+    "pos": "noun",
+    "def": "The drink you get from squeezing fruit.",
+    "ex": "I had apple juice with my lunch.",
+    "say": "JOOS",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lemonade",
+    "pos": "noun",
+    "def": "A drink made of lemons, water and sugar.",
+    "ex": "We sold lemonade on the sidewalk.",
+    "say": "lem-uh-NAYD",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hot chocolate",
+    "pos": "noun",
+    "def": "A warm, sweet drink made with cocoa.",
+    "ex": "After skating we had hot chocolate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "milkshake",
+    "pos": "noun",
+    "def": "Cold milk and ice cream mixed until it is thick.",
+    "ex": "My milkshake is so thick that the straw stands up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "smoothie",
+    "pos": "noun",
+    "def": "A thick drink made of blended fruit.",
+    "ex": "We put blueberries in the smoothie.",
+    "say": "SMOO-thee",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fizzy",
+    "pos": "adjective",
+    "def": "Full of tiny bubbles.",
+    "ex": "The fizzy water tickled my nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "picnic",
+    "pos": "noun",
+    "def": "A meal you eat outside.",
+    "ex": "Ants came to our picnic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tea party",
+    "pos": "noun",
+    "def": "A small party with tea and little things to eat.",
+    "ex": "My bear and I had a tea party.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "guest",
+    "pos": "noun",
+    "def": "A person you have asked to come to your home or party.",
+    "ex": "Every guest got a paper hat.",
+    "say": "GEST",
+    "note": "",
+    "themes": [
+     "parties",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "invitation",
+    "pos": "noun",
+    "def": "A card or message that asks you to come.",
+    "ex": "I drew a rocket on the invitation.",
+    "say": "in-vih-TAY-shun",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 1
+   },
+   {
+    "w": "feast",
+    "pos": "noun",
+    "def": "A big, special meal with lots of food.",
+    "ex": "We had a feast with corn, beans and pie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "piñata",
+    "pos": "noun",
+    "def": "A bright paper animal full of candy. Children hit it with a stick until it breaks.",
+    "ex": "The piñata was a purple donkey.",
+    "say": "peen-YAH-tuh",
+    "note": "A party custom loved in Mexico.",
+    "themes": [
+     "parties",
+     "Mexico"
+    ],
+    "g": 2
+   },
+   {
+    "w": "celebrate",
+    "pos": "verb",
+    "def": "To do something fun because of a happy day or good news.",
+    "ex": "We celebrate Grandpa's birthday with pancakes.",
+    "say": "SEL-uh-brayt",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 1
+   },
+   {
+    "w": "surprise party",
+    "pos": "noun",
+    "def": "A party that is kept secret from the person it is for.",
+    "ex": "We hid behind the sofa for the surprise party.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 1
+   },
+   {
+    "w": "streamer",
+    "pos": "noun",
+    "def": "A long strip of coloured paper hung up for a party.",
+    "ex": "A red streamer got caught in the fan.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "celebration",
+    "pos": "noun",
+    "def": "A happy event to mark a special day.",
+    "ex": "The whole street came to the celebration.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "host",
+    "pos": "noun",
+    "def": "The person who gives a party and looks after the guests.",
+    "ex": "Our host met us at the door in an apron.",
+    "say": "HOHST",
+    "note": "",
+    "themes": [
+     "parties",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "potluck",
+    "pos": "noun",
+    "def": "A meal where every guest brings a dish to share.",
+    "ex": "Five people brought beans to the potluck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "housewarming",
+    "pos": "noun",
+    "def": "A party to celebrate a new home.",
+    "ex": "We brought a plant to the housewarming.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "costume party",
+    "pos": "noun",
+    "def": "A party where everyone dresses up as someone else.",
+    "ex": "At the costume party I was a lighthouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "masquerade",
+    "pos": "noun",
+    "def": "A party or dance where people wear masks.",
+    "ex": "Nobody knew her at the masquerade.",
+    "say": "mas-kuh-RAYD",
+    "note": "From the same root as mask.",
+    "themes": [
+     "parties",
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "carnival",
+    "pos": "noun",
+    "def": "A big street party with music, costumes and rides.",
+    "ex": "At the winter carnival in Quebec City there is a palace of ice.",
+    "say": "KAR-nih-vul",
+    "note": "",
+    "themes": [
+     "parties",
+     "Canada",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "festival",
+    "pos": "noun",
+    "def": "A day or a few days of music, food or thanks, often every year.",
+    "ex": "Our town has a blueberry festival.",
+    "say": "FES-tih-vul",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jamboree",
+    "pos": "noun",
+    "def": "A big, noisy, happy meeting, often of Scouts or Guides.",
+    "ex": "Tents covered the field at the jamboree.",
+    "say": "jam-buh-REE",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hoedown",
+    "pos": "noun",
+    "def": "A lively party with square dancing.",
+    "ex": "My boots hurt after the hoedown.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hootenanny",
+    "pos": "noun",
+    "def": "A party where people sing folk songs together.",
+    "ex": "Bring your banjo to the hootenanny.",
+    "say": "HOOT-uh-nan-ee",
+    "note": "",
+    "themes": [
+     "parties",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shindig",
+    "pos": "noun",
+    "def": "A noisy party.",
+    "ex": "They held a shindig in the barn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ceilidh",
+    "pos": "noun",
+    "def": "A party with Scottish or Irish music, dancing and stories.",
+    "ex": "We went to a ceilidh in Cape Breton and danced all night.",
+    "say": "KAY-lee",
+    "note": "Gaelic for a visit.",
+    "themes": [
+     "parties",
+     "music",
+     "Scotland",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kitchen party",
+    "pos": "noun",
+    "def": "In the Maritimes and Newfoundland, an evening of songs and fiddle tunes in somebody's kitchen.",
+    "ex": "Every kitchen party ends with a waltz.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "music",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sugar shack",
+    "pos": "noun",
+    "def": "A cabin where maple sap is boiled into syrup, and where people eat and dance in spring.",
+    "ex": "At the sugar shack we ate taffy off the snow.",
+    "say": "",
+    "note": "In French it is a cabane à sucre.",
+    "themes": [
+     "food",
+     "Canada",
+     "spring"
+    ],
+    "g": 2
+   },
+   {
+    "w": "banquet",
+    "pos": "noun",
+    "def": "A very grand meal for many guests.",
+    "ex": "The banquet had nine courses and one long speech.",
+    "say": "BANG-kwit",
+    "note": "",
+    "themes": [
+     "food",
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "toast",
+    "pos": "noun",
+    "def": "Besides warm brown bread, a few kind words before everyone lifts a glass.",
+    "ex": "Uncle Lev made a toast to the new parents.",
+    "say": "",
+    "note": "People once dropped a piece of spiced toast into the cup.",
+    "themes": [
+     "parties",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cheers",
+    "pos": "exclamation",
+    "def": "What people say when they lift their glasses.",
+    "ex": "Cheers! they said, and clinked their mugs of cider.",
+    "say": "",
+    "note": "In Britain it also means thank you.",
+    "themes": [
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "root beer",
+    "pos": "noun",
+    "def": "A sweet, dark, fizzy drink with no alcohol.",
+    "ex": "I put a scoop of ice cream in my root beer.",
+    "say": "",
+    "note": "It was first made from the roots of plants such as sassafras.",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ginger ale",
+    "pos": "noun",
+    "def": "A pale, fizzy drink that tastes of ginger.",
+    "ex": "Mom gives me ginger ale when my tummy hurts.",
+    "say": "JIN-jer AYL",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spruce beer",
+    "pos": "noun",
+    "def": "A drink made with the needles or buds of the spruce tree. In Quebec it is a sweet, fizzy soft drink.",
+    "ex": "Spruce beer tastes like a Christmas tree with sugar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks",
+     "Canada",
+     "trees"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cider",
+    "pos": "noun",
+    "def": "The juice of pressed apples. In some countries, and in some bottles here, it has alcohol in it.",
+    "ex": "We drank warm cider after picking apples.",
+    "say": "SY-der",
+    "note": "",
+    "themes": [
+     "drinks",
+     "fall"
+    ],
+    "g": 3
+   },
+   {
+    "w": "punch",
+    "pos": "noun",
+    "def": "A drink of mixed fruit juices, served in a big bowl.",
+    "ex": "There were slices of orange in the punch.",
+    "say": "",
+    "note": "Punch for adults may have alcohol in it.",
+    "themes": [
+     "drinks",
+     "parties"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eggnog",
+    "pos": "noun",
+    "def": "A thick, sweet drink of milk, eggs and nutmeg for the winter holidays.",
+    "ex": "Eggnog leaves a white moustache.",
+    "say": "EG-nog",
+    "note": "",
+    "themes": [
+     "drinks",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cocoa",
+    "pos": "noun",
+    "def": "A brown powder made from cacao beans, and the hot drink you make with it.",
+    "ex": "Stir the cocoa so there are no lumps.",
+    "say": "KOH-koh",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lassi",
+    "pos": "noun",
+    "def": "A cool yogurt drink from India, often made with mango.",
+    "ex": "A mango lassi puts out the fire of a hot curry.",
+    "say": "LUH-see",
+    "note": "",
+    "themes": [
+     "drinks",
+     "India"
+    ],
+    "g": 3
+   },
+   {
+    "w": "horchata",
+    "pos": "noun",
+    "def": "A sweet, milky-white drink from Spain and Mexico, made of nuts, seeds or rice.",
+    "ex": "He bought a cup of cold horchata at the market.",
+    "say": "or-CHAH-tuh",
+    "note": "",
+    "themes": [
+     "drinks",
+     "Mexico",
+     "Spain"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mocktail",
+    "pos": "noun",
+    "def": "A mixed drink that looks like a cocktail (a mixed drink with alcohol) but has no alcohol.",
+    "ex": "My mocktail had a cherry and a paper umbrella.",
+    "say": "MOK-tayl",
+    "note": "Made from mock and cocktail.",
+    "themes": [
+     "drinks",
+     "parties"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kombucha",
+    "pos": "noun",
+    "def": "A fizzy, slightly sour drink of tea that has fermented (been changed by tiny living things).",
+    "ex": "Her kombucha grows on the kitchen counter in a big jar.",
+    "say": "kom-BOO-chuh",
+    "note": "",
+    "themes": [
+     "drinks",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cordial",
+    "pos": "noun",
+    "def": "A sweet fruit syrup to mix with water. As a describing word, warm and friendly.",
+    "ex": "We made cordial from elderflowers.",
+    "say": "KOR-dee-ul",
+    "note": "From the Latin word for heart.",
+    "themes": [
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pitcher",
+    "pos": "noun",
+    "def": "A jug with a handle and a lip for pouring.",
+    "ex": "Fill the pitcher with ice water.",
+    "say": "PICH-er",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 1
+   },
+   {
+    "w": "goblet",
+    "pos": "noun",
+    "def": "A cup with a stem and a base, often made of metal.",
+    "ex": "The actor drank grape juice from a golden goblet.",
+    "say": "GOB-lit",
+    "note": "",
+    "themes": [
+     "castles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "barrel",
+    "pos": "noun",
+    "def": "A big round wooden container with flat ends.",
+    "ex": "Rain ran off the roof into the barrel.",
+    "say": "BAIR-ul",
+    "note": "",
+    "themes": [
+     "wood"
+    ],
+    "g": 2
+   },
+   {
+    "w": "inn",
+    "pos": "noun",
+    "def": "A small hotel, above all in old times or in the country.",
+    "ex": "The coach stopped at the inn for fresh horses.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tavern",
+    "pos": "noun",
+    "def": "An old word for a place where people went to eat, drink and hear the news.",
+    "ex": "The pirates met in the tavern by the harbour.",
+    "say": "TAV-ern",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cooper",
+    "pos": "noun",
+    "def": "A person who makes barrels.",
+    "ex": "The cooper bent each strip of wood over a small fire.",
+    "say": "KOO-per",
+    "note": "It is now a common family name.",
+    "themes": [
+     "jobs",
+     "names",
+     "wood"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quench",
+    "pos": "verb",
+    "def": "To put an end to thirst, or to a fire.",
+    "ex": "Only cold water can quench my thirst.",
+    "say": "KWENCH",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 4
+   },
+   {
+    "w": "slake",
+    "pos": "verb",
+    "def": "To satisfy thirst.",
+    "ex": "The camels stopped to slake their thirst.",
+    "say": "SLAYK",
+    "note": "",
+    "themes": [
+     "drinks",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "parched",
+    "pos": "adjective",
+    "def": "Very, very dry or thirsty.",
+    "ex": "We were parched after the long hike.",
+    "say": "PARCHT",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "swig",
+    "pos": "noun",
+    "def": "A big, quick drink from a bottle.",
+    "ex": "She took a swig of water and ran on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "festive",
+    "pos": "adjective",
+    "def": "Cheerful and bright, as at a party.",
+    "ex": "Paper lanterns made the yard look festive.",
+    "say": "FES-tiv",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "gala",
+    "pos": "noun",
+    "def": "A grand party or show, often to raise money.",
+    "ex": "The gala paid for a new roof for the hospital.",
+    "say": "GAL-uh",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 5
+   },
+   {
+    "w": "soirée",
+    "pos": "noun",
+    "def": "An elegant evening party.",
+    "ex": "At her soirée there was a harpist in the hall.",
+    "say": "swah-RAY",
+    "note": "From the French word for evening.",
+    "themes": [
+     "parties",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fête",
+    "pos": "noun",
+    "def": "A party or fair held outdoors, often to raise money.",
+    "ex": "The village fête has a race for ducks.",
+    "say": "FAYT",
+    "note": "French for a holiday or party.",
+    "themes": [
+     "parties",
+     "France"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wassail",
+    "pos": "noun",
+    "def": "An old wish of good health, and the warm spiced punch (a mixed drink) shared at winter feasts.",
+    "ex": "The carol singers called out wassail at every door.",
+    "say": "WOS-ul",
+    "note": "From Old Norse words for be healthy.",
+    "themes": [
+     "drinks",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "merrymaking",
+    "pos": "noun",
+    "def": "Having fun together with music, food and laughter.",
+    "ex": "The merrymaking went on until the candles burned down.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 4
+   },
+   {
+    "w": "revel",
+    "pos": "verb",
+    "def": "To enjoy yourself in a lively, noisy way, or to take great delight in something.",
+    "ex": "The children revel in the first snow.",
+    "say": "REV-ul",
+    "note": "From the same root as rebel, because of the noise.",
+    "themes": [
+     "parties"
+    ],
+    "g": 5
+   },
+   {
+    "w": "revelry",
+    "pos": "noun",
+    "def": "Noisy fun at a party.",
+    "ex": "The sound of revelry came over the lake.",
+    "say": "REV-ul-ree",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 5
+   },
+   {
+    "w": "convivial",
+    "pos": "adjective",
+    "def": "Friendly and cheerful, as at a good dinner with friends.",
+    "ex": "It was a convivial evening of soup and songs.",
+    "say": "kun-VIV-ee-ul",
+    "note": "From Latin words for living together.",
+    "themes": [
+     "parties",
+     "character"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Hogmanay",
+    "pos": "noun",
+    "def": "The Scottish name for New Year's Eve.",
+    "ex": "On Hogmanay they swing balls of fire through the town of Stonehaven.",
+    "say": "hog-muh-NAY",
+    "note": "",
+    "themes": [
+     "parties",
+     "Scotland",
+     "New Year"
+    ],
+    "g": 4
+   },
+   {
+    "w": "réveillon",
+    "pos": "noun",
+    "def": "In Quebec and France, a feast in the middle of the night on Christmas Eve or New Year's Eve.",
+    "ex": "We ate tourtière (meat pie) at two in the morning at the réveillon.",
+    "say": "ray-vay-YOHN",
+    "note": "From the French word for staying awake.",
+    "themes": [
+     "food",
+     "Canada",
+     "France"
+    ],
+    "g": 5
+   },
+   {
+    "w": "iftar",
+    "pos": "noun",
+    "def": "The meal with which Muslims end each day of fasting (going without food) in the month of Ramadan.",
+    "ex": "Our neighbours shared their iftar with the whole street.",
+    "say": "if-TAR",
+    "note": "It often begins with dates and water.",
+    "themes": [
+     "food",
+     "religion"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Twelfth Night",
+    "pos": "noun",
+    "def": "The evening of January 5 or 6, the end of the twelve days of Christmas, once a time of games and cake.",
+    "ex": "On Twelfth Night, whoever found the bean in the cake was king.",
+    "say": "",
+    "note": "Shakespeare named a comedy after it.",
+    "themes": [
+     "parties",
+     "winter"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Saturnalia",
+    "pos": "noun",
+    "def": "A Roman winter feast in December, when people gave gifts and masters served their slaves at table.",
+    "ex": "At Saturnalia, even the schools in Rome were closed.",
+    "say": "sat-er-NAY-lee-uh",
+    "note": "Named after the god Saturn.",
+    "themes": [
+     "parties",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "symposium",
+    "pos": "noun",
+    "def": "In ancient Greece, an evening when men drank wine and talked about ideas. Today, a meeting of experts.",
+    "ex": "The symposium on bees lasted three days.",
+    "say": "sim-POH-zee-um",
+    "note": "From Greek words for drinking together.",
+    "themes": [
+     "history",
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "wine",
+    "pos": "noun",
+    "def": "A drink with alcohol, made from grapes or other fruit.",
+    "ex": "They keep the wine for guests on the top shelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "beer",
+    "pos": "noun",
+    "def": "A drink with alcohol, made from grain and hops (the flowers of a climbing plant).",
+    "ex": "Grandpa had one beer with his dinner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ale",
+    "pos": "noun",
+    "def": "A kind of beer. In the Middle Ages, weak ale was an everyday drink.",
+    "ex": "The monks brewed their own ale.",
+    "say": "AYL",
+    "note": "",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "brewery",
+    "pos": "noun",
+    "def": "A place where beer is made.",
+    "ex": "You can smell the brewery from the bridge.",
+    "say": "BROO-er-ee",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vineyard",
+    "pos": "noun",
+    "def": "A field where grapes are grown.",
+    "ex": "The vineyard runs down to Okanagan Lake.",
+    "say": "VIN-yerd",
+    "note": "",
+    "themes": [
+     "farm",
+     "Canada",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "icewine",
+    "pos": "noun",
+    "def": "A sweet wine made from grapes that have frozen on the vine.",
+    "ex": "The grapes for icewine are picked on a freezing night.",
+    "say": "",
+    "note": "Canada makes more of it than almost any other country.",
+    "themes": [
+     "drinks",
+     "Canada",
+     "winter"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ferment",
+    "pos": "verb",
+    "def": "To change slowly because tiny living things, such as yeast, are feeding on the sugar.",
+    "ex": "Leave the cabbage to ferment in a crock for three weeks.",
+    "say": "fer-MENT",
+    "note": "",
+    "themes": [
+     "science",
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vintner",
+    "pos": "noun",
+    "def": "A person who makes or sells wine.",
+    "ex": "The vintner tasted a grape and shook his head.",
+    "say": "VINT-ner",
+    "note": "",
+    "themes": [
+     "jobs",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sommelier",
+    "pos": "noun",
+    "def": "A person in a restaurant who knows the wines and helps guests to choose.",
+    "ex": "The sommelier described the wine as shy.",
+    "say": "sum-ul-YAY",
+    "note": "",
+    "themes": [
+     "jobs",
+     "people",
+     "France"
+    ],
+    "g": 7
+   },
+   {
+    "w": "publican",
+    "pos": "noun",
+    "def": "A person who runs a pub.",
+    "ex": "The publican knew everyone's name and most of their secrets.",
+    "say": "PUB-lih-kun",
+    "note": "In the Bible, a publican is a tax collector.",
+    "themes": [
+     "jobs",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "saloon",
+    "pos": "noun",
+    "def": "A bar in the old American and Canadian West.",
+    "ex": "A piano played in the saloon.",
+    "say": "suh-LOON",
+    "note": "From the French word salon, a large room.",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "decanter",
+    "pos": "noun",
+    "def": "A glass bottle with a stopper, for serving wine.",
+    "ex": "The decanter caught the light and threw a rainbow on the wall.",
+    "say": "dih-KAN-ter",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 7
+   },
+   {
+    "w": "toastmaster",
+    "pos": "noun",
+    "def": "The person who calls for silence and introduces the speakers at a formal dinner.",
+    "ex": "The toastmaster hit the table with a little hammer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "libation",
+    "pos": "noun",
+    "def": "A drink poured out as a gift to a god.",
+    "ex": "The priest poured a libation of milk on the ground.",
+    "say": "ly-BAY-shun",
+    "note": "",
+    "themes": [
+     "religion",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "quaff",
+    "pos": "verb",
+    "def": "To drink deeply and with pleasure.",
+    "ex": "In the tale, the giants quaff from buckets.",
+    "say": "KWOF",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "teetotaller",
+    "pos": "noun",
+    "def": "A person who never drinks alcohol.",
+    "ex": "My grandmother is a teetotaller and proud of it.",
+    "say": "tee-TOH-tuh-ler",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "temperance",
+    "pos": "noun",
+    "def": "Keeping within limits. In the 1800s, a movement of people who fought against alcohol.",
+    "ex": "The temperance hall served tea and held dances.",
+    "say": "TEM-per-uns",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Prohibition",
+    "pos": "noun",
+    "def": "The time in the 1910s and 1920s when it was against the law to sell alcohol in most of Canada and in the United States.",
+    "ex": "During Prohibition, the bar sold ice cream.",
+    "say": "proh-uh-BISH-un",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "designated driver",
+    "pos": "noun",
+    "def": "The person who drinks no alcohol at a party and drives everyone home safely.",
+    "ex": "I will be the designated driver tonight, so pass the juice.",
+    "say": "DEZ-ig-nay-tid",
+    "note": "",
+    "themes": [
+     "safety"
+    ],
+    "g": 9
+   },
+   {
+    "w": "speakeasy",
+    "pos": "noun",
+    "def": "A secret bar in the time when selling alcohol was against the law.",
+    "ex": "You had to know a password to get into the speakeasy.",
+    "say": "SPEEK-ee-zee",
+    "note": "Guests were told to speak easy, that is, quietly.",
+    "themes": [
+     "history",
+     "buildings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bootlegger",
+    "pos": "noun",
+    "def": "A person who makes, carries or sells alcohol against the law.",
+    "ex": "The bootlegger hid his bottles under a load of fish.",
+    "say": "BOOT-leg-er",
+    "note": "People once hid flat bottles in the legs of tall boots.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "moonshine",
+    "pos": "noun",
+    "def": "Strong alcohol made in secret. It can be poisonous.",
+    "ex": "The police poured the moonshine into the creek.",
+    "say": "",
+    "note": "It was made at night, by the light of the moon. The word also means nonsense.",
+    "themes": [
+     "history",
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "tipsy",
+    "pos": "adjective",
+    "def": "A little drunk.",
+    "ex": "After two glasses he felt tipsy and asked for water.",
+    "say": "TIP-see",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "sober",
+    "pos": "adjective",
+    "def": "Not drunk; also, serious and calm.",
+    "ex": "She has been sober for five years, and her family is proud of her.",
+    "say": "SOH-ber",
+    "note": "",
+    "themes": [
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "hangover",
+    "pos": "noun",
+    "def": "The headache and sickness that a person feels the day after drinking too much.",
+    "ex": "His hangover taught him more than any lecture.",
+    "say": "HANG-oh-ver",
+    "note": "",
+    "themes": [
+     "drinks",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "breathalyser",
+    "pos": "noun",
+    "def": "A device that a driver blows into, which shows how much alcohol is in the body.",
+    "ex": "The officer held out the breathalyser.",
+    "say": "BRETH-uh-ly-zer",
+    "note": "Made from breath and analyse.",
+    "themes": [
+     "drinks",
+     "law",
+     "tools"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ],
+  "treasure": [
+   {
+    "w": "quaich",
+    "pos": "noun",
+    "def": "A shallow Scottish cup with two handles, shared by friends.",
+    "ex": "The quaich was passed around the table.",
+    "say": "KWAYKH (ch as in loch)",
+    "note": "From the Gaelic word for cup.",
+    "themes": [
+     "Scotland",
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mazer",
+    "pos": "noun",
+    "def": "A drinking bowl turned from maple wood, often with a silver rim.",
+    "ex": "The monks shared one mazer between four.",
+    "say": "MAY-zer",
+    "note": "",
+    "themes": [
+     "history",
+     "wood"
+    ],
+    "g": 5
+   },
+   {
+    "w": "flagon",
+    "pos": "noun",
+    "def": "A big jug with a handle and often a lid, for wine or ale.",
+    "ex": "The innkeeper filled the flagon to the top.",
+    "say": "FLAG-un",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tankard",
+    "pos": "noun",
+    "def": "A tall mug with a handle and sometimes a lid.",
+    "ex": "His name is carved in the bottom of the tankard.",
+    "say": "TANG-kerd",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stein",
+    "pos": "noun",
+    "def": "A German beer mug made of stoneware (hard baked clay), often with a lid.",
+    "ex": "The stein on the shelf has a castle painted on it.",
+    "say": "STYN",
+    "note": "From the German word for stone.",
+    "themes": [
+     "Germany"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Toby jug",
+    "pos": "noun",
+    "def": "A jug in the shape of a jolly man in a three-cornered hat.",
+    "ex": "Grandma keeps her buttons in a Toby jug.",
+    "say": "TOH-bee",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "puzzle jug",
+    "pos": "noun",
+    "def": "An old joke jug full of holes. You must find the trick to drink without getting wet.",
+    "ex": "Everybody at the inn got wet from the puzzle jug except the owner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "puzzles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "loving cup",
+    "pos": "noun",
+    "def": "A large cup with two or more handles, shared at a feast.",
+    "ex": "The loving cup went from guest to guest.",
+    "say": "",
+    "note": "Many sports trophies have this shape.",
+    "themes": [
+     "parties",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tyg",
+    "pos": "noun",
+    "def": "An old mug with three or more handles, so that friends could share it.",
+    "ex": "With four handles, nobody has to wait for the tyg.",
+    "say": "TIG",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nef",
+    "pos": "noun",
+    "def": "A model ship of gold or silver that stood on a rich lord's table and held salt, spoons or a napkin.",
+    "ex": "The tiny sailors on the nef are made of gold.",
+    "say": "NEF",
+    "note": "From an old French word for ship.",
+    "themes": [
+     "history",
+     "boats"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rhyton",
+    "pos": "noun",
+    "def": "An ancient cup shaped like a horn or an animal's head.",
+    "ex": "The Persian rhyton ends in a golden lion.",
+    "say": "RY-ton",
+    "note": "",
+    "themes": [
+     "Persia",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "krater",
+    "pos": "noun",
+    "def": "A big Greek bowl for mixing wine with water.",
+    "ex": "Dancers run around the side of the krater.",
+    "say": "KRAY-ter",
+    "note": "The word crater has the same root.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amphora",
+    "pos": "noun",
+    "def": "A tall clay jar with two handles, used by the Greeks and Romans for oil and wine.",
+    "ex": "Divers found an amphora with the lid still on.",
+    "say": "AM-fer-uh",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kylix",
+    "pos": "noun",
+    "def": "A wide, shallow Greek wine cup with two handles, often with a picture at the bottom.",
+    "ex": "When you had finished your kylix, a face looked up at you.",
+    "say": "KY-liks",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "costrel",
+    "pos": "noun",
+    "def": "A bottle with loops, so that a traveller could hang it from a belt.",
+    "ex": "The pilgrim filled his costrel at the spring.",
+    "say": "KOS-trul",
+    "note": "",
+    "themes": [
+     "history",
+     "travel"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bellarmine",
+    "pos": "noun",
+    "def": "A round stoneware jug with a bearded face on its neck.",
+    "ex": "A grumpy bellarmine was found under the floor.",
+    "say": "BEL-ar-meen",
+    "note": "It was said to make fun of a cardinal of that name.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "porringer",
+    "pos": "noun",
+    "def": "A small, shallow bowl with a handle, for soup or porridge.",
+    "ex": "Her silver porringer has a tooth mark on it.",
+    "say": "POR-in-jer",
+    "note": "",
+    "themes": [
+     "history",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "noggin",
+    "pos": "noun",
+    "def": "A small cup, or a small drink; also, a joking word for your head.",
+    "ex": "Use your noggin!",
+    "say": "NOG-in",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "firkin",
+    "pos": "noun",
+    "def": "A small barrel, a quarter of a full one, for butter, fish or ale.",
+    "ex": "A firkin of butter lasted the crew a month.",
+    "say": "FUR-kin",
+    "note": "From the Dutch word for fourth.",
+    "themes": [
+     "history",
+     "measuring"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kilderkin",
+    "pos": "noun",
+    "def": "A barrel that holds two firkins (small barrels).",
+    "ex": "They rolled a kilderkin of water up the hill.",
+    "say": "KIL-der-kin",
+    "note": "",
+    "themes": [
+     "history",
+     "measuring"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hogshead",
+    "pos": "noun",
+    "def": "A very large barrel.",
+    "ex": "The ship carried 40 hogsheads of sugar, and each hogshead weighed more than a horse.",
+    "say": "HOGZ-hed",
+    "note": "",
+    "themes": [
+     "history",
+     "measuring"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tun",
+    "pos": "noun",
+    "def": "A giant barrel, the biggest of all.",
+    "ex": "You could have held a small party inside the tun.",
+    "say": "TUN",
+    "note": "The word ton comes from it.",
+    "themes": [
+     "history",
+     "measuring"
+    ],
+    "g": 7
+   },
+   {
+    "w": "demijohn",
+    "pos": "noun",
+    "def": "A big glass bottle with a narrow neck, often in a basket.",
+    "ex": "The demijohn in the window now holds a tiny garden.",
+    "say": "DEM-ee-jon",
+    "note": "Perhaps from the French Dame Jeanne, Lady Jane.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jeroboam",
+    "pos": "noun",
+    "def": "A very large wine bottle that holds as much as four ordinary ones.",
+    "ex": "It took two hands to pour from the jeroboam.",
+    "say": "jair-uh-BOH-um",
+    "note": "Named after a king in the Bible.",
+    "themes": [
+     "drinks",
+     "religion"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bung",
+    "pos": "noun",
+    "def": "A stopper for the hole in a barrel.",
+    "ex": "He pulled the bung, and vinegar ran over his boots.",
+    "say": "BUNG",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spigot",
+    "pos": "noun",
+    "def": "A small tap or plug in the side of a barrel.",
+    "ex": "She turned the spigot and filled the jug.",
+    "say": "SPIG-ut",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tantalus",
+    "pos": "noun",
+    "def": "A stand in which bottles can be seen but are locked in, so that no one can help themselves.",
+    "ex": "The butler kept the key to the tantalus.",
+    "say": "TAN-tuh-lus",
+    "note": "Named after Tantalus of Greek myth, who stood in water that he could never drink.",
+    "themes": [
+     "history",
+     "myths"
+    ],
+    "g": 8
+   },
+   {
+    "w": "posset",
+    "pos": "noun",
+    "def": "Hot milk curdled (turned lumpy) with ale or wine, an old cure for a cold. Today, a cold lemon cream.",
+    "ex": "She sent up a posset for his cough.",
+    "say": "POS-it",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "syllabub",
+    "pos": "noun",
+    "def": "A light, frothy old dessert of cream whipped with wine or lemon.",
+    "ex": "The syllabub came in tall glasses.",
+    "say": "SIL-uh-bub",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "caudle",
+    "pos": "noun",
+    "def": "A warm, thick drink of oats, eggs, spice and wine or ale, once given to people who were ill.",
+    "ex": "The nurse fed him caudle from a cup with a spout.",
+    "say": "KAW-dul",
+    "note": "",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hippocras",
+    "pos": "noun",
+    "def": "An old wine with spices and sugar, strained through a cloth.",
+    "ex": "At the end of the feast came wafers and hippocras.",
+    "say": "HIP-uh-kras",
+    "note": "Named after Hippocrates, the Greek doctor: the cloth bag was called his sleeve.",
+    "themes": [
+     "history",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "metheglin",
+    "pos": "noun",
+    "def": "A Welsh kind of mead (a drink with alcohol made from honey) with herbs in it.",
+    "ex": "The beekeeper kept a jar of metheglin for guests.",
+    "say": "meh-THEG-lin",
+    "note": "From Welsh words for healing and liquor.",
+    "themes": [
+     "Wales",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mead",
+    "pos": "noun",
+    "def": "An alcoholic drink made from honey.",
+    "ex": "In Beowulf, the warriors sit in a hall and drink mead.",
+    "say": "MEED",
+    "note": "",
+    "themes": [
+     "history",
+     "drinks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "negus",
+    "pos": "noun",
+    "def": "An old hot drink of wine, water, sugar and lemon, served at dances.",
+    "ex": "In Jane Eyre, a kind housekeeper orders hot negus for the cold traveller.",
+    "say": "NEE-gus",
+    "note": "Named after Colonel Francis Negus.",
+    "themes": [
+     "history",
+     "books",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lambswool",
+    "pos": "noun",
+    "def": "An old winter drink of hot ale with the soft white insides of roasted apples.",
+    "ex": "The apples burst and floated on the lambswool.",
+    "say": "LAMZ-wuul",
+    "note": "",
+    "themes": [
+     "history",
+     "winter",
+     "drinks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "smoking bishop",
+    "pos": "noun",
+    "def": "A hot, spiced Christmas drink of wine and roasted oranges.",
+    "ex": "At the end of A Christmas Carol, Scrooge offers Bob Cratchit a bowl of smoking bishop.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "winter",
+     "drinks"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shrub",
+    "pos": "noun",
+    "def": "Besides a bush, a drink made of fruit, sugar and vinegar.",
+    "ex": "Raspberry shrub is sour, sweet and very pink.",
+    "say": "",
+    "note": "It comes from an Arabic word for drink, like sherbet and syrup.",
+    "themes": [
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "perry",
+    "pos": "noun",
+    "def": "A drink like cider, but made from pears.",
+    "ex": "The old pear trees were planted for perry.",
+    "say": "PAIR-ee",
+    "note": "",
+    "themes": [
+     "drinks",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sack",
+    "pos": "noun",
+    "def": "Besides a bag, an old name for a strong white wine from Spain.",
+    "ex": "Falstaff, in Shakespeare, spends more on sack than on bread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Shakespeare",
+     "Spain",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "orgeat",
+    "pos": "noun",
+    "def": "A sweet syrup of almonds and orange flowers.",
+    "ex": "A spoonful of orgeat makes plain milk taste like a cake.",
+    "say": "OR-zhah",
+    "note": "From orge, French for barley, which it was first made from.",
+    "themes": [
+     "drinks",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kvass",
+    "pos": "noun",
+    "def": "A slightly sour drink made from rye bread in Russia, Ukraine and nearby countries.",
+    "ex": "On hot days, kvass is sold from a tank in the street.",
+    "say": "KVAHS",
+    "note": "",
+    "themes": [
+     "drinks",
+     "Russia"
+    ],
+    "g": 6
+   },
+   {
+    "w": "absinthe",
+    "pos": "noun",
+    "def": "A very strong green alcohol flavoured with herbs, once banned in many countries.",
+    "ex": "A painting by Degas shows a sad woman with a glass of absinthe.",
+    "say": "AB-santh",
+    "note": "From the Greek name of the plant wormwood.",
+    "themes": [
+     "drinks",
+     "art",
+     "France"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "tapster",
+    "pos": "noun",
+    "def": "An old word for a person who draws ale from the barrel at an inn.",
+    "ex": "The tapster wiped the counter with his apron.",
+    "say": "TAP-ster",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "alewife",
+    "pos": "noun",
+    "def": "An old word for a woman who brewed and sold ale. Also a small silver fish.",
+    "ex": "The alewife hung a broom over her door to show that the ale was ready.",
+    "say": "AYL-wyf",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history",
+     "fish"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ale-conner",
+    "pos": "noun",
+    "def": "An officer who tested the bread and the ale of a town, to see that nobody was cheated.",
+    "ex": "The ale-conner took one mouthful and wrote down a fine.",
+    "say": "AYL-kon-er",
+    "note": "London still has them, for show.",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "zymurgy",
+    "pos": "noun",
+    "def": "The science of how yeast (a tiny living thing) turns sugar into alcohol.",
+    "ex": "Zymurgy is very nearly the last word in the dictionary.",
+    "say": "ZY-mur-jee",
+    "note": "From the Greek words for yeast and work.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oenology",
+    "pos": "noun",
+    "def": "The study of wine and how to make it.",
+    "ex": "She studied oenology in the Niagara region.",
+    "say": "ee-NOL-uh-jee",
+    "note": "From the Greek word for wine.",
+    "themes": [
+     "science",
+     "-ology"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stirrup cup",
+    "pos": "noun",
+    "def": "A last drink given to a rider who is already on the horse.",
+    "ex": "The lord drank his stirrup cup and rode off into the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "horses",
+     "history",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "skol",
+    "pos": "exclamation",
+    "def": "What people in Denmark, Norway and Sweden call out when they lift a glass.",
+    "ex": "Skol! said the sailor, and the whole table looked up.",
+    "say": "SKOHL",
+    "note": "From an old word for bowl.",
+    "themes": [
+     "sayings",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sláinte",
+    "pos": "exclamation",
+    "def": "What people in Ireland and Scotland say when they lift a glass.",
+    "ex": "Sláinte, said Granny, and drank her tea.",
+    "say": "SLAHN-chuh",
+    "note": "Gaelic for health.",
+    "themes": [
+     "sayings",
+     "Ireland",
+     "Scotland"
+    ],
+    "g": 7
+   },
+   {
+    "w": "elevenses",
+    "pos": "noun",
+    "def": "In Britain, a snack and a cup of tea at about eleven in the morning.",
+    "ex": "Winnie-the-Pooh never misses his elevenses.",
+    "say": "ih-LEV-un-ziz",
+    "note": "",
+    "themes": [
+     "food",
+     "day",
+     "England"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nuncheon",
+    "pos": "noun",
+    "def": "An old word for a light snack, most often in the afternoon.",
+    "ex": "The hay-makers stopped for nuncheon under a tree.",
+    "say": "NUN-chun",
+    "note": "",
+    "themes": [
+     "food",
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bunfight",
+    "pos": "noun",
+    "def": "A joking British word for a tea party, or for a silly quarrel.",
+    "ex": "The school's bunfight raised money for new swings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "food",
+     "England"
+    ],
+    "g": 4
+   },
+   {
+    "w": "beano",
+    "pos": "noun",
+    "def": "An old British word for a jolly outing or party.",
+    "ex": "The factory's yearly beano was a trip to the sea.",
+    "say": "BEE-noh",
+    "note": "Short for beanfeast, a yearly dinner given to workers.",
+    "themes": [
+     "parties",
+     "England"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wingding",
+    "pos": "noun",
+    "def": "A wild, lively party.",
+    "ex": "They held a wingding for the coach.",
+    "say": "WING-ding",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hoolie",
+    "pos": "noun",
+    "def": "An Irish and Scottish word for a lively party with music.",
+    "ex": "There was a hoolie in the kitchen until the milk came.",
+    "say": "HOO-lee",
+    "note": "",
+    "themes": [
+     "parties",
+     "Ireland",
+     "Scotland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jollification",
+    "pos": "noun",
+    "def": "Merry fun at a party.",
+    "ex": "After the harvest came the jollification.",
+    "say": "jol-ih-fih-KAY-shun",
+    "note": "",
+    "themes": [
+     "parties"
+    ],
+    "g": 4
+   },
+   {
+    "w": "high jinks",
+    "pos": "noun",
+    "def": "Lively fun and tricks.",
+    "ex": "The last day of camp was full of high jinks.",
+    "say": "HY JINKS",
+    "note": "Once the name of a party game played with dice.",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "junket",
+    "pos": "noun",
+    "def": "A trip paid for by someone else, often with public money. It is also an old milk pudding.",
+    "ex": "The mayor's junket to the beach was in all the papers.",
+    "say": "JUNG-kit",
+    "note": "",
+    "themes": [
+     "travel",
+     "food",
+     "government"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kermis",
+    "pos": "noun",
+    "def": "A Dutch or Belgian fair with rides, food and dancing.",
+    "ex": "The painter Bruegel loved the noise of a kermis.",
+    "say": "KUR-mis",
+    "note": "From Dutch words for church and mass.",
+    "themes": [
+     "parties",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tertulia",
+    "pos": "noun",
+    "def": "In Spain, a group of friends who meet often to talk about books, art or politics.",
+    "ex": "The poets held their tertulia in the same café for 20 years.",
+    "say": "tair-TOOL-yuh",
+    "note": "",
+    "themes": [
+     "friends",
+     "Spain",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kaffeeklatsch",
+    "pos": "noun",
+    "def": "A friendly chat over coffee and cake.",
+    "ex": "Every Tuesday there is a kaffeeklatsch at our bakery.",
+    "say": "KAH-fay-klach",
+    "note": "German for coffee and gossip.",
+    "themes": [
+     "friends",
+     "Germany"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trencherman",
+    "pos": "noun",
+    "def": "A person who eats a lot and enjoys it.",
+    "ex": "Our baby is a mighty trencherman.",
+    "say": "TREN-cher-mun",
+    "note": "A trencher was a wooden plate.",
+    "themes": [
+     "food",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "commensal",
+    "pos": "adjective",
+    "def": "Eating at the same table. In science, of a creature that lives with another and shares its food without harm.",
+    "ex": "The remora is a commensal friend of the shark.",
+    "say": "kuh-MEN-sul",
+    "note": "From the Latin for table together.",
+    "themes": [
+     "food",
+     "science",
+     "animals"
+    ],
+    "g": 7
+   },
+   {
+    "w": "deipnosophist",
+    "pos": "noun",
+    "def": "A person who is very good at dinner talk.",
+    "ex": "A deipnosophist can go from whales to waltzes before the soup is cold.",
+    "say": "dyp-NOS-uh-fist",
+    "note": "From the title of a Greek book, about 1,800 years old.",
+    "themes": [
+     "talking",
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "epulation",
+    "pos": "noun",
+    "def": "A lost word for feasting.",
+    "ex": "The wedding was followed by three days of epulation.",
+    "say": "ep-yuh-LAY-shun",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Lucullan",
+    "pos": "adjective",
+    "def": "Of a meal, very rich and splendid.",
+    "ex": "We expected a sandwich and got a Lucullan dinner.",
+    "say": "loo-KUL-un",
+    "note": "Named after Lucullus, a Roman general who loved good food.",
+    "themes": [
+     "food",
+     "names",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "church ale",
+    "pos": "noun",
+    "def": "A village party, with ale and games, that raised money for the church in old England.",
+    "ex": "The new bell was paid for by a church ale.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "history",
+     "England"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bride-ale",
+    "pos": "noun",
+    "def": "An old word for a wedding feast.",
+    "ex": "The whole village came to the bride-ale.",
+    "say": "BRYD-ayl",
+    "note": "It turned into the word bridal.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Master of the Revels",
+    "pos": "noun",
+    "def": "The officer who planned the plays and dances at the English court.",
+    "ex": "The Master of the Revels had to read every play before Shakespeare's company could act it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "theatre",
+     "history",
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Lord of Misrule",
+    "pos": "noun",
+    "def": "A person chosen to be king of the Christmas fun in old England, with everyone doing as he said.",
+    "ex": "The Lord of Misrule ordered the duke to bark like a dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "parties",
+     "winter",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bacchanal",
+    "pos": "noun",
+    "def": "A wild party with a great deal of drinking.",
+    "ex": "The painting shows a bacchanal in a forest, with a donkey asleep in the corner.",
+    "say": "bak-uh-NAL",
+    "note": "From Bacchus, the Roman god of wine.",
+    "themes": [
+     "parties",
+     "myths",
+     "art"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "carouse",
+    "pos": "verb",
+    "def": "To drink a lot and be noisy with others.",
+    "ex": "The soldiers were allowed to carouse for one night only.",
+    "say": "kuh-ROWZ",
+    "note": "From the German for all out, that is, empty the glass.",
+    "themes": [
+     "parties",
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bibulous",
+    "pos": "adjective",
+    "def": "Fond of drinking alcohol.",
+    "ex": "The bibulous uncle in the play falls into the fountain.",
+    "say": "BIB-yuh-lus",
+    "note": "From the Latin word for drink. It once also meant soaking up water, like a sponge.",
+    "themes": [
+     "drinks",
+     "character"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "tippler",
+    "pos": "noun",
+    "def": "An old word for someone who often drinks a little. It first meant a person who sold ale.",
+    "ex": "The tippler in the old rhyme talks to the lamp post.",
+    "say": "TIP-ler",
+    "note": "",
+    "themes": [
+     "drinks",
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "tosspot",
+    "pos": "noun",
+    "def": "A very old word for a heavy drinker.",
+    "ex": "A character in a comedy of 1568 is called Tom Tosspot.",
+    "say": "TOS-pot",
+    "note": "To toss a pot was to empty it in one go.",
+    "themes": [
+     "drinks",
+     "theatre"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "malt-worm",
+    "pos": "noun",
+    "def": "A lost word for a person who loves ale too much.",
+    "ex": "Shakespeare's thieves laugh at the malt-worm with his purple face.",
+    "say": "MAWLT-wurm",
+    "note": "",
+    "themes": [
+     "drinks",
+     "Shakespeare"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "squiffy",
+    "pos": "adjective",
+    "def": "An old British word for a little drunk.",
+    "ex": "One glass of punch made the vicar squiffy.",
+    "say": "SKWIF-ee",
+    "note": "",
+    "themes": [
+     "drinks",
+     "England"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "three sheets to the wind",
+    "pos": "phrase",
+    "def": "Drunk.",
+    "ex": "The cook came back from the harbour three sheets to the wind.",
+    "say": "",
+    "note": "A sheet is a rope that holds a sail. When it is loose, the ship staggers.",
+    "themes": [
+     "drinks",
+     "boats",
+     "sayings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "half seas over",
+    "pos": "phrase",
+    "def": "An old way to say drunk.",
+    "ex": "The bosun was half seas over and could not find his hammock.",
+    "say": "",
+    "note": "It once meant halfway across the sea.",
+    "themes": [
+     "drinks",
+     "boats",
+     "sayings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cup-shotten",
+    "pos": "adjective",
+    "def": "A lost word for drunk, as if shot by a cup.",
+    "ex": "The cup-shotten knight saluted a haystack.",
+    "say": "KUP-shot-un",
+    "note": "",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pot-valiant",
+    "pos": "adjective",
+    "def": "Brave only because of drink.",
+    "ex": "The pot-valiant boaster was gone by morning.",
+    "say": "pot-VAL-yunt",
+    "note": "",
+    "themes": [
+     "drinks",
+     "character"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Dutch courage",
+    "pos": "noun",
+    "def": "False bravery that comes from alcohol.",
+    "ex": "It takes real nerve to say sorry, not Dutch courage.",
+    "say": "",
+    "note": "It goes back to the wars between England and the Netherlands in the 1600s.",
+    "themes": [
+     "drinks",
+     "sayings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "crapulous",
+    "pos": "adjective",
+    "def": "Sick from eating or drinking too much.",
+    "ex": "On New Year's Day the household was silent and crapulous.",
+    "say": "KRAP-yuh-lus",
+    "note": "From the Latin word for a drunken headache.",
+    "themes": [
+     "drinks",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "katzenjammer",
+    "pos": "noun",
+    "def": "A hangover (the sickness after too much drink), or a great noise.",
+    "ex": "His katzenjammer was made worse by the church bells.",
+    "say": "KAT-sun-jam-er",
+    "note": "German for the wailing of cats.",
+    "themes": [
+     "drinks",
+     "Germany"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "hair of the dog",
+    "pos": "phrase",
+    "def": "Another drink taken in the hope of curing the sickness of the night before. It does not work.",
+    "ex": "Doctors do not advise the hair of the dog.",
+    "say": "",
+    "note": "From an old belief that a dog's bite could be cured with some of its hair.",
+    "themes": [
+     "drinks",
+     "sayings",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "John Barleycorn",
+    "pos": "noun",
+    "def": "A name for alcohol as if it were a man, from the barley it is made of.",
+    "ex": "In the old ballad, John Barleycorn is cut down, ground up, and wins in the end.",
+    "say": "BAR-lee-korn",
+    "note": "",
+    "themes": [
+     "drinks",
+     "music",
+     "plants"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "supernaculum",
+    "pos": "adverb",
+    "def": "An old word: to the very last drop, so that the glass can be turned over on a fingernail.",
+    "ex": "They drank supernaculum and showed their thumbs.",
+    "say": "soo-per-NAK-yuh-lum",
+    "note": "A joking Latin way to say on the nail.",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "heeltap",
+    "pos": "noun",
+    "def": "The last bit of drink left in a glass.",
+    "ex": "The toast was to the king, and nobody dared to leave a heeltap.",
+    "say": "HEEL-tap",
+    "note": "It was first a layer of leather in the heel of a shoe.",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "temulent",
+    "pos": "adjective",
+    "def": "A lost word for drunk.",
+    "ex": "The temulent guest bowed to the coat stand.",
+    "say": "TEM-yuh-lunt",
+    "note": "",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "compotation",
+    "pos": "noun",
+    "def": "A lost word for drinking together in a group.",
+    "ex": "The professors called it a meeting, but it was a compotation.",
+    "say": "kom-puh-TAY-shun",
+    "note": "",
+    "themes": [
+     "drinks",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "WordNet (Princeton University)",
+  "Wikipedia (facts in the notes)"
+ ],
+ "notes": "New collection, 27 December 2026. Every word has a grade (g). Drinks, vessels, inns and trades are graded; words about being drunk, heavy drinking, hangovers and secret alcohol carry adult: true. No word for a person who is ill with drinking is used as fun: sot, drunkard, wino, boozer and the like are left out. Powwow and potlatch belong to Indigenous peoples and are left for the list that speakers will check."
+}

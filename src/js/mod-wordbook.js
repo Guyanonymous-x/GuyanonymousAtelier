@@ -11,7 +11,7 @@
       const { en } = PUNCT, own = text => (I18N.cur === 'en' ? text : en(text)), FULL = 123;   // the full version of sheet 1178 is sheet 1301
       const BANDS = [['Kindergarten to grade 2', 0, 2], ['Grades 3 and 4', 3, 4], ['Grades 5 and 6', 5, 6], ['Grades 7 and 8', 7, 8], ['Grades 9 to 12', 9, 12]];
       const UP_TO = [['all', 'All grades'], ['2', 'Kindergarten to grade 2'], ['4', 'Up to grade 4'], ['6', 'Up to grade 6'], ['8', 'Up to grade 8']];
-      const byName = (one, two) => one[0].localeCompare(two[0], 'en', { sensitivity: 'base' }), gradeOf = row => (row[7] ? '**Probably Not for the Classroom**' : row[6] ? `${row[6]}+` : 'K+');
+      const byName = (one, two) => one[0].localeCompare(two[0], 'en', { sensitivity: 'base' }), gradeOf = row => (row[7] === 1 ? '**Probably Not for the Classroom**' : row[6] ? `${row[6]}+` : 'K+');
       const KIND = /^(noun|verb|adjective|adverb|interjection|exclamation|phrase|plural noun|proper noun|pronoun|preposition|conjunction|determiner|number)$/;
       const kindOf = row => (KIND.test(row[1]) ? row[1] : own(row[1]));
       // how to say it, in rows short enough for the column
@@ -22,7 +22,7 @@
       const cut = (K, text) => (K.say ? text.replace(/[\p{L}]{23,}/gu, word => { const parts = Math.ceil(word.length / 15), each = Math.ceil(word.length / parts); return word.match(new RegExp(`.{1,${each}}`, 'gu')).join('- '); }) : text);
       const wordCell = (K, row, o) => [nameCell(K, row[0]), ...(o.say && row[2] ? sayRows(row[2]).map(own) : []), kindOf(row)].filter(Boolean);
       function wordTable(K, rows, o) {
-        const longest = Math.max(...rows.flatMap(row => row[0].split(/[ -]/).map(part => part.length))), heads = ['Word', 'Grade', 'Meaning'], shares = [longest > 22 ? 7.2 : 4.2, rows.some(row => row[7]) ? 2.9 : 1.75, 6.6];
+        const longest = Math.max(...rows.flatMap(row => row[0].split(/[ -]/).map(part => part.length))), heads = ['Word', 'Grade', 'Meaning'], shares = [longest > 22 ? 7.2 : 4.2, rows.some(row => row[7] === 1) ? 2.9 : 1.75, 6.6];
         if (o.ex) { heads.push('In a sentence'); shares.push(5.2); }
         return ['table', heads, shares, rows.map(row => [wordCell(K, row, o), gradeOf(row), [own(row[3]), o.note && row[5] ? own(row[5]) : '', o.where ? TX('Collection: {1}, sheet {2}', own(row[8]), row[9] + (o.full ? FULL : 0)) : ''].filter(Boolean)].concat(o.ex ? [own(cut(K, row[4]))] : [])), { bold: false, size: 0.92 }];
       }
@@ -60,10 +60,10 @@
             if (work) { out.practice = work.ask; out.answers = work.tell; }
             return out;
           });
-        const adult = every.some(row => row[7]);
+        const adult = every.some(row => row[7] === 1);
         REF11.make(number + FULL, 'words-full-' + id, title, 'A word collection for everyone, in English, from A to Z: each word with its meaning, a sentence, how to say it and where it comes from. Words that are probably not for the classroom are marked.',
           { group: 'full' + shelf, grades: gradesOf(every), web: true }, [['words', 'The words']], [...TICKS(), ...(adult ? [marked()] : [])],
-          (K, get) => ({ words: [title, ['p', own(about)], ...listed(K, adult && !get('adult') ? safe : every, show(get, true)), ['small', GUIDE]] }));
+          (K, get) => ({ words: [title, ['p', own(about)], ...listed(K, adult && !get('adult') ? every.filter(row => row[7] !== 1) : every, show(get, true)), ['small', GUIDE]] }));
       });
 
       /* ---------- the dictionary, in both versions ---------- */
@@ -72,7 +72,7 @@
       const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(letter => ALL.some(row => first(row) === letter));
       const letterSel = () => pSel('letter', 'First letter', 'A', LETTERS.map(letter => [letter, letter]).concat([['all', 'A to Z (many pages)']])), whichSel = () => pSel('which', 'Words', 'less', [['less', 'Lost, old and less used words'], ['all', 'Everyday words too']]);
       function dictionary(K, get, full) {
-        const to = full ? 'all' : get('grade'), from = ALL.filter(row => (get('which') === 'all' || less(row)) && (row[7] ? full && get('adult') : to === 'all' || row[6] <= +to)), letter = get('letter'), list = letter === 'all' ? from : from.filter(row => first(row) === letter), o = Object.assign(show(get, full), { where: true });
+        const to = full ? 'all' : get('grade'), from = ALL.filter(row => (get('which') === 'all' || less(row)) && (row[7] === 1 ? full && get('adult') : row[7] ? full : to === 'all' || row[6] <= +to)), letter = get('letter'), list = letter === 'all' ? from : from.filter(row => first(row) === letter), o = Object.assign(show(get, full), { where: true });
         const look = text => { const q = text.toLowerCase().replace(/'/g, '’'), hit = from.filter(row => row[0].toLowerCase().includes(q)), more = from.filter(row => !hit.includes(row) && row[3].toLowerCase().includes(q)); hit.sort((one, two) => !one[0].toLowerCase().startsWith(q) - !two[0].toLowerCase().startsWith(q)); return [hit.length + more.length, wordTable(K, hit.concat(more).slice(0, 60), o)]; };
         return { words: [full ? 'Dictionary of lost, old and less used words' : 'Dictionary of lost, old and less used words (K to 12)', ...(K.say ? [] : [['find', look], ['letters', LETTERS, letter]]), ['h', letter === 'all' ? 'A to Z' : own(letter)], ...(list.length ? listed(K, list, o) : [['p', 'No words for this letter and grade.']]), ['small', GUIDE]] };
       }

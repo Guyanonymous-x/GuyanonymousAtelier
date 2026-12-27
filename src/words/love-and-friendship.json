@@ -1,0 +1,2551 @@
+{
+ "id": "love-and-friendship",
+ "title": "Love and Friendship",
+ "shelf": "G",
+ "inspiredBy": "our own; for ideas, Phrontistery: Love and Attraction",
+ "intro": "Best friends, grandparents, first crushes, weddings, love letters and broken hearts: here are words for all the ways people care for each other, for all kinds of families and couples. The old names for a sweetheart, from leman to bellibone, are too good to lose.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "friend",
+    "pos": "noun",
+    "def": "Someone you like and play with.",
+    "ex": "My friend and I built a snow fort.",
+    "say": "FREND",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "best friend",
+    "pos": "noun",
+    "def": "The friend you like the most.",
+    "ex": "My best friend lives next door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "love",
+    "pos": "noun",
+    "def": "A big, warm feeling for someone you care about very much.",
+    "ex": "Grandma sends her love in every letter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hug",
+    "pos": "noun",
+    "def": "Holding someone tight in your arms.",
+    "ex": "I gave Papa a big hug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "kiss",
+    "pos": "noun",
+    "def": "A touch with the lips to show love.",
+    "ex": "Mom put a kiss on my sore knee.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snuggle",
+    "pos": "verb",
+    "def": "To lie or sit close to someone and feel warm.",
+    "ex": "The kittens snuggle in a basket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "share",
+    "pos": "verb",
+    "def": "To let someone else use or have some of what you have.",
+    "ex": "I share my snack with Amir.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "family",
+    "pos": "noun",
+    "def": "The people who love you and take care of you, often parents, children and grandparents.",
+    "ex": "My family eats supper together on Sunday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sister",
+    "pos": "noun",
+    "def": "A girl who has the same parents as you.",
+    "ex": "My sister taught me to whistle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 0
+   },
+   {
+    "w": "brother",
+    "pos": "noun",
+    "def": "A boy who has the same parents as you.",
+    "ex": "My brother can jump over the puddle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 0
+   },
+   {
+    "w": "grandma",
+    "pos": "noun",
+    "def": "The mother of your mom or dad.",
+    "ex": "Grandma makes the best soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 0
+   },
+   {
+    "w": "grandpa",
+    "pos": "noun",
+    "def": "The father of your mom or dad.",
+    "ex": "Grandpa tells funny stories.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cousin",
+    "pos": "noun",
+    "def": "The child of your aunt or uncle.",
+    "ex": "My cousin came to stay for the summer.",
+    "say": "KUZ-in",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 1
+   },
+   {
+    "w": "care",
+    "pos": "verb",
+    "def": "To love someone and want them to be well.",
+    "ex": "I care about my old dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "heart",
+    "pos": "noun",
+    "def": "The part inside you that beats. A red heart shape stands for love.",
+    "ex": "I drew a red heart on the card.",
+    "say": "HART",
+    "note": "",
+    "themes": [
+     "body",
+     "shapes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "together",
+    "pos": "adverb",
+    "def": "With each other.",
+    "ex": "We walk to school together.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "miss",
+    "pos": "verb",
+    "def": "To feel sad because someone is not with you.",
+    "ex": "I miss my dad when he is at work.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "make up",
+    "pos": "verb",
+    "def": "To be friends again after a fight.",
+    "ex": "We had a fight, but we will make up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pal",
+    "pos": "noun",
+    "def": "A friend.",
+    "ex": "Come here, pal, and sit with me.",
+    "say": "",
+    "note": "It comes from a Romani word for brother.",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "buddy",
+    "pos": "noun",
+    "def": "A friend, or the partner you stay with on a trip.",
+    "ex": "Hold your buddy by the hand at the museum.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleepover",
+    "pos": "noun",
+    "def": "A night when a friend stays at your home.",
+    "ex": "We told ghost stories at the sleepover.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends",
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "secret handshake",
+    "pos": "noun",
+    "def": "A special way to shake hands that only you and your friends know.",
+    "ex": "Our secret handshake ends with a wiggle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends",
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wedding",
+    "pos": "noun",
+    "def": "The day when two people get married.",
+    "ex": "My aunts danced at their wedding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bride",
+    "pos": "noun",
+    "def": "A woman on her wedding day.",
+    "ex": "The bride wore yellow boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "groom",
+    "pos": "noun",
+    "def": "A man on his wedding day.",
+    "ex": "The groom had a flower in his jacket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ring",
+    "pos": "noun",
+    "def": "A round band for a finger. Many married people wear one.",
+    "ex": "Uncle Joe turns his ring when he thinks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "valentine",
+    "pos": "noun",
+    "def": "A card or a small gift for someone you love or like, given on February 14.",
+    "ex": "I made a valentine for everyone in my class.",
+    "say": "VAL-en-tyn",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 1
+   },
+   {
+    "w": "flower girl",
+    "pos": "noun",
+    "def": "A little girl who carries flowers at a wedding.",
+    "ex": "The flower girl dropped petals all the way.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sweetheart",
+    "pos": "noun",
+    "def": "A kind name for someone you love.",
+    "ex": "Good night, sweetheart, sleep well.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sweet names"
+    ],
+    "g": 2
+   },
+   {
+    "w": "kind",
+    "pos": "adjective",
+    "def": "Nice and helpful to others.",
+    "ex": "It was kind of you to help me up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "character"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "friendship",
+    "pos": "noun",
+    "def": "What two friends have together.",
+    "ex": "Their friendship began in the sandbox.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chum",
+    "pos": "noun",
+    "def": "A close friend.",
+    "ex": "Dad went fishing with his old school chum.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pen pal",
+    "pos": "noun",
+    "def": "A friend you know by writing letters.",
+    "ex": "My pen pal in Ghana sent me a stamp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends",
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "companion",
+    "pos": "noun",
+    "def": "Someone who keeps you company.",
+    "ex": "The old dog was her companion on every walk.",
+    "say": "kum-PAN-yun",
+    "note": "From Latin words for with and bread: someone you share your bread with.",
+    "themes": [
+     "friends",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "comrade",
+    "pos": "noun",
+    "def": "A friend who works, travels or fights beside you.",
+    "ex": "The climbers shared the last tea with each comrade.",
+    "say": "KOM-rad",
+    "note": "",
+    "themes": [
+     "friends",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bestie",
+    "pos": "noun",
+    "def": "A best friend.",
+    "ex": "My bestie saved me a seat on the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends",
+     "slang"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trust",
+    "pos": "noun",
+    "def": "The feeling that someone is honest and will not let you down.",
+    "ex": "I told her my secret because I have trust in her.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "friends"
+    ],
+    "g": 3
+   },
+   {
+    "w": "loyal",
+    "pos": "adjective",
+    "def": "Staying a true friend, even when things are hard.",
+    "ex": "A loyal friend sticks up for you.",
+    "say": "LOY-ul",
+    "note": "",
+    "themes": [
+     "character"
+    ],
+    "g": 3
+   },
+   {
+    "w": "forgive",
+    "pos": "verb",
+    "def": "To stop being angry with someone who hurt you.",
+    "ex": "I forgive you for breaking my kite.",
+    "say": "for-GIV",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fond",
+    "pos": "adjective",
+    "def": "Liking someone or something a lot.",
+    "ex": "I am fond of my noisy cousins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "adore",
+    "pos": "verb",
+    "def": "To love very much.",
+    "ex": "The twins adore their grandfather.",
+    "say": "uh-DOR",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cherish",
+    "pos": "verb",
+    "def": "To love and take good care of someone or something.",
+    "ex": "I cherish the quilt that she made for me.",
+    "say": "CHAIR-ish",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "affection",
+    "pos": "noun",
+    "def": "A gentle, warm feeling of liking.",
+    "ex": "The cat shows affection by bumping my leg.",
+    "say": "uh-FEK-shun",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crush",
+    "pos": "noun",
+    "def": "A strong, shy liking for someone, which often passes.",
+    "ex": "He has a crush on the boy who plays the cello.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "puppy love",
+    "pos": "noun",
+    "def": "The first love of very young people.",
+    "ex": "Everyone smiled at their puppy love.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "secret admirer",
+    "pos": "noun",
+    "def": "A person who likes you but has not said so.",
+    "ex": "The flowers were from a secret admirer.",
+    "say": "ad-MY-rer",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flirt",
+    "pos": "verb",
+    "def": "To smile and talk in a playful way with someone you like.",
+    "ex": "They flirt by teasing each other about hockey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "couple",
+    "pos": "noun",
+    "def": "Two people who love each other and are together.",
+    "ex": "The old couple next door still hold hands.",
+    "say": "KUP-ul",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "partner",
+    "pos": "noun",
+    "def": "The person someone shares their life with, married or not.",
+    "ex": "My teacher and her partner have two cats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "husband",
+    "pos": "noun",
+    "def": "A man who is married.",
+    "ex": "Her husband bakes bread on Saturday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wife",
+    "pos": "noun",
+    "def": "A woman who is married.",
+    "ex": "His wife drives a snowplow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spouse",
+    "pos": "noun",
+    "def": "A husband or wife.",
+    "ex": "You may bring your spouse to the party.",
+    "say": "SPOWS",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "marry",
+    "pos": "verb",
+    "def": "To become husband and wife, or wife and wife, or husband and husband.",
+    "ex": "They will marry in the garden in June.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "marriage",
+    "pos": "noun",
+    "def": "The promise two people make to share their lives, which the law also writes down.",
+    "ex": "Their marriage has lasted 50 years.",
+    "say": "MAIR-ij",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "propose",
+    "pos": "verb",
+    "def": "To ask someone to marry you.",
+    "ex": "He plans to propose at the top of the hill.",
+    "say": "pruh-POHZ",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "engaged",
+    "pos": "adjective",
+    "def": "Having promised to marry each other.",
+    "ex": "My cousins are engaged and plan a winter wedding.",
+    "say": "en-GAYJD",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fiancé",
+    "pos": "noun",
+    "def": "The person someone is going to marry, above all a man.",
+    "ex": "Her fiancé learned to dance for the wedding.",
+    "say": "fee-ahn-SAY",
+    "note": "French. A woman is a fiancée, said the same way.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bridesmaid",
+    "pos": "noun",
+    "def": "A woman or girl who helps the bride.",
+    "ex": "Each bridesmaid carried a sunflower.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "best man",
+    "pos": "noun",
+    "def": "The friend who helps the groom on his wedding day.",
+    "ex": "The best man forgot the rings at home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vow",
+    "pos": "noun",
+    "def": "A very serious promise.",
+    "ex": "She read her wedding vow in a clear voice.",
+    "say": "VOW",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "honeymoon",
+    "pos": "noun",
+    "def": "A trip that two people take after their wedding.",
+    "ex": "On their honeymoon they canoed down a river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "travel"
+    ],
+    "g": 4
+   },
+   {
+    "w": "anniversary",
+    "pos": "noun",
+    "def": "The same day each year when something special happened, such as a wedding.",
+    "ex": "It is our grandparents' anniversary, so we baked a cake.",
+    "say": "an-ih-VUR-suh-ree",
+    "note": "From Latin words for year and turn.",
+    "themes": [
+     "weddings",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stepfamily",
+    "pos": "noun",
+    "def": "A family made when a parent finds a new partner, and everyone's children become one family.",
+    "ex": "There are seven of us in my stepfamily.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 4
+   },
+   {
+    "w": "adopt",
+    "pos": "verb",
+    "def": "To make a child part of your family by law and love.",
+    "ex": "My parents will adopt a baby boy.",
+    "say": "uh-DOPT",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chosen family",
+    "pos": "noun",
+    "def": "Friends who love and look after each other as a family does.",
+    "ex": "Her chosen family came to the hospital every day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families",
+     "friends"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gay",
+    "pos": "adjective",
+    "def": "Loving people of the same sex: a man who loves men, or a woman who loves women.",
+    "ex": "My uncle is gay, and he and his husband have a farm.",
+    "say": "",
+    "note": "An older meaning of the word is cheerful.",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lesbian",
+    "pos": "noun",
+    "def": "A woman who loves women.",
+    "ex": "The singer is a lesbian and wrote this song for her wife.",
+    "say": "LEZ-bee-un",
+    "note": "From the Greek island of Lesbos, home of the poet Sappho, who wrote of her love for women.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "same-sex marriage",
+    "pos": "noun",
+    "def": "Marriage between two women or two men.",
+    "ex": "Same-sex marriage became law in all of Canada in July 2005.",
+    "say": "",
+    "note": "Canada was the fourth country in the world to do this.",
+    "themes": [
+     "weddings",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "soulmate",
+    "pos": "noun",
+    "def": "A person who understands you better than anyone else.",
+    "ex": "She met her soulmate in a lineup for coffee.",
+    "say": "SOHL-mayt",
+    "note": "",
+    "themes": [
+     "feelings",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kindred spirit",
+    "pos": "noun",
+    "def": "Someone who feels and thinks as you do.",
+    "ex": "In the new girl he found a kindred spirit.",
+    "say": "KIN-drid",
+    "note": "Anne of Green Gables, in L. M. Montgomery's Canadian story, is always looking for one.",
+    "themes": [
+     "friends",
+     "books",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "heartbroken",
+    "pos": "adjective",
+    "def": "Very, very sad, often because someone has gone.",
+    "ex": "She was heartbroken when her friend moved away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sadness"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lonely",
+    "pos": "adjective",
+    "def": "Sad because you have nobody to be with.",
+    "ex": "The new boy looked lonely, so we asked him to play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sadness"
+    ],
+    "g": 1
+   },
+   {
+    "w": "love letter",
+    "pos": "noun",
+    "def": "A letter that tells someone you love them.",
+    "ex": "Grandpa still has every love letter she wrote.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lovebird",
+    "pos": "noun",
+    "def": "A small, bright parrot that sits close to its mate. Two people in love are also called lovebirds.",
+    "ex": "The lovebird tucked its head under its partner's wing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "turtle dove",
+    "pos": "noun",
+    "def": "A soft brown dove with a purring call, an old sign of true love.",
+    "ex": "A turtle dove sang in the garden.",
+    "say": "",
+    "note": "It has nothing to do with turtles: the name copies the sound of its call.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "forget-me-not",
+    "pos": "noun",
+    "def": "A tiny blue flower that people give so that they will be remembered.",
+    "ex": "She pressed a forget-me-not in her book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mistletoe",
+    "pos": "noun",
+    "def": "A plant with white berries that grows on trees. At Christmas, people may kiss under it.",
+    "ex": "Someone hung mistletoe over the classroom door as a joke.",
+    "say": "MIS-ul-toh",
+    "note": "",
+    "themes": [
+     "plants",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Cupid",
+    "pos": "noun",
+    "def": "The Roman god of love, shown as a child with wings and a bow.",
+    "ex": "In the painting, Cupid is asleep on his arrows.",
+    "say": "KYOO-pid",
+    "note": "",
+    "themes": [
+     "myths"
+    ],
+    "g": 4
+   },
+   {
+    "w": "friendship bracelet",
+    "pos": "noun",
+    "def": "A band of knotted thread that you make for a friend.",
+    "ex": "My friendship bracelet is blue and orange.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "friends",
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cwtch",
+    "pos": "noun",
+    "def": "A Welsh word for a warm, safe cuddle.",
+    "ex": "Come here and have a cwtch.",
+    "say": "KUCH (the u as in put)",
+    "note": "It also means a cubbyhole.",
+    "themes": [
+     "Wales",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lovespoon",
+    "pos": "noun",
+    "def": "A wooden spoon with hearts and chains carved into it, once made by young men in Wales for the girls they loved.",
+    "ex": "It took him all winter to carve the lovespoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Wales",
+     "wood",
+     "gifts"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Claddagh ring",
+    "pos": "noun",
+    "def": "An Irish ring with two hands that hold a heart with a crown on top: friendship, love and loyalty.",
+    "ex": "She wears her mother's Claddagh ring.",
+    "say": "KLAD-uh",
+    "note": "Claddagh is a fishing village in Galway.",
+    "themes": [
+     "Ireland",
+     "gifts"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kith and kin",
+    "pos": "noun",
+    "def": "Friends and family.",
+    "ex": "All her kith and kin came to the party.",
+    "say": "",
+    "note": "Kith is an old word for the people you know.",
+    "themes": [
+     "families",
+     "friends"
+    ],
+    "g": 5
+   },
+   {
+    "w": "in-law",
+    "pos": "noun",
+    "def": "A relative you get by marriage.",
+    "ex": "Her brother-in-law is her favourite in-law.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "families",
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "serenade",
+    "pos": "verb",
+    "def": "To sing or play music for someone you love, often under a window.",
+    "ex": "He tried to serenade her, but the dog joined in.",
+    "say": "sair-uh-NAYD",
+    "note": "",
+    "themes": [
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reunion",
+    "pos": "noun",
+    "def": "A meeting of people who have been apart for a long time.",
+    "ex": "Eighty of us came to the family reunion.",
+    "say": "ree-YOON-yun",
+    "note": "",
+    "themes": [
+     "families"
+    ],
+    "g": 4
+   },
+   {
+    "w": "matchmaker",
+    "pos": "noun",
+    "def": "A person who brings two people together because they might fall in love.",
+    "ex": "Great-Aunt Tova was the matchmaker of the village.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "weddings"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "romance",
+    "pos": "noun",
+    "def": "Love between two people, or a story about it.",
+    "ex": "Their romance began at a bus stop.",
+    "say": "roh-MANS",
+    "note": "",
+    "themes": [
+     "feelings",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "infatuated",
+    "pos": "adjective",
+    "def": "Filled with a strong, foolish love that often does not last.",
+    "ex": "He was infatuated with a girl he had never spoken to.",
+    "say": "in-FACH-oo-ay-tid",
+    "note": "From the Latin word for foolish.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "enamoured",
+    "pos": "adjective",
+    "def": "In love with, or charmed by.",
+    "ex": "She was enamoured of the sea.",
+    "say": "en-AM-erd",
+    "note": "From the French word for love.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "smitten",
+    "pos": "adjective",
+    "def": "Suddenly and strongly in love, as if you had been struck.",
+    "ex": "One smile and he was smitten.",
+    "say": "SMIT-un",
+    "note": "From the old verb smite, to hit.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "besotted",
+    "pos": "adjective",
+    "def": "So much in love that you act foolishly.",
+    "ex": "They are besotted with their new baby.",
+    "say": "bih-SOT-id",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "twitterpated",
+    "pos": "adjective",
+    "def": "Dizzy with love.",
+    "ex": "Every spring the robins get twitterpated.",
+    "say": "TWIT-er-pay-tid",
+    "note": "It became known through the film Bambi, in 1942.",
+    "themes": [
+     "feelings",
+     "movies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lovesick",
+    "pos": "adjective",
+    "def": "So full of love or longing that you cannot eat, sleep or think.",
+    "ex": "The lovesick poet walked into a lamp post.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "unrequited",
+    "pos": "adjective",
+    "def": "Not returned: you love someone who does not love you.",
+    "ex": "Unrequited love has filled many notebooks.",
+    "say": "un-rih-KWY-tid",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sadness"
+    ],
+    "g": 8
+   },
+   {
+    "w": "suitor",
+    "pos": "noun",
+    "def": "An old word for a man who hopes to marry a certain person.",
+    "ex": "The princess gave each suitor a riddle.",
+    "say": "SOO-ter",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "courtship",
+    "pos": "noun",
+    "def": "The time when two people get to know each other and may decide to marry. Animals have it too.",
+    "ex": "The courtship of cranes is a dance.",
+    "say": "KORT-ship",
+    "note": "",
+    "themes": [
+     "animals",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "woo",
+    "pos": "verb",
+    "def": "To try to win someone's love.",
+    "ex": "He tried to woo her with home-made jam.",
+    "say": "WOO",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "elope",
+    "pos": "verb",
+    "def": "To run away and get married in secret.",
+    "ex": "They decided to elope and told only the cat.",
+    "say": "ih-LOHP",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jilt",
+    "pos": "verb",
+    "def": "To leave someone suddenly after promising love.",
+    "ex": "It was cruel to jilt him a week before the wedding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sadness"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rendezvous",
+    "pos": "noun",
+    "def": "A meeting at a time and place you have agreed on.",
+    "ex": "Our rendezvous was at noon by the clock tower.",
+    "say": "RON-day-voo",
+    "note": "French for present yourselves.",
+    "themes": [
+     "travel"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tryst",
+    "pos": "noun",
+    "def": "A secret meeting of two people in love.",
+    "ex": "They kept their tryst under the old oak.",
+    "say": "TRIST",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "intimate",
+    "pos": "adjective",
+    "def": "Very close and private.",
+    "ex": "Only their most intimate friends knew.",
+    "say": "IN-tih-mit",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 8
+   },
+   {
+    "w": "confide",
+    "pos": "verb",
+    "def": "To tell someone a secret because you trust them.",
+    "ex": "I confide in my grandmother.",
+    "say": "kun-FYD",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 5
+   },
+   {
+    "w": "confidant",
+    "pos": "noun",
+    "def": "A person you trust with your secrets.",
+    "ex": "Her brother was her only confidant.",
+    "say": "KON-fih-dahnt",
+    "note": "A woman is sometimes called a confidante.",
+    "themes": [
+     "friends",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amicable",
+    "pos": "adjective",
+    "def": "Friendly, above all when people have different wishes.",
+    "ex": "They ended the argument with an amicable handshake.",
+    "say": "AM-ih-kuh-bul",
+    "note": "From the Latin word for friend.",
+    "themes": [
+     "friends"
+    ],
+    "g": 6
+   },
+   {
+    "w": "camaraderie",
+    "pos": "noun",
+    "def": "The warm, easy feeling in a group of friends or a team.",
+    "ex": "The camaraderie in the locker room kept her playing.",
+    "say": "kah-muh-RAH-duh-ree",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 6
+   },
+   {
+    "w": "platonic",
+    "pos": "adjective",
+    "def": "Of a close friendship: without romance.",
+    "ex": "Their friendship is purely platonic.",
+    "say": "pluh-TON-ik",
+    "note": "Named after Plato, the Greek thinker.",
+    "themes": [
+     "friends"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bromance",
+    "pos": "noun",
+    "def": "A very close friendship between two men, without romance.",
+    "ex": "The film is about the bromance of two astronauts.",
+    "say": "BROH-mans",
+    "note": "Made from brother and romance.",
+    "themes": [
+     "friends"
+    ],
+    "g": 6
+   },
+   {
+    "w": "frenemy",
+    "pos": "noun",
+    "def": "Someone who acts like a friend but is also a rival (a person you compete with).",
+    "ex": "My frenemy helped me study and then bragged about her mark.",
+    "say": "FREN-uh-mee",
+    "note": "Made from friend and enemy.",
+    "themes": [
+     "friends",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bisexual",
+    "pos": "adjective",
+    "def": "Able to fall in love with people of more than one sex.",
+    "ex": "She told her friends that she is bisexual.",
+    "say": "by-SEK-shoo-ul",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aromantic",
+    "pos": "adjective",
+    "def": "Feeling little or no romantic love for others.",
+    "ex": "He is aromantic, and his friends are the centre of his life.",
+    "say": "ay-roh-MAN-tik",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "trousseau",
+    "pos": "noun",
+    "def": "The clothes and linen that a bride used to collect before her wedding.",
+    "ex": "Her trousseau filled three trunks.",
+    "say": "TROO-soh",
+    "note": "From the French word for bundle.",
+    "themes": [
+     "weddings",
+     "clothing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hope chest",
+    "pos": "noun",
+    "def": "A box in which a young woman kept sheets, dishes and clothes for the day she married.",
+    "ex": "The quilt lay in her hope chest for ten years.",
+    "say": "",
+    "note": "In Britain it was called the bottom drawer.",
+    "themes": [
+     "weddings",
+     "history",
+     "furniture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dowry",
+    "pos": "noun",
+    "def": "Money or goods that a bride's family gave to the husband.",
+    "ex": "Her dowry was two cows and a feather bed.",
+    "say": "DOW-ree",
+    "note": "",
+    "themes": [
+     "weddings",
+     "money",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nuptials",
+    "pos": "noun",
+    "def": "A grand word for a wedding.",
+    "ex": "The nuptials took place at noon in the cathedral.",
+    "say": "NUP-shulz",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "betrothed",
+    "pos": "adjective",
+    "def": "An old word for engaged to be married.",
+    "ex": "They had been betrothed since the spring.",
+    "say": "bih-TROHTHD",
+    "note": "",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "conjugal",
+    "pos": "adjective",
+    "def": "To do with marriage or with a married couple.",
+    "ex": "They argued about conjugal duties, such as who takes out the garbage.",
+    "say": "KON-juh-gul",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "uxorious",
+    "pos": "adjective",
+    "def": "Loving your wife very much, perhaps even too much.",
+    "ex": "The uxorious duke named four ships after his wife.",
+    "say": "uk-SOR-ee-us",
+    "note": "From the Latin word for wife.",
+    "themes": [
+     "weddings",
+     "character"
+    ],
+    "g": 8
+   },
+   {
+    "w": "banns",
+    "pos": "noun",
+    "def": "The announcement of a coming wedding, read out in church so that anybody may object.",
+    "ex": "The banns were read on three Sundays.",
+    "say": "BANZ",
+    "note": "",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "monogamy",
+    "pos": "noun",
+    "def": "Having only one partner at a time.",
+    "ex": "Swans are known for their monogamy.",
+    "say": "muh-NOG-uh-mee",
+    "note": "",
+    "themes": [
+     "animals",
+     "weddings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "polygamy",
+    "pos": "noun",
+    "def": "Being married to more than one person at the same time.",
+    "ex": "Polygamy is against the law in Canada.",
+    "say": "puh-LIG-uh-mee",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bigamy",
+    "pos": "noun",
+    "def": "The crime of marrying someone while you are still married to someone else.",
+    "ex": "He was charged with bigamy when his two wives met on a train.",
+    "say": "BIG-uh-mee",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "divorce",
+    "pos": "noun",
+    "def": "The end of a marriage by law.",
+    "ex": "After the divorce, I had two homes and two beds.",
+    "say": "dih-VORS",
+    "note": "",
+    "themes": [
+     "families",
+     "law"
+    ],
+    "g": 5
+   },
+   {
+    "w": "consort",
+    "pos": "noun",
+    "def": "The husband or wife of a king or queen.",
+    "ex": "The queen's consort walked one step behind her.",
+    "say": "KON-sort",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "avuncular",
+    "pos": "adjective",
+    "def": "Like a kind uncle.",
+    "ex": "The bus driver gave us an avuncular wink.",
+    "say": "uh-VUNG-kyuh-ler",
+    "note": "From the Latin word for uncle, which also gave us uncle.",
+    "themes": [
+     "families",
+     "character"
+    ],
+    "g": 6
+   },
+   {
+    "w": "torch song",
+    "pos": "noun",
+    "def": "A sad song about love that is not returned.",
+    "ex": "She closed the show with a slow torch song.",
+    "say": "",
+    "note": "To carry a torch for someone is to go on loving them in secret.",
+    "themes": [
+     "music",
+     "sadness"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Dear John letter",
+    "pos": "noun",
+    "def": "A letter that ends a love affair.",
+    "ex": "The soldier got a Dear John letter two weeks before he came home.",
+    "say": "",
+    "note": "The name comes from the time of the Second World War.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lover",
+    "pos": "noun",
+    "def": "A person who is in love with someone and shares a romance with them.",
+    "ex": "In the ballad, her lover sails away and never returns.",
+    "say": "LUV-er",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Casanova",
+    "pos": "noun",
+    "def": "A man who charms many people and stays with none.",
+    "ex": "The office Casanova sent the same poem to everybody.",
+    "say": "kaz-uh-NOH-vuh",
+    "note": "Named after Giacomo Casanova of Venice, who wrote about his many love affairs in the 1700s.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Boston marriage",
+    "pos": "noun",
+    "def": "An old American name for two women who made their home together and needed no man's money.",
+    "ex": "The two teachers lived in a Boston marriage for 40 years.",
+    "say": "",
+    "note": "The name was used in the late 1800s. Some of these couples were in love, others were close friends.",
+    "themes": [
+     "history",
+     "friends"
+    ],
+    "g": 9
+   },
+   {
+    "w": "devotion",
+    "pos": "noun",
+    "def": "Deep love that lasts and shows in what you do.",
+    "ex": "She nursed the old horse with devotion.",
+    "say": "dih-VOH-shun",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "estranged",
+    "pos": "adjective",
+    "def": "No longer friendly or in touch with someone you were once close to.",
+    "ex": "The estranged brothers met again at the lake.",
+    "say": "ih-STRAYNJD",
+    "note": "",
+    "themes": [
+     "families",
+     "sadness"
+    ],
+    "g": 8
+   },
+   {
+    "w": "reconcile",
+    "pos": "verb",
+    "def": "To become friends again after a quarrel.",
+    "ex": "It took two years and a pie to reconcile the neighbours.",
+    "say": "REK-un-syl",
+    "note": "",
+    "themes": [
+     "friends"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "bellibone",
+    "pos": "noun",
+    "def": "A lost word for a woman who is both pretty and good.",
+    "ex": "The shepherd in the poem sings about his bellibone.",
+    "say": "BEL-ih-bohn",
+    "note": "From French: belle et bonne, beautiful and good.",
+    "themes": [
+     "sweet names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "leman",
+    "pos": "noun",
+    "def": "A very old word for a sweetheart.",
+    "ex": "The knight wore a ribbon from his leman.",
+    "say": "LEM-un",
+    "note": "From the Old English word for dear.",
+    "themes": [
+     "sweet names",
+     "Old English"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sweeting",
+    "pos": "noun",
+    "def": "An old word for darling, and also for a sweet apple.",
+    "ex": "Trip no further, pretty sweeting, sings the clown in Shakespeare.",
+    "say": "SWEE-ting",
+    "note": "",
+    "themes": [
+     "sweet names",
+     "Shakespeare"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dilling",
+    "pos": "noun",
+    "def": "An old word for a darling, above all the youngest child of the family.",
+    "ex": "As the dilling of nine children, she got every hug and every hand-me-down.",
+    "say": "DIL-ing",
+    "note": "",
+    "themes": [
+     "sweet names",
+     "families"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dowsabel",
+    "pos": "noun",
+    "def": "An old word for a sweetheart.",
+    "ex": "He called every milkmaid his dowsabel.",
+    "say": "DOW-suh-bel",
+    "note": "From a woman's name; the same Latin words mean sweet and beautiful.",
+    "themes": [
+     "sweet names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bawcock",
+    "pos": "noun",
+    "def": "An old, friendly word for a fine fellow.",
+    "ex": "Good day, my bawcock, how is the hay?",
+    "say": "BAW-kok",
+    "note": "Shakespeare used it.",
+    "themes": [
+     "sweet names",
+     "friends",
+     "Shakespeare"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jo",
+    "pos": "noun",
+    "def": "A Scottish word for a sweetheart.",
+    "ex": "John Anderson, my jo, begins a song by Robert Burns.",
+    "say": "JOH",
+    "note": "From the same word as joy.",
+    "themes": [
+     "sweet names",
+     "Scotland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "acushla",
+    "pos": "noun",
+    "def": "An Irish word for darling.",
+    "ex": "Don't cry, acushla, the cow will come home.",
+    "say": "uh-KUSH-luh",
+    "note": "From the Irish for pulse, as in the beat of my heart.",
+    "themes": [
+     "sweet names",
+     "Ireland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mavourneen",
+    "pos": "noun",
+    "def": "An Irish word for my darling.",
+    "ex": "Good night, mavourneen, said the old nurse.",
+    "say": "muh-VOOR-neen",
+    "note": "",
+    "themes": [
+     "sweet names",
+     "Ireland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "asthore",
+    "pos": "noun",
+    "def": "An Irish word for a loved one.",
+    "ex": "Come home to me, asthore, before the snow.",
+    "say": "uh-STHOR",
+    "note": "From the Irish word for treasure.",
+    "themes": [
+     "sweet names",
+     "Ireland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pigsney",
+    "pos": "noun",
+    "def": "A very old pet name for a sweetheart.",
+    "ex": "He calls her his pigsney, and she calls him worse.",
+    "say": "PIGZ-nee",
+    "note": "It is said to mean pig's eye, because a pig's eye is small and bright.",
+    "themes": [
+     "sweet names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hinny",
+    "pos": "noun",
+    "def": "In the north of England and in Scotland, a way to say honey to someone you like.",
+    "ex": "Come in, hinny, and get warm.",
+    "say": "HIN-ee",
+    "note": "A hinny is also the young of a male horse and a female donkey.",
+    "themes": [
+     "sweet names",
+     "Scotland",
+     "England"
+    ],
+    "g": 5
+   },
+   {
+    "w": "swain",
+    "pos": "noun",
+    "def": "An old word for a young man in love, often from the country.",
+    "ex": "The swain waited by the gate with a bunch of daisies.",
+    "say": "SWAYN",
+    "note": "From an Old Norse word for boy. The same word is hiding in boatswain.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "inamorata",
+    "pos": "noun",
+    "def": "A woman someone is in love with.",
+    "ex": "He wrote 60 poems to his inamorata.",
+    "say": "in-am-uh-RAH-tuh",
+    "note": "From Italian. A man is an inamorato.",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "paramour",
+    "pos": "noun",
+    "def": "An old word for a lover, above all a secret one.",
+    "ex": "In the old tale, the queen hides her paramour in a chest.",
+    "say": "PAIR-uh-moor",
+    "note": "From French words for by love.",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "buss",
+    "pos": "noun",
+    "def": "An old word for a kiss.",
+    "ex": "Grandmother gave him a loud buss on each cheek.",
+    "say": "BUS",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "osculate",
+    "pos": "verb",
+    "def": "A grand word for kiss.",
+    "ex": "The film stars had to osculate eleven times before the director was happy.",
+    "say": "OS-kyuh-layt",
+    "note": "From the Latin for little mouth. In math, two curves osculate when they just touch.",
+    "themes": [
+     "feelings",
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philematology",
+    "pos": "noun",
+    "def": "The study of kissing.",
+    "ex": "A book of philematology would need very good pictures.",
+    "say": "fih-lem-uh-TOL-uh-jee",
+    "note": "From the Greek word for kiss.",
+    "themes": [
+     "science",
+     "-ology"
+    ],
+    "g": 7
+   },
+   {
+    "w": "canoodle",
+    "pos": "verb",
+    "def": "To kiss and cuddle.",
+    "ex": "They canoodle in the back row and miss the whole film.",
+    "say": "kuh-NOO-dul",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spoon",
+    "pos": "verb",
+    "def": "Besides the thing you eat soup with, an old slang word for kissing and cuddling.",
+    "ex": "In the old song, they spoon by the light of the moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "slang"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sheep's eyes",
+    "pos": "noun",
+    "def": "Looks full of silly love.",
+    "ex": "He made sheep's eyes at her across the choir.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oeillade",
+    "pos": "noun",
+    "def": "A look of love thrown at someone.",
+    "ex": "She sent him one oeillade over the top of her fan.",
+    "say": "uh-YAHD",
+    "note": "From the French word for eye.",
+    "themes": [
+     "feelings",
+     "France"
+    ],
+    "g": 9
+   },
+   {
+    "w": "limerence",
+    "pos": "noun",
+    "def": "The state of being so in love that you can think of nothing else.",
+    "ex": "In the first weeks of limerence, he burned every meal.",
+    "say": "LIM-er-uns",
+    "note": "Made up by Dorothy Tennov, who wrote about it in the 1970s.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "redamancy",
+    "pos": "noun",
+    "def": "The act of loving back someone who loves you.",
+    "ex": "Redamancy is what every valentine hopes for.",
+    "say": "RED-uh-mun-see",
+    "note": "From the Latin for love again.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amity",
+    "pos": "noun",
+    "def": "Friendship and peace.",
+    "ex": "The two towns have lived in amity for 100 years.",
+    "say": "AM-ih-tee",
+    "note": "",
+    "themes": [
+     "friends",
+     "peace"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cater-cousin",
+    "pos": "noun",
+    "def": "An old word for a very good friend who is almost family.",
+    "ex": "They were cater-cousins; one cater-cousin never ate without the other.",
+    "say": "KAY-ter kuz-in",
+    "note": "",
+    "themes": [
+     "friends",
+     "families"
+    ],
+    "g": 5
+   },
+   {
+    "w": "playfere",
+    "pos": "noun",
+    "def": "A lost word for someone you play with.",
+    "ex": "The prince had no playfere but the cook's son.",
+    "say": "PLAY-feer",
+    "note": "",
+    "themes": [
+     "friends",
+     "play"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fidus Achates",
+    "pos": "noun",
+    "def": "A faithful friend who is always at your side.",
+    "ex": "Dr. Watson is the fidus Achates of Sherlock Holmes.",
+    "say": "FY-dus uh-KAY-teez",
+    "note": "Achates is the loyal friend of the hero in a Latin poem by Virgil.",
+    "themes": [
+     "friends",
+     "books"
+    ],
+    "g": 9
+   },
+   {
+    "w": "godsib",
+    "pos": "noun",
+    "def": "An Old English word for a godparent (someone who promises to help raise a child).",
+    "ex": "The godsib held the baby by the fire.",
+    "say": "GOD-sib",
+    "note": "It turned into gossip, because close friends like to talk.",
+    "themes": [
+     "families",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "couthy",
+    "pos": "adjective",
+    "def": "A Scottish word for friendly and comfortable.",
+    "ex": "It was a couthy little kitchen with a singing kettle.",
+    "say": "KOO-thee",
+    "note": "",
+    "themes": [
+     "friends",
+     "Scotland"
+    ],
+    "g": 5
+   },
+   {
+    "w": "billet-doux",
+    "pos": "noun",
+    "def": "A love letter.",
+    "ex": "He slipped a billet-doux into her library book.",
+    "say": "bil-ay-DOO",
+    "note": "French for sweet note.",
+    "themes": [
+     "writing",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aubade",
+    "pos": "noun",
+    "def": "A song or poem for the dawn, often about two people in love who must part.",
+    "ex": "The poet wrote an aubade and then went back to bed.",
+    "say": "oh-BAHD",
+    "note": "From the French word for dawn.",
+    "themes": [
+     "music",
+     "poetry"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epithalamium",
+    "pos": "noun",
+    "def": "A song or poem for a wedding.",
+    "ex": "Her brother read an epithalamium that rhymed love with glove.",
+    "say": "ep-ih-thuh-LAY-mee-um",
+    "note": "From the Greek for at the bridal chamber.",
+    "themes": [
+     "weddings",
+     "poetry"
+    ],
+    "g": 8
+   },
+   {
+    "w": "prothalamion",
+    "pos": "noun",
+    "def": "A song or poem written before a wedding.",
+    "ex": "The poet sent his prothalamion a week early.",
+    "say": "proh-thuh-LAY-mee-un",
+    "note": "Edmund Spenser made up the word for a poem of 1596.",
+    "themes": [
+     "weddings",
+     "poetry"
+    ],
+    "g": 8
+   },
+   {
+    "w": "posy ring",
+    "pos": "noun",
+    "def": "A ring with a short line of verse written inside.",
+    "ex": "Inside the posy ring it says, my heart is yours.",
+    "say": "POH-zee",
+    "note": "Posy is short for poesy, an old word for a poem.",
+    "themes": [
+     "gifts",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gimmal ring",
+    "pos": "noun",
+    "def": "A ring made of two or three rings that fit together, once shared by a couple until their wedding.",
+    "ex": "Each of them wore half of the gimmal ring.",
+    "say": "JIM-ul",
+    "note": "",
+    "themes": [
+     "gifts",
+     "history",
+     "weddings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "luckenbooth",
+    "pos": "noun",
+    "def": "A Scottish silver pin in the shape of a heart, often with a crown, given as a sign of love.",
+    "ex": "He pinned a luckenbooth on her shawl.",
+    "say": "LUK-un-booth",
+    "note": "Named after the locked booths, the little shops in Edinburgh that sold them.",
+    "themes": [
+     "gifts",
+     "Scotland"
+    ],
+    "g": 6
+   },
+   {
+    "w": "love apple",
+    "pos": "noun",
+    "def": "An old name for a tomato.",
+    "ex": "Great-Great-Grandmother would not eat a love apple.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bundling",
+    "pos": "noun",
+    "def": "An old custom that let a courting couple share a bed for warmth, fully dressed, sometimes with a board between them.",
+    "ex": "On freezing nights in the 1700s, bundling saved firewood.",
+    "say": "",
+    "note": "It was known in Wales and in New England.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "troth",
+    "pos": "noun",
+    "def": "An old word for a promise to be true.",
+    "ex": "They gave each other their troth under the apple tree.",
+    "say": "TROHTH",
+    "note": "A form of the word truth.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "handfasting",
+    "pos": "noun",
+    "def": "An old custom of joining hands as a promise to marry. Some couples today have their hands tied with a ribbon.",
+    "ex": "At the handfasting, a red ribbon was tied around their wrists.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "paranymph",
+    "pos": "noun",
+    "def": "An old word for a best man or a bridesmaid.",
+    "ex": "The paranymph carried the shoes, the rings and the sandwiches.",
+    "say": "PAIR-uh-nimf",
+    "note": "From the Greek for beside the bride.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "penny wedding",
+    "pos": "noun",
+    "def": "A Scottish wedding where every guest paid a little for the food and the fiddler.",
+    "ex": "At the penny wedding they danced until the milk was delivered.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shivaree",
+    "pos": "noun",
+    "def": "A noisy joke on a newly married couple: friends bang pots and pans under their window at night.",
+    "ex": "The shivaree went on until the bride threw down some candy.",
+    "say": "shiv-uh-REE",
+    "note": "From the French word charivari.",
+    "themes": [
+     "weddings",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "morganatic",
+    "pos": "adjective",
+    "def": "Of a marriage between a royal person and someone of lower rank, whose children cannot inherit the crown.",
+    "ex": "The prince chose a morganatic marriage and lost nothing but his temper.",
+    "say": "mor-guh-NAT-ik",
+    "note": "",
+    "themes": [
+     "weddings",
+     "history",
+     "law"
+    ],
+    "g": 10
+   },
+   {
+    "w": "maritorious",
+    "pos": "adjective",
+    "def": "Loving your husband very much, perhaps too much.",
+    "ex": "The maritorious countess had her husband painted 30 times.",
+    "say": "mair-ih-TOR-ee-us",
+    "note": "From the Latin word for husband. It is the partner of uxorious.",
+    "themes": [
+     "weddings",
+     "character"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sororal",
+    "pos": "adjective",
+    "def": "To do with sisters, or like a sister.",
+    "ex": "With sororal kindness, she lent me her second-best skates.",
+    "say": "suh-ROR-ul",
+    "note": "From the Latin word for sister.",
+    "themes": [
+     "families"
+    ],
+    "g": 6
+   },
+   {
+    "w": "materteral",
+    "pos": "adjective",
+    "def": "Like an aunt.",
+    "ex": "She gave us materteral advice and a tin of cookies.",
+    "say": "muh-TUR-ter-ul",
+    "note": "From the Latin word for a mother's sister. It is the partner of avuncular (like an uncle).",
+    "themes": [
+     "families"
+    ],
+    "g": 6
+   },
+   {
+    "w": "novercal",
+    "pos": "adjective",
+    "def": "To do with a stepmother.",
+    "ex": "Fairy tales are unfair to novercal love.",
+    "say": "noh-VUR-kul",
+    "note": "From the Latin word for stepmother.",
+    "themes": [
+     "families"
+    ],
+    "g": 7
+   },
+   {
+    "w": "storge",
+    "pos": "noun",
+    "def": "The love between parents and children.",
+    "ex": "You can see storge in the way she ties his scarf.",
+    "say": "STOR-gee",
+    "note": "One of several Greek words for love. The g is hard.",
+    "themes": [
+     "families",
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "agape",
+    "pos": "noun",
+    "def": "A Greek word for unselfish love for all people.",
+    "ex": "The nurse's agape reached every bed in the ward.",
+    "say": "uh-GAH-pay",
+    "note": "Not the English word agape (uh-GAYP), with your mouth wide open.",
+    "themes": [
+     "feelings",
+     "religion"
+    ],
+    "g": 9
+   },
+   {
+    "w": "eros",
+    "pos": "noun",
+    "def": "The Greek word for the burning love between lovers.",
+    "ex": "The poem is about eros, not about friendship.",
+    "say": "AIR-os",
+    "note": "Eros was also the god of love, whom the Romans called Cupid.",
+    "themes": [
+     "feelings",
+     "myths"
+    ],
+    "g": 10
+   },
+   {
+    "w": "coup de foudre",
+    "pos": "noun",
+    "def": "Love at first sight, like a bolt of lightning.",
+    "ex": "It was a coup de foudre over the frozen peas.",
+    "say": "koo duh FOO-druh",
+    "note": "French for a stroke of lightning.",
+    "themes": [
+     "feelings",
+     "France"
+    ],
+    "g": 7
+   },
+   {
+    "w": "saudade",
+    "pos": "noun",
+    "def": "A Portuguese word for a sweet, sad longing for someone or something you miss.",
+    "ex": "The old song from Lisbon is full of saudade.",
+    "say": "sow-DAH-duh",
+    "note": "",
+    "themes": [
+     "feelings",
+     "sadness"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polyphiloprogenitive",
+    "pos": "adjective",
+    "def": "Having a great many children.",
+    "ex": "The polyphiloprogenitive rabbits soon needed a bigger garden.",
+    "say": "pol-ee-fil-oh-proh-JEN-ih-tiv",
+    "note": "T. S. Eliot opens a poem with it.",
+    "themes": [
+     "families",
+     "animals"
+    ],
+    "g": 9
+   },
+   {
+    "w": "basorexia",
+    "pos": "noun",
+    "def": "A new, playful word for a sudden wish to kiss someone.",
+    "ex": "A slow song came on, and so did his basorexia.",
+    "say": "bas-oh-REK-see-uh",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "callipygian",
+    "pos": "adjective",
+    "def": "Having beautiful buttocks.",
+    "ex": "The museum in Naples has a famous callipygian Venus.",
+    "say": "kal-ih-PIJ-ee-un",
+    "note": "From the Greek words for beautiful and buttocks.",
+    "themes": [
+     "art",
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "aphrodisiac",
+    "pos": "noun",
+    "def": "A food, drink or drug that is said to make people want sex.",
+    "ex": "Oysters are called an aphrodisiac, but there is little proof.",
+    "say": "af-ruh-DIZ-ee-ak",
+    "note": "Named after Aphrodite, the Greek goddess of love.",
+    "themes": [
+     "food"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "erotic",
+    "pos": "adjective",
+    "def": "To do with sexual love or desire.",
+    "ex": "The gallery keeps its erotic prints in a separate room.",
+    "say": "ih-ROT-ik",
+    "note": "From the Greek word for love.",
+    "themes": [
+     "art"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "lascivious",
+    "pos": "adjective",
+    "def": "Showing sexual desire in an open and unpleasant way.",
+    "ex": "She moved to another seat to get away from his lascivious stare.",
+    "say": "luh-SIV-ee-us",
+    "note": "",
+    "themes": [
+     "character"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "concupiscence",
+    "pos": "noun",
+    "def": "Strong sexual desire.",
+    "ex": "The preacher warned the village against concupiscence.",
+    "say": "kon-KYOO-pih-suns",
+    "note": "",
+    "themes": [
+     "religion"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "consummate",
+    "pos": "verb",
+    "def": "To make a marriage complete by having sex for the first time.",
+    "ex": "The royal marriage was ended because the couple did not consummate it.",
+    "say": "KON-suh-mayt",
+    "note": "As an adjective (kun-SUM-it), it means perfect.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "adultery",
+    "pos": "noun",
+    "def": "Sex between a married person and someone who is not their husband or wife.",
+    "ex": "For centuries, adultery was almost the only ground for divorce.",
+    "say": "uh-DUL-tuh-ree",
+    "note": "",
+    "themes": [
+     "law",
+     "weddings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cuckold",
+    "pos": "noun",
+    "def": "An old mocking word for a man whose wife loves someone else.",
+    "ex": "In old comedies, the cuckold is the last to know.",
+    "say": "KUK-uld",
+    "note": "From the cuckoo, a bird that lays its eggs in the nests of others.",
+    "themes": [
+     "theatre",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "mistress",
+    "pos": "noun",
+    "def": "A woman who has a long love affair with a married man. It once meant the woman in charge of a house or a school.",
+    "ex": "The king gave his mistress a house by the river.",
+    "say": "MIS-tris",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "philanderer",
+    "pos": "noun",
+    "def": "A man who has one love affair after another and does not mean any of them.",
+    "ex": "Everyone but his wife knew that he was a philanderer.",
+    "say": "fih-LAN-der-er",
+    "note": "From the Greek for loving and man.",
+    "themes": [
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "Wikipedia (facts in the notes)"
+ ],
+ "notes": "New collection, 27 December 2026. Every word has a grade (g). Couples of all kinds are in the sentences without comment, as in life. Adult: true for words about sex and unfaithfulness (aphrodisiac, erotic, lascivious, concupiscence, callipygian, Casanova, consummate, cuckold, adultery, mistress, philanderer). Left out: Two-Spirit (an Indigenous term, for Indigenous speakers to explain), desiderium, camarade, basiate and redamant (not found in an ordinary dictionary)."
+}

@@ -1,0 +1,2514 @@
+{
+ "id": "telling-the-future",
+ "title": "Telling the Future",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Divination and Fortune-Telling (-mancy), for ideas only",
+ "intro": "People have always wondered what tomorrow will bring. Here are words for luck, wishes and signs, and for the ways people have tried to read what is coming, from tea leaves to cheese. The ending -mancy means telling the future by. These are customs and history: nobody has shown that they work.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "luck",
+    "pos": "noun",
+    "def": "Good or bad things that happen by chance.",
+    "ex": "It was good luck to find my mitten in the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lucky",
+    "pos": "adjective",
+    "def": "Having good things happen by chance.",
+    "ex": "I was lucky and got the last cookie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "unlucky",
+    "pos": "adjective",
+    "def": "Having bad things happen by chance.",
+    "ex": "We were unlucky, and it rained on our picnic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "good luck",
+    "pos": "noun",
+    "def": "Words you say when you hope things go well for someone.",
+    "ex": "Good luck in your race today!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wish",
+    "pos": "noun",
+    "def": "Something you hope will come true.",
+    "ex": "Close your eyes and make a wish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dream",
+    "pos": "noun",
+    "def": "A story your mind makes while you sleep.",
+    "ex": "I had a dream about a flying cow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "guess",
+    "pos": "verb",
+    "def": "To say what you think is right when you are not sure.",
+    "ex": "Can you guess what is in the box?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "thinking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tomorrow",
+    "pos": "noun",
+    "def": "The day after today.",
+    "ex": "Tomorrow we will go to the zoo.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "time",
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "future",
+    "pos": "noun",
+    "def": "The time that has not come yet.",
+    "ex": "In the future I want to drive a train.",
+    "say": "FYOO-chur",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sign",
+    "pos": "noun",
+    "def": "Something you see that tells you about something else.",
+    "ex": "Red leaves are a sign that fall is here.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clue",
+    "pos": "noun",
+    "def": "A small thing that helps you find an answer.",
+    "ex": "The muddy boots were a clue.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mystery"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hope",
+    "pos": "verb",
+    "def": "To want something to happen and think that it can.",
+    "ex": "I hope it snows tonight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "magic",
+    "pos": "noun",
+    "def": "A power in stories that makes impossible things happen.",
+    "ex": "The wizard used magic to turn the frog blue.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "magic",
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "charm",
+    "pos": "noun",
+    "def": "A small thing people carry because they hope it brings luck.",
+    "ex": "Grandpa keeps a tiny silver shoe as a charm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "clover",
+    "pos": "noun",
+    "def": "A small green plant that most often has three round leaves.",
+    "ex": "Bees love the clover in our yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "four-leaf clover",
+    "pos": "noun",
+    "def": "A clover plant with four leaves instead of three, which many people think is lucky.",
+    "ex": "I looked all morning and found one four-leaf clover.",
+    "say": "",
+    "note": "People have called it lucky for about 400 years.",
+    "themes": [
+     "plants",
+     "luck"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shooting star",
+    "pos": "noun",
+    "def": "A quick streak of light in the night sky. Many people make a wish when they see one.",
+    "ex": "We saw a shooting star over the lake.",
+    "say": "",
+    "note": "It is not a star at all. It is a bit of space rock that glows as it falls through the air.",
+    "themes": [
+     "space",
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wishing well",
+    "pos": "noun",
+    "def": "A well or fountain where people drop in a coin and make a wish.",
+    "ex": "She threw a penny into the wishing well.",
+    "say": "",
+    "note": "The Romans dropped coins into springs and wells too, as gifts.",
+    "themes": [
+     "luck",
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wishbone",
+    "pos": "noun",
+    "def": "A bone shaped like a Y in a chicken or turkey. Two people pull it, and the one with the longer piece makes a wish.",
+    "ex": "My sister and I each held one end of the wishbone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "luck"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lucky penny",
+    "pos": "noun",
+    "def": "A penny that someone keeps because they think it brings good luck.",
+    "ex": "I keep my lucky penny in my pocket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "money",
+     "luck"
+    ],
+    "g": 0
+   },
+   {
+    "w": "horseshoe",
+    "pos": "noun",
+    "def": "A curved piece of metal nailed under a horse's hoof. Some people hang one up for luck.",
+    "ex": "There is an old horseshoe over the barn door.",
+    "say": "HORS-shoo",
+    "note": "",
+    "themes": [
+     "horses",
+     "luck"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ladybug",
+    "pos": "noun",
+    "def": "A small round beetle, often red with black spots. Some people think it is lucky when one lands on you.",
+    "ex": "A ladybug landed on my thumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "luck"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cross your fingers",
+    "pos": "verb",
+    "def": "To put one finger over the next one and hope for good luck.",
+    "ex": "Cross your fingers and hope the bus comes soon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sayings",
+     "luck"
+    ],
+    "g": 1
+   },
+   {
+    "w": "knock on wood",
+    "pos": "verb",
+    "def": "To tap something made of wood so that your good luck will not stop.",
+    "ex": "I have not been sick all winter, knock on wood.",
+    "say": "",
+    "note": "In Britain people say touch wood.",
+    "themes": [
+     "sayings",
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crystal ball",
+    "pos": "noun",
+    "def": "A ball of clear glass. In stories, people look into it to see the future.",
+    "ex": "The puppet looked into her crystal ball and saw a pizza.",
+    "say": "KRIS-tul bawl",
+    "note": "",
+    "themes": [
+     "stories",
+     "magic"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fortune cookie",
+    "pos": "noun",
+    "def": "A folded, crunchy cookie with a little message inside.",
+    "ex": "My fortune cookie said I would meet a new friend.",
+    "say": "FOR-chun",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fortune teller",
+    "pos": "noun",
+    "def": "A person who says they can tell you what will happen to you.",
+    "ex": "At the fair, a fortune teller looked at my hand.",
+    "say": "FOR-chun",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "paper fortune teller",
+    "pos": "noun",
+    "def": "A folded paper toy that opens and shuts on your fingers, with a message under each flap.",
+    "ex": "Pick a colour on my paper fortune teller.",
+    "say": "",
+    "note": "Also called a cootie catcher.",
+    "themes": [
+     "toys"
+    ],
+    "g": 2
+   },
+   {
+    "w": "coin toss",
+    "pos": "noun",
+    "def": "Throwing a coin in the air to choose something by which side lands up.",
+    "ex": "We won the coin toss, so we got the puck first.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "black cat",
+    "pos": "noun",
+    "def": "A cat with black fur. Some people used to think it was bad luck, and others thought it was good luck.",
+    "ex": "A black cat slept on our steps.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "luck"
+    ],
+    "g": 1
+   },
+   {
+    "w": "draw straws",
+    "pos": "verb",
+    "def": "To pick from a bunch of straws. The person who gets the short one has to do the job.",
+    "ex": "Let's draw straws to see who feeds the pigs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck",
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Groundhog Day",
+    "pos": "noun",
+    "def": "February 2. People watch a groundhog (a chubby, furry animal), and if it sees its shadow, they say winter will last longer.",
+    "ex": "On Groundhog Day we made paper shadows at school.",
+    "say": "",
+    "note": "A famous Canadian groundhog is Wiarton Willie in Ontario.",
+    "themes": [
+     "animals",
+     "Canada",
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "mascot",
+    "pos": "noun",
+    "def": "An animal, person or toy that stands for a team and is meant to bring it luck.",
+    "ex": "Our team's mascot is a moose in a red scarf.",
+    "say": "MAS-kot",
+    "note": "From a French word that first came from a word for a witch.",
+    "themes": [
+     "sports",
+     "luck"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "fortune",
+    "pos": "noun",
+    "def": "Luck, or the things that will happen to you. It can also mean a lot of money.",
+    "ex": "It was his good fortune to be born near the sea.",
+    "say": "FOR-chun",
+    "note": "",
+    "themes": [
+     "luck",
+     "money"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chance",
+    "pos": "noun",
+    "def": "The way things happen that nobody planned.",
+    "ex": "We met by chance at the library.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 3
+   },
+   {
+    "w": "forecast",
+    "pos": "noun",
+    "def": "A careful guess about what is coming, most often the weather.",
+    "ex": "The forecast says snow by supper.",
+    "say": "FOR-kast",
+    "note": "",
+    "themes": [
+     "weather",
+     "science"
+    ],
+    "g": 2
+   },
+   {
+    "w": "predict",
+    "pos": "verb",
+    "def": "To say what you think will happen, using what you already know.",
+    "ex": "I predict that the ice will melt first in the sun.",
+    "say": "prih-DIKT",
+    "note": "From Latin words for say and before.",
+    "themes": [
+     "science"
+    ],
+    "g": 2
+   },
+   {
+    "w": "prediction",
+    "pos": "noun",
+    "def": "What you say will happen before it happens.",
+    "ex": "Write down your prediction before you try the experiment.",
+    "say": "prih-DIK-shun",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "superstition",
+    "pos": "noun",
+    "def": "A belief that something brings good or bad luck, without any proof.",
+    "ex": "Not stepping on cracks is a superstition.",
+    "say": "soo-per-STISH-un",
+    "note": "",
+    "themes": [
+     "luck",
+     "thinking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hunch",
+    "pos": "noun",
+    "def": "A feeling that something is true, though you cannot say why.",
+    "ex": "I had a hunch that the keys were in the fridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "thinking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gut feeling",
+    "pos": "noun",
+    "def": "A strong feeling about what is right that comes without thinking.",
+    "ex": "Her gut feeling told her not to cross the ice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "thinking",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "coincidence",
+    "pos": "noun",
+    "def": "Two things that happen together by chance and surprise you.",
+    "ex": "It was a coincidence that we both wore purple boots.",
+    "say": "koh-IN-sih-dents",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fate",
+    "pos": "noun",
+    "def": "The idea that what happens to us is already decided.",
+    "ex": "In the story, it was his fate to become king.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "destiny",
+    "pos": "noun",
+    "def": "The thing that a person seems meant to do or become.",
+    "ex": "She believed that dancing was her destiny.",
+    "say": "DES-tih-nee",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "omen",
+    "pos": "noun",
+    "def": "Something that people see as a sign of good or bad things to come.",
+    "ex": "The sailors thought a rainbow was a good omen.",
+    "say": "OH-men",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jinx",
+    "pos": "noun",
+    "def": "A person or thing that people blame for bad luck.",
+    "ex": "We lost every game I watched, so they called me a jinx.",
+    "say": "JINKS",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 3
+   },
+   {
+    "w": "curse",
+    "pos": "noun",
+    "def": "In stories, magic words that bring harm or bad luck.",
+    "ex": "The prince had to break the curse before midnight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories",
+     "magic"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lucky charm",
+    "pos": "noun",
+    "def": "A small thing you keep near you because you hope that it brings luck.",
+    "ex": "My lucky charm is a smooth grey stone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "rabbit's foot",
+    "pos": "noun",
+    "def": "The foot of a rabbit, once carried by many people as a lucky charm. Today most are made of fake fur.",
+    "ex": "The old miner carried a rabbit's foot on his key ring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "beginner's luck",
+    "pos": "noun",
+    "def": "The good luck of someone who tries a thing for the first time and wins.",
+    "ex": "I caught the biggest fish on my first try, but it was beginner's luck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck",
+     "sayings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "second sight",
+    "pos": "noun",
+    "def": "The power, in stories and old beliefs, to see things that are far away or have not happened yet.",
+    "ex": "In the tale, the old shepherd has second sight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prophet",
+    "pos": "noun",
+    "def": "A person who is believed to speak for God, or who says what is to come.",
+    "ex": "The prophet told the people to be kind to strangers.",
+    "say": "PROF-it",
+    "note": "From a Greek word for someone who speaks for a god.",
+    "themes": [
+     "religion",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prophecy",
+    "pos": "noun",
+    "def": "Words that tell what is going to happen, often in a holy book or a legend.",
+    "ex": "The prophecy said that a child would save the city.",
+    "say": "PROF-uh-see",
+    "note": "",
+    "themes": [
+     "stories",
+     "religion"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prophesy",
+    "pos": "verb",
+    "def": "To say what is going to happen, as a prophet (a person believed to speak for God) does.",
+    "ex": "In the play, three old women prophesy that he will be king.",
+    "say": "PROF-uh-sy",
+    "note": "The noun ends in cy, the verb in sy. They sound different too.",
+    "themes": [
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "oracle",
+    "pos": "noun",
+    "def": "In ancient Greece, a holy place or a priestess that people asked about the future, or the answer that they got.",
+    "ex": "The king asked the oracle if he should sail.",
+    "say": "OR-uh-kul",
+    "note": "The most famous one was at Delphi, in Greece.",
+    "themes": [
+     "history",
+     "myths"
+    ],
+    "g": 5
+   },
+   {
+    "w": "seer",
+    "pos": "noun",
+    "def": "A person who is said to see the future.",
+    "ex": "The seer warned them not to open the gate.",
+    "say": "SEE-er",
+    "note": "It is simply see with er: one who sees.",
+    "themes": [
+     "stories",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "zodiac",
+    "pos": "noun",
+    "def": "A belt of the sky with twelve groups of stars, which the Sun, Moon and planets seem to move through.",
+    "ex": "Leo the lion is one of the twelve signs of the zodiac.",
+    "say": "ZOH-dee-ak",
+    "note": "From Greek; the same root gives us zoo, because most of the signs are animals.",
+    "themes": [
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "star sign",
+    "pos": "noun",
+    "def": "One of the twelve signs of the zodiac (a belt of star groups), the one that belongs to your birthday.",
+    "ex": "Her birthday is in August, so her star sign is Leo.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "horoscope",
+    "pos": "noun",
+    "def": "A message about your future that is based on where the stars and planets were when you were born.",
+    "ex": "My horoscope said to stay home, but I went skating anyway.",
+    "say": "HOR-uh-skohp",
+    "note": "From Greek words for hour and watcher.",
+    "themes": [
+     "space"
+    ],
+    "g": 5
+   },
+   {
+    "w": "astrology",
+    "pos": "noun",
+    "def": "The belief that the stars and planets shape our lives. It is not a science; the science of the stars is astronomy.",
+    "ex": "In the old palace, a man who knew astrology chose the wedding day.",
+    "say": "uh-STROL-uh-jee",
+    "note": "",
+    "themes": [
+     "space",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tea leaves",
+    "pos": "noun",
+    "def": "The wet leaves left in a cup. Some people look for pictures in them and say what they mean.",
+    "ex": "Great-Aunt Rose saw a boat in my tea leaves.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "palm reading",
+    "pos": "noun",
+    "def": "Looking at the lines on a person's hand to tell what the person is like or what will happen.",
+    "ex": "Palm reading was a popular game at the winter fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "first-foot",
+    "pos": "noun",
+    "def": "In Scotland and northern England, the first person to come through your door in the new year, who should bring good luck.",
+    "ex": "Our first-foot came in at midnight with a lump of coal and a cake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Scotland",
+     "New Year"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wish tree",
+    "pos": "noun",
+    "def": "A tree where people hang ribbons or notes with their wishes.",
+    "ex": "We tied a yellow ribbon to the wish tree.",
+    "say": "",
+    "note": "Wish trees are found in many parts of the world.",
+    "themes": [
+     "plants",
+     "luck"
+    ],
+    "g": 3
+   },
+   {
+    "w": "maneki-neko",
+    "pos": "noun",
+    "def": "A Japanese figure of a cat with one paw up, set in shops and homes for good luck.",
+    "ex": "A maneki-neko waves from the counter of the noodle shop.",
+    "say": "MAH-neh-kee NEH-koh",
+    "note": "Japanese for beckoning cat (a cat that calls you over).",
+    "themes": [
+     "Japan",
+     "luck"
+    ],
+    "g": 3
+   },
+   {
+    "w": "omikuji",
+    "pos": "noun",
+    "def": "A strip of paper with a fortune on it, picked by chance at a shrine or temple in Japan.",
+    "ex": "She opened her omikuji and smiled: great blessing.",
+    "say": "oh-mee-KOO-jee",
+    "note": "Japanese for sacred lot (a lot is a thing picked by chance).",
+    "themes": [
+     "Japan",
+     "luck"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barmbrack",
+    "pos": "noun",
+    "def": "A sweet Irish bread with raisins. At Halloween a ring is baked inside, and the person who finds it will have luck.",
+    "ex": "Mind your teeth on the ring in the barmbrack!",
+    "say": "BARM-brak",
+    "note": "",
+    "themes": [
+     "food",
+     "Ireland",
+     "Halloween"
+    ],
+    "g": 4
+   },
+   {
+    "w": "weather lore",
+    "pos": "noun",
+    "def": "Old sayings about how to tell the weather, such as red sky at night, sailor's delight.",
+    "ex": "Weather lore says that cows lie down before rain.",
+    "say": "WETH-er lor",
+    "note": "",
+    "themes": [
+     "weather",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "almanac",
+    "pos": "noun",
+    "def": "A yearly book with a calendar, the times of the Sun and Moon, and guesses about the weather.",
+    "ex": "Grandma planted her beans by the almanac.",
+    "say": "AWL-muh-nak",
+    "note": "",
+    "themes": [
+     "books",
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Friday the 13th",
+    "pos": "noun",
+    "def": "A Friday that is the thirteenth day of the month. Some people think it is unlucky.",
+    "ex": "We laughed when the test was set for Friday the 13th.",
+    "say": "",
+    "note": "It comes at least once every year, and never more than three times.",
+    "themes": [
+     "time",
+     "luck"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hex",
+    "pos": "noun",
+    "def": "A spell meant to bring bad luck.",
+    "ex": "The witch in the play put a hex on the soup.",
+    "say": "",
+    "note": "From the German word for witch.",
+    "themes": [
+     "magic"
+    ],
+    "g": 5
+   },
+   {
+    "w": "amulet",
+    "pos": "noun",
+    "def": "A small thing worn to keep the wearer safe from harm.",
+    "ex": "The museum has a blue amulet from ancient Egypt.",
+    "say": "AM-yuh-lit",
+    "note": "",
+    "themes": [
+     "history",
+     "luck"
+    ],
+    "g": 5
+   },
+   {
+    "w": "talisman",
+    "pos": "noun",
+    "def": "An object that is thought to have the power to protect or bring luck.",
+    "ex": "The sailor wore a shell as a talisman.",
+    "say": "TAL-iz-mun",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scarab",
+    "pos": "noun",
+    "def": "A kind of beetle, and the small stone shape of one that people in ancient Egypt wore for protection.",
+    "ex": "The scarab was no bigger than a jelly bean.",
+    "say": "SKAIR-ub",
+    "note": "",
+    "themes": [
+     "history",
+     "insects"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lots",
+    "pos": "noun",
+    "def": "Things such as straws, stones or bits of paper that are picked by chance to decide something.",
+    "ex": "They drew lots to see who would sleep in the attic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck",
+     "games"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "divination",
+    "pos": "noun",
+    "def": "Trying to learn the future or hidden things from signs or with magic.",
+    "ex": "The book shows forms of divination from every part of the world.",
+    "say": "div-ih-NAY-shun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "foretell",
+    "pos": "verb",
+    "def": "To say what will happen before it does.",
+    "ex": "Nobody could foretell how the match would end.",
+    "say": "for-TEL",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "foresee",
+    "pos": "verb",
+    "def": "To know or guess that something will happen.",
+    "ex": "We did not foresee that so many people would come.",
+    "say": "for-SEE",
+    "note": "",
+    "themes": [
+     "time",
+     "thinking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "foreboding",
+    "pos": "noun",
+    "def": "A feeling that something bad is coming.",
+    "ex": "A feeling of foreboding came over him as the lights went out.",
+    "say": "for-BOH-ding",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "premonition",
+    "pos": "noun",
+    "def": "A strong feeling, before it happens, that something is going to happen.",
+    "ex": "She had a premonition that the letter held bad news.",
+    "say": "prem-uh-NISH-un",
+    "note": "From Latin words for warn and before.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "presentiment",
+    "pos": "noun",
+    "def": "A vague feeling that something, often something bad, is about to happen.",
+    "ex": "He left early, moved by a presentiment that he could not explain.",
+    "say": "prih-ZEN-tih-ment",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "harbinger",
+    "pos": "noun",
+    "def": "A sign or a person that shows what is coming next.",
+    "ex": "The first robin is a harbinger of spring.",
+    "say": "HAR-bin-jer",
+    "note": "It first meant someone who went ahead to find lodgings (a place to sleep) for others.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "portent",
+    "pos": "noun",
+    "def": "A sign that something important, often something terrible, is about to happen.",
+    "ex": "People saw the comet as a portent of war.",
+    "say": "POR-tent",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "augur",
+    "pos": "noun",
+    "def": "A priest in ancient Rome who watched birds and the sky for signs of what the gods wanted. As a verb, to be a sign of what is to come.",
+    "ex": "The augur watched which way the birds were flying.",
+    "say": "AW-gur",
+    "note": "",
+    "themes": [
+     "history",
+     "birds"
+    ],
+    "g": 7
+   },
+   {
+    "w": "augury",
+    "pos": "noun",
+    "def": "The Roman custom of reading signs in the flight of birds, or any sign of what is to come.",
+    "ex": "No battle began without augury.",
+    "say": "AW-gyuh-ree",
+    "note": "",
+    "themes": [
+     "history",
+     "birds"
+    ],
+    "g": 8
+   },
+   {
+    "w": "auspicious",
+    "pos": "adjective",
+    "def": "Showing that things will probably go well.",
+    "ex": "A sunny morning was an auspicious start to the trip.",
+    "say": "aw-SPISH-us",
+    "note": "From a Latin word for watching birds, because Romans looked for signs in the way they flew.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "inauspicious",
+    "pos": "adjective",
+    "def": "Showing that things will probably go badly.",
+    "ex": "Losing the map was an inauspicious beginning.",
+    "say": "in-aw-SPISH-us",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "auspices",
+    "pos": "noun",
+    "def": "Help and protection from an important person or group. In ancient Rome, signs read from birds.",
+    "ex": "The concert was held under the auspices of the town library.",
+    "say": "AW-spih-siz",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sibyl",
+    "pos": "noun",
+    "def": "In Greek and Roman stories, a woman who spoke words about the future.",
+    "ex": "The sibyl lived in a cave by the sea.",
+    "say": "SIB-ul",
+    "note": "A set of books with their sayings was kept in Rome and read in times of danger.",
+    "themes": [
+     "myths",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Pythia",
+    "pos": "noun",
+    "def": "The priestess at Delphi, in Greece, who gave the god Apollo's answers.",
+    "ex": "Kings sent messengers with gold to ask the Pythia for advice.",
+    "say": "PITH-ee-uh",
+    "note": "",
+    "themes": [
+     "history",
+     "myths"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Cassandra",
+    "pos": "noun",
+    "def": "A person who warns of trouble and is right, but whom nobody believes.",
+    "ex": "She was the Cassandra of the office, always warning about the old boiler.",
+    "say": "kuh-SAN-druh",
+    "note": "In Greek myth, Cassandra of Troy told the truth about the future, and it was her fate never to be believed.",
+    "themes": [
+     "myths",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "soothsayer",
+    "pos": "noun",
+    "def": "A person who says that they can tell the future.",
+    "ex": "The soothsayer told Caesar to beware the Ides of March (March 15).",
+    "say": "SOOTH-say-er",
+    "note": "Sooth is an old word for truth.",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prognosticate",
+    "pos": "verb",
+    "def": "To say what is likely to happen, using signs or skill.",
+    "ex": "Experts love to prognosticate about the playoffs.",
+    "say": "prog-NOS-tih-kayt",
+    "note": "",
+    "themes": [
+     "science",
+     "thinking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "clairvoyant",
+    "pos": "adjective",
+    "def": "Said to be able to see things that are hidden, far away or still to come.",
+    "ex": "I'm not clairvoyant, so tell me what you want for supper.",
+    "say": "klair-VOY-unt",
+    "note": "From French words for clear and seeing.",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "precognition",
+    "pos": "noun",
+    "def": "Knowing about something before it happens, in a way that science cannot explain and has not found to be real.",
+    "ex": "The hero of the comic has the gift of precognition.",
+    "say": "pree-kog-NISH-un",
+    "note": "",
+    "themes": [
+     "thinking",
+     "stories"
+    ],
+    "g": 9
+   },
+   {
+    "w": "scry",
+    "pos": "verb",
+    "def": "To look into a crystal, a mirror or a bowl of water, hoping to see hidden things.",
+    "ex": "The old wizard tried to scry in a pool of ink.",
+    "say": "SKRY",
+    "note": "",
+    "themes": [
+     "magic",
+     "stories"
+    ],
+    "g": 8
+   },
+   {
+    "w": "medium",
+    "pos": "noun",
+    "def": "A person who says that they can pass on messages from the dead.",
+    "ex": "In Victorian times (the 1800s in Britain), a visit from a medium was a fashionable evening out.",
+    "say": "MEE-dee-um",
+    "note": "",
+    "themes": [
+     "history",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "séance",
+    "pos": "noun",
+    "def": "A meeting where people try to speak with the dead.",
+    "ex": "They held the séance around a small table in the dark.",
+    "say": "SAY-ahns",
+    "note": "From the French word for a sitting.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "planchette",
+    "pos": "noun",
+    "def": "A small board on wheels, which seems to write messages when several people rest their fingers on it.",
+    "ex": "The planchette moved because everybody was pushing it a little.",
+    "say": "plan-SHET",
+    "note": "French for little plank.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tarot",
+    "pos": "noun",
+    "def": "A pack of 78 picture cards, used for games and for telling fortunes.",
+    "ex": "The tarot has cards called the Sun, the Moon and the Fool.",
+    "say": "TAIR-oh",
+    "note": "In Italy in the 1400s, people simply played games with these cards.",
+    "themes": [
+     "games",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "I Ching",
+    "pos": "noun",
+    "def": "An old and honoured Chinese book, also called the Book of Changes, that people ask for advice by tossing coins or counting stalks.",
+    "ex": "He tossed three coins and looked up the answer in the I Ching.",
+    "say": "ee CHING",
+    "note": "It is close to 3,000 years old.",
+    "themes": [
+     "China",
+     "books"
+    ],
+    "g": 8
+   },
+   {
+    "w": "oracle bones",
+    "pos": "noun",
+    "def": "Ox bones and turtle shells heated in ancient China to answer questions about the future.",
+    "ex": "The oldest known Chinese writing was cut into oracle bones.",
+    "say": "OR-uh-kul",
+    "note": "They are more than 3,000 years old.",
+    "themes": [
+     "China",
+     "history",
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dowsing",
+    "pos": "noun",
+    "def": "Looking for water under the ground with a forked stick. Tests have not shown that it works.",
+    "ex": "The farmer tried dowsing before he dug the well.",
+    "say": "DOW-zing",
+    "note": "",
+    "themes": [
+     "water",
+     "farm"
+    ],
+    "g": 5
+   },
+   {
+    "w": "palmistry",
+    "pos": "noun",
+    "def": "Telling a person's character or future from the lines in the hand.",
+    "ex": "A chart of palmistry hung on the wall of the tent.",
+    "say": "PAH-mih-stree",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "numerology",
+    "pos": "noun",
+    "def": "The belief that numbers, such as those in a birth date, have secret meanings.",
+    "ex": "Numerology gave her the number seven.",
+    "say": "noo-muh-ROL-uh-jee",
+    "note": "",
+    "themes": [
+     "numbers"
+    ],
+    "g": 8
+   },
+   {
+    "w": "graphology",
+    "pos": "noun",
+    "def": "The study of handwriting, above all to judge what a person is like.",
+    "ex": "Graphology claims that a big signature means a bold person.",
+    "say": "graf-OL-uh-jee",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "phrenology",
+    "pos": "noun",
+    "def": "An old false science that claimed to read a person's mind from the bumps on the skull.",
+    "ex": "Phrenology was popular in the 1800s, but it was wrong.",
+    "say": "freh-NOL-uh-jee",
+    "note": "It was also used to excuse unfair ideas about whole groups of people.",
+    "themes": [
+     "science",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "physiognomy",
+    "pos": "noun",
+    "def": "The old idea that a face shows what a person is like inside; also, a person's face.",
+    "ex": "You cannot judge honesty by physiognomy.",
+    "say": "fiz-ee-OG-nuh-mee",
+    "note": "",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "evil eye",
+    "pos": "noun",
+    "def": "In many countries, the belief that a jealous look can bring harm or bad luck.",
+    "ex": "A blue glass bead hangs by the door to turn away the evil eye.",
+    "say": "",
+    "note": "The blue bead is called a nazar in Turkey and many other places.",
+    "themes": [
+     "world",
+     "luck"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kismet",
+    "pos": "noun",
+    "def": "Fate: what is meant to happen.",
+    "ex": "They met on a train, and she called it kismet.",
+    "say": "KIZ-met",
+    "note": "It came into English from Turkish, and before that from an Arabic word for a share or portion.",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "serendipity",
+    "pos": "noun",
+    "def": "The luck of finding something good that you were not looking for.",
+    "ex": "By pure serendipity, the wrong bus took us to the best bakery in town.",
+    "say": "sair-un-DIP-ih-tee",
+    "note": "Horace Walpole made up the word in 1754, from a tale about three princes of Serendip, who kept making lucky finds.",
+    "themes": [
+     "luck"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fluke",
+    "pos": "noun",
+    "def": "A lucky thing that happens by accident.",
+    "ex": "My winning goal was a fluke; the puck hit my skate.",
+    "say": "FLOOK",
+    "note": "",
+    "themes": [
+     "luck",
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "star-crossed",
+    "pos": "adjective",
+    "def": "Unlucky in love or life, as if the stars were against you.",
+    "ex": "Romeo and Juliet are star-crossed lovers.",
+    "say": "",
+    "note": "Shakespeare used it in the opening of Romeo and Juliet.",
+    "themes": [
+     "Shakespeare"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ill-starred",
+    "pos": "adjective",
+    "def": "Unlucky from the very beginning.",
+    "ex": "The ill-starred ship lost its rudder on the first day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "luck"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hapless",
+    "pos": "adjective",
+    "def": "Unlucky, and often a bit helpless.",
+    "ex": "The hapless waiter dropped the soup and then the plates.",
+    "say": "HAP-lis",
+    "note": "Hap is an old word for luck. The same word is hiding in happy, happen and perhaps.",
+    "themes": [
+     "luck"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cold reading",
+    "pos": "noun",
+    "def": "A trick used to seem to know all about a stranger, by careful guessing and by watching how the person answers.",
+    "ex": "With a little cold reading, she guessed that he had lost a dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "thinking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Barnum effect",
+    "pos": "noun",
+    "def": "The way people believe that a vague description, which could fit nearly anyone, was written just for them.",
+    "ex": "Horoscopes sound right because of the Barnum effect.",
+    "say": "BAR-num",
+    "note": "",
+    "themes": [
+     "thinking",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "necromancy",
+    "pos": "noun",
+    "def": "In stories and old beliefs, magic that calls up the dead to learn secrets from them.",
+    "ex": "The game's villain is a master of necromancy.",
+    "say": "NEK-ruh-man-see",
+    "note": "From Greek words for a dead body and for telling the future.",
+    "themes": [
+     "magic",
+     "stories"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bibliomancy",
+    "pos": "noun",
+    "def": "Opening a book anywhere and taking the first line you see as advice.",
+    "ex": "By bibliomancy, the cookbook told me to add more salt.",
+    "say": "BIB-lee-uh-man-see",
+    "note": "From the Greek word for book.",
+    "themes": [
+     "books",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cartomancy",
+    "pos": "noun",
+    "def": "Telling fortunes with playing cards.",
+    "ex": "In cartomancy, the queen of hearts is often a kind woman.",
+    "say": "KAR-tuh-man-see",
+    "note": "",
+    "themes": [
+     "games",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oneiromancy",
+    "pos": "noun",
+    "def": "Telling the future from dreams.",
+    "ex": "If oneiromancy is right, my dream about cheese means money.",
+    "say": "oh-NY-ruh-man-see",
+    "note": "From the Greek word for dream.",
+    "themes": [
+     "sleep",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pyromancy",
+    "pos": "noun",
+    "def": "Looking for signs of the future in the flames of a fire.",
+    "ex": "He stared at the campfire and called it pyromancy.",
+    "say": "PY-ruh-man-see",
+    "note": "From the Greek word for fire.",
+    "themes": [
+     "fire",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hydromancy",
+    "pos": "noun",
+    "def": "Telling the future by looking at water.",
+    "ex": "For hydromancy you need only a bowl of water and plenty of imagination.",
+    "say": "HY-druh-man-see",
+    "note": "From the Greek word for water.",
+    "themes": [
+     "water",
+     "-mancy"
+    ],
+    "g": 5
+   }
+  ],
+  "treasure": [
+   {
+    "w": "tyromancy",
+    "pos": "noun",
+    "def": "Telling the future by looking at cheese, above all at the way it sets and the holes in it.",
+    "ex": "Tyromancy says yes, and the cheese says eat me.",
+    "say": "TY-ruh-man-see",
+    "note": "From the Greek word for cheese.",
+    "themes": [
+     "food",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tasseomancy",
+    "pos": "noun",
+    "def": "Telling fortunes from the tea leaves or coffee grounds left in a cup.",
+    "ex": "Tea bags are no good for tasseomancy.",
+    "say": "TAS-ee-uh-man-see",
+    "note": "From tasse, French for cup.",
+    "themes": [
+     "food",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "molybdomancy",
+    "pos": "noun",
+    "def": "Dropping melted metal into cold water and reading the shapes that it makes.",
+    "ex": "At a New Year's party in Finland, molybdomancy gave her a lump like a ship.",
+    "say": "muh-LIB-duh-man-see",
+    "note": "From the Greek word for lead (a soft, heavy metal).",
+    "themes": [
+     "metals",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ceromancy",
+    "pos": "noun",
+    "def": "Dripping melted wax into water and reading the shapes.",
+    "ex": "Her ceromancy made something like a duck.",
+    "say": "SEER-uh-man-see",
+    "note": "From the Greek word for wax.",
+    "themes": [
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "alectryomancy",
+    "pos": "noun",
+    "def": "Letting a rooster peck grain from a circle of letters to spell out an answer.",
+    "ex": "In alectryomancy, the hungriest bird has the most to say.",
+    "say": "uh-LEK-tree-uh-man-see",
+    "note": "From the Greek word for rooster.",
+    "themes": [
+     "birds",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aleuromancy",
+    "pos": "noun",
+    "def": "Telling the future with flour, or with messages baked in dough.",
+    "ex": "A fortune cookie is a kind of aleuromancy.",
+    "say": "uh-LOOR-uh-man-see",
+    "note": "From the Greek word for wheat flour.",
+    "themes": [
+     "food",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gyromancy",
+    "pos": "noun",
+    "def": "Walking round and round a ring of letters until you are too dizzy to stand, then reading the letter where you fall.",
+    "ex": "My little brother is very good at gyromancy, but he can't spell.",
+    "say": "JY-ruh-man-see",
+    "note": "From the Greek word for ring.",
+    "themes": [
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "myomancy",
+    "pos": "noun",
+    "def": "Telling the future by watching mice and rats.",
+    "ex": "The squeaking in the wall is not myomancy, it is mice.",
+    "say": "MY-uh-man-see",
+    "note": "From the Greek word for mouse.",
+    "themes": [
+     "mice",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "felidomancy",
+    "pos": "noun",
+    "def": "Telling the future by watching what cats do.",
+    "ex": "By felidomancy, a cat washing its ears means rain.",
+    "say": "fuh-LID-uh-man-see",
+    "note": "",
+    "themes": [
+     "cats",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hippomancy",
+    "pos": "noun",
+    "def": "Telling the future from the way horses stamp and neigh.",
+    "ex": "The stable boy was fond of hippomancy.",
+    "say": "HIP-uh-man-see",
+    "note": "From the Greek word for horse.",
+    "themes": [
+     "horses",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ornithomancy",
+    "pos": "noun",
+    "def": "Reading signs in the flight and the calls of birds.",
+    "ex": "Three crows on a fence meant a visitor, said the book of ornithomancy.",
+    "say": "OR-nith-uh-man-see",
+    "note": "From the Greek word for bird.",
+    "themes": [
+     "birds",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ophiomancy",
+    "pos": "noun",
+    "def": "Telling the future by watching snakes.",
+    "ex": "Ophiomancy is best done from far away.",
+    "say": "OH-fee-uh-man-see",
+    "note": "From the Greek word for snake.",
+    "themes": [
+     "snakes",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "zoomancy",
+    "pos": "noun",
+    "def": "Telling the future by watching animals of any kind.",
+    "ex": "Groundhog Day is zoomancy with a brass band.",
+    "say": "ZOH-uh-man-see",
+    "note": "From the Greek word for animal.",
+    "themes": [
+     "animals",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "halomancy",
+    "pos": "noun",
+    "def": "Telling the future with salt.",
+    "ex": "She spilled the salt and read the pile, a bit of kitchen halomancy.",
+    "say": "HAL-uh-man-see",
+    "note": "From the Greek word for salt.",
+    "themes": [
+     "food",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cromniomancy",
+    "pos": "noun",
+    "def": "Telling the future from the way onions sprout.",
+    "ex": "Each onion got a name, and the first to sprout won the cromniomancy.",
+    "say": "KROM-nee-uh-man-see",
+    "note": "From the Greek word for onion.",
+    "themes": [
+     "food",
+     "plants",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "oomancy",
+    "pos": "noun",
+    "def": "Telling the future with eggs.",
+    "ex": "A double yolk is great news in oomancy.",
+    "say": "OH-uh-man-see",
+    "note": "From the Greek word for egg.",
+    "themes": [
+     "food",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "phyllomancy",
+    "pos": "noun",
+    "def": "Telling the future from leaves, or from the way that they rustle.",
+    "ex": "On a windy fall day, phyllomancy never stops talking.",
+    "say": "FIL-uh-man-see",
+    "note": "From the Greek word for leaf.",
+    "themes": [
+     "plants",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "botanomancy",
+    "pos": "noun",
+    "def": "Telling the future with plants, often by burning their leaves.",
+    "ex": "Sage and fig leaves were used in botanomancy.",
+    "say": "BOT-uh-nuh-man-see",
+    "note": "",
+    "themes": [
+     "plants",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "daphnomancy",
+    "pos": "noun",
+    "def": "Telling the future with laurel (a tree with shiny leaves), by burning a branch and listening to it crackle.",
+    "ex": "In daphnomancy, a loud crackle was a good sign.",
+    "say": "DAF-nuh-man-see",
+    "note": "From the Greek word for laurel.",
+    "themes": [
+     "plants",
+     "history",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lithomancy",
+    "pos": "noun",
+    "def": "Telling the future with stones.",
+    "ex": "He kept a bag of beach pebbles for lithomancy.",
+    "say": "LITH-uh-man-see",
+    "note": "From the Greek word for stone.",
+    "themes": [
+     "rocks",
+     "-mancy"
+    ],
+    "g": 4
+   },
+   {
+    "w": "psephomancy",
+    "pos": "noun",
+    "def": "Telling the future by drawing pebbles from a pile.",
+    "ex": "A white pebble meant yes in her psephomancy.",
+    "say": "SEE-fuh-man-see",
+    "note": "From the Greek word for a pebble used in voting.",
+    "themes": [
+     "rocks",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crystallomancy",
+    "pos": "noun",
+    "def": "Looking into a crystal ball, or another clear stone, for pictures of the future.",
+    "ex": "Crystallomancy works best in films with a lot of fog.",
+    "say": "KRIS-tuh-luh-man-see",
+    "note": "",
+    "themes": [
+     "rocks",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "catoptromancy",
+    "pos": "noun",
+    "def": "Looking for the future in a mirror.",
+    "ex": "In Snow White, the queen's mirror makes catoptromancy look easy.",
+    "say": "kuh-TOP-truh-man-see",
+    "note": "From the Greek word for mirror.",
+    "themes": [
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "capnomancy",
+    "pos": "noun",
+    "def": "Reading signs in the way smoke rises from a fire.",
+    "ex": "Smoke going straight up was good news in capnomancy.",
+    "say": "KAP-nuh-man-see",
+    "note": "From the Greek word for smoke.",
+    "themes": [
+     "fire",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "libanomancy",
+    "pos": "noun",
+    "def": "Reading signs in the smoke of incense (something burned for its sweet smell).",
+    "ex": "A clay tablet tells how the Babylonians practised libanomancy.",
+    "say": "LIB-uh-nuh-man-see",
+    "note": "From the Greek word for frankincense (a sweet-smelling tree gum).",
+    "themes": [
+     "history",
+     "-mancy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "spodomancy",
+    "pos": "noun",
+    "def": "Reading signs in ashes.",
+    "ex": "After the bonfire, only spodomancy was left.",
+    "say": "SPOD-uh-man-see",
+    "note": "From the Greek word for ashes.",
+    "themes": [
+     "fire",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lampadomancy",
+    "pos": "noun",
+    "def": "Reading signs in the flame of a lamp.",
+    "ex": "One bright point on the flame was good luck in lampadomancy.",
+    "say": "LAM-puh-duh-man-see",
+    "note": "From the Greek word for torch.",
+    "themes": [
+     "light",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aeromancy",
+    "pos": "noun",
+    "def": "Telling the future from the air: clouds, wind, thunder and the colour of the sky.",
+    "ex": "The weather report is not aeromancy, though it is wrong now and then.",
+    "say": "AIR-uh-man-see",
+    "note": "From the Greek word for air.",
+    "themes": [
+     "weather",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "selenomancy",
+    "pos": "noun",
+    "def": "Telling the future by the look of the Moon.",
+    "ex": "A ring round the Moon was important in selenomancy.",
+    "say": "suh-LEE-nuh-man-see",
+    "note": "From the Greek word for Moon.",
+    "themes": [
+     "space",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "geomancy",
+    "pos": "noun",
+    "def": "Telling the future from dots or lines drawn in sand or soil.",
+    "ex": "He poked rows of dots in the sand and explained them by geomancy.",
+    "say": "JEE-uh-man-see",
+    "note": "From the Greek word for earth.",
+    "themes": [
+     "land",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arithmancy",
+    "pos": "noun",
+    "def": "Turning the letters of a name into numbers to learn about a person.",
+    "ex": "By arithmancy, my name adds up to nine.",
+    "say": "uh-RITH-man-see",
+    "note": "From the Greek word for number.",
+    "themes": [
+     "numbers",
+     "math",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "onomancy",
+    "pos": "noun",
+    "def": "Telling a person's future from the letters of the name.",
+    "ex": "Onomancy must be hard for people called Bo.",
+    "say": "ON-uh-man-see",
+    "note": "From the Greek word for name.",
+    "themes": [
+     "names",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "onychomancy",
+    "pos": "noun",
+    "def": "Reading signs in the way sunlight shines on fingernails.",
+    "ex": "Dirty hands are no use in onychomancy.",
+    "say": "ON-ih-kuh-man-see",
+    "note": "From the Greek word for nail.",
+    "themes": [
+     "body",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chiromancy",
+    "pos": "noun",
+    "def": "An old word for palm reading.",
+    "ex": "The scholar wrote a long, dull book on chiromancy.",
+    "say": "KY-ruh-man-see",
+    "note": "From the Greek word for hand.",
+    "themes": [
+     "body",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cleromancy",
+    "pos": "noun",
+    "def": "Letting dice, beans or pebbles that you throw decide what to do.",
+    "ex": "They settled it by cleromancy: two sixes, so we sail.",
+    "say": "KLEER-uh-man-see",
+    "note": "From a Greek word for a lot (a thing picked by chance).",
+    "themes": [
+     "games",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "astragalomancy",
+    "pos": "noun",
+    "def": "Telling the future with dice, or with the small ankle bones of sheep that were used as dice.",
+    "ex": "Sheep bones for astragalomancy turn up in old Greek ruins.",
+    "say": "uh-STRAG-uh-luh-man-see",
+    "note": "",
+    "themes": [
+     "history",
+     "games",
+     "-mancy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "belomancy",
+    "pos": "noun",
+    "def": "Asking advice from arrows, by shooting them or by drawing a marked one from a quiver (a case for arrows).",
+    "ex": "The first arrow said go and the second said stay, so belomancy was no help.",
+    "say": "BEL-uh-man-see",
+    "note": "From the Greek word for arrow.",
+    "themes": [
+     "history",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "axinomancy",
+    "pos": "noun",
+    "def": "Asking an axe for answers, by watching how it balances or falls.",
+    "ex": "In axinomancy, the handle pointed at the guilty person.",
+    "say": "ak-SIN-uh-man-see",
+    "note": "From the Greek word for axe.",
+    "themes": [
+     "tools",
+     "history",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "coscinomancy",
+    "pos": "noun",
+    "def": "Finding a thief by hanging up a sieve (a kitchen strainer) and reading out names until it turns.",
+    "ex": "When the spoons went missing, the village tried coscinomancy.",
+    "say": "KOS-in-uh-man-see",
+    "note": "From the Greek word for sieve.",
+    "themes": [
+     "kitchen",
+     "history",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rhabdomancy",
+    "pos": "noun",
+    "def": "Looking for water or metal under the ground with a rod or a forked stick.",
+    "ex": "Rhabdomancy is a grand name for walking about with a stick.",
+    "say": "RAB-duh-man-see",
+    "note": "From the Greek word for rod.",
+    "themes": [
+     "water",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pegomancy",
+    "pos": "noun",
+    "def": "Telling the future from fountains and springs.",
+    "ex": "He threw a pebble in the spring, counted the bubbles and called it pegomancy.",
+    "say": "PEG-uh-man-see",
+    "note": "From the Greek word for a fountain or spring.",
+    "themes": [
+     "water",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "xylomancy",
+    "pos": "noun",
+    "def": "Reading signs in pieces of wood, or in how they burn.",
+    "ex": "The forked twig on the path was a warning in xylomancy.",
+    "say": "ZY-luh-man-see",
+    "note": "From the Greek word for wood.",
+    "themes": [
+     "wood",
+     "-mancy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scapulimancy",
+    "pos": "noun",
+    "def": "Reading signs in the shoulder blade of an animal, often in the cracks made by heat.",
+    "ex": "Scapulimancy was important at the court of ancient China.",
+    "say": "SKAP-yuh-lih-man-see",
+    "note": "From the Latin word for shoulder blade.",
+    "themes": [
+     "China",
+     "history",
+     "-mancy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stichomancy",
+    "pos": "noun",
+    "def": "Choosing a line from a book by chance and taking it as an answer.",
+    "ex": "His stichomancy landed on a line about soup.",
+    "say": "STIK-uh-man-see",
+    "note": "From the Greek word for a line of writing.",
+    "themes": [
+     "books",
+     "-mancy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sortes",
+    "pos": "noun",
+    "def": "Advice taken from a line picked by chance in a great book, such as the poems of Virgil or the Bible.",
+    "ex": "The young emperor opened Virgil to try the sortes.",
+    "say": "SOR-teez",
+    "note": "The Latin word means lots (things picked by chance).",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sortilege",
+    "pos": "noun",
+    "def": "Deciding things or telling the future by drawing lots (things picked by chance).",
+    "ex": "The land was shared out by sortilege.",
+    "say": "SOR-tih-lij",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sortition",
+    "pos": "noun",
+    "def": "Choosing people for a job by chance, as when names are drawn from a hat.",
+    "ex": "In ancient Athens, many officials were chosen by sortition.",
+    "say": "sor-TISH-un",
+    "note": "",
+    "themes": [
+     "history",
+     "government"
+    ],
+    "g": 9
+   },
+   {
+    "w": "cledonomancy",
+    "pos": "noun",
+    "def": "Taking a chance remark, overheard in passing, as a sign.",
+    "ex": "He heard a stranger say wait, and by cledonomancy he waited.",
+    "say": "KLED-uh-nuh-man-see",
+    "note": "From a Greek word for an omen (a sign of what is to come).",
+    "themes": [
+     "words",
+     "-mancy"
+    ],
+    "g": 7
+   },
+   {
+    "w": "metoposcopy",
+    "pos": "noun",
+    "def": "Reading a person's character in the lines of the forehead.",
+    "ex": "Metoposcopy would call me worried, but I just need glasses.",
+    "say": "met-uh-POS-kuh-pee",
+    "note": "From the Greek word for forehead.",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "merrythought",
+    "pos": "noun",
+    "def": "An old word for a wishbone.",
+    "ex": "Save me the merrythought when you carve the goose.",
+    "say": "MAIR-ee-thawt",
+    "note": "",
+    "themes": [
+     "food",
+     "luck"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hagstone",
+    "pos": "noun",
+    "def": "A stone with a natural hole through it, once hung up to keep away witches.",
+    "ex": "We found a hagstone on the beach and looked at the sea through it.",
+    "say": "HAG-stohn",
+    "note": "",
+    "themes": [
+     "rocks",
+     "folklore"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dumb cake",
+    "pos": "noun",
+    "def": "A cake that girls baked without saying a word, hoping to dream of the person they would marry.",
+    "ex": "They made the dumb cake in silence until somebody giggled.",
+    "say": "",
+    "note": "Dumb here has its old meaning, silent.",
+    "themes": [
+     "food",
+     "folklore",
+     "England"
+    ],
+    "g": 7
+   },
+   {
+    "w": "handsel",
+    "pos": "noun",
+    "def": "A small gift for luck at the start of the new year or of something new, such as a shop.",
+    "ex": "Grandfather put a coin in my new purse as a handsel.",
+    "say": "HAN-sul",
+    "note": "",
+    "themes": [
+     "gifts",
+     "Scotland",
+     "luck"
+    ],
+    "g": 4
+   },
+   {
+    "w": "freet",
+    "pos": "noun",
+    "def": "A Scottish word for a superstition (a belief about luck) or a sign of what is to come.",
+    "ex": "It was an old freet never to turn back for a forgotten hat.",
+    "say": "FREET",
+    "note": "",
+    "themes": [
+     "Scotland",
+     "luck"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spae",
+    "pos": "verb",
+    "def": "A Scottish word: to tell someone's fortune.",
+    "ex": "She offered to spae for me if I bought her tea.",
+    "say": "SPAY",
+    "note": "From Old Norse.",
+    "themes": [
+     "Scotland"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spaewife",
+    "pos": "noun",
+    "def": "A Scottish word for a woman who tells fortunes.",
+    "ex": "The spaewife looked at my hand and said I would cross the sea.",
+    "say": "SPAY-wyf",
+    "note": "",
+    "themes": [
+     "Scotland",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wyrd",
+    "pos": "noun",
+    "def": "An Old English word for fate.",
+    "ex": "In the old poem, the warrior says that wyrd goes as it must.",
+    "say": "WEERD",
+    "note": "It is where the word weird comes from.",
+    "themes": [
+     "Old English"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hap",
+    "pos": "noun",
+    "def": "An old word for luck or chance.",
+    "ex": "By good hap, the ferry was late too.",
+    "say": "",
+    "note": "We still use it inside happen, mishap and haphazard.",
+    "themes": [
+     "luck"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bodement",
+    "pos": "noun",
+    "def": "An old word for a sign of what is to come.",
+    "ex": "The howling wind was a grim bodement.",
+    "say": "BOHD-ment",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "foretoken",
+    "pos": "noun",
+    "def": "An old word for an early sign of something.",
+    "ex": "Swallows are a foretoken of summer.",
+    "say": "FOR-toh-kun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "presage",
+    "pos": "noun",
+    "def": "A sign or feeling that something is on its way.",
+    "ex": "The still air was a presage of the storm.",
+    "say": "PRES-ij",
+    "note": "As a verb it is often said prih-SAYJ.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vaticinate",
+    "pos": "verb",
+    "def": "To tell the future, in a very grand way.",
+    "ex": "He loves to vaticinate about the end of the world over breakfast.",
+    "say": "vuh-TIS-ih-nayt",
+    "note": "From the Latin word for a prophet.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fatidic",
+    "pos": "adjective",
+    "def": "Telling what will happen; to do with prophecy (words about the future).",
+    "ex": "The fatidic words were carved above the gate.",
+    "say": "fay-TID-ik",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mantic",
+    "pos": "adjective",
+    "def": "To do with telling the future.",
+    "ex": "The shelf of mantic books smelled of dust.",
+    "say": "MAN-tik",
+    "note": "From the Greek word for a seer (someone who sees the future). It is a cousin of the ending -mancy.",
+    "themes": [
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hariolation",
+    "pos": "noun",
+    "def": "A lost word for telling fortunes.",
+    "ex": "The king was tired of his wizard's hariolation.",
+    "say": "hair-ee-uh-LAY-shun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "astrologaster",
+    "pos": "noun",
+    "def": "A lost word for a foolish or bad astrologer (a person who reads fortunes in the stars).",
+    "ex": "The astrologaster forgot which planet was which.",
+    "say": "uh-STROL-uh-gas-ter",
+    "note": "The ending -aster means a poor sort of: a poetaster writes bad poems.",
+    "themes": [
+     "space",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "genethliac",
+    "pos": "noun",
+    "def": "An old word for a person who works out horoscopes from the day someone was born, or for a birthday poem.",
+    "ex": "The duke paid a genethliac before the baby was a day old.",
+    "say": "juh-NETH-lee-ak",
+    "note": "From the Greek word for birth.",
+    "themes": [
+     "space",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "theomancy",
+    "pos": "noun",
+    "def": "Learning the future from the answers of an oracle (a priest or priestess who speaks for a god).",
+    "ex": "For theomancy, the Greeks climbed the road to Delphi.",
+    "say": "THEE-uh-man-see",
+    "note": "From the Greek word for god.",
+    "themes": [
+     "religion",
+     "history",
+     "-mancy"
+    ],
+    "g": 9
+   },
+   {
+    "w": "apotropaic",
+    "pos": "adjective",
+    "def": "Meant to keep bad luck or evil away.",
+    "ex": "The eyes painted on the boat are apotropaic.",
+    "say": "ap-uh-truh-PAY-ik",
+    "note": "From Greek words for turning away.",
+    "themes": [
+     "history",
+     "luck"
+    ],
+    "g": 10
+   },
+   {
+    "w": "haruspex",
+    "pos": "noun",
+    "def": "A priest in ancient Rome who looked for signs in the insides of animals killed as gifts to the gods.",
+    "ex": "The haruspex told the general to wait a day.",
+    "say": "huh-RUS-peks",
+    "note": "",
+    "themes": [
+     "history",
+     "religion"
+    ],
+    "g": 9
+   },
+   {
+    "w": "hepatoscopy",
+    "pos": "noun",
+    "def": "Reading signs in the liver of an animal killed as a gift to the gods, as the Babylonians did.",
+    "ex": "Museums have clay models of livers that were used to teach hepatoscopy.",
+    "say": "hep-uh-TOS-kuh-pee",
+    "note": "From the Greek word for liver.",
+    "themes": [
+     "history",
+     "religion"
+    ],
+    "g": 9
+   },
+   {
+    "w": "scatomancy",
+    "pos": "noun",
+    "def": "Telling the future from animal or human droppings.",
+    "ex": "An old book on odd customs has half a page on scatomancy.",
+    "say": "SKAT-uh-man-see",
+    "note": "From the Greek word for dung.",
+    "themes": [
+     "-mancy"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "anthropomancy",
+    "pos": "noun",
+    "def": "Trying to read the future in the body of a person who had been killed.",
+    "ex": "Roman writers accused hated emperors of anthropomancy, and nobody can say if it was true.",
+    "say": "an-THROP-uh-man-see",
+    "note": "From the Greek word for human being.",
+    "themes": [
+     "history",
+     "-mancy"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913; GCIDE)",
+  "Wikipedia (facts in the notes)"
+ ],
+ "notes": "New collection, 27 December 2026. Every word has a grade (g). Old customs are told as history; living beliefs (I Ching, omikuji, astrology, the evil eye) as what people do. Anthropomancy and scatomancy came back from the left-out list with adult: true; haruspex and hepatoscopy are graded for the high school years. Left out: dririmancy, hematomancy, urimancy, spatilomancy, stercomancy (not found in ordinary dictionaries, or the same thing again), nephelomancy, idiomancy and macromancy (not found)."
+}
