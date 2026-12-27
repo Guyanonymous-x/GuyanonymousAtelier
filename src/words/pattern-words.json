@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "stripe",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "dot",
@@ -37,7 +39,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "spot",
@@ -46,7 +49,8 @@
     "ex": "The ladybug has black spots.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "polka dot",
@@ -57,18 +61,20 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "check",
     "pos": "noun",
-    "def": "A pattern of squares, like a board game.",
+    "def": "A pattern of small squares in two colours.",
     "ex": "The tablecloth has red and white checks.",
     "say": "",
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "zigzag",
@@ -79,7 +85,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "wave",
@@ -90,7 +97,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "swirl",
@@ -99,7 +107,8 @@
     "ex": "My ice cream has a swirl of fudge.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "spiral",
@@ -110,7 +119,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "circle",
@@ -121,18 +131,20 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "square",
     "pos": "noun",
-    "def": "A shape with four equal sides.",
+    "def": "A shape with four equal sides and four square corners.",
     "ex": "The window is a square.",
     "say": "",
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "triangle",
@@ -143,18 +155,20 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "diamond",
     "pos": "noun",
-    "def": "A square standing on one corner.",
+    "def": "A shape with four sloping sides and a point at the top and the bottom.",
     "ex": "The kite is a diamond shape.",
     "say": "",
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "star",
@@ -165,7 +179,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "row",
@@ -174,7 +189,8 @@
     "ex": "Plant the seeds in a row.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "repeat",
@@ -183,7 +199,8 @@
     "ex": "Repeat the pattern to the end of the page.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "grid",
@@ -194,7 +211,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "tile",
@@ -205,7 +223,8 @@
     "note": "",
     "themes": [
      "architecture"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "quilt",
@@ -216,7 +235,194 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "line",
+    "pos": "noun",
+    "def": "A long, thin mark.",
+    "ex": "I drew a line across the page.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 0
+   },
+   {
+    "w": "heart",
+    "pos": "noun",
+    "def": "A shape with two round bumps on top and a point below; it stands for love.",
+    "ex": "I cut a red heart out of paper.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "loop",
+    "pos": "noun",
+    "def": "A line that curves around and crosses itself.",
+    "ex": "The ribbon made a big loop.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "curl",
+    "pos": "noun",
+    "def": "A line or strip that bends around at the end.",
+    "ex": "She drew a curl on top of each wave.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "squiggle",
+    "pos": "noun",
+    "def": "A short, wiggly line.",
+    "ex": "My baby sister drew a squiggle on the wall.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "patch",
+    "pos": "noun",
+    "def": "A piece of cloth sewn onto something.",
+    "ex": "My jeans have a star patch on the knee.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stamp",
+    "pos": "noun",
+    "def": "A tool you press in ink to make the same picture again and again.",
+    "ex": "I used a leaf stamp to make a border.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snowflake",
+    "pos": "noun",
+    "def": "A tiny star of ice that falls from the sky, or a shape like it.",
+    "ex": "Every paper snowflake had six points.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "rainbow",
+    "pos": "noun",
+    "def": "Bands of colour in a curve, always in the same order.",
+    "ex": "We painted a rainbow with red at the top.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "tie-dye",
+    "pos": "noun",
+    "def": "Cloth tied up with string and dyed, so that it comes out in bright rings and bursts of colour.",
+    "ex": "I wore my tie-dye shirt to camp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "braid",
+    "pos": "noun",
+    "def": "Three or more strands woven over and under each other.",
+    "ex": "Dad put my hair in a braid.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "honeycomb",
+    "pos": "noun",
+    "def": "Wax made by bees, with rows of holes that have six sides.",
+    "ex": "The honeycomb was full of golden honey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hexagon",
+    "pos": "noun",
+    "def": "A shape with six sides.",
+    "ex": "A bee makes each cell in the shape of a hexagon.",
+    "say": "HEK-suh-gon",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ripple",
+    "pos": "noun",
+    "def": "A small wave, like the rings that spread when a stone drops in water.",
+    "ex": "One drop made a ripple across the pond.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "crisscross",
+    "pos": "noun",
+    "def": "A pattern of lines that cross each other.",
+    "ex": "The skates left a crisscross of marks on the ice.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "maze",
+    "pos": "noun",
+    "def": "A puzzle of twisting paths with dead ends.",
+    "ex": "The mouse found its way through the maze.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "brickwork",
+    "pos": "noun",
+    "def": "The way bricks are laid in rows in a wall.",
+    "ex": "In the brickwork, each brick sits over two others.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "architecture"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -224,12 +430,13 @@
     "w": "symmetry",
     "pos": "noun",
     "def": "When one half of a shape matches the other half exactly.",
-    "ex": "A butterfly's wings show symmetry.",
+    "ex": "A butterfly shows symmetry: its left wing looks like its right wing.",
     "say": "SIM-uh-tree",
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "rotation",
@@ -240,7 +447,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "reflection",
@@ -251,7 +459,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "motif",
@@ -260,7 +469,8 @@
     "ex": "A maple leaf motif runs along the border.",
     "say": "moh-TEEF",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "border",
@@ -269,7 +479,8 @@
     "ex": "The page has a border of vines.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "mosaic",
@@ -280,7 +491,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "lattice",
@@ -291,7 +503,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "chevron",
@@ -299,10 +512,11 @@
     "def": "A V-shaped pattern, often repeated in rows.",
     "ex": "The sweater had a chevron pattern.",
     "say": "SHEV-run",
-    "note": "From an old French word for rafter, since rafters meet in a V.",
+    "note": "From an old French word for rafter (a sloping beam that holds up a roof), since two rafters meet in a V.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "herringbone",
@@ -313,7 +527,8 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "plaid",
@@ -324,18 +539,20 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "tartan",
     "pos": "noun",
-    "def": "A Scottish plaid pattern, each one belonging to a clan or place.",
+    "def": "A Scottish plaid pattern, often belonging to one clan (a large family group) or place.",
     "ex": "Nova Scotia has its own official tartan.",
     "say": "TAR-tun",
     "note": "Canada's official tartan is the Maple Leaf tartan.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gingham",
@@ -346,7 +563,8 @@
     "note": "From a Malay word for striped or checked cloth.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "argyle",
@@ -357,7 +575,8 @@
     "note": "Named after the tartan of a clan from Argyll, Scotland.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "paisley",
@@ -365,10 +584,11 @@
     "def": "A pattern of curved teardrop shapes.",
     "ex": "Her scarf had a paisley pattern.",
     "say": "PAYZ-lee",
-    "note": "Named after Paisley, a Scottish town where shawls with this design were woven in the 1800s. The shape itself came from Persia and India.",
+    "note": "Named after Paisley, a Scottish town where shawls with this design were woven in the 1800s. The shape itself came from Persia (now Iran) and India.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "houndstooth",
@@ -376,10 +596,11 @@
     "def": "A pattern of broken checks with pointed corners.",
     "ex": "The coat was black and white houndstooth.",
     "say": "",
-    "note": "",
+    "note": "The jagged shapes look a little like a dog's teeth.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "kaleidoscope",
@@ -387,10 +608,11 @@
     "def": "A tube with mirrors and coloured bits that make changing patterns as you turn it.",
     "ex": "The kaleidoscope made a new star every time I turned it.",
     "say": "kuh-LY-duh-skohp",
-    "note": "Invented by Scottish scientist David Brewster in 1816; from Greek words for beautiful form viewer.",
+    "note": "Invented by the Scottish scientist David Brewster in 1816. He made the name from Greek words for beautiful, shape and look at.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "mandala",
@@ -398,11 +620,12 @@
     "def": "A circular design that spreads out from a centre.",
     "ex": "We coloured mandalas in art class.",
     "say": "MAN-duh-luh",
-    "note": "Sanskrit for circle.",
+    "note": "From the Sanskrit (an ancient language of India) word for circle. Buddhists and Hindus use mandalas in prayer and meditation (quiet, deep thought).",
     "themes": [
      "geometry",
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "rosette",
@@ -414,7 +637,8 @@
     "themes": [
      "geometry",
      "architecture"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "weave",
@@ -425,7 +649,8 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tessellation",
@@ -436,7 +661,8 @@
     "note": "From Latin tessella, a small square tile.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "fleur-de-lis",
@@ -444,58 +670,392 @@
     "def": "A design of three lily petals tied together.",
     "ex": "The fleur-de-lis is on the flag of Quebec.",
     "say": "flur-duh-LEE",
-    "note": "French for lily flower.",
+    "note": "French for lily flower. It was once the badge of the kings of France.",
     "themes": [
      "symbols"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "slide",
+    "pos": "noun",
+    "def": "In math, a move that shifts a shape along without turning or flipping it.",
+    "ex": "With a slide, the blue triangle moved three squares to the right.",
+    "say": "",
+    "note": "Mathematicians call it a translation.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 2
+   },
+   {
+    "w": "line of symmetry",
+    "pos": "noun",
+    "def": "A line that cuts a shape into two halves that match like a mirror.",
+    "ex": "A heart has one line of symmetry, down the middle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 2
+   },
+   {
+    "w": "patchwork",
+    "pos": "noun",
+    "def": "Cloth made by sewing many small pieces together.",
+    "ex": "The cushion was a patchwork of old shirts.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pinstripe",
+    "pos": "noun",
+    "def": "A very thin stripe on cloth, often on suits.",
+    "ex": "The banker's suit had a white pinstripe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "buffalo plaid",
+    "pos": "noun",
+    "def": "A pattern of large checks, most often in red and black.",
+    "ex": "The camp worker wore a buffalo plaid jacket.",
+    "say": "",
+    "note": "In Canada, many people picture it on lumberjacks (people who cut down trees).",
+    "themes": [
+     "textiles",
+     "Canadian words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "camouflage",
+    "pos": "noun",
+    "def": "Colours or patterns that help an animal or thing blend in with what is around it.",
+    "ex": "The moth's camouflage made it look just like bark.",
+    "say": "KAM-uh-flahzh",
+    "note": "From French.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "stencil",
+    "pos": "noun",
+    "def": "A sheet with shapes cut out, so that you can paint the same shape many times.",
+    "ex": "We used a stencil to paint stars on the wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "scallop",
+    "pos": "noun",
+    "def": "One of a row of small curves along an edge, like the edge of a seashell.",
+    "ex": "Each scallop on the curtain had a tiny bead.",
+    "say": "SKAL-up or SKOL-up",
+    "note": "Named after the scallop, a sea animal with a fan-shaped shell.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "doily",
+    "pos": "noun",
+    "def": "A small, lacy mat of cloth or paper put under a plate or vase.",
+    "ex": "Grandma put the cake on a paper doily.",
+    "say": "",
+    "note": "Named after a London cloth seller called Doily or Doyley.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lace",
+    "pos": "noun",
+    "def": "Thin, open cloth made of threads that form patterns with holes.",
+    "ex": "The collar was white lace with tiny flowers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "embroidery",
+    "pos": "noun",
+    "def": "Pictures and patterns sewn on cloth with coloured thread.",
+    "ex": "Her blouse had embroidery of poppies and wheat.",
+    "say": "em-BROY-der-ee",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cross-stitch",
+    "pos": "noun",
+    "def": "Sewing that builds a picture out of tiny X shapes.",
+    "ex": "He made a cross-stitch of a moose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "basketweave",
+    "pos": "noun",
+    "def": "A pattern in which small blocks of lines go over and under, like the side of a basket.",
+    "ex": "The garden path was laid in basketweave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Fair Isle",
+    "pos": "noun",
+    "def": "A way of knitting with rows of small patterns in many colours.",
+    "ex": "Nana knit me a Fair Isle sweater with rows of stars.",
+    "say": "FAIR EYL",
+    "note": "Named after Fair Isle, a tiny Scottish island known for this knitting.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "log cabin",
+    "pos": "noun",
+    "def": "A quilt pattern of strips built around a small square, like logs around a hearth (fireplace).",
+    "ex": "The log cabin quilt had a red square in the middle of each block.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flying geese",
+    "pos": "noun",
+    "def": "A quilt pattern of triangles that point the same way, like birds on the move.",
+    "ex": "A row of flying geese ran along the edge of the quilt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 3
+   },
+   {
+    "w": "starburst",
+    "pos": "noun",
+    "def": "A shape with lines or points shooting out from the middle.",
+    "ex": "The firework opened in a gold starburst.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crescent",
+    "pos": "noun",
+    "def": "A curved shape like a thin new moon.",
+    "ex": "She painted a silver crescent in the night sky.",
+    "say": "KRES-unt",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 2
+   },
+   {
+    "w": "labyrinth",
+    "pos": "noun",
+    "def": "A winding path that leads to the centre, with no dead ends.",
+    "ex": "We walked the stone labyrinth slowly, all the way to the middle.",
+    "say": "LAB-uh-rinth",
+    "note": "In Greek myth, the Labyrinth was a maze that held the Minotaur (half man, half bull).",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
+   },
+   {
+    "w": "concentric",
+    "pos": "adjective",
+    "def": "With the same centre, like the rings of a target.",
+    "ex": "The stone made concentric circles in the water.",
+    "say": "kun-SEN-trik",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tangram",
+    "pos": "noun",
+    "def": "A Chinese puzzle of seven flat shapes that fit together to make a square, a cat, a boat and more.",
+    "ex": "I made a fox out of the tangram pieces.",
+    "say": "TAN-gram",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 2
+   },
+   {
+    "w": "rangoli",
+    "pos": "noun",
+    "def": "In India, a bright pattern made on the ground with coloured powder, rice or petals.",
+    "ex": "We made a rangoli by the front door for Diwali (the Hindu festival of lights).",
+    "say": "rung-GOH-lee",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dappled",
+    "pos": "adjective",
+    "def": "Marked with soft spots of light and dark.",
+    "ex": "We ate lunch in the dappled shade of the trees.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "tortoiseshell",
+    "pos": "adjective",
+    "def": "Mottled (marked with patches) in brown, orange and black.",
+    "ex": "Our tortoiseshell cat hides well in dry leaves.",
+    "say": "TOR-tus-shel",
+    "note": "Named after the shell of a sea turtle.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "eyespot",
+    "pos": "noun",
+    "def": "A round mark like an eye, as on a butterfly's wing or a peacock's tail.",
+    "ex": "The butterfly opened its wings and showed a big eyespot on each.",
+    "say": "",
+    "note": "An eyespot can scare a hungry bird away.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "whorl",
+    "pos": "noun",
+    "def": "A shape that turns around in rings, as in a shell or a fingerprint.",
+    "ex": "My thumbprint has a whorl in the middle.",
+    "say": "WURL",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lozenge",
+    "pos": "noun",
+    "def": "Another name for a diamond shape.",
+    "ex": "Each pane in the old window was a small lozenge.",
+    "say": "LOZ-inj",
+    "note": "Cough drops are called lozenges because they once had this shape.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
+   },
+   {
+    "w": "medallion",
+    "pos": "noun",
+    "def": "A large round or oval design in the middle of a carpet, wall or ceiling.",
+    "ex": "The carpet had a blue medallion with sixteen points.",
+    "say": "muh-DAL-yun",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
    }
   ],
   "expert": [
    {
     "w": "girih",
     "pos": "noun",
-    "def": "Islamic geometric patterns of interlacing lines that form stars and polygons.",
+    "def": "Islamic patterns made of straight lines that weave together to form stars and many-sided shapes.",
     "ex": "The tilework showed a ten-pointed girih star.",
     "say": "gih-REE",
     "note": "Persian for knot.",
     "themes": [
      "Islamic art",
      "geometry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "arabesque",
     "pos": "noun",
-    "def": "A flowing design of curving stems, leaves and tendrils, typical of Islamic art.",
+    "def": "A flowing design of curving stems, leaves and tendrils (thin, curling plant parts), typical of Islamic art.",
     "ex": "Arabesques covered the dome in endless curling vines.",
     "say": "air-uh-BESK",
-    "note": "",
+    "note": "The word is French and means in the Arab style.",
     "themes": [
      "Islamic art"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "zellige",
     "pos": "noun",
-    "def": "Moroccan mosaic tilework made of small, hand-cut glazed tiles.",
+    "def": "Moroccan mosaic made of small, hand-cut tiles with a glaze (a shiny, glassy coat).",
     "ex": "The fountain was framed with green and white zellige.",
     "say": "zuh-LEEZH",
     "note": "",
     "themes": [
      "Islamic art"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "muqarnas",
     "pos": "noun",
-    "def": "Honeycomb-like vaulting made of many small niches stacked in tiers.",
+    "def": "A ceiling or arch made of many small, scooped-out niches (hollow spaces) stacked in rows, like a honeycomb.",
     "ex": "Muqarnas hung from the ceiling like carved icicles.",
-    "say": "MOO-kar-nas",
+    "say": "moo-KAR-nas",
     "note": "",
     "themes": [
      "Islamic art",
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "quatrefoil",
@@ -507,7 +1067,8 @@
     "themes": [
      "geometry",
      "architecture"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "trefoil",
@@ -519,7 +1080,8 @@
     "themes": [
      "geometry",
      "architecture"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "meander",
@@ -530,18 +1092,20 @@
     "note": "Named after the winding Meander River in Türkiye.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "guilloché",
     "pos": "noun",
-    "def": "A fine engraved pattern of looping, interwoven lines.",
+    "def": "A fine pattern of looping lines, engraved (cut into metal) or printed.",
     "ex": "The watch face had a silver guilloché pattern.",
     "say": "gee-oh-SHAY",
     "note": "Banknotes use guilloché patterns because they are hard to copy.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "moiré",
@@ -553,7 +1117,8 @@
     "themes": [
      "geometry",
      "textiles"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "fractal",
@@ -564,7 +1129,8 @@
     "note": "The word was made up by the mathematician Benoit Mandelbrot in 1975.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "filigree",
@@ -575,7 +1141,8 @@
     "note": "",
     "themes": [
      "metalwork"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "damask",
@@ -583,10 +1150,11 @@
     "def": "Woven cloth with a pattern that shows on both sides, often shiny on dull.",
     "ex": "The tablecloth was white damask with roses.",
     "say": "DAM-usk",
-    "note": "Named after Damascus.",
+    "note": "Named after Damascus, the capital of Syria, an old centre of the cloth trade.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "interlace",
@@ -597,7 +1165,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "strapwork",
@@ -609,18 +1178,20 @@
     "themes": [
      "Islamic art",
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "tracery",
     "pos": "noun",
-    "def": "Lacy stonework that holds the glass in a Gothic window.",
+    "def": "Lacy stonework that holds the glass in a Gothic window (tall and pointed, in a style of the Middle Ages).",
     "ex": "Light poured through the tracery of the rose window.",
     "say": "TRAY-ser-ee",
     "note": "",
     "themes": [
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "ogee",
@@ -632,7 +1203,8 @@
     "themes": [
      "geometry",
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "radial symmetry",
@@ -643,7 +1215,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "chequerboard",
@@ -651,10 +1224,11 @@
     "def": "A pattern of alternating squares of two colours.",
     "ex": "The kitchen floor was a chequerboard of black and white.",
     "say": "CHEK-er-bord",
-    "note": "",
+    "note": "Also spelled checkerboard, which is more common in Canada.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "marquetry",
@@ -665,7 +1239,8 @@
     "note": "",
     "themes": [
      "woodwork"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "parquetry",
@@ -676,18 +1251,20 @@
     "note": "",
     "themes": [
      "woodwork"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "jacquard",
     "pos": "noun",
-    "def": "Cloth with a complex pattern woven in by a special loom.",
+    "def": "Cloth with a complex pattern woven in by a special loom (a machine for weaving).",
     "ex": "Her sweater was a jacquard of snowflakes.",
     "say": "juh-KARD",
     "note": "Joseph Marie Jacquard's loom of 1804 used punched cards, an idea later used in early computers.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "batik",
@@ -698,7 +1275,392 @@
     "note": "From Javanese, a language of Indonesia.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "translation",
+    "pos": "noun",
+    "def": "In geometry, sliding a shape to a new place without turning or flipping it.",
+    "ex": "A row of footprints in a straight line shows translation.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 6
+   },
+   {
+    "w": "glide reflection",
+    "pos": "noun",
+    "def": "A slide and a flip together, like the pattern of footprints you leave when you walk.",
+    "ex": "Left foot, right foot: a line of tracks is a glide reflection.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 8
+   },
+   {
+    "w": "frieze",
+    "pos": "noun",
+    "def": "A long band of pattern or carving that runs along a wall.",
+    "ex": "A frieze of dolphins ran around the top of the room.",
+    "say": "FREEZ",
+    "note": "",
+    "themes": [
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Greek key",
+    "pos": "noun",
+    "def": "A border made of one line that keeps turning square corners.",
+    "ex": "The edge of the plate had a Greek key in gold.",
+    "say": "",
+    "note": "Also called a meander, after a river that winds.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fretwork",
+    "pos": "noun",
+    "def": "Patterns cut right through thin wood or metal with a fine saw.",
+    "ex": "The porch had white fretwork like lace.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "woodwork",
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "terrazzo",
+    "pos": "noun",
+    "def": "A smooth, shiny floor made of chips of stone set in cement and polished.",
+    "ex": "The school hallway has a terrazzo floor with specks of pink and grey.",
+    "say": "tuh-RAHT-soh",
+    "note": "Italian for terrace.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "running bond",
+    "pos": "noun",
+    "def": "A brick pattern in which each brick sits halfway over the two below.",
+    "ex": "The mason (a person who builds with brick or stone) laid the wall in running bond.",
+    "say": "",
+    "note": "It is strong because the joints do not line up.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kente",
+    "pos": "noun",
+    "def": "Bright cloth from Ghana, woven in narrow strips that are sewn together.",
+    "ex": "At her graduation she wore a scarf of kente.",
+    "say": "KEN-tay",
+    "note": "Every colour and pattern has a name and a meaning.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "adinkra",
+    "pos": "noun",
+    "def": "Symbols from Ghana that stand for ideas and sayings and are stamped on cloth.",
+    "ex": "One adinkra shows a bird looking back, to remind us to learn from the past.",
+    "say": "uh-DINK-ruh",
+    "note": "From the Akan people of West Africa.",
+    "themes": [
+     "textiles",
+     "symbols"
+    ],
+    "g": 5
+   },
+   {
+    "w": "azulejo",
+    "pos": "noun",
+    "def": "A painted, shiny tile from Portugal or Spain, often blue and white.",
+    "ex": "Each azulejo on the train station wall was part of a huge picture.",
+    "say": "ah-zoo-LAY-zhoo",
+    "note": "From an Arabic word for small polished stone, not from azul, the word for blue.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kilim",
+    "pos": "noun",
+    "def": "A flat rug with bold shapes, woven without a fluffy pile (the soft raised threads of a carpet).",
+    "ex": "A red kilim with stepped triangles lay by the fire.",
+    "say": "kih-LEEM",
+    "note": "From Turkish. They are made from Turkey to Afghanistan.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mashrabiya",
+    "pos": "noun",
+    "def": "A window screen of carved wooden pieces that lets in air but keeps out sun and stares.",
+    "ex": "Spots of light fell through the mashrabiya onto the floor.",
+    "say": "mash-ruh-BEE-yuh",
+    "note": "An Arabic word. The screens are found in old houses in Cairo and other cities.",
+    "themes": [
+     "Islamic art",
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jali",
+    "pos": "noun",
+    "def": "A stone screen from India or Pakistan, cut through with a pattern of holes.",
+    "ex": "A cool wind blew through the marble jali.",
+    "say": "JAH-lee",
+    "note": "From a word meaning net.",
+    "themes": [
+     "Islamic art",
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "seigaiha",
+    "pos": "noun",
+    "def": "A Japanese pattern of overlapping arches that look like waves of the sea.",
+    "ex": "The blue bowl was covered in seigaiha.",
+    "say": "say-GY-hah",
+    "note": "Japanese for blue sea waves.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sashiko",
+    "pos": "noun",
+    "def": "Japanese sewing with rows of small white stitches on dark blue cloth.",
+    "ex": "She mended her jeans with a patch of sashiko.",
+    "say": "SAH-shee-koh",
+    "note": "It began as a way to make old clothes warmer and stronger.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "brocade",
+    "pos": "noun",
+    "def": "Rich, heavy cloth with a raised pattern, often in gold or silver thread.",
+    "ex": "The queen's gown was red brocade.",
+    "say": "broh-KAYD",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chintz",
+    "pos": "noun",
+    "def": "Cotton cloth printed with bright flowers, often shiny.",
+    "ex": "The armchair was covered in rose-patterned chintz.",
+    "say": "CHINTS",
+    "note": "From a Hindi word for spotted. It first came from India.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "seersucker",
+    "pos": "noun",
+    "def": "Light summer cloth with stripes that are flat and puckered (bunched up) in turn.",
+    "ex": "He wore a blue and white seersucker shirt to the beach.",
+    "say": "SEER-suk-er",
+    "note": "From Persian words for milk and sugar: one stripe is smooth, the other rough.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "madras",
+    "pos": "noun",
+    "def": "Light cotton cloth in bright plaids.",
+    "ex": "His madras shorts had orange, pink and green lines.",
+    "say": "MAD-rus or muh-DRAS",
+    "note": "Named after Madras, the old name of the city of Chennai in India.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bargello",
+    "pos": "noun",
+    "def": "Needlework of upright stitches that rise and fall like flames.",
+    "ex": "The old chair had a bargello seat in reds and golds.",
+    "say": "bar-JEL-oh",
+    "note": "Named after chairs in the Bargello, a palace in Florence, Italy.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "roundel",
+    "pos": "noun",
+    "def": "A small round design, window or badge.",
+    "ex": "The roundel on the plane had a red maple leaf in the middle.",
+    "say": "ROWN-dul",
+    "note": "",
+    "themes": [
+     "geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "triskele",
+    "pos": "noun",
+    "def": "A design of three spirals or bent legs that turn around a centre.",
+    "ex": "A triskele is carved in the old stone tomb at Newgrange in Ireland.",
+    "say": "TRIS-keel",
+    "note": "From Greek for three-legged.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "triquetra",
+    "pos": "noun",
+    "def": "A knot with three points, made from one line without an end.",
+    "ex": "Her ring had a silver triquetra on it.",
+    "say": "try-KWEH-truh",
+    "note": "Latin for three-cornered.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "piebald",
+    "pos": "adjective",
+    "def": "With large patches of two colours, usually black and white.",
+    "ex": "The rider chose the piebald pony.",
+    "say": "PY-bawld",
+    "note": "Pie comes from magpie, a black-and-white bird. Bald here is an old word for having a white patch.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "brindled",
+    "pos": "adjective",
+    "def": "Brown or grey with darker streaks, like some dogs and cows.",
+    "ex": "The brindled dog slept in the sun.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "helix",
+    "pos": "noun",
+    "def": "A curve that winds around like a spring or a screw.",
+    "ex": "The staircase climbed in a helix.",
+    "say": "HEE-liks",
+    "note": "DNA, the plan inside living cells, has the shape of a double helix.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pentomino",
+    "pos": "noun",
+    "def": "A shape made of five squares joined edge to edge.",
+    "ex": "There are twelve kinds of pentomino, and together they can fill a rectangle.",
+    "say": "pen-TOM-ih-noh",
+    "note": "Made up from penta (five) and domino by the mathematician Solomon Golomb.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Koch snowflake",
+    "pos": "noun",
+    "def": "A shape made by adding smaller and smaller triangles to the sides of a triangle, without end.",
+    "ex": "Zoom in on a Koch snowflake and you see the same bumps again.",
+    "say": "KOHK",
+    "note": "Described in 1904 by the Swedish mathematician Helge von Koch. Its edge grows without limit, yet it fits on a page.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 7
+   },
+   {
+    "w": "golden spiral",
+    "pos": "noun",
+    "def": "A spiral that gets about 1.618 times wider with each quarter turn.",
+    "ex": "She drew a golden spiral through a row of growing squares.",
+    "say": "",
+    "note": "1.618 is close to the golden ratio, a number that artists and mathematicians have loved for centuries.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Voronoi diagram",
+    "pos": "noun",
+    "def": "A map that divides a surface so that every part belongs to its nearest dot.",
+    "ex": "The spots on a giraffe look a lot like a Voronoi diagram.",
+    "say": "vor-uh-NOY",
+    "note": "Named after the mathematician Georgy Voronoy.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 9
+   },
+   {
+    "w": "aperiodic",
+    "pos": "adjective",
+    "def": "Never repeating in a regular way, however far it goes.",
+    "ex": "The tiles fit together in an aperiodic pattern.",
+    "say": "ay-peer-ee-OD-ik",
+    "note": "In 2023 David Smith, a hobby tile maker, found a single shape, called the hat, that can only tile this way.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 9
+   },
+   {
+    "w": "phyllotaxis",
+    "pos": "noun",
+    "def": "The way leaves or seeds are arranged on a plant, often in spirals.",
+    "ex": "The phyllotaxis of a sunflower packs in as many seeds as possible.",
+    "say": "fil-uh-TAK-sis",
+    "note": "From Greek for leaf and arrangement.",
+    "themes": [
+     "geometry"
+    ],
+    "g": 9
    }
   ],
   "treasure": [
@@ -708,10 +1670,11 @@
     "def": "The almond shape made where two equal circles overlap through each other's centres.",
     "ex": "The vesica piscis is the first step in many compass patterns.",
     "say": "VES-ih-kuh PIS-is",
-    "note": "Latin for fish's bladder.",
+    "note": "Latin for the bladder of a fish (the air sac that helps it float).",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "cinquefoil",
@@ -723,7 +1686,8 @@
     "themes": [
      "geometry",
      "architecture"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "quincunx",
@@ -734,7 +1698,8 @@
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "pied-de-poule",
@@ -745,18 +1710,20 @@
     "note": "French for hen's foot.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Penrose tiling",
     "pos": "noun",
     "def": "A pattern of two tile shapes that covers a surface but never repeats exactly.",
-    "ex": "The courtyard floor was a Penrose tiling of kites and darts.",
+    "ex": "The courtyard floor was a Penrose tiling made from two shapes, a wide one and a thin one.",
     "say": "PEN-rohz",
     "note": "Described by the mathematician Roger Penrose in the 1970s.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 8
    },
    {
     "w": "Truchet tiles",
@@ -767,30 +1734,33 @@
     "note": "Named after Sébastien Truchet, a French priest who studied them in 1704.",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "shamsa",
     "pos": "noun",
-    "def": "A sun-like rosette that decorates the opening page of many Islamic manuscripts.",
+    "def": "A sun-like rosette (round flower design) at the front of many Islamic manuscripts (books written by hand).",
     "ex": "A golden shamsa shone on the first page of the book.",
     "say": "SHAM-suh",
     "note": "From the Arabic word for sun.",
     "themes": [
      "Islamic art"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "khatam",
     "pos": "noun",
-    "def": "A Persian art of inlay in which tiny pieces of wood, bone and metal form star patterns.",
+    "def": "A Persian art of inlay (setting pieces into a surface) in which tiny bits of wood, bone and metal form star patterns.",
     "ex": "The jewellery box was decorated with khatam.",
     "say": "khah-TAHM",
     "note": "",
     "themes": [
      "Islamic art",
      "woodwork"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "ikat",
@@ -801,7 +1771,8 @@
     "note": "From a Malay word meaning to tie.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "shibori",
@@ -812,7 +1783,8 @@
     "note": "",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "millefiori",
@@ -823,7 +1795,8 @@
     "note": "Italian for a thousand flowers.",
     "themes": [
      "glass"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "toile",
@@ -834,7 +1807,8 @@
     "note": "Short for toile de Jouy, from the French town of Jouy-en-Josas.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "harlequin",
@@ -845,7 +1819,8 @@
     "note": "From Harlequin, a clown in old Italian comedy who wore a diamond-patched suit.",
     "themes": [
      "textiles"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "anthemion",
@@ -856,7 +1831,8 @@
     "note": "From the Greek word for flower.",
     "themes": [
      "architecture"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "egg-and-dart",
@@ -867,7 +1843,8 @@
     "note": "",
     "themes": [
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "palmette",
@@ -878,7 +1855,8 @@
     "note": "",
     "themes": [
      "architecture"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "pinwheel",
@@ -890,18 +1868,189 @@
     "themes": [
      "geometry",
      "textiles"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "knotwork",
     "pos": "noun",
-    "def": "Patterns of endless, looping, knotted lines, as in Celtic art.",
+    "def": "Patterns of endless, looping, knotted lines, as in Celtic art (the old art of Ireland, Scotland and Wales).",
     "ex": "The cross was carved with knotwork.",
     "say": "",
     "note": "",
     "themes": [
      "geometry"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "diaper",
+    "pos": "noun",
+    "def": "An old word for a small pattern, often of diamonds, repeated all over a surface.",
+    "ex": "The brick wall had a diaper of dark diamonds.",
+    "say": "",
+    "note": "The baby's diaper got its name from cloth woven with this pattern.",
+    "themes": [
+     "textiles",
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "acanthus",
+    "pos": "noun",
+    "def": "A design of curling, spiky leaves, carved on columns and furniture.",
+    "ex": "Stone acanthus curled around the top of each column.",
+    "say": "uh-KAN-thus",
+    "note": "Named after a real plant that grows around the Mediterranean Sea.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rinceau",
+    "pos": "noun",
+    "def": "A band of pattern in which a leafy stem winds along in waves.",
+    "ex": "A rinceau of vines ran above the palace doors.",
+    "say": "ran-SOH",
+    "note": "From French.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "festoon",
+    "pos": "noun",
+    "def": "A chain of flowers or ribbon hung in a curve, or a carving of one.",
+    "ex": "A festoon of paper flowers hung above the stage.",
+    "say": "fes-TOON",
+    "note": "",
+    "themes": [
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cartouche",
+    "pos": "noun",
+    "def": "A carved or painted frame, often like a scroll, with a name or picture inside.",
+    "ex": "The map's title was written in a fancy cartouche.",
+    "say": "kar-TOOSH",
+    "note": "In ancient Egypt, an oval around a king's name is also called a cartouche.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dentil",
+    "pos": "noun",
+    "def": "One of a row of small square blocks under the edge of a roof or ceiling.",
+    "ex": "A pigeon sat above each dentil on the old bank.",
+    "say": "DEN-til",
+    "note": "From a word for tooth, because the row looks like teeth.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fluting",
+    "pos": "noun",
+    "def": "Long, shallow grooves (cut lines) running down a column.",
+    "ex": "The fluting on the columns made them look taller.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bead-and-reel",
+    "pos": "noun",
+    "def": "A border of round beads and thin discs in turn.",
+    "ex": "A line of bead-and-reel ran along the picture frame.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sgraffito",
+    "pos": "noun",
+    "def": "Art made by scratching through one layer of colour to show another below.",
+    "ex": "She made sgraffito leaves on the clay bowl.",
+    "say": "skrah-FEE-toh",
+    "note": "From an Italian word for scratched, like graffiti.",
+    "themes": [
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Cosmatesque",
+    "pos": "adjective",
+    "def": "In the style of old Roman stone floors with swirling bands of tiny coloured pieces.",
+    "ex": "Kings and queens are crowned on a Cosmatesque floor in Westminster Abbey.",
+    "say": "koz-muh-TESK",
+    "note": "Named after the Cosmati, families of stone workers in Rome in the 1100s and 1200s.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 8
+   },
+   {
+    "w": "opus sectile",
+    "pos": "noun",
+    "def": "A picture or pattern made of stone pieces cut to the shape of each part.",
+    "ex": "The tiger on the Roman wall was opus sectile.",
+    "say": "OH-pus SEK-tih-lay",
+    "note": "Latin for cut work. A mosaic uses small squares, but here each piece has its own shape.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 8
+   },
+   {
+    "w": "vermiculation",
+    "pos": "noun",
+    "def": "A pattern of thin, wavy lines, like the tracks of worms.",
+    "ex": "The duck's grey sides are covered in fine vermiculation.",
+    "say": "ver-mik-yuh-LAY-shun",
+    "note": "From a Latin word for little worm.",
+    "themes": [
+     "architecture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tattersall",
+    "pos": "noun",
+    "def": "A pattern of thin lines in two colours that cross to make squares on a pale cloth.",
+    "ex": "The farmer wore a tattersall shirt under his jacket.",
+    "say": "TAT-er-sawl",
+    "note": "Named after Tattersalls, a horse market in London where horse blankets had this pattern.",
+    "themes": [
+     "textiles"
+    ],
+    "g": 6
+   },
+   {
+    "w": "semé",
+    "pos": "adjective",
+    "def": "In heraldry (the art of coats of arms), scattered all over with small shapes.",
+    "ex": "The old shield of France was blue, semé with gold lilies.",
+    "say": "suh-MAY",
+    "note": "French for sown, like seeds in a field.",
+    "themes": [
+     "symbols"
+    ],
+    "g": 8
    }
   ]
  },
@@ -912,7 +2061,8 @@
   "Victoria and Albert Museum collections glossary",
   "Metropolitan Museum of Art, Heilbrunn Timeline (Islamic art: girih, muqarnas, arabesque)",
   "Lu and Steinhardt, Science (2007) on girih tiles",
-  "Government of Canada, Maple Leaf tartan"
+  "Government of Canada, Maple Leaf tartan",
+  "Wiktionary and Wikipedia (fact checks for the words added on 27 December 2026)"
  ],
- "notes": "Our own list for the Atelier. Phrontistery overlap is small: a few textile words (houndstooth, gingham, damask, paisley, tartan) may be on its Fabric glossary, about 5 of 81 (about 6%). Left out and logged: swastika (O; an ancient pattern in many cultures, but its everyday modern sense is hateful); fylfot and gammadion (Your call, same shape)."
+ "notes": "Our own list for the Atelier. Phrontistery overlap is small: a few textile words (houndstooth, gingham, damask, paisley, tartan) may be on its Fabric glossary, about 5 of 81 (about 6%). Left out and logged: swastika (O; an ancient pattern in many cultures, but its everyday modern sense is hateful); fylfot and gammadion (Your call, same shape). 27 December 2026: every word has a grade; list doubled. Old meanings corrected: diamond (it need not be a square), check, muqarnas (stress)."
 }

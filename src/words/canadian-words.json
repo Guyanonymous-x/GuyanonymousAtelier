@@ -3,7 +3,7 @@
  "title": "Canadian Words",
  "shelf": "H",
  "inspiredBy": "our own",
- "intro": "Some words are Canadian through and through, like toque and loonie. Others, like kayak, moose and Canada itself, come from the First Nations and Inuit languages spoken here long before English and French.",
+ "intro": "Some words are Canadian through and through, like toque and loonie. Some belong to one corner of the country, like the Prairie bluff or the Newfoundland tickle. Others, like kayak, moose and Canada itself, come from the First Nations and Inuit languages spoken here long before English and French.",
  "tiers": {
   "starter": [
    {
@@ -17,7 +17,8 @@
      "Canadianisms",
      "clothing",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "mitts",
@@ -30,7 +31,8 @@
      "Canadianisms",
      "clothing",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowbank",
@@ -42,7 +44,8 @@
     "themes": [
      "Canadianisms",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowsuit",
@@ -55,7 +58,8 @@
      "Canadianisms",
      "clothing",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "loonie",
@@ -63,11 +67,12 @@
     "def": "Canada's one-dollar coin.",
     "ex": "I paid a loonie for a freezie.",
     "say": "",
-    "note": "It shows a loon. It came out in 1987.",
+    "note": "It shows a loon (a Canadian water bird). It came out in 1987.",
     "themes": [
      "Canadianisms",
      "money"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "toonie",
@@ -79,7 +84,8 @@
     "themes": [
      "Canadianisms",
      "money"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "eh",
@@ -90,7 +96,8 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "washroom",
@@ -101,7 +108,8 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "runners",
@@ -113,7 +121,8 @@
     "themes": [
      "Canadianisms",
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "kayak",
@@ -125,19 +134,21 @@
     "themes": [
      "from Indigenous languages",
      "boats"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "igloo",
     "pos": "noun",
-    "def": "A dome-shaped house made of snow blocks.",
+    "def": "A dome-shaped (round on top) house made of snow blocks.",
     "ex": "We built a little igloo in the yard.",
     "say": "",
     "note": "From Inuktitut iglu, which means any house.",
     "themes": [
      "from Indigenous languages",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "canoe",
@@ -149,31 +160,34 @@
     "themes": [
      "from Indigenous languages",
      "boats"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "moose",
     "pos": "noun",
-    "def": "A very big deer with wide antlers.",
+    "def": "A very big deer with wide antlers (large, branching horns).",
     "ex": "A moose stood in the pond.",
     "say": "",
     "note": "From an Algonquian language; Eastern Abenaki and Narragansett have similar words.",
     "themes": [
      "from Indigenous languages",
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "caribou",
     "pos": "noun",
-    "def": "A deer of the North; both males and females grow antlers.",
+    "def": "A deer of the North; both males and females grow antlers (branching horns).",
     "ex": "The caribou walked across the tundra.",
     "say": "KAIR-uh-boo",
     "note": "From Mi'kmaq qalipu, through Canadian French.",
     "themes": [
      "from Indigenous languages",
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "chipmunk",
@@ -185,7 +199,8 @@
     "themes": [
      "from Indigenous languages",
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "skunk",
@@ -197,7 +212,8 @@
     "themes": [
      "from Indigenous languages",
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "toboggan",
@@ -209,7 +225,8 @@
     "themes": [
      "from Indigenous languages",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "parka",
@@ -221,19 +238,21 @@
     "themes": [
      "clothing",
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "maple syrup",
     "pos": "noun",
-    "def": "Sweet syrup made from maple tree sap.",
+    "def": "Sweet syrup made from maple tree sap (the watery juice inside the tree).",
     "ex": "We poured maple syrup on our pancakes.",
     "say": "",
     "note": "",
     "themes": [
      "Canadianisms",
      "food"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "freezie",
@@ -245,7 +264,209 @@
     "themes": [
      "Canadianisms",
      "food"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "hockey sweater",
+    "pos": "noun",
+    "def": "The shirt a hockey player wears, with a team crest and a number.",
+    "ex": "My hockey sweater has number 9 on the back.",
+    "say": "",
+    "note": "In many other countries it is called a jersey. The Hockey Sweater is a well-loved story by Roch Carrier.",
+    "themes": [
+     "Canadianisms",
+     "hockey"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snow pants",
+    "pos": "noun",
+    "def": "Thick, warm pants for playing in the snow.",
+    "ex": "Pull up your snow pants before you go out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "clothing",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "track pants",
+    "pos": "noun",
+    "def": "Soft, stretchy pants for sports or for resting.",
+    "ex": "I wear track pants on gym day.",
+    "say": "",
+    "note": "In the United States they are called sweatpants.",
+    "themes": [
+     "Canadianisms",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pop",
+    "pos": "noun",
+    "def": "A sweet, fizzy (full of bubbles) drink.",
+    "ex": "We had pop at the birthday party.",
+    "say": "",
+    "note": "Many Americans say soda.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "zed",
+    "pos": "noun",
+    "def": "The name of the last letter of the alphabet.",
+    "ex": "Zebra starts with zed.",
+    "say": "",
+    "note": "Americans say zee. Zed is the older name, from Greek zeta.",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Canada goose",
+    "pos": "noun",
+    "def": "A big brown goose with a black neck and a white patch under its chin.",
+    "ex": "A Canada goose honked at our dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "beavertail",
+    "pos": "noun",
+    "def": "Flat fried dough with sugar on top, shaped like the tail of a beaver.",
+    "ex": "I ate a hot beavertail after skating.",
+    "say": "",
+    "note": "It is sold under the name BeaverTails, and many people eat one while skating on the canal in Ottawa.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Timbit",
+    "pos": "noun",
+    "def": "A small round bite of doughnut from Tim Hortons.",
+    "ex": "I picked a chocolate Timbit from the box.",
+    "say": "",
+    "note": "A brand name. The doughnut shops are named after Tim Horton, a hockey player.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ketchup chips",
+    "pos": "noun",
+    "def": "Red potato chips that taste like ketchup.",
+    "ex": "Ketchup chips turn my fingers red.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "maple taffy",
+    "pos": "noun",
+    "def": "Hot maple syrup poured on snow so that it turns into chewy candy.",
+    "ex": "We rolled maple taffy on a stick.",
+    "say": "",
+    "note": "In French it is called tire (say TEER).",
+    "themes": [
+     "food",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fire hall",
+    "pos": "noun",
+    "def": "The building where firefighters keep their trucks and wait for calls.",
+    "ex": "Our class visited the fire hall.",
+    "say": "",
+    "note": "Many other places say fire station.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Canada Day",
+    "pos": "noun",
+    "def": "July 1, the birthday of our country.",
+    "ex": "We watched fireworks on Canada Day.",
+    "say": "",
+    "note": "Until 1982 it was called Dominion Day.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Ski-Doo",
+    "pos": "noun",
+    "def": "A machine that drives over snow; a kind of snowmobile.",
+    "ex": "Uncle Marc drove his Ski-Doo across the frozen lake.",
+    "say": "",
+    "note": "A brand name. Joseph-Armand Bombardier of Quebec brought it out in 1959.",
+    "themes": [
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shinny",
+    "pos": "noun",
+    "def": "A friendly game of hockey with few rules, on a pond, a rink or the street.",
+    "ex": "We play shinny on the pond until supper.",
+    "say": "",
+    "note": "Probably from shinty, a stick-and-ball game from Scotland.",
+    "themes": [
+     "Canadianisms",
+     "hockey"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Bonhomme",
+    "pos": "noun",
+    "def": "The big, happy snowman of the winter carnival in Quebec City.",
+    "ex": "Bonhomme waved his red hat at us.",
+    "say": "bun-UM",
+    "note": "Bonhomme is French for good fellow, and a bonhomme de neige is a snowman. He first came to the carnival in 1955.",
+    "themes": [
+     "French Canadian",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "biffy",
+    "pos": "noun",
+    "def": "A playful word for a toilet, often an outdoor one.",
+    "ex": "The biffy at the campground is behind the trees.",
+    "say": "BIF-ee",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -258,18 +479,20 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "eavestrough",
     "pos": "noun",
-    "def": "The gutter along the edge of a roof that catches rain.",
+    "def": "The open pipe along the edge of a roof that catches rain; also called a gutter.",
     "ex": "Leaves clogged the eavestrough.",
     "say": "EEVZ-trof",
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "serviette",
@@ -280,7 +503,8 @@
     "note": "From French.",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "pencil crayon",
@@ -292,7 +516,8 @@
     "themes": [
      "Canadianisms",
      "school"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "parkade",
@@ -303,7 +528,8 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "hydro",
@@ -311,10 +537,11 @@
     "def": "Electricity, or the bill for it.",
     "ex": "The storm knocked out the hydro.",
     "say": "",
-    "note": "Short for hydroelectric, because much of Canada's electricity comes from water power.",
+    "note": "Short for hydroelectric (making electricity from moving water), because much of Canada's power comes from rivers and dams.",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "keener",
@@ -322,11 +549,12 @@
     "def": "A student who is very eager to learn and please the teacher.",
     "ex": "The keener had her hand up before the question ended.",
     "say": "",
-    "note": "",
+    "note": "From keen, which means eager.",
     "themes": [
      "Canadianisms",
      "school"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "snowbird",
@@ -337,7 +565,8 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "double-double",
@@ -349,43 +578,47 @@
     "themes": [
      "Canadianisms",
      "food"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "bunnyhug",
     "pos": "noun",
-    "def": "In Saskatchewan, a hooded sweatshirt.",
+    "def": "In Saskatchewan, a sweatshirt with a hood.",
     "ex": "Wear your bunnyhug; the wind is cold.",
     "say": "",
     "note": "",
     "themes": [
      "Canadianisms",
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "poutine",
     "pos": "noun",
-    "def": "French fries topped with cheese curds and gravy.",
+    "def": "French fries with cheese curds (soft lumps of fresh cheese) and gravy on top.",
     "ex": "We shared a big poutine at the fair.",
     "say": "poo-TEEN",
     "note": "A dish from Quebec.",
     "themes": [
      "French Canadian",
      "food"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tourtière",
     "pos": "noun",
     "def": "A meat pie from Quebec, often served at Christmas.",
-    "ex": "Grandmère makes tourtière every Christmas Eve.",
+    "ex": "Grandmaman makes tourtière every Christmas Eve.",
     "say": "toor-tee-AIR",
     "note": "",
     "themes": [
      "French Canadian",
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "butter tart",
@@ -397,19 +630,21 @@
     "themes": [
      "Canadianisms",
      "food"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "Nanaimo bar",
     "pos": "noun",
-    "def": "A no-bake dessert bar with a crumb base, custard middle and chocolate top.",
+    "def": "A dessert square that needs no baking, with a crumb base, custard (thick, sweet cream) in the middle and chocolate on top.",
     "ex": "We made Nanaimo bars for the bake sale.",
     "say": "nuh-NY-moh",
     "note": "Named after Nanaimo, a city in British Columbia.",
     "themes": [
      "Canadianisms",
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "bannock",
@@ -420,7 +655,8 @@
     "note": "The word is Scottish Gaelic; bannock is now an important food in many First Nations and Métis communities.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "saskatoon",
@@ -433,7 +669,8 @@
      "from Indigenous languages",
      "food",
      "plants"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "muskeg",
@@ -445,7 +682,8 @@
     "themes": [
      "from Indigenous languages",
      "landforms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "portage",
@@ -457,7 +695,8 @@
     "themes": [
      "French Canadian",
      "boats"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pemmican",
@@ -470,7 +709,8 @@
      "from Indigenous languages",
      "food",
      "Canadian history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mukluk",
@@ -483,7 +723,8 @@
      "from Indigenous languages",
      "clothing",
      "winter"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "moccasin",
@@ -495,7 +736,8 @@
     "themes": [
      "from Indigenous languages",
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "anorak",
@@ -507,7 +749,8 @@
     "themes": [
      "from Indigenous languages",
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "wapiti",
@@ -519,7 +762,475 @@
     "themes": [
      "from Indigenous languages",
      "animals"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "sugar bush",
+    "pos": "noun",
+    "def": "A forest of maple trees whose sap (the watery juice inside the tree) is made into syrup.",
+    "ex": "In March we hung pails on the trees in the sugar bush.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sugar shack",
+    "pos": "noun",
+    "def": "A cabin in the woods where maple sap (tree juice) is boiled into syrup.",
+    "ex": "Steam poured out of the roof of the sugar shack.",
+    "say": "",
+    "note": "In French it is a cabane à sucre. Many now serve big spring meals.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "all-dressed",
+    "pos": "adjective",
+    "def": "With all the usual toppings or flavours.",
+    "ex": "We ordered an all-dressed pizza.",
+    "say": "",
+    "note": "From the French toute garnie. All-dressed potato chips mix several flavours in one bag.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "smoked meat",
+    "pos": "noun",
+    "def": "Spiced beef brisket (meat from the chest of a cow), smoked and cut in thin slices for sandwiches.",
+    "ex": "In Montreal we ate smoked meat on rye bread with mustard.",
+    "say": "",
+    "note": "Jewish families from Eastern Europe made it famous in Montreal.",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "donair",
+    "pos": "noun",
+    "def": "Slices of spiced beef in a warm flatbread, with a sweet, garlicky sauce.",
+    "ex": "We shared a donair on the Halifax waterfront.",
+    "say": "doh-NAIR",
+    "note": "From the Turkish döner kebab. The sweet sauce was a Halifax idea in the 1970s.",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "peameal bacon",
+    "pos": "noun",
+    "def": "Lean bacon rolled in yellow cornmeal (dried, ground corn).",
+    "ex": "Dad bought a peameal bacon sandwich at the market in Toronto.",
+    "say": "",
+    "note": "It was once rolled in ground dried peas, which gave it the name.",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jambuster",
+    "pos": "noun",
+    "def": "In Manitoba and northern Ontario, a doughnut filled with jam.",
+    "ex": "Jam squirted out of my jambuster.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "matrimonial cake",
+    "pos": "noun",
+    "def": "On the Prairies, a baked square with oats on the top and bottom and soft dates (sweet, sticky fruit) between.",
+    "ex": "Auntie brought matrimonial cake to the potluck.",
+    "say": "mat-rih-MOH-nee-ul",
+    "note": "Matrimonial means to do with marriage. Most of Canada says date square.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blueberry grunt",
+    "pos": "noun",
+    "def": "A Nova Scotia dessert of hot stewed blueberries with dumplings (soft balls of dough) on top.",
+    "ex": "We picked berries all morning to make blueberry grunt.",
+    "say": "",
+    "note": "One story says it is named for the sound the berries make as they cook.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "touton",
+    "pos": "noun",
+    "def": "In Newfoundland, a piece of bread dough fried in a pan and eaten with molasses (thick, dark syrup).",
+    "ex": "Nan fried a touton for my breakfast.",
+    "say": "TOWT-un",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "figgy duff",
+    "pos": "noun",
+    "def": "In Newfoundland, a boiled pudding full of raisins.",
+    "ex": "We had figgy duff with warm sauce after supper.",
+    "say": "",
+    "note": "Figs was an old word for raisins there, and duff is another way to say dough.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bakeapple",
+    "pos": "noun",
+    "def": "In Atlantic Canada, a soft, golden berry that grows in bogs (wet, spongy ground); also called a cloudberry.",
+    "ex": "She spread bakeapple jam on her toast.",
+    "say": "",
+    "note": "It is not an apple, and nobody bakes it on the plant!",
+    "themes": [
+     "Canadianisms",
+     "food",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "partridgeberry",
+    "pos": "noun",
+    "def": "In Newfoundland, a small, sour red berry; also called a lingonberry.",
+    "ex": "The partridgeberry pie was sweet and sour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fiddlehead",
+    "pos": "noun",
+    "def": "A young fern, still curled up tight, that is cooked and eaten in spring.",
+    "ex": "We boiled each fiddlehead until it was soft.",
+    "say": "",
+    "note": "It looks like the curled end of a fiddle (violin). New Brunswick is known for them.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "supply teacher",
+    "pos": "noun",
+    "def": "A teacher who takes the class when the regular teacher is away.",
+    "ex": "Our supply teacher read us a funny story.",
+    "say": "",
+    "note": "Many places say substitute teacher.",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ],
+    "g": 1
+   },
+   {
+    "w": "scribbler",
+    "pos": "noun",
+    "def": "A thin notebook for school work.",
+    "ex": "Write today's date in your scribbler.",
+    "say": "",
+    "note": "Used most in the Maritimes.",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ],
+    "g": 1
+   },
+   {
+    "w": "duotang",
+    "pos": "noun",
+    "def": "A paper folder with three metal clips that hold punched pages.",
+    "ex": "Put your poem in the blue duotang.",
+    "say": "DOO-oh-tang",
+    "note": "From Duo-Tang, the name of a company.",
+    "themes": [
+     "Canadianisms",
+     "school"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rink rat",
+    "pos": "noun",
+    "def": "A young person who spends every free hour at the hockey rink.",
+    "ex": "My sister is a rink rat who even helps clear the ice.",
+    "say": "",
+    "note": "It first meant a boy who did jobs at the rink in return for free skating.",
+    "themes": [
+     "Canadianisms",
+     "hockey"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ringette",
+    "pos": "noun",
+    "def": "A team game on ice in which players use straight sticks to pass a rubber ring.",
+    "ex": "She scored two goals in ringette.",
+    "say": "ring-ET",
+    "note": "Sam Jacks started it in Ontario in 1963 for girls who wanted a fast ice game of their own.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crokinole",
+    "pos": "noun",
+    "def": "A game in which players flick small wooden discs toward the middle of a round board.",
+    "ex": "Grandpa always beats me at crokinole.",
+    "say": "KROH-kuh-nohl",
+    "note": "From a French word for a flick of the finger. The oldest known board was made in Ontario around 1875.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "five-pin bowling",
+    "pos": "noun",
+    "def": "A Canadian kind of bowling with five pins and a small ball that fits in one hand.",
+    "ex": "We went five-pin bowling for my birthday.",
+    "say": "",
+    "note": "Thomas Ryan of Toronto made it up around 1909, because people found the big balls too heavy.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "garburator",
+    "pos": "noun",
+    "def": "A machine under the kitchen sink that grinds up bits of food.",
+    "ex": "Never put your hand near the garburator.",
+    "say": "GAR-bur-ay-ter",
+    "note": "Made from garbage and another word, perhaps incinerator (a furnace that burns garbage).",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "grid road",
+    "pos": "noun",
+    "def": "In Saskatchewan, a straight gravel road that is part of a pattern of squares across the farmland.",
+    "ex": "Dust flew up behind the truck on the grid road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "grain elevator",
+    "pos": "noun",
+    "def": "A tall building beside a railway where wheat and other grain are lifted up and stored.",
+    "ex": "You could see the red grain elevator from far across the fields.",
+    "say": "",
+    "note": "They were once called the castles of the Prairies.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bluff",
+    "pos": "noun",
+    "def": "On the Prairies, a small group of trees standing alone in open land.",
+    "ex": "Deer hid in the bluff of poplar trees.",
+    "say": "",
+    "note": "Elsewhere, a bluff is a steep cliff or bank.",
+    "themes": [
+     "Canadianisms",
+     "landforms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dugout",
+    "pos": "noun",
+    "def": "On the Prairies, a pond dug to hold water for a farm.",
+    "ex": "The cows drank from the dugout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "break-up",
+    "pos": "noun",
+    "def": "The time in spring when the ice on a river cracks and floats away.",
+    "ex": "At break-up, the whole village came to watch the ice go by.",
+    "say": "",
+    "note": "Dawson City holds a contest to guess the exact minute when the Yukon River ice will move.",
+    "themes": [
+     "Canadianisms",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "freeze-up",
+    "pos": "noun",
+    "def": "The time in late fall when lakes, rivers and the ground freeze.",
+    "ex": "The last boat left just before freeze-up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ice road",
+    "pos": "noun",
+    "def": "A winter road made on top of a frozen lake or river.",
+    "ex": "Trucks carry food north on the ice road.",
+    "say": "",
+    "note": "When the ice melts, some towns can be reached only by plane.",
+    "themes": [
+     "Canadianisms",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bush plane",
+    "pos": "noun",
+    "def": "A small, tough plane that lands on lakes, snow or rough ground far from cities.",
+    "ex": "The bush plane landed on the lake and floated up to the dock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kitchen party",
+    "pos": "noun",
+    "def": "A party at home with fiddles, songs and dancing, especially in Atlantic Canada.",
+    "ex": "Everyone brought an instrument to the kitchen party.",
+    "say": "",
+    "note": "In a small house, the kitchen was the warmest room and the one with the most space to dance.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fowl supper",
+    "pos": "noun",
+    "def": "On the Prairies, a big fall meal of turkey or chicken that raises money for a church or town.",
+    "ex": "The whole town lined up for pie at the fowl supper.",
+    "say": "FOWL",
+    "note": "Fowl means birds such as chickens and turkeys.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "postal code",
+    "pos": "noun",
+    "def": "The six letters and numbers at the end of a Canadian address.",
+    "ex": "Write your postal code on the envelope.",
+    "say": "",
+    "note": "Santa has one too: H0H 0H0.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "toller",
+    "pos": "noun",
+    "def": "A red-brown dog from Nova Scotia that plays along the shore to make ducks curious.",
+    "ex": "The toller chased a stick while the ducks swam closer to look.",
+    "say": "TOH-ler",
+    "note": "Its full name is Nova Scotia Duck Tolling Retriever. To toll is an old word meaning to draw closer.",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Canadarm",
+    "pos": "noun",
+    "def": "A long robot arm, built in Canada, that worked on the space shuttles.",
+    "ex": "The Canadarm lifted a satellite (a machine that circles Earth) out of the shuttle.",
+    "say": "",
+    "note": "It first flew in 1981. Its bigger cousin, Canadarm2, works on the International Space Station.",
+    "themes": [
+     "space"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Robertson screwdriver",
+    "pos": "noun",
+    "def": "A screwdriver with a square tip.",
+    "ex": "Hand me the red Robertson screwdriver, please.",
+    "say": "",
+    "note": "Named after P. L. Robertson, a Canadian who began selling screws with a square hole around 1908.",
+    "themes": [
+     "Canadianisms",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Canadian tuxedo",
+    "pos": "noun",
+    "def": "A joking name for a jean jacket worn with jeans.",
+    "ex": "My brother wore a Canadian tuxedo to the barbecue.",
+    "say": "",
+    "note": "A tuxedo is a very formal suit. In 1951 the singer Bing Crosby was nearly turned away from a Vancouver hotel for wearing denim (jean cloth), but the name came much later.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -529,11 +1240,12 @@
     "def": "A person whose first language is English.",
     "ex": "Many anglophones in Montreal also speak French.",
     "say": "ANG-gloh-fohn",
-    "note": "",
+    "note": "From Latin and Greek parts meaning English and voice.",
     "themes": [
      "Canadianisms",
      "languages"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "francophone",
@@ -541,11 +1253,12 @@
     "def": "A person whose first language is French.",
     "ex": "Francophones live in every province.",
     "say": "FRANG-koh-fohn",
-    "note": "",
+    "note": "From Latin and Greek parts meaning French and voice.",
     "themes": [
      "Canadianisms",
      "languages"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "allophone",
@@ -553,11 +1266,12 @@
     "def": "In Canada, a person whose first language is neither English nor French.",
     "ex": "Allophones in Toronto speak more than a hundred languages.",
     "say": "AL-oh-fohn",
-    "note": "",
+    "note": "Allo comes from a Greek word meaning other.",
     "themes": [
      "Canadianisms",
      "languages"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "riding",
@@ -565,68 +1279,74 @@
     "def": "An area of the country that elects one member of Parliament.",
     "ex": "Our riding elected a new MP.",
     "say": "",
-    "note": "From an old English word for one third of Yorkshire.",
+    "note": "From a very old word for a third part: the county of Yorkshire, in England, was once divided into three ridings.",
     "themes": [
      "Canadianisms",
      "government"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "concession road",
     "pos": "noun",
-    "def": "In Ontario and Quebec, a road along the line of an old land survey.",
+    "def": "In Ontario and Quebec, a road along the line of an old land survey (a careful measuring and dividing of land).",
     "ex": "The farm is on the fourth concession road.",
     "say": "",
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "sideroad",
     "pos": "noun",
-    "def": "A rural road that crosses the concession roads.",
+    "def": "A country road that crosses the concession roads (the main straight roads between farms).",
     "ex": "Turn left at the sideroad past the church.",
     "say": "",
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "slough",
     "pos": "noun",
-    "def": "On the Prairies, a shallow pond or marsh.",
+    "def": "On the Prairies, a shallow pond or marsh (soft, wet land).",
     "ex": "Ducks nested in the slough beside the wheat field.",
     "say": "SLOO",
     "note": "",
     "themes": [
      "Canadianisms",
      "landforms"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "coulee",
     "pos": "noun",
-    "def": "A deep, dry ravine on the Prairies.",
+    "def": "A deep, dry ravine (narrow valley) on the Prairies.",
     "ex": "We hiked down into the coulee to look for fossils.",
     "say": "KOO-lee",
     "note": "From French couler, to flow.",
     "themes": [
      "French Canadian",
      "landforms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "inuksuk",
     "pos": "noun",
-    "def": "A stone figure built by the Inuit as a landmark or guide.",
+    "def": "A stone figure built by the Inuit as a landmark (something that shows people where they are) or guide.",
     "ex": "An inuksuk stood on the hilltop pointing the way.",
     "say": "ih-NOOK-sook",
     "note": "Inuktitut. A stone figure shaped like a person is called an inunnguaq.",
     "themes": [
      "from Indigenous languages"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "qamutik",
@@ -638,7 +1358,8 @@
     "themes": [
      "from Indigenous languages",
      "winter"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "ulu",
@@ -650,7 +1371,8 @@
     "themes": [
      "from Indigenous languages",
      "tools"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sasquatch",
@@ -662,30 +1384,33 @@
     "themes": [
      "from Indigenous languages",
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "potlatch",
     "pos": "noun",
-    "def": "A ceremony of the Pacific Northwest First Nations in which hosts give gifts, share food and mark important events.",
+    "def": "A ceremony (special gathering with old customs) of the Pacific Northwest First Nations in which hosts give gifts, share food and mark important events.",
     "ex": "The family hosted a potlatch to celebrate the new totem pole.",
     "say": "POT-lach",
     "note": "From Chinook Jargon, which took it from Nuu-chah-nulth. The Canadian government banned potlatches from 1885 to 1951.",
     "themes": [
      "from Indigenous languages",
      "Canadian history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "totem",
     "pos": "noun",
-    "def": "An animal or natural thing that is an emblem of a family or clan.",
+    "def": "An animal or natural thing that is an emblem (a picture or object that stands for a group) of a family or clan.",
     "ex": "The eagle is the totem of her clan.",
     "say": "TOH-tum",
     "note": "From Ojibwe.",
     "themes": [
      "from Indigenous languages"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "powwow",
@@ -696,19 +1421,21 @@
     "note": "From Narragansett, an Algonquian language.",
     "themes": [
      "from Indigenous languages"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "babiche",
     "pos": "noun",
-    "def": "Thin strips of rawhide used to lace snowshoes.",
+    "def": "Thin strips of rawhide (dried animal skin) used to lace snowshoes.",
     "ex": "He laced the snowshoes with babiche.",
     "say": "bah-BEESH",
     "note": "From Mi'kmaq, through Canadian French.",
     "themes": [
      "from Indigenous languages",
      "winter"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "skookum",
@@ -720,7 +1447,8 @@
     "themes": [
      "from Indigenous languages",
      "Chinook Jargon"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "saltchuck",
@@ -732,7 +1460,8 @@
     "themes": [
      "from Indigenous languages",
      "Chinook Jargon"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tyee",
@@ -744,7 +1473,8 @@
     "themes": [
      "from Indigenous languages",
      "Chinook Jargon"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cheechako",
@@ -757,7 +1487,462 @@
      "from Indigenous languages",
      "Chinook Jargon",
      "Canadian history"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "Maritimes",
+    "pos": "noun",
+    "def": "The three provinces of Nova Scotia, New Brunswick and Prince Edward Island.",
+    "ex": "We drove through the Maritimes and saw the ocean every day.",
+    "say": "MAIR-ih-tymz",
+    "note": "Maritime means to do with the sea. Add Newfoundland and Labrador, and it is called Atlantic Canada.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Canadian Shield",
+    "pos": "noun",
+    "def": "A huge area of very old rock, forest and lakes around Hudson Bay.",
+    "ex": "The highway was blasted through the pink rock of the Canadian Shield.",
+    "say": "",
+    "note": "Some of its rocks are more than three billion years old.",
+    "themes": [
+     "landforms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "humidex",
+    "pos": "noun",
+    "def": "A number that tells how hot it feels when the air is hot and damp.",
+    "ex": "It is 30 degrees, but with the humidex it feels like 40.",
+    "say": "HYOO-mih-deks",
+    "note": "Made in Canada in 1965 from the words humidity (dampness in the air) and index.",
+    "themes": [
+     "Canadianisms",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "silver thaw",
+    "pos": "noun",
+    "def": "Freezing rain that covers everything with shiny ice.",
+    "ex": "After the silver thaw, every twig sparkled.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "frazil",
+    "pos": "noun",
+    "def": "Tiny, loose bits of ice that form in cold, fast-moving water.",
+    "ex": "Frazil filled the river and made it look like slush.",
+    "say": "FRAZ-ul",
+    "note": "From Canadian French, from a word for coal cinders (small burnt bits).",
+    "themes": [
+     "French Canadian",
+     "winter"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shelterbelt",
+    "pos": "noun",
+    "def": "A row of trees planted to protect a farm from wind.",
+    "ex": "The shelterbelt kept the snow from burying the barn.",
+    "say": "",
+    "note": "On the dry Prairies, these trees also stop the wind from blowing the soil away.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rampike",
+    "pos": "noun",
+    "def": "A tall dead tree with no branches, often left after a forest fire.",
+    "ex": "A hawk sat on top of the grey rampike.",
+    "say": "RAM-pyk",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "deadhead",
+    "pos": "noun",
+    "def": "A soaked log floating just under the water, which can wreck a boat.",
+    "ex": "Watch out for the deadhead near the dock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "boats"
+    ],
+    "g": 4
+   },
+   {
+    "w": "log driver",
+    "pos": "noun",
+    "def": "A worker who once guided floating logs down a river to the mill.",
+    "ex": "The log driver jumped from log to log in spiked boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "outport",
+    "pos": "noun",
+    "def": "A small fishing village on the coast of Newfoundland and Labrador.",
+    "ex": "For years, the only way to reach the outport was by boat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "come from away",
+    "pos": "noun",
+    "def": "In Atlantic Canada, a person who was not born there.",
+    "ex": "She has lived here thirty years, but she is still a come from away.",
+    "say": "",
+    "note": "Often shortened to CFA. A Canadian musical with this name tells how Gander, Newfoundland, looked after thousands of stranded travellers in 2001.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mummering",
+    "pos": "noun",
+    "def": "In Newfoundland, dressing up in funny disguises at Christmas and visiting neighbours, who must guess who you are.",
+    "ex": "When we went mummering, Dad wore a lampshade on his head.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tickle",
+    "pos": "noun",
+    "def": "In Newfoundland, a narrow stretch of sea between two pieces of land.",
+    "ex": "The ferry crossed the tickle in five minutes.",
+    "say": "",
+    "note": "Some are on the map, such as Leading Tickles.",
+    "themes": [
+     "Canadianisms",
+     "landforms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sunker",
+    "pos": "noun",
+    "def": "In Newfoundland, a rock hidden just under the sea.",
+    "ex": "The captain steered around the sunker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "landforms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tuckamore",
+    "pos": "noun",
+    "def": "In Newfoundland, small spruce trees that the sea wind has bent and tangled together.",
+    "ex": "The hikers crawled through the thick tuckamore.",
+    "say": "TUK-uh-mor",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barachois",
+    "pos": "noun",
+    "def": "In Atlantic Canada, a shallow pond or lagoon (salty pool) cut off from the sea by a bar of sand or gravel.",
+    "ex": "Herons fished in the calm barachois.",
+    "say": "BAIR-uh-shwah",
+    "note": "From French, perhaps from a Basque word for little bar.",
+    "themes": [
+     "French Canadian",
+     "landforms"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aboiteau",
+    "pos": "noun",
+    "def": "A dike (a long wall of earth that holds back water) with a one-way gate that lets river water out but keeps the tide off the fields.",
+    "ex": "The Acadian farmers built an aboiteau to turn the salt marsh into farmland.",
+    "say": "ab-wah-TOH",
+    "note": "The Acadians (French settlers of the Maritimes) built them in the 1600s, and some still stand.",
+    "themes": [
+     "French Canadian",
+     "Canadian history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fish and brewis",
+    "pos": "noun",
+    "def": "A Newfoundland dish of salt cod (fish kept in salt) and hard bread soaked until soft.",
+    "ex": "We had fish and brewis for Sunday breakfast.",
+    "say": "fish and BROOZ",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sourdough",
+    "pos": "noun",
+    "def": "A person who had lived through at least one winter in the Yukon in gold rush days.",
+    "ex": "The old sourdough showed the newcomers how to keep warm.",
+    "say": "",
+    "note": "Miners carried a lump of sour bread dough to start each new loaf. The opposite was a cheechako (a newcomer).",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "voyageur",
+    "pos": "noun",
+    "def": "A French-Canadian canoeman who carried furs and goods for the fur trade.",
+    "ex": "The voyageur sang as he paddled from sunrise to sunset.",
+    "say": "voy-uh-ZHUR",
+    "note": "French for traveller.",
+    "themes": [
+     "French Canadian",
+     "boats",
+     "Canadian history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "York boat",
+    "pos": "noun",
+    "def": "A long wooden boat with oars and a sail that carried furs and goods on northern rivers.",
+    "ex": "Eight men rowed the York boat to Hudson Bay.",
+    "say": "",
+    "note": "Named after York Factory, a trading post on Hudson Bay.",
+    "themes": [
+     "boats",
+     "Canadian history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Red River cart",
+    "pos": "noun",
+    "def": "A two-wheeled cart made only of wood, used by the Métis on the Prairies.",
+    "ex": "You could hear the squeal of a Red River cart far away.",
+    "say": "",
+    "note": "With no nails, it was easy to fix, and with its wheels off it could float across a river.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sod house",
+    "pos": "noun",
+    "def": "A house built from thick strips of grass and earth.",
+    "ex": "The family spent their first Prairie winter in a sod house.",
+    "say": "",
+    "note": "There were few trees on the Prairies, so settlers used what they had. It was also called a soddy.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tintamarre",
+    "pos": "noun",
+    "def": "A noisy Acadian parade with pots, pans, horns and bells.",
+    "ex": "On August 15 we banged pots in the tintamarre.",
+    "say": "tan-tuh-MAR",
+    "note": "French for a great racket (loud noise). The Acadians are French-speaking people of the Maritimes.",
+    "themes": [
+     "French Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dépanneur",
+    "pos": "noun",
+    "def": "In Quebec, a small corner store that is open late.",
+    "ex": "Run to the dépanneur for some milk.",
+    "say": "day-pan-UR",
+    "note": "From a French word meaning to help someone out of trouble. English speakers in Montreal shorten it to dep.",
+    "themes": [
+     "French Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "autoroute",
+    "pos": "noun",
+    "def": "In Quebec, a wide highway for fast cars.",
+    "ex": "Take the autoroute to Quebec City.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "French Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "reeve",
+    "pos": "noun",
+    "def": "In parts of Canada, the elected head of a township or rural area, much like a mayor.",
+    "ex": "The reeve promised to fix the gravel roads.",
+    "say": "REEV",
+    "note": "From an Old English word for an official. The same word is hidden in sheriff.",
+    "themes": [
+     "Canadianisms",
+     "government"
+    ],
+    "g": 6
+   },
+   {
+    "w": "acclamation",
+    "pos": "noun",
+    "def": "Winning an election because nobody else is running.",
+    "ex": "No one ran against her, so she won by acclamation.",
+    "say": "ak-luh-MAY-shun",
+    "note": "In other countries it usually means loud, happy approval by a crowd.",
+    "themes": [
+     "Canadianisms",
+     "government"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Confederation",
+    "pos": "noun",
+    "def": "The joining of the first provinces to form Canada in 1867.",
+    "ex": "Nova Scotia, New Brunswick, Ontario and Quebec were the first four provinces of Confederation.",
+    "say": "kun-fed-er-AY-shun",
+    "note": "",
+    "themes": [
+     "Canadian history",
+     "government"
+    ],
+    "g": 5
+   },
+   {
+    "w": "medicare",
+    "pos": "noun",
+    "def": "Canada's public health insurance (a plan in which everyone pays through taxes), which covers visits to doctors and hospitals.",
+    "ex": "Thanks to medicare, she did not get a bill for her operation.",
+    "say": "",
+    "note": "Saskatchewan led the way in 1962, with the plan of Tommy Douglas and his party.",
+    "themes": [
+     "government",
+     "Canadian history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "crown corporation",
+    "pos": "noun",
+    "def": "A company owned by a government, such as Canada Post or the CBC.",
+    "ex": "Canada Post is a crown corporation.",
+    "say": "",
+    "note": "The Crown here means the government, which acts in the name of the king or queen.",
+    "themes": [
+     "government"
+    ],
+    "g": 8
+   },
+   {
+    "w": "equalization",
+    "pos": "noun",
+    "def": "Money that the federal government (the government of the whole country) sends to provinces with less income.",
+    "ex": "Equalization helps every province pay for schools and hospitals.",
+    "say": "ee-kwuh-ly-ZAY-shun",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "government"
+    ],
+    "g": 9
+   },
+   {
+    "w": "notwithstanding clause",
+    "pos": "noun",
+    "def": "A part of Canada's constitution (its highest law) that lets a government pass a law even if it goes against certain rights.",
+    "ex": "The premier used the notwithstanding clause, and critics said it put rights at risk.",
+    "say": "not-with-STAN-ding",
+    "note": "It is section 33 of the Charter of Rights and Freedoms. A law passed this way lasts five years unless it is renewed.",
+    "themes": [
+     "government"
+    ],
+    "g": 10
+   },
+   {
+    "w": "CEGEP",
+    "pos": "noun",
+    "def": "In Quebec, a public college that students attend after grade 11, before university or a job.",
+    "ex": "She studied science at a CEGEP in Montreal.",
+    "say": "SAY-zhep",
+    "note": "From the first letters of the French name, which means college of general and professional teaching.",
+    "themes": [
+     "French Canadian",
+     "school"
+    ],
+    "g": 7
+   },
+   {
+    "w": "two solitudes",
+    "pos": "noun",
+    "def": "A way of describing English and French Canada as two groups living side by side without really knowing each other.",
+    "ex": "The exchange program hoped to bring the two solitudes together.",
+    "say": "SOL-ih-toodz",
+    "note": "Solitude means being alone. The phrase comes from Two Solitudes, a novel of 1945 by Hugh MacLennan.",
+    "themes": [
+     "Canadian history",
+     "languages"
+    ],
+    "g": 8
+   },
+   {
+    "w": "joual",
+    "pos": "noun",
+    "def": "An everyday kind of French spoken by working people in Quebec, especially in Montreal.",
+    "ex": "Michel Tremblay wrote his famous play in joual.",
+    "say": "zhoo-AHL",
+    "note": "From the way some speakers said cheval (horse). Once looked down on, it is now used with pride in plays and songs.",
+    "themes": [
+     "French Canadian",
+     "languages"
+    ],
+    "g": 8
    }
   ],
   "treasure": [
@@ -771,7 +1956,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "Ottawa",
@@ -783,7 +1969,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Saskatchewan",
@@ -795,7 +1982,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Quebec",
@@ -807,7 +1995,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Nunavut",
@@ -819,7 +2008,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Winnipeg",
@@ -831,7 +2021,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Yukon",
@@ -843,7 +2034,8 @@
     "themes": [
      "from Indigenous languages",
      "place names"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "high muckamuck",
@@ -855,7 +2047,8 @@
     "themes": [
      "from Indigenous languages",
      "Chinook Jargon"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "Bluenoser",
@@ -866,7 +2059,8 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "Canuck",
@@ -877,47 +2071,51 @@
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "Mountie",
     "pos": "noun",
     "def": "A member of the Royal Canadian Mounted Police.",
-    "ex": "A Mountie in red serge led the parade.",
+    "ex": "A Mountie in a red coat led the parade.",
     "say": "",
     "note": "",
     "themes": [
      "Canadianisms"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "habitant",
     "pos": "noun",
-    "def": "A French-Canadian farmer of early New France.",
+    "def": "A French-Canadian farmer of New France (the lands France once ruled in North America).",
     "ex": "The habitant cleared his narrow strip of land by the river.",
     "say": "ah-bee-TAHN",
     "note": "",
     "themes": [
      "French Canadian",
      "Canadian history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "snye",
     "pos": "noun",
-    "def": "A side channel of a river.",
+    "def": "A side channel (a smaller stream that splits off and joins again) of a river.",
     "ex": "We paddled up the snye to avoid the current.",
     "say": "SNY",
     "note": "From Canadian French chenail, channel.",
     "themes": [
      "French Canadian",
      "landforms"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sault",
     "pos": "noun",
-    "def": "A waterfall or rapids.",
+    "def": "A waterfall or rapids (a fast, rocky part of a river).",
     "ex": "Sault Ste. Marie is named for the rapids on the St. Marys River.",
     "say": "SOO",
     "note": "An old French word meaning a jump or leap.",
@@ -925,31 +2123,266 @@
      "French Canadian",
      "landforms",
      "place names"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chinook arch",
     "pos": "noun",
-    "def": "A band of clear sky over the Rockies that comes before a warm chinook wind.",
+    "def": "A band of clear sky over the Rockies that comes before a chinook (a warm, dry winter wind).",
     "ex": "The chinook arch glowed over Calgary at sunset.",
     "say": "shih-NOOK",
     "note": "",
     "themes": [
      "Canadianisms",
      "weather"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "deke",
     "pos": "verb",
-    "def": "To fake out an opponent.",
+    "def": "In hockey, to trick another player with a fake move.",
     "ex": "She deked the goalie and scored.",
     "say": "DEEK",
-    "note": "A Canadian hockey word, short for decoy.",
+    "note": "A Canadian hockey word, short for decoy (something used to trick).",
     "themes": [
      "Canadianisms",
      "hockey"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "yaffle",
+    "pos": "noun",
+    "def": "In Newfoundland, an armful of dried fish or firewood.",
+    "ex": "He carried a yaffle of dried cod up from the shore.",
+    "say": "YAF-ul",
+    "note": "",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scoff",
+    "pos": "noun",
+    "def": "In Newfoundland, a big, hearty meal, often shared late in the evening.",
+    "ex": "After the dance we had a scoff of salt fish and potatoes.",
+    "say": "",
+    "note": "A dance is a scuff, so a good evening is a scoff and a scuff.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mauzy",
+    "pos": "adjective",
+    "def": "In Newfoundland, damp, foggy and close (with heavy, still air).",
+    "ex": "It was a mauzy morning with fog on the water.",
+    "say": "MAW-zee",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sleeveen",
+    "pos": "noun",
+    "def": "In Newfoundland, a sly rascal.",
+    "ex": "That sleeveen sold me my own hat!",
+    "say": "slee-VEEN",
+    "note": "From an Irish word for a sly person.",
+    "themes": [
+     "Canadianisms"
+    ],
+    "g": 5
+   },
+   {
+    "w": "droke",
+    "pos": "noun",
+    "def": "In Newfoundland, a small, steep valley full of trees.",
+    "ex": "They cut firewood in the droke behind the house.",
+    "say": "DROHK",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "landforms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "clumper",
+    "pos": "noun",
+    "def": "In Newfoundland, a small lump of floating ice.",
+    "ex": "A gull sat on a clumper in the harbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "growler",
+    "pos": "noun",
+    "def": "A small piece of an iceberg, floating low in the water.",
+    "ex": "The lookout spotted a growler ahead of the ship.",
+    "say": "",
+    "note": "Growlers are hard to see, so sailors fear them. A slightly bigger piece is a bergy bit.",
+    "themes": [
+     "boats",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Digby chicken",
+    "pos": "noun",
+    "def": "A joking Nova Scotia name for a small smoked herring (a silvery fish).",
+    "ex": "There was no meat, so they had Digby chicken for supper.",
+    "say": "",
+    "note": "From Digby, a fishing town on the Bay of Fundy.",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Jiggs' dinner",
+    "pos": "noun",
+    "def": "A Newfoundland boiled dinner of salt beef, cabbage, potatoes, carrots and turnip.",
+    "ex": "Every Sunday, Pop cooks Jiggs' dinner in one big pot.",
+    "say": "",
+    "note": "Named after Jiggs, a man in an old newspaper comic who loved corned beef and cabbage.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pogey",
+    "pos": "noun",
+    "def": "An old slang word for money from the government for people who have no work.",
+    "ex": "When the mill closed, half the town was on pogey.",
+    "say": "POH-gee",
+    "note": "Common in the Great Depression (the hard years of the 1930s). It can sound rude today.",
+    "themes": [
+     "Canadianisms",
+     "Canadian history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "coureur de bois",
+    "pos": "noun",
+    "def": "In New France (the French colony in Canada), a man who traded for furs in the forest without a licence.",
+    "ex": "The coureur de bois spent the winter far from any town.",
+    "say": "koo-RUR duh BWAH",
+    "note": "French for runner of the woods.",
+    "themes": [
+     "French Canadian",
+     "Canadian history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "seigneury",
+    "pos": "noun",
+    "def": "In New France (the French colony in Canada), a large piece of land held by a lord, who let farmers work it in return for rent and services.",
+    "ex": "Each farm in the seigneury was a long, thin strip that touched the river.",
+    "say": "SAYN-yur-ee",
+    "note": "The system lasted until 1854. The long, thin fields can still be seen from the air.",
+    "themes": [
+     "French Canadian",
+     "Canadian history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Loyalist",
+    "pos": "noun",
+    "def": "A person who stayed loyal to Britain during the American Revolution (the war that made the United States); many moved to Canada.",
+    "ex": "The Loyalist family started again on a rocky farm in New Brunswick.",
+    "say": "LOY-uh-list",
+    "note": "Among them were thousands of Black Loyalists, who had been promised freedom and land.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fuddle duddle",
+    "pos": "interjection",
+    "def": "A silly, polite stand-in for a rude phrase.",
+    "ex": "\"Fuddle duddle!\" he muttered when he missed the bus.",
+    "say": "",
+    "note": "In 1971 Prime Minister Pierre Trudeau was accused of mouthing a swear word in Parliament. He hinted that he had only said fuddle duddle.",
+    "themes": [
+     "Canadian history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "two-four",
+    "pos": "noun",
+    "def": "A case of 24 bottles or cans of beer.",
+    "ex": "They took a two-four to the cottage for the weekend.",
+    "say": "",
+    "note": "The Victoria Day weekend in May is jokingly called May Two-Four, which plays on the date and the beer.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "mickey",
+    "pos": "noun",
+    "def": "A small, flat bottle of liquor (strong alcohol), about 375 millilitres.",
+    "ex": "He kept a mickey of rye in his coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Caesar",
+    "pos": "noun",
+    "def": "A cocktail (mixed alcoholic drink) of vodka, tomato and clam juice, and spices.",
+    "ex": "She ordered a Caesar with extra celery.",
+    "say": "SEE-zer",
+    "note": "Walter Chell made it up in Calgary in 1969.",
+    "themes": [
+     "food"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "screech",
+    "pos": "noun",
+    "def": "A strong dark rum linked with Newfoundland.",
+    "ex": "Visitors are given a sip of screech and asked to kiss a cod.",
+    "say": "",
+    "note": "That joking welcome is called a screech-in.",
+    "themes": [
+     "Canadianisms",
+     "food"
+    ],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -960,7 +2393,10 @@
   "Oxford English Dictionary (online etymologies)",
   "The Canadian Encyclopedia (place names, potlatch ban, Nunavut)",
   "Natural Resources Canada, Canadian Geographical Names (place-name origins)",
-  "Inuit Tapiriit Kanatami and the Government of Nunavut (Inuktitut terms)"
+  "Inuit Tapiriit Kanatami and the Government of Nunavut (Inuktitut terms)",
+  "Dictionary of Canadianisms on Historical Principles, first edition (1967) and second edition (2017), read online",
+  "Wikipedia (dates and inventors: ringette, five-pin bowling, crokinole, donair, humidex, Ski-Doo, Bonhomme, fuddle duddle)",
+  "Wiktionary (fact checks only)"
  ],
- "notes": "No Phrontistery glossary covers Canada, so overlap is 0. Indigenous credits name the language (or language family where the exact source is uncertain, marked 'probably' or 'an Algonquian language'). Before publishing, it would be good to have the Indigenous-language credits checked by a First Nations or Inuit language educator. Canoe is credited to Taíno (Caribbean), not a Canadian language; parka came into English from Aleut but not from a Canadian language, so it is not tagged as Indigenous. Left out and logged: hooch, two-four, mickey (D); Newfie, Siwash, Eskimo, squaw, klootchman, half-breed (O); homo milk and hoser (Your call)."
+ "notes": "No Phrontistery glossary covers Canada, so overlap is 0. Indigenous credits name the language (or language family where the exact source is uncertain, marked 'probably' or 'an Algonquian language'). Before publishing, it would be good to have the Indigenous-language credits checked by a First Nations or Inuit language educator. Canoe is credited to Taíno (Caribbean), not a Canadian language; parka came into English from Aleut but not from a Canadian language, so it is not tagged as Indigenous. Left out and logged: hooch, two-four, mickey (D); Newfie, Siwash, Eskimo, squaw, klootchman, half-breed (O); homo milk and hoser (Your call). 27 December 2026: every word has a grade; list doubled with words of English and French origin only. Words from Indigenous languages: only grades and brackets were changed. Two-four and mickey are back with adult: true, and Caesar and screech were added the same way. Hooch stays out: it comes from an Indigenous language (Tlingit)."
 }

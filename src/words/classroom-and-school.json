@@ -3,7 +3,7 @@
  "title": "At School",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "School is where we learn, play and make friends. Here are words for the things you find in a classroom and around the school, from crayons to curriculum, and a few from schools of long ago.",
+ "intro": "School is where we learn, play and make friends. Here are words for the things and people you find in a classroom and around the school, from crayons to curriculum, some for college and university, and many from schools of long ago.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "furniture"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "chair",
@@ -26,18 +27,20 @@
     "note": "",
     "themes": [
      "furniture"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "pencil",
     "pos": "noun",
-    "def": "A wooden stick with grey lead inside for writing.",
+    "def": "A thin wooden stick with a dark core for writing and drawing.",
     "ex": "I wrote my name with a sharp pencil.",
     "say": "",
-    "note": "",
+    "note": "The core is often called lead, but it is really graphite (a soft, dark mineral) mixed with clay.",
     "themes": [
      "art supplies"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "eraser",
@@ -48,7 +51,8 @@
     "note": "",
     "themes": [
      "art supplies"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "crayon",
@@ -60,7 +64,8 @@
     "themes": [
      "art supplies",
      "colours"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "marker",
@@ -71,7 +76,8 @@
     "note": "",
     "themes": [
      "art supplies"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "glue",
@@ -82,7 +88,8 @@
     "note": "",
     "themes": [
      "art supplies"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "scissors",
@@ -93,7 +100,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ruler",
@@ -105,7 +113,8 @@
     "themes": [
      "tools",
      "measuring"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "paper",
@@ -116,7 +125,8 @@
     "note": "",
     "themes": [
      "art supplies"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "book",
@@ -127,7 +137,8 @@
     "note": "",
     "themes": [
      "reading"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "backpack",
@@ -138,7 +149,8 @@
     "note": "",
     "themes": [
      "camping"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "lunchbox",
@@ -149,7 +161,8 @@
     "note": "",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "teacher",
@@ -160,7 +173,8 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "student",
@@ -171,7 +185,8 @@
     "note": "",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "recess",
@@ -182,7 +197,8 @@
     "note": "",
     "themes": [
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "playground",
@@ -193,7 +209,8 @@
     "note": "",
     "themes": [
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "gym",
@@ -204,7 +221,8 @@
     "note": "Short for gymnasium.",
     "themes": [
      "sports"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "bell",
@@ -215,7 +233,8 @@
     "note": "",
     "themes": [
      "sounds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "clock",
@@ -226,7 +245,8 @@
     "note": "",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "whiteboard",
@@ -235,16 +255,253 @@
     "ex": "Our spelling words are on the whiteboard.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "detention",
     "pos": "noun",
-    "def": "Having to stay in at recess or after school as a consequence.",
+    "def": "Having to stay in at recess or after school because of breaking a rule.",
     "ex": "He had a detention for running in the hall.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "classroom",
+    "pos": "noun",
+    "def": "A room where a class learns.",
+    "ex": "Our classroom has a fish tank.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "school bus",
+    "pos": "noun",
+    "def": "The big yellow bus that takes children to school.",
+    "ex": "I wave to my dad from the school bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "travel"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crossing guard",
+    "pos": "noun",
+    "def": "A person who helps children cross the street safely.",
+    "ex": "The crossing guard held up a stop sign.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "library",
+    "pos": "noun",
+    "def": "A room or building full of books to borrow.",
+    "ex": "I took home two books from the library.",
+    "say": "LY-brair-ee",
+    "note": "",
+    "themes": [
+     "reading",
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "alphabet",
+    "pos": "noun",
+    "def": "All the letters from A to Z.",
+    "ex": "We sang the alphabet song.",
+    "say": "",
+    "note": "From alpha and beta, the first two Greek letters.",
+    "themes": [
+     "reading"
+    ],
+    "g": 0
+   },
+   {
+    "w": "story time",
+    "pos": "noun",
+    "def": "The time when the teacher reads to the class.",
+    "ex": "We sit on the rug for story time.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "reading"
+    ],
+    "g": 0
+   },
+   {
+    "w": "show-and-tell",
+    "pos": "noun",
+    "def": "A time to bring something from home and talk about it.",
+    "ex": "I brought my turtle's old shell for show-and-tell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cubby",
+    "pos": "noun",
+    "def": "A small open space for your coat and boots.",
+    "ex": "My boots go in my cubby.",
+    "say": "KUB-ee",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chalk",
+    "pos": "noun",
+    "def": "A soft white stick for writing on a blackboard or sidewalk.",
+    "ex": "We drew a hopscotch game with chalk.",
+    "say": "CHAWK",
+    "note": "",
+    "themes": [
+     "art supplies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blackboard",
+    "pos": "noun",
+    "def": "A dark board you write on with chalk.",
+    "ex": "The teacher drew a big sun on the blackboard.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "globe",
+    "pos": "noun",
+    "def": "A round ball with a map of the world on it.",
+    "ex": "I found Canada on the globe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 0
+   },
+   {
+    "w": "paintbrush",
+    "pos": "noun",
+    "def": "A stick with hairs at one end for painting.",
+    "ex": "Wash your paintbrush when you are done.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art supplies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sticker",
+    "pos": "noun",
+    "def": "A small picture with a sticky back.",
+    "ex": "I got a star sticker for sharing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art supplies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tape",
+    "pos": "noun",
+    "def": "A thin, sticky strip that holds paper together.",
+    "ex": "We used tape to fix the torn page.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art supplies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "puzzle",
+    "pos": "noun",
+    "def": "A game with pieces to fit together.",
+    "ex": "We did a puzzle of a whale at quiet time.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fire drill",
+    "pos": "noun",
+    "def": "Practice for leaving the school safely if there is a fire.",
+    "ex": "We lined up outside for the fire drill.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "snow day",
+    "pos": "noun",
+    "def": "A day when school is closed because of too much snow.",
+    "ex": "Hooray, it is a snow day!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "buddy bench",
+    "pos": "noun",
+    "def": "A bench at recess where you sit when you would like someone to play with.",
+    "ex": "I sat on the buddy bench and Amir asked me to play tag.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lost and found",
+    "pos": "noun",
+    "def": "A box or shelf for things people have lost.",
+    "ex": "My mitten was in the lost and found.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "classmate",
+    "pos": "noun",
+    "def": "Someone who is in your class.",
+    "ex": "My classmate Priya helped me with my zipper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -257,7 +514,8 @@
     "note": "Do not mix it up with principle, which means a rule or belief. A trick: the principal is your pal.",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "custodian",
@@ -268,7 +526,8 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "librarian",
@@ -280,7 +539,8 @@
     "themes": [
      "jobs",
      "reading"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cafeteria",
@@ -291,7 +551,8 @@
     "note": "From a Spanish word for a coffee shop.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "locker",
@@ -302,7 +563,8 @@
     "note": "",
     "themes": [
      "hockey"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "binder",
@@ -311,7 +573,8 @@
     "ex": "Put your math sheets in your blue binder.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "sharpener",
@@ -322,7 +585,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "highlighter",
@@ -331,7 +595,8 @@
     "ex": "She used a highlighter to mark the main ideas.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "stapler",
@@ -342,24 +607,26 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "calculator",
     "pos": "noun",
-    "def": "A small machine that does arithmetic.",
+    "def": "A small machine that adds, subtracts, multiplies and divides.",
     "ex": "We checked our answers with a calculator.",
     "say": "",
     "note": "",
     "themes": [
      "math",
      "machines"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "protractor",
     "pos": "noun",
-    "def": "A half-circle tool for measuring angles in degrees.",
+    "def": "A half-circle tool for measuring angles (how wide a corner opens) in degrees.",
     "ex": "Use a protractor to draw a 45-degree angle.",
     "say": "proh-TRAK-ter",
     "note": "",
@@ -367,7 +634,8 @@
      "math",
      "shapes",
      "measuring"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "dictionary",
@@ -379,7 +647,8 @@
     "themes": [
      "reading",
      "words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "atlas",
@@ -390,7 +659,8 @@
     "note": "Named after Atlas, a giant in Greek myth who held up the sky. Old map books often showed him on the cover.",
     "themes": [
      "maps"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "easel",
@@ -401,7 +671,8 @@
     "note": "From a Dutch word for a donkey, since it carries a load.",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "timetable",
@@ -412,7 +683,8 @@
     "note": "",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "assembly",
@@ -421,7 +693,8 @@
     "ex": "The choir sang at the morning assembly.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "attendance",
@@ -430,7 +703,8 @@
     "ex": "The teacher took attendance before the bell.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "homework",
@@ -439,18 +713,20 @@
     "ex": "My homework is to read for twenty minutes.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "field trip",
     "pos": "noun",
     "def": "A class outing to learn somewhere outside the school.",
-    "ex": "Our field trip was to the maple sugar bush.",
+    "ex": "Our field trip was to a farm with a pumpkin patch.",
     "say": "",
     "note": "",
     "themes": [
      "travel"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "report card",
@@ -459,7 +735,8 @@
     "ex": "My report card says I am a strong reader.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "portable",
@@ -471,7 +748,8 @@
     "themes": [
      "Canadian words",
      "buildings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "kindergarten",
@@ -480,7 +758,278 @@
     "ex": "My little brother starts kindergarten in September.",
     "say": "KIN-der-gar-ten",
     "note": "German for children's garden. The idea was that young children grow like plants.",
-    "themes": []
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "blackboard brush",
+    "pos": "noun",
+    "def": "A felt block for wiping chalk off a board.",
+    "ex": "We clapped the blackboard brush outside and made a cloud of dust.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "bulletin board",
+    "pos": "noun",
+    "def": "A board on the wall where notes and pictures are pinned up.",
+    "ex": "My painting is on the bulletin board.",
+    "say": "BUUL-uh-tin",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "permission slip",
+    "pos": "noun",
+    "def": "A note a parent signs to let a child go on a trip.",
+    "ex": "Bring back your permission slip by Friday.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "book fair",
+    "pos": "noun",
+    "def": "A sale of books at school.",
+    "ex": "I bought a joke book at the book fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "reading"
+    ],
+    "g": 1
+   },
+   {
+    "w": "walking school bus",
+    "pos": "noun",
+    "def": "A group of children who walk to school together with a grown-up.",
+    "ex": "The walking school bus picks me up at my door at eight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "travel"
+    ],
+    "g": 1
+   },
+   {
+    "w": "abacus",
+    "pos": "noun",
+    "def": "A frame with beads on rods, used for counting.",
+    "ex": "She slid three beads across the abacus.",
+    "say": "AB-uh-kus",
+    "note": "People have counted on tools like this for more than two thousand years.",
+    "themes": [
+     "math",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "vice-principal",
+    "pos": "noun",
+    "def": "The person who helps the principal run a school.",
+    "ex": "The vice-principal greets us at the front door.",
+    "say": "",
+    "note": "Vice here comes from a Latin word meaning in place of.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "quiz",
+    "pos": "noun",
+    "def": "A short test.",
+    "ex": "We had a quiz on the planets.",
+    "say": "",
+    "note": "Nobody knows for sure where this word came from.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "textbook",
+    "pos": "noun",
+    "def": "A book that teaches one school subject.",
+    "ex": "Open your science textbook to page 40.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "reading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spelling bee",
+    "pos": "noun",
+    "def": "A contest to see who can spell the most words.",
+    "ex": "She won the spelling bee with the word giraffe.",
+    "say": "",
+    "note": "A bee once meant neighbours meeting to work together, as in a quilting bee.",
+    "themes": [
+     "words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "science fair",
+    "pos": "noun",
+    "def": "An event where students show their own science projects.",
+    "ex": "My volcano won a ribbon at the science fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "encyclopedia",
+    "pos": "noun",
+    "def": "A book, set of books or website with facts about almost everything.",
+    "ex": "I looked up octopus in the encyclopedia.",
+    "say": "en-sy-kluh-PEE-dee-uh",
+    "note": "From Greek words for all-round learning.",
+    "themes": [
+     "reading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "glossary",
+    "pos": "noun",
+    "def": "A list at the back of a book that explains hard words.",
+    "ex": "Check the glossary if you do not know a word.",
+    "say": "GLOS-uh-ree",
+    "note": "",
+    "themes": [
+     "reading",
+     "words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "index",
+    "pos": "noun",
+    "def": "The list at the back of a book that shows on which page to find each topic.",
+    "ex": "The index says that penguins are on page 12.",
+    "say": "",
+    "note": "Latin for pointing finger.",
+    "themes": [
+     "reading"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tutor",
+    "pos": "noun",
+    "def": "A person who teaches one student at a time.",
+    "ex": "My tutor helps me with fractions.",
+    "say": "TOO-ter",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "yearbook",
+    "pos": "noun",
+    "def": "A book of photos and memories from one school year.",
+    "ex": "All my friends signed my yearbook.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "graduation",
+    "pos": "noun",
+    "def": "The day or party when students finish a school.",
+    "ex": "My brother threw his cap in the air at graduation.",
+    "say": "graj-oo-AY-shun",
+    "note": "From Latin gradus, a step.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "French immersion",
+    "pos": "noun",
+    "def": "A school program in which most subjects are taught in French to children who speak another language at home.",
+    "ex": "In French immersion, we even do math in French.",
+    "say": "ih-MUR-zhun",
+    "note": "It began near Montreal in 1965. Immersion means going right under, as in water.",
+    "themes": [
+     "Canadian words",
+     "languages"
+    ],
+    "g": 3
+   },
+   {
+    "w": "interpreter",
+    "pos": "noun",
+    "def": "A person who turns speech into another language, or into sign language, as people talk.",
+    "ex": "An interpreter signed the whole play for the students who are deaf.",
+    "say": "in-TER-prih-ter",
+    "note": "",
+    "themes": [
+     "jobs",
+     "languages"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Braille",
+    "pos": "noun",
+    "def": "Raised dots that people who are blind read with their fingertips.",
+    "ex": "The classroom door has a sign in Braille.",
+    "say": "BRAYL",
+    "note": "Named after Louis Braille, who was only fifteen when he worked it out in France in 1824.",
+    "themes": [
+     "reading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "compass",
+    "pos": "noun",
+    "def": "A tool with two legs for drawing circles.",
+    "ex": "Put the point of the compass in the middle and turn the pencil.",
+    "say": "",
+    "note": "The compass that shows north is a different tool.",
+    "themes": [
+     "math",
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "microscope",
+    "pos": "noun",
+    "def": "A tool that makes tiny things look big.",
+    "ex": "Under the microscope, a grain of salt looks like a block.",
+    "say": "MY-kruh-skohp",
+    "note": "",
+    "themes": [
+     "science",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "locker room",
+    "pos": "noun",
+    "def": "A room where people change their clothes for sports.",
+    "ex": "We left our boots in the locker room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -491,7 +1040,8 @@
     "ex": "Coding is now part of the Ontario math curriculum.",
     "say": "kuh-RIK-yuh-lum",
     "note": "Latin for a racecourse or a running. The plural is curricula or curriculums.",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "syllabus",
@@ -500,7 +1050,8 @@
     "ex": "The syllabus lists three essays and a final exam.",
     "say": "SIL-uh-bus",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 8
    },
    {
     "w": "semester",
@@ -511,7 +1062,8 @@
     "note": "From Latin for six months.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "rubric",
@@ -522,7 +1074,8 @@
     "note": "From Latin for red. Old books printed their headings and instructions in red ink.",
     "themes": [
      "colours"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "bibliography",
@@ -534,7 +1087,8 @@
     "themes": [
      "reading",
      "words"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "plagiarism",
@@ -545,7 +1099,8 @@
     "note": "From a Latin word for a kidnapper.",
     "themes": [
      "words"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "extracurricular",
@@ -554,7 +1109,8 @@
     "ex": "Her extracurricular activities are robotics and the chess club.",
     "say": "eks-truh-kuh-RIK-yuh-ler",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "prerequisite",
@@ -563,7 +1119,8 @@
     "ex": "Grade 11 chemistry is a prerequisite for grade 12 chemistry.",
     "say": "pree-REK-wuh-zit",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 8
    },
    {
     "w": "transcript",
@@ -572,7 +1129,8 @@
     "ex": "Universities asked for her high school transcript.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 8
    },
    {
     "w": "valedictorian",
@@ -581,7 +1139,8 @@
     "ex": "The valedictorian thanked the teachers and the custodians.",
     "say": "val-uh-dik-TOR-ee-un",
     "note": "From Latin vale dicere, to say farewell.",
-    "themes": []
+    "themes": [],
+    "g": 7
    },
    {
     "w": "convocation",
@@ -592,7 +1151,8 @@
     "note": "In Canada, a university graduation ceremony is usually called convocation.",
     "themes": [
      "Canadian words"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "invigilator",
@@ -604,7 +1164,8 @@
     "themes": [
      "jobs",
      "Canadian words"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "trustee",
@@ -616,7 +1177,8 @@
     "themes": [
      "Canadian words",
      "government"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "pedagogy",
@@ -624,8 +1186,9 @@
     "def": "The study and practice of how to teach.",
     "ex": "Her pedagogy uses lots of hands-on experiments.",
     "say": "PED-uh-goj-ee",
-    "note": "In ancient Greece a paidagogos was a servant who walked a child to school.",
-    "themes": []
+    "note": "In ancient Greece a paidagogos was a slave who walked a child to school.",
+    "themes": [],
+    "g": 10
    },
    {
     "w": "seminar",
@@ -634,7 +1197,8 @@
     "ex": "Twelve students sat around the table for the history seminar.",
     "say": "SEM-uh-nar",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 9
    },
    {
     "w": "tutorial",
@@ -643,7 +1207,8 @@
     "ex": "I watched a tutorial on how to draw a cube.",
     "say": "too-TOR-ee-ul",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "alumni",
@@ -652,7 +1217,8 @@
     "ex": "Alumni came back for the school's hundredth birthday.",
     "say": "uh-LUM-ny",
     "note": "Plural of alumnus. Alumna is the Latin form for one woman, and alum is a short form for anyone.",
-    "themes": []
+    "themes": [],
+    "g": 7
    },
    {
     "w": "cursive",
@@ -663,7 +1229,8 @@
     "note": "From Latin currere, to run, because the pen runs along without lifting.",
     "themes": [
      "writing"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sabbatical",
@@ -671,23 +1238,327 @@
     "def": "A long break from work, often a year, given to teachers to study or rest.",
     "ex": "Our music teacher spent her sabbatical in Brazil.",
     "say": "suh-BAT-ih-kul",
-    "note": "Linked to the Sabbath, a day of rest.",
+    "note": "Linked to the Sabbath, a day of rest in the Jewish faith.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 8
+   },
+   {
+    "w": "thesaurus",
+    "pos": "noun",
+    "def": "A book that lists words with nearly the same meaning.",
+    "ex": "I found ten words for happy in the thesaurus.",
+    "say": "thuh-SOR-us",
+    "note": "From a Greek word for treasure.",
+    "themes": [
+     "reading",
+     "words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "essay",
+    "pos": "noun",
+    "def": "A piece of writing that explains or argues about one topic.",
+    "ex": "I wrote an essay about why bees matter.",
+    "say": "ES-ay",
+    "note": "From a French word for a try.",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "proofread",
+    "pos": "verb",
+    "def": "To read your writing again and fix the mistakes.",
+    "ex": "Proofread your story before you hand it in.",
+    "say": "",
+    "note": "A proof was a test page made by a printer.",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "annotate",
+    "pos": "verb",
+    "def": "To add short notes to something you are reading.",
+    "ex": "Annotate the poem with your questions.",
+    "say": "AN-uh-tayt",
+    "note": "",
+    "themes": [
+     "reading"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mnemonic",
+    "pos": "noun",
+    "def": "A trick, such as a rhyme, that helps you remember something.",
+    "ex": "Our mnemonic for the Great Lakes is HOMES.",
+    "say": "nih-MON-ik",
+    "note": "From the Greek word for memory. HOMES is Huron, Ontario, Michigan, Erie, Superior.",
+    "themes": [
+     "words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "honour roll",
+    "pos": "noun",
+    "def": "A list of students with very good marks.",
+    "ex": "Her name was on the honour roll in the front hall.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "student council",
+    "pos": "noun",
+    "def": "A group of students chosen to speak and plan for the whole school.",
+    "ex": "The student council planned a pyjama day.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "guidance counsellor",
+    "pos": "noun",
+    "def": "A person at school who helps students with problems and with plans for the future.",
+    "ex": "The guidance counsellor helped me choose my courses.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "boarding school",
+    "pos": "noun",
+    "def": "A school where students also live and sleep.",
+    "ex": "At her boarding school, six girls share one room.",
+    "say": "",
+    "note": "To board means to get meals and a bed.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "suspension",
+    "pos": "noun",
+    "def": "Being sent away from school for some days because of a serious problem.",
+    "ex": "He got a three-day suspension and had to write a letter of apology.",
+    "say": "suh-SPEN-shun",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "campus",
+    "pos": "noun",
+    "def": "The land and buildings of a college or university.",
+    "ex": "We walked across the campus to the science building.",
+    "say": "KAM-pus",
+    "note": "Latin for field.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "scholarship",
+    "pos": "noun",
+    "def": "Money given to a student to help pay for school, often for good work.",
+    "ex": "A scholarship paid for her first year of university.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "money"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tuition",
+    "pos": "noun",
+    "def": "The money a student pays to be taught at a college, university or private school.",
+    "ex": "He worked all summer to pay his tuition.",
+    "say": "too-ISH-un",
+    "note": "",
+    "themes": [
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bursary",
+    "pos": "noun",
+    "def": "Money given to a student who needs help to pay for school.",
+    "ex": "The bursary covered her books and rent.",
+    "say": "BUR-suh-ree",
+    "note": "From a Latin word for purse.",
+    "themes": [
+     "money",
+     "Canadian words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "elective",
+    "pos": "noun",
+    "def": "A course that you choose, not one that you must take.",
+    "ex": "I took drama as my elective.",
+    "say": "ih-LEK-tiv",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "professor",
+    "pos": "noun",
+    "def": "A teacher of high rank at a university.",
+    "ex": "The professor studies how whales sing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "faculty",
+    "pos": "noun",
+    "def": "The teachers of a school, or one large part of a university.",
+    "ex": "The faculty met to plan the new science program.",
+    "say": "FAK-ul-tee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "undergraduate",
+    "pos": "noun",
+    "def": "A university student who has not yet earned a first degree (the title you get for finishing).",
+    "ex": "As an undergraduate, she studied biology and music.",
+    "say": "un-der-GRAJ-oo-it",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "thesis",
+    "pos": "noun",
+    "def": "A long piece of writing based on your own research, often for a degree.",
+    "ex": "Her thesis is about the songs of Inuit throat singers.",
+    "say": "THEE-sis",
+    "note": "In an essay, the thesis is the main point you set out to prove.",
+    "themes": [
+     "writing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "co-op placement",
+    "pos": "noun",
+    "def": "A time of working at a real job as part of a high school or college course.",
+    "ex": "His co-op placement was at an animal hospital.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 8
+   },
+   {
+    "w": "apprenticeship",
+    "pos": "noun",
+    "def": "Learning a trade, such as plumbing or baking, by working beside an expert.",
+    "ex": "After an apprenticeship of four years, she became an electrician.",
+    "say": "uh-PREN-tis-ship",
+    "note": "From French apprendre, to learn.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "literacy",
+    "pos": "noun",
+    "def": "Being able to read and write.",
+    "ex": "The library runs a literacy class for grown-ups.",
+    "say": "LIT-er-uh-see",
+    "note": "",
+    "themes": [
+     "reading"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rote",
+    "pos": "noun",
+    "def": "Learning by saying something again and again until you know it by heart.",
+    "ex": "She learned her times tables by rote.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "polymath",
+    "pos": "noun",
+    "def": "A person who knows a great deal about many subjects.",
+    "ex": "Ibn Sina was a polymath who wrote about medicine, the stars and logic.",
+    "say": "POL-ee-math",
+    "note": "From Greek for having learned much.",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "autodidact",
+    "pos": "noun",
+    "def": "A person who has taught himself or herself.",
+    "ex": "An autodidact, he learned five languages from library books.",
+    "say": "aw-toh-DY-dakt",
+    "note": "From Greek words for self and taught.",
+    "themes": [
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "alma mater",
+    "pos": "noun",
+    "def": "The school, college or university a person once went to.",
+    "ex": "She gave her old books to her alma mater.",
+    "say": "AL-muh MAH-ter",
+    "note": "Latin for kind mother.",
+    "themes": [],
+    "g": 9
    }
   ],
   "treasure": [
    {
     "w": "hornbook",
     "pos": "noun",
-    "def": "An old wooden paddle holding a lesson sheet covered with see-through horn.",
+    "def": "An old wooden paddle holding a lesson sheet covered with a thin, see-through layer of animal horn.",
     "ex": "In the museum we saw a hornbook with the alphabet on it.",
     "say": "",
-    "note": "Used from the 1400s to the 1700s. A thin layer of animal horn kept the paper clean.",
+    "note": "Used from the 1400s to the 1700s. The horn kept the paper clean.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "slate",
@@ -699,7 +1570,8 @@
     "themes": [
      "history",
      "rocks"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "inkwell",
@@ -710,7 +1582,8 @@
     "note": "",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "nib",
@@ -722,7 +1595,8 @@
     "themes": [
      "writing",
      "history"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "satchel",
@@ -733,7 +1607,8 @@
     "note": "From a Latin word for a little sack.",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "abecedarian",
@@ -745,7 +1620,8 @@
     "themes": [
      "words",
      "alphabet"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "truant",
@@ -756,7 +1632,8 @@
     "note": "Playing truant is an old way to say skipping school.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "dunce",
@@ -764,10 +1641,11 @@
     "def": "An old word for a slow learner.",
     "ex": "In old cartoons, a pupil had to wear a pointed dunce cap.",
     "say": "",
-    "note": "Named after John Duns Scotus, a clever scholar of the 1200s. His followers were later mocked as Dunsmen. It is not a kind thing to call anyone.",
+    "note": "Named after John Duns Scotus, a clever scholar who died in 1308. Later thinkers mocked his followers as Dunsmen. It is not a kind thing to call anyone.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "pedant",
@@ -778,7 +1656,8 @@
     "note": "Long ago it simply meant a schoolteacher.",
     "themes": [
      "character traits"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "scholar",
@@ -789,7 +1668,8 @@
     "note": "",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "primer",
@@ -801,7 +1681,8 @@
     "themes": [
      "reading",
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "copybook",
@@ -813,7 +1694,8 @@
     "themes": [
      "writing",
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "orrery",
@@ -821,11 +1703,12 @@
     "def": "A model of the planets that move around the sun when you turn a handle.",
     "ex": "The science room had a brass orrery on a high shelf.",
     "say": "OR-er-ee",
-    "note": "Named after the Earl of Orrery, for whom one was made around 1713.",
+    "note": "Named after the Earl of Orrery, an Irish nobleman, for whom one was made around 1713.",
     "themes": [
      "space",
      "machines"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lyceum",
@@ -833,11 +1716,12 @@
     "def": "A school or a hall for lectures and learning.",
     "ex": "The town lyceum held talks on science every Thursday.",
     "say": "ly-SEE-um",
-    "note": "Named after the Lyceum in Athens, where Aristotle taught. In French, a lycee is a high school.",
+    "note": "Named after the Lyceum in Athens, where the thinker Aristotle taught. In French, a lycée is a high school.",
     "themes": [
      "history",
      "buildings"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "matriculate",
@@ -846,7 +1730,8 @@
     "ex": "He matriculated at McGill in 1921.",
     "say": "muh-TRIK-yuh-layt",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 9
    },
    {
     "w": "mortarboard",
@@ -854,10 +1739,11 @@
     "def": "A flat, square graduation cap with a tassel.",
     "ex": "The graduates tossed their mortarboards in the air.",
     "say": "",
-    "note": "Named after the square board a bricklayer uses to hold mortar.",
+    "note": "Named after the square board a bricklayer uses to hold mortar (the wet paste between bricks).",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "schoolmarm",
@@ -869,7 +1755,8 @@
     "themes": [
      "history",
      "jobs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "one-room schoolhouse",
@@ -882,16 +1769,365 @@
      "history",
      "buildings",
      "Canada"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "the strap",
     "pos": "noun",
-    "def": "A leather strap once used to hit pupils' hands as a punishment in school.",
+    "def": "A leather strap once used in schools to hit pupils on the hand as a punishment.",
     "ex": "Grandpa says teachers used the strap when he was in school.",
     "say": "",
-    "note": "Canadian schools stopped using it long ago; in 2004 the Supreme Court of Canada ruled that teachers may not hit pupils.",
-    "themes": []
+    "note": "Many Canadian schools gave it up in the 1970s and 1980s. In 2004 the Supreme Court of Canada (the highest court) ruled that teachers may not hit pupils.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "quill",
+    "pos": "noun",
+    "def": "A pen made from a large feather.",
+    "ex": "He dipped his quill in the ink and began to write.",
+    "say": "KWIL",
+    "note": "Most quills were made from goose feathers.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "slate pencil",
+    "pos": "noun",
+    "def": "A thin stick of soft stone for writing on a slate (a small, dark writing board).",
+    "ex": "The slate pencil squeaked as she wrote her sums.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blotter",
+    "pos": "noun",
+    "def": "A sheet of soft paper that soaks up wet ink.",
+    "ex": "Press the blotter on the page so that the ink will not smudge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sampler",
+    "pos": "noun",
+    "def": "A piece of cloth on which children once practised sewing letters and pictures.",
+    "ex": "The sampler said Mary, aged 9, 1842.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lunch pail",
+    "pos": "noun",
+    "def": "A metal bucket with a lid for carrying lunch long ago.",
+    "ex": "Her lunch pail held bread, cheese and an apple.",
+    "say": "",
+    "note": "Many children used an empty syrup or lard tin.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 1
+   },
+   {
+    "w": "potbelly stove",
+    "pos": "noun",
+    "def": "A round iron stove that once heated a whole schoolroom.",
+    "ex": "The children dried their mitts around the potbelly stove.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "outhouse",
+    "pos": "noun",
+    "def": "A small building outside with a toilet but no running water.",
+    "ex": "In winter, everyone ran to the outhouse and back.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 1
+   },
+   {
+    "w": "teacherage",
+    "pos": "noun",
+    "def": "A small house beside a country school where the teacher lived.",
+    "ex": "The teacherage had one room, a stove and a view of wheat.",
+    "say": "TEE-chuh-rij",
+    "note": "Made like the word parsonage (a church minister's house).",
+    "themes": [
+     "history",
+     "Canadian words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sums",
+    "pos": "noun",
+    "def": "An old word for arithmetic problems.",
+    "ex": "He did his sums on a slate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "penmanship",
+    "pos": "noun",
+    "def": "The skill of writing neatly by hand.",
+    "ex": "She won a prize for her penmanship.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mimeograph",
+    "pos": "noun",
+    "def": "An old machine that made copies by pressing ink through a stencil (a sheet with cut-out marks).",
+    "ex": "The school newspaper was printed on a mimeograph in the basement.",
+    "say": "MIM-ee-uh-graf",
+    "note": "From Greek for imitate and write.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "filmstrip",
+    "pos": "noun",
+    "def": "A roll of still pictures shown on a screen one at a time in class.",
+    "ex": "The teacher turned the knob to show the next picture of the filmstrip.",
+    "say": "",
+    "note": "A record or tape often gave a beep to say when to turn.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "elocution",
+    "pos": "noun",
+    "def": "The skill of speaking clearly in front of people.",
+    "ex": "In elocution class, they practised poems out loud.",
+    "say": "el-uh-KYOO-shun",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "recitation",
+    "pos": "noun",
+    "def": "Saying a poem or lesson aloud from memory.",
+    "ex": "Each grade came to the front of the room for its recitation.",
+    "say": "res-ih-TAY-shun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "battledore",
+    "pos": "noun",
+    "def": "A folded card with the alphabet and pictures, once used to teach reading.",
+    "ex": "The museum has a battledore with a picture for every letter.",
+    "say": "BAT-ul-dor",
+    "note": "It followed the hornbook (a small paddle with letters). A battledore was also a bat for hitting a shuttlecock.",
+    "themes": [
+     "reading",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "abecedary",
+    "pos": "noun",
+    "def": "An alphabet book, or the alphabet written out in order.",
+    "ex": "The stone was carved with an old Greek abecedary.",
+    "say": "ay-bee-SEE-duh-ree",
+    "note": "From the letters A, B, C, D.",
+    "themes": [
+     "alphabet",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dame school",
+    "pos": "noun",
+    "def": "A small school that a woman ran in her own home long ago.",
+    "ex": "The village children learned their letters at a dame school.",
+    "say": "",
+    "note": "Dame is an old word for the woman of the house.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hedge school",
+    "pos": "noun",
+    "def": "A secret school in Ireland, sometimes outdoors behind a hedge, when laws stopped Catholics from teaching.",
+    "ex": "His great-great-grandfather learned Latin at a hedge school.",
+    "say": "",
+    "note": "These laws were in force in the 1700s.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ragged school",
+    "pos": "noun",
+    "def": "A free school for very poor children in Britain in the 1800s.",
+    "ex": "At the ragged school, children got lessons and a bowl of soup.",
+    "say": "RAG-id",
+    "note": "Named for the torn clothes of the pupils.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "normal school",
+    "pos": "noun",
+    "def": "An old name for a college that trained teachers.",
+    "ex": "She went to normal school for a year and then taught on the Prairies.",
+    "say": "",
+    "note": "From the French école normale. It was meant to teach the norms (accepted ways) of good teaching.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "usher",
+    "pos": "noun",
+    "def": "An old word for an assistant teacher.",
+    "ex": "The usher taught the smallest boys to read.",
+    "say": "",
+    "note": "From an old French word for a doorkeeper.",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dominie",
+    "pos": "noun",
+    "def": "An old Scottish word for a schoolmaster (a man who teaches in a school).",
+    "ex": "The dominie rang the bell and the children ran inside.",
+    "say": "DOM-ih-nee",
+    "note": "From Latin domine, sir.",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "madrasa",
+    "pos": "noun",
+    "def": "A school or college of Islamic learning; in Arabic, any school.",
+    "ex": "The old madrasa in Fez has walls covered in tiles.",
+    "say": "muh-DRAS-uh",
+    "note": "From an Arabic word for study.",
+    "themes": [
+     "history",
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tyro",
+    "pos": "noun",
+    "def": "A beginner at something.",
+    "ex": "The coach was patient with every tyro on the team.",
+    "say": "TY-roh",
+    "note": "From Latin tiro, a new soldier.",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "opsimath",
+    "pos": "noun",
+    "def": "A person who begins to study late in life.",
+    "ex": "My grandmother, a true opsimath, started university at seventy.",
+    "say": "OP-sih-math",
+    "note": "From Greek words for late and learn.",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lucubration",
+    "pos": "noun",
+    "def": "Hard study late at night, or the writing that comes of it.",
+    "ex": "His lucubration by lamplight produced a very long book.",
+    "say": "loo-kyuh-BRAY-shun",
+    "note": "From Latin for working by lamplight.",
+    "themes": [],
+    "g": 10
+   },
+   {
+    "w": "trivium",
+    "pos": "noun",
+    "def": "The first three subjects of a university in the Middle Ages: grammar, logic (clear reasoning) and rhetoric (the art of persuading).",
+    "ex": "A student had to finish the trivium before he could study music or the stars.",
+    "say": "TRIV-ee-um",
+    "note": "Latin for a place where three roads meet.",
+    "themes": [
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "quadrivium",
+    "pos": "noun",
+    "def": "The next four subjects of a university in the Middle Ages: arithmetic, geometry, music and astronomy (the study of the stars).",
+    "ex": "In the quadrivium, music was studied as a kind of math.",
+    "say": "kwod-RIV-ee-um",
+    "note": "Latin for a place where four roads meet.",
+    "themes": [
+     "history"
+    ],
+    "g": 10
    }
   ]
  },
@@ -901,7 +2137,8 @@
   "Webster's Revised Unabridged Dictionary (1913)",
   "Oxford English Dictionary (online etymologies: dunce, abecedarian, orrery, pedagogy)",
   "Dictionary of Canadianisms on Historical Principles (DCHP-2; portable, convocation)",
-  "Wiktionary (fact checks only)"
+  "Wiktionary (fact checks only)",
+  "Wiktionary, Wikipedia and The Canadian Encyclopedia (fact checks for the words added on 27 December 2026)"
  ],
- "notes": "No Phrontistery glossary covers school, so overlap is 0 (abecedarian and pedant may be in its big A-Z dictionary). Left out and logged: ferule and strap (G, Your call: rulers and straps used for strapping pupils, which is cruelty to children); detention (Your call: harmless but a punishment; left out to keep the page friendly). Dunce is kept with a note that it is unkind as a name; Dave may wish to review. Put back in: detention, the strap. Dave, 17 Dec 2026: put back in."
+ "notes": "No Phrontistery glossary covers school, so overlap is 0 (abecedarian and pedant may be in its big A-Z dictionary). Left out and logged: ferule and strap (G, Your call: rulers and straps used for strapping pupils, which is cruelty to children); detention (Your call: harmless but a punishment; left out to keep the page friendly). Dunce is kept with a note that it is unkind as a name; Dave may wish to review. Put back in: detention, the strap. Dave, 17 Dec 2026: put back in. 27 December 2026: every word has a grade; list doubled. The strap has grade 7 and is not marked adult."
 }

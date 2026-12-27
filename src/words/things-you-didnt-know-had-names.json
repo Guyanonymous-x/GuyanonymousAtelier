@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "wrist",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "palm",
@@ -37,7 +39,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "eyelash",
@@ -48,7 +51,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "buckle",
@@ -59,7 +63,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cuff",
@@ -70,7 +75,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "collar",
@@ -81,7 +87,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sole",
@@ -92,7 +99,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "pompom",
@@ -104,7 +112,8 @@
     "themes": [
      "clothing",
      "Canadian words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hinge",
@@ -115,7 +124,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "knob",
@@ -126,7 +136,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "crust",
@@ -137,7 +148,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "heel",
@@ -148,7 +160,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "yolk",
@@ -159,7 +172,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "core",
@@ -170,7 +184,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "rind",
@@ -181,7 +196,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "stem",
@@ -192,7 +208,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "wick",
@@ -203,7 +220,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "bristles",
@@ -214,7 +232,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "rung",
@@ -225,7 +244,294 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "earlobe",
+    "pos": "noun",
+    "def": "The soft bottom part of your ear.",
+    "ex": "My earring is in my earlobe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nostril",
+    "pos": "noun",
+    "def": "One of the two holes in your nose.",
+    "ex": "A bug flew near my nostril!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eyebrow",
+    "pos": "noun",
+    "def": "The line of hair above your eye.",
+    "ex": "He lifted one eyebrow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "freckle",
+    "pos": "noun",
+    "def": "A small brown spot on the skin.",
+    "ex": "I have a freckle on my nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "goosebumps",
+    "pos": "noun",
+    "def": "Tiny bumps on your skin when you are cold or scared.",
+    "ex": "The cold wind gave me goosebumps.",
+    "say": "",
+    "note": "They look like the skin of a goose with no feathers.",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bangs",
+    "pos": "noun",
+    "def": "Hair that hangs over your forehead.",
+    "ex": "My bangs are in my eyes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "part",
+    "pos": "noun",
+    "def": "The line on your head where your hair is combed two ways.",
+    "ex": "Mom made a straight part in my hair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shin",
+    "pos": "noun",
+    "def": "The front of your leg below the knee.",
+    "ex": "I bumped my shin on the step.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "spout",
+    "pos": "noun",
+    "def": "The part of a teapot or jug that you pour from.",
+    "ex": "Steam came out of the spout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lid",
+    "pos": "noun",
+    "def": "The cover on a pot, jar or box.",
+    "ex": "Put the lid on the paint.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pit",
+    "pos": "noun",
+    "def": "The hard seed inside a peach, plum or cherry.",
+    "ex": "Don't swallow the cherry pit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cob",
+    "pos": "noun",
+    "def": "The hard middle of an ear of corn.",
+    "ex": "I ate all the corn off the cob.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "husk",
+    "pos": "noun",
+    "def": "The green leaves around an ear of corn.",
+    "ex": "Pull off the husk before you cook the corn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crumb",
+    "pos": "noun",
+    "def": "A tiny bit of bread or cake.",
+    "ex": "The mouse ate every crumb.",
+    "say": "KRUM",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "curb",
+    "pos": "noun",
+    "def": "The stone edge between the sidewalk and the street.",
+    "ex": "Stop at the curb and look both ways.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "doormat",
+    "pos": "noun",
+    "def": "A mat by the door for wiping your feet.",
+    "ex": "Wipe your boots on the doormat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "latch",
+    "pos": "noun",
+    "def": "A small bar that holds a door or gate shut.",
+    "ex": "Lift the latch to open the gate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kickstand",
+    "pos": "noun",
+    "def": "The metal leg that holds up a parked bike.",
+    "ex": "Put down the kickstand so your bike won't fall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "spoke",
+    "pos": "noun",
+    "def": "One of the thin bars from the middle of a wheel to its rim.",
+    "ex": "A stick got stuck in a spoke of my bike wheel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tongue",
+    "pos": "noun",
+    "def": "The flap of a shoe that lies under the laces.",
+    "ex": "Pull up the tongue before you tie your shoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "drawstring",
+    "pos": "noun",
+    "def": "A string you pull to close a bag or tighten a hood.",
+    "ex": "I pulled the drawstring of my hood tight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "windowsill",
+    "pos": "noun",
+    "def": "The flat ledge under a window.",
+    "ex": "The cat sleeps on the windowsill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "brain freeze",
+    "pos": "noun",
+    "def": "A quick, sharp headache from eating something very cold too fast.",
+    "ex": "The slush gave me brain freeze.",
+    "say": "",
+    "note": "Doctors have a very long name for it: sphenopalatine ganglioneuralgia.",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "speech balloon",
+    "pos": "noun",
+    "def": "The bubble in a comic that shows what someone says.",
+    "ex": "The dog's speech balloon said, \"Woof!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -238,7 +544,8 @@
     "note": "From a French word meaning little needle.",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "eyelet",
@@ -249,18 +556,20 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "grommet",
     "pos": "noun",
-    "def": "A metal or plastic ring that lines a hole in cloth or a tarp.",
+    "def": "A metal or plastic ring that lines a hole in cloth or a tarp (a big waterproof sheet).",
     "ex": "Tie the tarp down through the grommets.",
     "say": "GROM-it",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ferrule",
@@ -268,22 +577,24 @@
     "def": "The metal band that holds the eraser on a pencil.",
     "ex": "I chewed the ferrule of my pencil flat.",
     "say": "FAIR-ul",
-    "note": "",
+    "note": "The metal tip on an umbrella or a walking stick is called a ferrule too.",
     "themes": [
      "writing and symbols",
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tine",
     "pos": "noun",
-    "def": "One of the pointed prongs of a fork.",
+    "def": "One of the pointed prongs (thin, sharp parts) of a fork.",
     "ex": "One tine of the fork is bent.",
     "say": "",
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "nib",
@@ -294,7 +605,8 @@
     "note": "",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "hem",
@@ -305,7 +617,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "brim",
@@ -316,7 +629,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "toggle",
@@ -327,7 +641,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cowlick",
@@ -335,10 +650,11 @@
     "def": "A bit of hair that sticks up and won't lie flat.",
     "ex": "No matter how I comb it, my cowlick pops up.",
     "say": "",
-    "note": "",
+    "note": "It looks as if a cow had licked the hair up.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "dimple",
@@ -349,7 +665,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hangnail",
@@ -360,7 +677,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "spine",
@@ -371,7 +689,8 @@
     "note": "",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "dog-ear",
@@ -382,7 +701,8 @@
     "note": "",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "tread",
@@ -393,7 +713,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "riser",
@@ -404,7 +725,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pith",
@@ -415,18 +737,20 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "zest",
     "pos": "noun",
-    "def": "The thin, coloured outer layer of a citrus peel.",
+    "def": "The thin, coloured outside of the peel of a lemon, orange or lime.",
     "ex": "Grate some lemon zest into the cookies.",
     "say": "",
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "hasp",
@@ -438,7 +762,8 @@
     "themes": [
      "tools",
      "home"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bail",
@@ -449,7 +774,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "keeper",
@@ -460,7 +786,305 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
+   },
+   {
+    "w": "cuticle",
+    "pos": "noun",
+    "def": "The thin strip of skin at the bottom of a fingernail.",
+    "ex": "Be gentle with the cuticle when you cut your nails.",
+    "say": "KYOO-tih-kul",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "quick",
+    "pos": "noun",
+    "def": "The soft, sore skin under a fingernail.",
+    "ex": "She bit her nails down to the quick.",
+    "say": "",
+    "note": "Quick once meant alive. This is the living part under the nail.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "arch",
+    "pos": "noun",
+    "def": "The curved part under the middle of your foot.",
+    "ex": "The arch of my foot does not touch the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "instep",
+    "pos": "noun",
+    "def": "The top of the foot between the toes and the ankle.",
+    "ex": "Kick the ball with your instep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "calf",
+    "pos": "noun",
+    "def": "The thick back part of the leg below the knee.",
+    "ex": "I got a cramp in my calf after the race.",
+    "say": "KAF",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nape",
+    "pos": "noun",
+    "def": "The back of the neck.",
+    "ex": "The cat carried her kitten by the nape.",
+    "say": "NAYP",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "uvula",
+    "pos": "noun",
+    "def": "The little pink piece that hangs down at the back of your throat.",
+    "ex": "Open wide and say ah, and you can see your uvula.",
+    "say": "YOO-vyuh-luh",
+    "note": "Latin for little grape.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "widow's peak",
+    "pos": "noun",
+    "def": "Hair that comes down to a point in the middle of the forehead.",
+    "ex": "My cousin has a widow's peak like a small V.",
+    "say": "",
+    "note": "It is named after a pointed hood that widows (women whose husbands have died) once wore.",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crow's feet",
+    "pos": "noun",
+    "def": "The little lines beside the eyes when a person smiles or grows older.",
+    "ex": "Grandpa's crow's feet show up when he laughs.",
+    "say": "",
+    "note": "The lines spread like the toes of a bird.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pins and needles",
+    "pos": "noun",
+    "def": "The prickly feeling when your foot or hand has gone to sleep.",
+    "ex": "I sat on my foot and got pins and needles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "earworm",
+    "pos": "noun",
+    "def": "A tune that plays in your head over and over.",
+    "ex": "That song from the ad is a real earworm.",
+    "say": "",
+    "note": "A word-for-word copy of German Ohrwurm.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "wattle",
+    "pos": "noun",
+    "def": "The loose red skin that hangs under the chin of a turkey or rooster.",
+    "ex": "The turkey's wattle wobbled as it ran.",
+    "say": "WOT-ul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "snood",
+    "pos": "noun",
+    "def": "The long, soft, red flap that hangs over a turkey's beak.",
+    "ex": "The snood of the turkey flopped from side to side.",
+    "say": "SNOOD",
+    "note": "It is also the name of a net for holding long hair.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "comb",
+    "pos": "noun",
+    "def": "The red, bumpy crest on top of a chicken's head.",
+    "ex": "The rooster has a bright red comb.",
+    "say": "KOHM",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dewclaw",
+    "pos": "noun",
+    "def": "The extra little claw higher up on a dog's or cat's foot.",
+    "ex": "The dewclaw does not touch the ground when the dog stands.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "floret",
+    "pos": "noun",
+    "def": "One small, bushy piece of broccoli or cauliflower.",
+    "ex": "I dipped each broccoli floret in cheese.",
+    "say": "FLOR-et",
+    "note": "It means little flower, and broccoli really is a bunch of flower buds.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 2
+   },
+   {
+    "w": "clove",
+    "pos": "noun",
+    "def": "One small piece of a head of garlic.",
+    "ex": "Chop one clove of garlic for the soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trivet",
+    "pos": "noun",
+    "def": "A stand or mat that keeps a hot pot from burning the table.",
+    "ex": "Set the hot pan on the trivet.",
+    "say": "TRIV-it",
+    "note": "From words meaning three feet.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spork",
+    "pos": "noun",
+    "def": "A spoon with points at the end, like a fork.",
+    "ex": "I ate my salad and my soup with one spork.",
+    "say": "",
+    "note": "Spoon and fork joined in one word.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bobbin",
+    "pos": "noun",
+    "def": "The small spool inside a sewing machine that holds the bottom thread.",
+    "ex": "Wind the red thread onto the bobbin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "caster",
+    "pos": "noun",
+    "def": "A small wheel under a chair, bed or cart that turns every way.",
+    "ex": "One caster on my desk chair squeaks.",
+    "say": "",
+    "note": "Also spelled castor.",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "asterisk",
+    "pos": "noun",
+    "def": "The little star used to mark a note or a missing letter.",
+    "ex": "An asterisk beside the price means there is a note below.",
+    "say": "AS-ter-isk",
+    "note": "From Greek for little star.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 3
+   },
+   {
+    "w": "desire path",
+    "pos": "noun",
+    "def": "A trail worn in the grass by people taking a shortcut.",
+    "ex": "The students made a desire path from the bus stop to the door.",
+    "say": "",
+    "note": "Some planners wait to see where such paths appear before they build sidewalks.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "petrichor",
+    "pos": "noun",
+    "def": "The fresh smell of rain on dry ground.",
+    "ex": "We opened the door and breathed in the petrichor.",
+    "say": "PET-rih-kor",
+    "note": "Two scientists in Australia, Isabel Joy Bear and Richard Thomas, made the word in 1964 from Greek words for stone and the blood of the gods.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "sun dog",
+    "pos": "noun",
+    "def": "A bright, coloured spot in the sky beside the sun, made by ice crystals in the air.",
+    "ex": "On the coldest morning we saw a sun dog on each side of the sun.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "lapel",
+    "pos": "noun",
+    "def": "The folded part on the front of a jacket, below the collar.",
+    "ex": "He pinned a poppy to his lapel.",
+    "say": "luh-PEL",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -473,7 +1097,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lunula",
@@ -484,7 +1109,8 @@
     "note": "Latin for little moon.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "glabella",
@@ -495,29 +1121,32 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "purlicue",
     "pos": "noun",
-    "def": "The space between the stretched thumb and forefinger.",
+    "def": "The space between the thumb and the first finger when you stretch them apart.",
     "ex": "Hold the pencil resting in your purlicue.",
     "say": "PUR-lih-kyoo",
     "note": "A Scots word; it also means a fancy curl at the end of a handwritten word.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tragus",
     "pos": "noun",
-    "def": "The small flap of cartilage at the front of the ear hole.",
+    "def": "The small flap of cartilage (firm, bendy tissue) at the front of the ear hole.",
     "ex": "Press your tragus to muffle the sound.",
     "say": "TRAY-gus",
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "canthus",
@@ -528,7 +1157,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "hallux",
@@ -536,10 +1166,11 @@
     "def": "The big toe.",
     "ex": "My hallux poked through my sock.",
     "say": "HAL-uks",
-    "note": "",
+    "note": "A doctor's word, from Latin.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tittle",
@@ -547,10 +1178,11 @@
     "def": "The dot over a lowercase i or j.",
     "ex": "Don't forget the tittle on your i.",
     "say": "TIT-ul",
-    "note": "In old sayings, every jot and tittle means every tiny detail.",
+    "note": "In the old saying, every jot and tittle means every tiny detail.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "kerf",
@@ -561,7 +1193,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "zarf",
@@ -572,19 +1205,21 @@
     "note": "From an Arabic word for container. Old zarfs were made of metal for coffee cups.",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gnomon",
     "pos": "noun",
-    "def": "The part of a sundial that casts the shadow.",
+    "def": "The part of a sundial (a clock that uses the sun) that casts the shadow.",
     "ex": "The gnomon's shadow pointed to three o'clock.",
     "say": "NOH-mon",
-    "note": "From Greek for indicator.",
+    "note": "From Greek for one that knows or shows.",
     "themes": [
      "time",
      "geometry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "escutcheon",
@@ -595,7 +1230,8 @@
     "note": "It also means the shield in a coat of arms.",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "finial",
@@ -607,7 +1243,8 @@
     "themes": [
      "home",
      "architecture"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "harp",
@@ -618,7 +1255,8 @@
     "note": "",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "muntin",
@@ -630,7 +1268,8 @@
     "themes": [
      "home",
      "architecture"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "newel",
@@ -642,7 +1281,8 @@
     "themes": [
      "home",
      "architecture"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "baluster",
@@ -654,7 +1294,8 @@
     "themes": [
      "home",
      "architecture"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "bezel",
@@ -665,7 +1306,8 @@
     "note": "",
     "themes": [
      "jewellery"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "peen",
@@ -676,7 +1318,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "tang",
@@ -687,7 +1330,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "obelus",
@@ -695,11 +1339,12 @@
     "def": "The division sign ÷.",
     "ex": "Write an obelus between the 12 and the 4.",
     "say": "OB-uh-lus",
-    "note": "Long ago, scribes used it to mark doubtful passages in books.",
+    "note": "Long ago, scribes (people who copied books by hand) used it to mark lines they had doubts about.",
     "themes": [
      "writing and symbols",
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "vinculum",
@@ -707,11 +1352,362 @@
     "def": "A line drawn over repeating digits or between the parts of a fraction.",
     "ex": "The vinculum over the 3 shows it repeats forever.",
     "say": "VING-kyuh-lum",
-    "note": "Latin for bond.",
+    "note": "Latin for bond (something that ties things together).",
     "themes": [
      "writing and symbols",
      "math"
-    ]
+    ],
+    "g": 6
+   },
+   {
+    "w": "crook",
+    "pos": "noun",
+    "def": "The inside bend of the elbow.",
+    "ex": "She slept with her head in the crook of his arm.",
+    "say": "",
+    "note": "A crook is anything bent, such as a shepherd's stick.",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vamp",
+    "pos": "noun",
+    "def": "The front, top part of a shoe that covers the toes.",
+    "ex": "There is a scratch on the vamp of my new shoe.",
+    "say": "",
+    "note": "From an old French word for the front of the foot.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "frog",
+    "pos": "noun",
+    "def": "A fancy fastener made of a loop of cord and a knot.",
+    "ex": "The silk jacket closes with a red frog at the neck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "epaulette",
+    "pos": "noun",
+    "def": "A strip or fringe (hanging threads) on the shoulder of a uniform.",
+    "ex": "The bandleader had a gold epaulette on each shoulder.",
+    "say": "EP-uh-let",
+    "note": "French for little shoulder.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "placket",
+    "pos": "noun",
+    "def": "The strip of cloth on a shirt where the buttons or buttonholes are.",
+    "ex": "A button was missing from the placket.",
+    "say": "PLAK-it",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gusset",
+    "pos": "noun",
+    "def": "A piece of cloth sewn into a seam to give more room or strength.",
+    "ex": "The tent bag has a gusset so that it can stand up.",
+    "say": "GUS-it",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "selvage",
+    "pos": "noun",
+    "def": "The woven edge of cloth that will not come apart.",
+    "ex": "Cut off the selvage before you sew the quilt.",
+    "say": "SEL-vij",
+    "note": "From self and edge: cloth that makes its own edge.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "caret",
+    "pos": "noun",
+    "def": "The mark (like a small roof) that shows where to add a missing word.",
+    "ex": "I drew a caret and wrote the word above it.",
+    "say": "KAIR-it",
+    "note": "Latin for it is missing.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 4
+   },
+   {
+    "w": "serif",
+    "pos": "noun",
+    "def": "A tiny foot or line at the end of a letter's stroke.",
+    "ex": "The capital I in this book has a serif at the top and the bottom.",
+    "say": "SAIR-if",
+    "note": "Letters without them are called sans serif. Sans is French for without.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cedilla",
+    "pos": "noun",
+    "def": "The little tail under the letter ç in words such as garçon.",
+    "ex": "Without its cedilla, the c in garçon would sound like a k.",
+    "say": "suh-DIL-uh",
+    "note": "Spanish for little z.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 5
+   },
+   {
+    "w": "grawlix",
+    "pos": "noun",
+    "def": "The row of odd signs, such as @#$%!, that stands for rude words in a comic.",
+    "ex": "The angry duck shouted a long grawlix.",
+    "say": "GRAW-liks",
+    "note": "Named by Mort Walker, the artist of the comic Beetle Bailey.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plewds",
+    "pos": "noun",
+    "def": "The drops of sweat that fly off a worried person in a comic.",
+    "ex": "The artist drew plewds around the boy's head as he ran from the bear.",
+    "say": "PLOODZ",
+    "note": "A joke word made popular by the cartoonist Mort Walker. One drop is a plewd.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 4
+   },
+   {
+    "w": "briffit",
+    "pos": "noun",
+    "def": "The puff of dust left behind when someone in a comic runs away fast.",
+    "ex": "All that was left of the cat was a briffit.",
+    "say": "BRIF-it",
+    "note": "Another joke word made popular by the cartoonist Mort Walker.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 4
+   },
+   {
+    "w": "manicule",
+    "pos": "noun",
+    "def": "A little drawing of a pointing hand in the margin (the empty edge) of a page.",
+    "ex": "A manicule in the old book pointed to the best line.",
+    "say": "MAN-ih-kyool",
+    "note": "Latin for little hand.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 6
+   },
+   {
+    "w": "flyleaf",
+    "pos": "noun",
+    "def": "The blank page at the front or back of a book.",
+    "ex": "Grandma had written her name on the flyleaf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ligature",
+    "pos": "noun",
+    "def": "Two letters joined into one, such as æ.",
+    "ex": "The old book used a ligature in the word encyclopædia.",
+    "say": "LIG-uh-chur",
+    "note": "From Latin for tie.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 7
+   },
+   {
+    "w": "jamb",
+    "pos": "noun",
+    "def": "The post on each side of a door or window.",
+    "ex": "Mom marked our heights on the door jamb.",
+    "say": "JAM",
+    "note": "From the French word for leg.",
+    "themes": [
+     "home",
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lintel",
+    "pos": "noun",
+    "def": "The beam across the top of a door or window.",
+    "ex": "He was so tall that he bumped his head on the lintel.",
+    "say": "LIN-tul",
+    "note": "",
+    "themes": [
+     "home",
+     "architecture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "transom",
+    "pos": "noun",
+    "def": "A small window above a door.",
+    "ex": "She opened the transom to let in some air.",
+    "say": "TRAN-sum",
+    "note": "",
+    "themes": [
+     "home",
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mullion",
+    "pos": "noun",
+    "def": "An upright bar that divides a large window into parts.",
+    "ex": "A stone mullion ran up the middle of the church window.",
+    "say": "MUL-yun",
+    "note": "",
+    "themes": [
+     "home",
+     "architecture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sconce",
+    "pos": "noun",
+    "def": "A lamp or candle holder fixed to a wall.",
+    "ex": "A sconce lit each side of the hallway.",
+    "say": "SKONS",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ratchet",
+    "pos": "noun",
+    "def": "A wheel with slanted teeth that can turn only one way.",
+    "ex": "The ratchet clicked as he tightened the strap.",
+    "say": "RACH-it",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pawl",
+    "pos": "noun",
+    "def": "The little catch that drops into the teeth of a ratchet (a one-way wheel) and stops it from slipping back.",
+    "ex": "The click you hear is the pawl.",
+    "say": "PAWL",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "knurl",
+    "pos": "noun",
+    "def": "One of the small ridges on a metal knob or handle that help your fingers grip.",
+    "ex": "Each knurl on the flashlight kept it from slipping in my hand.",
+    "say": "NURL",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sprue",
+    "pos": "noun",
+    "def": "The plastic frame that holds the pieces of a model kit.",
+    "ex": "Snip the wings of the plane off the sprue.",
+    "say": "SPROO",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "swarf",
+    "pos": "noun",
+    "def": "The tiny chips and curls left when metal or wood is cut by a machine.",
+    "ex": "Sweep up the swarf after you drill.",
+    "say": "SWORF",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "crepuscular rays",
+    "pos": "noun",
+    "def": "Beams of sunlight that fan out from behind a cloud.",
+    "ex": "Crepuscular rays lit up the lake just before sunset.",
+    "say": "krih-PUS-kyuh-ler",
+    "note": "Crepuscular means to do with twilight (the dim light at dawn and dusk).",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "caruncle",
+    "pos": "noun",
+    "def": "The small pink bump in the inside corner of the eye.",
+    "ex": "A tear rolled past the caruncle and down her nose.",
+    "say": "KAIR-ung-kul",
+    "note": "From Latin for a small piece of flesh.",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "malleolus",
+    "pos": "noun",
+    "def": "The bony bump on each side of the ankle.",
+    "ex": "The hockey puck hit me right on the malleolus.",
+    "say": "muh-LEE-uh-lus",
+    "note": "Latin for little hammer.",
+    "themes": [
+     "body"
+    ],
+    "g": 7
    }
   ],
   "treasure": [
@@ -721,10 +1717,11 @@
     "def": "The symbol #, also called the number sign or hashtag.",
     "ex": "Press the octothorpe key after your PIN.",
     "say": "OK-tuh-thorp",
-    "note": "The name was made up at Bell Labs, a telephone company, in the 1960s.",
+    "note": "The name was made up at Bell Labs, part of a telephone company, in the 1960s.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "pilcrow",
@@ -732,33 +1729,36 @@
     "def": "The paragraph mark ¶.",
     "ex": "The editor drew a pilcrow where the new paragraph should start.",
     "say": "PIL-kroh",
-    "note": "",
+    "note": "Probably a worn-down form of the word paragraph.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "interrobang",
     "pos": "noun",
-    "def": "A punctuation mark that mixes a question mark and an exclamation mark into one symbol",
+    "def": "A punctuation mark that joins a question mark and an exclamation mark in one symbol.",
     "ex": "\"You won the lottery?!\" could be written with one interrobang.",
     "say": "in-TAIR-uh-bang",
-    "note": "Invented in 1962 by Martin Speckter, an advertising man.",
+    "note": "Invented in 1962 by Martin Speckter, who worked in advertising (making ads).",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lemniscate",
     "pos": "noun",
-    "def": "The figure-eight-on-its-side symbol that means infinity",
-    "ex": "The lemniscate means something goes on forever.",
+    "def": "The figure eight lying on its side that means infinity (going on forever).",
+    "ex": "He drew a lemniscate to show that numbers never end.",
     "say": "lem-NIS-kit",
     "note": "From Latin lemniscus, a ribbon.",
     "themes": [
      "writing and symbols",
      "math"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "griffonage",
@@ -769,7 +1769,8 @@
     "note": "From French.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "phosphenes",
@@ -780,7 +1781,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "armscye",
@@ -791,7 +1793,8 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "chad",
@@ -802,7 +1805,8 @@
     "note": "",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "dingbat",
@@ -810,10 +1814,11 @@
     "def": "A small printer's ornament or symbol, like a star or a pointing hand.",
     "ex": "The poem ended with a little flower dingbat.",
     "say": "",
-    "note": "",
+    "note": "It is also a joking word for a silly person.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "nurdle",
@@ -824,18 +1829,20 @@
     "note": "Nurdles of plastic that spill from ships are a problem on beaches.",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "columella",
     "pos": "noun",
-    "def": "The strip of skin and cartilage between the nostrils.",
+    "def": "The strip of skin and cartilage (firm, bendy tissue) between the nostrils.",
     "ex": "A drop of rain hung on the columella of his nose.",
     "say": "kol-yuh-MEL-uh",
     "note": "Latin for little column.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "pollex",
@@ -846,7 +1853,8 @@
     "note": "",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "minimus",
@@ -854,10 +1862,11 @@
     "def": "The little finger or little toe.",
     "ex": "She stubbed her minimus on the bed leg.",
     "say": "MIN-ih-mus",
-    "note": "",
+    "note": "Latin for smallest.",
     "themes": [
      "body"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "solidus",
@@ -865,10 +1874,11 @@
     "def": "The slanted line /, also called a slash.",
     "ex": "Write the date with a solidus: 17/12.",
     "say": "SOL-ih-dus",
-    "note": "Named after a Roman gold coin, because the mark was once used for shillings.",
+    "note": "Named after a Roman gold coin, because the mark was once used for shillings (old British coins).",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "ampersand",
@@ -876,32 +1886,35 @@
     "def": "The symbol & meaning and.",
     "ex": "Use an ampersand in the shop sign: Smith & Daughters.",
     "say": "AM-per-sand",
-    "note": "From children reciting the alphabet ending with and per se and.",
+    "note": "Children once ended the alphabet with \"and, per se, and\" (and, by itself, and). Said fast, it became ampersand.",
     "themes": [
      "writing and symbols"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "snath",
     "pos": "noun",
-    "def": "The long, curved handle of a scythe.",
+    "def": "The long, curved handle of a scythe (a tool with a long blade for cutting grass by hand).",
     "ex": "The farmer gripped the snath and swung.",
     "say": "SNATH",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "rowel",
     "pos": "noun",
-    "def": "The little spiked wheel on the back of a spur.",
+    "def": "The little spiked wheel on the back of a spur (the metal piece on a rider's boot).",
     "ex": "The cowboy's rowels jingled as he walked.",
     "say": "ROW-ul",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "dollop",
@@ -912,7 +1925,237 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "pandiculation",
+    "pos": "noun",
+    "def": "A big stretch with a yawn, as when you wake up.",
+    "ex": "The cat began her day with a slow pandiculation.",
+    "say": "pan-dik-yuh-LAY-shun",
+    "note": "From a Latin word for stretching oneself.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "acnestis",
+    "pos": "noun",
+    "def": "The spot on the back that you cannot reach to scratch.",
+    "ex": "The bear rubbed its acnestis on a tree.",
+    "say": "ak-NES-tis",
+    "note": "From a Greek word for the backbone.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "horripilation",
+    "pos": "noun",
+    "def": "Hair standing on end from cold or fear; a grand word for goosebumps.",
+    "ex": "The ghost story gave us all horripilation.",
+    "say": "hor-ip-ih-LAY-shun",
+    "note": "From Latin for bristling hair.",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rasceta",
+    "pos": "noun",
+    "def": "The creases on the inside of the wrist.",
+    "ex": "Her bracelet sat right on the rasceta.",
+    "say": "ruh-SEE-tuh",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scroop",
+    "pos": "noun",
+    "def": "The soft crunching or rustling sound of silk.",
+    "ex": "We heard the scroop of her long silk dress on the stairs.",
+    "say": "SKROOP",
+    "note": "The word copies the sound.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "colophon",
+    "pos": "noun",
+    "def": "A note at the end of a book about how it was printed, or the sign of its publisher (the company that makes it).",
+    "ex": "The colophon says the book was printed by hand in Nova Scotia.",
+    "say": "KOL-uh-fon",
+    "note": "From Greek for summit or finishing touch.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 7
+   },
+   {
+    "w": "paraph",
+    "pos": "noun",
+    "def": "The fancy line or loop under a signature.",
+    "ex": "He ended his name with a big, curly paraph.",
+    "say": "PAIR-uf",
+    "note": "It once helped to show that a signature was real.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 6
+   },
+   {
+    "w": "asterism",
+    "pos": "noun",
+    "def": "Three small stars in a triangle, used to mark a break in a book.",
+    "ex": "An asterism showed that a new part of the story was starting.",
+    "say": "AS-ter-iz-um",
+    "note": "It is also a word for a pattern of real stars, such as the Big Dipper.",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dinkus",
+    "pos": "noun",
+    "def": "A line of three stars or dots that marks a break between two parts of a story.",
+    "ex": "After the dinkus, the story jumps ahead ten years.",
+    "say": "DING-kus",
+    "note": "",
+    "themes": [
+     "writing and symbols"
+    ],
+    "g": 5
+   },
+   {
+    "w": "skeuomorph",
+    "pos": "noun",
+    "def": "A design that copies the look of an older thing, though it no longer needs to.",
+    "ex": "The little floppy disk that means save is a skeuomorph.",
+    "say": "SKYOO-uh-morf",
+    "note": "From Greek words for tool and shape.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "exergue",
+    "pos": "noun",
+    "def": "The small space at the bottom of a coin, below the picture, often with the date.",
+    "ex": "The date 1967 was in the exergue.",
+    "say": "EK-surg",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "gudgeon",
+    "pos": "noun",
+    "def": "The ring or socket (a hollow that something fits into) that holds the pin of a gate or a boat's rudder.",
+    "ex": "Drop the pin of the gate into the gudgeon.",
+    "say": "GUJ-un",
+    "note": "The pin itself is called a pintle.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ullage",
+    "pos": "noun",
+    "def": "The empty space at the top of a bottle, barrel or tank.",
+    "ex": "The ullage in the fuel tank gives the fuel room to swell.",
+    "say": "UL-ij",
+    "note": "From an old French word for topping up a barrel.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "gimbal",
+    "pos": "noun",
+    "def": "A set of rings that keeps something level even when its base tips.",
+    "ex": "The ship's lamp hung in a gimbal and never spilled.",
+    "say": "GIM-bul or JIM-bul",
+    "note": "From an old French word for twin.",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dottle",
+    "pos": "noun",
+    "def": "The bit of half-burnt tobacco left in the bottom of a pipe.",
+    "ex": "He tapped the dottle out of his pipe.",
+    "say": "DOT-ul",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "punt",
+    "pos": "noun",
+    "def": "The hollow in the bottom of a wine bottle.",
+    "ex": "The waiter held the bottle with his thumb in the punt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "muselet",
+    "pos": "noun",
+    "def": "The wire cage that holds down the cork of a champagne (sparkling wine) bottle.",
+    "ex": "Untwist the muselet slowly, with your thumb on the cork.",
+    "say": "MYOO-zuh-lay",
+    "note": "From a French word for muzzle.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "agraffe",
+    "pos": "noun",
+    "def": "A metal clip that holds the cork while champagne (sparkling wine) ages in its bottle.",
+    "ex": "Before wire cages, a steel agraffe held each cork in place.",
+    "say": "uh-GRAF",
+    "note": "From a French word for hook or clasp.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "frenulum",
+    "pos": "noun",
+    "def": "A small fold of skin that holds a body part in place, such as the one under the tongue.",
+    "ex": "The dentist checked the frenulum under his tongue.",
+    "say": "FREN-yuh-lum",
+    "note": "Latin for little bridle (the straps on a horse's head).",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "areola",
+    "pos": "noun",
+    "def": "The ring of darker skin around a nipple.",
+    "ex": "The doctor explained that the areola often darkens during pregnancy.",
+    "say": "uh-REE-uh-luh",
+    "note": "Latin for small open space.",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -922,7 +2165,8 @@
   "Oxford English Dictionary (online etymologies: aglet, ampersand, octothorpe)",
   "Chambers Dictionary (purlicue)",
   "World Wide Words, Michael Quinion (nurdle)",
-  "Gray's Anatomy (1918), public domain (philtrum, tragus, canthus, hallux, columella)"
+  "Gray's Anatomy (1918), public domain (philtrum, tragus, canthus, hallux, columella)",
+  "Wiktionary and Wikipedia (fact checks for the words added on 27 December 2026)"
  ],
- "notes": "Our own list (plan section 4b). No Phrontistery glossary has this theme, so overlap with a glossary is 0, though several Expert and Treasure words (aglet, zarf, tittle, kerf, gnomon, purlicue, griffonage, lemniscate) are probably in its big A-Z dictionary. Body words are limited to hands, face, ears and feet. Left out and logged: dottle (D); punt, muselet, agraffe (D, wine and champagne bottle parts); frenulum, areola (M)."
+ "notes": "Our own list (plan section 4b). No Phrontistery glossary has this theme, so overlap with a glossary is 0, though several Expert and Treasure words (aglet, zarf, tittle, kerf, gnomon, purlicue, griffonage, lemniscate) are probably in its big A-Z dictionary. Body words are limited to hands, face, ears and feet. Left out and logged: dottle (D); punt, muselet, agraffe (D, wine and champagne bottle parts); frenulum, areola (M). 27 December 2026: every word has a grade; list doubled. The six words left out in December (dottle, punt, muselet, agraffe, frenulum, areola) are back with adult: true."
 }
