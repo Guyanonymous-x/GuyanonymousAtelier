@@ -7,7 +7,7 @@
     const WORDMIX = (() => {
       const FOR = [['k12', 'School, K to 12: all grades'], ['2', 'School: kindergarten to grade 2'], ['4', 'School: up to grade 4'], ['6', 'School: up to grade 6'], ['8', 'School: up to grade 8'], ['full', 'Everyone: the full version, also words that are probably not for the classroom']];
       const parts = P => String(P.mix || '').split(/[,\s]+/).filter(Boolean);
-      const suits = (row, to) => (to === 'full' ? true : !row[7] && (to === 'k12' || row[6] <= +to));
+      const suits = (row, to) => (to === 'full' ? true : !row[7] && !NOT_TO_PLAY.has(row[0]) && (to === 'k12' || row[6] <= +to));
       const letters = count => [...String(count[0])].filter(sign => /\p{L}/u.test(sign)).length;
       let last = '', kept = [], place = null;
       // every word of the parts chosen, once: [word, meaning, collection]
