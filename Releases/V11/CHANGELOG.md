@@ -28,6 +28,11 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 ## Corrected
 - Under "Stored here", each of the two boxes about forgetting now works on its own. One of them used to grey out both.
 
+## Good to know, and not checked
+- Every year, person and record in the word collections was looked up in December 2026, often in one source only. Where nobody knows for certain, the note says so.
+- Nobody from outside has read the new pages yet: no speaker of an Indigenous language, no follower of the faiths whose customs are named, no fluent speaker of French or Spanish. Corrections are welcome.
+- Not tried in Safari or on a real phone.
+
 # v11.5
 
 ## Your privacy: the app now forgets what you type
