@@ -58,7 +58,7 @@
       const VOICE = { p: 'pause', P: 'longpause', u: 'up', d: 'down', l: 'louder', s: 'softer', f: 'faster', w: 'slower', x: 'stress' };
       function voice(K, words, wide, size = 6) {
         const list = words.split(' ').map(one => { const [word, codes = ''] = one.split('~'); return { word: en(word), marks: [...codes].map(code => VOICE[code]) }; }), high = size * 0.95, step = size * 2.35;
-        const rows = room => { const out = [[]]; let x = 0; list.forEach(one => { const w = Math.max(K.wideOf(one.word, size), one.marks.length * high * 1.05); if (x && x + w > room) { out.push([]); x = 0; } out[out.length - 1].push({ one, x, w }); x += w + size * 0.45; }); return out; };
+        const rows = room => { const out = [[]]; let x = 0; list.forEach(one => { const w = Math.max(K.wideOf(one.word, size), one.marks.length * high * 0.9); if (x && x + w > room) { out.push([]); x = 0; } out[out.length - 1].push({ one, x, w }); x += w + size * 0.45; }); return out; };
         return { tall: K.wideOf ? rows(wide).length * step + 1 : step, web: { voice: list.map(({ word, marks }) => [word, marks.map(name => picture(name, 5).svg)]) },
           pic: (x, y, room) => rows(Math.min(room, wide)).map((row, at) => row.map(({ one, x: across, w }) => one.marks.map((name, k) => lines(name, x + across + (/pause/.test(name) ? w - high * 0.6 : (w - one.marks.length * high * 1.05) / 2 + k * high * 1.05), y + at * step, high, INK)).join('') + K.say({ typed: one.word }, x + across, y + at * step + size * 1.85, size)).join('')).join('') };
       }

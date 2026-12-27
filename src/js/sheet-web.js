@@ -24,7 +24,7 @@
         el.addEventListener('input', () => { REF11.type(sheet.id, key, el.value.trim() ? el.value : ''); grow(); FOLDER.touch(); }); requestAnimationFrame(grow); return el;
       };
       const tick = text => { blanks++; const el = make('input'); el.type = 'checkbox'; quiet(el); el.checked = !!mine[blankOf('tick', text)]; el.addEventListener('change', () => { REF11.type(sheet.id, blankOf('tick', text), el.checked); FOLDER.touch(); }); return make('label', [el, make('div', lines(text))]); };
-      const gaps = (part, text, count) => part.split(/(\{\d+\})/).flatMap(bit => (/^\{\d+\}$/.test(bit) ? [blank(blankOf('gap', text, count.at++), 0, tell(text).replace(/\{\d+\}|\*\*/g, '').trim(), GAP)] : bit ? plain(bit) : []));
+      const gaps = (part, text, count) => part.split(/(\{\d+\})/).flatMap(bit => (/^\{\d+\}$/.test(bit) ? [(el => { el.style.width = Math.max(3, Math.min(20, +bit.slice(1, -1) * 0.42)) + 'em'; return el; })(blank(blankOf('gap', text, count.at++), 0, tell(text).replace(/\{\d+\}|\*\*/g, '').trim(), GAP))] : bit ? plain(bit) : []));
       const words = (text, inLink, count = { at: 0 }) => tell(text).split('**').flatMap((part, at) => { const kids = !part ? [] : inLink ? [document.createTextNode(I18N.mark(part))] : gaps(part, text, count); return at % 2 && part ? [make('b', kids)] : kids; });
       // a sign of the punctuation sheets: from the font, drawn, or a line with what the voice does above each word (mod-punct-marks.js)
       const drawn = ({ svg, text, tall, voice }) => {
@@ -60,9 +60,11 @@
       };
       const name = TEMPLATES.find(one => one.id === sheet.id).name, parts = sheet.web(P), named = parts.length && parts[0][0] === name;
       return (named ? [] : [make('h1', words(name))]).concat(parts.flatMap(([title, ...blocks], at) => {
+        // marks to trace or to draw need paper and a pencil
+        const pencil = sheet.group === 'punct' && blocks.some(([kind, text]) => kind === 'p' && /^(Go over the|Draw the|Add the missing|Write these small signs)/.test(text)) ? [make('p', words('**Print this page:** the drawing and tracing on it is done with a pencil, on paper.'), 'sw-small')] : [];
         const before = blanks, shown = blocks.filter(block => kinds[block[0]]).map(([kind, ...rest]) => kinds[kind](...rest));
         // what happens to typed words, said before the first blank
-        return [make(at || !named ? 'h2' : 'h1', words(title)), ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder or a file. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
+        return [make(at || !named ? 'h2' : 'h1', words(title)), ...pencil, ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder or a file. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
       }));
     }
     function sheetWebSync() {

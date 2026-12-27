@@ -56,7 +56,7 @@
           [['words', 'The words'], ['practice', 'Practice page', false], ['answers', 'Answers to the practice page', false]], [pSel('grade', 'Words for', 'all', UP_TO), ...TICKS(), pNum('version', 'Practice version (another number gives a new one)', 1, 1, 999, 1)],
           (K, get) => {
             const to = get('grade'), list = to === 'all' ? safe : safe.filter(row => row[6] <= +to), out = {}, work = practice(list, get('version')), away = safe.length - list.length;
-            out.words = [title, ['p', own(about)], ...(list.length ? listed(K, list, show(get)) : [['note', TX('The words of this collection start at grade {1}. Choose a higher grade.', Math.min(...safe.map(row => row[6])))]]), ...(away ? [['small', TX('Left out: {1} words for higher grades.', away)]] : []), ['small', GUIDE]];
+            out.words = [`${title} (K to 12)`, ['p', own(about)], ...(list.length ? listed(K, list, show(get)) : [['note', TX('The words of this collection start at grade {1}. Choose a higher grade.', Math.min(...safe.map(row => row[6])))]]), ...(away ? [['small', TX('Left out: {1} words for higher grades.', away)]] : []), ['small', GUIDE]];
             if (work) { out.practice = work.ask; out.answers = work.tell; }
             return out;
           });
@@ -74,7 +74,7 @@
       function dictionary(K, get, full) {
         const to = full ? 'all' : get('grade'), from = ALL.filter(row => (get('which') === 'all' || less(row)) && (row[7] ? full && get('adult') : to === 'all' || row[6] <= +to)), letter = get('letter'), list = letter === 'all' ? from : from.filter(row => first(row) === letter), o = Object.assign(show(get, full), { where: true });
         const look = text => { const q = text.toLowerCase().replace(/'/g, '’'), hit = from.filter(row => row[0].toLowerCase().includes(q)), more = from.filter(row => !hit.includes(row) && row[3].toLowerCase().includes(q)); hit.sort((one, two) => !one[0].toLowerCase().startsWith(q) - !two[0].toLowerCase().startsWith(q)); return [hit.length + more.length, wordTable(K, hit.concat(more).slice(0, 60), o)]; };
-        return { words: ['Dictionary of lost, old and less used words', ...(K.say ? [] : [['find', look], ['letters', LETTERS, letter]]), ['h', letter === 'all' ? 'A to Z' : own(letter)], ...(list.length ? listed(K, list, o) : [['p', 'No words for this letter and grade.']]), ['small', GUIDE]] };
+        return { words: [full ? 'Dictionary of lost, old and less used words' : 'Dictionary of lost, old and less used words (K to 12)', ...(K.say ? [] : [['find', look], ['letters', LETTERS, letter]]), ['h', letter === 'all' ? 'A to Z' : own(letter)], ...(list.length ? listed(K, list, o) : [['p', 'No words for this letter and grade.']]), ['small', GUIDE]] };
       }
       REF11.make(1177, 'words-dictionary', 'Dictionary of lost, old and less used words (K to 12)',
         'An English dictionary for school, sorted by grade level: forgotten, rare and unusual words, each with its meaning, a sentence, how to say it and where it comes from. Type a word to find it, or choose a letter and a grade.',

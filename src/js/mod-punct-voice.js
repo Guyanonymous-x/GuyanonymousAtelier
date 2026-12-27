@@ -89,7 +89,7 @@
           listen: ['Listening sheet',
             ['p', 'Listen to your partner read. Tick what you heard. Then say one thing that worked and one thing to try.'],
             ['fields', 2, ['Reader:', 'Listener:', 'Text:', 'Date:']],
-            ['table', ['I heard', 'Often', 'Sometimes', 'Not yet'], [7, 2, 2, 2.4], ['A short rest at the commas', 'A clear stop at the periods', 'The voice rose at yes-or-no questions', 'Strong feeling at the exclamation marks', 'Different voices for different speakers', 'Louder and softer parts', 'Slower at important places', 'Words that were easy to understand'].map(words => [words, '', '', '']), { size: 1.15, bold: false }],
+            ['table', ['I heard', 'Often', 'Sometimes', 'Not yet'], [6.4, 2, 2.8, 2.2], ['A short rest at the commas', 'A clear stop at the periods', 'The voice rose at yes-or-no questions', 'Strong feeling at the exclamation marks', 'Different voices for different speakers', 'Louder and softer parts', 'Slower at important places', 'Words that were easy to understand'].map(words => [words, '', '', '']), { size: 1.15, bold: false }],
             ['fields', 1, ['This worked well:', 'Next time, try:']],
             ['small', 'Be kind and be exact: “You waited before the last word, and I held my breath” helps more than “It was good”. Reading aloud is hard for some people, for example for those who stutter, are deaf, have dyslexia or are new to English. They may choose a short text, practise first, read with a partner, sign it, or make a recording.'],
           ],
