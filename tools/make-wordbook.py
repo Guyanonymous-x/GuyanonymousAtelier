@@ -3,7 +3,7 @@
 Each file is one collection: id, title, shelf, intro, tiers {starter, stretch, expert, treasure}; each word: w, pos, def, ex, say, note and,
 if the usual grade of its tier does not fit, g: the lowest grade it is for (0 is kindergarten). adult: true marks a word about sex, drugs or violence:
 "Probably Not for the Classroom" (Dave, 27 December 2026); such a word is left out of the page unless somebody chooses to show it. src/words/order.json gives each id its sheet number.
-"fullOnly": true at the top of a file: the whole collection is only in the full version, never in anything for school.
+"fullOnly": true at the top of a file: the whole collection is only in the full version, never in anything for school. On one word it does the same for that word.
 Run: python tools/make-wordbook.py            (checks everything, then writes)
      python tools/make-wordbook.py --check phobias dinosaurs     (only checks these collections and shows their grades; writes nothing)
 """
@@ -65,7 +65,7 @@ def main():
                     faults.append('%s: %s has a sign that may not be used' % (ident, word))
                 if re.search('[^\u0000-\u00ff\u0152\u0153\u2018-\u201d\u2013\u2026]', text):
                     faults.append('%s: %s has a letter that a PDF cannot show: %s' % (ident, word, re.findall('[^\u0000-\u00ff\u0152\u0153\u2018-\u201d\u2013\u2026]', text)))
-                rows.append([curly(word), one.get('pos', ''), one.get('say', ''), curly(one['def']), curly(one.get('ex', '')), curly(one.get('note', '')), grade, 1 if one.get('adult') else 2 if data.get('fullOnly') else 0, tier])
+                rows.append([curly(word), one.get('pos', ''), one.get('say', ''), curly(one['def']), curly(one.get('ex', '')), curly(one.get('note', '')), grade, 1 if one.get('adult') else 2 if data.get('fullOnly') or one.get('fullOnly') else 0, tier])
         rows.sort(key=lambda row: (row[7], row[6]))
         total += len(rows)
         rare = [at for at, row in enumerate(rows) if row.pop() == 'treasure']

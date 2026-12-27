@@ -1710,6 +1710,36 @@
     ],
     "g": 12,
     "adult": true
+   },
+   {
+    "w": "matins",
+    "pos": "noun",
+    "def": "A Christian church service of prayer at night or early in the morning.",
+    "ex": "The monks rose in the dark to sing matins.",
+    "say": "MAT-inz",
+    "note": "From a Latin word for morning.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "lauds",
+    "pos": "noun",
+    "def": "A Christian church service of praise at sunrise.",
+    "ex": "As the sky turned pink, the nuns sang lauds.",
+    "say": "LAWDZ",
+    "note": "From the Latin word for praises.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "vespers",
+    "pos": "noun",
+    "def": "A Christian church service in the evening.",
+    "ex": "The bell rang for vespers at sunset.",
+    "say": "VES-perz",
+    "note": "From the Latin word for evening.",
+    "themes": [],
+    "g": 7
    }
   ],
   "treasure": [
