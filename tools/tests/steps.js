@@ -71,14 +71,14 @@ module.exports = ({ run, need, near, print }) => {
   const drawn = run(`(() => { const rec = new VectorRecorder(); state.sandboxMode = true; drawScene(rec, 900, 600, { forExport: true }); state.sandboxMode = false; return rec.ops.filter(op => op.t === 'stroke' && op.s.r === 20 && op.s.g === 108).map(op => op.d.filter(o => o[0] === 'M').length); })()`);
   need('and is drawn in one green path of three strokes', JSON.stringify(drawn) === '[3]', JSON.stringify(drawn));
   run('practiceUndo()'); need('undo in an old drawing takes the last stroke', strokes() === 2); run('practiceRedo()'); need('and redo brings it back', JSON.stringify(run('state.userStrokes')) === JSON.stringify(old));
-  run(`globalThis.__store = {}; globalThis.__real = localStorage; localStorage = { getItem: key => (key in __store ? __store[key] : null), setItem: (key, val) => { __store[key] = String(val); }, removeItem: key => { delete __store[key]; } }; state.sandboxMode = true; praSave('Vesica', ''); praSave('Vesica', '');`);
+  run(`globalThis.__store = {}; globalThis.__real = localStorage; Object.defineProperty(globalThis, 'localStorage', { configurable: true, writable: true, value: { getItem: key => (key in __store ? __store[key] : null), setItem: (key, val) => { __store[key] = String(val); }, removeItem: key => { delete __store[key]; } } }); state.sandboxMode = true; praSave('Vesica', ''); praSave('Vesica', '');`);
   need('kept under a name, never over another', run('praKept().map(o => o.name).join("|")') === 'Vesica|Vesica 2');
   run(`state.userStrokes = []; state.mode = 'generators'; praOpenKept(praKept()[0])`);
   need('opened again as it was', JSON.stringify(run('state.userStrokes')) === JSON.stringify(old) && run('state.mode === "practice" && state.sandboxMode'));
   const cap = run('(() => { const c = makeCapture(); return { n: c.lines.length, title: c.title, w: c.box.w, faces: makeFaces(c.lines).length }; })()');
   need('and the Make window sees just that drawing', cap.n === 3 && cap.title === 'Vesica' && Math.abs(cap.w - 67.5) < 0.01 && cap.faces === 5, JSON.stringify(cap));
   need('a damaged list does no harm', run(`(() => { __store[PRA_KEY] = '[{"id":"x","name":"bad","strokes":[["l",1,2,3],["c",0,0,-4],7]},null]'; return praKept().length; })()`) === 0);
-  run('localStorage = __real; state.userStrokes = []; state.sandboxMode = false; state.mode = "guided"; selectPattern(0);');
+  run('Object.defineProperty(globalThis, "localStorage", { configurable: true, writable: true, value: __real }); state.userStrokes = []; state.sandboxMode = false; state.mode = "guided"; selectPattern(0);');
   print('steps: practice tools checked by numbers, by clicks, and with old drawings');
 
   /* ---------------- the lesson: a drawing that is known exactly ---------------- */
