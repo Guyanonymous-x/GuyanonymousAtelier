@@ -2,6 +2,7 @@
      * V10: the library. One table gives every item in the atelier its one home (shelf, section, group) and its tags.
      * An item is written as: a sheet by its number (26), a plate as P.id, a perspective lesson as L.id, a generator as G.id.
      * A NEW ITEM MUST BE ADDED HERE: its number in one group, and in KIND_OF if it is not the group's usual kind.
+     * A + before an item (+315) shows it in a second place too; its home stays where it is written without the +.
      * The self-test (--only=library) fails when an item has no home, has two homes, or is named here and does not exist.
      * The French and Spanish copies of a sheet follow their English one and are not written here.
      */
@@ -136,6 +137,13 @@
           ['Canada and winter', 'guide', REF11.items('fullH')],
           ['Patterns and drawing', 'guide', REF11.items('fullI')],
         ].filter(([, , items]) => items)],
+        // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
+        ['wordplay', 'Word puzzles, games and makers', [
+          ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
+          ['Word games to play', 'game', '+320 +339 +263 +267 +916'],
+          ['Word cards and word makers', 'make', '+337 +336 +984 +319 +322 +160 +498 +940'],
+          ['Stories, rhymes and poems to make', 'work', '+406 +994 +70'],
+        ]],
       ]],
       ['paper', 'Paper & everyday', [
         ['graph', 'Graph, grid & lined paper', [
@@ -261,7 +269,7 @@
     const LIB = (() => {
       const items = [], byKey = new Map(), byTpl = new Map(), sections = [], groups = [], problems = [];
       const sheetN = new Map(TEMPLATES.map(t => [t.n, t]));
-      const kindOf = new Map(), tagsOf = new Map(), used = new Set();
+      const kindOf = new Map(), tagsOf = new Map(), used = new Set(), guests = [];
       Object.keys(KIND_OF).forEach(kd => KIND_OF[kd].split(' ').forEach(key => { if (kindOf.has(key)) problems.push(`${key} has two kinds in KIND_OF`); kindOf.set(key, kd); used.add(key); }));
       Object.keys(TAGGED).forEach(tag => `${TAGGED[tag]} ${REF11.tagged(tag)}`.split(' ').filter(Boolean).forEach(key => { if (!tagsOf.has(key)) tagsOf.set(key, new Set()); tagsOf.get(key).add(tag); used.add(key); }));
       const useTags = TAG_GROUPS[2][2].map(x => x[0]);
@@ -274,11 +282,12 @@
         const g = GENERATORS_LIST.find(x => x.id === id); return g && { type: 'gen', src: g };
       };
       const add = (key, grp, usual) => {
+        if (key[0] === '+') { guests.push([key.slice(1), grp]); return; }
         const o = source(key);
         if (!o) { problems.push(`${key} is in the library table but does not exist`); return; }
         if (byKey.has(key)) { problems.push(`${key} has two homes`); return; }
         const kind = kindOf.get(key) || (o.type === 'plate' || o.type === 'lesson' ? 'step' : o.type === 'sheet' ? usual : 'maker');
-        const it = Object.assign(o, { key, group: grp, section: grp.section, shelf: grp.section.shelf, kind, tags: new Set(['kind:' + kind]) });
+        const it = Object.assign(o, { key, group: grp, section: grp.section, shelf: grp.section.shelf, places: [grp], kind, tags: new Set(['kind:' + kind]) });
         (tagsOf.get(key) || []).forEach(tag => it.tags.add((useTags.includes(tag) ? 'use:' : 'theme:') + tag));
         if (o.type === 'sheet') { ((typeof TEMPLATE_GRADES !== 'undefined' && TEMPLATE_GRADES[o.src.id]) || ['any']).forEach(b => it.tags.add('grade:' + b)); it.n = o.src.n; }
         const put = x => { items.push(x); byKey.set(x.key, x); grp.items.push(x); if (x.type === 'sheet') byTpl.set(x.src.id, x); };
@@ -301,6 +310,12 @@
           shelf.sections.push(section); sections.push(section);
         });
         return shelf;
+      });
+      // the second places: a sheet's French and Spanish copies go along
+      guests.forEach(([key, grp]) => {
+        const it = byKey.get(key); if (!it) { problems.push(`${key} has a second place but no home`); return; }
+        if (it.places.includes(grp)) { problems.push(`${key} is twice in ${grp.name}`); return; }
+        it.places.push(grp); items.filter(one => one === it || one.copyOf === it).forEach(one => { grp.items.push(one); if (!grp.section.items.includes(one)) grp.section.items.push(one); });
       });
       SEE_ALSO.forEach(([a, b]) => {
         const x = groups.find(g => g.name === a), y = groups.find(g => g.name === b);
@@ -353,7 +368,9 @@
       return Object.keys(by).every(g => by[g].some(tag => it.tags.has(tag)));
     }
     const libLangOk = it => it.type !== 'sheet' || langOk(it.src);
-    const libPlaceOk = it => { const L = state.lib; return L.group ? it.group.name === L.group : L.section ? it.section.id === L.section : L.shelf ? it.shelf.id === L.shelf : true; };
+    const libPlaceOk = it => { const L = state.lib; return !(L.group || L.section || L.shelf) || !!libPlace(it); };
+    // the group an item is shown under in the place chosen: its home, or its second place
+    function libPlace(it) { const L = state.lib; return it.places.find(g => (L.group ? g.name === L.group : L.section ? g.section.id === L.section : !L.shelf || g.section.shelf.id === L.shelf)); }
 
     // the text a search looks in: the English and, in French or Spanish, the translation as well; made when first needed
     const libHays = new Map();
@@ -382,7 +399,7 @@
       if (!list) {
         const by = new Map();
         p.options.forEach(([id, label]) => {
-          if (id === 'custom' || /^my:/.test(id)) return;
+          if (id === 'custom' || id === 'mix' || /^my:/.test(id)) return;
           const topic = label.replace(/^(Word collection|Spelling patterns): /, '').replace(/, \d+ (words|mots|palabras)$/, '').replace(/, (set \d|all tiers|Starter|Stretch|Expert|Treasure).*$/, '');
           if (!by.has(topic) || /-all$/.test(id)) by.set(topic, id);
         });

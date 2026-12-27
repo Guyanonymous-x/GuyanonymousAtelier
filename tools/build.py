@@ -67,6 +67,7 @@ JS_ORDER = [
     'tpl-art-lines.js',
     'tpl-bracelets.js',
     'wordcoll.js', 'spellpat.js',
+    'wordmix.js',  # before wordlists.js: a mix of collections and dictionary as word list
     'wordlists.js',
     'lists.js',
     'tpl-handwriting.js',

@@ -102,8 +102,8 @@
         const s = document.createElement('select'); s.className = 'pp-select'; s.setAttribute('aria-label', p.label);
         const words = p.dyn === 'words' && p.options.length > 40; let into = s;
         p.options.forEach(([val, label]) => {
-          if (words && val !== 'custom') { const name = wordListGroup(val); if (into.label !== name) { into = [...s.children].find(x => x.label === name) || s.appendChild(Object.assign(document.createElement('optgroup'), { label: name })); } }
-          const o = document.createElement('option'); o.value = val; o.textContent = label; (val === 'custom' ? s : into).appendChild(o);
+          if (words && val !== 'custom' && val !== 'mix') { const name = wordListGroup(val); if (into.label !== name) { into = [...s.children].find(x => x.label === name) || s.appendChild(Object.assign(document.createElement('optgroup'), { label: name })); } }
+          const o = document.createElement('option'); o.value = val; o.textContent = label; (val === 'custom' || val === 'mix' ? s : into).appendChild(o);
         });
         s.value = v;
         // a new word list redraws the panel, so the word picker shows that list's words
@@ -126,6 +126,8 @@
         out.type = 'button'; out.className = 'pp-btn'; out.textContent = TX('Remove the picture'); out.style.cssText = 'font-size:11px;padding:1px 8px;border:1px solid rgba(128,128,128,.5);border-radius:4px'; out.hidden = !PHOTO10.get(v); row.style.cssText = 'display:flex;gap:6px;align-items:center'; row.append(f, out);
         f.addEventListener('change', () => { if (f.files[0]) PHOTO10.read(f.files[0], id => (id ? paperChange(tpl, p.k, id, true) : showToast('This file could not be opened as a picture.'))); }); out.addEventListener('click', () => paperChange(tpl, p.k, '', true));
         const note = document.createElement('div'); note.style.cssText = 'font-size:11px;opacity:.75;margin-top:2px'; note.textContent = TX('The picture stays on this computer. It is not saved with your settings.'); wrap.append(row, note);
+      } else if (p.type === 'wordmix') {
+        WORDMIX.control(wrap, tpl, p, P);   // V11.6: collections and letters of the dictionary to tick (wordmix.js)
       } else if (p.type === 'wordpick') {
         // V6.1: a tick box for each word of the chosen list; the unticked words are saved (as text) in this setting
         const all = [...new Set((p.words(P) || []).map(String))], key = w => w.trim().toLocaleLowerCase();
@@ -546,8 +548,9 @@
         case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(1.25); break;
         case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(0.8); break;
         case '0': if (state.mode === 'paper') paperFit(); else if (state.mode === 'guided' || state.mode === 'practice') fitPlate(false); break;
-        case '1': case '2': case '3': case '4': openShelf(LIB.shelves[+e.key - 1].id); break;
+        case '1': case '2': case '3': case '4': openShelf(['school', 'art', 'patterns', 'paper'][+e.key - 1]); break;
         case '5': openFigureStudio(); break;
+        case '6': openShelf('words'); break;
         case '/': e.preventDefault(); document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); break;
         case '?': showAccessPanel(); break;
         default: break;

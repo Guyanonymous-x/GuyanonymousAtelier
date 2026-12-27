@@ -82,5 +82,5 @@
       REF11.make(1177 + FULL, 'words-full-dictionary', 'Dictionary of lost, old and less used words',
         'The full English dictionary for everyone, A to Z: forgotten, rare and unusual words, each with its meaning, a sentence, how to say it and where it comes from. Type a word to find it, or choose a letter. Words that are probably not for the classroom are marked.',
         { group: 'fullDictionary', grades: 'K3 46 79 1012', web: true }, [['words', 'The words']], [letterSel(), whichSel(), ...TICKS(), marked()], (K, get) => dictionary(K, get, true));
-      return { ALL, LETTERS, practice };
+      return { ALL, LETTERS, practice, less, first };
     })();

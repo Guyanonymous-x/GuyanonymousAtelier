@@ -132,7 +132,7 @@ if (!only || only === 'library') {
   need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 4 && count.sections === 17, `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 5 && count.sections === 20, `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {
@@ -370,6 +370,7 @@ if (!only || only === 'paper') {
       if (p.type === 'sel') p.options.forEach(o => tries.push({ [p.k]: o[0] }));
       else if (p.type === 'bool') tries.push({ [p.k]: !p.def });
       else if (p.type === 'num' || p.type === 'len') tries.push({ [p.k]: p.min }, { [p.k]: p.max });
+      else if (p.type === 'wordmix') ['kitchen, castle, A', 'Q'].forEach(mix => ['full', '2'].forEach(mixFor => tries.push({ list: 'mix', mix, mixFor, mixMany: 0, mixLong: 60 })));
       // V6.1 word picker: a ready-made list with every word unticked, and with only its first word unticked
       else if (p.type === 'wordpick') {
         const lp = params.find(q => q.k === 'list'), L = lp && (lp.options.find(o => o[0] !== 'custom' && !/^my:/.test(o[0])) || [])[0];

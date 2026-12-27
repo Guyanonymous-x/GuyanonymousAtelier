@@ -4,7 +4,7 @@
      * wide, over the drawing table: the shelves and sections to pick from, or the chosen place with a line about each item.
      */
     const LIB_UI = { open: false, tags: false, spread: new Set(), opened: false, sig: '', key: null };   // spread: the groups and sections that are unfolded; all start folded
-    const SHELF_ICONS = { school: '🎒', art: '🎨', patterns: '✴️', paper: '📐' };
+    const SHELF_ICONS = { school: '🎒', art: '🎨', patterns: '✴️', words: '📖', paper: '📐' };
     const FIGURE_GROUP = 'Figure Studio: heads, bodies, hands and feet';
 
     const libEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (tag === 'button') e.type = 'button'; return e; };
@@ -165,7 +165,7 @@
     // cards under their group headings; a click on a heading folds or unfolds its group (one group on its own is always unfolded)
     function libGroupsOf(host, list, wide) {
       const L = state.lib, by = new Map();
-      list.forEach(it => { if (!by.has(it.group)) by.set(it.group, []); by.get(it.group).push(it); });
+      list.forEach(it => { const g = libPlace(it) || it.group; if (!by.has(g)) by.set(g, []); by.get(g).push(it); });
       let sec = null;
       by.forEach((its, g) => {
         if (!L.section && g.section !== sec) { sec = g.section; host.appendChild(libEl('h3', 'lib-sec-head', sec.name)); }
@@ -206,7 +206,7 @@
       const page = document.getElementById('lib-page'); if (!page || !LIB_UI.open) return;
       page.innerHTML = '';
       const head = libEl('div', 'lib-page-head'), titles = libEl('div', '');
-      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search at the left, or choose tags. Everything has one place, and the search finds it from anywhere.'));
+      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search at the left, or choose tags. The search finds everything from anywhere.'));
       head.appendChild(titles);
       if (LIB_UI.opened) {
         const it = libCurrent(), b = libEl('button', 'brass-btn lib-back'); b.title = 'Close the library and go back to the page on screen';
@@ -259,7 +259,7 @@
         });
         sel.value = L.q ? '' : L.section;   // a search looks through every section
       }
-      const total = list ? list.length : L.shelf ? libCount(LIB.items.filter(it => it.shelf.id === L.shelf)) : libCount(LIB.items);
+      const total = list ? list.length : L.shelf ? libCount(LIB.items.filter(libPlace)) : libCount(LIB.items);
       setText('catalog-count-badge', total === 1 ? TX('1 item') : TX('{1} items', total));
       find('lib-clear')?.classList.toggle('hidden', !L.q && !L.tags.length);
       const tb = find('lib-tags-btn');
@@ -281,13 +281,13 @@
       if (panel) { panel.innerHTML = ''; panel.classList.toggle('hidden', !LIB_UI.tags); if (LIB_UI.tags) TAG_GROUPS.forEach(tg => { if (!(tg[0] === 'grade' && door().grades)) chips(panel, tg); }); }
       if (grades) { grades.innerHTML = ''; grades.classList.toggle('hidden', !door().grades); if (door().grades) chips(grades, TAG_GROUPS[1]); }
       // the language chips show where there are language sheets to choose between
-      const seen = libList(true) || (L.shelf ? LIB.items.filter(it => it.shelf.id === L.shelf) : LIB.items);
+      const seen = libList(true) || (L.shelf ? LIB.items.filter(libPlace) : LIB.items);
       find('lang-chips')?.classList.toggle('hidden', !seen.some(it => it.src.lang));
     }
 
     /* ---------- the buttons at the top ---------- */
     function syncShelfButtons() {
-      const L = state.lib, cur = libCurrent(), here = LIB_UI.open ? L.shelf : (cur ? cur.shelf.id : ''), figure = LIB_UI.open ? L.group === FIGURE_GROUP : !!cur && cur.group.name === FIGURE_GROUP;
+      const L = state.lib, cur = libCurrent(), here = LIB_UI.open ? L.shelf : (cur ? ((L.shelf && libPlace(cur)) || cur.group).section.shelf.id : ''), figure = LIB_UI.open ? L.group === FIGURE_GROUP : !!cur && cur.group.name === FIGURE_GROUP;
       const shown = doorShelves().map(s => s.id);
       document.querySelectorAll('[data-shelf]').forEach(b => {
         const on = b.dataset.shelf === here;

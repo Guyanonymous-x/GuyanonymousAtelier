@@ -6,6 +6,8 @@
     (() => {
       const SPELL_PARAMS = WORD_PARAMS.map(p => p.k === 'list' ? pSel('list', 'Word list', 'custom', WORD_LIST_OPTS)
         : p.k === 'words' ? pText('words', 'My own words (commas or new lines)', 'because, friend, said, people, their, could, would, again, thought, through, enough, laugh') : p);
+      // choosing a mix sets the sheet to use its words, with their meanings
+      const withMix = also => SPELL_PARAMS.map(p => (p.k === 'list' ? Object.assign({}, p, { fills: v => (v === 'mix' ? also : null) }) : p));
       const TITLE = def => [pText('sheetTitle', 'Title', def), pBool('nameLine', 'Name and date line', true)];
       const KEY = pBool('key', 'Add an answer-key page', true);
       function areaH(P) {
@@ -200,7 +202,7 @@
       const BINGO_LAY = { 1: [1, 1], 2: [1, 2], 4: [2, 2] };
       defTemplate(320, 'word-bingo', 'Word bingo', SPELL_CAT,
         'Bingo cards filled with words from the list, each card mixed differently, with an optional free middle square. The last page is a calling list to cut up.',
-        SPELL_PARAMS.concat(TITLE('Word bingo'), [pSel('grid', 'Squares', '3', [['3', '3 × 3'], ['4', '4 × 4'], ['5', '5 × 5']]), pBool('free', 'Free middle square', true), pInt('cards', 'Cards', 6, 1, 40),
+        SPELL_PARAMS.map(p => (p.k === 'mixMany' ? Object.assign({}, p, { def: 30 }) : p)).concat(TITLE('Word bingo'), [pSel('grid', 'Squares', '3', [['3', '3 × 3'], ['4', '4 × 4'], ['5', '5 × 5']]), pBool('free', 'Free middle square', true), pInt('cards', 'Cards', 6, 1, 40),
           pSel('per', 'Cards per page', '4', [['1', '1'], ['2', '2'], ['4', '4']]), pBool('calls', 'Calling list page', true)]),
         (g, P, A, local, { pageIdx, pages }) => {
           const words = [...new Set(wordsFor(P))]; if (!words.length) return emptySheet(g, P, A);
@@ -349,13 +351,13 @@
       }
       defTemplate(335, 'crossword-maker', 'Crossword from words and clues', SPELL_CAT,
         'Type each word with its clue (“friend: a person you trust”) and the words are fitted together into a crossword, numbered, with Across and Down clue lists. With no clues, it uses the word list and leaves lines to write clues. The key page fills in the answers.',
-        SPELL_PARAMS.concat(TITLE('Crossword'), [pSel('cwSource', 'Words', 'clues', [['clues', 'Words and clues typed below'], ['list', 'The word list (no clues)'], ['defs', 'A Word Collections list, its meanings as clues']]),
+        withMix({ cwSource: 'defs' }).concat(TITLE('Crossword'), [pSel('cwSource', 'Words', 'clues', [['clues', 'Words and clues typed below'], ['list', 'The word list (no clues)'], ['defs', 'A Word Collections list, its meanings as clues']]),
           Object.assign(pText('cwClues', 'Word: clue (one per line)', 'friend: A person you like and trust\npeople: More than one person\nbecause: For the reason that\nthought: An idea in your head\nlaugh: What you do when something is funny\nagain: One more time\nenough: As much as you need\nthrough: In one side and out the other'), { multi: true, on: P => P.cwSource === 'clues' }),
           pBool('wordBank', 'Word bank', false), KEY]),
         (g, P, A0, local, { pageIdx }) => {
           const cw = crossword(P); if (!cw.placed.length) return emptySheet(g, P, A0);
           const key = isKey(P, pageIdx), A = top(g, P, A0, key ? '(answer key)' : ''), across = cw.placed.filter(p => p.dx).sort((a, b) => a.n - b.n), down = cw.placed.filter(p => p.dy).sort((a, b) => a.n - b.n);
-          const more = p => (P.cwSource === 'defs' ? INDIG.after(P.list, p.shown, true) : ''), deep = cw.placed.some(p => more(p)); // the people a word came from follow its meaning, on as many lines as they need
+          const more = p => (P.cwSource === 'defs' ? INDIG.after(P.list === 'mix' ? WORDMIX.list(P, p.shown) : P.list, p.shown, true) : ''), deep = cw.placed.some(p => more(p)); // the people a word came from follow its meaning, on as many lines as they need
           const clueLines = Math.max(across.length, down.length) + 1, clueH = Math.min(A.h * (deep ? 0.52 : 0.42), clueLines * (deep ? 13 : 6) + 8 + (P.wordBank ? 12 : 0));
           const cell = Math.min(A.w / cw.cols, (A.h - clueH - 4) / cw.rows, 11), gx = A.x + (A.w - cell * cw.cols) / 2, gy = A.y + 1;
           cw.grid.forEach((ch, k) => {
@@ -403,11 +405,11 @@
       const WF_GRID = { 8: [2, 4], 12: [3, 4], 20: [4, 5] };
       function wfPairs(P) {
         if (P.wfBack === 'pairs') return String(P.wfText || '').split(/\n+/).map(l => { const m = /^\s*([^:=]+?)\s*[:=]\s*(.*)$/.exec(l); return m ? [m[1].trim(), m[2].trim()] : [l.trim(), '']; }).filter(p => p[0]);
-        return wordsFor(P).map(w => [w, P.wfBack === 'defs' ? wordCollDef(P, w) + INDIG.after(P.list, w) : '']);
+        return wordsFor(P).map(w => [w, P.wfBack === 'defs' ? wordCollDef(P, w) + INDIG.after(P.list === 'mix' ? WORDMIX.list(P, w) : P.list, w) : '']);
       }
       defTemplate(337, 'word-flash-cards', 'Word flash cards (double-sided)', SPELL_CAT,
         'The word on the front and, behind it, its meaning, the word in cursive, or lines to write a sentence. Pages alternate front and back, mirrored so each back lands behind its front: print double-sided or copy 1-sided to 2-sided.',
-        SPELL_PARAMS.concat([pSel('wfBack', 'On the back', 'cursive', [['cursive', 'The word in cursive'], ['pairs', 'The meaning typed below (word: meaning)'], ['defs', 'Its meaning (Word Collections lists)'], ['lines', 'Lines to write a sentence'], ['blank', 'Nothing']]),
+        withMix({ wfBack: 'defs' }).concat([pSel('wfBack', 'On the back', 'cursive', [['cursive', 'The word in cursive'], ['pairs', 'The meaning typed below (word: meaning)'], ['defs', 'Its meaning (Word Collections lists)'], ['lines', 'Lines to write a sentence'], ['blank', 'Nothing']]),
           Object.assign(pText('wfText', 'Word: meaning (one per line)', 'friend: a person you like and trust\nlaugh: the sound you make when something is funny'), { multi: true, on: P => P.wfBack === 'pairs' }),
           pSel('wfFront', 'Front letters', 'hand', [['hand', 'Classroom printing'], ['type', 'Typeface']]), P_STYLE, C_STYLE, pSel('wfPer', 'Cards per page', '12', [['8', '8 (large)'], ['12', '12'], ['20', '20 (small)']]),
           pSel('wfFlip', 'Double-sided flip', 'long', [['long', 'Flip on the long edge'], ['short', 'Flip on the short edge']])]),

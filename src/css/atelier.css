@@ -165,7 +165,8 @@
     .door-home-intro, .door-home-note { font-size: 13px; color: rgba(243, 228, 195, 0.8); }
     .door-home-note { margin-top: 12px; font-size: 12px; color: rgba(243, 228, 195, 0.6); }
     .door-home-close { position: absolute; top: 10px; right: 10px; padding: 2px 9px; border-radius: 6px; }
-    .door-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 12px; margin-top: 14px; }
+    .door-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 12px; margin-top: 14px; }
+    @media (min-width: 900px) { .door-list { grid-template-columns: repeat(5, minmax(0, 1fr)); } .door-home-card { width: min(66rem, 96vw); } }
     .door-card { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 18px 12px; border-radius: 12px;
       border: 1px solid rgba(212, 172, 92, 0.45); background: linear-gradient(180deg, #4b3520 0%, #312113 100%); color: #f3e4c3; cursor: pointer; }
     .door-card:hover, .door-card.active { border-color: #e7c97c; background: linear-gradient(180deg, #5c4226 0%, #3a2816 100%); }

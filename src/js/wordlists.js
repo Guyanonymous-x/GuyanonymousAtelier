@@ -65,7 +65,7 @@
     if (typeof WORD_COLL !== 'undefined') WORD_LISTS.push(...WORD_COLL);
     // the headings of the word list menu
     const wordListGroup = id => (/^my:/.test(id) ? 'My lists' : /^sp-/.test(id) ? 'Spelling patterns' : /^wc-/.test(id) ? 'Word collections' : 'Sight words and spellers');
-    const wordCollDef = (P, w) => ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
+    const wordCollDef = (P, w) => P.list === 'mix' ? WORDMIX.def(P, w) : ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
     /**
      * V5.0: word lists for the French (Quebec) and Spanish (Latin American) versions of the word templates. These are
      * not official lists (not the Quebec ministry's Liste orthographique, nor any one country's list): they are common,
@@ -106,10 +106,11 @@
     // the word-list menu of a French or Spanish template (the list names are in that language, never translated)
     const wordListOpts = l => [['custom', 'My own words (type them below)']].concat((WORD_LISTS_OF[l] || WORD_LISTS).map(x => [x[0], x[1]]));
     if (typeof I18N !== 'undefined') I18N.keep(WORD_LISTS_FR.concat(WORD_LISTS_ES).map(x => x[1]));
-    const WORD_LIST_OPTS = [['custom', 'My own words (type them below)']].concat(WORD_LISTS.map(l => [l[0], l[1]]));
+    const WORD_LIST_OPTS = [['custom', 'My own words (type them below)'], ['mix', 'A mix: word collections and dictionary (choose below)']].concat(WORD_LISTS.map(l => [l[0], l[1]]));
     const WORD_PARAMS = [
       pSel('list', 'Word list', 'dolch-pp', WORD_LIST_OPTS),
       pText('words', 'My own words (commas or new lines)', 'cat, dog, sun, fish, tree'),
+      ...WORDMIX.params,
       // V6.1 (Dave, 17 December 2026: "allow users to remove words from a list if needed" / "choose the words that appear on it"):
       // a tick box for each word of a ready-made list; the words unticked are kept in P.skip and left off the sheet
       { k: 'skip', label: 'Choose the words (untick any to leave out)', type: 'wordpick', def: '', words: P => wordsBase(P), on: P => P.list !== 'custom' },
@@ -120,7 +121,7 @@
     ];
     // the words of the chosen list, in the list's own order, before any are left out, sorted or cut
     function wordsBase(P) {
-      return P.list === 'custom' ? String(P.words || '').split(/[,\n;]+/).map(s => s.trim()).filter(Boolean) : /^my:/.test(P.list || '') ? storedWords(P.list) : ((ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[2]).slice();
+      return P.list === 'mix' ? WORDMIX.words(P) : P.list === 'custom' ? String(P.words || '').split(/[,\n;]+/).map(s => s.trim()).filter(Boolean) : /^my:/.test(P.list || '') ? storedWords(P.list) : ((ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[2]).slice();
     }
     function wordsFor(P) {
       let w = wordsBase(P);
@@ -135,6 +136,6 @@
       const asIs = P.list === 'custom' || /^my:/.test(P.list || '') || /^h\d{4}-/.test(P.list || '');
       return langNow() === 'en' && !asIs ? w : I18N.mark(w);
     }
-    function wordListName(P) { if (/^my:/.test(P.list || '')) { const l = storedList('words', P.list); return l ? l.name : 'Word list'; } if (P.list === 'custom') return 'Word list'; let nm = (ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[1];
+    function wordListName(P) { if (/^my:/.test(P.list || '')) { const l = storedList('words', P.list); return l ? l.name : 'Word list'; } if (P.list === 'custom' || P.list === 'mix') return 'Word list'; let nm = (ALL_WORD_LISTS.find(l => l[0] === P.list) || (WORD_LISTS_OF[langNow()] || WORD_LISTS)[0])[1];
       // a Word Collection's title may hold commas ("Snow, Ice and Winter"): drop only its last two parts, the tier and the count
       nm = /^wc-/.test(P.list || '') ? nm.split(', ').slice(0, -2).join(', ') : nm.replace(/,.*$/, '').replace(/ \(about.*$/, ''); return langNow() === 'en' ? nm : I18N.mark(nm); }
