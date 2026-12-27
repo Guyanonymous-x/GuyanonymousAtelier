@@ -10,10 +10,14 @@
     const REAL_STORE = (() => { try { return window.localStorage; } catch (e) { return null; } })();
     const STORE_CHOICE = (() => { try { return REAL_STORE ? REAL_STORE.getItem(STORE_FORGET_KEY) : null; } catch (e) { return null; } })();
     let STORE_FORGET = STORE_CHOICE !== '0';
-    // the atelier's own keys in a store (the switch left out)
+    // Language, large text and high contrast say nothing private (Dave: "should be optional, they're not a privacy risk"): with their own box
+    // ticked, as it is from the start, the browser keeps these three also when everything else is forgotten
+    const STORE_EASY_KEY = 'atelier-keep-easy', storeIsEasy = k => /^atelier-(lang|a11y-hc|a11y-big)$/.test(k);
+    let STORE_EASY = (() => { try { return !REAL_STORE || REAL_STORE.getItem(STORE_EASY_KEY) !== '0'; } catch (e) { return true; } })();
+    // the atelier's own keys in a store (the two switches left out)
     function storeKeys(st) {
       const out = [];
-      try { for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && k.indexOf('atelier-') === 0 && k !== STORE_FORGET_KEY) out.push(k); } } catch (e) { /* blocked */ }
+      try { for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && k.indexOf('atelier-') === 0 && k !== STORE_FORGET_KEY && k !== STORE_EASY_KEY) out.push(k); } } catch (e) { /* blocked */ }
       return out;
     }
     const MEM_STORE = (() => {
@@ -21,7 +25,7 @@
       return { get length() { return kept.size; }, key: i => [...kept.keys()][i] ?? null, getItem: k => (kept.has(String(k)) ? kept.get(String(k)) : null), setItem(k, v) { kept.set(String(k), String(v)); }, removeItem(k) { kept.delete(String(k)); }, clear() { kept.clear(); } };
     })();
     function storeMove(from, to) { storeKeys(from).forEach(k => to.setItem(k, from.getItem(k))); storeWipe(from); }
-    function storeWipe(st) { storeKeys(st).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } }); }
+    function storeWipe(st) { storeKeys(st).filter(k => st !== REAL_STORE || !STORE_EASY || !storeIsEasy(k)).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } }); }
     // Kept by an earlier version, and the person has not chosen yet: it is open in this visit, and stays in the browser until they choose (notice.js)
     let STORE_OLD = false;
     let FOLDER = null;           // the folder the person chose for saving, made in folder.js
@@ -31,7 +35,7 @@
       const now = () => (STORE_FORGET || !REAL_STORE ? MEM_STORE : REAL_STORE);
       const store = {
         get length() { return now().length; }, key: i => now().key(i), getItem: k => now().getItem(k), clear() { now().clear(); },
-        setItem(k, v) { const was = now().getItem(k); now().setItem(k, v); if (was !== String(v)) storeTouched(String(k)); },
+        setItem(k, v) { const was = now().getItem(k); now().setItem(k, v); if (STORE_FORGET && STORE_EASY && REAL_STORE && storeIsEasy(String(k))) { try { REAL_STORE.setItem(k, v); } catch (e) { /* full or blocked */ } } if (was !== String(v)) storeTouched(String(k)); },
         removeItem(k) { const was = now().getItem(k); now().removeItem(k); if (was !== null) storeTouched(String(k)); }
       };
       Object.defineProperty(window, 'localStorage', { configurable: true, get: () => store });
@@ -40,8 +44,8 @@
     if (STORE_FORGET && REAL_STORE) {
       // earlier versions put it in the session store when the switch was on
       try { if (STORE_SHIMMED && STORE_CHOICE === '1') storeMove(window.sessionStorage, MEM_STORE); } catch (e) { /* ignore */ }
-      if (STORE_CHOICE === null) STORE_OLD = storeKeys(REAL_STORE).length > 0;
-      if (STORE_OLD && STORE_SHIMMED) storeKeys(REAL_STORE).forEach(k => MEM_STORE.setItem(k, REAL_STORE.getItem(k)));
+      if (STORE_CHOICE === null) STORE_OLD = storeKeys(REAL_STORE).some(k => !storeIsEasy(k));
+      if (STORE_SHIMMED) storeKeys(REAL_STORE).filter(k => STORE_OLD || STORE_EASY && storeIsEasy(k)).forEach(k => MEM_STORE.setItem(k, REAL_STORE.getItem(k)));
     }
     // where the store could not be swapped, what was kept is wiped when the window closes
     if (!STORE_SHIMMED && REAL_STORE) window.addEventListener('pagehide', ev => { if (!ev.persisted && STORE_FORGET && !STORE_OLD) storeWipe(REAL_STORE); });
@@ -63,9 +67,14 @@
       return n;
     }
     function storeSizeText(n) { return n ? (n < 1024 ? `${n} B` : (n < 1048576 ? `${I18N.num(Math.round(n / 102.4) / 10)} KB` : `${I18N.num(Math.round(n / 104857.6) / 10)} MB`)) : TX('nothing'); }
-    function storeClear(test) { storeStores().forEach(st => storeKeys(st).filter(test).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } })); }
+    function storeClear(test) { storeStores().forEach(st => storeKeys(st).filter(test).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } })); if (STORE_FORGET && REAL_STORE && test('atelier-lang')) storeKeys(REAL_STORE).filter(storeIsEasy).forEach(k => REAL_STORE.removeItem(k)); }
     // starts the atelier afresh after a clear, so nothing still in memory is written back
     function storeRestart() { STORE_CHANGED = false; if (FOLDER) FOLDER.leave(); location.reload(); }
+    function storeSetEasy(on) {
+      STORE_EASY = on;
+      try { if (REAL_STORE) { REAL_STORE.setItem(STORE_EASY_KEY, on ? '1' : '0'); if (STORE_FORGET) ['atelier-lang', 'atelier-a11y-hc', 'atelier-a11y-big'].forEach(k => { const v = MEM_STORE.getItem(k); if (on && v !== null) REAL_STORE.setItem(k, v); else if (!on) REAL_STORE.removeItem(k); }); } } catch (e) { /* full or blocked */ }
+      renderStoreWindow();
+    }
     // The switch, at once and without starting again: what is kept moves from the browser to the computer's memory, or back
     function storeSetForget(on) {
       try {
@@ -96,8 +105,9 @@
         row.append(txt, b); list.appendChild(row);
       });
       const sw = document.getElementById('store-forget'); if (sw) sw.checked = STORE_FORGET;
+      const easy = document.getElementById('store-easy'); if (easy) { easy.checked = STORE_EASY || !STORE_FORGET; easy.disabled = !STORE_FORGET; }
       const st = document.getElementById('store-forget-state');
-      if (st) st.textContent = STORE_FORGET ? TX('On: everything is forgotten when you close or reload the app.') : TX('Off: this browser saves what you type automatically. Everyone who uses it on this computer can read it.');
+      if (st) st.textContent = STORE_FORGET ? TX('On: what you type and make is forgotten when you close or reload the app.') : TX('Off: this browser saves what you type automatically. Everyone who uses it on this computer can read it.');
       const b = document.getElementById('store-btn');
       if (b) { b.classList.toggle('active', !STORE_FORGET); b.title = TX(STORE_FORGET ? 'What the app keeps, saving to a folder, and clearing' : 'This browser saves what you type automatically. Click to see it, clear it or stop it.'); }
       if (FOLDER) FOLDER.showWindow();
@@ -120,6 +130,7 @@
         if (!window.confirm(TX(msg))) { e.target.checked = !on; return; }
         storeSetForget(on);
       });
+      document.getElementById('store-easy')?.addEventListener('change', e => storeSetEasy(e.target.checked));
       document.getElementById('store-clear-all')?.addEventListener('click', () => {
         if (!window.confirm(TX('Clear everything the atelier keeps in this browser: settings, lists, favourites, notes and choices? This cannot be undone. Files you saved are not touched. The atelier then starts afresh.'))) return;
         storeClear(() => true); storeRestart();

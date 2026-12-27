@@ -528,7 +528,11 @@
       return meta.steps.map((s, i) => withStep(meta, i, () => recordPage(meta, i, opts)));
     }
 
+    // V11.5: into the folder the person chose, when that is ticked (folder.js); else as the browser does it
     function triggerBlobDownload(blob, filename) {
+      if (FOLDER && FOLDER.takesFiles()) FOLDER.saveFile(blob, filename).then(done => { if (!done) browserDownload(blob, filename); }); else browserDownload(blob, filename);
+    }
+    function browserDownload(blob, filename) {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;

@@ -80,8 +80,7 @@
 
     /* ---------- the My lists dialog ---------- */
     function downloadText(name, text, type) {
-      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: type || 'application/json' })); a.download = name;
-      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      triggerBlobDownload(new Blob([text], { type: type || 'application/json' }), name);
     }
     function openListsDialog(kind, useParam) {
       kind = kind === 'words' ? 'words' : 'names';

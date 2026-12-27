@@ -25,8 +25,9 @@
         if (!second) return leave();
         ok.closest('.notice-card').remove(); second.classList.remove('hidden'); second.prepend(langs);
         box.setAttribute('aria-labelledby', 'notice-store-title'); box.setAttribute('aria-describedby', 'notice-store-text'); box.scrollTop = 0;
-        by('notice-forget').checked = STORE_FORGET; by('notice-forget-row').classList.toggle('hidden', STORE_OLD); by('notice-store-ok').classList.toggle('hidden', STORE_OLD); by('notice-old').classList.toggle('hidden', !STORE_OLD);
-        const choose = on => { storeSetForget(on); leave(); };
+        const forget = by('notice-forget'), easy = by('notice-easy'), both = () => { easy.disabled = !STORE_OLD && !forget.checked; if (easy.disabled) easy.checked = true; }; easy.checked = STORE_EASY; forget.addEventListener('change', both);
+        forget.checked = STORE_FORGET; both(); by('notice-forget-row').classList.toggle('hidden', STORE_OLD); by('notice-store-ok').classList.toggle('hidden', STORE_OLD); by('notice-old').classList.toggle('hidden', !STORE_OLD);
+        const choose = on => { const keep = easy.checked; storeSetForget(on); storeSetEasy(keep); leave(); };
         by('notice-store-ok').addEventListener('click', () => choose(by('notice-forget').checked));
         by('notice-old-forget').addEventListener('click', () => choose(true)); by('notice-old-keep').addEventListener('click', () => choose(false));
         if (FOLDER) FOLDER.showNotice(by('notice-folder'));

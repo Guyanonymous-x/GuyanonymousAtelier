@@ -3,11 +3,12 @@
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
 ## Your privacy: the app now forgets what you type
-- The switch "Forget everything when I close the app" is now on from the start. Lists, notes, favourites, settings and your language are gone when you close or reload the app. Until now a browser kept them, and everyone who used it could read them.
+- The switch "Forget everything when I close the app" is now on from the start. Lists, notes, favourites and settings are gone when you close or reload the app. Until now a browser kept them, and everyone who used it could read them.
+- Your language, larger text and high contrast are not private. They have a box of their own, ticked from the start, and are remembered.
 - With the switch on, what you type is only in the computer's memory. Earlier versions of this switch used a store that the browser wrote to its files.
 - A second notice at each opening says what the app forgets, why, how to keep your work, and what the risk is if you turn the switch off.
 - Did an earlier version save things in your browser? The notice asks once whether to delete them or keep them. Nothing is deleted before you choose.
-- New: save to a folder that you choose, automatically. Every sheet has two boxes: save this page, or save every page in its section. Under "Stored here" there is a box for lists, notes, favourites, palettes, constructions and settings. All boxes start empty. This works in Chrome and Edge on a computer. In other browsers, use "Save settings".
+- New: save to a folder that you choose, automatically. Every sheet has two boxes: save this page, or save every page in its section. Under "Stored here" there is a box for lists, notes, favourites, palettes, constructions and settings. Two more boxes: remember which folder it is for the next visit, and put the files you save yourself (PDFs, pictures, settings) there too. All boxes start empty. This works in Chrome and Edge on a computer. In other browsers, use "Save settings".
 - The browser asks before you close the app with typed work that is saved nowhere.
 
 ## The LGBTQ+ sheets are normal web pages on screen

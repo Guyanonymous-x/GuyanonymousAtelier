@@ -2,7 +2,8 @@
      * V11.5: saving by itself to a folder the person chooses (Dave: "each page/option would also have a checkbox so that they can let one
      * type of page/template entries be saved locally and automatically - in a folder they choose", "template or section by section or both").
      * Every box starts empty. The folder gets a folder "Guy's Atelier" with one readable file for each page, one for each kind of thing
-     * (lists, notes, favourites...) and choices.json with the boxes that are ticked. The browser keeps only which folder it is. It is not
+     * (lists, notes, favourites...) and choices.json with the boxes that are ticked. With "Remember which folder" ticked the browser keeps
+     * which folder it is, nothing else; with "Put the files I save here too" PDFs, pictures and other files go there as well. It is not
      * opened by itself at the next visit: somebody else may be sitting there. Only Chrome and Edge let a page save to a folder.
      */
     FOLDER = (() => {
@@ -11,7 +12,7 @@
       // i18n-skip-end
       const KINDS = { lists: 1, favs: 1, notes: 1, palettes: 1, constructions: 1, settings: 1 };
       const picks = { pages: new Set(), sections: new Set(), kinds: new Set() }, last = new Map();
-      let handle = null, dir = null, timer = 0, busy = false, again = false, waiting = false, leaving = false, failed = false;
+      let handle = null, dir = null, timer = 0, busy = false, again = false, waiting = false, leaving = false, failed = false, remembered = false, files = false;
       const make = (tag, words, cls) => { const el = document.createElement(tag); if (words) el.textContent = TX(words); if (cls) el.className = cls; return el; };
       const button = (words, act) => { const el = make('button', words, 'brass-btn fav-panel-btn'); el.type = 'button'; el.addEventListener('click', act); return el; };
       const homeOf = id => (LIB.byTpl.get(id) || {}).section || null, tplOf = id => TEMPLATES.find(tpl => tpl.id === id);
@@ -23,7 +24,7 @@
         ask.onupgradeneeded = () => ask.result.createObjectStore('folder'); ask.onerror = () => stop(ask.error);
         ask.onsuccess = () => { const db = ask.result, task = db.transaction('folder', mode), got = act(task.objectStore('folder')); task.oncomplete = () => { db.close(); done(got.result); }; task.onerror = task.onabort = () => { db.close(); stop(task.error); }; };
       });
-      const known = can ? base('readonly', store => store.get('handle')).then(found => { if (found && !handle) { handle = found; show(); } }).catch(() => {}) : Promise.resolve();
+      const known = can ? base('readonly', store => store.get('handle')).then(found => { if (found && !handle) { handle = found; remembered = true; show(); } }).catch(() => {}) : Promise.resolve();
       const allowed = async () => await handle.queryPermission({ mode: 'readwrite' }) === 'granted' || await handle.requestPermission({ mode: 'readwrite' }) === 'granted';
 
       /* ----- files ----- */
@@ -42,7 +43,7 @@
         if (!dir) return; if (busy) { again = true; return; } busy = true;
         try {
           do {
-            again = false; const jobs = [['choices.json', { app: APP, pages: [...picks.pages], sections: [...picks.sections], kinds: [...picks.kinds] }]];
+            again = false; const jobs = [['choices.json', { app: APP, pages: [...picks.pages], sections: [...picks.sections], kinds: [...picks.kinds], files }]];
             wanted().forEach(id => jobs.push([pageFile(id), pageData(id) || (last.has(pageFile(id)) ? { app: APP, page: id, vals: {}, typed: {} } : null)]));
             picks.kinds.forEach(id => jobs.push([kindFile(id), kindData(id) || (last.has(kindFile(id)) ? { app: APP, kind: id, data: {} } : null)]));
             for (const [name, data] of jobs) { if (!data) continue; const text = JSON.stringify(data, null, 1); if (last.get(name) === text) continue; await write(name, text); last.set(name, text); }
@@ -51,7 +52,7 @@
         } catch (fault) { console.error(fault); if (!failed) showToast('Could not save to your folder. Is it still there? Save your work to a file.'); failed = true; }
         busy = false; show();
       }
-      function touch() { if (!dir || !(picks.pages.size || picks.sections.size || picks.kinds.size)) return; waiting = true; clearTimeout(timer); timer = setTimeout(save, 900); }
+      function touch(now) { if (!dir || !(now || picks.pages.size || picks.sections.size || picks.kinds.size)) return; waiting = true; clearTimeout(timer); timer = setTimeout(save, 900); }
 
       /* ----- reading back ----- */
       function takePage(data) {
@@ -83,7 +84,7 @@
       // the settings of everything first, then the pages on top of them
       function take(list) { [...list].sort((one, two) => (two.kind === 'settings') - (one.kind === 'settings')).forEach(data => { try { if (data.page) takePage(data); else takeKind(data); } catch (fault) { console.error(fault); } }); STORE_CHANGED = false; fresh(); }
       function fresh() { sheetWebKey = ''; if (state.mode === 'paper') buildPaperControls(); renderCatalogList(); requestRedraw(); renderStoreWindow(); }
-      const clean = choice => ({ pages: [].concat((choice && choice.pages) || []).filter(tplOf), sections: [].concat((choice && choice.sections) || []).filter(id => LIB.sections.some(one => one.id === id)), kinds: [].concat((choice && choice.kinds) || []).filter(id => KINDS[id]) });
+      const clean = choice => ({ pages: [].concat((choice && choice.pages) || []).filter(tplOf), sections: [].concat((choice && choice.sections) || []).filter(id => LIB.sections.some(one => one.id === id)), kinds: [].concat((choice && choice.kinds) || []).filter(id => KINDS[id]), files: !!(choice && choice.files) });
 
       /* ----- opening, choosing and leaving a folder ----- */
       // Opens the folder. What it holds for its ticked boxes is opened too, after a question when something is on screen already
@@ -94,14 +95,23 @@
           dir = await handle.getDirectoryHandle(IN, { create: true }); last.clear();
           const choice = clean(await read('choices.json')), list = await saved(choice);
           if (list.length && ask && !window.confirm(TX('This folder already holds saved work. Open it now? It replaces what you typed on the same pages in this visit.'))) { [handle, dir] = before; show(); return false; }
-          Object.keys(picks).forEach(kind => choice[kind].forEach(id => picks[kind].add(id))); take(list);
-          await base('readwrite', store => store.put(handle, 'handle')).catch(() => {}); touch(); show(); return true;
+          Object.keys(picks).forEach(kind => choice[kind].forEach(id => picks[kind].add(id))); files = files || choice.files; take(list); if (remembered) await remember(true); touch(); show(); return true;
         } catch (fault) { console.error(fault); [handle, dir] = before; showToast('Could not open that folder. Choose another one.'); show(); return false; }
+      }
+      async function remember(on) { remembered = on; await base('readwrite', store => (on ? store.put(handle, 'handle') : store.delete('handle'))).catch(() => { remembered = false; showToast('This browser cannot remember the folder. Choose it again next time.'); }); show(); }
+      /* ----- files the person saves: PDFs, pictures, settings... They go into the chosen folder itself, never over another file ----- */
+      const takesFiles = () => files && !!dir;
+      async function saveFile(blob, name) {
+        try {
+          const plain = String(name).replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-'), at = plain.search(/(\.atelier)?\.[^.]+$/), stem = at > 0 ? plain.slice(0, at) : plain, tail = at > 0 ? plain.slice(at) : ''; let now = plain;
+          for (let turn = 2; ; turn++) { try { await handle.getFileHandle(now); } catch (fault) { if (fault.name === GONE) break; throw fault; } now = `${stem} (${turn})${tail}`; }
+          const out = await (await handle.getFileHandle(now, { create: true })).createWritable(); await out.write(blob); await out.close(); showToast(TX('Saved in your folder “{1}”: {2}', handle.name, now)); return true;
+        } catch (fault) { console.error(fault); return false; }
       }
       async function choose() { let found; try { found = await window.showDirectoryPicker({ id: 'atelier', mode: 'readwrite' }); } catch (fault) { return false; } return open(found, true); }
       async function forget() {
         if (!window.confirm(TX('Forget this folder? Nothing more is saved in it. The files in it stay until you delete them.'))) return;
-        clearTimeout(timer); await save(); handle = dir = null; waiting = false; last.clear(); Object.values(picks).forEach(set => set.clear()); await base('readwrite', store => store.delete('handle')).catch(() => {}); fresh();
+        clearTimeout(timer); await save(); handle = dir = null; waiting = remembered = files = false; last.clear(); Object.values(picks).forEach(set => set.clear()); await base('readwrite', store => store.delete('handle')).catch(() => {}); fresh();
       }
       async function pick(kind, id, on) {
         if (!on) { picks[kind].delete(id); if (dir) { waiting = true; await save(); } fresh(); showToast('Nothing more is saved from here. The file stays in your folder until you delete it.'); return; }
@@ -119,6 +129,8 @@
       function fill(el) {
         el.innerHTML = ''; const line = make('p', '', 'folder-line'); line.dataset.notr = ''; line.textContent = word(); el.append(line);
         if (handle && !dir) el.append(button('Open the folder', () => open(handle, false)));
+        if (dir) el.append(tick(TX('Remember which folder this is for my next visit'), remembered, remember), tick(TX('Put the files I save here too (PDFs, pictures, settings)'), files, on => { files = on; touch(true); show(); }));
+        if (!handle && el.dataset.whole) el.append(button('Choose a folder', choose));
         if (handle && el.dataset.whole) el.append(button('Choose another folder', choose), button('Forget this folder', forget));
       }
       const stateLine = whole => { const el = make('div', '', 'folder-state'); if (whole) el.dataset.whole = '1'; states.add(el); fill(el); return el; };
@@ -150,5 +162,5 @@
         return [...new Set([...Object.keys(state.paper.vals), ...Object.keys(REF11.typed)])].some(id => tplOf(id) && words(id) && !(dir && (isPicked(id) || picks.kinds.has('settings') && !Object.values(REF11.typed[id] || {}).some(Boolean))));
       }
       window.addEventListener('beforeunload', ev => { if (!leaving && loose()) { ev.preventDefault(); ev.returnValue = ''; } });
-      return { touch, pageRow, kindTick, showWindow, showNotice, loose, leave() { leaving = true; }, picks, open, pageData };
+      return { touch, takesFiles, saveFile, pageRow, kindTick, showWindow, showNotice, loose, leave() { leaving = true; }, picks, open, pageData };
     })();

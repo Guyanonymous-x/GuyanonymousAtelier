@@ -110,7 +110,7 @@
         });
         body.querySelector('[data-print3d]').addEventListener('click', () => { close(); p3dAsked = p5View(st.key, SOLID3D.find(one => one[0] === st.key)[1]); try { openMakeDialog(); } finally { p3dAsked = null; } });
         body.querySelector('[data-png]').addEventListener('click', () => {
-          cv.toBlob(b => { if (!b) return; const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `atelier-3d-${st.key}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); });
+          cv.toBlob(b => { if (b) triggerBlobDownload(b, `atelier-3d-${st.key}.png`); });
         });
         const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; if (reduce) { st.spin = false; body.querySelector('input[data-k="spin"]').checked = false; }
         const frame = now => {
