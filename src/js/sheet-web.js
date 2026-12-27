@@ -35,6 +35,8 @@
           const total = shares.reduce((sum, one) => sum + one, 0), o = more || {}, table = make('table', make('colgroup', shares.map(one => { const col = make('col'); col.style.width = one / total * 100 + '%'; return col; })));
           if (heads) table.append(make('thead', make('tr', heads.map(head => make('th', words(head))))));
           table.append(make('tbody', rows.map((row, at) => make('tr', row.map((cell, spot) => make('td', REF11.toWrite(rows, spot) ? blank(blankOf('cell', row[0], spot), 2, [tell(String(row[0])), heads && tell(heads[spot])].filter(Boolean).join(' ').replace(/\*\*/g, '')) : lines(cell, o.links && o.linkAt.includes(spot) ? o.links[at] : ''), o.bold !== false && !spot ? 'sw-first' : ''))))));
+          // on a phone each row becomes a small card, and each cell says which column it is from (atelier.css)
+          if (heads) { const names = [...table.querySelectorAll('th')].map(one => one.textContent); [...table.tBodies[0].rows].forEach(row => [...row.children].forEach((cell, spot) => { if (names[spot] && !cell.classList.contains('sw-first')) cell.dataset.head = names[spot]; })); }
           return table;
         },
         // cards that are all the same (to cut out) are shown once
