@@ -4,10 +4,10 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
 ## New: Words, a section of its own
 - "Words" stands at the top of the library, next to School, Art & craft, Patterns, and Paper & everyday. It is in English.
-- A dictionary of lost, old and less used words, and 72 word collections: from castles, clouds and hockey to dances, old money, phobias and words for telling the future. Together they hold about 11,900 different words, each with its meaning, a sentence, how to say it and, where it is known, where it comes from. Type a word to find it, or choose a letter.
+- A dictionary of lost, old and less used words, and 74 word collections: from castles, clouds and hockey to dances, old money, phobias and words for telling the future. Together they hold about 12,200 different words, each with its meaning, a sentence, how to say it and, where it is known, where it comes from. Type a word to find it, or choose a letter.
 - Every word has a grade: the lowest grade that it suits, by what it means and not by how long it is. The grades are a guide. Read a list before you hand it out.
-- The full version is for everyone (sheets 1300 to 1372). Words about sex, drugs and violence are marked "Probably Not for the Classroom", and one box takes them off the page.
-- The K to 12 version is in School (sheets 1177 to 1247). The marked words are not in it, it is sorted by grade, you can stop at a grade, and each collection has a practice page with answers. Two collections, on killing and on drinks and parties, are only in the full version.
+- The full version is for everyone (sheets 1300 to 1374). Words about sex, drugs and violence are marked "Probably Not for the Classroom", and one box takes them off the page.
+- The K to 12 version is in School (sheets 1177 to 1247). The marked words are not in it, it is sorted by grade, you can stop at a grade, and each collection has a practice page with answers. Four collections are only in the full version: words for killing, drinks and parties, weddings and marriage, and Canadian insults.
 - The word puzzles, word games and word makers are in Words too. For any of them you can tick collections and letters of the dictionary, in any mix, and say for which grades and how many words.
 
 ## New: say what you really mean (sheets 1430 to 1468)

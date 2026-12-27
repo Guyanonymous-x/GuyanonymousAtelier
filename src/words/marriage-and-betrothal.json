@@ -1,0 +1,3943 @@
+{
+ "id": "marriage-and-betrothal",
+ "title": "Weddings, Marriage and Betrothal",
+ "shelf": "G",
+ "fullOnly": true,
+ "inspiredBy": "our own",
+ "intro": "From the first shy question to the golden wedding, here are words for asking, promising, marrying and staying married, and also for parting. Customs from many families and countries are here, next to old laws that we are glad to be rid of. Some words are used only in one region, and some have been lost for centuries: the notes tell you which.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "wedding",
+    "pos": "noun",
+    "def": "The day when two people marry, and the party that goes with it.",
+    "ex": "It rained on the wedding, and nobody minded.",
+    "say": "",
+    "note": "In Old English it meant the promise to marry, not the party.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bride",
+    "pos": "noun",
+    "def": "A woman who is getting married today or very soon.",
+    "ex": "The bride danced in her running shoes.",
+    "say": "",
+    "note": "A very old word: it was already in Old English.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "groom",
+    "pos": "noun",
+    "def": "A man who is getting married today or very soon.",
+    "ex": "The groom cried more than the baby did.",
+    "say": "",
+    "note": "Short for bridegroom.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "marry",
+    "pos": "verb",
+    "def": "To become someone's husband or wife.",
+    "ex": "My uncles will marry on the beach.",
+    "say": "MAIR-ee",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "husband",
+    "pos": "noun",
+    "def": "The man someone is married to.",
+    "ex": "Her husband cuts her hair in the kitchen.",
+    "say": "HUZ-bund",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wife",
+    "pos": "noun",
+    "def": "The woman someone is married to.",
+    "ex": "His wife can whistle louder than the train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ring",
+    "pos": "noun",
+    "def": "A round band for the finger. It can show that you are married.",
+    "ex": "The ring was too tight, so they used butter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flower girl",
+    "pos": "noun",
+    "def": "A child who walks ahead of the bride and drops petals.",
+    "ex": "The flower girl sat down halfway and had a rest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ring bearer",
+    "pos": "noun",
+    "def": "A child who carries the rings at a wedding.",
+    "ex": "The ring bearer kept both rings in his mitten.",
+    "say": "RING BAIR-er",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "veil",
+    "pos": "noun",
+    "def": "A thin, light cloth that hangs over a bride's hair or face.",
+    "ex": "The wind took her veil over the fence.",
+    "say": "VAYL",
+    "note": "From the Latin word for a cloth, a curtain or a sail.",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wedding dress",
+    "pos": "noun",
+    "def": "The dress a bride wears on her wedding day.",
+    "ex": "Her wedding dress has pockets.",
+    "say": "",
+    "note": "White is common in Canada. In many families from China and India, red is the lucky colour.",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wedding cake",
+    "pos": "noun",
+    "def": "The big cake that a couple cut together at their wedding.",
+    "ex": "A mouse got to the wedding cake before we did.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bouquet",
+    "pos": "noun",
+    "def": "A bunch of flowers, cut and tied together.",
+    "ex": "She made her own bouquet from lilacs and mint.",
+    "say": "boo-KAY",
+    "note": "From French. Some brides throw it over a shoulder, and whoever catches it is said to be the next to marry.",
+    "themes": [
+     "weddings",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "confetti",
+    "pos": "noun",
+    "def": "Tiny bits of coloured paper thrown at a happy party.",
+    "ex": "We found confetti in Grandpa's ears the next day.",
+    "say": "kun-FET-ee",
+    "note": "From the Italian word for sugared almonds, which used to be thrown instead.",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 2
+   },
+   {
+    "w": "I do",
+    "pos": "phrase",
+    "def": "The two small words that many couples say when they are asked if they will marry each other.",
+    "ex": "He said \"I do\" before anybody had asked.",
+    "say": "",
+    "note": "Canadian couples often have to say other words as well. The law in each province decides which.",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "just married",
+    "pos": "phrase",
+    "def": "Married a moment ago. People write it on the back of the couple's car.",
+    "ex": "The tractor had a sign that said \"Just Married\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wed",
+    "pos": "verb",
+    "def": "A short, old word for marry.",
+    "ex": "They wed in a snowstorm with one guest and a dog.",
+    "say": "",
+    "note": "It first meant to promise.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "invitation",
+    "pos": "noun",
+    "ex": "The invitation said to bring a sweater and a spoon.",
+    "say": "in-vih-TAY-shun",
+    "note": "",
+    "themes": [
+     "weddings",
+     "writing"
+    ],
+    "g": 2,
+    "def": "A card or message that asks you to come."
+   },
+   {
+    "w": "toast",
+    "pos": "noun",
+    "ex": "Her toast lasted twenty minutes, and the soup went cold.",
+    "say": "",
+    "note": "Long ago, people put a piece of spiced toast in the drink.",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 2,
+    "def": "A few kind words before everybody lifts a glass and drinks."
+   },
+   {
+    "w": "first dance",
+    "pos": "noun",
+    "ex": "For their first dance they chose a polka.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "dance"
+    ],
+    "g": 2,
+    "def": "The dance that the couple have on their own at the start of the dancing."
+   },
+   {
+    "w": "couple",
+    "pos": "noun",
+    "ex": "The couple at table six have not stopped laughing.",
+    "say": "KUP-ul",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2,
+    "def": "Two people who are together."
+   }
+  ],
+  "stretch": [
+   {
+    "w": "marriage",
+    "pos": "noun",
+    "def": "The life that two people promise to share, and the law's record of it.",
+    "ex": "Theirs is a marriage of tea, jokes and lost keys.",
+    "say": "MAIR-ij",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 3
+   },
+   {
+    "w": "engaged",
+    "pos": "adjective",
+    "def": "Having promised to marry someone.",
+    "ex": "They got engaged in the lineup for the ferry.",
+    "say": "en-GAYJD",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "engagement",
+    "pos": "noun",
+    "def": "The promise to marry, and the time between the promise and the wedding.",
+    "ex": "Their engagement lasted nine years, because they were busy.",
+    "say": "en-GAYJ-munt",
+    "note": "",
+    "themes": [
+     "weddings",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "engagement ring",
+    "pos": "noun",
+    "def": "A ring given with a promise to marry.",
+    "ex": "She hid the engagement ring in a tin of tea.",
+    "say": "",
+    "note": "Diamonds became the usual stone only after years of advertising by a diamond company, starting in 1939.",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "propose",
+    "pos": "verb",
+    "def": "To ask someone to marry you.",
+    "ex": "She plans to propose at half time.",
+    "say": "pruh-POHZ",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pop the question",
+    "pos": "phrase",
+    "def": "To ask someone to marry you.",
+    "ex": "He waited until the dishes were done to pop the question.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fiancé",
+    "pos": "noun",
+    "def": "The man someone is engaged to.",
+    "ex": "Her fiancé is learning to say thank you in Greek.",
+    "say": "fee-ahn-SAY",
+    "note": "French, and related to an old word for trust.",
+    "themes": [
+     "weddings",
+     "people",
+     "French"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fiancée",
+    "pos": "noun",
+    "def": "The woman someone is engaged to.",
+    "ex": "My sister brought her fiancée home for Thanksgiving.",
+    "say": "fee-ahn-SAY",
+    "note": "The extra e is for a woman. Both words sound the same.",
+    "themes": [
+     "weddings",
+     "people",
+     "French"
+    ],
+    "g": 4
+   },
+   {
+    "w": "best man",
+    "pos": "noun",
+    "def": "The friend or brother who stands beside the groom, looks after the rings and gives a speech.",
+    "ex": "The best man had written his speech on his hand.",
+    "say": "",
+    "note": "The name was first written down in Scotland in the 1700s. Today the best man may well be a woman.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "maid of honour",
+    "pos": "noun",
+    "def": "The bride's chief helper on the day.",
+    "ex": "The maid of honour carried safety pins, tape and a sandwich.",
+    "say": "MAYD uv ON-er",
+    "note": "A married woman in this job is called a matron of honour, and a man can be a man of honour.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bridesmaid",
+    "pos": "noun",
+    "def": "A friend or relative who stands with the bride and helps her.",
+    "ex": "One bridesmaid held the flowers and the other held the baby.",
+    "say": "BRYDZ-mayd",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "groomsman",
+    "pos": "noun",
+    "def": "A friend or relative who stands with the groom.",
+    "ex": "Every groomsman wore odd socks on purpose.",
+    "say": "GROOMZ-mun",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "usher",
+    "pos": "noun",
+    "def": "A person who shows wedding guests to their seats.",
+    "ex": "The usher asked, \"Bride's side or groom's side?\"",
+    "say": "USH-er",
+    "note": "From a Latin word for the person at the door.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wedding party",
+    "pos": "noun",
+    "def": "The couple and the friends who stand up with them.",
+    "ex": "The whole wedding party got stuck in the elevator.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aisle",
+    "pos": "noun",
+    "def": "The path between the rows of seats.",
+    "ex": "Her grandmother walked her down the aisle.",
+    "say": "EYEL (the s is silent)",
+    "note": "From the Latin word for wing.",
+    "themes": [
+     "weddings",
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "altar",
+    "pos": "noun",
+    "def": "The holy table at the front of a church.",
+    "ex": "They stood at the altar and tried not to giggle.",
+    "say": "AWL-ter",
+    "note": "Not to be mixed up with alter, to change, although marriage does that too.",
+    "themes": [
+     "weddings",
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vow",
+    "pos": "noun",
+    "def": "A promise made with all your heart.",
+    "ex": "In his vow he promised to laugh at her puns.",
+    "say": "VOW (rhymes with now)",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "officiant",
+    "pos": "noun",
+    "def": "The person who leads the wedding and makes sure it counts.",
+    "ex": "Our officiant was a retired bus driver with a lovely voice.",
+    "say": "uh-FISH-ee-unt",
+    "note": "It may be a priest, a rabbi, an imam, a judge or another person whom the law allows.",
+    "themes": [
+     "weddings",
+     "people",
+     "law"
+    ],
+    "g": 6
+   },
+   {
+    "w": "marriage commissioner",
+    "pos": "noun",
+    "def": "In most of Canada, a person the government names to lead weddings that are not religious.",
+    "ex": "The marriage commissioner came by bicycle.",
+    "say": "MAIR-ij kuh-MISH-uh-ner",
+    "note": "A Canadian term. Some provinces, such as Ontario and Quebec, use other names and rules.",
+    "themes": [
+     "weddings",
+     "jobs",
+     "law",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "marriage licence",
+    "pos": "noun",
+    "def": "The paper that says two people are allowed to marry.",
+    "ex": "They left the marriage licence on top of the fridge.",
+    "say": "MAIR-ij LY-suns",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 6
+   },
+   {
+    "w": "boutonniere",
+    "pos": "noun",
+    "def": "A flower worn on a jacket.",
+    "ex": "His boutonniere was a sprig of cedar.",
+    "say": "boo-tun-NEER",
+    "note": "From the French word for buttonhole. In Britain it is simply called a buttonhole.",
+    "themes": [
+     "weddings",
+     "clothing",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "garter",
+    "pos": "noun",
+    "def": "A stretchy band worn around the leg, once needed to hold up a stocking.",
+    "ex": "Her blue garter came from her grandmother.",
+    "say": "GAR-ter",
+    "note": "At some weddings the groom takes it off and throws it to the single men. Plenty of couples are happy to skip that part.",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "something borrowed",
+    "pos": "phrase",
+    "def": "One of the four things that a rhyme tells a bride to have for luck: something old, something new, something borrowed, something blue.",
+    "ex": "The something borrowed was her brother's watch.",
+    "say": "",
+    "note": "The rhyme was in print in England by the 1870s.",
+    "themes": [
+     "weddings",
+     "luck",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wedding march",
+    "pos": "noun",
+    "def": "A grand, steady tune for walking in or out at a wedding.",
+    "ex": "The organist knew only half of the wedding march.",
+    "say": "",
+    "note": "The two most famous ones are by Felix Mendelssohn (1842) and Richard Wagner (1850).",
+    "themes": [
+     "weddings",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reception",
+    "pos": "noun",
+    "def": "The party after the ceremony, with food, speeches and dancing.",
+    "ex": "The reception was in the curling club.",
+    "say": "rih-SEP-shun",
+    "note": "",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 4
+   },
+   {
+    "w": "receiving line",
+    "pos": "noun",
+    "def": "The couple and their parents in a row, shaking hands with every guest.",
+    "ex": "By the end of the receiving line her hand was numb.",
+    "say": "rih-SEE-ving LYN",
+    "note": "",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bonbonniere",
+    "pos": "noun",
+    "def": "A small box or bag of sweets given to each guest, above all at Italian weddings.",
+    "ex": "I saved my bonbonniere for the bus ride home.",
+    "say": "bon-bon-YAIR",
+    "note": "From the French word for candy. The Italian kind often holds five sugared almonds: for health, wealth, happiness, children and a long life.",
+    "themes": [
+     "weddings",
+     "food",
+     "Italy"
+    ],
+    "g": 6
+   },
+   {
+    "w": "croquembouche",
+    "pos": "noun",
+    "def": "A tall French tower of cream puffs held together with caramel, often made for a wedding.",
+    "ex": "It took two people to carry the croquembouche.",
+    "say": "krok-om-BOOSH",
+    "note": "French for it crunches in the mouth.",
+    "themes": [
+     "weddings",
+     "food",
+     "France"
+    ],
+    "g": 6
+   },
+   {
+    "w": "korovai",
+    "pos": "noun",
+    "def": "A round Ukrainian wedding bread, covered with birds, leaves and braids made of dough.",
+    "ex": "Two small dough birds sit on top of the korovai.",
+    "say": "kor-oh-VY",
+    "note": "The two birds stand for the couple. Ukrainian families in Canada bake it too.",
+    "themes": [
+     "weddings",
+     "food",
+     "Ukraine",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "money dance",
+    "pos": "noun",
+    "def": "A dance in which guests pay, or pin on some money, for a turn with the bride or groom.",
+    "ex": "He paid five dollars for the money dance and stepped on her toes.",
+    "say": "",
+    "note": "Known in many places, among them Poland, Ukraine, Nigeria and the Philippines. It is not every family's custom.",
+    "themes": [
+     "weddings",
+     "dance",
+     "money"
+    ],
+    "g": 6
+   },
+   {
+    "w": "white wedding",
+    "pos": "noun",
+    "def": "A formal wedding with a white dress.",
+    "ex": "She had a white wedding, down to the white rubber boots.",
+    "say": "",
+    "note": "Queen Victoria wore white in 1840 and made it the fashion. She was not the first bride to do so.",
+    "themes": [
+     "weddings",
+     "clothing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "elope",
+    "pos": "verb",
+    "def": "To slip away and marry without telling the family.",
+    "ex": "They wanted to elope, but the dog barked.",
+    "say": "ih-LOHP",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "honeymoon",
+    "pos": "noun",
+    "def": "The holiday two people take together after they marry.",
+    "ex": "They spent the honeymoon in a tent with a leak.",
+    "say": "HUN-ee-moon",
+    "note": "From the 1500s. The first weeks are sweet like honey, and like the moon they do not stay full. The story about a month of drinking mead (honey wine) has no good proof.",
+    "themes": [
+     "weddings",
+     "travel"
+    ],
+    "g": 4
+   },
+   {
+    "w": "newlywed",
+    "pos": "noun",
+    "def": "A person who has just married.",
+    "ex": "Each newlywed thought the other knew how to cook.",
+    "say": "NOO-lee-wed",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "anniversary",
+    "pos": "noun",
+    "def": "The date of the wedding, every year after.",
+    "ex": "They forget their anniversary every year, both of them.",
+    "say": "an-ih-VUR-suh-ree",
+    "note": "",
+    "themes": [
+     "weddings",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "golden wedding",
+    "pos": "noun",
+    "def": "The day when a couple have been married for 50 years.",
+    "ex": "At their golden wedding they danced to the same song.",
+    "say": "",
+    "note": "Silver is for 25 years and diamond, today, most often for 60.",
+    "themes": [
+     "weddings",
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vow renewal",
+    "pos": "noun",
+    "def": "A small ceremony in which a married couple make their promises again.",
+    "ex": "For their vow renewal he finally wore a tie.",
+    "say": "VOW rih-NOO-ul",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "spouse",
+    "pos": "noun",
+    "def": "The person you are married to, man or woman.",
+    "ex": "The form asked for the name of my spouse.",
+    "say": "SPOWS",
+    "note": "From the Latin word for promise. Sponsor is a relative.",
+    "themes": [
+     "weddings",
+     "people",
+     "law"
+    ],
+    "g": 5
+   },
+   {
+    "w": "in-law",
+    "pos": "noun",
+    "def": "A relative who comes with the person you marry.",
+    "ex": "Every in-law had advice about the roof.",
+    "say": "IN-law",
+    "note": "",
+    "themes": [
+     "families",
+     "weddings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "same-sex marriage",
+    "pos": "noun",
+    "def": "The marriage of two men or two women.",
+    "ex": "Same-sex marriage is simply marriage, with the same papers and the same cake.",
+    "say": "",
+    "note": "It was legal first in Ontario, from June 10, 2003, and in all of Canada from July 20, 2005.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "married name",
+    "pos": "noun",
+    "def": "A family name that a person takes from the person they marry.",
+    "ex": "Her married name has three more letters to spell.",
+    "say": "",
+    "note": "In Quebec, since 1981, a woman keeps her own family name when she marries.",
+    "themes": [
+     "weddings",
+     "names",
+     "law"
+    ],
+    "g": 5
+   },
+   {
+    "w": "double-barrelled name",
+    "pos": "noun",
+    "def": "A family name made of two names, often with a hyphen (a short line) between them.",
+    "ex": "Their double-barrelled name does not fit on the form.",
+    "say": "DUB-ul BAIR-uld NAYM",
+    "note": "A joke about a gun with two barrels.",
+    "themes": [
+     "weddings",
+     "names"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tie the knot",
+    "pos": "phrase",
+    "def": "To get married.",
+    "ex": "They want to tie the knot before the baby learns to walk.",
+    "say": "",
+    "note": "Hands or ribbons really are tied at some weddings, but nobody is sure that the saying comes from that.",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "get hitched",
+    "pos": "phrase",
+    "def": "To get married, in a playful way.",
+    "ex": "Let's get hitched on Friday and go bowling on Saturday.",
+    "say": "",
+    "note": "As a horse is hitched to a wagon.",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cold feet",
+    "pos": "noun (plural)",
+    "def": "A sudden fear just before something big, such as your own wedding.",
+    "ex": "He got cold feet, and then he got warm socks and married her.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "feelings",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "left at the altar",
+    "pos": "phrase",
+    "def": "Left alone on the wedding day because the other person did not come.",
+    "ex": "He was left at the altar, so his friends ate the cake with him.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "sadness",
+     "sayings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "better half",
+    "pos": "noun",
+    "def": "A joking name for your husband, wife or partner.",
+    "ex": "I'll have to ask my better half.",
+    "say": "",
+    "note": "An old Roman poet called his best friend half of his soul.",
+    "themes": [
+     "people",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bachelor",
+    "pos": "noun",
+    "def": "A man who is not married.",
+    "ex": "He is a happy bachelor with eleven clocks.",
+    "say": "BACH-uh-ler",
+    "note": "It once meant a young knight. In Canada it is also a one-room apartment.",
+    "themes": [
+     "people",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shower",
+    "pos": "noun",
+    "def": "A party before a wedding where friends give useful presents, such as pots and towels.",
+    "ex": "At the shower she got four toasters.",
+    "say": "SHOW-er (rhymes with flower)",
+    "note": "",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stag",
+    "pos": "noun",
+    "def": "In Canada and Britain, a party for a man who will soon marry. The guests are his friends.",
+    "ex": "His stag was a fishing trip, and nobody caught a thing.",
+    "say": "",
+    "note": "Also called a stag party. A stag is also a male deer.",
+    "themes": [
+     "weddings",
+     "parties",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stagette",
+    "pos": "noun",
+    "def": "A Canadian word for the party that friends give a woman who will soon marry.",
+    "ex": "For her stagette they rented a cottage and sang all night.",
+    "say": "stag-ET",
+    "note": "Made from stag. The word began in the United States, but today it is used almost only in Canada.",
+    "themes": [
+     "weddings",
+     "parties",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bachelorette party",
+    "pos": "noun",
+    "def": "A party that friends give a woman who will soon marry.",
+    "ex": "The bachelorette party ended with pancakes at dawn.",
+    "say": "bach-uh-ler-ET PAR-tee",
+    "note": "The usual name in the United States, and common in Canada too.",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hen party",
+    "pos": "noun",
+    "def": "The British word for a party that friends give a woman who will soon marry.",
+    "ex": "The hen party filled the whole train to Brighton.",
+    "say": "",
+    "note": "Also called a hen do or hen night. The men have a stag do.",
+    "themes": [
+     "weddings",
+     "parties",
+     "England"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rehearsal dinner",
+    "pos": "noun",
+    "def": "A meal the evening before the wedding, after everyone has practised where to stand.",
+    "ex": "At the rehearsal dinner the two families met at last.",
+    "say": "rih-HUR-sul DIN-er",
+    "note": "The custom comes from the United States.",
+    "themes": [
+     "weddings",
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wedding breakfast",
+    "pos": "noun",
+    "def": "A British name for the first meal of the married couple with their guests, at any time of day.",
+    "ex": "The wedding breakfast was served at five in the afternoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "food",
+     "England"
+    ],
+    "g": 6
+   },
+   {
+    "w": "divorce",
+    "pos": "noun",
+    "def": "The end of a marriage by law.",
+    "ex": "After the divorce they still shared the dog.",
+    "say": "dih-VORS",
+    "note": "From Latin words for turning apart. Before 1968, the rules were different in each part of Canada, and Quebec and Newfoundland had no divorce law at all.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "separation",
+    "pos": "noun",
+    "def": "Living apart although you are still married.",
+    "ex": "During the separation he learned to make lasagna.",
+    "say": "sep-uh-RAY-shun",
+    "note": "",
+    "themes": [
+     "law",
+     "families",
+     "sadness"
+    ],
+    "g": 5
+   },
+   {
+    "w": "widow",
+    "pos": "noun",
+    "def": "A woman whose husband or wife has died.",
+    "ex": "The widow kept his hat on the hook.",
+    "say": "WID-oh",
+    "note": "",
+    "themes": [
+     "people",
+     "sadness"
+    ],
+    "g": 5
+   },
+   {
+    "w": "widower",
+    "pos": "noun",
+    "def": "A man whose wife or husband has died.",
+    "ex": "The widower next door has started to sing again.",
+    "say": "WID-oh-er",
+    "note": "Usually the woman's word is made from the man's, as with host and hostess. Here it is the other way round.",
+    "themes": [
+     "people",
+     "sadness"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mazel tov",
+    "pos": "interjection",
+    "def": "Congratulations! It is said at Jewish weddings and at other happy times.",
+    "ex": "Everyone shouted \"Mazel tov!\" when the glass broke.",
+    "say": "MAH-zul tov",
+    "note": "From Yiddish and Hebrew words for good luck.",
+    "themes": [
+     "weddings",
+     "exclamations",
+     "Jewish life"
+    ],
+    "g": 4
+   },
+   {
+    "w": "double happiness",
+    "pos": "noun",
+    "def": "A Chinese sign made of the word joy written twice, side by side. It is hung up at weddings.",
+    "ex": "A red double happiness was taped to every door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "China",
+     "writing and symbols"
+    ],
+    "g": 4
+   },
+   {
+    "w": "red envelope",
+    "pos": "noun",
+    "def": "A small red packet with money in it, given at Chinese weddings and at New Year.",
+    "ex": "She tucked a red envelope into the bride's hand.",
+    "say": "",
+    "note": "Hongbao in Mandarin and lai see in Cantonese. Many people also say red packet or red pocket.",
+    "themes": [
+     "weddings",
+     "China",
+     "money"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tea ceremony",
+    "pos": "noun",
+    "def": "At a Chinese wedding, the moment when the couple serve tea to their parents and older relatives, who give them good wishes and gifts.",
+    "ex": "At the tea ceremony Grandmother asked for a second cup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "China",
+     "drinks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mehndi",
+    "pos": "noun",
+    "def": "Fine patterns drawn on the skin with henna (a paste made from leaves), above all for a wedding.",
+    "ex": "Do not touch your phone until the mehndi is dry.",
+    "say": "MEN-dee",
+    "note": "From Hindi and Urdu. Hindu, Muslim and Sikh families all enjoy it.",
+    "themes": [
+     "weddings",
+     "art",
+     "India"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wedding ring",
+    "pos": "noun",
+    "ex": "He takes off his wedding ring to knead bread.",
+    "say": "",
+    "note": "The ancient Romans wore rings for marriage too. In some countries it goes on the right hand.",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 3,
+    "def": "The ring that a married person wears, often on the fourth finger."
+   },
+   {
+    "w": "proposal",
+    "pos": "noun",
+    "ex": "His proposal was written on a pizza box.",
+    "say": "pruh-POH-zul",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5,
+    "def": "The asking: will you marry me?"
+   },
+   {
+    "w": "save-the-date",
+    "pos": "noun",
+    "ex": "The save-the-date came with a fridge magnet of their cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "writing"
+    ],
+    "g": 5,
+    "def": "A short note, sent long before the invitation, that tells you which day to keep free."
+   },
+   {
+    "w": "RSVP",
+    "pos": "abbreviation",
+    "ex": "The card said RSVP by June, and he answered in August.",
+    "say": "ar-ess-vee-PEE",
+    "note": "From the French for answer, if you please.",
+    "themes": [
+     "weddings",
+     "writing",
+     "French"
+    ],
+    "g": 5,
+    "def": "Please answer. It is written on an invitation."
+   },
+   {
+    "w": "plus-one",
+    "pos": "noun",
+    "ex": "My plus-one was my grandmother, and she danced until two.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 6,
+    "def": "A guest that an invited person may bring along."
+   },
+   {
+    "w": "gift registry",
+    "pos": "noun",
+    "ex": "There was a chainsaw on their gift registry.",
+    "say": "GIFT REJ-ih-stree",
+    "note": "",
+    "themes": [
+     "weddings",
+     "money"
+    ],
+    "g": 6,
+    "def": "A list, kept by a shop, of the presents a couple would like."
+   },
+   {
+    "w": "bride-to-be",
+    "pos": "noun",
+    "ex": "The bride-to-be has sore feet from new shoes.",
+    "say": "",
+    "note": "A man is a groom-to-be.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 4,
+    "def": "A woman who will marry soon."
+   },
+   {
+    "w": "ceremony",
+    "pos": "noun",
+    "ex": "The ceremony took ten minutes and the photos took two hours.",
+    "say": "SAIR-uh-moh-nee",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 4,
+    "def": "The serious part of a wedding, when the promises are made."
+   },
+   {
+    "w": "witness",
+    "pos": "noun",
+    "ex": "The witness signed with a borrowed purple pen.",
+    "say": "WIT-niss",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law",
+     "people"
+    ],
+    "g": 5,
+    "def": "Someone who watches the wedding and signs a paper to say that it really happened."
+   },
+   {
+    "w": "train",
+    "pos": "noun",
+    "ex": "Three cousins and a cat were standing on her train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "clothing"
+    ],
+    "g": 4,
+    "def": "The long back part of a dress that slides along the floor."
+   },
+   {
+    "w": "wedding bells",
+    "pos": "noun (plural)",
+    "ex": "Aunt Rosa hears wedding bells every time I bring a friend home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "music"
+    ],
+    "g": 4,
+    "def": "Church bells rung for a wedding, and a playful way to say that one may be coming."
+   },
+   {
+    "w": "head table",
+    "pos": "noun",
+    "ex": "Someone at the head table dropped a meatball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "parties"
+    ],
+    "g": 5,
+    "def": "The long table where the couple and their closest people sit, facing everyone."
+   },
+   {
+    "w": "wedding favour",
+    "pos": "noun",
+    "ex": "The wedding favour was a tiny jar of honey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "gifts"
+    ],
+    "g": 5,
+    "def": "A small gift for every guest to take home."
+   },
+   {
+    "w": "double wedding",
+    "pos": "noun",
+    "ex": "The twins had a double wedding and one very large cake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5,
+    "def": "Two couples who marry at the same time in the same place."
+   },
+   {
+    "w": "destination wedding",
+    "pos": "noun",
+    "ex": "Their destination wedding was so far away that only four people came.",
+    "say": "des-tih-NAY-shun WED-ing",
+    "note": "",
+    "themes": [
+     "weddings",
+     "travel"
+    ],
+    "g": 6,
+    "def": "A wedding far from home, where the guests need a holiday to come."
+   },
+   {
+    "w": "elopement",
+    "pos": "noun",
+    "ex": "The elopement was so quiet that their mothers read about it online.",
+    "say": "ih-LOHP-munt",
+    "note": "From the verb elope, to run away and marry.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 6,
+    "def": "A wedding in secret, or with hardly anybody there."
+   },
+   {
+    "w": "partner",
+    "pos": "noun",
+    "ex": "My partner does the driving and I do the maps.",
+    "say": "PART-ner",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4,
+    "def": "The person someone shares a life with, married or not."
+   },
+   {
+    "w": "name the day",
+    "pos": "phrase",
+    "ex": "They have been engaged since spring, but they will not name the day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 6,
+    "def": "To choose the date of your wedding."
+   },
+   {
+    "w": "hubby",
+    "pos": "noun",
+    "ex": "My hubby snores like a snowplow.",
+    "say": "HUB-ee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5,
+    "def": "A cosy word for husband."
+   },
+   {
+    "w": "missus",
+    "pos": "noun",
+    "ex": "The missus says the old sofa has to go.",
+    "say": "MISS-iz",
+    "note": "From the sound of Mrs., which is short for mistress.",
+    "themes": [
+     "people"
+    ],
+    "g": 6,
+    "def": "A joking word for wife."
+   },
+   {
+    "w": "runaway bride",
+    "pos": "noun",
+    "ex": "The runaway bride took the bus, still in her veil.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 6,
+    "def": "A bride who changes her mind and leaves just before the wedding."
+   },
+   {
+    "w": "happily ever after",
+    "pos": "phrase",
+    "ex": "They lived happily ever after, with a short break for tax season.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "stories",
+     "sayings"
+    ],
+    "g": 3,
+    "def": "The way a fairy tale ends, and what everybody wishes a couple."
+   },
+   {
+    "w": "stepmother",
+    "pos": "noun",
+    "ex": "My stepmother taught me to skate backwards.",
+    "say": "",
+    "note": "Fairy tales are very unfair to her.",
+    "themes": [
+     "families",
+     "people"
+    ],
+    "g": 3,
+    "def": "The woman your parent marries, who is not your birth mother."
+   },
+   {
+    "w": "ex",
+    "pos": "noun",
+    "ex": "My ex came to the wedding and brought a pie.",
+    "say": "EKS",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 6,
+    "def": "Someone you used to be married to or in love with."
+   },
+   {
+    "w": "remarry",
+    "pos": "verb",
+    "ex": "Grandpa plans to remarry at 81.",
+    "say": "ree-MAIR-ee",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 5,
+    "def": "To marry again."
+   },
+   {
+    "w": "door games",
+    "pos": "noun (plural)",
+    "ex": "For the door games he had to eat a lemon and sing.",
+    "say": "",
+    "note": "Not every family plays them.",
+    "themes": [
+     "weddings",
+     "China",
+     "play"
+    ],
+    "g": 5,
+    "def": "Funny tests that a Chinese bride's friends set for the groom before they let him in."
+   }
+  ],
+  "expert": [
+   {
+    "w": "stag and doe",
+    "pos": "noun",
+    "def": "A party that an engaged couple give together to raise money for their wedding. Friends buy tickets and play games for prizes.",
+    "ex": "The stag and doe paid for the band.",
+    "say": "STAG und DOH",
+    "note": "A local word: it is used in parts of Ontario, where some people say buck and doe. Many Canadians have never heard either one.",
+    "themes": [
+     "weddings",
+     "parties",
+     "money",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Jack and Jill",
+    "pos": "noun",
+    "def": "In some places, a party before a wedding for the couple and all their friends, men and women together.",
+    "ex": "Their Jack and Jill was in the fire hall.",
+    "say": "",
+    "note": "From the nursery rhyme. A local word, used here and there in Canada and the United States. In some towns it is a party to raise money, in others it is not.",
+    "themes": [
+     "weddings",
+     "parties",
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "social",
+    "pos": "noun",
+    "def": "In Manitoba, short for wedding social: a big dance in a hall, with tickets and prizes, to raise money for a couple who will soon marry.",
+    "ex": "Half the town came to the social for Terry and Eric.",
+    "say": "",
+    "note": "A local word, used in Manitoba and little known in the rest of Canada.",
+    "themes": [
+     "weddings",
+     "parties",
+     "money",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "presentation",
+    "pos": "noun",
+    "def": "On the Prairies, a gift of money for a couple at a wedding or an anniversary.",
+    "ex": "The card said \"Presentation only\", so we did not wrap the toaster.",
+    "say": "prez-un-TAY-shun",
+    "note": "A local word, used on the Canadian Prairies in this sense.",
+    "themes": [
+     "weddings",
+     "money",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mock wedding",
+    "pos": "noun",
+    "def": "A home-made comic play about a wedding, put on for a couple at their anniversary. Often a big farmer plays the bride.",
+    "ex": "In the mock wedding, Uncle Walter wore a curtain for a veil.",
+    "say": "",
+    "note": "A custom of the Prairies, above all of Saskatchewan, and of the American Plains.",
+    "themes": [
+     "weddings",
+     "theatre",
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trousseau tea",
+    "pos": "noun",
+    "def": "An afternoon tea at which a bride showed her new linen and clothes to her friends.",
+    "ex": "At the trousseau tea the aunts counted the towels.",
+    "say": "TROO-soh TEE",
+    "note": "An old Canadian custom. It has mostly died out.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "clothing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "shivaree",
+    "pos": "noun",
+    "def": "A noisy visit to newlyweds at night, with pots, pans and shouting, until they come out or hand over treats.",
+    "ex": "The dog slept through the whole shivaree.",
+    "say": "shiv-uh-REE",
+    "note": "From the French charivari. It was played in rural Canada and the United States. Most people today know it only from stories.",
+    "themes": [
+     "weddings",
+     "Canada",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fille du roi",
+    "pos": "noun",
+    "def": "One of about 800 young women who sailed from France to New France (now Quebec) between 1663 and 1673 to marry there. The king paid for the trip.",
+    "ex": "A fille du roi could say no to a man she did not like.",
+    "say": "FEE doo RWAH",
+    "note": "French for daughter of the king. Millions of Canadians today have at least one of them as an ancestor.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "people",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bride ship",
+    "pos": "noun",
+    "def": "A ship that took unmarried women to a colony where there were many more men.",
+    "ex": "The bride ship had been at sea for 99 days.",
+    "say": "",
+    "note": "The best known in Canada is the Tynemouth. It reached Vancouver Island in September 1862 with about 60 women on board. Some were hardly more than children, and not all of them wanted to marry.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "boats"
+    ],
+    "g": 9
+   },
+   {
+    "w": "country marriage",
+    "pos": "noun",
+    "def": "A marriage in the time of the fur trade between a European trader and a First Nations or Métis woman, made by the custom of her people and not in a church.",
+    "ex": "Their country marriage lasted forty years.",
+    "say": "",
+    "note": "In French, à la façon du pays: in the way of the country. Many Métis families go back to such marriages. Some traders stayed for life and some left their families behind.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "war bride",
+    "pos": "noun",
+    "def": "A woman who marries a soldier from another country in wartime and goes to live in his land.",
+    "ex": "The war bride had never seen so much snow.",
+    "say": "",
+    "note": "About 48,000 women, most of them British, married Canadian servicemen in the Second World War. Many landed at Pier 21 in Halifax.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "picture bride",
+    "pos": "noun",
+    "def": "A woman, often from Japan, who crossed the ocean about 100 years ago to marry a man she knew only from a photograph.",
+    "ex": "The picture bride found that the photograph was twenty years old.",
+    "say": "",
+    "note": "Thousands of Japanese women came to Canada in this way between 1908 and 1928. A family friend made the match.",
+    "themes": [
+     "weddings",
+     "Canadian history",
+     "Japan",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "common-law partner",
+    "pos": "noun",
+    "def": "Someone you live with as if you were married, without a wedding.",
+    "ex": "She put her common-law partner on her health plan.",
+    "say": "KOM-un LAW PART-ner",
+    "note": "In Canada the rules differ by province: how long you must live together, and what you may claim if you part. Quebec uses another name, de facto union.",
+    "themes": [
+     "law",
+     "people",
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "civil union",
+    "pos": "noun",
+    "def": "A legal bond much like marriage, under another name.",
+    "ex": "They chose a civil union and a picnic.",
+    "say": "SIV-ul YOON-yun",
+    "note": "Quebec has had it since 2002, for any couple. Denmark was the first country with such a law, in 1989.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "matrimony",
+    "pos": "noun",
+    "def": "A grand word for marriage.",
+    "ex": "They entered into holy matrimony and then into a taxi.",
+    "say": "MAT-rih-moh-nee",
+    "note": "From the Latin word for mother.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "marital",
+    "pos": "adjective",
+    "def": "To do with marriage.",
+    "ex": "The form asks about your marital status, not your happiness.",
+    "say": "MAIR-ih-tul",
+    "note": "From the Latin word for husband. Mix up two letters and you get martial, to do with war.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "conjugal",
+    "pos": "adjective",
+    "def": "To do with being married.",
+    "ex": "Conjugal peace began when they bought a second blanket.",
+    "say": "KON-juh-gul",
+    "note": "From Latin words for joined together, like two oxen under a yoke.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "nuptials",
+    "pos": "noun (plural)",
+    "def": "A fancy word for the wedding.",
+    "ex": "The nuptials were held in a barn, between two cows.",
+    "say": "NUP-shulz",
+    "note": "",
+    "themes": [
+     "weddings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "betrothal",
+    "pos": "noun",
+    "def": "A solemn, old-fashioned word for an engagement.",
+    "ex": "The betrothal of the two children was decided by the kings.",
+    "say": "bih-TROH-thul",
+    "note": "",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "banns",
+    "pos": "noun (plural)",
+    "def": "The news of a coming wedding, read out in church so that anybody who knows a reason against it can speak up.",
+    "ex": "When the banns were read, somebody sneezed and everyone turned around.",
+    "say": "BANZ",
+    "note": "From an old word for proclaim. In Ontario, banns can still take the place of a licence.",
+    "themes": [
+     "weddings",
+     "law",
+     "religion"
+    ],
+    "g": 8
+   },
+   {
+    "w": "trousseau",
+    "pos": "noun",
+    "def": "All that a bride once gathered for her new life: clothes, sheets and towels.",
+    "ex": "Her trousseau was mostly wool socks.",
+    "say": "TROO-soh",
+    "note": "French, from a word for a bundle.",
+    "themes": [
+     "weddings",
+     "clothing",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hope chest",
+    "pos": "noun",
+    "def": "A wooden box where a young woman stored linen and dishes for the day she would marry.",
+    "ex": "We keep the board games in Grandmother's hope chest.",
+    "say": "",
+    "note": "In Britain it was called the bottom drawer, and in Australia and New Zealand the glory box.",
+    "themes": [
+     "weddings",
+     "history",
+     "furniture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dowry",
+    "pos": "noun",
+    "def": "Money or goods that a bride's family gives when she marries.",
+    "ex": "His mother asked about the dowry before she asked for the girl's name.",
+    "say": "DOW-ree",
+    "note": "India made it illegal in 1961, because brides were being hurt over it.",
+    "themes": [
+     "weddings",
+     "money",
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dower",
+    "pos": "noun",
+    "def": "The part of a dead husband's land or house that the law kept for his widow.",
+    "ex": "Her dower was a third of the farm and the use of the well.",
+    "say": "DOW-er",
+    "note": "Not the same as dowry. Alberta's Dower Act of 1917 said that a husband could not sell the family home unless his wife agreed in writing.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canadian history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "bride price",
+    "pos": "noun",
+    "def": "Money, animals or goods that a groom's family gives to the bride's family.",
+    "ex": "The bride price was ten cows and a radio.",
+    "say": "",
+    "note": "Anthropologists (people who study how others live) often say bridewealth, because it is meant as a gift and not as a sale.",
+    "themes": [
+     "weddings",
+     "money",
+     "world"
+    ],
+    "g": 9
+   },
+   {
+    "w": "lobola",
+    "pos": "noun",
+    "def": "In southern Africa, the gift of cattle or money that a groom's family gives to the bride's family.",
+    "ex": "The two uncles talked about the lobola all afternoon.",
+    "say": "loh-BOH-luh",
+    "note": "From Zulu and Xhosa. For many families it is a way to say thank you and to join two families together.",
+    "themes": [
+     "weddings",
+     "money",
+     "Africa"
+    ],
+    "g": 9
+   },
+   {
+    "w": "matchmaker",
+    "pos": "noun",
+    "def": "A person who finds husbands and wives for other people.",
+    "ex": "The matchmaker had a notebook and a very good memory.",
+    "say": "MACH-may-ker",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shadchan",
+    "pos": "noun",
+    "def": "A Jewish matchmaker.",
+    "ex": "The shadchan knew of a nice baker in Montreal.",
+    "say": "SHAHD-khun (kh as in loch)",
+    "note": "From Hebrew, through Yiddish. Also spelled shadchen.",
+    "themes": [
+     "weddings",
+     "people",
+     "Jewish life"
+    ],
+    "g": 8
+   },
+   {
+    "w": "shidduch",
+    "pos": "noun",
+    "def": "A match arranged between two single Jewish people who may want to marry.",
+    "ex": "Their shidduch began with a very long lunch.",
+    "say": "SHID-ukh (kh as in loch)",
+    "note": "Most common among Orthodox Jews. The two people meet and decide for themselves.",
+    "themes": [
+     "weddings",
+     "Jewish life"
+    ],
+    "g": 9
+   },
+   {
+    "w": "omiai",
+    "pos": "noun",
+    "def": "In Japan, a meeting set up so that two single people can find out if they might marry.",
+    "ex": "At their omiai they both spilled the tea.",
+    "say": "oh-mee-eye",
+    "note": "Japanese. The go-between who arranges it is called a nakodo.",
+    "themes": [
+     "weddings",
+     "Japan"
+    ],
+    "g": 9
+   },
+   {
+    "w": "arranged marriage",
+    "pos": "noun",
+    "def": "A marriage in which the families or a matchmaker choose the partner, and the two people agree.",
+    "ex": "Theirs was an arranged marriage, and they fell in love over crossword puzzles.",
+    "say": "uh-RAYNJD MAIR-ij",
+    "note": "Not the same as a forced marriage, where somebody has not agreed.",
+    "themes": [
+     "weddings",
+     "families"
+    ],
+    "g": 8
+   },
+   {
+    "w": "marriage of convenience",
+    "pos": "noun",
+    "def": "A marriage made for a practical reason, such as money, politics or a passport.",
+    "ex": "It began as a marriage of convenience and ended as a great romance.",
+    "say": "kun-VEEN-yuns",
+    "note": "From French. In Canada it is against the law to marry only to get someone into the country.",
+    "themes": [
+     "weddings",
+     "law",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mixed marriage",
+    "pos": "noun",
+    "def": "A marriage between two people with different religions, cultures or backgrounds.",
+    "ex": "Theirs is a mixed marriage: she loves cats and he loves dogs.",
+    "say": "",
+    "note": "The word was once said with a frown. In Canada such couples are an ordinary sight today.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "shotgun wedding",
+    "pos": "noun",
+    "def": "A wedding held in a hurry because a baby is on the way.",
+    "ex": "It was a shotgun wedding, and the baby came to the reception.",
+    "say": "",
+    "note": "From the joke that the bride's father stands behind the groom with a gun.",
+    "themes": [
+     "weddings",
+     "sayings"
+    ],
+    "g": 10
+   },
+   {
+    "w": "lavender marriage",
+    "pos": "noun",
+    "def": "A marriage between a man and a woman that hid the fact that one or both of them were gay.",
+    "ex": "The studio paid for the lavender marriage of its two biggest stars.",
+    "say": "LAV-un-der",
+    "note": "",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "polyamory",
+    "pos": "noun",
+    "def": "Having more than one loving relationship at the same time, with everyone knowing and agreeing.",
+    "ex": "Polyamory needs a very good calendar.",
+    "say": "pol-ee-AM-er-ee",
+    "note": "From a Greek word for many and a Latin word for love. However many people you love, Canadian law lets you be married to only one at a time.",
+    "themes": [
+     "people",
+     "feelings"
+    ],
+    "g": 11
+   },
+   {
+    "w": "monogamy",
+    "pos": "noun",
+    "def": "Being married to one person at a time.",
+    "ex": "After forty years of monogamy he still brings her coffee.",
+    "say": "muh-NOG-uh-mee",
+    "note": "From Greek words for one and marriage.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bigamy",
+    "pos": "noun",
+    "def": "The crime of marrying a second person while you are still married to the first.",
+    "ex": "His bigamy came out when both wives sent him the same birthday card.",
+    "say": "BIG-uh-mee",
+    "note": "In Canada a person can go to prison for it for up to five years.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "polygamy",
+    "pos": "noun",
+    "def": "Having more than one husband or wife at the same time.",
+    "ex": "Polygamy is legal in some countries and a crime in others.",
+    "say": "puh-LIG-uh-mee",
+    "note": "It is a crime in Canada. In 2017 two men in British Columbia were found guilty of it.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canada"
+    ],
+    "g": 9
+   },
+   {
+    "w": "polyandry",
+    "pos": "noun",
+    "def": "One woman having more than one husband at the same time.",
+    "ex": "In one form of polyandry, a woman marries two brothers, and the farm stays in one piece.",
+    "say": "POL-ee-an-dree",
+    "note": "From Greek words for many and man. It is rare, and best known from the Himalayas.",
+    "themes": [
+     "weddings",
+     "world"
+    ],
+    "g": 10
+   },
+   {
+    "w": "prenup",
+    "pos": "noun",
+    "def": "An agreement, signed before the wedding, about who owns what if the marriage ends.",
+    "ex": "The prenup had a whole page about the cat.",
+    "say": "PREE-nup",
+    "note": "Short for prenuptial agreement.",
+    "themes": [
+     "weddings",
+     "law",
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "annulment",
+    "pos": "noun",
+    "def": "A ruling that a marriage was never a real one in the eyes of the law or of a church.",
+    "ex": "She asked for an annulment when his first wife knocked at the door.",
+    "say": "uh-NUL-munt",
+    "note": "From Latin words for to nothing. It is not the same as a divorce, which ends a real marriage.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "no-fault divorce",
+    "pos": "noun",
+    "def": "A divorce that needs no proof that anybody did something wrong.",
+    "ex": "With no-fault divorce, nobody had to hire a detective.",
+    "say": "",
+    "note": "In Canada, living apart for a year has been enough since 1986.",
+    "themes": [
+     "weddings",
+     "law",
+     "Canada"
+    ],
+    "g": 9
+   },
+   {
+    "w": "conscious uncoupling",
+    "pos": "noun",
+    "def": "A gentle name for a break-up in which both people try to stay kind.",
+    "ex": "They called it conscious uncoupling. Their children called it a divorce.",
+    "say": "KON-shus un-KUP-ling",
+    "note": "Made up by the American writer Katherine Woodward Thomas in 2009. It became famous in 2014, when the actor Gwyneth Paltrow used it.",
+    "themes": [
+     "weddings",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "alimony",
+    "pos": "noun",
+    "def": "Money that one person must pay to a former husband or wife.",
+    "ex": "His alimony was due on the first of the month.",
+    "say": "AL-ih-moh-nee",
+    "note": "From the Latin word for food. Canadian law calls it spousal support.",
+    "themes": [
+     "law",
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dowager",
+    "pos": "noun",
+    "def": "A widow with a title or a house from her husband. Also any grand old lady.",
+    "ex": "The dowager looked at my shoes and sighed.",
+    "say": "DOW-uh-jer",
+    "note": "From the same root as dower.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "seven-year itch",
+    "pos": "noun",
+    "def": "The wish to be unfaithful that is said to come after seven years of marriage.",
+    "ex": "He blamed the seven-year itch, and she blamed him.",
+    "say": "",
+    "note": "It was first a name for a skin disease. A play of 1952 and a film of 1955 with Marilyn Monroe gave it this meaning.",
+    "themes": [
+     "weddings",
+     "sayings",
+     "movies"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "adultery",
+    "pos": "noun",
+    "def": "Sex with someone else while you are married.",
+    "ex": "The judge asked for proof of adultery.",
+    "say": "uh-DUL-tuh-ree",
+    "note": "It is one of the reasons for divorce in Canadian law, but it is not a crime in Canada.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "consummate",
+    "pos": "verb",
+    "def": "To have sex for the first time as a married couple. In old laws, this made the marriage complete.",
+    "ex": "The king and queen did not consummate the marriage for years.",
+    "say": "KON-suh-mayt",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "forced marriage",
+    "pos": "noun",
+    "def": "A marriage in which one or both people did not agree. It is wrong, and in many countries it is a crime.",
+    "ex": "She got help and escaped from a forced marriage.",
+    "say": "FORST MAIR-ij",
+    "note": "In Canada it has been a crime of its own since 2015 to take part in a wedding when you know that somebody is being forced.",
+    "themes": [
+     "weddings",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "child marriage",
+    "pos": "noun",
+    "def": "A marriage in which at least one of the two is still a child. It is wrong, and it does great harm, above all to girls.",
+    "ex": "The teachers are working to end child marriage in their district.",
+    "say": "",
+    "note": "The United Nations wants it to end by 2030. In Canada nobody under 16 may marry, and in most provinces people of 16 and 17 need permission from their parents or a court.",
+    "themes": [
+     "weddings",
+     "law",
+     "world"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bride kidnapping",
+    "pos": "noun",
+    "def": "Carrying off a girl or woman to make her marry. It is a crime, even where some people call it a custom.",
+    "ex": "The police treated the bride kidnapping as what it was.",
+    "say": "BRYD KID-nap-ing",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law",
+     "world"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "uxorious",
+    "pos": "adjective",
+    "def": "Very fond of your wife, so much that other people smile about it.",
+    "ex": "My uxorious uncle has her name painted on his truck.",
+    "say": "uk-SOR-ee-us",
+    "note": "From the Latin word for wife.",
+    "themes": [
+     "weddings",
+     "character"
+    ],
+    "g": 8
+   },
+   {
+    "w": "maritorious",
+    "pos": "adjective",
+    "def": "Very fond of your husband, so much that other people smile about it.",
+    "ex": "The maritorious poet wrote 200 lines about his beard.",
+    "say": "mair-ih-TOR-ee-us",
+    "note": "From the Latin word for husband. Uxorious is well known, and this partner of it is very rare.",
+    "themes": [
+     "weddings",
+     "character"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bridezilla",
+    "pos": "noun",
+    "def": "A bride who makes everybody's life hard before the wedding.",
+    "ex": "The bridezilla sent back the clouds.",
+    "say": "bryd-ZIL-uh",
+    "note": "Bride plus Godzilla, the film monster. A Boston newspaper had it in 1995. It is a joke, but not a kind one, and a groom can be a groomzilla.",
+    "themes": [
+     "weddings",
+     "people",
+     "blend"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ball and chain",
+    "pos": "noun",
+    "def": "An old joke name for a husband or wife, as if marriage were a prison.",
+    "ex": "He called her his ball and chain once, and only once.",
+    "say": "",
+    "note": "It is unkind, so people use it less now.",
+    "themes": [
+     "people",
+     "sayings",
+     "insults"
+    ],
+    "g": 9
+   },
+   {
+    "w": "marriage bar",
+    "pos": "noun",
+    "def": "A rule that a woman had to give up her job when she married.",
+    "ex": "Because of the marriage bar, the teacher kept her wedding a secret.",
+    "say": "",
+    "note": "The Canadian government had such a rule for its own workers until 1955.",
+    "themes": [
+     "weddings",
+     "jobs",
+     "law",
+     "Canadian history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "coverture",
+    "pos": "noun",
+    "def": "The old English law under which a married woman hardly counted as a person: what she owned and earned belonged to her husband.",
+    "ex": "Under coverture, even her wages were his.",
+    "say": "KUV-er-chur",
+    "note": "New laws began to end it in the 1800s. Quebec had its own rules, and until 1964 a wife there needed her husband's written permission to open a bank account.",
+    "themes": [
+     "weddings",
+     "law",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "Gretna Green",
+    "pos": "noun",
+    "def": "A village in Scotland, just over the border, where young English couples ran away to marry.",
+    "ex": "They drove through the night to Gretna Green.",
+    "say": "GRET-nuh GREEN",
+    "note": "From 1754, English law made secret weddings hard, while in Scotland two witnesses were enough. The village blacksmith often led the wedding, over his anvil. People still go there to marry.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "law",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chuppah",
+    "pos": "noun",
+    "def": "The cloth roof on four poles under which a Jewish couple marry.",
+    "ex": "Four friends held up the chuppah in the wind.",
+    "say": "KHUP-uh (kh as in loch)",
+    "note": "From Hebrew. It stands for the home the two will make. Also spelled huppah.",
+    "themes": [
+     "weddings",
+     "Jewish life"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ketubah",
+    "pos": "noun",
+    "def": "A Jewish marriage contract. It is often beautifully painted and hung on the wall.",
+    "ex": "Their ketubah hangs above the piano.",
+    "say": "kuh-TOO-buh",
+    "note": "From the Hebrew word for write.",
+    "themes": [
+     "weddings",
+     "Jewish life",
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sheva brachot",
+    "pos": "noun (plural)",
+    "def": "The seven blessings said over a cup of wine at a Jewish wedding, and at festive meals in the week after it.",
+    "ex": "Seven friends each sang one of the sheva brachot.",
+    "say": "SHEH-vuh brah-KHOHT (kh as in loch)",
+    "note": "Hebrew for seven blessings.",
+    "themes": [
+     "weddings",
+     "Jewish life",
+     "religion"
+    ],
+    "g": 10
+   },
+   {
+    "w": "get",
+    "pos": "noun",
+    "def": "A Jewish religious divorce. The husband gives the paper to his wife, and then she is free to marry again.",
+    "ex": "She waited eleven years for her get.",
+    "say": "GET",
+    "note": "From Hebrew. Since 1990, a Canadian judge may throw out the court papers of a person who blocks the other's religious divorce.",
+    "themes": [
+     "weddings",
+     "Jewish life",
+     "law"
+    ],
+    "g": 11
+   },
+   {
+    "w": "agunah",
+    "pos": "noun",
+    "def": "A Jewish woman who cannot marry again because her husband has disappeared or will not give her a religious divorce.",
+    "ex": "The rabbi spent years helping one agunah.",
+    "say": "ah-goo-NAH",
+    "note": "Hebrew for a chained woman. Many Jewish groups work to free women from this.",
+    "themes": [
+     "weddings",
+     "Jewish life",
+     "law"
+    ],
+    "g": 11
+   },
+   {
+    "w": "baraat",
+    "pos": "noun",
+    "def": "The noisy, happy parade that brings an Indian or Pakistani groom to his wedding, with drums and dancing, and often a horse.",
+    "ex": "The baraat stopped traffic on Main Street.",
+    "say": "buh-RAHT",
+    "note": "From Hindi and Urdu.",
+    "themes": [
+     "weddings",
+     "India",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sangeet",
+    "pos": "noun",
+    "def": "An evening of songs and dances before an Indian wedding.",
+    "ex": "Both grandfathers danced at the sangeet.",
+    "say": "sun-GEET",
+    "note": "From Sanskrit words for together and song.",
+    "themes": [
+     "weddings",
+     "India",
+     "music"
+    ],
+    "g": 7
+   },
+   {
+    "w": "haldi",
+    "pos": "noun",
+    "def": "A morning before an Indian wedding when the family rub yellow turmeric paste on the bride or groom, for luck and glowing skin.",
+    "ex": "After the haldi the groom was as yellow as a lemon.",
+    "say": "HUL-dee",
+    "note": "The Hindi word for turmeric, a yellow spice.",
+    "themes": [
+     "weddings",
+     "India"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mandap",
+    "pos": "noun",
+    "def": "The decorated roof on pillars under which a Hindu wedding takes place.",
+    "ex": "The mandap was covered with orange flowers.",
+    "say": "MUN-dup",
+    "note": "",
+    "themes": [
+     "weddings",
+     "India"
+    ],
+    "g": 8
+   },
+   {
+    "w": "varmala",
+    "pos": "noun",
+    "def": "The flower garlands that a Hindu bride and groom hang around each other's necks.",
+    "ex": "His friends lifted him up so that she could not reach him with the varmala.",
+    "say": "vur-MAH-lah",
+    "note": "Also called jaimala.",
+    "themes": [
+     "weddings",
+     "India",
+     "plants"
+    ],
+    "g": 8
+   },
+   {
+    "w": "saptapadi",
+    "pos": "noun",
+    "def": "The seven steps, or seven walks around a holy fire, that make a Hindu couple husband and wife.",
+    "ex": "With the last step of the saptapadi they were married.",
+    "say": "sup-tuh-puh-DEE",
+    "note": "From Sanskrit words for seven and step. There is a promise for each one. Customs differ from region to region.",
+    "themes": [
+     "weddings",
+     "India",
+     "religion"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mangalsutra",
+    "pos": "noun",
+    "def": "A necklace that a Hindu groom ties around his bride's neck, and that many wives wear every day.",
+    "ex": "Her mangalsutra has black and gold beads.",
+    "say": "MUNG-gul-soo-truh",
+    "note": "From Sanskrit words for lucky and thread. In South India it is often called a tali.",
+    "themes": [
+     "weddings",
+     "India",
+     "clothing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sindoor",
+    "pos": "noun",
+    "def": "A red powder that many married Hindu women wear in the parting of their hair.",
+    "ex": "A little sindoor fell on her white sari.",
+    "say": "sin-DOOR",
+    "note": "",
+    "themes": [
+     "weddings",
+     "India"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Anand Karaj",
+    "pos": "noun",
+    "def": "The Sikh wedding ceremony. It is held in front of the Guru Granth Sahib, the holy book of the Sikhs.",
+    "ex": "The Anand Karaj began early, and breakfast came first.",
+    "say": "uh-NUND KAH-ruj",
+    "note": "Punjabi for something like a deed of joy.",
+    "themes": [
+     "weddings",
+     "religion",
+     "India"
+    ],
+    "g": 8
+   },
+   {
+    "w": "laavan",
+    "pos": "noun (plural)",
+    "def": "The four hymns of a Sikh wedding. The couple walk around the holy book once for each.",
+    "ex": "During the laavan everyone sat very still.",
+    "say": "LAH-vahn",
+    "note": "They were written by Guru Ram Das, the fourth Guru of the Sikhs.",
+    "themes": [
+     "weddings",
+     "religion",
+     "music"
+    ],
+    "g": 9
+   },
+   {
+    "w": "nikah",
+    "pos": "noun",
+    "def": "A Muslim marriage, and the contract that makes it.",
+    "ex": "After the nikah there were dates for everyone.",
+    "say": "nih-KAH",
+    "note": "From Arabic. Both the bride and the groom must agree.",
+    "themes": [
+     "weddings",
+     "religion",
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mahr",
+    "pos": "noun",
+    "def": "The gift that a Muslim groom promises to his bride. It belongs to her alone.",
+    "ex": "For her mahr she asked for a library.",
+    "say": "MAH-hur",
+    "note": "From Arabic. It can be money, jewels, a house or something small.",
+    "themes": [
+     "weddings",
+     "religion",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "walima",
+    "pos": "noun",
+    "def": "The feast after a Muslim wedding.",
+    "ex": "There was rice for 400 people at the walima.",
+    "say": "wuh-LEE-muh",
+    "note": "From Arabic.",
+    "themes": [
+     "weddings",
+     "religion",
+     "food"
+    ],
+    "g": 8
+   },
+   {
+    "w": "zaffa",
+    "pos": "noun",
+    "def": "A loud and joyful parade for an Arab couple, with drums, horns and singing.",
+    "ex": "The zaffa went twice around the hotel.",
+    "say": "ZAF-uh",
+    "note": "From Arabic.",
+    "themes": [
+     "weddings",
+     "music",
+     "world"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sofreh aghd",
+    "pos": "noun",
+    "def": "The cloth in front of a couple at an Iranian wedding, laid with a mirror, candles, honey, nuts and flowers.",
+    "ex": "They fed each other honey from the sofreh aghd.",
+    "say": "sof-REH AHGD",
+    "note": "From Persian words for a spread cloth and a marriage contract.",
+    "themes": [
+     "weddings",
+     "world"
+    ],
+    "g": 10
+   },
+   {
+    "w": "stefana",
+    "pos": "noun (plural)",
+    "def": "The two crowns, tied together with a ribbon, that a couple wear at a Greek Orthodox wedding.",
+    "ex": "They keep their stefana in a glass box over the bed.",
+    "say": "STEH-fah-nah",
+    "note": "Greek for crowns.",
+    "themes": [
+     "weddings",
+     "religion",
+     "world"
+    ],
+    "g": 9
+   },
+   {
+    "w": "arras",
+    "pos": "noun (plural)",
+    "def": "The thirteen coins that a groom gives to his bride at many weddings in Spain, Latin America and the Philippines.",
+    "ex": "One of the arras rolled under the organ.",
+    "say": "AH-rahs",
+    "note": "Spanish, from an old word for a pledge. An arras is also a wall hanging, but that comes from a French town.",
+    "themes": [
+     "weddings",
+     "money",
+     "religion"
+    ],
+    "g": 9
+   },
+   {
+    "w": "san-san-kudo",
+    "pos": "noun",
+    "def": "The part of a Shinto wedding in Japan when the couple drink rice wine in three sips from each of three cups.",
+    "ex": "His hands shook during the san-san-kudo.",
+    "say": "sahn-sahn-KOO-doh",
+    "note": "Japanese for three, three, nine times.",
+    "themes": [
+     "weddings",
+     "Japan",
+     "drinks"
+    ],
+    "g": 9
+   },
+   {
+    "w": "aso ebi",
+    "pos": "noun",
+    "def": "Matching cloth worn by family and friends at a Nigerian wedding or other big party.",
+    "ex": "The aunts chose a bright green aso ebi.",
+    "say": "AH-shaw EH-bee",
+    "note": "Yoruba for family cloth.",
+    "themes": [
+     "weddings",
+     "clothing",
+     "Africa"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Polterabend",
+    "pos": "noun",
+    "def": "A German party before a wedding where the guests smash old plates for luck, and the couple sweep up together.",
+    "ex": "At the Polterabend somebody smashed a good teapot by mistake.",
+    "say": "POL-ter-ah-bunt",
+    "note": "Glass must stay whole: only china may be broken.",
+    "themes": [
+     "weddings",
+     "parties",
+     "Germany"
+    ],
+    "g": 8
+   },
+   {
+    "w": "blackening",
+    "pos": "noun",
+    "def": "A messy custom in the north of Scotland: friends catch the bride or groom before the wedding and cover them with treacle (dark syrup), flour and feathers.",
+    "ex": "After the blackening it took three baths to find her again.",
+    "say": "BLAK-un-ing",
+    "note": "The name comes from soot. It may have grown out of an older custom of washing the couple's feet.",
+    "themes": [
+     "weddings",
+     "Scotland"
+    ],
+    "g": 8
+   },
+   {
+    "w": "jumping the broom",
+    "pos": "noun",
+    "def": "A wedding custom in which the couple jump over a broom together.",
+    "ex": "Jumping the broom was the last thing they did before the music began.",
+    "say": "",
+    "note": "In the American South, enslaved people were not allowed to marry by law, and many jumped a broom instead. Many Black couples in the United States and Canada do it now, by choice, to remember them. The first home of the custom is not certain.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mail-order bride",
+    "pos": "noun",
+    "ex": "The mail-order bride read his letters again on the train.",
+    "say": "",
+    "note": "Many people find the name unkind, because it makes a person sound like a parcel.",
+    "themes": [
+     "weddings",
+     "people",
+     "history"
+    ],
+    "g": 10,
+    "def": "A woman who finds a husband in another land through letters, a catalogue or an agency."
+   },
+   {
+    "w": "cohabit",
+    "pos": "verb",
+    "ex": "They cohabit happily, with separate bookshelves.",
+    "say": "koh-HAB-it",
+    "note": "From Latin words for together and live.",
+    "themes": [
+     "law",
+     "people"
+    ],
+    "g": 9,
+    "def": "To live together as a couple."
+   },
+   {
+    "w": "living in sin",
+    "pos": "phrase",
+    "ex": "Great-Aunt May told the priest that she was living in sin and enjoying it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "sayings",
+     "religion"
+    ],
+    "g": 10,
+    "def": "An old way to say that a couple live together without being married. Today it is mostly a joke."
+   },
+   {
+    "w": "nuptial",
+    "pos": "adjective",
+    "ex": "The nuptial soup had tiny meatballs in it.",
+    "say": "NUP-shul",
+    "note": "From the Latin word for marry. The plural, nuptials, means the wedding itself.",
+    "themes": [
+     "weddings"
+    ],
+    "g": 8,
+    "def": "To do with a wedding."
+   },
+   {
+    "w": "betrothed",
+    "pos": "noun",
+    "ex": "He wrote to his betrothed every Sunday.",
+    "say": "bih-TROHTHD",
+    "note": "An old-fashioned word. You can also be betrothed to someone.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 7,
+    "def": "The person you have promised to marry."
+   },
+   {
+    "w": "love match",
+    "pos": "noun",
+    "ex": "The duke's third marriage was a love match.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "feelings"
+    ],
+    "g": 7,
+    "def": "A marriage made for love, not for money or family reasons."
+   },
+   {
+    "w": "polygyny",
+    "pos": "noun",
+    "ex": "The old king's polygyny made for a very long dinner table.",
+    "say": "puh-LIJ-ih-nee",
+    "note": "From Greek words for many and woman. Most polygamy is of this kind.",
+    "themes": [
+     "weddings",
+     "world"
+    ],
+    "g": 10,
+    "def": "One man having more than one wife at the same time."
+   },
+   {
+    "w": "grey divorce",
+    "pos": "noun",
+    "ex": "After her grey divorce she learned to ride a motorcycle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 9,
+    "def": "The divorce of a couple who are over 50 or so."
+   },
+   {
+    "w": "irreconcilable differences",
+    "pos": "noun (plural)",
+    "ex": "Their irreconcilable differences began with the thermostat.",
+    "say": "ih-rek-un-SY-luh-bul DIF-er-un-siz",
+    "note": "Words from American divorce law. Canadian law says breakdown of the marriage.",
+    "themes": [
+     "law",
+     "weddings"
+    ],
+    "g": 10,
+    "def": "Quarrels that a couple cannot mend."
+   },
+   {
+    "w": "palimony",
+    "pos": "noun",
+    "ex": "The newspapers called it palimony, and the judge did not laugh.",
+    "say": "PAL-ih-moh-nee",
+    "note": "Pal plus alimony. It became famous through a court case in California in the 1970s about the actor Lee Marvin.",
+    "themes": [
+     "law",
+     "money",
+     "blend"
+    ],
+    "g": 10,
+    "def": "A joking name for money paid to a former partner you were never married to."
+   },
+   {
+    "w": "widowhood",
+    "pos": "noun",
+    "ex": "In her widowhood she took up painting.",
+    "say": "WID-oh-hood",
+    "note": "",
+    "themes": [
+     "people",
+     "sadness"
+    ],
+    "g": 7,
+    "def": "The time after the death of a husband or wife."
+   },
+   {
+    "w": "golf widow",
+    "pos": "noun",
+    "ex": "The golf widow bought herself a drum kit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sports"
+    ],
+    "g": 7,
+    "def": "A joking name for a woman who is alone a lot because her husband is always out playing golf."
+   },
+   {
+    "w": "old maid",
+    "pos": "noun",
+    "ex": "The so-called old maid owned three houses and a horse.",
+    "say": "",
+    "note": "Today people say single, or say nothing at all.",
+    "themes": [
+     "people",
+     "insults"
+    ],
+    "g": 8,
+    "def": "An unkind old name for a woman who never married. Also a card game."
+   },
+   {
+    "w": "confirmed bachelor",
+    "pos": "noun",
+    "ex": "Our neighbour was a confirmed bachelor until he met Doris.",
+    "say": "kun-FURMD BACH-uh-ler",
+    "note": "In old newspapers it was often a quiet way to say that a man was gay.",
+    "themes": [
+     "people"
+    ],
+    "g": 9,
+    "def": "A man who means never to marry."
+   },
+   {
+    "w": "badeken",
+    "pos": "noun",
+    "ex": "At the badeken he looked at her and cried.",
+    "say": "buh-DEK-un",
+    "note": "From the Yiddish word for cover.",
+    "themes": [
+     "weddings",
+     "Jewish life"
+    ],
+    "g": 10,
+    "def": "The moment before a Jewish wedding when the groom covers the bride's face with her veil."
+   },
+   {
+    "w": "aufruf",
+    "pos": "noun",
+    "ex": "After the aufruf the children threw candy.",
+    "say": "OWF-roof",
+    "note": "Yiddish for calling up.",
+    "themes": [
+     "weddings",
+     "Jewish life",
+     "religion"
+    ],
+    "g": 10,
+    "def": "A Jewish custom before a wedding: the groom, and in many places the couple, is called up in the synagogue for a blessing over the Torah."
+   },
+   {
+    "w": "roka",
+    "pos": "noun",
+    "ex": "After the roka there were sweets for the whole street.",
+    "say": "ROH-kuh",
+    "note": "From a word for stop: the search for a partner is over.",
+    "themes": [
+     "weddings",
+     "India"
+    ],
+    "g": 8,
+    "def": "A small Punjabi family gathering that makes a match official."
+   },
+   {
+    "w": "milni",
+    "pos": "noun",
+    "ex": "At the milni her uncle lifted his uncle off the ground.",
+    "say": "MIL-nee",
+    "note": "From the Punjabi word for meet.",
+    "themes": [
+     "weddings",
+     "India",
+     "families"
+    ],
+    "g": 8,
+    "def": "The meeting of the two families just before a Punjabi wedding, with garlands and hugs."
+   },
+   {
+    "w": "lazo",
+    "pos": "noun",
+    "ex": "Her godparents laid the lazo over their shoulders.",
+    "say": "LAH-soh",
+    "note": "Spanish for a loop. Lasso is the same word.",
+    "themes": [
+     "weddings",
+     "religion",
+     "Mexico"
+    ],
+    "g": 8,
+    "def": "A long loop of beads or cord laid around both the bride and the groom at many Mexican and Filipino weddings."
+   }
+  ],
+  "treasure": [
+   {
+    "w": "troth",
+    "pos": "noun",
+    "def": "A very old word for a faithful promise.",
+    "ex": "She gave him her troth and half of her sandwich.",
+    "say": "TROHTH",
+    "note": "A sister of the word truth. It lives on inside betrothed.",
+    "themes": [
+     "weddings",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "betroth",
+    "pos": "verb",
+    "def": "To promise in marriage. Parents once did it for their children.",
+    "ex": "The duke wished to betroth his daughter to a man she had never seen.",
+    "say": "bih-TROHTH",
+    "note": "Made from troth, a promise.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "plight",
+    "pos": "verb",
+    "def": "To pledge, above all in the old words to plight your troth: to promise to marry and be true.",
+    "ex": "They will plight their troth in the orchard.",
+    "say": "PLYT",
+    "note": "From an Old English word for danger: a promise is something you risk. The plight that means a sorry state has mostly another root.",
+    "themes": [
+     "weddings",
+     "Old English"
+    ],
+    "g": 8
+   },
+   {
+    "w": "handfast",
+    "pos": "verb",
+    "def": "To promise marriage by joining hands. Some couples today have their hands tied with a ribbon.",
+    "ex": "They asked a friend to handfast them under the oak.",
+    "say": "",
+    "note": "From Old Norse words for hand and make firm. The story that it was once a trial marriage for a year and a day is often told, but historians doubt it.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "breach of promise",
+    "pos": "noun",
+    "def": "The act of breaking off an engagement. A woman could once take a man to court for it and ask for money.",
+    "ex": "She sued him for breach of promise and bought a sweet shop with the money.",
+    "say": "BREECH uv PROM-iss",
+    "note": "England ended such court cases in 1971. Saskatchewan did not do so until 2010.",
+    "themes": [
+     "weddings",
+     "law",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tocher",
+    "pos": "noun",
+    "def": "A Scots word for a dowry (what a bride's family gave with her).",
+    "ex": "Her tocher was a cow, a pot and a good name.",
+    "say": "TOKH-er (kh as in loch)",
+    "note": "From Gaelic.",
+    "themes": [
+     "weddings",
+     "money",
+     "Scotland"
+    ],
+    "g": 8
+   },
+   {
+    "w": "rèiteach",
+    "pos": "noun",
+    "def": "An old engagement party in the Scottish Highlands. A friend asked for the bride in riddles, and her family offered him the wrong women first, as a joke.",
+    "ex": "At the rèiteach they offered him her grandmother.",
+    "say": "RAY-chukh (kh as in loch)",
+    "note": "Scottish Gaelic for agreement or settlement.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "parties"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bidding",
+    "pos": "noun",
+    "def": "An old Welsh custom: everyone was asked to a wedding and brought money, which the couple paid back when the guests married.",
+    "ex": "They bought two pigs with the gifts from the bidding.",
+    "say": "",
+    "note": "A man called the bidder walked from house to house with the invitation. It was most common in the southwest of Wales.",
+    "themes": [
+     "weddings",
+     "Wales",
+     "money",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bridesboy",
+    "pos": "noun",
+    "def": "In Newfoundland, a young man who helped the groom and went around the harbour to invite the guests.",
+    "ex": "The bridesboy had a drink in every house and was late for supper.",
+    "say": "",
+    "note": "A local word, now old. The women who helped were bridesgirls. It is in the Dictionary of Newfoundland English.",
+    "themes": [
+     "weddings",
+     "people",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bridewain",
+    "pos": "noun",
+    "def": "An old custom in the north of England: a wagon full of furniture and gifts for a bride's new home.",
+    "ex": "A cradle was tied to the top of the bridewain.",
+    "say": "BRYD-wayn",
+    "note": "Wain is an old word for wagon.",
+    "themes": [
+     "weddings",
+     "England",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "penny wedding",
+    "pos": "noun",
+    "def": "An old Scottish wedding to which each guest paid a small sum. What was left over helped the couple to begin.",
+    "ex": "There were three fiddlers at the penny wedding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "money",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "infare",
+    "pos": "noun",
+    "def": "A party to welcome a bride to her new home, usually the day after the wedding.",
+    "ex": "The infare went on until the cows came home, and so did the cows.",
+    "say": "IN-fair",
+    "note": "An old word from Scotland, which also went to the American South. From Old English for going in.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "parties"
+    ],
+    "g": 8
+   },
+   {
+    "w": "broose",
+    "pos": "noun",
+    "def": "A race at old Scottish weddings from the church to the new home.",
+    "ex": "The baker's boy won the broose on a borrowed horse.",
+    "say": "",
+    "note": "It was run on foot or on horseback. Nobody is sure where the word comes from.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "horses"
+    ],
+    "g": 8
+   },
+   {
+    "w": "creeling",
+    "pos": "noun",
+    "def": "An old Scottish joke on a bridegroom: he had to carry a basket of stones around the village until his bride kissed him.",
+    "ex": "She let the creeling go on for quite a while.",
+    "say": "KREEL-ing",
+    "note": "A creel is a big basket.",
+    "themes": [
+     "weddings",
+     "Scotland",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "besom wedding",
+    "pos": "noun",
+    "def": "An old Welsh wedding in which the couple jumped over a broom in the doorway.",
+    "ex": "Nobody tripped at the besom wedding, which was a good sign.",
+    "say": "BEE-zum WED-ing",
+    "note": "A besom is a broom of twigs. The custom is told of in Wales and among Romani people, but historians have found little proof that it was ever common.",
+    "themes": [
+     "weddings",
+     "Wales",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bride-ale",
+    "pos": "noun",
+    "def": "An old word for a wedding feast.",
+    "ex": "The whole village drank and danced at the bride-ale.",
+    "say": "",
+    "note": "Ale once meant a feast as well as a drink. Said quickly for some hundreds of years, bride-ale turned into bridal.",
+    "themes": [
+     "weddings",
+     "parties",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bridelope",
+    "pos": "noun",
+    "def": "A lost word for a wedding, and one of the oldest in English.",
+    "ex": "No one was late for the bridelope.",
+    "say": "BRYD-lohp",
+    "note": "It goes back to Old English and means bride run. Perhaps the bride was hurried to her new home, but nobody knows for certain.",
+    "themes": [
+     "weddings",
+     "Old English",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bridegroom",
+    "pos": "noun",
+    "def": "The full, old word for a groom.",
+    "ex": "The bridegroom had hay in his hair.",
+    "say": "BRYD-groom",
+    "note": "In Old English it was brydguma, bride man. When people forgot the word guma, they put groom in its place, so a horse groom moved into the wedding by mistake.",
+    "themes": [
+     "weddings",
+     "people",
+     "Old English"
+    ],
+    "g": 6
+   },
+   {
+    "w": "paranymph",
+    "pos": "noun",
+    "def": "A very old word for a best man or a bridesmaid.",
+    "ex": "The paranymph had lost the map to the church.",
+    "say": "PAIR-uh-nimf",
+    "note": "From Greek words for beside and bride. In the Netherlands, two paranymphs still stand by a student who defends a thesis (a very long essay).",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "epithalamium",
+    "pos": "noun",
+    "def": "A poem or song made for a wedding.",
+    "ex": "The epithalamium had 30 verses, and the soup got cold.",
+    "say": "ep-ih-thuh-LAY-mee-um",
+    "note": "From Greek words for at the bride's room.",
+    "themes": [
+     "weddings",
+     "poems"
+    ],
+    "g": 9
+   },
+   {
+    "w": "prothalamion",
+    "pos": "noun",
+    "def": "A poem for a wedding that is still to come.",
+    "ex": "He read his prothalamion at the rehearsal.",
+    "say": "proh-thuh-LAY-mee-un",
+    "note": "The poet Edmund Spenser made up the word for the title of a poem in 1596.",
+    "themes": [
+     "weddings",
+     "poems"
+    ],
+    "g": 9
+   },
+   {
+    "w": "hymeneal",
+    "pos": "adjective",
+    "def": "To do with weddings. A word for poets.",
+    "ex": "The choir sang a hymeneal song about doves.",
+    "say": "hy-muh-NEE-ul",
+    "note": "From Hymen, the Greek god of weddings.",
+    "themes": [
+     "weddings",
+     "myths",
+     "poetic words"
+    ],
+    "g": 11
+   },
+   {
+    "w": "connubial",
+    "pos": "adjective",
+    "def": "To do with married life.",
+    "ex": "They sat in connubial silence, each with half of the newspaper.",
+    "say": "kuh-NOO-bee-ul",
+    "note": "From Latin words for together and marry.",
+    "themes": [
+     "weddings",
+     "Latin"
+    ],
+    "g": 9
+   },
+   {
+    "w": "wedlock",
+    "pos": "noun",
+    "def": "The state of being married.",
+    "ex": "They have lived in wedlock and in the same apartment since 1970.",
+    "say": "WED-lok",
+    "note": "It has nothing to do with a lock. The end is an Old English ending for an act or a state, so the whole word meant the giving of a promise.",
+    "themes": [
+     "weddings",
+     "Old English"
+    ],
+    "g": 8
+   },
+   {
+    "w": "helpmeet",
+    "pos": "noun",
+    "def": "An old word for a husband or wife who is a real help.",
+    "ex": "She was his helpmeet for 50 harvests.",
+    "say": "HELP-meet",
+    "note": "A happy mistake. In the English Bible of 1611, Eve is \"an help meet for him\", and meet there means fitting. People ran the two words together.",
+    "themes": [
+     "people",
+     "religion",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "yokefellow",
+    "pos": "noun",
+    "def": "An old word for a husband or wife, or for someone who works beside you.",
+    "ex": "His yokefellow pulled as hard as he did.",
+    "say": "YOHK-fel-oh",
+    "note": "A yoke is the wooden bar that joins two oxen at the neck.",
+    "themes": [
+     "people",
+     "farm",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Darby and Joan",
+    "pos": "noun",
+    "def": "A devoted old couple who are happy to stay at home together.",
+    "ex": "They are the Darby and Joan of our street, with matching slippers.",
+    "say": "DAR-bee und JOHN",
+    "note": "A British saying. The two are in a poem printed in London in 1735.",
+    "themes": [
+     "people",
+     "sayings",
+     "England"
+    ],
+    "g": 7
+   },
+   {
+    "w": "benedict",
+    "pos": "noun",
+    "def": "A man who has just married after saying for years that he never would.",
+    "ex": "Our proud benedict has bought an apron.",
+    "say": "BEN-ih-dikt",
+    "note": "From Benedick in Shakespeare's Much Ado About Nothing, who swears he will die a bachelor. Also spelled benedick.",
+    "themes": [
+     "people",
+     "Shakespeare",
+     "eponyms"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Dunmow flitch",
+    "pos": "noun",
+    "def": "A side of bacon given in Dunmow, in England, to a couple who can prove that they have not been sorry about their marriage for a year and a day.",
+    "ex": "They won the Dunmow flitch and argued about how to carry it home.",
+    "say": "DUN-moh FLICH",
+    "note": "A flitch is one side of a pig. Chaucer joked about the custom 600 years ago, and it is still held every leap year, with a judge and a jury.",
+    "themes": [
+     "weddings",
+     "England",
+     "food"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pin money",
+    "pos": "noun",
+    "def": "A small sum that a husband gave his wife to spend as she liked.",
+    "ex": "She put her pin money into railway shares.",
+    "say": "",
+    "note": "The pins may have been real ones: clothes once needed a great many. Later it meant any small sum for little things.",
+    "themes": [
+     "money",
+     "history",
+     "sayings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "morning gift",
+    "pos": "noun",
+    "def": "A present, sometimes land, that a husband gave his wife on the morning after the wedding.",
+    "ex": "Her morning gift was a whole village.",
+    "say": "",
+    "note": "An old custom of the Germanic peoples, the Anglo-Saxons among them. It was hers to keep.",
+    "themes": [
+     "weddings",
+     "Old English",
+     "gifts"
+    ],
+    "g": 9
+   },
+   {
+    "w": "morganatic",
+    "pos": "adjective",
+    "def": "Used of a marriage between a prince and a woman of lower rank. She and the children could not have his title or his lands.",
+    "ex": "After his morganatic marriage the prince was poorer and much happier.",
+    "say": "mor-guh-NAT-ik",
+    "note": "From the old morning gift: it was all the wife would ever get. Most such marriages were in the German lands. It is also called a left-handed marriage.",
+    "themes": [
+     "weddings",
+     "law",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "jointure",
+    "pos": "noun",
+    "def": "Land or money set aside at the wedding, for the wife to live on if her husband died first.",
+    "ex": "Her jointure was a small house and all the pears.",
+    "say": "JOYN-cher",
+    "note": "",
+    "themes": [
+     "weddings",
+     "law",
+     "money",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "relict",
+    "pos": "noun",
+    "def": "An old word for a widow. You may see it on gravestones.",
+    "ex": "The stone says: Anne, relict of John.",
+    "say": "REL-ikt",
+    "note": "From Latin for left behind.",
+    "themes": [
+     "people",
+     "sadness",
+     "old words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "viduity",
+    "pos": "noun",
+    "def": "A rare word for the time of being a widow.",
+    "ex": "She wore black for one year of her viduity and red for the other thirty.",
+    "say": "vih-DYOO-ih-tee",
+    "note": "From the Latin word for widow.",
+    "themes": [
+     "people",
+     "sadness",
+     "Latin"
+    ],
+    "g": 10
+   },
+   {
+    "w": "widow's weeds",
+    "pos": "noun (plural)",
+    "def": "The black clothes that a widow once wore.",
+    "ex": "She put away her widow's weeds and bought a yellow hat.",
+    "say": "",
+    "note": "Not the plants! This weed is an old word for clothes.",
+    "themes": [
+     "clothing",
+     "sadness",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "grass widow",
+    "pos": "noun",
+    "def": "A woman whose husband is away for a long time.",
+    "ex": "She was a grass widow every summer, while he worked on the ships.",
+    "say": "",
+    "note": "In the 1500s it was a rude name for a woman with no husband at all. Nobody is sure what the grass was, though it may have been a bed.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "levirate",
+    "pos": "noun",
+    "def": "The custom that a widow marries her dead husband's brother.",
+    "ex": "Under the levirate, her new husband was the boy who used to steal her plums.",
+    "say": "LEV-er-it",
+    "note": "From the Latin word for a husband's brother. It could keep a widow and her children safe, but she did not always have a choice.",
+    "themes": [
+     "weddings",
+     "families",
+     "world"
+    ],
+    "g": 10
+   },
+   {
+    "w": "walking marriage",
+    "pos": "noun",
+    "def": "A custom of the Mosuo people of China: the man visits at night and goes home to his mother's house in the morning.",
+    "ex": "In a walking marriage, the children grow up with their mother's family.",
+    "say": "",
+    "note": "Mosuo families go by the mother's side. An uncle often does what a father does elsewhere.",
+    "themes": [
+     "weddings",
+     "China",
+     "families"
+    ],
+    "g": 11
+   },
+   {
+    "w": "proxy marriage",
+    "pos": "noun",
+    "def": "A wedding at which somebody else stands in for a bride or groom who cannot be there.",
+    "ex": "At the proxy marriage his brother said the words for him.",
+    "say": "PROK-see MAIR-ij",
+    "note": "Kings and queens often did it. Montana, in the United States, still allows it for soldiers.",
+    "themes": [
+     "weddings",
+     "law",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "posthumous marriage",
+    "pos": "noun",
+    "def": "A marriage to someone who has died.",
+    "ex": "The posthumous marriage took place in an almost empty town hall.",
+    "say": "POS-chuh-mus MAIR-ij",
+    "note": "It is rare, but French law allows it. The law dates from 1959, after a dam broke and a pregnant woman lost the man she was going to marry.",
+    "themes": [
+     "weddings",
+     "law",
+     "France",
+     "sadness"
+    ],
+    "g": 11
+   },
+   {
+    "w": "sologamy",
+    "pos": "noun",
+    "def": "Marrying yourself.",
+    "ex": "Her sologamy had one advantage: she always won the argument.",
+    "say": "suh-LOG-uh-mee",
+    "note": "A new word. No law takes notice of it, but some people enjoy the party.",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "deuterogamy",
+    "pos": "noun",
+    "def": "A grand word for a second marriage.",
+    "ex": "He was so happy that he praised deuterogamy to every widower he met.",
+    "say": "doo-ter-OG-uh-mee",
+    "note": "From Greek words for second and marriage.",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "opsigamy",
+    "pos": "noun",
+    "def": "Marrying late in life.",
+    "ex": "Opsigamy suits them: she is 79 and he is 83.",
+    "say": "op-SIG-uh-mee",
+    "note": "From Greek words for late and marriage. Very rare.",
+    "themes": [
+     "weddings",
+     "time"
+    ],
+    "g": 8
+   },
+   {
+    "w": "misogamy",
+    "pos": "noun",
+    "def": "A strong dislike of marriage.",
+    "ex": "His misogamy lasted until he met the new librarian.",
+    "say": "mih-SOG-uh-mee",
+    "note": "From Greek words for hate and marriage. Not the same as misogyny, the hatred of women.",
+    "themes": [
+     "weddings",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "confarreation",
+    "pos": "noun",
+    "def": "The grandest kind of wedding in ancient Rome, in which the couple shared a cake.",
+    "ex": "The whole confarreation depended on one small cake.",
+    "say": "kun-fair-ee-AY-shun",
+    "note": "From the Latin for an old kind of wheat. Ten witnesses had to be there.",
+    "themes": [
+     "weddings",
+     "history",
+     "food",
+     "Latin"
+    ],
+    "g": 10
+   },
+   {
+    "w": "Fleet marriage",
+    "pos": "noun",
+    "def": "A quick, secret wedding in or near the Fleet, a prison in London, in the early 1700s.",
+    "ex": "The sailor had a Fleet marriage at noon and was at sea by six.",
+    "say": "",
+    "note": "Clergymen who were in prison for debt did it for a small fee. A new law put an end to it in March 1754.",
+    "themes": [
+     "weddings",
+     "law",
+     "history",
+     "England"
+    ],
+    "g": 10
+   },
+   {
+    "w": "smock wedding",
+    "pos": "noun",
+    "def": "An old wedding at which the bride wore only her smock (a plain undergarment), to show that she brought nothing with her.",
+    "ex": "The smock wedding took place in January, and it was a short one.",
+    "say": "",
+    "note": "People in England and New England believed that the new husband would then not have to pay her old debts. The law did not really say so.",
+    "themes": [
+     "weddings",
+     "law",
+     "money",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "skimmington",
+    "pos": "noun",
+    "def": "An old English way to shame a couple: a rude parade with pots, pans and people dressed up as husband and wife.",
+    "ex": "The skimmington stopped outside the baker's door.",
+    "say": "SKIM-ing-tun",
+    "note": "It was cruel, and often aimed at a wife who was said to beat her husband.",
+    "themes": [
+     "history",
+     "England",
+     "noisy fuss"
+    ],
+    "g": 10
+   },
+   {
+    "w": "wife selling",
+    "pos": "noun",
+    "def": "An old English custom: a man led his wife to market on a rope and sold her to another man. Often all three had agreed on it beforehand.",
+    "ex": "A crowd came to watch the wife selling and threw mud at the husband.",
+    "say": "",
+    "note": "It was never legal, but poor people could not get a divorce. The law of the time treated a wife almost as her husband's property. A few hundred cases are known, most of them from the 1700s and 1800s.",
+    "themes": [
+     "weddings",
+     "law",
+     "history",
+     "England"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "knobstick wedding",
+    "pos": "noun",
+    "def": "An old English wedding that a parish forced on a man and the pregnant woman he was said to have made pregnant, so that it would not have to feed the child.",
+    "ex": "Neither of them smiled at the knobstick wedding.",
+    "say": "",
+    "note": "The church wardens stood by with their staffs, sticks with a knob on top.",
+    "themes": [
+     "weddings",
+     "law",
+     "history",
+     "England"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "spousebreach",
+    "pos": "noun",
+    "def": "A lost word for being unfaithful to your husband or wife.",
+    "ex": "The priest spoke for an hour against spousebreach.",
+    "say": "SPOWS-breech",
+    "note": "",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cicisbeo",
+    "pos": "noun",
+    "def": "In Italy in the 1700s, the man who went everywhere with another man's wife, with her husband's blessing. Sometimes he was her lover.",
+    "ex": "The husband, the wife and the cicisbeo shared one carriage.",
+    "say": "chee-chiz-BAY-oh",
+    "note": "Italian. Probably from the sound of whispering.",
+    "themes": [
+     "people",
+     "Italy",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "trothplight",
+    "pos": "noun",
+    "ex": "Their trothplight was sealed with a kiss and a cheese.",
+    "say": "TROHTH-plyt",
+    "note": "",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 8,
+    "def": "A lost word for an engagement."
+   },
+   {
+    "w": "affiance",
+    "pos": "verb",
+    "ex": "The king would affiance his son to a princess of nine.",
+    "say": "uh-FY-uns",
+    "note": "From an old French word for trust. Fiancé is a cousin of it.",
+    "themes": [
+     "weddings",
+     "old words",
+     "French"
+    ],
+    "g": 9,
+    "def": "To promise in marriage. A word from old books."
+   },
+   {
+    "w": "espouse",
+    "pos": "verb",
+    "ex": "He came to espouse the miller's daughter and all of her opinions.",
+    "say": "ih-SPOWZ",
+    "note": "From the same Latin root as spouse.",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 9,
+    "def": "To marry. Today it mostly means to take up an idea and stand by it."
+   },
+   {
+    "w": "subarrhation",
+    "pos": "noun",
+    "ex": "For the subarrhation he had nothing but a brass curtain ring.",
+    "say": "sub-uh-RAY-shun",
+    "note": "From Latin words for under and pledge.",
+    "themes": [
+     "weddings",
+     "Latin",
+     "history"
+    ],
+    "g": 10,
+    "def": "A very rare word for the old custom of sealing an engagement with a gift, such as a ring."
+   },
+   {
+    "w": "bottom drawer",
+    "pos": "noun",
+    "ex": "There were six pillowcases and a teapot in her bottom drawer.",
+    "say": "",
+    "note": "It is the same thing as a hope chest.",
+    "themes": [
+     "weddings",
+     "England",
+     "furniture"
+    ],
+    "g": 7,
+    "def": "The British name for the linen and dishes a young woman saved for her marriage."
+   },
+   {
+    "w": "glory box",
+    "pos": "noun",
+    "ex": "Nan's glory box is full of fishing gear now.",
+    "say": "",
+    "note": "The rest of the English-speaking world may know a hope chest or a bottom drawer.",
+    "themes": [
+     "weddings",
+     "Australia",
+     "furniture"
+    ],
+    "g": 7,
+    "def": "The name in Australia and New Zealand for a box of linen saved for marriage."
+   },
+   {
+    "w": "bridesman",
+    "pos": "noun",
+    "ex": "Her brother was her bridesman and did her hair.",
+    "say": "BRYDZ-mun",
+    "note": "",
+    "themes": [
+     "weddings",
+     "people"
+    ],
+    "g": 7,
+    "def": "An old word for a man who helps at a wedding. Today it is also a man who stands with the bride."
+   },
+   {
+    "w": "helpmate",
+    "pos": "noun",
+    "ex": "My helpmate holds the ladder.",
+    "say": "HELP-mayt",
+    "note": "Made from helpmeet by people who thought that mate made more sense.",
+    "themes": [
+     "people"
+    ],
+    "g": 7,
+    "def": "A husband, wife or friend who helps you through life."
+   },
+   {
+    "w": "wedfellow",
+    "pos": "noun",
+    "ex": "Come in, and bring your wedfellow!",
+    "say": "WED-fel-oh",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 7,
+    "def": "A lost word for a husband or wife."
+   },
+   {
+    "w": "goodwife",
+    "pos": "noun",
+    "ex": "The goodwife counted the hens twice.",
+    "say": "GUUD-wyf",
+    "note": "It was shortened to Goody, as in Goody Two-Shoes.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 7,
+    "def": "An old word for the woman in charge of a house, and a polite title for her."
+   },
+   {
+    "w": "goodman",
+    "pos": "noun",
+    "ex": "Her goodman was asleep by the fire with his boots on.",
+    "say": "GUUD-mun",
+    "note": "Scots speakers kept it the longest.",
+    "themes": [
+     "people",
+     "Scotland",
+     "history"
+    ],
+    "g": 7,
+    "def": "An old word for a husband or the man of the house."
+   },
+   {
+    "w": "left-handed marriage",
+    "pos": "noun",
+    "ex": "His aunts would not speak of his left-handed marriage.",
+    "say": "",
+    "note": "It is said that the groom gave his left hand and not his right.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 10,
+    "def": "Another name for a morganatic marriage, in which the wife got no share of her husband's rank."
+   },
+   {
+    "w": "mésalliance",
+    "pos": "noun",
+    "ex": "The countess called it a mésalliance. Her son called it Tuesday.",
+    "say": "may-ZAL-ee-uns",
+    "note": "French for a bad match.",
+    "themes": [
+     "weddings",
+     "French"
+    ],
+    "g": 10,
+    "def": "A marriage to someone whom your family thinks beneath you."
+   },
+   {
+    "w": "sororate",
+    "pos": "noun",
+    "ex": "The sororate kept the two families together.",
+    "say": "suh-ROR-it",
+    "note": "From the Latin word for sister.",
+    "themes": [
+     "weddings",
+     "families",
+     "world"
+    ],
+    "g": 10,
+    "def": "The custom that a man marries his wife's sister, usually after his wife has died."
+   },
+   {
+    "w": "endogamy",
+    "pos": "noun",
+    "ex": "In that valley endogamy was the rule, and everyone had the same nose.",
+    "say": "en-DOG-uh-mee",
+    "note": "From Greek words for inside and marriage.",
+    "themes": [
+     "weddings",
+     "world"
+    ],
+    "g": 10,
+    "def": "Marrying only inside your own group."
+   },
+   {
+    "w": "exogamy",
+    "pos": "noun",
+    "ex": "With exogamy, every wedding brings new songs to the village.",
+    "say": "ek-SOG-uh-mee",
+    "note": "From Greek words for outside and marriage.",
+    "themes": [
+     "weddings",
+     "world"
+    ],
+    "g": 10,
+    "def": "Marrying only outside your own group."
+   },
+   {
+    "w": "digamy",
+    "pos": "noun",
+    "ex": "Digamy is allowed; bigamy is not.",
+    "say": "DIG-uh-mee",
+    "note": "From Greek words for twice and marriage.",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 9,
+    "def": "A second marriage after the first husband or wife has died or the marriage has ended."
+   },
+   {
+    "w": "octogamy",
+    "pos": "noun",
+    "ex": "After her octogamy she knew a great deal about wedding cake.",
+    "say": "ok-TOG-uh-mee",
+    "note": "Chaucer's Wife of Bath, who has had five husbands, talks about it in the 1300s.",
+    "themes": [
+     "weddings",
+     "number words"
+    ],
+    "g": 9,
+    "def": "Marrying eight times."
+   },
+   {
+    "w": "gamophobia",
+    "pos": "noun",
+    "ex": "His gamophobia got worse every time she looked in a jeweller's window.",
+    "say": "gam-uh-FOH-bee-uh",
+    "note": "From Greek words for marriage and fear.",
+    "themes": [
+     "weddings",
+     "phobias"
+    ],
+    "g": 8,
+    "def": "A fear of marriage."
+   },
+   {
+    "w": "unwive",
+    "pos": "verb",
+    "ex": "No judge can unwive me, said the sailor.",
+    "say": "un-WYV",
+    "note": "The word wive, to marry a woman, was common in Shakespeare's time.",
+    "themes": [
+     "weddings",
+     "old words"
+    ],
+    "g": 9,
+    "def": "A lost word: to take away a man's wife."
+   },
+   {
+    "w": "bedding ceremony",
+    "pos": "noun",
+    "ex": "At the bedding ceremony somebody threw a stocking at the groom.",
+    "say": "",
+    "note": "It showed that the marriage was complete.",
+    "themes": [
+     "weddings",
+     "history"
+    ],
+    "g": 12,
+    "def": "An old custom: the guests put the newlyweds to bed, with jokes and blessings, and then usually went away.",
+    "adult": true
+   },
+   {
+    "w": "wittol",
+    "pos": "noun",
+    "ex": "The wittol set three places at the table.",
+    "say": "WIT-ul",
+    "note": "Probably made from wit, to know, and cuckold.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 12,
+    "def": "An old word for a man who knows that his wife has a lover and does not mind.",
+    "adult": true
+   }
+  ]
+ }
+}
