@@ -15,13 +15,15 @@
       // i18n-skip-end
       const jump = text => { const to = TEMPLATES.find(one => one.n === +/\d+$/.exec(text)[0]); if (!to || to.id === sheet.id) return document.createTextNode(text); const go = make('button', text, JUMP); go.type = 'button'; go.addEventListener('click', () => selectTemplate(to.id)); return go; };
       const plain = text => text.split(SPOT).map((part, at) => (!part ? '' : (I18N.mark(part), at % 2 ? (/ \d+$/.test(part) ? jump(part) : link(part, 'https://' + part.toLowerCase())) : document.createTextNode(part)))).filter(Boolean);
+      // the browser is asked to keep nothing: no list of earlier answers, no copy to open the page again with, and no spelling check, which can send the words to a company
+      const quiet = el => { el.autocomplete = 'off'; el.spellcheck = false; el.setAttribute('autocorrect', 'off'); el.setAttribute('writingsuggestions', 'false'); };
       // a blank to type in: one row, or as many as the words need. What is typed is drawn on the printed sheet and in the PDF
       const blank = (key, rows, name, shape) => {
-        blanks++; const el = make(rows ? 'textarea' : 'input', [], shape); if (rows) el.rows = rows; else el.type = 'text'; el.autocomplete = 'off'; el.value = mine[key] || ''; if (name) el.setAttribute('aria-label', name);
+        blanks++; const el = make(rows ? 'textarea' : 'input', [], shape); if (rows) el.rows = rows; else el.type = 'text'; quiet(el); el.value = mine[key] || ''; if (name) el.setAttribute('aria-label', name);
         const grow = () => { if (rows && el.scrollHeight > el.clientHeight + 2) el.style.height = el.scrollHeight + 'px'; };
         el.addEventListener('input', () => { REF11.type(sheet.id, key, el.value.trim() ? el.value : ''); grow(); }); requestAnimationFrame(grow); return el;
       };
-      const tick = text => { blanks++; const el = make('input'); el.type = 'checkbox'; el.checked = !!mine[blankOf('tick', text)]; el.addEventListener('change', () => REF11.type(sheet.id, blankOf('tick', text), el.checked)); return make('label', [el, make('div', lines(text))]); };
+      const tick = text => { blanks++; const el = make('input'); el.type = 'checkbox'; quiet(el); el.checked = !!mine[blankOf('tick', text)]; el.addEventListener('change', () => REF11.type(sheet.id, blankOf('tick', text), el.checked)); return make('label', [el, make('div', lines(text))]); };
       const gaps = (part, text, count) => part.split(/(\{\d+\})/).flatMap(bit => (/^\{\d+\}$/.test(bit) ? [blank(blankOf('gap', text, count.at++), 0, tell(text).replace(/\{\d+\}|\*\*/g, '').trim(), GAP)] : bit ? plain(bit) : []));
       const words = (text, inLink, count = { at: 0 }) => tell(text).split('**').flatMap((part, at) => { const kids = !part ? [] : inLink ? [document.createTextNode(I18N.mark(part))] : gaps(part, text, count); return at % 2 && part ? [make('b', kids)] : kids; });
       const lines = (cell, address) => [].concat(cell).filter(text => typeof text === 'string' && text).map(text => make('div', address ? link(words(text, true), address) : words(text)));
@@ -43,7 +45,8 @@
       const name = TEMPLATES.find(one => one.id === sheet.id).name, parts = sheet.web(P), named = parts.length && parts[0][0] === name;
       return (named ? [] : [make('h1', words(name))]).concat(parts.flatMap(([title, ...blocks], at) => {
         const before = blanks, shown = blocks.filter(block => kinds[block[0]]).map(([kind, ...rest]) => kinds[kind](...rest));
-        return [make(at || !named ? 'h2' : 'h1', words(title)), ...shown, ...(!before && blanks ? [make('p', words('You can type in the blanks and tick the boxes here. It is all printed with the sheet and goes into the PDF. It is not saved: when you close the app, it is gone.'), 'sw-small')] : [])];
+        // what happens to typed words, said before the first blank
+        return [make(at || !named ? 'h2' : 'h1', words(title)), ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** the app does not save what you type. It is gone when you close the app. A PDF or a printout does keep it. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
       }));
     }
     function sheetWebSync() {

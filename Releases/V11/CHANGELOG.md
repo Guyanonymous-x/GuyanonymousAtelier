@@ -5,7 +5,7 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 ## The LGBTQ+ sheets are normal web pages on screen
 - Sheets 1159 to 1162 now work like 1163 and 1164: read, select and copy right away. They print as before.
 - Web addresses in the text, for example beside the help lines, open in a new browser tab. The number of another sheet opens that sheet.
-- Type in the blanks and tick the boxes right on the page. What you type is printed with the sheet and goes into the PDF. It is never saved: when you close the app, it is gone.
+- Type in the blanks and tick the boxes right on the page. What you type is printed with the sheet and goes into the PDF. The app never saves it: when you close the app, it is gone. A note above the blanks says what a browser, a PDF or a printout may keep.
 
 ## Corrected
 - Sheet 1163 on screen: a line in Spanish showed a piece of code after "Kids Help Phone", and the title "Jeunesse, J’écoute" was missing in French and Spanish.
