@@ -43,7 +43,8 @@
           ['Patterns and drawing (K to 12)', 'guide', REF11.items('wordsI')],
         ].filter(([, , items]) => items)],
         // Dave, 27 December 2026: posters and lessons that help students say what they really mean
-        ['saywell', 'Say what you really mean: posters', [
+        ['saywell', 'Posters: say what you mean, and English idioms', [
+          ['English idioms: what they mean and where they come from', 'chart', REF11.items('idioms')],
           ['Describing words', 'chart', REF11.items('sayD')],
           ['Feelings', 'chart', REF11.items('sayF')],
           ['Doing words', 'chart', REF11.items('sayV')],
@@ -147,6 +148,7 @@
         // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
         ['wordplay', 'Word posters, puzzles, games and makers', [
           ['Posters: say what you really mean', 'chart', ['sayD', 'sayF', 'sayV', 'sayP'].map(REF11.items).join(' ').replace(/\d+/g, '+$&')],
+          ['Posters: English idioms', 'chart', REF11.items('idioms').replace(/\d+/g, '+$&')],
           ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
           ['Word games to play', 'game', '+320 +339 +263 +267 +916'],
           ['Word cards and word makers', 'make', '+337 +336 +984 +319 +322 +160 +498 +940'],

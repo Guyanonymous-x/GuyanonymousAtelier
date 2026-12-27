@@ -371,6 +371,15 @@
     #sheet-web .sw-say dt:first-child { margin-top: 0; }
     #sheet-web .sw-say dd { margin: 0; }
     #sheet-web .sw-grade { font-weight: 400; font-size: 0.8em; color: #44506a; }
+    #sheet-web .sw-idiom { background: #fff; }
+    #sheet-web .sw-idiom h3 { display: flex; justify-content: space-between; gap: 0.6em; }
+    #sheet-web .sw-idiom h3 .sw-grade { color: #fff; }
+    #sheet-web .sw-idiom > p, #sheet-web .sw-idiom > details { margin: 0.5em 0.9em 0.7em; }
+    #sheet-web .sw-idiom details > div { margin-top: 0.4em; }
+    #sheet-web .sw-idiom summary { cursor: pointer; font-weight: 700; color: var(--ink); min-height: 1.9em; }
+    #sheet-web .sw-means { font-weight: 700; font-size: 1.12em; }
+    #sheet-web .sw-scene { padding: 0.5em 0.9em 0; }
+    #sheet-web .sw-scene svg { display: block; width: 100%; max-width: 24em; margin: 0 auto; }
     #sheet-web .sw-ticks { list-style: none; padding-left: 0; }
     #sheet-web .sw-ticks label { display: flex; gap: 0.6em; align-items: flex-start; cursor: pointer; font: inherit; color: inherit; margin: 0; }
     #sheet-web .sw-ticks input { width: 1.15em; height: 1.15em; margin: 0.2em 0 0; flex: none; accent-color: #0b4fb3; }

@@ -42,8 +42,13 @@
       const letters = (list, now) => make('div', list.map(letter => { const go = make('button', letter, letter === now ? 'sw-letter sw-on' : 'sw-letter'); go.type = 'button'; if (letter === now) go.setAttribute('aria-current', 'true'); go.addEventListener('click', () => { const tpl = currentTemplate(); setPaperParam(tpl, 'letter', letter); buildPaperControls(); updateHUD(); }); return go; }), 'sw-letters');
       // a poster of better words: coloured cards (mod-saywell.js)
       const poster = groups => make('div', groups.map(([name, ink, tint, list]) => { const card = make('div', [make('h3', words(name)), make('dl', list.flatMap(([word, grade, means]) => [make('dt', [...words(word), ...(grade ? [make('span', words(grade), 'sw-grade')] : [])]), ...(means ? [make('dd', words(means))] : [])]))], 'sw-say'); card.style.setProperty('--ink', ink); card.style.setProperty('--tint', tint); return card; }), 'sw-says');
+      // English idioms: a card for each, with its picture, and its story to open (mod-idioms.js)
+      const sayings = list => make('div', list.map(one => {
+        const picture = make('div', [], 'sw-scene'), story = make('details', [make('summary', words('How it came to be')), ...lines(one.story)]); picture.innerHTML = one.svg;
+        const card = make('div', [make('h3', [...words(one.name), ...(one.grade ? [make('span', words(one.grade), 'sw-grade')] : [])]), picture, make('p', words(one.means), 'sw-means'), make('p', words(one.example)), story], 'sw-say sw-idiom'); card.style.setProperty('--ink', one.ink); return card;
+      }), 'sw-says');
       const kinds = {
-        find, letters, poster,
+        find, letters, poster, sayings,
         p: text => make('p', words(text)), small: text => make('p', words(text), 'sw-small'), h: text => make('h3', words(text)), rule: () => make('hr'),
         note: text => make('div', lines(text), NOTE), warn: text => make('div', lines(text), WARN),
         dots: list => make('ul', list.map(one => make('li', lines(one)))), ticks: list => make('ul', list.map(one => make('li', tick(one))), TICKS), steps: list => make('ol', list.map(one => make('li', lines(one)))),

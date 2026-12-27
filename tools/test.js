@@ -320,7 +320,7 @@ if (!only || only === 'i18n') {
     return out;
   };`);
   const WRONG = {
-    en: /\b(maths|anticlockwise|center(s|ed|ing)?|catalog|gray|favorite|behavior|organis(?!m)\w*|idealis\w*|normalis\w*|stylis\w*|summaris\w*)\b/i,
+    en: /\b(maths|anticlockwise|center(s|ed|ing)?|catalog|gray|favorite|behavior|organis(?!m)\w*|idealis\w*|normalis\w*|stylis(?!h|t)\w*|summaris\w*)\b/i,
     'en-US': /\b(\w*colour\w*|\w*centre[sd]?|grey\w*|neighbour\w*|favourite\w*|harbour\w*|behaviour\w*|labelled|labelling|\w*metres?|catalogue|chequer\w*|practis(e|ed|ing)|maths|anticlockwise)\b/i,
     'en-GB': /\b(\w*color(?!ado)\w*|center(s|ed|ing)?|gray|favorite|behavior|organiz\w*|initializ\w*|labeled|catalog|counterclockwise)\b/i,
   };

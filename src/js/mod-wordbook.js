@@ -70,7 +70,7 @@
       const ALL = WORDBOOK.flatMap(([number, , title, shelf, , rows]) => rows.map(row => row.concat([title, number, shelf]))).sort(byName);
       const less = row => row[6] >= 5 || row[7] || row[10] === 'E', first = row => row[0].normalize('NFD').replace(/[^A-Za-z]/g, '').charAt(0).toUpperCase();
       const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(letter => ALL.some(row => first(row) === letter));
-      const letterSel = () => pSel('letter', 'Letter', 'A', LETTERS.map(letter => [letter, letter]).concat([['all', 'A to Z (many pages)']])), whichSel = () => pSel('which', 'Words', 'less', [['less', 'Lost, old and less used words'], ['all', 'Everyday words too']]);
+      const letterSel = () => pSel('letter', 'First letter', 'A', LETTERS.map(letter => [letter, letter]).concat([['all', 'A to Z (many pages)']])), whichSel = () => pSel('which', 'Words', 'less', [['less', 'Lost, old and less used words'], ['all', 'Everyday words too']]);
       function dictionary(K, get, full) {
         const to = full ? 'all' : get('grade'), from = ALL.filter(row => (get('which') === 'all' || less(row)) && (row[7] ? full && get('adult') : to === 'all' || row[6] <= +to)), letter = get('letter'), list = letter === 'all' ? from : from.filter(row => first(row) === letter), o = Object.assign(show(get, full), { where: true });
         const look = text => { const q = text.toLowerCase().replace(/'/g, '’'), hit = from.filter(row => row[0].toLowerCase().includes(q)), more = from.filter(row => !hit.includes(row) && row[3].toLowerCase().includes(q)); hit.sort((one, two) => !one[0].toLowerCase().startsWith(q) - !two[0].toLowerCase().startsWith(q)); return [hit.length + more.length, wordTable(K, hit.concat(more).slice(0, 60), o)]; };

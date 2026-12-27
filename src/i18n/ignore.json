@@ -41,5 +41,13 @@
  "capacidad,~actividad",
  "<text paint-order=\"stroke\"",
  "abcdefghijklmnñopqrstuvwxyz",
- "fr#"
+ "fr#",
+ "wc-{1}-all",
+ "max-height:13rem;grid-template-columns:minmax(0,1fr)",
+ "grid-template-columns:repeat(auto-fill,minmax(2.6rem,1fr))",
+ "sw-letter sw-on",
+ "wc-{1}-{2}",
+ "--ink",
+ "--tint",
+ "sw-say sw-idiom"
 ]
