@@ -46,7 +46,7 @@
       return (named ? [] : [make('h1', words(name))]).concat(parts.flatMap(([title, ...blocks], at) => {
         const before = blanks, shown = blocks.filter(block => kinds[block[0]]).map(([kind, ...rest]) => kinds[kind](...rest));
         // what happens to typed words, said before the first blank
-        return [make(at || !named ? 'h2' : 'h1', words(title)), ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
+        return [make(at || !named ? 'h2' : 'h1', words(title)), ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder or a file. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
       }));
     }
     function sheetWebSync() {

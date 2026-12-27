@@ -49,6 +49,14 @@
     }
     // where the store could not be swapped, what was kept is wiped when the window closes
     if (!STORE_SHIMMED && REAL_STORE) window.addEventListener('pagehide', ev => { if (!ev.persisted && STORE_FORGET && !STORE_OLD) storeWipe(REAL_STORE); });
+    // A browser writes the text of the boxes on an open page to its files, to bring the page back after a crash, and leaves it there after
+    // closing (found in Chrome, Edge and Firefox, 26 December 2026). It leaves out boxes with autocomplete off, so every box gets that
+    const STORE_BOXES = 'input, textarea, select';
+    function storeQuiet(el) { if (el.nodeType !== 1) return; if (el.matches(STORE_BOXES)) el.setAttribute('autocomplete', 'off'); if (el.childElementCount) el.querySelectorAll(STORE_BOXES).forEach(box => box.setAttribute('autocomplete', 'off')); }
+    if (typeof MutationObserver === 'function' && document.documentElement && document.documentElement.nodeType === 1) {
+      storeQuiet(document.documentElement);
+      new MutationObserver(list => list.forEach(one => one.addedNodes.forEach(storeQuiet))).observe(document.documentElement, { childList: true, subtree: true });
+    }
     const STORE_MADE = /^atelier-(lists-v1|favourites|notes|notes-saved|palettes|constructions)$/;
     function storeTouched(k) { if (STORE_MADE.test(k)) STORE_CHANGED = true; if (FOLDER) FOLDER.touch(); }
 

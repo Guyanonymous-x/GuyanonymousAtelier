@@ -11,6 +11,8 @@ module.exports = ({ run, need, print }) => {
       need(`typed in a blank (${lang}, ${kind}): drawn as typed`, after.includes(tight(words)) && !before.includes(tight(words)), after.slice(0, 80)); put(id, kind, name, ''); need(`emptied again (${lang}, ${kind})`, tight(paper(id)) === before);
     }
   }
+  need('what is typed is not in the autosave or a link', !run(`REF11.type('ref-student-help-now', 'lines|x', 'Zorvex'); JSON.stringify(settingsSnapshot())`).includes('Zorvex')); run(`openTyped({ 'ref-student-help-now': { 'lines|x': 'From a file', bad: { a: 1 } }, 'no-such-sheet': { b: 'x' } })`);
+  need('what is typed comes back from a settings file', run(`JSON.stringify(REF11.typed['ref-student-help-now'])`) === '{"lines|x":"From a file"}' && run(`!REF11.typed['no-such-sheet']`), run(`JSON.stringify(REF11.typed['ref-student-help-now'])`)); run(`REF11.typed['ref-student-help-now'] = {}`);
   need('Spanish numbers: 3.5 and 1,234.5', run(`I18N.setLang('es', true); I18N.num(3.5) + ' ' + I18N.T('1,234.5 cm')`) === '3.5 1,234.5 cm', run(`I18N.num(3.5) + ' ' + I18N.T('1,234.5 cm')`));
   need('French numbers keep their comma', run(`I18N.setLang('fr', true); I18N.num(3.5)`) === '3,5'); run(`I18N.setLang('en', true)`);
   print(`Blanks of web pages: ${count} typed, drawn and emptied`);

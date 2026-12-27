@@ -390,12 +390,18 @@
       syncNumberBoxes();
       ctlSyncFixed();
     }
+    function openTyped(typed) {
+      Object.entries(typed || {}).forEach(([id, mine]) => { if (!TEMPLATES.some(one => one.id === id) || !mine || typeof mine !== 'object') return; REF11.typed[id] = {}; Object.entries(mine).forEach(([key, value]) => { if (value === true || typeof value === 'string') REF11.type(id, key, value); }); });
+      sheetWebKey = '';   // drawn again with these words
+    }
     function saveSettingsFile() {
       const data = settingsSnapshot();
       data.lists = listsInVals(state.paper.vals || {});
+      // V11.5: what is typed in the blanks of a sheet shown as a web page. Only in this file, which the person asks for: never in the autosave or in a link
+      const typed = Object.fromEntries(Object.entries(REF11.typed).filter(([, mine]) => Object.values(mine).some(Boolean))), some = Object.keys(typed).length > 0; if (some) data.typed = typed;
       const name = state.mode === 'paper' ? `paper-${currentTemplate().id}` : state.mode;
       triggerBlobDownload(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }), `atelier-${name}-${data.saved.slice(0, 10)}.atelier.json`);
-      showToast('Saved every setting to a .atelier.json file. Open it later to carry on exactly here.');
+      showToast(some ? 'Saved every setting, and what you typed on the pages, to a .atelier.json file. Open it later to carry on exactly here.' : 'Saved every setting to a .atelier.json file. Open it later to carry on exactly here.');
     }
     document.getElementById('btn-save-settings')?.addEventListener('click', saveSettingsFile);
     document.getElementById('btn-open-settings')?.addEventListener('click', () => document.getElementById('open-settings-file')?.click());
@@ -405,7 +411,7 @@
       if (/\.(pdf|svg|ai)$/i.test(f.name)) { setupFromFile(f, true).finally(() => { e.target.value = ''; }); return; }
       const rd = new FileReader();
       rd.onload = () => {
-        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); applySettings(data); libReveal(); showToast(`Opened ${f.name}.`); }
+        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); openTyped(data.typed); applySettings(data); libReveal(); showToast(`Opened ${f.name}.`); }
         catch (err) { console.error(err); showToast('Could not open that file: ' + err.message); }
         e.target.value = '';
       };
