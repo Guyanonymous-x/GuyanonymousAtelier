@@ -1,0 +1,2377 @@
+{
+ "id": "buildings-and-rooms",
+ "title": "Buildings and Rooms",
+ "shelf": "A",
+ "inspiredBy": "",
+ "intro": "Homes of every kind, the rooms inside them, the parts of a building from cellar to chimney, and the tools of the people who build. There are houses on wheels, on water and on stilts, tall towers of glass, and old words such as inglenook and oriel.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "house",
+    "pos": "noun",
+    "def": "A building where people live.",
+    "ex": "Our house has a red door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "home",
+    "pos": "noun",
+    "def": "The place where you live and feel safe.",
+    "ex": "After the trip, I was happy to be home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "door",
+    "pos": "noun",
+    "def": "The part of a wall that opens to let you in and out.",
+    "ex": "Please shut the door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "window",
+    "pos": "noun",
+    "def": "A piece of glass in a wall that lets in light.",
+    "ex": "I waved to Dad from the window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wall",
+    "pos": "noun",
+    "def": "One of the flat sides of a room.",
+    "ex": "I hung my painting on the wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "floor",
+    "pos": "noun",
+    "def": "The flat part of a room that you walk on.",
+    "ex": "My blocks are all over the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "roof",
+    "pos": "noun",
+    "def": "The top that covers a building and keeps out the rain.",
+    "ex": "The rain drummed on the roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ceiling",
+    "pos": "noun",
+    "def": "The top of a room, over your head.",
+    "ex": "I stuck glowing stars on my ceiling.",
+    "say": "SEE-ling",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stairs",
+    "pos": "noun (plural)",
+    "def": "Steps that go up and down inside a building.",
+    "ex": "The dog is waiting at the top of the stairs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chimney",
+    "pos": "noun",
+    "def": "A tall pipe or tower on a roof that lets out the smoke.",
+    "ex": "Smoke curled out of the chimney.",
+    "say": "CHIM-nee",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kitchen",
+    "pos": "noun",
+    "def": "The room where food is cooked.",
+    "ex": "The kitchen smells like pancakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bedroom",
+    "pos": "noun",
+    "def": "The room where you sleep.",
+    "ex": "I share a bedroom with my sister.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bathroom",
+    "pos": "noun",
+    "def": "The room where you wash and use the toilet.",
+    "ex": "Brush your teeth in the bathroom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 0
+   },
+   {
+    "w": "living room",
+    "pos": "noun",
+    "def": "The room where a family sits together.",
+    "ex": "We made a pillow fort in the living room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 0
+   },
+   {
+    "w": "playroom",
+    "pos": "noun",
+    "def": "A room for toys and games.",
+    "ex": "It rained, so we stayed in the playroom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 0
+   },
+   {
+    "w": "basement",
+    "pos": "noun",
+    "def": "The part of a house under the ground.",
+    "ex": "The washing machine is in the basement.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "attic",
+    "pos": "noun",
+    "def": "The space right under the roof of a house.",
+    "ex": "We found old hats in the attic.",
+    "say": "AT-ik",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "closet",
+    "pos": "noun",
+    "def": "A tiny room for clothes.",
+    "ex": "My cat had her kittens in the closet.",
+    "say": "KLOZ-it",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hallway",
+    "pos": "noun",
+    "def": "The long, narrow space that leads to the rooms.",
+    "ex": "Boots go in the hallway.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 1
+   },
+   {
+    "w": "porch",
+    "pos": "noun",
+    "def": "A small floor with a roof outside the front door.",
+    "ex": "Grandma shells peas on the porch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "garage",
+    "pos": "noun",
+    "def": "A building for a car.",
+    "ex": "My bike is in the garage.",
+    "say": "guh-RAHZH",
+    "note": "From the French word for keeping safe.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shed",
+    "pos": "noun",
+    "def": "A small building for garden tools.",
+    "ex": "The mower lives in the shed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "apartment",
+    "pos": "noun",
+    "def": "A home on one floor of a big building.",
+    "ex": "Our apartment is on the ninth floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tent",
+    "pos": "noun",
+    "def": "A house made of cloth that you can carry with you.",
+    "ex": "We slept in a tent by the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "treehouse",
+    "pos": "noun",
+    "def": "A little house up in a tree.",
+    "ex": "You need a ladder to get into our treehouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snow fort",
+    "pos": "noun",
+    "def": "A small house or wall that you build out of snow.",
+    "ex": "We hid behind the snow fort with our snowballs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "playhouse",
+    "pos": "noun",
+    "def": "A small house for children to play in.",
+    "ex": "My playhouse is a big cardboard box.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "houseboat",
+    "pos": "noun",
+    "def": "A boat that people live in.",
+    "ex": "There are flower pots on the deck of the houseboat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes",
+     "boats"
+    ],
+    "g": 1
+   },
+   {
+    "w": "school",
+    "pos": "noun",
+    "def": "The building where you go to learn.",
+    "ex": "Our school has a green roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "library",
+    "pos": "noun",
+    "def": "A building full of books that you can borrow.",
+    "ex": "I borrowed five books from the library.",
+    "say": "LY-brair-ee",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "store",
+    "pos": "noun",
+    "def": "A building where you buy things.",
+    "ex": "We bought milk at the store.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fire station",
+    "pos": "noun",
+    "def": "The building where the fire trucks stay.",
+    "ex": "The doors of the fire station flew open.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skyscraper",
+    "pos": "noun",
+    "def": "A very, very tall building.",
+    "ex": "From the top of the skyscraper, the cars look like ants.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "elevator",
+    "pos": "noun",
+    "def": "A small room that carries you up and down in a tall building.",
+    "ex": "May I push the button in the elevator?",
+    "say": "",
+    "note": "Lift in Britain.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ladder",
+    "pos": "noun",
+    "def": "Two long poles with steps between them, for climbing.",
+    "ex": "She went up the ladder to fix the roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hammer",
+    "pos": "noun",
+    "def": "A tool for hitting nails.",
+    "ex": "Tap the nail gently with the hammer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nail",
+    "pos": "noun",
+    "def": "A thin, sharp piece of metal that holds wood together.",
+    "ex": "The picture hangs on a nail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "brick",
+    "pos": "noun",
+    "def": "A hard block, often red, used to build walls.",
+    "ex": "The third little pig built his house with bricks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "saw",
+    "pos": "noun",
+    "def": "A tool with sharp teeth for cutting wood.",
+    "ex": "Dad cut the board with a saw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crane",
+    "pos": "noun",
+    "def": "A very tall machine that lifts heavy things.",
+    "ex": "The crane lifted a steel beam up to the workers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "builder",
+    "pos": "noun",
+    "def": "A person who makes houses and other buildings.",
+    "ex": "The builder wears a yellow hard hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "cottage",
+    "pos": "noun",
+    "def": "A small house, often in the country or beside a lake.",
+    "ex": "We spend two weeks at the cottage every July.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bungalow",
+    "pos": "noun",
+    "def": "A house with all its rooms on one floor.",
+    "ex": "Grandpa moved to a bungalow so he would not need stairs.",
+    "say": "BUNG-guh-loh",
+    "note": "From a Hindi word for a house in the Bengal style.",
+    "themes": [
+     "homes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mansion",
+    "pos": "noun",
+    "def": "A very large, grand house.",
+    "ex": "The mansion had forty rooms and a ballroom.",
+    "say": "MAN-shun",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "log cabin",
+    "pos": "noun",
+    "def": "A small house built of tree trunks laid on top of each other.",
+    "ex": "The settlers filled the gaps in the log cabin with moss and mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hut",
+    "pos": "noun",
+    "def": "A small, simple house with one room.",
+    "ex": "The fisherman kept his nets in a hut by the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yurt",
+    "pos": "noun",
+    "def": "A round tent with a wooden frame, covered with thick felt (pressed wool), used by herders in Central Asia.",
+    "ex": "The yurt was warm, even with snow outside.",
+    "say": "YURT",
+    "note": "",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "duplex",
+    "pos": "noun",
+    "def": "A house divided into two homes.",
+    "ex": "Our neighbours in the duplex play the piano.",
+    "say": "DOO-pleks",
+    "note": "From Latin for double.",
+    "themes": [
+     "homes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "townhouse",
+    "pos": "noun",
+    "def": "One of a row of tall, narrow houses joined at the sides.",
+    "ex": "Every townhouse on our street has a different coloured door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stilt house",
+    "pos": "noun",
+    "def": "A house on tall legs that stands above water or wet ground.",
+    "ex": "The fishers rowed home to their stilt house.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mobile home",
+    "pos": "noun",
+    "def": "A house that can be moved on wheels.",
+    "ex": "They parked their mobile home near the river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shelter",
+    "pos": "noun",
+    "def": "A place that gives safety to people or animals who have no home.",
+    "ex": "We take blankets to the shelter every winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lobby",
+    "pos": "noun",
+    "def": "The big room just inside the front door of a hotel or an office building.",
+    "ex": "Meet me in the lobby at noon.",
+    "say": "LOB-ee",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pantry",
+    "pos": "noun",
+    "def": "A small room or cupboard where food is kept.",
+    "ex": "The peanut butter is in the pantry.",
+    "say": "PAN-tree",
+    "note": "From Latin panis, bread.",
+    "themes": [
+     "rooms"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nursery",
+    "pos": "noun",
+    "def": "A bedroom for a baby.",
+    "ex": "They painted the nursery yellow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 2
+   },
+   {
+    "w": "den",
+    "pos": "noun",
+    "def": "A small, cosy room for reading or watching TV.",
+    "ex": "The whole family squeezed into the den to watch the game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 2
+   },
+   {
+    "w": "study",
+    "pos": "noun",
+    "def": "A quiet room for reading and writing.",
+    "ex": "My mom's study is full of plants and books.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cellar",
+    "pos": "noun",
+    "def": "A room under the ground where food was kept cool.",
+    "ex": "We store apples and potatoes in the cellar.",
+    "say": "SEL-er",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "balcony",
+    "pos": "noun",
+    "def": "A small floor with a railing that sticks out from an upstairs wall.",
+    "ex": "She grows tomatoes on her balcony.",
+    "say": "BAL-kuh-nee",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "patio",
+    "pos": "noun",
+    "def": "A flat, paved place outside a house for sitting and eating.",
+    "ex": "We ate corn on the patio.",
+    "say": "PAT-ee-oh",
+    "note": "From Spanish.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "veranda",
+    "pos": "noun",
+    "def": "A long, open porch with a roof along the side of a house.",
+    "ex": "On hot nights they slept on the veranda.",
+    "say": "vuh-RAN-duh",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "banister",
+    "pos": "noun",
+    "def": "The rail beside the stairs that you hold on to.",
+    "ex": "Please do not slide down the banister.",
+    "say": "BAN-ih-ster",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "doorknob",
+    "pos": "noun",
+    "def": "The round handle on a door.",
+    "ex": "The doorknob is too high for the baby.",
+    "say": "DOR-nob",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "windowsill",
+    "pos": "noun",
+    "def": "The flat shelf at the bottom of a window.",
+    "ex": "The cat naps on the windowsill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "threshold",
+    "pos": "noun",
+    "def": "The bottom of a doorway, which you step over to go in.",
+    "ex": "He stopped at the threshold and took off his boots.",
+    "say": "THRESH-ohld",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hinge",
+    "pos": "noun",
+    "def": "The metal part on the side of a door that lets it swing.",
+    "ex": "One drop of oil stopped the hinge from squeaking.",
+    "say": "HINJ",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shutter",
+    "pos": "noun",
+    "def": "A wooden cover for a window.",
+    "ex": "The wind banged a shutter all night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skylight",
+    "pos": "noun",
+    "def": "A window in a roof.",
+    "ex": "I can see the moon through the skylight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shingle",
+    "pos": "noun",
+    "def": "One of the thin, flat pieces that cover a roof in rows.",
+    "ex": "The storm tore off a shingle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gutter",
+    "pos": "noun",
+    "def": "The open pipe along the edge of a roof that carries away rain.",
+    "ex": "Leaves had plugged the gutter.",
+    "say": "",
+    "note": "Many Canadians call it an eavestrough (EEVZ-trof).",
+    "themes": [
+     "buildings",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "arch",
+    "pos": "noun",
+    "def": "A curved top over a door, a window or a bridge.",
+    "ex": "We walked under a stone arch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "shapes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "column",
+    "pos": "noun",
+    "def": "A tall, round post that holds up part of a building.",
+    "ex": "Four white columns stand in front of the bank.",
+    "say": "KOL-um",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dome",
+    "pos": "noun",
+    "def": "A round roof like half a ball.",
+    "ex": "Pigeons circled the golden dome.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "shapes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "beam",
+    "pos": "noun",
+    "def": "A long, strong piece of wood or steel that holds up a floor or a roof.",
+    "ex": "Uncle Jo bumps his head on the low beam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foundation",
+    "pos": "noun",
+    "def": "The strong bottom part under the ground that a building stands on.",
+    "ex": "They poured the concrete foundation before the snow came.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plank",
+    "pos": "noun",
+    "def": "A long, flat board.",
+    "ex": "A plank led across the muddy yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "plaster",
+    "pos": "noun",
+    "def": "A soft, white paste that dries hard and smooth on walls.",
+    "ex": "He patched the hole in the wall with plaster.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "concrete",
+    "pos": "noun",
+    "def": "A mix of sand, stones, water and a grey powder called cement that dries as hard as rock.",
+    "ex": "We put our handprints in the wet concrete.",
+    "say": "KON-kreet",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scaffolding",
+    "pos": "noun",
+    "def": "A frame of poles and boards for people to stand on while they work high on a building.",
+    "ex": "Painters whistled up on the scaffolding.",
+    "say": "SKAF-ul-ding",
+    "note": "",
+    "themes": [
+     "buildings",
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bulldozer",
+    "pos": "noun",
+    "def": "A big machine with a wide blade in front that pushes earth.",
+    "ex": "The bulldozer pushed the dirt into a hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "drill",
+    "pos": "noun",
+    "def": "A tool that turns fast to make holes.",
+    "ex": "The drill whined as it went into the wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "screwdriver",
+    "pos": "noun",
+    "def": "A tool for turning screws.",
+    "ex": "Hand me the screwdriver, please.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tape measure",
+    "pos": "noun",
+    "def": "A long, thin strip with numbers that rolls out to show how long things are.",
+    "ex": "The tape measure snapped back into its case.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "measuring"
+    ],
+    "g": 2
+   },
+   {
+    "w": "plumber",
+    "pos": "noun",
+    "def": "A person who fixes water pipes.",
+    "ex": "The plumber found a toy car in the drain.",
+    "say": "PLUM-er",
+    "note": "From Latin plumbum, lead: old pipes were made of that metal.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "electrician",
+    "pos": "noun",
+    "def": "A person who puts in and fixes electric wires.",
+    "ex": "The electrician turned the power off first.",
+    "say": "ih-lek-TRISH-un",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bricklayer",
+    "pos": "noun",
+    "def": "A person who builds walls out of bricks.",
+    "ex": "The bricklayer tapped each brick into line.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "architect",
+    "pos": "noun",
+    "def": "A person who plans and draws buildings before they are built.",
+    "ex": "The architect wants a garden on every roof.",
+    "say": "AR-kih-tekt",
+    "note": "From Greek for master builder.",
+    "themes": [
+     "jobs",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blueprint",
+    "pos": "noun",
+    "def": "A detailed plan for a building.",
+    "ex": "The blueprint showed three bathrooms.",
+    "say": "",
+    "note": "The first ones really were blue, with white lines.",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "church",
+    "pos": "noun",
+    "def": "A building where Christians pray together.",
+    "ex": "The bells of the church rang on Sunday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mosque",
+    "pos": "noun",
+    "def": "A building where Muslims pray together.",
+    "ex": "We left our shoes at the door of the mosque.",
+    "say": "MOSK",
+    "note": "",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 3
+   },
+   {
+    "w": "synagogue",
+    "pos": "noun",
+    "def": "A building where Jewish people pray and learn together.",
+    "ex": "Noah read from the Torah at the synagogue.",
+    "say": "SIN-uh-gog",
+    "note": "From Greek for a coming together.",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 3
+   },
+   {
+    "w": "temple",
+    "pos": "noun",
+    "def": "A building where people of many faiths, such as Hindus and Buddhists, pray.",
+    "ex": "The temple smelled of flowers and incense.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gurdwara",
+    "pos": "noun",
+    "def": "A building where Sikhs pray together and where everyone is welcome to a free meal.",
+    "ex": "We ate lentils and warm bread at the gurdwara.",
+    "say": "gur-DWAH-ruh",
+    "note": "From Punjabi.",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 3
+   },
+   {
+    "w": "museum",
+    "pos": "noun",
+    "def": "A building that shows old, beautiful or interesting things.",
+    "ex": "There is a whole dinosaur in the museum.",
+    "say": "myoo-ZEE-um",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "theatre",
+    "pos": "noun",
+    "def": "A building where people watch plays or films.",
+    "ex": "The lights went down in the theatre.",
+    "say": "THEE-uh-ter",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "arena",
+    "pos": "noun",
+    "def": "A large building with seats all around, for hockey games and concerts.",
+    "ex": "The whole arena jumped up when we scored.",
+    "say": "uh-REE-nuh",
+    "note": "From the Latin word for sand, which covered the floor in Roman times.",
+    "themes": [
+     "buildings",
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stadium",
+    "pos": "noun",
+    "def": "A huge place with rows of seats where people watch sports.",
+    "ex": "Fifty thousand people filled the stadium.",
+    "say": "STAY-dee-um",
+    "note": "",
+    "themes": [
+     "buildings",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "factory",
+    "pos": "noun",
+    "def": "A building where many things are made with machines.",
+    "ex": "My aunt works in a chocolate factory.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "warehouse",
+    "pos": "noun",
+    "def": "A huge building where goods are stored before they are sold.",
+    "ex": "Forklifts zoomed around the warehouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pyramid",
+    "pos": "noun",
+    "def": "A huge building with a square bottom and sides that meet in a point.",
+    "ex": "The Great Pyramid in Egypt is more than 4500 years old.",
+    "say": "PEER-uh-mid",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "CN Tower",
+    "pos": "noun",
+    "def": "A very tall tower in Toronto with a glass floor near the top.",
+    "ex": "I lay down on the glass floor of the CN Tower.",
+    "say": "",
+    "note": "It opened in 1976. At 553 metres, it was the tallest tower in the world for more than thirty years.",
+    "themes": [
+     "buildings",
+     "Canada"
+    ],
+    "g": 2
+   }
+  ],
+  "expert": [
+   {
+    "w": "architecture",
+    "pos": "noun",
+    "def": "The art of planning buildings.",
+    "ex": "The architecture of the new library makes you want to walk in.",
+    "say": "AR-kih-tek-cher",
+    "note": "",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "facade",
+    "pos": "noun",
+    "def": "The front of a building, the side that faces the street.",
+    "ex": "Behind its grand facade the hotel was falling apart.",
+    "say": "fuh-SAHD",
+    "note": "From French, and in the end from Italian for face.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "atrium",
+    "pos": "noun",
+    "def": "A tall, open hall in the middle of a building, often with a glass roof.",
+    "ex": "Trees grow in the atrium of the hospital.",
+    "say": "AY-tree-um",
+    "note": "In a Roman house, it was the main room and was open to the sky.",
+    "themes": [
+     "rooms"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mezzanine",
+    "pos": "noun",
+    "def": "A low extra floor between two others, often like a wide balcony.",
+    "ex": "The cafe is up on the mezzanine.",
+    "say": "MEZ-uh-neen",
+    "note": "From Italian for middle.",
+    "themes": [
+     "rooms"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vestibule",
+    "pos": "noun",
+    "def": "A small room between the outer door and the inside of a building.",
+    "ex": "Stamp off the snow in the vestibule.",
+    "say": "VES-tih-byool",
+    "note": "",
+    "themes": [
+     "rooms"
+    ],
+    "g": 6
+   },
+   {
+    "w": "foyer",
+    "pos": "noun",
+    "def": "The entrance hall of a theatre, a hotel or a house.",
+    "ex": "We hung up our coats in the foyer.",
+    "say": "FOY-ay",
+    "note": "From French for a hearth (fireplace), where people came to warm themselves.",
+    "themes": [
+     "rooms"
+    ],
+    "g": 6
+   },
+   {
+    "w": "penthouse",
+    "pos": "noun",
+    "def": "An apartment on the top floor of a tall building.",
+    "ex": "From the penthouse you can see the mountains.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 6
+   },
+   {
+    "w": "condominium",
+    "pos": "noun",
+    "def": "A building in which each family owns its own apartment. People say condo for short.",
+    "ex": "They bought a unit in a condominium by the river.",
+    "say": "kon-duh-MIN-ee-um",
+    "note": "",
+    "themes": [
+     "homes"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tenement",
+    "pos": "noun",
+    "def": "A crowded apartment building for poor families, above all in the big cities of the 1800s.",
+    "ex": "Eight people shared two rooms in the tenement.",
+    "say": "TEN-uh-munt",
+    "note": "",
+    "themes": [
+     "homes",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "co-op",
+    "pos": "noun",
+    "def": "A building owned and run together by the people who live in it.",
+    "ex": "Everyone in our co-op takes a turn shovelling snow.",
+    "say": "KOH-op",
+    "note": "Short for co-operative.",
+    "themes": [
+     "homes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "longhouse",
+    "pos": "noun",
+    "def": "A long building where many families live together, built by peoples in many parts of the world.",
+    "ex": "Twenty families can live in one longhouse in Borneo.",
+    "say": "",
+    "note": "The Haudenosaunee (hoh-dee-noh-SHOH-nee) nations of North America and the Vikings built them too.",
+    "themes": [
+     "homes",
+     "history",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "half-timbered",
+    "pos": "adjective",
+    "def": "Built with a frame of dark wooden beams that you can see, with plaster or brick between them.",
+    "ex": "The half-timbered inn leans over the street.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Habitat 67",
+    "pos": "noun",
+    "def": "A building in Montreal made of concrete boxes piled up so that each home has a garden.",
+    "ex": "Habitat 67 looks like a giant's pile of blocks.",
+    "say": "",
+    "note": "The architect Moshe Safdie planned it for Expo 67, the world's fair of 1967.",
+    "themes": [
+     "homes",
+     "Canada",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Parliament Hill",
+    "pos": "noun",
+    "def": "The hill in Ottawa where the laws of Canada are made, in stone buildings with a tall clock tower.",
+    "ex": "We watched the fireworks on Parliament Hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "Canada",
+     "government"
+    ],
+    "g": 4
+   },
+   {
+    "w": "geodesic dome",
+    "pos": "noun",
+    "def": "A round building made of many small triangles.",
+    "ex": "Montreal's Biosphere is a geodesic dome.",
+    "say": "jee-uh-DES-ik",
+    "note": "",
+    "themes": [
+     "buildings",
+     "shapes",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cantilever",
+    "pos": "noun",
+    "def": "A beam or floor that sticks out into the air and is held up at one end only.",
+    "ex": "The balcony is a cantilever with nothing under it.",
+    "say": "KAN-tih-lee-ver",
+    "note": "",
+    "themes": [
+     "buildings",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "girder",
+    "pos": "noun",
+    "def": "A big, strong beam, mostly of steel, that holds up a bridge or a building.",
+    "ex": "The crane swung a girder into place.",
+    "say": "GUR-der",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "joist",
+    "pos": "noun",
+    "def": "One of the row of beams that hold up a floor or a ceiling.",
+    "ex": "Screw the hook into a joist or it will fall out.",
+    "say": "JOYST",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rafter",
+    "pos": "noun",
+    "def": "One of the sloping beams that hold up a roof.",
+    "ex": "A bat hung from the rafter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lintel",
+    "pos": "noun",
+    "def": "A flat piece of wood or stone across the top of a door or a window.",
+    "ex": "A horseshoe was nailed to the lintel.",
+    "say": "LIN-tul",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gable",
+    "pos": "noun",
+    "def": "The three-sided top of an end wall, under a sloping roof.",
+    "ex": "A small round window looks out from the gable.",
+    "say": "GAY-bul",
+    "note": "Anne of Green Gables, the famous book from Prince Edward Island, is named for them.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dormer",
+    "pos": "noun",
+    "def": "A window that stands up out of a sloping roof.",
+    "ex": "My bed fits right under the dormer.",
+    "say": "DOR-mer",
+    "note": "From an old French word for a bedroom.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "eaves",
+    "pos": "noun (plural)",
+    "def": "The edge of a roof that hangs out over the wall.",
+    "ex": "Icicles hung from the eaves.",
+    "say": "EEVZ",
+    "note": "To eavesdrop once meant to stand under the eaves and listen.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mansard",
+    "pos": "noun",
+    "def": "A roof with four sides, each with a steep lower part and a flatter upper part.",
+    "ex": "The attic under a mansard roof is almost as big as the floor below.",
+    "say": "MAN-sard",
+    "note": "Named after the French architect François Mansart.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mortar",
+    "pos": "noun",
+    "def": "The paste of sand, water and cement that holds bricks together.",
+    "ex": "Scrape off the extra mortar before it dries.",
+    "say": "MOR-ter",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "grout",
+    "pos": "noun",
+    "def": "The thin paste that fills the gaps between tiles.",
+    "ex": "He rubbed white grout between the bathroom tiles.",
+    "say": "GROWT",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "drywall",
+    "pos": "noun",
+    "def": "Large flat boards of pressed plaster used to make inside walls.",
+    "ex": "They put up drywall and then painted it blue.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "insulation",
+    "pos": "noun",
+    "def": "Thick, soft stuff inside walls that keeps the heat in.",
+    "ex": "Pink insulation peeked out of the hole in the wall.",
+    "say": "in-suh-LAY-shun",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "plumb line",
+    "pos": "noun",
+    "def": "A string with a weight on the end that shows if a wall is straight up and down.",
+    "ex": "The mason held up his plumb line and frowned at the wall.",
+    "say": "PLUM",
+    "note": "From Latin for lead, the metal of the weight.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "spirit level",
+    "pos": "noun",
+    "def": "A tool with a bubble in a tube that shows if something is perfectly flat.",
+    "ex": "The bubble in the spirit level sat right in the middle.",
+    "say": "",
+    "note": "Spirit is an old word for the alcohol in the tube.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "trowel",
+    "pos": "noun",
+    "def": "A small, flat tool for spreading wet plaster or for digging in a garden.",
+    "ex": "She smoothed the cement with a trowel.",
+    "say": "TROW-ul",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chisel",
+    "pos": "noun",
+    "def": "A tool with a sharp, flat end for cutting wood or stone.",
+    "ex": "Tap the chisel with a hammer.",
+    "say": "CHIZ-ul",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lathe",
+    "pos": "noun",
+    "def": "A machine that spins a piece of wood so that it can be cut into a round shape.",
+    "ex": "He turned four table legs on the lathe.",
+    "say": "LAYTH",
+    "note": "",
+    "themes": [
+     "tools",
+     "machines"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dovetail",
+    "pos": "noun",
+    "def": "A joint in wood where the parts fit together like the spread tails of birds.",
+    "ex": "The drawer has dovetails and not one nail.",
+    "say": "DUV-tayl",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cathedral",
+    "pos": "noun",
+    "def": "The large main church of a bishop (a leader of many churches).",
+    "ex": "It took two hundred years to build the cathedral.",
+    "say": "kuh-THEE-drul",
+    "note": "From a Greek word for a seat: the bishop has his chair there.",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 5
+   },
+   {
+    "w": "minaret",
+    "pos": "noun",
+    "def": "The tall, thin tower of a mosque, from which people are called to prayer.",
+    "ex": "The call to prayer rang out from the minaret.",
+    "say": "min-uh-RET",
+    "note": "From an Arabic word for a lighthouse.",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pagoda",
+    "pos": "noun",
+    "def": "A tower with many roofs, one above the other, found in East Asia.",
+    "ex": "Little bells hang from every corner of the pagoda.",
+    "say": "puh-GOH-duh",
+    "note": "",
+    "themes": [
+     "buildings",
+     "faith",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stupa",
+    "pos": "noun",
+    "def": "A round, bell-shaped Buddhist building that holds something holy.",
+    "ex": "The pilgrims walked around the stupa three times.",
+    "say": "STOO-puh",
+    "note": "From Sanskrit, an old language of India.",
+    "themes": [
+     "buildings",
+     "faith",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ziggurat",
+    "pos": "noun",
+    "def": "A huge, stepped tower of mud brick, built in ancient Iraq.",
+    "ex": "A temple once stood on top of the ziggurat.",
+    "say": "ZIG-uh-rat",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "obelisk",
+    "pos": "noun",
+    "def": "A tall stone post with four sides and a pointed top.",
+    "ex": "The obelisk was cut from one single stone.",
+    "say": "OB-uh-lisk",
+    "note": "The ancient Egyptians carved them in pairs. The word is Greek for a small spike.",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aqueduct",
+    "pos": "noun",
+    "def": "A bridge or channel that carries water to a town.",
+    "ex": "The Romans built an aqueduct with three rows of arches.",
+    "say": "AK-wuh-dukt",
+    "note": "From Latin for leading water.",
+    "themes": [
+     "buildings",
+     "history",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amphitheatre",
+    "pos": "noun",
+    "def": "A round or half-round outdoor theatre with rows of seats going up like stairs.",
+    "ex": "From the top row of the amphitheatre you can hear a coin drop.",
+    "say": "AM-fih-thee-uh-ter",
+    "note": "From Greek for a theatre on both sides.",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Colosseum",
+    "pos": "noun",
+    "def": "The giant round theatre of ancient Rome, where crowds watched fights.",
+    "ex": "The Colosseum could hold about 50,000 people.",
+    "say": "kol-uh-SEE-um",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gargoyle",
+    "pos": "noun",
+    "def": "A stone monster on a roof that spits rainwater away from the wall.",
+    "ex": "The gargoyle stuck out its tongue at the street.",
+    "say": "GAR-goyl",
+    "note": "From an old French word for throat.",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flying buttress",
+    "pos": "noun",
+    "def": "An arch of stone outside a tall church that props up its wall.",
+    "ex": "Each flying buttress leans on the wall like a helping arm.",
+    "say": "BUT-ris",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nave",
+    "pos": "noun",
+    "def": "The long main part of a church, where the people sit.",
+    "ex": "The choir walked slowly up the nave.",
+    "say": "NAYV",
+    "note": "Probably from Latin navis, a ship.",
+    "themes": [
+     "rooms",
+     "faith"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cloister",
+    "pos": "noun",
+    "def": "A covered walk around the garden of a monastery (a home of monks).",
+    "ex": "The monks walked and prayed in the cloister.",
+    "say": "KLOY-ster",
+    "note": "",
+    "themes": [
+     "buildings",
+     "faith"
+    ],
+    "g": 7
+   },
+   {
+    "w": "minimalist",
+    "pos": "adjective",
+    "def": "Plain and bare, with nothing that is not needed.",
+    "ex": "Her minimalist apartment held a bed, a lamp and one chair.",
+    "say": "MIN-ih-muh-list",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Brutalist",
+    "pos": "adjective",
+    "def": "Of a style of big, plain buildings of bare concrete, most of them from the 1950s to the 1970s.",
+    "ex": "Some people love the Brutalist library, and some want to tear it down.",
+    "say": "BROO-tuh-list",
+    "note": "From French béton brut, raw concrete, and not from the word brutal.",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Art Deco",
+    "pos": "adjective",
+    "def": "Of a style of the 1920s and 1930s with zigzags, sunbursts and shiny metal.",
+    "ex": "The old Art Deco cinema has a golden sun over the door.",
+    "say": "DEK-oh",
+    "note": "Short for French arts décoratifs, decorative arts.",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gentrification",
+    "pos": "noun",
+    "def": "What happens when richer people move into a poor area and prices rise until the old neighbours must leave.",
+    "ex": "Because of gentrification, the barber lost his shop.",
+    "say": "jen-trih-fih-KAY-shun",
+    "note": "",
+    "themes": [
+     "places",
+     "money"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "inglenook",
+    "pos": "noun",
+    "def": "A cosy corner beside a big old fireplace, with room for a seat.",
+    "ex": "Grandfather told ghost stories in the inglenook.",
+    "say": "ING-gul-nook",
+    "note": "Ingle is a Scottish word for a fire in a room.",
+    "themes": [
+     "rooms",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oriel",
+    "pos": "noun",
+    "def": "A window that sticks out from an upper wall and does not reach the ground.",
+    "ex": "The lady sat sewing in the oriel.",
+    "say": "OR-ee-ul",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "garret",
+    "pos": "noun",
+    "def": "A small, poor room under the roof.",
+    "ex": "The painter lived in a cold garret and ate bread and onions.",
+    "say": "GAIR-it",
+    "note": "From an old French word for a watchtower.",
+    "themes": [
+     "rooms",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "boudoir",
+    "pos": "noun",
+    "def": "A lady's small private room, in earlier times.",
+    "ex": "She read the letter alone in her boudoir.",
+    "say": "BOO-dwar",
+    "note": "From French bouder, to sulk: a room for sulking.",
+    "themes": [
+     "rooms",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "parlour",
+    "pos": "noun",
+    "def": "An old word for the best room of a house, where guests sat.",
+    "ex": "Children were not allowed in the parlour.",
+    "say": "PAR-ler",
+    "note": "From French parler, to talk.",
+    "themes": [
+     "rooms",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "drawing room",
+    "pos": "noun",
+    "def": "An old name for a grand sitting room.",
+    "ex": "After dinner the guests moved to the drawing room.",
+    "say": "",
+    "note": "Nobody had to draw there. It is short for withdrawing room.",
+    "themes": [
+     "rooms",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "privy",
+    "pos": "noun",
+    "def": "An old word for an outdoor toilet.",
+    "ex": "He ran through the snow to the privy.",
+    "say": "PRIV-ee",
+    "note": "From French for private.",
+    "themes": [
+     "rooms",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scullery",
+    "pos": "noun",
+    "def": "A small room beside an old kitchen where the pots were washed.",
+    "ex": "The scullery was full of steam and dirty pans.",
+    "say": "SKUL-er-ee",
+    "note": "",
+    "themes": [
+     "rooms",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stoop",
+    "pos": "noun",
+    "def": "The small set of steps in front of a house.",
+    "ex": "We sat on the stoop and ate watermelon.",
+    "say": "STOOP",
+    "note": "From Dutch.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lych-gate",
+    "pos": "noun",
+    "def": "A gate with a roof at the entrance to a churchyard.",
+    "ex": "The bride waited under the lych-gate until the rain stopped.",
+    "say": "LICH-gayt",
+    "note": "Lych is an old word for a body: the coffin rested there on the way to the grave.",
+    "themes": [
+     "buildings",
+     "history",
+     "faith"
+    ],
+    "g": 7
+   },
+   {
+    "w": "belfry",
+    "pos": "noun",
+    "def": "The part of a tower where the bells hang.",
+    "ex": "Bats really do live in the belfry.",
+    "say": "BEL-free",
+    "note": "At first the word had nothing to do with bells. It meant a tower on wheels used to attack castles.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cupola",
+    "pos": "noun",
+    "def": "A small dome or tower on top of a roof.",
+    "ex": "A weathervane turns on the cupola of the old barn.",
+    "say": "KYOO-puh-luh",
+    "note": "From Italian.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "finial",
+    "pos": "noun",
+    "def": "The fancy tip at the top of a gable, a post or a lamp.",
+    "ex": "A stone pineapple is the finial on each gatepost.",
+    "say": "FIN-ee-ul",
+    "note": "",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quoin",
+    "pos": "noun",
+    "def": "One of the large stones at the outside corner of a building.",
+    "ex": "The brick house has pale stone quoins.",
+    "say": "KOYN",
+    "note": "Coin in an older spelling. In French, coin still means a corner.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "corbel",
+    "pos": "noun",
+    "def": "A piece of stone sticking out from a wall to hold something up.",
+    "ex": "A carved face smiled from every corbel.",
+    "say": "KOR-bul",
+    "note": "Perhaps from old French for a little raven, because of its beak shape.",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caryatid",
+    "pos": "noun",
+    "def": "A column in the shape of a standing woman.",
+    "ex": "Each caryatid carries the porch roof on her head.",
+    "say": "kair-ee-AT-id",
+    "note": "",
+    "themes": [
+     "buildings",
+     "art",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "balustrade",
+    "pos": "noun",
+    "def": "A row of short posts with a rail along the top.",
+    "ex": "She leaned on the balustrade and looked down at the garden.",
+    "say": "bal-uh-STRAYD",
+    "note": "From Italian for the flower of the wild pomegranate, which has the shape of the posts.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "newel",
+    "pos": "noun",
+    "def": "The big post at the bottom of a staircase.",
+    "ex": "He always hung his hat on the newel.",
+    "say": "NOO-ul",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wainscot",
+    "pos": "noun",
+    "def": "Wooden boards that cover the lower part of a wall.",
+    "ex": "A mouse scratched behind the wainscot.",
+    "say": "WAYN-skut",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "wattle and daub",
+    "pos": "noun",
+    "def": "An old way to make walls: thin sticks woven together and covered with mud.",
+    "ex": "The walls of the hut were wattle and daub.",
+    "say": "WOT-ul and DAWB",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cob",
+    "pos": "noun",
+    "def": "A mix of clay, sand and straw for building thick walls.",
+    "ex": "The old cob cottage has round corners.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "adobe",
+    "pos": "noun",
+    "def": "Bricks of mud and straw dried in the sun.",
+    "ex": "The thick adobe walls kept the house cool.",
+    "say": "uh-DOH-bee",
+    "note": "The word came to Spanish from Arabic, and to Arabic from ancient Egypt.",
+    "themes": [
+     "buildings",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "soddy",
+    "pos": "noun",
+    "def": "A house that prairie settlers built from strips of grassy earth.",
+    "ex": "When it rained, the roof of the soddy dripped mud.",
+    "say": "SOD-ee",
+    "note": "",
+    "themes": [
+     "homes",
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crannog",
+    "pos": "noun",
+    "def": "A small island built by people in a lake, with a house on it, in ancient Scotland or Ireland.",
+    "ex": "The family rowed out to their crannog at dusk.",
+    "say": "KRAN-ug",
+    "note": "From Irish.",
+    "themes": [
+     "homes",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "broch",
+    "pos": "noun",
+    "def": "A round stone tower with a double wall, built in Scotland about 2000 years ago.",
+    "ex": "A staircase winds up inside the walls of the broch.",
+    "say": "BROKH",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trullo",
+    "pos": "noun",
+    "def": "A small, white, round house with a pointed stone roof, found in the south of Italy.",
+    "ex": "From the hill, each trullo looks like a gnome's hat.",
+    "say": "TROO-loh",
+    "note": "",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dacha",
+    "pos": "noun",
+    "def": "A Russian country house where a family spends the summer.",
+    "ex": "They grow cucumbers at their dacha.",
+    "say": "DAH-chuh",
+    "note": "",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chalet",
+    "pos": "noun",
+    "def": "A wooden house with a wide, sloping roof, like those in the Swiss mountains.",
+    "ex": "We drank hot chocolate at the ski chalet.",
+    "say": "sha-LAY",
+    "note": "From Swiss French.",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "riad",
+    "pos": "noun",
+    "def": "A house in Morocco built around an inside garden.",
+    "ex": "A fountain splashed in the middle of the riad.",
+    "say": "ree-AHD",
+    "note": "From the Arabic word for gardens.",
+    "themes": [
+     "homes",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "caravanserai",
+    "pos": "noun",
+    "def": "An inn with a big yard where travellers and their camels rested for the night.",
+    "ex": "At sunset the merchants reached the caravanserai.",
+    "say": "kair-uh-VAN-suh-ry",
+    "note": "From Persian for caravan and palace.",
+    "themes": [
+     "buildings",
+     "history",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hammam",
+    "pos": "noun",
+    "def": "A public steam bath in North Africa or the Middle East.",
+    "ex": "Women met to talk in the warm hammam.",
+    "say": "huh-MAHM",
+    "note": "From Arabic.",
+    "themes": [
+     "buildings",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "folly",
+    "pos": "noun",
+    "def": "A building put up only for fun, such as a fake ruined tower in a garden.",
+    "ex": "The rich man's folly was a castle with only one wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gazebo",
+    "pos": "noun",
+    "def": "A small open building with a roof, in a garden or a park.",
+    "ex": "The band played in the gazebo.",
+    "say": "guh-ZEE-boh",
+    "note": "Maybe a joke: gaze with a Latin ending, as if it meant I shall look.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pavilion",
+    "pos": "noun",
+    "def": "A light, open building in a park, or a big, fancy tent.",
+    "ex": "We ate our picnic in the pavilion when it rained.",
+    "say": "puh-VIL-yun",
+    "note": "From French for a tent, and in the end from Latin for a butterfly.",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rookery",
+    "pos": "noun",
+    "def": "An old word for a crowded, poor part of a city.",
+    "ex": "Dickens walked through the rookery at night to see how people lived.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "spite house",
+    "pos": "noun",
+    "def": "A house built just to annoy a neighbour.",
+    "ex": "The spite house was so thin that it was all windows and stairs.",
+    "say": "",
+    "note": "The Sam Kee Building in Vancouver, built in 1913, is sometimes called one. It is less than two metres deep at the ground.",
+    "themes": [
+     "homes",
+     "history",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "topping out",
+    "pos": "noun",
+    "def": "A small party held when the highest beam of a building is in place.",
+    "ex": "At the topping out, workers put a little fir tree on the roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "jobs"
+    ],
+    "g": 5
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE)",
+  "Wikipedia (facts in the notes: famous buildings, Habitat 67, CN Tower, Parliament of Canada and others)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. No Phrontistery glossary covers buildings; nave is also in its list of church words, with our own meaning here. Castle words are in Castles, kitchen tools in the kitchen and barns on the farm. No words from Indigenous languages were added."
+}

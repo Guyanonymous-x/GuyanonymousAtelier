@@ -1,0 +1,2206 @@
+{
+ "id": "trees-and-flowers",
+ "title": "Trees and Flowers",
+ "shelf": "B",
+ "inspiredBy": "",
+ "intro": "Trees, flowers, seeds, moss and mushrooms, with words for leaf shapes and for the work of a garden. At the end grow the old names, such as heartsease and love-in-a-mist. Some plants are poisonous, and the note says so: never taste a plant that you find.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "tree",
+    "pos": "noun",
+    "def": "A tall plant with a hard, woody trunk and branches.",
+    "ex": "A robin built a nest in our tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flower",
+    "pos": "noun",
+    "def": "The pretty, colourful part of a plant.",
+    "ex": "She picked one yellow flower for her teacher.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "leaf",
+    "pos": "noun",
+    "def": "One of the flat, green parts that grow on a plant.",
+    "ex": "A red leaf landed on my boot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "grass",
+    "pos": "noun",
+    "def": "The thin green plants that cover a lawn or a field.",
+    "ex": "The grass tickled my bare feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "seed",
+    "pos": "noun",
+    "def": "A small, hard thing that can grow into a new plant.",
+    "ex": "I pushed one seed into the dirt and gave it water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "root",
+    "pos": "noun",
+    "def": "The part of a plant that grows down into the ground and drinks water.",
+    "ex": "I tripped over a big tree root.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stem",
+    "pos": "noun",
+    "def": "The long, thin part of a plant that holds up the flower.",
+    "ex": "Hold the flower by its stem.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "trunk",
+    "pos": "noun",
+    "def": "The thick, middle part of a tree.",
+    "ex": "Three of us joined hands around the trunk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "branch",
+    "pos": "noun",
+    "def": "One of the arms of a tree.",
+    "ex": "A squirrel ran along the branch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bark",
+    "pos": "noun",
+    "def": "The rough outside of a tree.",
+    "ex": "Rub a crayon over paper to copy the bark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bud",
+    "pos": "noun",
+    "def": "A small, closed lump on a plant that opens into a leaf or a flower.",
+    "ex": "The bud opened, and there was a rose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "petal",
+    "pos": "noun",
+    "def": "One of the soft, coloured parts of a flower.",
+    "ex": "A pink petal floated on the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rose",
+    "pos": "noun",
+    "def": "A sweet-smelling flower with thorns on its stem.",
+    "ex": "Grandpa gave Grandma a red rose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "daisy",
+    "pos": "noun",
+    "def": "A flower with a yellow middle and white petals all around.",
+    "ex": "I put a daisy in my hair.",
+    "say": "DAY-zee",
+    "note": "From old English for day's eye: it opens in the morning and closes at night.",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tulip",
+    "pos": "noun",
+    "def": "A bright spring flower shaped like a cup.",
+    "ex": "One red tulip came up through the snow.",
+    "say": "TOO-lip",
+    "note": "The bulb is poisonous to eat.",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sunflower",
+    "pos": "noun",
+    "def": "A very tall flower with a big, round, brown middle and yellow petals.",
+    "ex": "The sunflower grew taller than my dad.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dandelion",
+    "pos": "noun",
+    "def": "A yellow flower that turns into a white puff you can blow away.",
+    "ex": "I made a wish and blew on the dandelion.",
+    "say": "DAN-dih-ly-un",
+    "note": "From French for lion's tooth, because of its jagged leaves.",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clover",
+    "pos": "noun",
+    "def": "A small plant with three round leaves together.",
+    "ex": "We looked for a clover with four leaves.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "acorn",
+    "pos": "noun",
+    "def": "The nut of an oak tree. It wears a little cap.",
+    "ex": "The squirrel hid an acorn under the leaves.",
+    "say": "AY-korn",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pine cone",
+    "pos": "noun",
+    "def": "The hard, bumpy thing that holds the seeds of a pine tree.",
+    "ex": "I painted a pine cone with glitter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "palm tree",
+    "pos": "noun",
+    "def": "A tall tree with no branches and a bunch of huge leaves at the top.",
+    "ex": "A coconut fell from the palm tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cactus",
+    "pos": "noun",
+    "def": "A desert plant with sharp spines that keeps water inside its thick stem.",
+    "ex": "Do not hug the cactus.",
+    "say": "KAK-tus",
+    "note": "For more than one, say cacti (KAK-ty) or cactuses.",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "moss",
+    "pos": "noun",
+    "def": "A soft, green, tiny plant that grows like a carpet on damp stones and logs.",
+    "ex": "The moss felt like a wet sponge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mushroom",
+    "pos": "noun",
+    "def": "A thing shaped like an umbrella that pops up from the ground after rain.",
+    "ex": "A slug was eating the mushroom.",
+    "say": "",
+    "note": "Many wild mushrooms are poisonous. A mushroom is a fungus (FUNG-gus), which is not a plant.",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "thorn",
+    "pos": "noun",
+    "def": "A sharp point on the stem of a plant.",
+    "ex": "A thorn caught my sleeve.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "weed",
+    "pos": "noun",
+    "def": "A plant that grows where people do not want it.",
+    "ex": "I pulled one weed out of the carrot patch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "garden",
+    "pos": "noun",
+    "def": "A piece of ground where people grow flowers or vegetables.",
+    "ex": "We grow beans in our garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flowerpot",
+    "pos": "noun",
+    "def": "A pot to grow a plant in.",
+    "ex": "A toad was sleeping under the flowerpot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "watering can",
+    "pos": "noun",
+    "def": "A can with a long spout for giving water to plants.",
+    "ex": "My watering can is shaped like an elephant.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rake",
+    "pos": "noun",
+    "def": "A tool with a long handle and a row of teeth for pulling leaves together.",
+    "ex": "She used a rake to make a giant pile of leaves.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bouquet",
+    "pos": "noun",
+    "def": "A bunch of flowers tied together.",
+    "ex": "The bride threw her bouquet over her shoulder.",
+    "say": "boo-KAY",
+    "note": "From French.",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pumpkin patch",
+    "pos": "noun",
+    "def": "A field where pumpkins grow.",
+    "ex": "We each chose one at the pumpkin patch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "maple",
+    "pos": "noun",
+    "def": "A tree with pointed leaves that turn red, orange or yellow in the fall.",
+    "ex": "The leaf on the Canadian flag comes from a maple.",
+    "say": "",
+    "note": "Its sap is boiled to make syrup.",
+    "themes": [
+     "plants",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "oak",
+    "pos": "noun",
+    "def": "A strong, wide tree that grows from an acorn.",
+    "ex": "The old oak behind the school is home to an owl.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "willow",
+    "pos": "noun",
+    "def": "A tree with long, thin leaves that often grows beside water.",
+    "ex": "We hid under the hanging branches of the willow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "birch",
+    "pos": "noun",
+    "def": "A tree with thin, papery bark, which is white on many kinds.",
+    "ex": "The birch stood out white against the dark spruces.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "evergreen",
+    "pos": "noun",
+    "def": "A tree or bush that stays green all winter.",
+    "ex": "Snow bent the branches of the evergreen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sprout",
+    "pos": "verb",
+    "def": "To begin to grow from a seed.",
+    "ex": "The beans sprout after about a week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bloom",
+    "pos": "verb",
+    "def": "To open into flowers.",
+    "ex": "The lilacs bloom at the end of May.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pollen",
+    "pos": "noun",
+    "def": "The fine, yellow dust inside a flower that helps to make seeds.",
+    "ex": "The bee came out covered in pollen.",
+    "say": "POL-un",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nectar",
+    "pos": "noun",
+    "def": "The sweet juice in a flower that bees and hummingbirds drink.",
+    "ex": "The hummingbird sipped nectar from the red flower.",
+    "say": "NEK-ter",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "lilac",
+    "pos": "noun",
+    "def": "A bush with bunches of small, sweet-smelling, light purple flowers.",
+    "ex": "You can smell the lilac from across the street.",
+    "say": "LY-luk",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "violet",
+    "pos": "noun",
+    "def": "A small purple flower that grows low in shady places.",
+    "ex": "A violet peeped out from between the roots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "daffodil",
+    "pos": "noun",
+    "def": "A yellow spring flower with a trumpet in the middle.",
+    "ex": "The first daffodil opened on the day the snow melted.",
+    "say": "DAF-uh-dil",
+    "note": "All parts of it are poisonous to eat.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crocus",
+    "pos": "noun",
+    "def": "A small, cup-shaped flower that blooms in early spring, sometimes in the snow.",
+    "ex": "One purple crocus came up by the front steps.",
+    "say": "KROH-kus",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "buttercup",
+    "pos": "noun",
+    "def": "A small, shiny, yellow wildflower.",
+    "ex": "Hold a buttercup under your chin and see if it glows yellow.",
+    "say": "",
+    "note": "Its juice can sting the skin, and it is poisonous to eat.",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bluebell",
+    "pos": "noun",
+    "def": "A spring flower with blue bells hanging in a row.",
+    "ex": "Not one bluebell moved in the quiet wood.",
+    "say": "",
+    "note": "It is poisonous to eat.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "poppy",
+    "pos": "noun",
+    "def": "A flower with thin petals, often bright red.",
+    "ex": "I pin a poppy to my coat in November.",
+    "say": "",
+    "note": "It became the flower of Remembrance Day because poppies grew over the battlefields of the First World War, as told in a poem by the Canadian doctor John McCrae.",
+    "themes": [
+     "plants",
+     "Canada",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trillium",
+    "pos": "noun",
+    "def": "A forest flower with three leaves and three petals.",
+    "ex": "A white trillium blooms in the woods in May.",
+    "say": "TRIL-ee-um",
+    "note": "The white trillium is the flower of Ontario.",
+    "themes": [
+     "plants",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "prairie crocus",
+    "pos": "noun",
+    "def": "A furry, light purple wildflower that opens on the prairie as soon as the snow goes.",
+    "ex": "The children raced to find the first prairie crocus.",
+    "say": "",
+    "note": "It is the flower of Manitoba. It is not a true crocus, and it is poisonous to eat.",
+    "themes": [
+     "plants",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "waterlily",
+    "pos": "noun",
+    "def": "A flower that floats on a pond among big, round leaves.",
+    "ex": "A frog sat beside the waterlily.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "blossom",
+    "pos": "noun",
+    "def": "A flower on a tree or bush, above all one that will turn into fruit.",
+    "ex": "Each apple blossom is pink at first, then white.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vine",
+    "pos": "noun",
+    "def": "A plant with a long stem that climbs or creeps along the ground.",
+    "ex": "The bean vine climbed all the way to the window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ivy",
+    "pos": "noun",
+    "def": "A climbing plant with shiny leaves that clings to walls and trees.",
+    "ex": "The ivy covered the old library up to the roof.",
+    "say": "",
+    "note": "Its berries are poisonous.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fern",
+    "pos": "noun",
+    "def": "A plant with feathery leaves and no flowers.",
+    "ex": "A baby fern is curled up tight like a snail.",
+    "say": "",
+    "note": "Ferns were growing long before the dinosaurs.",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "frond",
+    "pos": "noun",
+    "def": "The long, feathery leaf of a fern or a palm tree.",
+    "ex": "A frond brushed my cheek on the jungle path.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bamboo",
+    "pos": "noun",
+    "def": "A very tall grass with a hard, hollow stem.",
+    "ex": "Pandas eat bamboo nearly all day.",
+    "say": "bam-BOO",
+    "note": "Some kinds can grow close to a metre in one day.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spruce",
+    "pos": "noun",
+    "def": "An evergreen tree with short, sharp needles that you can roll between your fingers.",
+    "ex": "The spruce smelled like Christmas.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cedar",
+    "pos": "noun",
+    "def": "An evergreen tree with flat, soft, sweet-smelling leaves.",
+    "ex": "The closet was lined with cedar to keep moths away.",
+    "say": "SEE-der",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "redwood",
+    "pos": "noun",
+    "def": "A giant evergreen tree of California, the tallest kind of tree in the world.",
+    "ex": "We had to lie on our backs to see the top of the redwood.",
+    "say": "",
+    "note": "The tallest one known is over 115 metres high.",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "baobab",
+    "pos": "noun",
+    "def": "An African tree with a very fat trunk that stores water.",
+    "ex": "Twenty people could hide behind that baobab.",
+    "say": "BAY-oh-bab",
+    "note": "",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "banyan",
+    "pos": "noun",
+    "def": "A fig tree of India whose branches send down roots that turn into new trunks.",
+    "ex": "One banyan can look like a whole forest.",
+    "say": "BAN-yun",
+    "note": "It is the national tree of India.",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stump",
+    "pos": "noun",
+    "def": "The part of a tree that is left in the ground after it is cut down.",
+    "ex": "The stump made a good table for our picnic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sapling",
+    "pos": "noun",
+    "def": "A young, thin tree.",
+    "ex": "We tied the sapling to a stick so the wind would not break it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "twig",
+    "pos": "noun",
+    "def": "A very small branch.",
+    "ex": "The twig snapped under my foot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sap",
+    "pos": "noun",
+    "def": "The juice inside a plant that carries its food and water.",
+    "ex": "Drop by drop, the sap ran into the bucket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ring",
+    "pos": "noun",
+    "def": "One of the circles you see in a cut tree trunk, one for each year.",
+    "ex": "Every ring shows one summer and one winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bulb",
+    "pos": "noun",
+    "def": "A round root like an onion that a flower grows from.",
+    "ex": "Plant each tulip bulb in the fall with the pointed end up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shoot",
+    "pos": "noun",
+    "def": "A new stem or leaf that has just come out of the ground.",
+    "ex": "A green shoot came up between the bricks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hedge",
+    "pos": "noun",
+    "def": "A row of bushes planted close together to make a green wall.",
+    "ex": "The ball flew over the hedge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shrub",
+    "pos": "noun",
+    "def": "A bush: a woody plant that is smaller than a tree.",
+    "ex": "A rabbit lives under that shrub.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "photosynthesis",
+    "pos": "noun",
+    "def": "The way green plants use sunlight to make food from air and water.",
+    "ex": "Without photosynthesis, there would be nothing to eat.",
+    "say": "foh-toh-SIN-thuh-sis",
+    "note": "From Greek words for putting together with light.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chlorophyll",
+    "pos": "noun",
+    "def": "The green stuff in leaves that catches the sunlight.",
+    "ex": "In the fall the chlorophyll fades, and other colours show.",
+    "say": "KLOR-uh-fil",
+    "note": "From Greek for green leaf.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pollinate",
+    "pos": "verb",
+    "def": "To carry pollen (yellow flower dust) from one flower to another so that seeds can form.",
+    "ex": "Bats pollinate some desert plants at night.",
+    "say": "POL-ih-nayt",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "germinate",
+    "pos": "verb",
+    "def": "Of a seed, to wake up and start growing.",
+    "ex": "Keep the soil damp until the seeds germinate.",
+    "say": "JUR-mih-nayt",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spore",
+    "pos": "noun",
+    "def": "A tiny speck, like dust, from which a mushroom, a moss or a fern can grow.",
+    "ex": "A single spore can drift for miles.",
+    "say": "SPOR",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stamen",
+    "pos": "noun",
+    "def": "The part of a flower that makes pollen (yellow dust).",
+    "ex": "Touch a lily's stamen and your finger turns orange.",
+    "say": "STAY-mun",
+    "note": "From a Latin word for a thread.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pistil",
+    "pos": "noun",
+    "def": "The part in the middle of a flower where the seeds form.",
+    "ex": "A bee brushed pollen (yellow flower dust) onto the pistil.",
+    "say": "PIS-til",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sepal",
+    "pos": "noun",
+    "def": "One of the small green leaves that wrap a flower bud and sit under the open flower.",
+    "ex": "Each sepal folded back as the rose opened.",
+    "say": "SEE-pul",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "perennial",
+    "pos": "noun",
+    "def": "A plant that comes back every year without being planted again.",
+    "ex": "A peony is a perennial that may live a hundred years.",
+    "say": "puh-REN-ee-ul",
+    "note": "From Latin for through the years.",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "annual",
+    "pos": "noun",
+    "def": "A plant that lives for only one year or one summer.",
+    "ex": "A sunflower is an annual, so save some seeds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mulch",
+    "pos": "noun",
+    "def": "A layer of bark, straw or leaves spread on soil to keep it damp.",
+    "ex": "Spread mulch around the roses before winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "prune",
+    "pos": "verb",
+    "def": "To cut branches off a plant so that it grows better.",
+    "ex": "We prune the apple tree in March.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trellis",
+    "pos": "noun",
+    "def": "A frame of crossed sticks that a plant can climb.",
+    "ex": "Peas climbed the trellis to the very top.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "arboretum",
+    "pos": "noun",
+    "def": "A garden of many kinds of trees, planted for people to study and enjoy.",
+    "ex": "Each tree in the arboretum has a sign with its name.",
+    "say": "ar-buh-REE-tum",
+    "note": "",
+    "themes": [
+     "plants",
+     "places"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bonsai",
+    "pos": "noun",
+    "def": "A tiny tree grown in a small pot and shaped with great care.",
+    "ex": "My uncle's bonsai is older than he is.",
+    "say": "BON-sy",
+    "note": "From Japanese for planted in a tray.",
+    "themes": [
+     "plants",
+     "art",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ikebana",
+    "pos": "noun",
+    "def": "The Japanese art of arranging a few flowers and branches in a beautiful way.",
+    "ex": "In ikebana, the empty space matters as much as the flowers.",
+    "say": "ik-ay-BAH-nuh",
+    "note": "From Japanese for living flowers.",
+    "themes": [
+     "plants",
+     "art",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "topiary",
+    "pos": "noun",
+    "def": "The art of cutting bushes into shapes.",
+    "ex": "The topiary at the park has a green elephant and two swans.",
+    "say": "TOH-pee-air-ee",
+    "note": "",
+    "themes": [
+     "plants",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Venus flytrap",
+    "pos": "noun",
+    "def": "A plant with leaves like jaws that snap shut on insects.",
+    "ex": "The Venus flytrap closed on a spider.",
+    "say": "",
+    "note": "Its first home is a small part of North and South Carolina.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pitcher plant",
+    "pos": "noun",
+    "def": "A plant with leaves like jugs. Insects fall in, and the plant uses them as food.",
+    "ex": "A fly slid down inside the pitcher plant.",
+    "say": "",
+    "note": "The purple pitcher plant is the flower of Newfoundland and Labrador.",
+    "themes": [
+     "plants",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sundew",
+    "pos": "noun",
+    "def": "A bog plant whose leaves are covered in sticky drops that catch insects.",
+    "ex": "The drops on the sundew shone like honey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "corpse flower",
+    "pos": "noun",
+    "def": "A giant plant from Sumatra that smells like rotten meat when it blooms.",
+    "ex": "People lined up for hours to smell the corpse flower.",
+    "say": "KORPS",
+    "note": "The smell brings the flies and beetles that carry its pollen (yellow flower dust).",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "puffball",
+    "pos": "noun",
+    "def": "A round, white mushroom that puffs out a brown cloud when it is old.",
+    "ex": "I poked the old puffball and it smoked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "heartwood",
+    "pos": "noun",
+    "def": "The hard, dark wood in the middle of a tree trunk.",
+    "ex": "The carver chose a piece of red heartwood.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sapwood",
+    "pos": "noun",
+    "def": "The softer, paler wood just under the bark, where the sap (tree juice) runs.",
+    "ex": "The sapwood was still wet when we split the log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cambium",
+    "pos": "noun",
+    "def": "The thin, living layer under the bark that makes a tree grow thicker every year.",
+    "ex": "If a beaver chews through the cambium all the way around, the tree dies.",
+    "say": "KAM-bee-um",
+    "note": "From a Latin word for change.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "xylem",
+    "pos": "noun",
+    "def": "The tiny tubes in a plant that carry water up from the roots.",
+    "ex": "Put celery in blue water and its xylem turns blue.",
+    "say": "ZY-lum",
+    "note": "From the Greek word for wood.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "phloem",
+    "pos": "noun",
+    "def": "The tiny tubes in a plant that carry sugar from the leaves to the other parts.",
+    "ex": "The phloem brings sweet sap down to the roots.",
+    "say": "FLOH-em",
+    "note": "From the Greek word for bark.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "petiole",
+    "pos": "noun",
+    "def": "The little stalk that joins a leaf to its stem.",
+    "ex": "A maple leaf has a long red petiole.",
+    "say": "PET-ee-ohl",
+    "note": "From Latin for little foot.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lenticel",
+    "pos": "noun",
+    "def": "One of the small marks on bark that let air into the tree.",
+    "ex": "Each dark line on a birch is a lenticel.",
+    "say": "LEN-tih-sel",
+    "note": "From the Latin word for a lentil, because of its shape.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "calyx",
+    "pos": "noun",
+    "def": "The ring of small green leaves under a flower.",
+    "ex": "The petals fell, but the calyx stayed on the strawberry.",
+    "say": "KAY-liks",
+    "note": "From a Greek word for the case of a bud.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "corolla",
+    "pos": "noun",
+    "def": "All the petals of one flower together.",
+    "ex": "The corolla of a petunia is shaped like a trumpet.",
+    "say": "kuh-ROL-uh",
+    "note": "From Latin for a little crown.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lanceolate",
+    "pos": "adjective",
+    "def": "Of a leaf, long and narrow with a pointed tip, like the head of a spear.",
+    "ex": "The willow has lanceolate leaves.",
+    "say": "LAN-see-uh-layt",
+    "note": "From Latin for a small lance (spear).",
+    "themes": [
+     "plants",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "palmate",
+    "pos": "adjective",
+    "def": "Of a leaf, spread out like the fingers of an open hand.",
+    "ex": "The maple leaf on our flag is palmate.",
+    "say": "PAL-mayt",
+    "note": "From Latin palma, the palm of the hand.",
+    "themes": [
+     "plants",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pinnate",
+    "pos": "adjective",
+    "def": "Of a leaf, made of many small leaves in two rows, like a feather.",
+    "ex": "An ash tree has pinnate leaves.",
+    "say": "PIN-ayt",
+    "note": "From the Latin word for a feather.",
+    "themes": [
+     "plants",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "serrate",
+    "pos": "adjective",
+    "def": "Of the edge of a leaf, cut into small teeth like a saw.",
+    "ex": "Run your finger along the serrate edge of an elm leaf.",
+    "say": "SAIR-ayt",
+    "note": "From the Latin word for a saw.",
+    "themes": [
+     "plants",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cordate",
+    "pos": "adjective",
+    "def": "Of a leaf, shaped like a heart.",
+    "ex": "The cordate leaves of the lilac look like green valentines.",
+    "say": "KOR-dayt",
+    "note": "From Latin cor, the heart.",
+    "themes": [
+     "plants",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tendril",
+    "pos": "noun",
+    "def": "A thin, curly part of a climbing plant that winds around things and holds on.",
+    "ex": "A pea tendril had wrapped itself around the rake.",
+    "say": "TEN-dril",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tuber",
+    "pos": "noun",
+    "def": "A thick, swollen part of a plant that grows underground and stores food, such as a potato.",
+    "ex": "Each eye on the tuber can grow into a new plant.",
+    "say": "TOO-ber",
+    "note": "From Latin for a lump.",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rhizome",
+    "pos": "noun",
+    "def": "A thick stem that grows sideways under the ground and sends up new shoots.",
+    "ex": "Ginger root is really a rhizome.",
+    "say": "RY-zohm",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "corm",
+    "pos": "noun",
+    "def": "A short, solid, round stem under the ground, from which a crocus grows.",
+    "ex": "A squirrel dug up one crocus corm after another.",
+    "say": "KORM",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cotyledon",
+    "pos": "noun",
+    "def": "The first leaf, or one of the first two, that a seedling opens.",
+    "ex": "The bean pushed up with a fat cotyledon on each side.",
+    "say": "kot-uh-LEE-dun",
+    "note": "From a Greek word for a cup-shaped hollow.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epiphyte",
+    "pos": "noun",
+    "def": "A plant that lives high on another plant without feeding on it.",
+    "ex": "Many orchids are epiphytes and hang from rainforest trees.",
+    "say": "EP-ih-fyt",
+    "note": "From Greek for upon a plant.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bromeliad",
+    "pos": "noun",
+    "def": "A plant of the pineapple family. Many live on trees and hold rainwater in a cup of leaves.",
+    "ex": "A tiny frog raised its tadpoles in a bromeliad.",
+    "say": "broh-MEE-lee-ad",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hypha",
+    "pos": "noun",
+    "def": "One of the fine threads that make up a fungus (a mushroom or a mould).",
+    "ex": "Under the microscope each hypha looked like a glass tube.",
+    "say": "HY-fuh",
+    "note": "From the Greek word for a web. For more than one, say hyphae (HY-fee).",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mycorrhiza",
+    "pos": "noun",
+    "def": "A partnership in which a fungus lives on a plant's roots. The plant gives sugar, and the fungus brings water.",
+    "ex": "Thanks to mycorrhiza, the seedling could drink from far away.",
+    "say": "my-kuh-RY-zuh",
+    "note": "From Greek words for fungus and root.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "transpiration",
+    "pos": "noun",
+    "def": "The way a plant lets water out through its leaves into the air.",
+    "ex": "On a hot day, a big oak loses barrels of water by transpiration.",
+    "say": "tran-spih-RAY-shun",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "phototropism",
+    "pos": "noun",
+    "def": "The bending of a plant toward the light.",
+    "ex": "Turn the pot around and phototropism will turn the seedlings back.",
+    "say": "foh-toh-TROH-piz-um",
+    "note": "From Greek words for light and turning.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "abscission",
+    "pos": "noun",
+    "def": "The way a plant lets go of a leaf, a flower or a fruit.",
+    "ex": "In October, abscission covers the lawn with leaves.",
+    "say": "ab-SIZH-un",
+    "note": "From Latin for cutting off.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "marcescent",
+    "pos": "adjective",
+    "def": "Of leaves, dead and brown but still hanging on the branch.",
+    "ex": "The marcescent leaves of the young oak rattled all winter.",
+    "say": "mar-SES-unt",
+    "note": "From Latin for withering.",
+    "themes": [
+     "plants"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gymnosperm",
+    "pos": "noun",
+    "def": "A plant, such as a pine, whose seeds are not shut inside a fruit.",
+    "ex": "A spruce is a gymnosperm, and its seeds lie bare between the scales of the cone.",
+    "say": "JIM-nuh-spurm",
+    "note": "From Greek for naked seed.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "angiosperm",
+    "pos": "noun",
+    "def": "A plant that has flowers and keeps its seeds inside a fruit.",
+    "ex": "Grass, roses and apple trees are all angiosperms.",
+    "say": "AN-jee-uh-spurm",
+    "note": "From Greek words for a container and a seed.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "espalier",
+    "pos": "noun",
+    "def": "A tree trained to grow flat against a wall.",
+    "ex": "The pear espalier spread along the bricks like a giant hand.",
+    "say": "es-PAL-yay",
+    "note": "From French.",
+    "themes": [
+     "plants",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cloche",
+    "pos": "noun",
+    "def": "A clear cover, often shaped like a bell, that protects a young plant from the cold.",
+    "ex": "Each lettuce sat snug under its own cloche.",
+    "say": "KLOSH",
+    "note": "From French for a bell.",
+    "themes": [
+     "plants",
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "herbarium",
+    "pos": "noun",
+    "def": "A collection of dried, flat plants with their names and where they were found.",
+    "ex": "The oldest page in the herbarium holds a daisy from 1820.",
+    "say": "hur-BAIR-ee-um",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tree surgeon",
+    "pos": "noun",
+    "def": "A person who cuts and cares for large trees.",
+    "ex": "The tree surgeon climbed up with ropes to take off the broken branch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "invasive species",
+    "pos": "noun",
+    "def": "A plant or animal brought from far away that spreads and crowds out the living things of a place.",
+    "ex": "Garlic mustard is an invasive species in Ontario.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "giant hogweed",
+    "pos": "noun",
+    "def": "A huge weed with white flowers whose juice can burn the skin badly.",
+    "ex": "Stay on the path: that is giant hogweed.",
+    "say": "",
+    "note": "The burns come when the juice on your skin meets sunlight. Never touch it.",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fly agaric",
+    "pos": "noun",
+    "def": "A red mushroom with white spots, like the ones in fairy tale pictures.",
+    "ex": "A fly agaric glowed red under the birches.",
+    "say": "AG-uh-rik",
+    "note": "It is poisonous. People once used it to kill flies.",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "death cap",
+    "pos": "noun",
+    "def": "A pale, greenish mushroom that is one of the most poisonous in the world.",
+    "ex": "The guide showed us a photo of a death cap and told us never to pick wild mushrooms.",
+    "say": "",
+    "note": "One of them can kill a person. It came from Europe and now grows in parts of Canada too.",
+    "themes": [
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hemlock",
+    "pos": "noun",
+    "def": "A tall, poisonous plant with small white flowers and purple spots on its stem.",
+    "ex": "Hemlock looks a little like wild carrot, which makes it dangerous.",
+    "say": "HEM-lok",
+    "note": "The Greek thinker Socrates was put to death with it. The hemlock tree of Canada's forests is a different plant and is not poisonous.",
+    "themes": [
+     "plants",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "deadly nightshade",
+    "pos": "noun",
+    "def": "A poisonous plant with purple flowers and shiny black berries.",
+    "ex": "The berries of deadly nightshade look sweet, but a few can kill.",
+    "say": "",
+    "note": "Its other name, belladonna, is Italian for beautiful lady.",
+    "themes": [
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "monkshood",
+    "pos": "noun",
+    "def": "A very poisonous garden plant with blue flowers shaped like a monk's hood.",
+    "ex": "She wore gloves to cut back the monkshood.",
+    "say": "MUNKS-hood",
+    "note": "It is also called wolfsbane, because it was once used to poison wolves.",
+    "themes": [
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mandrake",
+    "pos": "noun",
+    "def": "A poisonous plant whose thick, forked root can look like a little person.",
+    "ex": "In the old tale, the mandrake shrieks when it is pulled up.",
+    "say": "MAN-drayk",
+    "note": "",
+    "themes": [
+     "plants",
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tulip mania",
+    "pos": "noun",
+    "def": "A time around 1637 when people in Holland paid wild prices for tulip bulbs, until the prices suddenly fell.",
+    "ex": "During the tulip mania, one bulb could cost as much as a house.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "history",
+     "money"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "forget-me-not",
+    "pos": "noun",
+    "def": "A tiny blue flower with a yellow eye.",
+    "ex": "A blue forget-me-not grew beside the stream.",
+    "say": "",
+    "note": "Other languages use the same name: in German it is Vergissmeinnicht.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snapdragon",
+    "pos": "noun",
+    "def": "A garden flower that opens and shuts like a mouth when you squeeze its sides.",
+    "ex": "I made the snapdragon talk to my sister.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "foxglove",
+    "pos": "noun",
+    "def": "A tall plant with a row of pink or purple bells, each big enough for a fingertip.",
+    "ex": "A bumblebee backed out of the foxglove.",
+    "say": "",
+    "note": "All of it is poisonous, yet doctors make a heart medicine from it.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lily of the valley",
+    "pos": "noun",
+    "def": "A low plant with small, white, sweet-smelling bells.",
+    "ex": "Grandma's soap smells like lily of the valley.",
+    "say": "",
+    "note": "It is very poisonous, and so is the water in its vase.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "heartsease",
+    "pos": "noun",
+    "def": "An old name for the wild pansy, a small flower of purple, yellow and white.",
+    "ex": "Heartsease grew between the stones of the old wall.",
+    "say": "HARTS-eez",
+    "note": "People believed that a drink made from it could cure a broken heart.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "love-in-idleness",
+    "pos": "noun",
+    "def": "Another old name for the wild pansy.",
+    "ex": "In Shakespeare's play about a midsummer night, the juice of love-in-idleness makes people fall in love.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "love-in-a-mist",
+    "pos": "noun",
+    "def": "A blue garden flower that sits in a cloud of fine green threads.",
+    "ex": "The love-in-a-mist seeded itself all along the path.",
+    "say": "",
+    "note": "Its seeds can make you ill.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "love-lies-bleeding",
+    "pos": "noun",
+    "def": "A garden plant with long, dark red tassels that hang to the ground.",
+    "ex": "The love-lies-bleeding trailed over the edge of the pot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "traveller's joy",
+    "pos": "noun",
+    "def": "A climbing wild plant whose fluffy white seeds cover the hedges in winter.",
+    "ex": "Traveller's joy hung over the lane like smoke.",
+    "say": "",
+    "note": "It is also called old man's beard. Its juice can sting the skin.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lords-and-ladies",
+    "pos": "noun",
+    "def": "A European woodland plant with one leaf like a hood and bright orange berries.",
+    "ex": "The children found lords-and-ladies under the hedge and left it alone.",
+    "say": "",
+    "note": "Its berries are poisonous.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jack-by-the-hedge",
+    "pos": "noun",
+    "def": "A white wildflower whose leaves smell of garlic.",
+    "ex": "Crush a leaf of jack-by-the-hedge and sniff.",
+    "say": "",
+    "note": "Its plain name is garlic mustard. Settlers brought it to North America, where it now crowds out forest flowers.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "granny's bonnet",
+    "pos": "noun",
+    "def": "An old name for the columbine, a flower that looks like a frilly hat.",
+    "ex": "A bee crept right inside the granny's bonnet.",
+    "say": "",
+    "note": "It can make you ill if you eat it.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bachelor's button",
+    "pos": "noun",
+    "def": "A round, blue flower like a small ragged button. Its other name is cornflower.",
+    "ex": "He wore a bachelor's button in his jacket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ragged robin",
+    "pos": "noun",
+    "def": "A pink wildflower of wet meadows with petals that look torn.",
+    "ex": "Ragged robin danced in the long wet grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kingcup",
+    "pos": "noun",
+    "def": "An old name for the marsh marigold, a shiny yellow flower of wet places.",
+    "ex": "The first kingcup of spring shone in the ditch.",
+    "say": "",
+    "note": "It is poisonous to eat raw.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paigle",
+    "pos": "noun",
+    "def": "An English country name for the cowslip, a yellow spring flower.",
+    "ex": "There was a paigle on every bank along the lane.",
+    "say": "PAY-gul",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "daffadowndilly",
+    "pos": "noun",
+    "def": "An old, playful name for a daffodil.",
+    "ex": "Every daffadowndilly in the park nodded in the wind.",
+    "say": "daf-uh-down-DIL-ee",
+    "note": "Daffodils are poisonous to eat.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gillyflower",
+    "pos": "noun",
+    "def": "An old name for a pink or another flower that smells of cloves (a kitchen spice).",
+    "ex": "The old song praises the gillyflower in the queen's garden.",
+    "say": "JIL-ee-flow-er",
+    "note": "It comes from the old French word for a clove. People turned the end into flower.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "eglantine",
+    "pos": "noun",
+    "def": "An old name for the sweetbrier, a wild pink rose whose leaves smell of apples.",
+    "ex": "After the rain, the eglantine scented the whole lane.",
+    "say": "EG-lun-tyn",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fritillary",
+    "pos": "noun",
+    "def": "A spring flower that hangs its head and is marked with little purple squares like a checkerboard.",
+    "ex": "One white fritillary stood among the purple ones.",
+    "say": "FRIT-uh-lair-ee",
+    "note": "From the Latin name of a dice box. It is poisonous. Some spotted butterflies have the same name.",
+    "themes": [
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "eyebright",
+    "pos": "noun",
+    "def": "A tiny white wildflower that people once used to treat sore eyes.",
+    "ex": "You must kneel down to see the eyebright in the grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "health",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lungwort",
+    "pos": "noun",
+    "def": "A spring plant with spotted leaves. People thought the spots looked like lungs, so they used it for coughs.",
+    "ex": "The lungwort has pink flowers that turn blue.",
+    "say": "LUNG-wurt",
+    "note": "Wort is an old word for a useful plant.",
+    "themes": [
+     "plants",
+     "health",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "woundwort",
+    "pos": "noun",
+    "def": "A plant with soft leaves that people once laid on cuts.",
+    "ex": "The herb woman kept dried woundwort in a jar.",
+    "say": "WOOND-wurt",
+    "note": "Wort is an old word for a useful plant.",
+    "themes": [
+     "plants",
+     "health",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "feverfew",
+    "pos": "noun",
+    "def": "A small, white, daisy-like plant once used against fever.",
+    "ex": "Feverfew has a strong, bitter smell.",
+    "say": "FEE-ver-fyoo",
+    "note": "From Latin for driving away fever.",
+    "themes": [
+     "plants",
+     "health",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "self-heal",
+    "pos": "noun",
+    "def": "A low purple wildflower that people once used for cuts and sore throats.",
+    "ex": "Self-heal had crept all over our lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "health",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "liverwort",
+    "pos": "noun",
+    "def": "A tiny, flat, green plant, a cousin of moss, that grows on wet rocks.",
+    "ex": "Liverwort covered the stones beside the waterfall.",
+    "say": "LIV-er-wurt",
+    "note": "Someone long ago thought that it looked like a liver.",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "squirting cucumber",
+    "pos": "noun",
+    "def": "A plant with small, hairy fruits that shoot out their seeds when they are ripe.",
+    "ex": "The squirting cucumber went off like a water pistol.",
+    "say": "",
+    "note": "It is poisonous.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tumbleweed",
+    "pos": "noun",
+    "def": "A dry, round plant that breaks off and rolls away in the wind, dropping its seeds.",
+    "ex": "A tumbleweed bounced across the empty highway.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "monkey puzzle",
+    "pos": "noun",
+    "def": "A tall evergreen tree from Chile and Argentina with stiff, sharp leaves all over its branches.",
+    "ex": "There is a monkey puzzle in front of the old hotel in Victoria.",
+    "say": "",
+    "note": "It got the name because climbing it would puzzle even a monkey.",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bristlecone pine",
+    "pos": "noun",
+    "def": "A twisted pine of the dry western mountains that can live for thousands of years.",
+    "ex": "This bristlecone pine was already old when the pyramids were new.",
+    "say": "BRIS-ul-kohn",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dragon's blood tree",
+    "pos": "noun",
+    "def": "A tree shaped like an umbrella, with dark red sap, from the island of Socotra in Yemen.",
+    "ex": "Goats rested in the shade of the dragon's blood tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aspen",
+    "pos": "noun",
+    "def": "A tree whose round leaves shiver in the smallest breeze.",
+    "ex": "Even on a calm day, the aspen whispers.",
+    "say": "",
+    "note": "Many trunks can grow from one root. One aspen in Utah, called Pando, has tens of thousands of trunks.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rowan",
+    "pos": "noun",
+    "def": "A small tree with bunches of bright red berries.",
+    "ex": "Birds stripped the rowan of its berries before the snow.",
+    "say": "ROH-un",
+    "note": "Raw berries can upset your stomach. In old stories a rowan by the door kept witches away.",
+    "themes": [
+     "plants",
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quickbeam",
+    "pos": "noun",
+    "def": "An old name for the rowan, a small tree with red berries.",
+    "ex": "The path to the cottage began at a quickbeam.",
+    "say": "",
+    "note": "Quick once meant alive, and beam meant tree.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "furze",
+    "pos": "noun",
+    "def": "A prickly bush with bright yellow flowers that covers windy hills in Britain and Ireland.",
+    "ex": "The hillside was golden with furze.",
+    "say": "FURZ",
+    "note": "Gorse and whin are other names for it.",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pleach",
+    "pos": "verb",
+    "def": "To weave branches together so that a row of trees grows into a wall or a roof.",
+    "ex": "The gardeners pleach the lime trees every winter.",
+    "say": "PLEECH",
+    "note": "",
+    "themes": [
+     "plants",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trug",
+    "pos": "noun",
+    "def": "A shallow basket made of thin strips of wood, for carrying flowers and vegetables.",
+    "ex": "She came in with a trug full of beans.",
+    "say": "TRUG",
+    "note": "",
+    "themes": [
+     "tools",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stapelia",
+    "pos": "noun",
+    "def": "A small African plant with star-shaped flowers that smell like bad meat.",
+    "ex": "My aunt keeps her stapelia outside when it blooms.",
+    "say": "stuh-PEE-lee-uh",
+    "note": "Named after a doctor in Amsterdam. The smell brings the flies that carry its pollen (yellow flower dust).",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "touch-me-not",
+    "pos": "noun",
+    "def": "A wild plant whose ripe seed pods burst when you touch them.",
+    "ex": "I touched the touch-me-not, and seeds flew everywhere.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE)",
+  "Wikipedia (facts in the notes: record trees, poisonous plants, carnivorous plants, provincial flowers)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. No Phrontistery glossary covers plants; of the leaf shapes, lanceolate and cordate are also on its Forms and Shapes list, with our own meanings. A plant that is known to be poisonous has a note that says so. No plant names from Indigenous languages were added."
+}

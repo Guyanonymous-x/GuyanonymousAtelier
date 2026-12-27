@@ -1,0 +1,2814 @@
+{
+ "id": "food-around-the-world",
+ "title": "Food Around the World",
+ "shelf": "B",
+ "inspiredBy": "",
+ "intro": "Breads, soups, dumplings, cheeses, fruits, spices and sweets from many countries, each with the place it comes from. Which ones have you tasted? At the end of the table are old dishes with odd names, such as bubble and squeak and stargazy pie.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "bread",
+    "pos": "noun",
+    "def": "A soft food made of flour and water and baked in an oven.",
+    "ex": "I spread jam on my bread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rice",
+    "pos": "noun",
+    "def": "Small white or brown grains that are boiled and eaten all over the world.",
+    "ex": "We ate rice with chicken.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "soup",
+    "pos": "noun",
+    "def": "A hot food that you eat with a spoon from a bowl.",
+    "ex": "The soup is too hot for me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "noodle",
+    "pos": "noun",
+    "def": "A long, thin strip of dough that is boiled and eaten.",
+    "ex": "I sucked up a noodle, and it hit my nose.",
+    "say": "NOO-dul",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pizza",
+    "pos": "noun",
+    "def": "A flat, round bread baked with tomato sauce and cheese on top.",
+    "ex": "Dad cut the pizza into eight pieces.",
+    "say": "PEET-suh",
+    "note": "From Italy.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "spaghetti",
+    "pos": "noun",
+    "def": "Long, thin noodles from Italy.",
+    "ex": "I got spaghetti sauce on my shirt.",
+    "say": "spuh-GET-ee",
+    "note": "From the Italian word for thin strings.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cheese",
+    "pos": "noun",
+    "def": "A food made from milk that can be soft or hard.",
+    "ex": "The mouse nibbled the cheese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pancake",
+    "pos": "noun",
+    "def": "A thin, flat cake cooked in a pan.",
+    "ex": "I put syrup on my pancake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sandwich",
+    "pos": "noun",
+    "def": "Two pieces of bread with something tasty in between.",
+    "ex": "I made a cheese sandwich.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "taco",
+    "pos": "noun",
+    "def": "A folded, thin, flat bread filled with meat, beans or vegetables, from Mexico.",
+    "ex": "Beans fell out of my taco.",
+    "say": "TAH-koh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dumpling",
+    "pos": "noun",
+    "def": "A small ball or pocket of dough, often filled with meat or vegetables.",
+    "ex": "Each dumpling had soup inside.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hamburger",
+    "pos": "noun",
+    "def": "A round, flat piece of cooked meat in a bun.",
+    "ex": "He wants ketchup on his hamburger.",
+    "say": "",
+    "note": "Named after Hamburg, a city in Germany. There is no ham in it.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hot dog",
+    "pos": "noun",
+    "def": "A sausage in a long bun.",
+    "ex": "I like mustard on my hot dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "french fries",
+    "pos": "noun (plural)",
+    "def": "Thin sticks of potato cooked in hot oil.",
+    "ex": "We shared the french fries.",
+    "say": "",
+    "note": "Chips in Britain. Belgium and France both say that they made them first.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "apple",
+    "pos": "noun",
+    "def": "A round red, green or yellow fruit that crunches.",
+    "ex": "I ate an apple at recess.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "banana",
+    "pos": "noun",
+    "def": "A long, curved, yellow fruit.",
+    "ex": "The monkey peeled the banana.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "orange",
+    "pos": "noun",
+    "def": "A round, juicy fruit with a thick orange skin.",
+    "ex": "Can you peel the orange for me?",
+    "say": "OR-inj",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "grape",
+    "pos": "noun",
+    "def": "A small, round fruit that grows in bunches.",
+    "ex": "A grape rolled under the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "strawberry",
+    "pos": "noun",
+    "def": "A soft, red, heart-shaped fruit with tiny seeds on the outside.",
+    "ex": "I found one ripe strawberry in the garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "watermelon",
+    "pos": "noun",
+    "def": "A huge green fruit that is red and juicy inside.",
+    "ex": "Watermelon juice ran down my chin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mango",
+    "pos": "noun",
+    "def": "A sweet, orange, juicy fruit with one big, flat seed.",
+    "ex": "We ate a cold mango on the hot day.",
+    "say": "MANG-goh",
+    "note": "Mangoes were first grown in South Asia.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "coconut",
+    "pos": "noun",
+    "def": "A big, brown, hairy nut with white food and sweet water inside.",
+    "ex": "Grandpa cracked the coconut with a hammer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pineapple",
+    "pos": "noun",
+    "def": "A large, sweet, yellow fruit with a prickly skin and spiky leaves on top.",
+    "ex": "The pineapple tickled my tongue.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lemon",
+    "pos": "noun",
+    "def": "A yellow fruit that is very sour.",
+    "ex": "My face scrunched up when I licked the lemon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "honey",
+    "pos": "noun",
+    "def": "The sweet, sticky food that bees make.",
+    "ex": "I put honey on my toast.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "jam",
+    "pos": "noun",
+    "def": "Fruit cooked with sugar to spread on bread.",
+    "ex": "We made jam from our own berries.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "butter",
+    "pos": "noun",
+    "def": "A soft, yellow food made from cream.",
+    "ex": "The butter melted on my toast.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yogurt",
+    "pos": "noun",
+    "def": "Thick, creamy, sour milk that is often eaten with fruit.",
+    "ex": "I stirred berries into my yogurt.",
+    "say": "YOH-gert",
+    "note": "From Turkish.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ice cream",
+    "pos": "noun",
+    "def": "A sweet, frozen food made from cream or milk.",
+    "ex": "My ice cream dripped on my shoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cookie",
+    "pos": "noun",
+    "def": "A small, flat, sweet cake.",
+    "ex": "I gave my friend half of my cookie.",
+    "say": "",
+    "note": "Biscuit in Britain. Cookie comes from the Dutch word for a little cake.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doughnut",
+    "pos": "noun",
+    "def": "A small, round, fried cake, often with a hole in the middle.",
+    "ex": "There is sugar from the doughnut on my nose.",
+    "say": "DOH-nut",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "popcorn",
+    "pos": "noun",
+    "def": "Corn that pops into white puffs when it gets hot.",
+    "ex": "We ate popcorn at the movie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pretzel",
+    "pos": "noun",
+    "def": "A salty bread twisted into a knot.",
+    "ex": "The pretzel was as big as my face.",
+    "say": "PRET-sul",
+    "note": "From Germany.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bagel",
+    "pos": "noun",
+    "def": "A round, chewy bread with a hole in the middle.",
+    "ex": "I like cream cheese on my bagel.",
+    "say": "BAY-gul",
+    "note": "It came from the Jewish bakers of Poland. Montreal bakes a small, sweet kind.",
+    "themes": [
+     "food",
+     "world",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sushi",
+    "pos": "noun",
+    "def": "Small rolls or bites of cold rice with fish or vegetables, from Japan.",
+    "ex": "My favourite sushi has cucumber in it.",
+    "say": "SOO-shee",
+    "note": "The word means sour-tasting: there is vinegar in the rice.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "meatball",
+    "pos": "noun",
+    "def": "A small ball of chopped meat.",
+    "ex": "The last meatball rolled off my plate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "waffle",
+    "pos": "noun",
+    "def": "A crisp cake with little square holes that hold syrup.",
+    "ex": "I filled every hole in my waffle with syrup.",
+    "say": "WOF-ul",
+    "note": "From Dutch.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cinnamon",
+    "pos": "noun",
+    "def": "A sweet, brown spice made from the bark of a tree.",
+    "ex": "The whole house smelled of cinnamon.",
+    "say": "SIN-uh-mun",
+    "note": "Most of it comes from Asia.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ginger",
+    "pos": "noun",
+    "def": "A root with a hot, spicy taste, used in cooking and in cookies.",
+    "ex": "Ginger makes my tongue tingle.",
+    "say": "JIN-jer",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gingerbread",
+    "pos": "noun",
+    "def": "A brown, spicy cake or cookie made with ginger.",
+    "ex": "We built a house out of gingerbread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "croissant",
+    "pos": "noun",
+    "def": "A light, buttery roll shaped like a new moon, from France.",
+    "ex": "My croissant left flakes all over the table.",
+    "say": "krwah-SAHN",
+    "note": "The word is French for crescent, the shape of a new moon.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "baguette",
+    "pos": "noun",
+    "def": "A long, thin loaf of French bread with a hard crust.",
+    "ex": "She carried a baguette home under her arm.",
+    "say": "ba-GET",
+    "note": "From a French word for a stick.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pita",
+    "pos": "noun",
+    "def": "A round, flat bread that opens like a pocket, from Greece and the Middle East.",
+    "ex": "Fill your pita with salad.",
+    "say": "PEE-tuh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "naan",
+    "pos": "noun",
+    "def": "A soft, puffy flat bread baked on the wall of a clay oven, from India and its neighbours.",
+    "ex": "He tore off a piece of naan and dipped it in the sauce.",
+    "say": "NAHN",
+    "note": "From a Persian word for bread.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "roti",
+    "pos": "noun",
+    "def": "A round flat bread from India, made without yeast (the stuff that makes bread rise).",
+    "ex": "Auntie can roll a perfectly round roti.",
+    "say": "ROH-tee",
+    "note": "In Trinidad and in Toronto, it is often wrapped around a curry.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tortilla",
+    "pos": "noun",
+    "def": "A thin, round flat bread from Mexico, made of corn or wheat.",
+    "ex": "Warm the tortilla before you fold it.",
+    "say": "tor-TEE-yuh",
+    "note": "Spanish for a little cake. In Spain, the same word means a thick omelette.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "focaccia",
+    "pos": "noun",
+    "def": "A flat, oily, salty bread from Italy.",
+    "ex": "She pressed her fingers into the dough to make focaccia.",
+    "say": "foh-KAH-chuh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "challah",
+    "pos": "noun",
+    "def": "A braided loaf of egg bread that Jewish families eat on the Sabbath and on holidays.",
+    "ex": "The challah shone like gold on the Friday table.",
+    "say": "HAH-luh",
+    "note": "From Hebrew.",
+    "themes": [
+     "food",
+     "world",
+     "faith"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sourdough",
+    "pos": "noun",
+    "def": "Bread that rises with a bubbly, sour mix of flour and water instead of packaged yeast.",
+    "ex": "Our jar of sourdough starter needs to be fed every day.",
+    "say": "SOW-er-doh",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pumpernickel",
+    "pos": "noun",
+    "def": "A dark, heavy rye bread from Germany.",
+    "ex": "Two slices of pumpernickel filled him up until supper.",
+    "say": "PUM-per-nik-ul",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crumpet",
+    "pos": "noun",
+    "def": "A small, round, spongy bread full of holes, eaten hot in Britain.",
+    "ex": "Butter ran down into every hole of the crumpet.",
+    "say": "KRUM-pit",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scone",
+    "pos": "noun",
+    "def": "A small, plain cake eaten with jam and thick cream, from Scotland.",
+    "ex": "I had a scone with my tea.",
+    "say": "SKON or SKOHN",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "injera",
+    "pos": "noun",
+    "def": "A large, soft, sour flat bread from Ethiopia and Eritrea. It is also the plate.",
+    "ex": "We tore off bits of injera to scoop up the stew.",
+    "say": "in-JEER-uh",
+    "note": "It is made from teff, a grain with tiny seeds.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "steamed bun",
+    "pos": "noun",
+    "def": "A soft, white bun cooked in steam, often with meat inside, from China.",
+    "ex": "The steamed bun was as soft as a pillow.",
+    "say": "",
+    "note": "It is also called bao (BOW, rhymes with cow).",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pasta",
+    "pos": "noun",
+    "def": "Dough of flour and water cut into many shapes, from Italy.",
+    "ex": "Which pasta do you want, the bows or the shells?",
+    "say": "PAH-stuh",
+    "note": "From the Italian word for dough.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lasagna",
+    "pos": "noun",
+    "def": "An Italian dish of wide, flat noodles with layers of sauce and cheese.",
+    "ex": "The corner piece of lasagna is the crispiest.",
+    "say": "luh-ZON-yuh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ravioli",
+    "pos": "noun",
+    "def": "Small, square pockets of pasta with cheese or meat inside, from Italy.",
+    "ex": "How many ravioli can you eat?",
+    "say": "rav-ee-OH-lee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "risotto",
+    "pos": "noun",
+    "def": "A creamy rice dish from the north of Italy.",
+    "ex": "You have to stir the risotto the whole time.",
+    "say": "rih-ZOT-oh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gnocchi",
+    "pos": "noun",
+    "def": "Little soft dumplings, mostly made of potato, from Italy.",
+    "ex": "She rolled each of the gnocchi over a fork.",
+    "say": "NYOK-ee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pesto",
+    "pos": "noun",
+    "def": "A green sauce of basil leaves, garlic, nuts, cheese and oil, from Italy.",
+    "ex": "The pesto turned my noodles green.",
+    "say": "PES-toh",
+    "note": "From an Italian word for pounded: it was crushed in a stone bowl.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "curry",
+    "pos": "noun",
+    "def": "A dish of meat or vegetables in a spicy sauce, first from South Asia.",
+    "ex": "This curry makes my nose run.",
+    "say": "KUR-ee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "samosa",
+    "pos": "noun",
+    "def": "A crisp, three-cornered pastry filled with spicy potatoes or meat, from South Asia.",
+    "ex": "He dipped his samosa in green chutney.",
+    "say": "suh-MOH-suh",
+    "note": "From a Persian word.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "biryani",
+    "pos": "noun",
+    "def": "A dish of rice cooked with spices and meat or vegetables, from South Asia.",
+    "ex": "The whole street smelled of biryani at the wedding.",
+    "say": "beer-YAH-nee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dal",
+    "pos": "noun",
+    "def": "A thick soup of lentils (small, flat, dried beans), from South Asia.",
+    "ex": "A bowl of dal and rice is my comfort food.",
+    "say": "DAHL",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paneer",
+    "pos": "noun",
+    "def": "A soft, white cheese from South Asia that does not melt.",
+    "ex": "There are cubes of paneer in the spinach.",
+    "say": "puh-NEER",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chutney",
+    "pos": "noun",
+    "def": "A sweet or spicy sauce of fruit or herbs, first from India.",
+    "ex": "Mango chutney is good on a cheese sandwich.",
+    "say": "CHUT-nee",
+    "note": "From Hindi.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hummus",
+    "pos": "noun",
+    "def": "A smooth dip of chickpeas (round, yellow beans), sesame, lemon and garlic, from the Middle East.",
+    "ex": "I dipped my carrot in the hummus.",
+    "say": "HUM-us",
+    "note": "From the Arabic word for chickpeas.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "falafel",
+    "pos": "noun",
+    "def": "Crisp, fried balls of mashed beans, from Egypt and its neighbours.",
+    "ex": "He tucked four falafel balls into his bread.",
+    "say": "fuh-LAH-ful",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "baklava",
+    "pos": "noun",
+    "def": "A sweet made of thin pastry, chopped nuts and syrup, from Turkey, Greece and the Middle East.",
+    "ex": "Honey dripped from the baklava.",
+    "say": "BAH-kluh-vah",
+    "note": "From Turkish.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "halva",
+    "pos": "noun",
+    "def": "A sweet, crumbly block made of ground sesame seeds, or of flour and butter, eaten from Greece to India.",
+    "ex": "A slice of halva melts on your tongue.",
+    "say": "HAL-vah",
+    "note": "From an Arabic word for a sweet.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "couscous",
+    "pos": "noun",
+    "def": "Tiny grains made from wheat, steamed and served with stew, from North Africa.",
+    "ex": "There was couscous in my lap and on the floor.",
+    "say": "KOOS-koos",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kebab",
+    "pos": "noun",
+    "def": "Pieces of meat cooked on a stick or a turning rod, from the Middle East.",
+    "ex": "The smoke from the kebab stand made us hungry.",
+    "say": "kuh-BOB",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moussaka",
+    "pos": "noun",
+    "def": "A baked dish of eggplant and meat, best known from Greece.",
+    "ex": "The top of the moussaka was golden brown.",
+    "say": "moo-SAH-kuh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "feta",
+    "pos": "noun",
+    "def": "A white, salty, crumbly cheese from Greece.",
+    "ex": "She sprinkled feta on the salad.",
+    "say": "FET-uh",
+    "note": "From the Greek word for a slice.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paella",
+    "pos": "noun",
+    "def": "A Spanish dish of yellow rice with seafood, meat or beans, cooked in a wide pan.",
+    "ex": "The paella was big enough for the whole street.",
+    "say": "py-AY-uh",
+    "note": "From a word for the pan. It comes from Valencia.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gazpacho",
+    "pos": "noun",
+    "def": "A cold tomato soup from the south of Spain.",
+    "ex": "On a hot day, gazpacho is better than tea.",
+    "say": "guh-SPAH-choh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "churro",
+    "pos": "noun",
+    "def": "A long, crisp, fried stick of dough rolled in sugar, from Spain and Mexico.",
+    "ex": "I dipped my churro in chocolate.",
+    "say": "CHOOR-oh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "empanada",
+    "pos": "noun",
+    "def": "A folded, stuffed pastry from Spain and Latin America.",
+    "ex": "Each empanada had a different filling.",
+    "say": "em-puh-NAH-duh",
+    "note": "From a Spanish word for wrapped in bread.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "burrito",
+    "pos": "noun",
+    "def": "A big, soft, rolled flat bread filled with beans, rice or meat, from Mexico.",
+    "ex": "My burrito was heavier than my shoe.",
+    "say": "buh-REE-toh",
+    "note": "Spanish for a little donkey. Nobody is sure why.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jollof rice",
+    "pos": "noun",
+    "def": "A spicy red rice dish loved in West Africa.",
+    "ex": "Ghana and Nigeria argue about who makes the best jollof rice.",
+    "say": "JOL-uf",
+    "note": "Named after the Wolof people of Senegal and the lands around it.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fufu",
+    "pos": "noun",
+    "def": "A soft, stretchy ball of pounded roots, eaten with soup in West and Central Africa.",
+    "ex": "Pinch off some fufu and dip it in the soup.",
+    "say": "FOO-foo",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kimchi",
+    "pos": "noun",
+    "def": "Spicy, sour cabbage from Korea, kept in jars.",
+    "ex": "Grandmother makes enough kimchi for the whole winter.",
+    "say": "KIM-chee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ramen",
+    "pos": "noun",
+    "def": "Japanese noodles in hot soup, often with an egg on top.",
+    "ex": "He slurped his ramen loudly to show that it was good.",
+    "say": "RAH-mun",
+    "note": "The dish began with noodles brought from China.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tempura",
+    "pos": "noun",
+    "def": "Shrimp or vegetables fried in a very light, crisp coat, from Japan.",
+    "ex": "The sweet potato tempura crunched.",
+    "say": "tem-POOR-uh",
+    "note": "Portuguese visitors showed the Japanese how to cook this way in the 1500s.",
+    "themes": [
+     "food",
+     "world",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tofu",
+    "pos": "noun",
+    "def": "A soft, white block made from soybeans, first from China.",
+    "ex": "The tofu soaks up the taste of the sauce.",
+    "say": "TOH-foo",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "miso",
+    "pos": "noun",
+    "def": "A salty paste of soybeans used for soup in Japan.",
+    "ex": "We drank miso soup out of the bowl.",
+    "say": "MEE-soh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bento",
+    "pos": "noun",
+    "def": "A Japanese lunch packed in a box with small, neat parts.",
+    "ex": "My bento had a rice ball with a face.",
+    "say": "BEN-toh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dim sum",
+    "pos": "noun",
+    "def": "Many little dishes, such as dumplings, eaten with tea, from the south of China.",
+    "ex": "On Sundays our family goes out for dim sum.",
+    "say": "",
+    "note": "Cantonese for touch the heart.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "congee",
+    "pos": "noun",
+    "def": "A thick, soft rice soup eaten in China and other parts of Asia.",
+    "ex": "Mom makes congee when I am sick.",
+    "say": "KON-jee",
+    "note": "From Tamil, a language of South India.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wonton",
+    "pos": "noun",
+    "def": "A small Chinese dumpling, often floating in soup.",
+    "ex": "The last wonton slid off my spoon.",
+    "say": "WON-ton",
+    "note": "From Cantonese.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pho",
+    "pos": "noun",
+    "def": "A soup of rice noodles, herbs and thin slices of beef, from Vietnam.",
+    "ex": "We warmed up with big bowls of pho.",
+    "say": "FUH",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pad thai",
+    "pos": "noun",
+    "def": "Fried rice noodles with egg, peanuts and lime, from Thailand.",
+    "ex": "Squeeze the lime over your pad thai.",
+    "say": "PAD TY",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "haggis",
+    "pos": "noun",
+    "def": "A Scottish dish of chopped sheep's heart, liver and lungs with oatmeal, cooked in a bag.",
+    "ex": "A piper played while the haggis was carried in.",
+    "say": "HAG-is",
+    "note": "The poet Robert Burns wrote a poem to it, and people read it aloud every January.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "porridge",
+    "pos": "noun",
+    "def": "Oats or another grain boiled in water or milk until soft and thick.",
+    "ex": "The third bowl of porridge was just right.",
+    "say": "POR-ij",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "borscht",
+    "pos": "noun",
+    "def": "A bright red beet soup from Ukraine and its neighbours.",
+    "ex": "A spoon of sour cream turned the borscht pink.",
+    "say": "BORSHT",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pierogi",
+    "pos": "noun",
+    "def": "Soft dumplings filled with potato, cheese or cabbage, from Poland.",
+    "ex": "In Alberta there is a giant statue of a pierogi on a fork.",
+    "say": "pih-ROH-gee",
+    "note": "The statue is in the village of Glendon. Ukrainian families call them pyrohy or varenyky.",
+    "themes": [
+     "food",
+     "world",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "goulash",
+    "pos": "noun",
+    "def": "A stew of beef with paprika (red pepper powder), from Hungary.",
+    "ex": "The goulash bubbled over the fire all day.",
+    "say": "GOO-lahsh",
+    "note": "From the Hungarian word for a herdsman.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "schnitzel",
+    "pos": "noun",
+    "def": "A thin slice of meat, covered in bread crumbs and fried, from Austria.",
+    "ex": "The schnitzel hung over the edge of the plate.",
+    "say": "SHNIT-sul",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sauerkraut",
+    "pos": "noun",
+    "def": "Chopped cabbage that has turned sour in salt water, best known from Germany.",
+    "ex": "He piled sauerkraut on his sausage.",
+    "say": "SOW-er-krowt",
+    "note": "German for sour cabbage.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "strudel",
+    "pos": "noun",
+    "def": "A thin pastry rolled around apples, from Austria.",
+    "ex": "You should be able to read a newspaper through strudel dough.",
+    "say": "SHTROO-dul or STROO-dul",
+    "note": "From a German word for a whirlpool.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fondue",
+    "pos": "noun",
+    "def": "Melted cheese in a pot, into which people dip bread on long forks, from Switzerland.",
+    "ex": "If you lose your bread in the fondue, you have to sing.",
+    "say": "fon-DOO",
+    "note": "French for melted.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crêpe",
+    "pos": "noun",
+    "def": "A very thin French pancake.",
+    "ex": "She flipped the crêpe high in the air.",
+    "say": "KRAYP or KREP",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quiche",
+    "pos": "noun",
+    "def": "A pie filled with egg, cream and cheese, from France.",
+    "ex": "We had warm quiche and salad for lunch.",
+    "say": "KEESH",
+    "note": "From a German word for cake. It comes from Lorraine, a region next to Germany.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "smorgasbord",
+    "pos": "noun",
+    "def": "A long table of many cold and hot foods from which you help yourself, from Sweden.",
+    "ex": "I went back to the smorgasbord three times.",
+    "say": "SMOR-gus-bord",
+    "note": "Swedish for sandwich table.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "skyr",
+    "pos": "noun",
+    "def": "A thick, creamy food like yogurt, from Iceland.",
+    "ex": "They have been eating skyr in Iceland since the Vikings.",
+    "say": "SKEER",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dolma",
+    "pos": "noun",
+    "def": "A grape leaf or a vegetable stuffed with rice, from Turkey, Greece and the lands around them.",
+    "ex": "She rolled each dolma as thin as a finger.",
+    "say": "DOL-muh",
+    "note": "From the Turkish word for stuffed.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gumbo",
+    "pos": "noun",
+    "def": "A thick, spicy soup from Louisiana.",
+    "ex": "There was crab and sausage in the gumbo.",
+    "say": "GUM-boh",
+    "note": "From a West African word for okra, a green vegetable that thickens the soup.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lychee",
+    "pos": "noun",
+    "def": "A small, round fruit with a rough red skin and sweet white flesh, from China.",
+    "ex": "A peeled lychee looks like an eyeball.",
+    "say": "LEE-chee",
+    "note": "",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "durian",
+    "pos": "noun",
+    "def": "A big, spiky fruit of Southeast Asia that tastes creamy and smells terrible.",
+    "ex": "A sign in the hotel said, \"No durian.\"",
+    "say": "DOOR-ee-un",
+    "note": "From the Malay word for a thorn.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pomegranate",
+    "pos": "noun",
+    "def": "A red fruit packed with hundreds of juicy, shining seeds.",
+    "ex": "It takes patience to eat a pomegranate.",
+    "say": "POM-ih-gran-it",
+    "note": "From Latin words for apple and grains.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vanilla",
+    "pos": "noun",
+    "def": "A sweet flavour made from the long, thin seed pod of an orchid (a kind of flower).",
+    "ex": "I always choose vanilla ice cream.",
+    "say": "vuh-NIL-uh",
+    "note": "Vanilla grew first in Mexico. The name is Spanish for a little pod.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "antipasto",
+    "pos": "noun",
+    "def": "The cold first course of an Italian meal, such as ham, cheese and olives.",
+    "ex": "I was full after the antipasto.",
+    "say": "an-tih-PAH-stoh",
+    "note": "Italian for before the meal. It has nothing to do with pasta.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "boxty",
+    "pos": "noun",
+    "def": "An Irish potato pancake.",
+    "ex": "He ate his boxty with an egg on top.",
+    "say": "BOK-stee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "farl",
+    "pos": "noun",
+    "def": "A flat, three-cornered piece of bread, cut from a circle in four, from Scotland and Ireland.",
+    "ex": "She fried a potato farl in butter.",
+    "say": "FARL",
+    "note": "From an old word for a fourth part.",
+    "themes": [
+     "food",
+     "shapes",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pikelet",
+    "pos": "noun",
+    "def": "A small, thin pancake or crumpet (spongy bread).",
+    "ex": "Three pikelets with jam, please.",
+    "say": "PYK-lit",
+    "note": "From Welsh.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "parkin",
+    "pos": "noun",
+    "def": "A sticky ginger cake made with oats, from the north of England.",
+    "ex": "We ate parkin around the bonfire in November.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hasty pudding",
+    "pos": "noun",
+    "def": "Flour or cornmeal stirred quickly into boiling milk or water.",
+    "ex": "There was only hasty pudding for supper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "camembert",
+    "pos": "noun",
+    "def": "A small, round, soft French cheese with a white skin.",
+    "ex": "By Friday the camembert was running off the plate.",
+    "say": "KAM-um-bair",
+    "note": "Named after a village in Normandy.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "curd",
+    "pos": "noun",
+    "def": "The soft, white lumps that form when milk turns sour, used to make cheese.",
+    "ex": "A fresh curd of cheese squeaks when you chew it.",
+    "say": "KURD",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "masala",
+    "pos": "noun",
+    "def": "A mix of ground spices, from India.",
+    "ex": "Each family has its own secret masala.",
+    "say": "muh-SAH-luh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "galangal",
+    "pos": "noun",
+    "def": "A root like ginger, with a sharper taste, used in Thai soups.",
+    "ex": "Slice the galangal thinly and take it out before you eat.",
+    "say": "guh-LANG-gul",
+    "note": "",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gravlax",
+    "pos": "noun",
+    "def": "Raw salmon cured (made to keep) with salt, sugar and dill, from Sweden and Norway.",
+    "ex": "We ate thin slices of gravlax on dark bread.",
+    "say": "GRAHV-lahks",
+    "note": "It means buried salmon: people once buried it in the ground.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "satay",
+    "pos": "noun",
+    "def": "Small sticks of grilled meat with peanut sauce, from Indonesia.",
+    "ex": "I could eat ten sticks of satay.",
+    "say": "SAH-tay",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "cuisine",
+    "pos": "noun",
+    "def": "The style of cooking of a country or region.",
+    "ex": "Lemon, garlic and olive oil are at the heart of Greek cuisine.",
+    "say": "kwih-ZEEN",
+    "note": "French for kitchen.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "staple",
+    "pos": "noun",
+    "def": "A food that people of a place eat almost every day.",
+    "ex": "Rice is the staple of half the world.",
+    "say": "STAY-pul",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "delicacy",
+    "pos": "noun",
+    "def": "A rare or special food that people prize.",
+    "ex": "In Iceland, dried fish with butter is a delicacy.",
+    "say": "DEL-ih-kuh-see",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kosher",
+    "pos": "adjective",
+    "def": "Prepared by the food rules of the Jewish faith.",
+    "ex": "The deli on the corner sells kosher pickles.",
+    "say": "KOH-sher",
+    "note": "From a Hebrew word for proper.",
+    "themes": [
+     "food",
+     "faith"
+    ],
+    "g": 5
+   },
+   {
+    "w": "halal",
+    "pos": "adjective",
+    "def": "Allowed by the rules of the Muslim faith, above all for meat.",
+    "ex": "The school lunch has a halal choice.",
+    "say": "huh-LAHL",
+    "note": "From the Arabic word for allowed.",
+    "themes": [
+     "food",
+     "faith"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vegan",
+    "pos": "noun",
+    "def": "A person who eats nothing that comes from an animal, not even milk, eggs or honey.",
+    "ex": "My cousin is a vegan, so I baked the cake without eggs.",
+    "say": "VEE-gun",
+    "note": "The word was made in England in 1944 from the beginning and end of vegetarian.",
+    "themes": [
+     "food",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fair trade",
+    "pos": "noun",
+    "def": "A way of buying food so that the farmers who grow it are paid properly.",
+    "ex": "We sell fair trade chocolate for the school trip.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "money"
+    ],
+    "g": 4
+   },
+   {
+    "w": "food desert",
+    "pos": "noun",
+    "def": "A part of a town with no store nearby that sells fresh, healthy food.",
+    "ex": "When the last grocery closed, our end of town became a food desert.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "places"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sommelier",
+    "pos": "noun",
+    "def": "The person in a restaurant who knows all about wine and helps guests to choose.",
+    "ex": "The sommelier sniffed the cork and nodded.",
+    "say": "sum-ul-YAY",
+    "note": "French.",
+    "themes": [
+     "jobs",
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tapas",
+    "pos": "noun (plural)",
+    "def": "Small Spanish dishes that friends share.",
+    "ex": "We ordered six tapas and passed them around.",
+    "say": "TAH-pus",
+    "note": "From the Spanish word for a lid.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "meze",
+    "pos": "noun",
+    "def": "A table full of small dishes that starts a meal in Turkey, Greece and the Middle East.",
+    "ex": "The meze covered the whole table.",
+    "say": "MEH-zay",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "thali",
+    "pos": "noun",
+    "def": "An Indian meal of many small dishes served on one round plate.",
+    "ex": "There were nine little bowls on my thali.",
+    "say": "TAH-lee",
+    "note": "From the Hindi word for the plate.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "harissa",
+    "pos": "noun",
+    "def": "A hot red paste of peppers and garlic, from Tunisia and its neighbours.",
+    "ex": "Go easy with the harissa!",
+    "say": "huh-REE-suh",
+    "note": "From an Arabic word for pounding.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "saffron",
+    "pos": "noun",
+    "def": "The most costly spice in the world: the tiny red threads from inside a crocus flower.",
+    "ex": "A pinch of saffron turned the rice gold.",
+    "say": "SAF-run",
+    "note": "Each flower gives only three threads, and they are picked by hand.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "turmeric",
+    "pos": "noun",
+    "def": "A yellow spice made from a root, used in curry.",
+    "ex": "Turmeric turned my fingers yellow.",
+    "say": "TUR-mer-ik",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cumin",
+    "pos": "noun",
+    "def": "A small, warm-tasting seed used from Mexico to India.",
+    "ex": "Toast the cumin until it smells nutty.",
+    "say": "KUM-in or KYOO-min",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cardamom",
+    "pos": "noun",
+    "def": "A sweet, strong spice of small green pods, used in Indian tea and in Swedish buns.",
+    "ex": "She crushed a pod of cardamom for the tea.",
+    "say": "KAR-duh-mum",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nutmeg",
+    "pos": "noun",
+    "def": "A hard, brown seed that is grated onto puddings and drinks.",
+    "ex": "He grated nutmeg over the warm milk.",
+    "say": "NUT-meg",
+    "note": "It once grew only on the Banda Islands of Indonesia.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "clove",
+    "pos": "noun",
+    "def": "A small, dark, dried flower bud with a very strong taste.",
+    "ex": "We stuck a clove into each orange to make it smell good.",
+    "say": "KLOHV",
+    "note": "From the French word for a nail, because of its shape.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "star anise",
+    "pos": "noun",
+    "def": "A star-shaped spice from China that tastes like black licorice.",
+    "ex": "One star anise floated in the soup.",
+    "say": "AN-iss",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "asafoetida",
+    "pos": "noun",
+    "def": "A spice that smells awful raw and tastes like onion when it is cooked, loved in India.",
+    "ex": "Keep the asafoetida in a tight jar or the whole kitchen will smell.",
+    "say": "as-uh-FET-ih-duh",
+    "note": "From a Persian word for gum joined to the Latin for stinking.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tamarind",
+    "pos": "noun",
+    "def": "A brown pod with sour, sticky flesh, used in sauces, sweets and drinks.",
+    "ex": "The sauce gets its sour kick from tamarind.",
+    "say": "TAM-er-ind",
+    "note": "From Arabic for date of India.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sumac",
+    "pos": "noun",
+    "def": "A dark red, sour powder made from berries, sprinkled on food in the Middle East.",
+    "ex": "A little sumac makes the rice taste of lemon.",
+    "say": "SOO-mak",
+    "note": "From Arabic. A bush called poison sumac grows in North America and must not be touched.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "truffle",
+    "pos": "noun",
+    "def": "A lumpy, strong-smelling fungus (a kind of mushroom) that grows underground and costs a great deal.",
+    "ex": "A trained dog found a truffle under the oak.",
+    "say": "TRUF-ul",
+    "note": "Chocolate truffles are named for their lumpy look.",
+    "themes": [
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "caviar",
+    "pos": "noun",
+    "def": "Salted fish eggs, mostly from the sturgeon.",
+    "ex": "A tiny spoon of caviar sat on each egg.",
+    "say": "KAV-ee-ar",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "offal",
+    "pos": "noun",
+    "def": "The inside parts of an animal, such as the heart and the liver, used as food.",
+    "ex": "Many old recipes were made to use up the offal.",
+    "say": "OF-ul",
+    "note": "From off and fall: the parts that fell off the butcher's table.",
+    "themes": [
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tripe",
+    "pos": "noun",
+    "def": "The stomach of a cow or a sheep, used as food.",
+    "ex": "Grandpa loves tripe with onions.",
+    "say": "TRYP",
+    "note": "It can also mean silly talk.",
+    "themes": [
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fermented",
+    "pos": "adjective",
+    "def": "Of food, changed by tiny living things that turn it sour or bubbly and help it last.",
+    "ex": "Yogurt, kimchi and soy sauce are all fermented.",
+    "say": "fer-MEN-tid",
+    "note": "",
+    "themes": [
+     "food",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "natto",
+    "pos": "noun",
+    "def": "Sticky, stringy soybeans with a strong smell, eaten for breakfast in Japan.",
+    "ex": "Strings of natto stretched from the bowl to my mouth.",
+    "say": "NAT-oh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fugu",
+    "pos": "noun",
+    "def": "The Japanese name for a pufferfish, whose poison can kill unless a trained cook prepares it.",
+    "ex": "Only a cook with a licence may serve fugu.",
+    "say": "FOO-goo",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "halloumi",
+    "pos": "noun",
+    "def": "A salty cheese from Cyprus that squeaks and does not melt when it is fried.",
+    "ex": "The halloumi squeaked between my teeth.",
+    "say": "huh-LOO-mee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gouda",
+    "pos": "noun",
+    "def": "A mild yellow cheese from the Netherlands, made in big wheels.",
+    "ex": "He cut a slice of gouda for my bread.",
+    "say": "GOO-duh",
+    "note": "Named after the town of Gouda, where it was sold.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Roquefort",
+    "pos": "noun",
+    "def": "A strong French sheep's cheese with blue lines of mould.",
+    "ex": "The Roquefort made my eyes water.",
+    "say": "ROHK-fer",
+    "note": "It is ripened in the caves of Roquefort-sur-Soulzon.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mozzarella",
+    "pos": "noun",
+    "def": "A soft, white cheese that stretches when it melts, from Italy.",
+    "ex": "The mozzarella made a string from the pizza to my chin.",
+    "say": "mot-suh-REL-uh",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "whey",
+    "pos": "noun",
+    "def": "The watery part of milk that is left when cheese is made.",
+    "ex": "The farmer gives the whey to the pigs.",
+    "say": "WAY",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bouillabaisse",
+    "pos": "noun",
+    "def": "A fish soup from Marseille, a port in the south of France.",
+    "ex": "There were five kinds of fish in the bouillabaisse.",
+    "say": "boo-yuh-BAYS",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ratatouille",
+    "pos": "noun",
+    "def": "A French stew of eggplant, zucchini, peppers and tomatoes.",
+    "ex": "Ratatouille is a good way to use up the garden.",
+    "say": "rat-uh-TOO-ee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "raclette",
+    "pos": "noun",
+    "def": "A Swiss dish of cheese melted by the fire and scraped onto potatoes.",
+    "ex": "He scraped the raclette onto my plate.",
+    "say": "rah-KLET",
+    "note": "From French for scraping.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lutefisk",
+    "pos": "noun",
+    "def": "Dried white fish soaked in water and lye (a strong, soapy liquid) until it is like jelly, from Norway.",
+    "ex": "Lutefisk is a dish that people either love or run from.",
+    "say": "LOO-tuh-fisk",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "khachapuri",
+    "pos": "noun",
+    "def": "A bread boat filled with melted cheese and an egg, from Georgia, a country by the Black Sea.",
+    "ex": "Stir the egg into your khachapuri while it is hot.",
+    "say": "kah-chuh-POOR-ee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rendang",
+    "pos": "noun",
+    "def": "Beef cooked for hours in coconut milk and spices until it is dark and dry, from Sumatra in Indonesia.",
+    "ex": "The rendang had been on the fire since morning.",
+    "say": "ren-DAHNG",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bobotie",
+    "pos": "noun",
+    "def": "A South African dish of spicy chopped meat baked with egg on top.",
+    "ex": "Auntie Fatima put raisins in the bobotie.",
+    "say": "buh-BOOR-tee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "biltong",
+    "pos": "noun",
+    "def": "Strips of dried, spiced meat, from southern Africa.",
+    "ex": "We chewed biltong on the long drive.",
+    "say": "BIL-tong",
+    "note": "From Dutch words.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "callaloo",
+    "pos": "noun",
+    "def": "A Caribbean dish of green leaves cooked with coconut or crab.",
+    "ex": "A pot of callaloo simmered on Sunday.",
+    "say": "KAL-uh-loo",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ackee",
+    "pos": "noun",
+    "def": "A red fruit from West Africa that is cooked with salted fish in Jamaica, where it is the national fruit.",
+    "ex": "Ackee looks just like scrambled eggs.",
+    "say": "AK-ee",
+    "note": "It is poisonous until it has ripened and opened by itself.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lamington",
+    "pos": "noun",
+    "def": "A small square of cake covered in chocolate and coconut, from Australia.",
+    "ex": "There was coconut all over the table after we ate the lamingtons.",
+    "say": "LAM-ing-tun",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "breadfruit",
+    "pos": "noun",
+    "def": "A big, green fruit of the Pacific islands that tastes like bread or potato when it is baked.",
+    "ex": "One breadfruit fed the whole family.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rambutan",
+    "pos": "noun",
+    "def": "A red fruit covered in soft, floppy hairs, from Southeast Asia.",
+    "ex": "A rambutan looks like a tiny red monster.",
+    "say": "ram-BOO-tun",
+    "note": "From the Malay word for hair.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kumquat",
+    "pos": "noun",
+    "def": "A tiny orange fruit that you eat with the skin on.",
+    "ex": "I popped a whole kumquat into my mouth.",
+    "say": "KUM-kwot",
+    "note": "From Cantonese for golden orange.",
+    "themes": [
+     "food",
+     "plants",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quince",
+    "pos": "noun",
+    "def": "A hard, sour, yellow fruit like a lumpy pear that turns pink and sweet when it is cooked.",
+    "ex": "The kitchen smelled of quince jelly.",
+    "say": "KWINS",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sweetbread",
+    "pos": "noun",
+    "def": "A gland (a small inside part) of a calf or a lamb, used as food.",
+    "ex": "He took a bite of sweetbread and found that it was neither sweet nor bread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 7
+   },
+   {
+    "w": "spice trade",
+    "pos": "noun",
+    "def": "The buying and selling of spices, which for centuries sent ships between Asia, Africa and Europe.",
+    "ex": "The spice trade made Venice rich.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "charcuterie",
+    "pos": "noun",
+    "def": "Cold cooked meats such as ham and sausage, served sliced on a board.",
+    "ex": "There was a board of charcuterie, olives and bread.",
+    "say": "shar-KOO-ter-ee",
+    "note": "From French for cooked meat.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 7
+   }
+  ],
+  "treasure": [
+   {
+    "w": "bubble and squeak",
+    "pos": "noun",
+    "def": "An English dish of fried leftover potatoes and cabbage.",
+    "ex": "On Monday we ate Sunday's leftovers as bubble and squeak.",
+    "say": "",
+    "note": "It is said to be named for the noises it makes in the pan.",
+    "themes": [
+     "food",
+     "old words",
+     "sound"
+    ],
+    "g": 2
+   },
+   {
+    "w": "toad-in-the-hole",
+    "pos": "noun",
+    "def": "An English dish of sausages baked in batter.",
+    "ex": "There are no toads in toad-in-the-hole.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stargazy pie",
+    "pos": "noun",
+    "def": "A fish pie from Cornwall with the fish heads sticking up out of the crust.",
+    "ex": "The little fish in the stargazy pie looked up at the ceiling.",
+    "say": "STAR-gay-zee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Welsh rabbit",
+    "pos": "noun",
+    "def": "Melted cheese on toast.",
+    "ex": "We had Welsh rabbit for supper, and no rabbit was harmed.",
+    "say": "",
+    "note": "The name was a joke. Later, people changed it to rarebit so that it would make more sense.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "singing hinny",
+    "pos": "noun",
+    "def": "A flat, round cake from the north of England that sizzles as it cooks.",
+    "ex": "The singing hinny whistled in the hot pan.",
+    "say": "",
+    "note": "Hinny is the northern way to say honey, as a pet name.",
+    "themes": [
+     "food",
+     "sound",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clootie dumpling",
+    "pos": "noun",
+    "def": "A Scottish fruit pudding boiled in a cloth.",
+    "ex": "The clootie dumpling was as round as the moon.",
+    "say": "KLOO-tee",
+    "note": "Cloot is the Scots word for a cloth.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rumbledethumps",
+    "pos": "noun",
+    "def": "A Scottish dish of mashed potatoes, cabbage and onion.",
+    "ex": "Pass the rumbledethumps, please.",
+    "say": "rum-bul-dee-THUMPS",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cock-a-leekie",
+    "pos": "noun",
+    "def": "A Scottish soup of chicken and leeks (a vegetable like a long, mild onion).",
+    "ex": "A bowl of cock-a-leekie will warm your toes.",
+    "say": "kok-uh-LEE-kee",
+    "note": "",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cullen skink",
+    "pos": "noun",
+    "def": "A thick Scottish soup of smoked fish, potato and onion.",
+    "ex": "The fishers warmed their hands on bowls of cullen skink.",
+    "say": "KUL-un SKINK",
+    "note": "Named after Cullen, a fishing town.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "colcannon",
+    "pos": "noun",
+    "def": "An Irish dish of mashed potatoes with cabbage or kale.",
+    "ex": "Make a hole in your colcannon and fill it with butter.",
+    "say": "kol-KAN-un",
+    "note": "At Halloween, people used to hide a ring or a coin in it.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "barmbrack",
+    "pos": "noun",
+    "def": "An Irish loaf with raisins, eaten at Halloween.",
+    "ex": "She found the lucky ring in her slice of barmbrack.",
+    "say": "BARM-brak",
+    "note": "From Irish for speckled loaf.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "laverbread",
+    "pos": "noun",
+    "def": "Seaweed boiled for hours until it is a dark green paste, from Wales.",
+    "ex": "Spread the laverbread on toast.",
+    "say": "LAY-ver-bred",
+    "note": "There is no bread in it.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bannock",
+    "pos": "noun",
+    "def": "A round, flat bread, first from Scotland.",
+    "ex": "We cooked bannock on sticks over the fire.",
+    "say": "BAN-uk",
+    "note": "Many First Nations, Inuit and Métis families in Canada bake their own kinds.",
+    "themes": [
+     "food",
+     "world",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "simnel cake",
+    "pos": "noun",
+    "def": "A rich fruit cake with almond paste, eaten in Britain around Easter.",
+    "ex": "Eleven little balls sat on top of the simnel cake.",
+    "say": "SIM-nul",
+    "note": "The eleven balls stand for the friends of Jesus without Judas.",
+    "themes": [
+     "food",
+     "world",
+     "faith"
+    ],
+    "g": 4
+   },
+   {
+    "w": "soul cake",
+    "pos": "noun",
+    "def": "A small, round cake once given to children and poor people who came to the door and prayed for the dead.",
+    "ex": "They sang at every door until they had a basket of soul cakes.",
+    "say": "",
+    "note": "This happened in the first days of November and is one of the roots of trick or treat.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "marchpane",
+    "pos": "noun",
+    "def": "The old word for marzipan, a sweet paste of almonds and sugar.",
+    "ex": "The cook made a whole castle of marchpane for the queen.",
+    "say": "MARCH-payn",
+    "note": "Shakespeare uses it.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "marzipan",
+    "pos": "noun",
+    "def": "A sweet paste of almonds and sugar that can be made into little shapes.",
+    "ex": "The marzipan pig was too cute to eat.",
+    "say": "MAR-zih-pan",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "comfit",
+    "pos": "noun",
+    "def": "An old kind of candy: a seed or nut covered in layers of sugar.",
+    "ex": "She shook one comfit from the silver box.",
+    "say": "KUM-fit",
+    "note": "",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sugarplum",
+    "pos": "noun",
+    "def": "An old word for a small, round candy.",
+    "ex": "The children dreamed of a sugarplum as big as the moon.",
+    "say": "",
+    "note": "There was no plum in it.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sherbet",
+    "pos": "noun",
+    "def": "A frozen sweet made of fruit and a little milk. At first it was a cool drink of fruit and sugar.",
+    "ex": "I chose the raspberry sherbet.",
+    "say": "SHUR-bit",
+    "note": "From an Arabic word for drinking, by way of Turkish.",
+    "themes": [
+     "food",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blancmange",
+    "pos": "noun",
+    "def": "A white pudding of milk and sugar that wobbles.",
+    "ex": "The blancmange trembled when the train went by.",
+    "say": "bluh-MAHNZH",
+    "note": "French for white food. In the Middle Ages it was made with chicken and rice.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "syllabub",
+    "pos": "noun",
+    "def": "An old dessert of cream whipped with wine and sugar.",
+    "ex": "A spoonful of syllabub sat on top of the strawberries.",
+    "say": "SIL-uh-bub",
+    "note": "",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "flummery",
+    "pos": "noun",
+    "def": "An old pudding of oats boiled until it set like jelly.",
+    "ex": "The flummery slid off the plate.",
+    "say": "FLUM-er-ee",
+    "note": "From Welsh. It also came to mean empty, flattering talk.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "junket",
+    "pos": "noun",
+    "def": "An old dessert of sweet milk made thick with rennet (a stuff from a calf's stomach that sets milk).",
+    "ex": "Grandma was given junket whenever she was sick.",
+    "say": "JUNK-it",
+    "note": "",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pottage",
+    "pos": "noun",
+    "def": "An old word for a thick soup of whatever was in the garden.",
+    "ex": "The pot of pottage hung over the fire all winter.",
+    "say": "POT-ij",
+    "note": "From French for what is put in a pot. It turned into the word porridge.",
+    "themes": [
+     "food",
+     "history",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "johnnycake",
+    "pos": "noun",
+    "def": "A flat cornmeal bread cooked on a hot pan, from the eastern coast of North America.",
+    "ex": "He put maple syrup on his johnnycake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pandowdy",
+    "pos": "noun",
+    "def": "A deep apple pudding with a crust that is broken up and pushed into the juice.",
+    "ex": "Shoofly pie is good, but I like apple pandowdy.",
+    "say": "pan-DOW-dee",
+    "note": "",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hardtack",
+    "pos": "noun",
+    "def": "A hard, dry cracker that sailors ate on long trips because it never went bad.",
+    "ex": "He knocked the hardtack on the table to shake out the bugs.",
+    "say": "",
+    "note": "In Newfoundland it is still soaked and cooked with salt fish.",
+    "themes": [
+     "food",
+     "history",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lobscouse",
+    "pos": "noun",
+    "def": "A sailor's stew of salt meat, onions and hard crackers.",
+    "ex": "The ship's cook made lobscouse in a storm.",
+    "say": "LOB-skows",
+    "note": "People from Liverpool are called Scousers after this dish.",
+    "themes": [
+     "food",
+     "history",
+     "boats"
+    ],
+    "g": 4
+   },
+   {
+    "w": "burgoo",
+    "pos": "noun",
+    "def": "An old sailors' word for thick oatmeal. In Kentucky it is a spicy meat stew.",
+    "ex": "There was burgoo for breakfast again.",
+    "say": "bur-GOO",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "salmagundi",
+    "pos": "noun",
+    "def": "A big, old-fashioned salad of meat, eggs, fish and vegetables. It also means any mixture.",
+    "ex": "The cook set out a salmagundi on a silver plate.",
+    "say": "sal-muh-GUN-dee",
+    "note": "From French.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gallimaufry",
+    "pos": "noun",
+    "def": "A stew of leftovers, or a jumble of anything at all.",
+    "ex": "My drawer is a gallimaufry of string, stamps and buttons.",
+    "say": "gal-ih-MAW-free",
+    "note": "From an old French name for a stew.",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "olla podrida",
+    "pos": "noun",
+    "def": "A Spanish stew of many kinds of meat and vegetables.",
+    "ex": "The olla podrida had been bubbling since dawn.",
+    "say": "OL-uh puh-DREE-duh",
+    "note": "The Spanish words mean rotten pot.",
+    "themes": [
+     "food",
+     "world",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "humble pie",
+    "pos": "noun",
+    "def": "To eat humble pie is to admit that you were wrong. It began as a pie of deer's insides, called umbles.",
+    "ex": "He had to eat humble pie when his brother won the race.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "verjuice",
+    "pos": "noun",
+    "def": "The sour juice of unripe grapes or crab apples, once used like lemon.",
+    "ex": "The cook splashed verjuice on the fish.",
+    "say": "VUR-joos",
+    "note": "From French for green juice.",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "garum",
+    "pos": "noun",
+    "def": "A strong, salty fish sauce that the ancient Romans put on nearly everything.",
+    "ex": "The factory for garum stood well outside the town because of the smell.",
+    "say": "GAIR-um",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "grains of paradise",
+    "pos": "noun (plural)",
+    "def": "A peppery spice from West Africa that was popular in Europe in the Middle Ages.",
+    "ex": "The merchant weighed out grains of paradise like gold dust.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food",
+     "plants",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "medlar",
+    "pos": "noun",
+    "def": "A small brown fruit that is eaten only when it has gone soft and looks rotten.",
+    "ex": "In November we ate medlars with a spoon.",
+    "say": "MED-ler",
+    "note": "",
+    "themes": [
+     "food",
+     "plants",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bletting",
+    "pos": "noun",
+    "def": "The softening of a fruit, such as a medlar (a small brown fruit), past ripeness until it is sweet.",
+    "ex": "After three weeks of bletting on straw, the fruit tasted like apple sauce.",
+    "say": "BLET-ing",
+    "note": "",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 7
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE) and WordNet",
+  "Wikipedia (facts in the notes: where a dish comes from, safety of a food)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. No Phrontistery glossary covers food. Tools and ways of cooking are in In the Kitchen. Many foods whose names come from Indigenous languages (chocolate, tomato, avocado, tamale, pecan and others) are left out as entries until speakers have checked them. Where two countries both claim a dish, the entry says so or names the wider region."
+}

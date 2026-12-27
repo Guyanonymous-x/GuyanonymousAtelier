@@ -1,0 +1,3047 @@
+{
+ "id": "body-and-medicine",
+ "title": "The Body and Medicine",
+ "shelf": "G",
+ "inspiredBy": "",
+ "intro": "From belly button to brain: words for the parts of the body, for feeling ill and getting well, and for the people who help. At the end wait old names for illnesses and old cures. They are history, not advice: if you are ill, ask a doctor or a nurse.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "head",
+    "pos": "noun",
+    "def": "The top part of your body, with your face on it.",
+    "ex": "I put my hat on my head.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hair",
+    "pos": "noun",
+    "def": "The soft threads that grow on your head.",
+    "ex": "Dad brushes my hair before school.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eye",
+    "pos": "noun",
+    "def": "The part of your face that you see with.",
+    "ex": "Close one eye and look at your thumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ear",
+    "pos": "noun",
+    "def": "The part of your head that you hear with.",
+    "ex": "Grandma whispered a secret in my ear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nose",
+    "pos": "noun",
+    "def": "The part of your face that you smell and breathe with.",
+    "ex": "A snowflake landed on my nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mouth",
+    "pos": "noun",
+    "def": "The part of your face that you eat and talk with.",
+    "ex": "Open your mouth wide for the spoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tooth",
+    "pos": "noun",
+    "def": "One of the hard white things in your mouth that you bite with.",
+    "ex": "My front tooth is loose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tongue",
+    "pos": "noun",
+    "def": "The soft, wet part inside your mouth that licks and tastes.",
+    "ex": "The blue candy made my tongue blue.",
+    "say": "TUNG",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chin",
+    "pos": "noun",
+    "def": "The bony part of your face under your mouth.",
+    "ex": "Milk ran down his chin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "neck",
+    "pos": "noun",
+    "def": "The part of your body between your head and your shoulders.",
+    "ex": "A giraffe has a very long neck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shoulder",
+    "pos": "noun",
+    "def": "The place where your arm joins your body.",
+    "ex": "The parrot sat on her shoulder.",
+    "say": "SHOHL-der",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "elbow",
+    "pos": "noun",
+    "def": "The place in the middle of your arm where it bends.",
+    "ex": "I bumped my elbow on the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "finger",
+    "pos": "noun",
+    "def": "One of the long, thin parts at the end of your hand.",
+    "ex": "Point to the picture with your finger.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "thumb",
+    "pos": "noun",
+    "def": "The short, thick finger at the side of your hand.",
+    "ex": "The baby sucks her thumb.",
+    "say": "THUM",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tummy",
+    "pos": "noun",
+    "def": "A friendly word for the front of your body where your food goes.",
+    "ex": "My tummy is full of soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "belly button",
+    "pos": "noun",
+    "def": "The small round mark in the middle of your tummy.",
+    "ex": "My baby brother pokes his belly button and laughs.",
+    "say": "",
+    "note": "It is where the cord that fed you before you were born was joined to you.",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "knee",
+    "pos": "noun",
+    "def": "The place in the middle of your leg where it bends.",
+    "ex": "I fell and scraped my knee.",
+    "say": "NEE",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ankle",
+    "pos": "noun",
+    "def": "The part that bends between your foot and your leg.",
+    "ex": "These boots come up over my ankle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "toe",
+    "pos": "noun",
+    "def": "One of the five small parts at the end of your foot.",
+    "ex": "Can you wiggle one toe?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "skin",
+    "pos": "noun",
+    "def": "The soft cover all over the outside of your body.",
+    "ex": "Water makes my skin wrinkle in the bath.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bone",
+    "pos": "noun",
+    "def": "A hard part inside your body that holds you up.",
+    "ex": "You can feel the bone in your arm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "heart",
+    "pos": "noun",
+    "def": "The part inside your chest that pumps your blood.",
+    "ex": "My heart beats fast when I run.",
+    "say": "HART",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blood",
+    "pos": "noun",
+    "def": "The red liquid that moves around inside your body.",
+    "ex": "A drop of blood came out when I pricked my finger.",
+    "say": "BLUD",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doctor",
+    "pos": "noun",
+    "def": "A person who helps you get well when you are sick or hurt.",
+    "ex": "The doctor listened to my chest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nurse",
+    "pos": "noun",
+    "def": "A person whose job is to care for people who are sick or hurt.",
+    "ex": "The nurse put a sticker on my shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dentist",
+    "pos": "noun",
+    "def": "A person who takes care of teeth.",
+    "ex": "The dentist counted all my teeth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bandage",
+    "pos": "noun",
+    "def": "A strip of cloth or sticky plastic that covers a cut.",
+    "ex": "I want the bandage with stars on it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "medicine",
+    "pos": "noun",
+    "def": "Something you take to help you get better.",
+    "ex": "A grown-up gives me my medicine.",
+    "say": "MED-ih-sin",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sick",
+    "pos": "adjective",
+    "def": "Not feeling well.",
+    "ex": "Maya stayed home because she was sick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sneeze",
+    "pos": "verb",
+    "def": "To blow air out of your nose suddenly: achoo!",
+    "ex": "Pepper makes me sneeze.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cough",
+    "pos": "verb",
+    "def": "To push air out of your throat with a rough noise.",
+    "ex": "Please cough into your elbow.",
+    "say": "KOF",
+    "note": "",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hiccup",
+    "pos": "noun",
+    "def": "A sudden little jump inside your chest that makes a funny sound.",
+    "ex": "A loud hiccup made the whole class laugh.",
+    "say": "HIK-up",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bruise",
+    "pos": "noun",
+    "def": "A blue or purple mark on your skin where you were bumped.",
+    "ex": "The bruise on my leg turned yellow, then went away.",
+    "say": "BROOZ",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "scab",
+    "pos": "noun",
+    "def": "The hard, dry cover that grows over a cut while it heals.",
+    "ex": "Leave the scab alone and it will fall off.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snot",
+    "pos": "noun",
+    "def": "A silly, not very polite word for the wet, sticky stuff in your nose.",
+    "ex": "The toddler had snot all over his mitten.",
+    "say": "",
+    "note": "The polite word is mucus (MYOO-kus).",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fever",
+    "pos": "noun",
+    "def": "When your body gets much too hot because you are sick.",
+    "ex": "My fever went down after a long sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "germ",
+    "pos": "noun",
+    "def": "A living thing, too tiny to see, that can make you sick.",
+    "ex": "Soap washes every germ down the sink.",
+    "say": "",
+    "note": "From a Latin word for a sprout or seed.",
+    "themes": [
+     "health"
+    ],
+    "g": 1
+   },
+   {
+    "w": "muscle",
+    "pos": "noun",
+    "def": "A part inside your body that pulls to make you move.",
+    "ex": "Make a fist and feel the muscle in your arm.",
+    "say": "MUS-ul",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lungs",
+    "pos": "noun (plural)",
+    "def": "The two soft bags in your chest that fill with air when you breathe in.",
+    "ex": "She filled her lungs and blew out the candles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stomach",
+    "pos": "noun",
+    "def": "The bag inside your body where food goes when you swallow it.",
+    "ex": "My stomach growled before lunch.",
+    "say": "STUM-uk",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "brain",
+    "pos": "noun",
+    "def": "The part inside your head that you think with.",
+    "ex": "A helmet keeps your brain safe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "skeleton",
+    "pos": "noun",
+    "def": "All the bones of a body together.",
+    "ex": "The museum has the skeleton of a whale.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hospital",
+    "pos": "noun",
+    "def": "A big building where people who are very sick or hurt are cared for.",
+    "ex": "My cousin was born in that hospital.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "buildings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ambulance",
+    "pos": "noun",
+    "def": "A van with a siren that takes sick or hurt people to hospital.",
+    "ex": "Cars pulled over to let the ambulance pass.",
+    "say": "AM-byoo-luns",
+    "note": "",
+    "themes": [
+     "health",
+     "vehicles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "thermometer",
+    "pos": "noun",
+    "def": "A tool that shows how hot or cold something is, or if you have a fever.",
+    "ex": "The thermometer beeped under my arm.",
+    "say": "ther-MOM-ih-ter",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wheelchair",
+    "pos": "noun",
+    "def": "A chair on wheels for a person who cannot walk or gets tired walking.",
+    "ex": "Amir raced me across the gym in his wheelchair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cast",
+    "pos": "noun",
+    "def": "A hard cover that keeps a broken bone still while it heals.",
+    "ex": "Everyone signed the cast on my arm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 2
+   },
+   {
+    "w": "checkup",
+    "pos": "noun",
+    "def": "A visit to the doctor to see that you are healthy.",
+    "ex": "At my checkup, I had grown four centimetres.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eyelash",
+    "pos": "noun",
+    "def": "One of the little hairs along the edge of your eyelid.",
+    "ex": "An eyelash fell on my cheek, so I made a wish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dimple",
+    "pos": "noun",
+    "def": "A small dent in the skin, often in a cheek when you smile.",
+    "ex": "When Zoe grins, a dimple appears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "freckle",
+    "pos": "noun",
+    "def": "A small brown spot on the skin.",
+    "ex": "Every summer I get a new freckle on my nose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "knuckle",
+    "pos": "noun",
+    "def": "One of the bumpy places where your fingers bend.",
+    "ex": "He rapped on the door with one knuckle.",
+    "say": "NUK-ul",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wrist",
+    "pos": "noun",
+    "def": "The part that bends between your hand and your arm.",
+    "ex": "She wears a watch on her wrist.",
+    "say": "RIST",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "spine",
+    "pos": "noun",
+    "def": "The row of small bones down the middle of your back.",
+    "ex": "Run a finger down your spine and feel the bumps.",
+    "say": "",
+    "note": "Also called the backbone.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rib",
+    "pos": "noun",
+    "def": "One of the curved bones that make a cage around your heart and lungs.",
+    "ex": "Breathe in and feel each rib move.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skull",
+    "pos": "noun",
+    "def": "The bones of the head, which protect the brain.",
+    "ex": "A baby's skull has soft spots that close as it grows.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "joint",
+    "pos": "noun",
+    "def": "A place where two bones meet, so that you can bend or turn.",
+    "ex": "Your knee is the biggest joint in your body.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "funny bone",
+    "pos": "noun",
+    "def": "The spot on your elbow that tingles in an odd way when you bump it.",
+    "ex": "Ouch, I hit my funny bone on the desk!",
+    "say": "",
+    "note": "It is not a bone. The tingle comes from a nerve (a thread that carries messages to your brain) lying close under the skin.",
+    "themes": [
+     "body"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pupil",
+    "pos": "noun",
+    "def": "The black dot in the middle of your eye, where the light goes in.",
+    "ex": "In the dark, each pupil grows wider.",
+    "say": "PYOO-pul",
+    "note": "From Latin pupilla, a little doll: look closely into an eye and you see a tiny picture of yourself.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "iris",
+    "pos": "noun",
+    "def": "The coloured ring in your eye.",
+    "ex": "The iris can be brown, blue, green, grey or hazel.",
+    "say": "EYE-ris",
+    "note": "Named after Iris, the Greek goddess of the rainbow.",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eardrum",
+    "pos": "noun",
+    "def": "A thin, tight skin inside your ear that shakes when sound hits it.",
+    "ex": "Loud noise can hurt your eardrum.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body",
+     "sound"
+    ],
+    "g": 3
+   },
+   {
+    "w": "saliva",
+    "pos": "noun",
+    "def": "The proper word for spit, the water in your mouth.",
+    "ex": "Saliva helps you swallow a dry cracker.",
+    "say": "suh-LY-vuh",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vein",
+    "pos": "noun",
+    "def": "A tube that carries blood back to your heart.",
+    "ex": "You can see a blue vein on the inside of your wrist.",
+    "say": "VAYN",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "artery",
+    "pos": "noun",
+    "def": "A tube that carries blood away from your heart to the rest of your body.",
+    "ex": "You can feel the artery in your neck beat.",
+    "say": "AR-ter-ee",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pulse",
+    "pos": "noun",
+    "def": "The beat of your blood that you can feel in your wrist or neck.",
+    "ex": "After the race, my pulse was very quick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nerve",
+    "pos": "noun",
+    "def": "A thread inside your body that carries messages to and from your brain.",
+    "ex": "A nerve in your finger tells your brain that the stove is hot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kidney",
+    "pos": "noun",
+    "def": "One of two bean-shaped parts of your body that clean the blood and make urine (pee).",
+    "ex": "Leila gave her brother a kidney, and they are both well.",
+    "say": "KID-nee",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "liver",
+    "pos": "noun",
+    "def": "A large part inside your body that cleans the blood and helps you use food.",
+    "ex": "The liver sits just under your ribs on the right.",
+    "say": "LIV-er",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "intestine",
+    "pos": "noun",
+    "def": "The long, coiled tube that food passes through after your stomach.",
+    "ex": "The small intestine is longer than a car.",
+    "say": "in-TES-tin",
+    "note": "The large intestine is shorter but wider.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bladder",
+    "pos": "noun",
+    "def": "The bag inside your body that holds urine (pee) until you go to the toilet.",
+    "ex": "My bladder was so full that I ran to the washroom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "esophagus",
+    "pos": "noun",
+    "def": "The tube that carries food from your mouth to your stomach.",
+    "ex": "A big bite of bagel moved slowly down my esophagus.",
+    "say": "ih-SOF-uh-gus",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "windpipe",
+    "pos": "noun",
+    "def": "The tube in your throat that air goes down on its way to your lungs.",
+    "ex": "When a crumb goes toward your windpipe, you cough.",
+    "say": "",
+    "note": "Doctors call it the trachea (TRAY-kee-uh).",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "diaphragm",
+    "pos": "noun",
+    "def": "The wide, flat muscle under your lungs that pulls down to let air in.",
+    "ex": "Singers learn to breathe with the diaphragm.",
+    "say": "DY-uh-fram",
+    "note": "A hiccup starts when this muscle suddenly jerks.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "digestion",
+    "pos": "noun",
+    "def": "The way your body breaks food into tiny bits that it can use.",
+    "ex": "Digestion begins in your mouth when you chew.",
+    "say": "dy-JES-chun",
+    "note": "",
+    "themes": [
+     "body",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cell",
+    "pos": "noun",
+    "def": "The smallest living piece of a plant, an animal or a person.",
+    "ex": "Your body is made of trillions of cells, and each cell has a job.",
+    "say": "SEL",
+    "note": "",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tendon",
+    "pos": "noun",
+    "def": "A strong cord that ties a muscle to a bone.",
+    "ex": "The tendon at the back of your heel is the thickest one you have.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cartilage",
+    "pos": "noun",
+    "def": "The firm, bendy stuff that your ears and the tip of your nose are made of.",
+    "ex": "Fold your ear and feel the cartilage spring back.",
+    "say": "KAR-tih-lij",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bacteria",
+    "pos": "noun (plural)",
+    "def": "Living things too small to see. Some make you ill, and many help you.",
+    "ex": "Good bacteria in your belly help you use your food.",
+    "say": "bak-TEER-ee-uh",
+    "note": "One of them is a bacterium.",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "virus",
+    "pos": "noun",
+    "def": "A very tiny germ that gets into living cells (the smallest parts of the body) and makes copies of itself.",
+    "ex": "A virus gave half the class a cold.",
+    "say": "VY-rus",
+    "note": "From a Latin word for poison or slime.",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "infection",
+    "pos": "noun",
+    "def": "An illness that starts when germs get into the body and grow.",
+    "ex": "Clean the cut well so you do not get an infection.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "contagious",
+    "pos": "adjective",
+    "def": "Able to pass from one person to another.",
+    "ex": "Yawns are contagious, and so is the flu.",
+    "say": "kun-TAY-jus",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "symptom",
+    "pos": "noun",
+    "def": "A sign that shows you may be ill, such as a cough or a rash.",
+    "ex": "A stuffy nose is one symptom of a cold.",
+    "say": "SIMP-tum",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "allergy",
+    "pos": "noun",
+    "def": "When your body reacts badly to something that is harmless to most people, such as nuts or pollen (plant dust).",
+    "ex": "Because of Sam's allergy, we keep peanuts out of the classroom.",
+    "say": "AL-er-jee",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "asthma",
+    "pos": "noun",
+    "def": "An illness that makes the tubes in your lungs tight, so that it is hard to breathe.",
+    "ex": "Priya has asthma and still plays goal for our team.",
+    "say": "AZ-muh",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "inhaler",
+    "pos": "noun",
+    "def": "A small tool that puffs medicine into your lungs.",
+    "ex": "He took two puffs from his inhaler before gym.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vaccine",
+    "pos": "noun",
+    "def": "A medicine that teaches your body to fight a germ before you ever catch it.",
+    "ex": "The vaccine pinched for one second.",
+    "say": "vak-SEEN",
+    "note": "From Latin vacca, a cow: the first one, in 1796, used a mild cow illness called cowpox.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stethoscope",
+    "pos": "noun",
+    "def": "The tool a doctor uses to listen to your heart and lungs.",
+    "ex": "The stethoscope felt cold on my back.",
+    "say": "STETH-uh-skohp",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "X-ray",
+    "pos": "noun",
+    "def": "A picture that shows the bones inside your body.",
+    "ex": "The X-ray showed a tiny crack in my wrist.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stitches",
+    "pos": "noun (plural)",
+    "def": "Threads that a doctor uses to close a deep cut while it heals.",
+    "ex": "I got four stitches in my chin and was very brave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crutches",
+    "pos": "noun (plural)",
+    "def": "Two long sticks that help you walk when your leg is hurt.",
+    "ex": "Nora swung down the hall on her crutches.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hearing aid",
+    "pos": "noun",
+    "def": "A tiny machine worn in the ear that makes sounds louder.",
+    "ex": "My hearing aid is bright purple.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "white cane",
+    "pos": "noun",
+    "def": "A long white stick that helps a person who is blind to find the way.",
+    "ex": "He taps the curb with his white cane before he crosses.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prosthesis",
+    "pos": "noun",
+    "def": "A part made to take the place of a missing part of the body, such as a leg.",
+    "ex": "The runner put on her prosthesis and tied her shoe.",
+    "say": "pros-THEE-sis",
+    "note": "The word for more than one is prostheses (pros-THEE-seez).",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cavity",
+    "pos": "noun",
+    "def": "A small hole in a tooth.",
+    "ex": "The dentist filled my cavity in ten minutes.",
+    "say": "KAV-ih-tee",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chickenpox",
+    "pos": "noun",
+    "def": "An illness that gives you a fever and itchy red spots.",
+    "ex": "Grandpa had chickenpox when he was six.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paramedic",
+    "pos": "noun",
+    "def": "A person who treats people on the way to hospital.",
+    "ex": "The paramedic held my hand in the ambulance.",
+    "say": "pair-uh-MED-ik",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pharmacist",
+    "pos": "noun",
+    "def": "A person trained to prepare medicines and explain how to use them.",
+    "ex": "The pharmacist told us to keep the bottle in the fridge.",
+    "say": "FAR-muh-sist",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "surgeon",
+    "pos": "noun",
+    "def": "A doctor who fixes parts inside the body by operating (carefully cutting and stitching).",
+    "ex": "The surgeon washed her hands for five minutes.",
+    "say": "SUR-jun",
+    "note": "",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "physiotherapist",
+    "pos": "noun",
+    "def": "A person who helps people move well again after they are hurt or ill.",
+    "ex": "The physiotherapist gave me stretches for my ankle.",
+    "say": "fiz-ee-oh-THAIR-uh-pist",
+    "note": "Physical therapist in the United States.",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prescription",
+    "pos": "noun",
+    "def": "A note from a doctor that says which medicine a person needs.",
+    "ex": "Mom took the prescription to the drugstore.",
+    "say": "prih-SKRIP-shun",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "first aid",
+    "pos": "noun",
+    "def": "Simple help given at once to someone who is hurt, before a doctor comes.",
+    "ex": "Our coach knows first aid.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "safety"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quarantine",
+    "pos": "noun",
+    "def": "A time when people or animals stay apart so that an illness does not spread.",
+    "ex": "The puppy spent two weeks in quarantine.",
+    "say": "KWOR-un-teen",
+    "note": "From Italian for about forty days: ships once waited that long outside a port such as Venice.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "diabetes",
+    "pos": "noun",
+    "def": "An illness in which the body cannot use sugar in the normal way.",
+    "ex": "Omar has diabetes and checks his blood sugar before lunch.",
+    "say": "dy-uh-BEE-teez",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "insulin",
+    "pos": "noun",
+    "def": "Something the body makes to use sugar. People with diabetes (a blood sugar illness) may need to take it.",
+    "ex": "She wears a small pump that gives her insulin.",
+    "say": "IN-suh-lin",
+    "note": "Frederick Banting, Charles Best, James Collip and J. J. R. Macleod first got it ready to use as a medicine in Toronto in 1921 and 1922.",
+    "themes": [
+     "health",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "immune system",
+    "pos": "noun",
+    "def": "All the parts of your body that fight germs.",
+    "ex": "Sleep helps your immune system do its work.",
+    "say": "ih-MYOON",
+    "note": "",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "concussion",
+    "pos": "noun",
+    "def": "A hurt to the brain from a hard bump or shake.",
+    "ex": "After her concussion, she rested from hockey for a month.",
+    "say": "kun-KUSH-un",
+    "note": "",
+    "themes": [
+     "health",
+     "sports"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antibiotic",
+    "pos": "noun",
+    "def": "A medicine that kills bacteria (one kind of germ).",
+    "ex": "An antibiotic does nothing against a cold, because a virus causes colds.",
+    "say": "an-tee-by-OT-ik",
+    "note": "Penicillin, which Alexander Fleming found in 1928, is made from a mould.",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "transplant",
+    "pos": "noun",
+    "def": "An operation that puts a healthy part from one person into another.",
+    "ex": "The heart transplant gave him many more birthdays.",
+    "say": "TRANS-plant",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "puberty",
+    "pos": "noun",
+    "def": "The years when a child's body grows and changes into an adult's.",
+    "ex": "Voices often get deeper during puberty.",
+    "say": "PYOO-ber-tee",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "braille display",
+    "pos": "noun",
+    "def": "A tool that turns words on a screen into raised dots that a blind person reads by touch.",
+    "ex": "Lena read the message on her braille display.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "purlicue",
+    "pos": "noun",
+    "def": "The space between your thumb and your first finger.",
+    "ex": "He rested the pencil in his purlicue.",
+    "say": "PUR-lih-kyoo",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pollex",
+    "pos": "noun",
+    "def": "The doctor's word for the thumb.",
+    "ex": "The pollex can touch every other finger of the same hand.",
+    "say": "POL-eks",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hallux",
+    "pos": "noun",
+    "def": "The doctor's word for the big toe.",
+    "ex": "A ballet dancer needs a strong hallux.",
+    "say": "HAL-uks",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lunula",
+    "pos": "noun",
+    "def": "The pale half-moon at the bottom of a fingernail.",
+    "ex": "The lunula is easiest to see on your thumb.",
+    "say": "LOON-yuh-luh",
+    "note": "From Latin for a little moon.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philtrum",
+    "pos": "noun",
+    "def": "The little groove between your nose and your top lip.",
+    "ex": "A drop of juice ran down his philtrum.",
+    "say": "FIL-trum",
+    "note": "From a Greek word for a love charm.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kibe",
+    "pos": "noun",
+    "def": "An old word for a sore made by cold on the heel.",
+    "ex": "The shepherd limped home with a kibe on each heel.",
+    "say": "KYB",
+    "note": "Shakespeare uses it.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tetter",
+    "pos": "noun",
+    "def": "An old word for an itchy skin rash.",
+    "ex": "She rubbed goose fat on the tetter, but it still itched.",
+    "say": "TET-er",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "catarrh",
+    "pos": "noun",
+    "def": "An old word for a thick, runny nose and throat.",
+    "ex": "Catarrh kept the singer at home all winter.",
+    "say": "kuh-TAR",
+    "note": "From Greek for a flowing down.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whitlow",
+    "pos": "noun",
+    "def": "A sore, swollen place at the edge of a fingernail.",
+    "ex": "The harpist could not play because of a whitlow.",
+    "say": "WIT-loh",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gurney",
+    "pos": "noun",
+    "def": "A bed on wheels for moving people around a hospital.",
+    "ex": "Two nurses rolled the gurney down the hall.",
+    "say": "GUR-nee",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bonesetter",
+    "pos": "noun",
+    "def": "A person, often not a doctor, who put broken bones back in place.",
+    "ex": "The bonesetter tied the boy's arm to a straight piece of wood.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chincough",
+    "pos": "noun",
+    "def": "An old name for whooping cough, a bad cough of childhood.",
+    "ex": "The baby had the chincough, and no one slept.",
+    "say": "CHIN-kof",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hangnail",
+    "pos": "noun",
+    "def": "A tiny torn piece of skin beside a fingernail.",
+    "ex": "My hangnail caught on my sweater.",
+    "say": "",
+    "note": "It was once agnail, painful nail. People changed it to a word they knew.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "patella",
+    "pos": "noun",
+    "def": "The doctor's word for the kneecap.",
+    "ex": "Your patella slides when you bend your knee.",
+    "say": "puh-TEL-uh",
+    "note": "From Latin for a small dish or plate.",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ligament",
+    "pos": "noun",
+    "def": "A tough band that holds two bones together at a joint.",
+    "ex": "She tore a ligament in her knee playing soccer.",
+    "say": "LIG-uh-ment",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rheum",
+    "pos": "noun",
+    "def": "An old word for watery stuff from the eyes or nose.",
+    "ex": "The old dog had rheum in the corners of his eyes.",
+    "say": "ROOM",
+    "note": "From a Greek word for a stream.",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lights",
+    "pos": "noun (plural)",
+    "def": "An old word for lungs, mostly those of animals.",
+    "ex": "The butcher gave the cat a piece of the lights.",
+    "say": "",
+    "note": "So called because lungs weigh so little.",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bone marrow",
+    "pos": "noun",
+    "def": "The soft stuff inside bones, where new blood is made.",
+    "ex": "The bone marrow makes new red blood cells every second.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   }
+  ],
+  "expert": [
+   {
+    "w": "anatomy",
+    "pos": "noun",
+    "def": "The study of how a body is built, part by part.",
+    "ex": "Artists study anatomy to learn how arms and hands move.",
+    "say": "uh-NAT-uh-mee",
+    "note": "From Greek words for cutting up, because people learned it by opening bodies.",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "diagnosis",
+    "pos": "noun",
+    "def": "A doctor's decision about what illness a person has.",
+    "ex": "After three tests, the diagnosis was a simple ear infection.",
+    "say": "dy-ug-NOH-sis",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "prognosis",
+    "pos": "noun",
+    "def": "A doctor's best guess at how an illness will go from here.",
+    "ex": "The prognosis was good: she would be running again by June.",
+    "say": "prog-NOH-sis",
+    "note": "From Greek words for knowing beforehand.",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "chronic",
+    "pos": "adjective",
+    "def": "Of an illness, lasting for years or coming back again and again.",
+    "ex": "His chronic back pain is worse in damp weather.",
+    "say": "KRON-ik",
+    "note": "From Greek khronos, time.",
+    "themes": [
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "acute",
+    "pos": "adjective",
+    "def": "Of an illness or a pain, sharp and sudden, and usually over soon.",
+    "ex": "An acute pain in his side sent him to the hospital.",
+    "say": "uh-KYOOT",
+    "note": "From Latin acutus, sharp.",
+    "themes": [
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "anaesthetic",
+    "pos": "noun",
+    "def": "A medicine that stops you feeling pain during an operation, sometimes by putting you to sleep.",
+    "ex": "The dentist gave me an anaesthetic, and my lip went numb.",
+    "say": "an-is-THET-ik",
+    "note": "Anesthetic in the United States.",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "epidemic",
+    "pos": "noun",
+    "def": "An illness that spreads quickly to many people in one area.",
+    "ex": "The school closed for a week during the flu epidemic.",
+    "say": "ep-ih-DEM-ik",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pandemic",
+    "pos": "noun",
+    "def": "An illness that spreads across many countries or the whole world.",
+    "ex": "During the pandemic, our class met on screens.",
+    "say": "pan-DEM-ik",
+    "note": "From Greek pan, all, and demos, people.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antibody",
+    "pos": "noun",
+    "def": "A tiny thing that your blood makes to catch and stop one kind of germ.",
+    "ex": "Each antibody fits its germ the way a key fits a lock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hormone",
+    "pos": "noun",
+    "def": "A substance made in the body that travels in the blood and tells other parts what to do.",
+    "ex": "A hormone makes you grow while you sleep.",
+    "say": "HOR-mohn",
+    "note": "",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "homeostasis",
+    "pos": "noun",
+    "def": "The way a body keeps itself steady inside, whatever happens outside.",
+    "ex": "Sweating on a hot day is part of homeostasis.",
+    "say": "hoh-mee-oh-STAY-sis",
+    "note": "From Greek words for staying the same.",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "peristalsis",
+    "pos": "noun",
+    "def": "The squeezing, wave-like motion of the muscles that pushes food along inside you.",
+    "ex": "Thanks to peristalsis, you could swallow while standing on your head.",
+    "say": "pair-ih-STAWL-sis",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 8
+   },
+   {
+    "w": "proprioception",
+    "pos": "noun",
+    "def": "The sense that tells you where your arms and legs are without looking.",
+    "ex": "Touch your nose with your eyes shut: that is proprioception.",
+    "say": "proh-pree-oh-SEP-shun",
+    "note": "From Latin proprius, one's own, joined to the end of reception.",
+    "themes": [
+     "body"
+    ],
+    "g": 8
+   },
+   {
+    "w": "vertebra",
+    "pos": "noun",
+    "def": "One of the small bones that make up the backbone.",
+    "ex": "A giraffe has seven neck bones, just like us, but each vertebra is huge.",
+    "say": "VUR-tuh-bruh",
+    "note": "The word for more than one is vertebrae (VUR-tuh-bray).",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "collarbone",
+    "pos": "noun",
+    "def": "The thin bone that runs from your shoulder to the bottom of your neck.",
+    "ex": "He broke his collarbone when he fell off his bike.",
+    "say": "",
+    "note": "Doctors call it the clavicle, from a Latin word for a little key.",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "femur",
+    "pos": "noun",
+    "def": "The thigh bone, the longest and strongest bone in the body.",
+    "ex": "The museum has the femur of a mammoth.",
+    "say": "FEE-mer",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stapes",
+    "pos": "noun",
+    "def": "The smallest bone in the body, deep inside the ear. It passes sound along.",
+    "ex": "The stapes is smaller than a grain of rice.",
+    "say": "STAY-peez",
+    "note": "From Latin for a stirrup (the loop a rider's foot rests in), because of its shape.",
+    "themes": [
+     "body",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cochlea",
+    "pos": "noun",
+    "def": "The part deep in the ear, curled like a snail shell, that turns sound into messages for the brain.",
+    "ex": "Tiny hairs in the cochlea wave when music plays.",
+    "say": "KOK-lee-uh",
+    "note": "From a Greek word for a snail.",
+    "themes": [
+     "body",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "uvula",
+    "pos": "noun",
+    "def": "The small, soft piece of flesh that hangs down at the back of your throat.",
+    "ex": "Open wide, say aah, and you can see your uvula in the mirror.",
+    "say": "YOO-vyoo-luh",
+    "note": "From Latin for a little grape.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tonsil",
+    "pos": "noun",
+    "def": "One of two soft lumps at the back of the throat that help to catch germs.",
+    "ex": "When a tonsil swells up, it hurts to swallow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tinnitus",
+    "pos": "noun",
+    "def": "A ringing or buzzing in the ears when nothing is making the sound.",
+    "ex": "After years of loud concerts, the drummer had tinnitus.",
+    "say": "TIN-ih-tus",
+    "note": "From a Latin word for ringing.",
+    "themes": [
+     "health",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "placebo",
+    "pos": "noun",
+    "def": "A pretend medicine, such as a sugar pill, given to compare with a real one.",
+    "ex": "Half the people in the study took a placebo without knowing it.",
+    "say": "pluh-SEE-boh",
+    "note": "Latin for I shall please.",
+    "themes": [
+     "health",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "triage",
+    "pos": "noun",
+    "def": "Sorting sick or hurt people so that those in most danger are helped first.",
+    "ex": "At triage, the nurse sent the man with chest pain straight in.",
+    "say": "tree-AHZH",
+    "note": "From French trier, to sort.",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "idiopathic",
+    "pos": "adjective",
+    "def": "Of an illness, having no known cause.",
+    "ex": "The doctor called the rash idiopathic, which meant that nobody knew why it came.",
+    "say": "id-ee-uh-PATH-ik",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 10
+   },
+   {
+    "w": "benign",
+    "pos": "adjective",
+    "def": "Of a lump in the body, harmless and not going to spread.",
+    "ex": "Everyone hugged when the doctor said the lump was benign.",
+    "say": "bih-NINE",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cancer",
+    "pos": "noun",
+    "def": "An illness in which some of the body's cells (its smallest living parts) grow when they should stop.",
+    "ex": "Our family walked to raise money for research into cancer.",
+    "say": "KAN-ser",
+    "note": "Latin for a crab.",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "remission",
+    "pos": "noun",
+    "def": "A time when the signs of a serious illness grow weaker or go away.",
+    "ex": "My aunt's cancer has been in remission for six years.",
+    "say": "rih-MISH-un",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dementia",
+    "pos": "noun",
+    "def": "An illness of the brain, mostly in older people, that slowly takes away memory and thinking.",
+    "ex": "Grandpa has dementia, but he still knows every word of his favourite songs.",
+    "say": "dih-MEN-shuh",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stroke",
+    "pos": "noun",
+    "def": "An illness that strikes when blood cannot reach part of the brain.",
+    "ex": "After his stroke, he learned to speak again, word by word.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epilepsy",
+    "pos": "noun",
+    "def": "A condition in which sudden bursts of signals in the brain cause seizures (times when a person shakes or cannot respond).",
+    "ex": "Everyone in Kai's class knows what to do about his epilepsy.",
+    "say": "EP-ih-lep-see",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "palliative care",
+    "pos": "noun",
+    "def": "Care that keeps a very ill person comfortable and free of pain when a cure is not possible.",
+    "ex": "In palliative care, she had music, visitors and her own quilt.",
+    "say": "PAL-ee-uh-tiv",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 9
+   },
+   {
+    "w": "pacemaker",
+    "pos": "noun",
+    "def": "A small machine placed in the chest that keeps a heart beating steadily.",
+    "ex": "Grandma says her pacemaker keeps better time than her clock.",
+    "say": "",
+    "note": "John Hopps, a Canadian engineer, built an early one in 1950. It stayed outside the body.",
+    "themes": [
+     "health",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cobalt therapy",
+    "pos": "noun",
+    "def": "A way to treat cancer with rays from a radioactive kind of cobalt (a metal).",
+    "ex": "Cobalt therapy helped doctors reach tumours (lumps of sick cells) deep in the body.",
+    "say": "KOH-bawlt",
+    "note": "Two of the first machines were built in Saskatoon and in London, Ontario.",
+    "themes": [
+     "health",
+     "Canada",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sternutation",
+    "pos": "noun",
+    "def": "The learned word for a sneeze.",
+    "ex": "One mighty sternutation blew out the candle.",
+    "say": "stur-nyoo-TAY-shun",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "formication",
+    "pos": "noun",
+    "def": "A feeling that ants are crawling over your skin when none are there.",
+    "ex": "The new pills gave her itchy arms and a strange formication.",
+    "say": "for-mih-KAY-shun",
+    "note": "From Latin formica, an ant.",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 9
+   },
+   {
+    "w": "amputation",
+    "pos": "noun",
+    "def": "An operation that takes off a badly hurt or sick arm, leg, finger or toe to save the rest of the body.",
+    "ex": "After the amputation, he learned to ski on one leg.",
+    "say": "am-pyoo-TAY-shun",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "uterus",
+    "pos": "noun",
+    "def": "The part inside a woman's body where a baby grows before it is born. Also called the womb.",
+    "ex": "The uterus stretches to many times its size before a birth.",
+    "say": "YOO-ter-us",
+    "note": "",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "menstruation",
+    "pos": "noun",
+    "def": "The monthly flow of blood from the uterus (the place where a baby can grow). Most people call it a period.",
+    "ex": "Menstruation usually begins between the ages of 10 and 16.",
+    "say": "men-stroo-AY-shun",
+    "note": "From Latin mensis, a month.",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "ovary",
+    "pos": "noun",
+    "def": "One of two small parts inside a woman's body where the egg cells are.",
+    "ex": "Each month, one ovary usually lets go of an egg.",
+    "say": "OH-vuh-ree",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "vagina",
+    "pos": "noun",
+    "def": "The passage in a woman's body that leads from the uterus (womb) to the outside.",
+    "ex": "A baby is usually born through the vagina.",
+    "say": "vuh-JY-nuh",
+    "note": "Latin for a sheath (a cover for a sword).",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "penis",
+    "pos": "noun",
+    "def": "The part of a male body that urine and sperm (male seed cells) pass through.",
+    "ex": "The doctor explained that the penis is made of soft tissue and has no bone.",
+    "say": "PEE-nis",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "testicle",
+    "pos": "noun",
+    "def": "One of the two parts of a male body that make sperm (male seed cells).",
+    "ex": "He found a lump on one testicle and saw his doctor that week.",
+    "say": "TES-tih-kul",
+    "note": "",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "prostate",
+    "pos": "noun",
+    "def": "A gland (a part that makes a liquid) under the bladder in men.",
+    "ex": "Men over fifty often ask their doctor about the prostate.",
+    "say": "PROS-tayt",
+    "note": "",
+    "themes": [
+     "body",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "proctoscope",
+    "pos": "noun",
+    "def": "A short tube with a light for looking inside the end of the bowel.",
+    "ex": "A check with a proctoscope takes only a few minutes.",
+    "say": "PROK-tuh-skohp",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "orchidometer",
+    "pos": "noun",
+    "def": "A string of oval beads of different sizes used to measure the testicles as a boy grows.",
+    "ex": "The specialist keeps an orchidometer in her desk drawer.",
+    "say": "or-kih-DOM-ih-ter",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "opioid",
+    "pos": "noun",
+    "def": "A strong painkiller of the same family as opium (a drug made from poppies). It can be very hard to stop taking.",
+    "ex": "The hospital gives an opioid only for a few days after surgery.",
+    "say": "OH-pee-oyd",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "naloxone",
+    "pos": "noun",
+    "def": "A medicine that can bring back the breathing of a person who has taken too much of an opioid (a strong painkiller).",
+    "ex": "The librarian learned how to give naloxone as a nose spray.",
+    "say": "nuh-LOK-sohn",
+    "note": "",
+    "themes": [
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "glabella",
+    "pos": "noun",
+    "def": "The smooth space between your eyebrows.",
+    "ex": "She rubbed her glabella and tried to think.",
+    "say": "gluh-BEL-uh",
+    "note": "From a Latin word for hairless.",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "canthus",
+    "pos": "noun",
+    "def": "The corner of the eye, where the lids meet.",
+    "ex": "A tear gathered at the inner canthus.",
+    "say": "KAN-thus",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "popliteal",
+    "pos": "adjective",
+    "def": "Having to do with the soft hollow at the back of the knee.",
+    "ex": "The nurse felt for the popliteal pulse behind his knee.",
+    "say": "pop-LIT-ee-ul",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 8
+   },
+   {
+    "w": "eructation",
+    "pos": "noun",
+    "def": "The learned word for a burp.",
+    "ex": "A loud eructation from the baby made everyone laugh.",
+    "say": "ih-ruk-TAY-shun",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sal volatile",
+    "pos": "noun",
+    "def": "An old name for smelling salts (sharp-smelling crystals for people who faint).",
+    "ex": "She never went to a ball without her sal volatile.",
+    "say": "sal vuh-LAT-uh-lee",
+    "note": "Latin for a salt that turns easily into air.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "reins",
+    "pos": "noun (plural)",
+    "def": "An old word for the kidneys, or for the lower back.",
+    "ex": "The cold wind made his reins ache.",
+    "say": "RAYNZ",
+    "note": "From Latin renes, kidneys.",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "milt",
+    "pos": "noun",
+    "def": "An old word for the spleen (a small part beside the stomach that cleans the blood).",
+    "ex": "The old cookbook tells how to stuff the milt of an ox.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "costive",
+    "pos": "adjective",
+    "def": "An old word for constipated (not able to go to the toilet easily).",
+    "ex": "Too much cheese made the traveller costive.",
+    "say": "KOS-tiv",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "otorhinolaryngologist",
+    "pos": "noun",
+    "def": "A doctor for the ears, the nose and the throat.",
+    "ex": "The otorhinolaryngologist looked up my nose with a tiny light.",
+    "say": "oh-toh-ry-noh-lair-ing-GOL-uh-jist",
+    "note": "Built from the Greek words for ear, nose and throat. Most people say ENT doctor.",
+    "themes": [
+     "jobs",
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pesthouse",
+    "pos": "noun",
+    "def": "An old word for a hospital for people with illnesses that spread.",
+    "ex": "The pesthouse stood far outside the town walls.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "iatrogenic",
+    "pos": "adjective",
+    "def": "Of an illness or harm, caused by the treatment itself.",
+    "ex": "The hospital keeps track of iatrogenic infections.",
+    "say": "eye-at-ruh-JEN-ik",
+    "note": "From Greek iatros, a doctor.",
+    "themes": [
+     "health"
+    ],
+    "g": 10
+   },
+   {
+    "w": "physiology",
+    "pos": "noun",
+    "def": "The study of how the parts of a living body work together.",
+    "ex": "In physiology we learned why the heart speeds up when we run.",
+    "say": "fiz-ee-OL-uh-jee",
+    "note": "",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "colposcope",
+    "pos": "noun",
+    "def": "A tool with a lens and a light for looking closely at the vagina and the opening of the womb.",
+    "ex": "The doctor used a colposcope to follow up on the test.",
+    "say": "KOL-puh-skohp",
+    "note": "",
+    "themes": [
+     "health",
+     "tools"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "xiphoid process",
+    "pos": "noun",
+    "def": "The small, pointed tip at the bottom of the breastbone.",
+    "ex": "In a first aid course you learn not to press on the xiphoid process.",
+    "say": "ZIF-oyd",
+    "note": "From Greek for shaped like a sword.",
+    "themes": [
+     "body"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lancet",
+    "pos": "noun",
+    "def": "A small, pointed knife with two sharp edges, once used by doctors.",
+    "ex": "The surgeon wiped his lancet and closed the case.",
+    "say": "LAN-sit",
+    "note": "",
+    "themes": [
+     "tools",
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gland",
+    "pos": "noun",
+    "def": "A part of the body that makes something it needs, such as sweat, tears or spit.",
+    "ex": "A small gland above each eye makes your tears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "horripilation",
+    "pos": "noun",
+    "def": "The learned word for goosebumps (small bumps on cold or frightened skin).",
+    "ex": "The scratch of the chalk gave him horripilation.",
+    "say": "hor-ip-ih-LAY-shun",
+    "note": "From Latin words for bristling hair.",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "metabolism",
+    "pos": "noun",
+    "def": "All the ways a body turns food into energy and new cells (its smallest living parts).",
+    "ex": "A hummingbird has a very fast metabolism and must eat all day.",
+    "say": "muh-TAB-uh-liz-um",
+    "note": "",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "ague",
+    "pos": "noun",
+    "def": "An old word for a fever that comes and goes, with fits of shivering.",
+    "ex": "The soldier shook with ague and begged for another blanket.",
+    "say": "AY-gyoo",
+    "note": "From old French for a sharp fever.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "consumption",
+    "pos": "noun",
+    "def": "An old name for tuberculosis (a serious illness of the lungs).",
+    "ex": "Many young poets of the 1800s died of consumption.",
+    "say": "kun-SUMP-shun",
+    "note": "The illness seemed to consume people, that is, to eat them away.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dropsy",
+    "pos": "noun",
+    "def": "An old name for a swelling of the body caused by too much water in it.",
+    "ex": "The old captain had dropsy, and his boots no longer fitted.",
+    "say": "DROP-see",
+    "note": "From the Greek word for water.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quinsy",
+    "pos": "noun",
+    "def": "An old name for a very sore, swollen throat.",
+    "ex": "With quinsy, he could swallow nothing but broth.",
+    "say": "KWIN-zee",
+    "note": "From a Greek word that joins dog and choke.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "grippe",
+    "pos": "noun",
+    "def": "An old name for the flu.",
+    "ex": "Half the village was in bed with the grippe.",
+    "say": "GRIP",
+    "note": "From French gripper, to seize.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "king's evil",
+    "pos": "noun",
+    "def": "An old name for an illness that made lumps grow in the neck.",
+    "ex": "She walked for three days to have the king's evil touched away.",
+    "say": "",
+    "note": "The kings and queens of England and France touched sick people to cure them. The illness often went away by itself, so the touch seemed to work.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "St. Anthony's fire",
+    "pos": "noun",
+    "def": "An old name for illnesses that made the skin burn, above all one that came from bad rye bread.",
+    "ex": "The monks nursed people with St. Anthony's fire.",
+    "say": "",
+    "note": "A fungus called ergot (a kind of mould) grew on the rye and poisoned those who ate it.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lumbago",
+    "pos": "noun",
+    "def": "An old-fashioned word for an ache low in the back.",
+    "ex": "Digging potatoes gave Grandpa lumbago.",
+    "say": "lum-BAY-goh",
+    "note": "From Latin lumbus, the lower back.",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gout",
+    "pos": "noun",
+    "def": "An illness that makes a joint, often in the big toe, swell and hurt badly.",
+    "ex": "The old duke rested his foot on a stool because of his gout.",
+    "say": "GOWT",
+    "note": "From Latin gutta, a drop: people thought bad liquid dripped into the joint.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "megrim",
+    "pos": "noun",
+    "def": "An old word for a bad headache on one side of the head.",
+    "ex": "She lay in a dark room with a megrim.",
+    "say": "MEE-grim",
+    "note": "It comes from the same French word as migraine. The megrims also meant low spirits.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "collywobbles",
+    "pos": "noun (plural)",
+    "def": "A funny word for a tummy ache, or for feeling nervous in your tummy.",
+    "ex": "I had the collywobbles before my first swimming lesson.",
+    "say": "KOL-ee-wob-ulz",
+    "note": "Probably made from colic (a pain in the belly) and wobble.",
+    "themes": [
+     "health"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chilblain",
+    "pos": "noun",
+    "def": "A red, itchy sore on a finger, toe or ear that got cold and then warm again.",
+    "ex": "Without warm socks, he had a chilblain on every toe.",
+    "say": "CHIL-blayn",
+    "note": "Chill joined to blain, an old word for a sore.",
+    "themes": [
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stye",
+    "pos": "noun",
+    "def": "A small, sore lump on the edge of the eyelid.",
+    "ex": "A warm cloth felt good on my stye.",
+    "say": "STY",
+    "note": "Probably from an old word for something that rises.",
+    "themes": [
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "housemaid's knee",
+    "pos": "noun",
+    "def": "A swelling in front of the kneecap from kneeling too much.",
+    "ex": "The man who laid our floor had housemaid's knee.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "humour",
+    "pos": "noun",
+    "def": "In old medicine, one of the four liquids thought to rule the body and the mood.",
+    "ex": "The doctor of 1500 blamed every illness on some humour.",
+    "say": "",
+    "note": "The four were blood, phlegm (slime), yellow bile and black bile (bitter juices). A good humour once meant a good mixture.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bilious",
+    "pos": "adjective",
+    "def": "Feeling sick to the stomach, or bad-tempered. It once meant having too much bile (a bitter yellow juice).",
+    "ex": "After the rich dinner he looked bilious.",
+    "say": "BIL-yus",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "miasma",
+    "pos": "noun",
+    "def": "Bad air from swamps and rubbish that people once thought made them ill.",
+    "ex": "The town blamed the miasma from the marsh, though the true cause was dirty water.",
+    "say": "my-AZ-muh",
+    "note": "From a Greek word for a stain. Germs were found to be the real cause of such illnesses in the 1800s.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "leechcraft",
+    "pos": "noun",
+    "def": "A very old word for the skill of healing.",
+    "ex": "The wise woman was known for her leechcraft.",
+    "say": "",
+    "note": "In old English, a leech was a doctor as well as the worm that sucks blood.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chirurgeon",
+    "pos": "noun",
+    "def": "The old way to say surgeon (a doctor who operates).",
+    "ex": "The ship's chirurgeon kept his tools in an oak box.",
+    "say": "ky-RUR-jun",
+    "note": "From Greek for one who works with the hands.",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sawbones",
+    "pos": "noun",
+    "def": "An old joking name for a surgeon.",
+    "ex": "The sailors called the ship's doctor Old Sawbones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "barber's pole",
+    "pos": "noun",
+    "def": "A pole with red and white stripes outside a barber shop.",
+    "ex": "The barber's pole turned slowly in the window.",
+    "say": "",
+    "note": "Long ago, barbers also pulled teeth and did small operations. The stripes are often said to stand for blood and bandages.",
+    "themes": [
+     "history",
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bloodletting",
+    "pos": "noun",
+    "def": "The old practice of taking blood from sick people in the hope of curing them.",
+    "ex": "Bloodletting often left the patient weaker than before.",
+    "say": "",
+    "note": "It lasted for about two thousand years.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "leech",
+    "pos": "noun",
+    "def": "A worm that sucks blood. Doctors once used many of them on sick people.",
+    "ex": "The doctor kept each leech in a jar of pond water.",
+    "say": "",
+    "note": "So many were collected in the 1800s that they became rare.",
+    "themes": [
+     "animals",
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trepanning",
+    "pos": "noun",
+    "def": "A very old operation in which a hole is made in the skull.",
+    "ex": "Healed bone shows that some people lived for years after trepanning.",
+    "say": "truh-PAN-ing",
+    "note": "From a Greek word for a drill.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "poultice",
+    "pos": "noun",
+    "def": "Something soft and warm, such as wet bread or herbs in a cloth, laid on a sore place.",
+    "ex": "Grandma's aunt made a poultice of bread and milk.",
+    "say": "POHL-tis",
+    "note": "From Latin for porridge.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mustard plaster",
+    "pos": "noun",
+    "def": "A cloth spread with mustard paste, once laid on the chest to warm a bad cold.",
+    "ex": "The mustard plaster stung and smelled like a hot dog stand.",
+    "say": "",
+    "note": "It could burn the skin.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tincture",
+    "pos": "noun",
+    "def": "A medicine made by soaking a plant in alcohol.",
+    "ex": "A brown bottle of tincture stood on the shelf of the old drugstore.",
+    "say": "TINK-cher",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "panacea",
+    "pos": "noun",
+    "def": "Something that is supposed to cure every illness or fix every problem.",
+    "ex": "The seller swore that his syrup was a panacea.",
+    "say": "pan-uh-SEE-uh",
+    "note": "From Greek for all-healing.",
+    "themes": [
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nostrum",
+    "pos": "noun",
+    "def": "A cure that is sold with big promises and does not work.",
+    "ex": "The peddler's nostrum was mostly sugar and water.",
+    "say": "NOS-trum",
+    "note": "Latin for ours: the seller kept the recipe secret.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "snake oil",
+    "pos": "noun",
+    "def": "A fake cure, or any promise meant to trick people into paying.",
+    "ex": "That cream sounds like snake oil to me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "theriac",
+    "pos": "noun",
+    "def": "A famous old medicine of many ingredients that was meant to cure poison and snake bites.",
+    "ex": "The apothecary (druggist) mixed his theriac in public so that all could see.",
+    "say": "THEER-ee-ak",
+    "note": "From Greek for wild beasts. The word treacle (dark syrup) comes from it.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mithridate",
+    "pos": "noun",
+    "def": "An old mixture taken to guard against poison.",
+    "ex": "The nervous prince ate a spoonful of mithridate every morning.",
+    "say": "MITH-rih-dayt",
+    "note": "Named after King Mithridates of Pontus, by the Black Sea, who is said to have taken small amounts of poison to get used to it.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bezoar",
+    "pos": "noun",
+    "def": "A hard lump from the stomach of a goat or another animal, once thought to cure poison.",
+    "ex": "The queen kept a bezoar set in gold beside her cup.",
+    "say": "BEE-zor",
+    "note": "From Persian words for against poison.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "four thieves vinegar",
+    "pos": "noun",
+    "def": "Vinegar with herbs and garlic that people once believed would keep the plague (a deadly illness) away.",
+    "ex": "The nurse rubbed four thieves vinegar on her hands.",
+    "say": "",
+    "note": "Stories say that four thieves used it so that they could rob sick people safely.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "smelling salts",
+    "pos": "noun (plural)",
+    "def": "Sharp-smelling crystals once held under the nose of a person who had fainted.",
+    "ex": "One sniff of the smelling salts and Aunt Agatha sat straight up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "febrifuge",
+    "pos": "noun",
+    "def": "A medicine that brings down a fever.",
+    "ex": "She boiled willow bark as a febrifuge.",
+    "say": "FEB-rih-fyooj",
+    "note": "From Latin for putting fever to flight.",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "physic garden",
+    "pos": "noun",
+    "def": "A garden where plants for medicine are grown.",
+    "ex": "Every plant in the physic garden had a small label.",
+    "say": "",
+    "note": "Physic is an old word for medicine.",
+    "themes": [
+     "plants",
+     "health",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ear trumpet",
+    "pos": "noun",
+    "def": "A horn-shaped tube that people once held to the ear to hear better.",
+    "ex": "Great-grandfather lifted his ear trumpet and said, \"What?\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "health",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "iron lung",
+    "pos": "noun",
+    "def": "A big metal tube that breathed for people whose muscles were too weak to do it.",
+    "ex": "The girl in the iron lung read her book in a mirror.",
+    "say": "",
+    "note": "Many people needed one during the outbreaks of polio (a disease that weakens muscles) in the 1900s.",
+    "themes": [
+     "tools",
+     "health",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sanatorium",
+    "pos": "noun",
+    "def": "A hospital, often in the hills or the woods, where people with lung disease rested for months.",
+    "ex": "At the sanatorium, the patients slept on open porches even in winter.",
+    "say": "san-uh-TOR-ee-um",
+    "note": "From Latin for healing.",
+    "themes": [
+     "buildings",
+     "health",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lazaret",
+    "pos": "noun",
+    "def": "A building, an island or a ship where travellers waited until it was clear that they carried no disease.",
+    "ex": "The silk merchants spent forty nights in the lazaret.",
+    "say": "laz-uh-RET",
+    "note": "",
+    "themes": [
+     "buildings",
+     "health",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sinew",
+    "pos": "noun",
+    "def": "An older word for a tendon (the cord that ties a muscle to a bone).",
+    "ex": "You could see every sinew in the rower's arm.",
+    "say": "SIN-yoo",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "weasand",
+    "pos": "noun",
+    "def": "A very old word for the throat or windpipe.",
+    "ex": "The hungry giant poured a barrel of soup down his weasand.",
+    "say": "WEE-zund",
+    "note": "",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "costard",
+    "pos": "noun",
+    "def": "An old joking word for the head. It was first a kind of big apple.",
+    "ex": "He bumped his costard on the low beam.",
+    "say": "KOS-terd",
+    "note": "",
+    "themes": [
+     "body",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gowpen",
+    "pos": "noun",
+    "def": "A Scottish word for the bowl you make with your two hands together.",
+    "ex": "She held out a gowpen of raspberries.",
+    "say": "GOW-pun",
+    "note": "From Old Norse, the language of the Vikings.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "laudanum",
+    "pos": "noun",
+    "def": "An old medicine made of opium (a strong drug from poppies) in alcohol. Many people came to depend on it.",
+    "ex": "In the 1800s, anyone could buy laudanum at the corner shop.",
+    "say": "LAW-duh-num",
+    "note": "",
+    "themes": [
+     "health",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "callipygian",
+    "pos": "adjective",
+    "def": "Having beautifully shaped buttocks.",
+    "ex": "The guide called the marble statue callipygian and moved on quickly.",
+    "say": "kal-ih-PIJ-ee-un",
+    "note": "From Greek words for beauty and buttocks.",
+    "themes": [
+     "body"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "lithopedion",
+    "pos": "noun",
+    "def": "A very rare thing: a baby that died before birth and slowly turned to stone inside the mother.",
+    "ex": "The medical museum describes a lithopedion that was carried for decades.",
+    "say": "lith-oh-PEE-dee-on",
+    "note": "From Greek for stone child.",
+    "themes": [
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE)",
+  "Wikipedia (facts in the notes: vaccine, insulin, pacemaker, cobalt therapy, royal touch, theriac, iron lung, barber's pole and others)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. No Phrontistery glossary covers the body or medicine; a few instruments that are also on its Scientific Instruments list (stethoscope, proctoscope, orchidometer) are here with our own meanings. Old cures are told as history, never as advice. Private parts and their medicine, and opium and opioids, are marked adult: true. Bezoar, uvula and other shared words have the same meaning and grade as in the older lists."
+}

@@ -1,0 +1,2582 @@
+{
+ "id": "birds-fish-and-bugs",
+ "title": "Birds, Fish and Bugs",
+ "shelf": "B",
+ "inspiredBy": "",
+ "intro": "Small creatures of the air, the water and the ground: birds and their feathers, fish and their fins, and insects, spiders, snails and worms. First come the ones you can meet on the way to school, then clever body parts, and last some fine old country names.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "bird",
+    "pos": "noun",
+    "def": "An animal with wings, feathers and a beak.",
+    "ex": "A little bird sang outside my window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fish",
+    "pos": "noun",
+    "def": "An animal that lives in water and swims with fins.",
+    "ex": "The orange fish hid behind a plant.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bug",
+    "pos": "noun",
+    "def": "A tiny animal with many legs, such as an ant or a beetle.",
+    "ex": "There is a bug on your sleeve!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wing",
+    "pos": "noun",
+    "def": "The part of a bird or a bug that it flies with.",
+    "ex": "The duck tucked its head under one wing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "feather",
+    "pos": "noun",
+    "def": "One of the soft, light things that cover a bird.",
+    "ex": "I found a blue feather on the path.",
+    "say": "FETH-er",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "beak",
+    "pos": "noun",
+    "def": "The hard, pointed mouth of a bird.",
+    "ex": "The crow carried a french fry in its beak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tail",
+    "pos": "noun",
+    "def": "The part at the back end of an animal.",
+    "ex": "A fish swishes its tail to swim.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fin",
+    "pos": "noun",
+    "def": "A thin, flat part that a fish uses to swim and steer.",
+    "ex": "The shark's fin stuck out of the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crow",
+    "pos": "noun",
+    "def": "A big black bird that says caw.",
+    "ex": "The crow watched us eat our lunch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "robin",
+    "pos": "noun",
+    "def": "A bird with an orange-red chest.",
+    "ex": "A robin pulled a worm out of the lawn.",
+    "say": "",
+    "note": "North America's robin is much bigger than the robin of Europe. Settlers gave it the name because of its red chest.",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "duck",
+    "pos": "noun",
+    "def": "A bird that swims and says quack.",
+    "ex": "The duck dipped its head under the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "penguin",
+    "pos": "noun",
+    "def": "A black and white bird that swims well but cannot fly.",
+    "ex": "A penguin waddled across the ice.",
+    "say": "PEN-gwin",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "parrot",
+    "pos": "noun",
+    "def": "A bright bird with a curved beak that can learn to say words.",
+    "ex": "The parrot said \"Good morning\" to my aunt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eagle",
+    "pos": "noun",
+    "def": "A large, strong bird with sharp eyes that hunts for its food.",
+    "ex": "An eagle flew high over the lake.",
+    "say": "EE-gul",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "swan",
+    "pos": "noun",
+    "def": "A big white water bird with a long, curved neck.",
+    "ex": "The swan glided past without a sound.",
+    "say": "SWON",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "peacock",
+    "pos": "noun",
+    "def": "A bird with a huge, shiny blue and green tail that it opens like a fan.",
+    "ex": "The peacock spread his tail and turned around slowly.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flamingo",
+    "pos": "noun",
+    "def": "A tall pink bird that often stands on one leg.",
+    "ex": "I can stand on one leg like a flamingo.",
+    "say": "fluh-MING-goh",
+    "note": "Its food makes it pink.",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "woodpecker",
+    "pos": "noun",
+    "def": "A bird that knocks holes in trees with its beak to find bugs.",
+    "ex": "Tap, tap, tap went the woodpecker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hummingbird",
+    "pos": "noun",
+    "def": "A tiny bird that can stay still in the air and drinks from flowers.",
+    "ex": "The hummingbird flew backwards out of the flower.",
+    "say": "",
+    "note": "It is named for the hum of its fast wings.",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chickadee",
+    "pos": "noun",
+    "def": "A small, friendly bird with a black cap. It calls its own name.",
+    "ex": "A chickadee ate a seed right out of my hand.",
+    "say": "CHIK-uh-dee",
+    "note": "The black-capped chickadee is the bird of New Brunswick.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "blue jay",
+    "pos": "noun",
+    "def": "A noisy blue bird with pointed feathers on its head.",
+    "ex": "The blue jay chased the squirrel off the feeder.",
+    "say": "",
+    "note": "It is the bird of Prince Edward Island and the name of Toronto's baseball team.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "goldfish",
+    "pos": "noun",
+    "def": "A small orange fish that people keep as a pet.",
+    "ex": "My goldfish swims to the top when I bring her food.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ant",
+    "pos": "noun",
+    "def": "A tiny insect that lives and works with many others.",
+    "ex": "One ant was carrying a whole crumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bee",
+    "pos": "noun",
+    "def": "A buzzing insect that makes honey.",
+    "ex": "A bee crawled into the flower.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fly",
+    "pos": "noun",
+    "def": "A small insect that buzzes around and lands on food.",
+    "ex": "A fly landed on my sandwich.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "butterfly",
+    "pos": "noun",
+    "def": "An insect with big, colourful wings.",
+    "ex": "The butterfly opened its orange wings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ladybug",
+    "pos": "noun",
+    "def": "A small, round, red beetle with black spots.",
+    "ex": "A ladybug walked up my finger and flew away.",
+    "say": "",
+    "note": "Ladybird in Britain.",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "spider",
+    "pos": "noun",
+    "def": "A small animal with eight legs that spins a web.",
+    "ex": "The spider waited in the middle of its web.",
+    "say": "",
+    "note": "A spider is not an insect: insects have six legs.",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "worm",
+    "pos": "noun",
+    "def": "A long, soft animal with no legs that lives in the soil.",
+    "ex": "After the rain, a worm lay on the sidewalk.",
+    "say": "WURM",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snail",
+    "pos": "noun",
+    "def": "A small, slow animal that carries its shell on its back.",
+    "ex": "The snail pulled itself into its shell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "slug",
+    "pos": "noun",
+    "def": "An animal like a snail without a shell.",
+    "ex": "A slug ate holes in our lettuce.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "beetle",
+    "pos": "noun",
+    "def": "An insect with hard, shiny covers over its wings.",
+    "ex": "A green beetle hid under the log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "grasshopper",
+    "pos": "noun",
+    "def": "A green or brown insect that jumps very far.",
+    "ex": "The grasshopper jumped over my shoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cricket",
+    "pos": "noun",
+    "def": "A small, dark insect that chirps at night.",
+    "ex": "A cricket sang under the porch all night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "moth",
+    "pos": "noun",
+    "def": "An insect like a butterfly that mostly flies at night.",
+    "ex": "A moth fluttered around the porch light.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dragonfly",
+    "pos": "noun",
+    "def": "A long, thin insect with four clear wings that zooms over water.",
+    "ex": "A blue dragonfly rested on my paddle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wasp",
+    "pos": "noun",
+    "def": "A thin, yellow and black insect that can sting.",
+    "ex": "A wasp wanted a sip of my juice.",
+    "say": "WOSP",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "centipede",
+    "pos": "noun",
+    "def": "A long, flat, fast creature with a great many legs.",
+    "ex": "The centipede ran down the drain.",
+    "say": "SEN-tih-peed",
+    "note": "From Latin for a hundred feet, though the real number is usually different.",
+    "themes": [
+     "insects"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chirp",
+    "pos": "verb",
+    "def": "To make a short, high sound, as small birds and crickets do.",
+    "ex": "The baby birds chirp when their mother comes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hoot",
+    "pos": "verb",
+    "def": "To make the sound of an owl: hoo, hoo.",
+    "ex": "We heard an owl hoot in the dark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "peck",
+    "pos": "verb",
+    "def": "To hit or pick up something with a beak.",
+    "ex": "The hens peck at the corn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sting",
+    "pos": "verb",
+    "def": "To poke with a sharp point and make it hurt, as a bee does.",
+    "ex": "Bees sting only when they are scared.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "toucan",
+    "pos": "noun",
+    "def": "A jungle bird with a huge, colourful beak.",
+    "ex": "The toucan tossed a berry into its big beak.",
+    "say": "TOO-kan",
+    "note": "",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "antenna",
+    "pos": "noun",
+    "def": "One of the two thin feelers on an insect's head.",
+    "ex": "The ant touched the crumb with one antenna.",
+    "say": "an-TEN-uh",
+    "note": "For more than one, say antennae (an-TEN-ee).",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gill",
+    "pos": "noun",
+    "def": "The slit at the side of a fish's head that it breathes through.",
+    "ex": "Water flows in at the mouth and out past each gill.",
+    "say": "GIL",
+    "note": "",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scale",
+    "pos": "noun",
+    "def": "One of the small, hard, flat pieces that cover a fish.",
+    "ex": "A silver scale stuck to my thumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 0
+   },
+   {
+    "w": "talon",
+    "pos": "noun",
+    "def": "The sharp, curved claw of a hunting bird.",
+    "ex": "The owl held the mouse in one talon.",
+    "say": "TAL-un",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crest",
+    "pos": "noun",
+    "def": "A bunch of feathers that stands up on a bird's head.",
+    "ex": "The blue jay raised its crest when it saw the cat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "down",
+    "pos": "noun",
+    "def": "The small, soft, fluffy feathers that keep a bird warm.",
+    "ex": "My winter coat is filled with down.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "plumage",
+    "pos": "noun",
+    "def": "All the feathers on a bird.",
+    "ex": "The male duck has bright green plumage on his head.",
+    "say": "PLOO-mij",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 5
+   },
+   {
+    "w": "preen",
+    "pos": "verb",
+    "def": "Of a bird, to clean and smooth its feathers with its beak.",
+    "ex": "Ducks preen for hours to keep dry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "migrate",
+    "pos": "verb",
+    "def": "To travel a long way every year when the season changes.",
+    "ex": "Canada geese migrate south in the fall.",
+    "say": "MY-grayt",
+    "note": "",
+    "themes": [
+     "birds",
+     "seasons"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wingspan",
+    "pos": "noun",
+    "def": "How far it is from the tip of one wing to the tip of the other.",
+    "ex": "The eagle's wingspan was wider than my dad is tall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "measuring"
+    ],
+    "g": 4
+   },
+   {
+    "w": "webbed",
+    "pos": "adjective",
+    "def": "Having skin between the toes, for swimming.",
+    "ex": "A duck paddles with its webbed feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "loon",
+    "pos": "noun",
+    "def": "A black and white water bird with red eyes and a wild, sad call.",
+    "ex": "The loon called across the lake at dusk.",
+    "say": "",
+    "note": "It is on the Canadian one-dollar coin, the loonie, and it is the bird of Ontario.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snowy owl",
+    "pos": "noun",
+    "def": "A big white owl of the Far North.",
+    "ex": "A snowy owl sat on the fence post like a lump of snow.",
+    "say": "",
+    "note": "It is the bird of Quebec.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Canada jay",
+    "pos": "noun",
+    "def": "A grey, fluffy bird of the northern woods that will steal your lunch.",
+    "ex": "The Canada jay took the raisin from my glove.",
+    "say": "",
+    "note": "It hides thousands of bits of food in the trees for winter.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "heron",
+    "pos": "noun",
+    "def": "A tall, grey bird with long legs that stands still in shallow water and spears fish.",
+    "ex": "The heron stood as still as a stick.",
+    "say": "HAIR-un",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kingfisher",
+    "pos": "noun",
+    "def": "A bird with a big head that dives into water to catch fish.",
+    "ex": "A flash of blue, a splash, and the kingfisher had its lunch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hawk",
+    "pos": "noun",
+    "def": "A hunting bird with a hooked beak and wide wings.",
+    "ex": "A hawk circled over the field, looking for mice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "osprey",
+    "pos": "noun",
+    "def": "A large brown and white bird that dives feet first to catch fish.",
+    "ex": "The osprey built its huge nest on top of a pole.",
+    "say": "OS-pray",
+    "note": "It is the bird of Nova Scotia.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vulture",
+    "pos": "noun",
+    "def": "A large bird with a bare head that eats animals that are already dead.",
+    "ex": "A vulture helps keep the land clean.",
+    "say": "VUL-cher",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ostrich",
+    "pos": "noun",
+    "def": "The biggest bird in the world. It cannot fly, but it runs very fast.",
+    "ex": "An ostrich egg is as heavy as two dozen hen's eggs.",
+    "say": "OS-trich",
+    "note": "",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "albatross",
+    "pos": "noun",
+    "def": "A sea bird with the longest wings of any bird alive.",
+    "ex": "The albatross followed our ship for days without flapping.",
+    "say": "AL-buh-tros",
+    "note": "The wings of the wandering albatross can reach about 3.5 metres from tip to tip.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stork",
+    "pos": "noun",
+    "def": "A tall white bird with a long red beak that may nest on a roof.",
+    "ex": "A stork clattered its beak on the chimney.",
+    "say": "",
+    "note": "An old story says that storks bring babies.",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "swallow",
+    "pos": "noun",
+    "def": "A small, fast bird with a forked tail that catches insects as it flies.",
+    "ex": "A swallow zipped in and out of the barn door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sparrow",
+    "pos": "noun",
+    "def": "A small brown bird that lives near people.",
+    "ex": "A sparrow picked up the crumbs under our table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nuthatch",
+    "pos": "noun",
+    "def": "A small bird that walks down tree trunks with its head first.",
+    "ex": "The nuthatch ran down the trunk upside down.",
+    "say": "NUT-hach",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dodo",
+    "pos": "noun",
+    "def": "A big bird that could not fly and that died out more than 300 years ago.",
+    "ex": "The museum has the bones of a dodo.",
+    "say": "",
+    "note": "It lived only on the island of Mauritius, in the Indian Ocean.",
+    "themes": [
+     "birds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "passenger pigeon",
+    "pos": "noun",
+    "def": "A North American pigeon that once flew in flocks of many millions and then died out.",
+    "ex": "Flocks of the passenger pigeon used to darken the sky.",
+    "say": "",
+    "note": "The last one, named Martha, died in the Cincinnati zoo in 1914.",
+    "themes": [
+     "birds",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "great auk",
+    "pos": "noun",
+    "def": "A large northern sea bird, like a penguin, that people hunted until none were left.",
+    "ex": "The great auk nested on Funk Island, off Newfoundland.",
+    "say": "AWK",
+    "note": "The last pair known was killed in Iceland in 1844.",
+    "themes": [
+     "birds",
+     "Canada",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "salmon",
+    "pos": "noun",
+    "def": "A large fish that is born in a river, grows up in the sea and swims back to lay its eggs.",
+    "ex": "The salmon leaped up the waterfall.",
+    "say": "SAM-un",
+    "note": "",
+    "themes": [
+     "fish",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trout",
+    "pos": "noun",
+    "def": "A spotted fish of cold lakes and streams.",
+    "ex": "Uncle Ray let the little trout go again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cod",
+    "pos": "noun",
+    "def": "A large grey fish of the cold North Atlantic.",
+    "ex": "For 500 years, boats crossed the ocean to catch cod off Newfoundland.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish",
+     "Canada",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "walleye",
+    "pos": "noun",
+    "def": "A lake fish with big eyes that shine in the dark.",
+    "ex": "We caught a walleye just after sunset.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "minnow",
+    "pos": "noun",
+    "def": "A very small fish.",
+    "ex": "A minnow nibbled my toe.",
+    "say": "MIN-oh",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eel",
+    "pos": "noun",
+    "def": "A long, thin fish that looks like a snake.",
+    "ex": "The eel slipped between the rocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stingray",
+    "pos": "noun",
+    "def": "A wide, flat fish with a long tail that has a sharp, stinging spine.",
+    "ex": "The stingray hid under the sand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "catfish",
+    "pos": "noun",
+    "def": "A fish with long feelers around its mouth like a cat's whiskers.",
+    "ex": "The catfish felt its way along the muddy bottom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sturgeon",
+    "pos": "noun",
+    "def": "A huge, slow fish with rows of bony plates instead of scales.",
+    "ex": "The sturgeon was longer than our canoe.",
+    "say": "STUR-jun",
+    "note": "Sturgeons were already swimming in the time of the dinosaurs.",
+    "themes": [
+     "fish",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pufferfish",
+    "pos": "noun",
+    "def": "A fish that blows itself up like a spiky ball when it is scared.",
+    "ex": "The pufferfish swelled up, and the shark let it go.",
+    "say": "",
+    "note": "Its body holds a strong poison.",
+    "themes": [
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clownfish",
+    "pos": "noun",
+    "def": "A small orange and white fish that lives among the stinging arms of a sea anemone (a flower-shaped sea animal).",
+    "ex": "The clownfish hid from the bigger fish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "anglerfish",
+    "pos": "noun",
+    "def": "A deep-sea fish that fishes for other fish with a glowing light on its head.",
+    "ex": "In the black water, the anglerfish wiggled its light.",
+    "say": "ANG-gler-fish",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thorax",
+    "pos": "noun",
+    "def": "The middle part of an insect, where its legs and wings are.",
+    "ex": "All six legs of a beetle grow from its thorax.",
+    "say": "THOR-aks",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "abdomen",
+    "pos": "noun",
+    "def": "The back part of an insect or a spider.",
+    "ex": "A wasp has its sting at the end of its abdomen.",
+    "say": "AB-duh-mun",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "exoskeleton",
+    "pos": "noun",
+    "def": "A hard shell on the outside of the body, instead of bones on the inside.",
+    "ex": "A growing beetle must crawl out of its old exoskeleton.",
+    "say": "ek-soh-SKEL-ih-tun",
+    "note": "From Greek exo, outside.",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "monarch",
+    "pos": "noun",
+    "def": "A large orange and black butterfly that flies all the way from Canada to Mexico in the fall.",
+    "ex": "A monarch laid her eggs on the milkweed.",
+    "say": "MON-ark",
+    "note": "",
+    "themes": [
+     "insects",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bumblebee",
+    "pos": "noun",
+    "def": "A big, round, furry bee.",
+    "ex": "A bumblebee slept inside the flower.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "drone",
+    "pos": "noun",
+    "def": "A male bee. It has no sting and does not gather food.",
+    "ex": "The drone waited in the hive while the workers flew out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aphid",
+    "pos": "noun",
+    "def": "A tiny green insect that sucks the juice of plants.",
+    "ex": "A ladybug can eat an aphid in seconds.",
+    "say": "AY-fid",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flea",
+    "pos": "noun",
+    "def": "A tiny jumping insect that bites animals to drink their blood.",
+    "ex": "The dog scratched at a flea behind his ear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "earwig",
+    "pos": "noun",
+    "def": "A brown insect with a pair of pincers at its tail.",
+    "ex": "An earwig hid in the folded towel.",
+    "say": "",
+    "note": "Its old English name meant ear insect. People thought that it crawled into ears, which it hardly ever does.",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "praying mantis",
+    "pos": "noun",
+    "def": "A long green insect that holds its front legs folded, as if it were praying.",
+    "ex": "The praying mantis turned its head to look at me.",
+    "say": "",
+    "note": "Mantis is the Greek word for a prophet.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stick insect",
+    "pos": "noun",
+    "def": "An insect that looks just like a twig.",
+    "ex": "I thought it was a twig until the stick insect walked away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dung beetle",
+    "pos": "noun",
+    "def": "A beetle that rolls balls of dung (animal droppings) and eats them.",
+    "ex": "The dung beetle pushed its ball backwards with its back legs.",
+    "say": "",
+    "note": "Some dung beetles find their way by the light of the Milky Way.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "water strider",
+    "pos": "noun",
+    "def": "An insect with long legs that walks on top of the water.",
+    "ex": "A water strider skated across the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cicada",
+    "pos": "noun",
+    "def": "A large insect that makes a loud, buzzing song on hot days.",
+    "ex": "The first cicada of summer whined in the maple.",
+    "say": "sih-KAY-duh",
+    "note": "Some kinds in the eastern United States live underground for 17 years.",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tarantula",
+    "pos": "noun",
+    "def": "A big, hairy spider.",
+    "ex": "The tarantula at the science centre is named Rosie.",
+    "say": "tuh-RAN-chuh-luh",
+    "note": "Named after Taranto, a town in Italy.",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "daddy longlegs",
+    "pos": "noun",
+    "def": "A creature with a tiny round body and very long, thin legs.",
+    "ex": "A daddy longlegs walked slowly up the tent.",
+    "say": "",
+    "note": "People use the name for more than one animal: a cousin of the spiders, a cellar spider and the crane fly.",
+    "themes": [
+     "insects"
+    ],
+    "g": 2
+   },
+   {
+    "w": "scorpion",
+    "pos": "noun",
+    "def": "A cousin of the spider with claws in front and a stinger on its curled tail.",
+    "ex": "The scorpion hid in the empty boot.",
+    "say": "SKOR-pee-un",
+    "note": "",
+    "themes": [
+     "insects",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "millipede",
+    "pos": "noun",
+    "def": "A long, round, slow creature with two pairs of legs on almost every ring of its body.",
+    "ex": "The millipede curled up like a cinnamon bun.",
+    "say": "MIL-ih-peed",
+    "note": "From Latin for a thousand feet.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "woodlouse",
+    "pos": "noun",
+    "def": "A small grey creature with fourteen legs that lives under logs.",
+    "ex": "Lift the stone and a woodlouse will run for the dark.",
+    "say": "",
+    "note": "It is a cousin of crabs and shrimps. In Canada many people call it a pill bug or a sow bug.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "water bear",
+    "pos": "noun",
+    "def": "An animal with eight stubby legs, too small to see, that can live through freezing and drying out.",
+    "ex": "A water bear from a patch of moss walked across the slide.",
+    "say": "",
+    "note": "Scientists call it a tardigrade (TAR-dih-grayd), from Latin for a slow walker. Some have even lived through a trip into space.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "midge",
+    "pos": "noun",
+    "def": "A very tiny biting fly.",
+    "ex": "A cloud of midges hung over the lake.",
+    "say": "MIJ",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "loach",
+    "pos": "noun",
+    "def": "A small, thin fish with whiskers that lives on the bottom of streams.",
+    "ex": "A loach wriggled under the gravel.",
+    "say": "LOHCH",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nit",
+    "pos": "noun",
+    "def": "The egg of a louse (a tiny insect that lives in hair).",
+    "ex": "The nurse combed out one nit after another.",
+    "say": "",
+    "note": "To nitpick, or look for tiny mistakes, comes from this job.",
+    "themes": [
+     "insects",
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shoebill",
+    "pos": "noun",
+    "def": "A tall, grey African bird with a beak like a big wooden shoe.",
+    "ex": "The shoebill stood in the swamp and stared at us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "dawn chorus",
+    "pos": "noun",
+    "def": "The singing of many birds together just before the sun comes up.",
+    "ex": "We camped in the woods, and the dawn chorus woke us at five.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound",
+     "morning"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barbel",
+    "pos": "noun",
+    "def": "One of the soft feelers around the mouth of some fish.",
+    "ex": "A catfish tastes the mud with each barbel.",
+    "say": "BAR-bul",
+    "note": "From Latin barba, a beard.",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "swim bladder",
+    "pos": "noun",
+    "def": "A bag of gas inside a fish that keeps it from sinking.",
+    "ex": "By filling its swim bladder, the fish floated a little higher.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lateral line",
+    "pos": "noun",
+    "def": "A row of tiny sense organs along a fish's side that feels movement in the water.",
+    "ex": "The lateral line warns a fish that a bigger one is near.",
+    "say": "LAT-er-ul",
+    "note": "From Latin latus, a side.",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "roe",
+    "pos": "noun",
+    "def": "Fish eggs.",
+    "ex": "The roe of the sturgeon, called caviar, costs a great deal of money.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "anadromous",
+    "pos": "adjective",
+    "def": "Of a fish, living in the sea but swimming up rivers to lay its eggs.",
+    "ex": "Atlantic salmon are anadromous.",
+    "say": "uh-NAD-ruh-mus",
+    "note": "From Greek for running up.",
+    "themes": [
+     "fish",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "mandible",
+    "pos": "noun",
+    "def": "A jaw. In insects, one of the two biting parts that move from side to side.",
+    "ex": "The ant gripped the leaf with each mandible.",
+    "say": "MAN-dih-bul",
+    "note": "From Latin for chewing.",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "proboscis",
+    "pos": "noun",
+    "def": "A long, thin mouth part, like a straw, or a long nose.",
+    "ex": "The butterfly unrolled its proboscis and drank.",
+    "say": "proh-BOS-is",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "compound eye",
+    "pos": "noun",
+    "def": "An eye made of many tiny eyes packed together.",
+    "ex": "With its compound eye, a dragonfly can see almost all the way around.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spinneret",
+    "pos": "noun",
+    "def": "The part at the end of a spider that lets out silk.",
+    "ex": "A new thread came out of each spinneret.",
+    "say": "spin-uh-RET",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "spiracle",
+    "pos": "noun",
+    "def": "A tiny breathing hole in the side of an insect.",
+    "ex": "Air flows in and out of each spiracle.",
+    "say": "SPEER-ih-kul",
+    "note": "From Latin for breathing.",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "elytron",
+    "pos": "noun",
+    "def": "One of the two hard front wings that cover a beetle's back.",
+    "ex": "The ladybug lifted each red elytron and unfolded the wings below.",
+    "say": "EL-ih-tron",
+    "note": "From Greek for a cover. For more than one, say elytra (EL-ih-truh).",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ovipositor",
+    "pos": "noun",
+    "def": "The tube at the tail of an insect, or of some fish, for laying eggs.",
+    "ex": "The wasp drilled into the wood with her ovipositor.",
+    "say": "oh-vih-POZ-ih-ter",
+    "note": "From Latin for egg placer.",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "arthropod",
+    "pos": "noun",
+    "def": "An animal with a hard outside, joined legs and no backbone, such as an insect, a spider or a crab.",
+    "ex": "More than three out of four kinds of animal are arthropods.",
+    "say": "AR-thruh-pod",
+    "note": "From Greek for jointed foot.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gastropod",
+    "pos": "noun",
+    "def": "The animal family of snails and slugs.",
+    "ex": "A garden slug is a gastropod that lost its shell long ago.",
+    "say": "GAS-truh-pod",
+    "note": "From Greek for stomach foot.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nematode",
+    "pos": "noun",
+    "def": "A round, thread-like worm, mostly too small to see.",
+    "ex": "One spoon of soil can hold hundreds of nematodes.",
+    "say": "NEM-uh-tohd",
+    "note": "From Greek for thread.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "radula",
+    "pos": "noun",
+    "def": "The rough tongue of a snail, covered with thousands of tiny teeth.",
+    "ex": "The snail scraped a hole in the leaf with its radula.",
+    "say": "RAD-yuh-luh",
+    "note": "From Latin for a scraper.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "eusocial",
+    "pos": "adjective",
+    "def": "Living in one big family where only a few have young and the rest work for them, as ants do.",
+    "ex": "Honeybees, termites and naked mole-rats are eusocial.",
+    "say": "yoo-SOH-shul",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "raptor",
+    "pos": "noun",
+    "def": "A bird that hunts with strong claws, such as an eagle, a hawk or an owl.",
+    "ex": "The hurt raptor was nursed until it could fly again.",
+    "say": "RAP-ter",
+    "note": "From Latin for one who snatches. The same name is used for some small meat-eating dinosaurs.",
+    "themes": [
+     "birds"
+    ],
+    "g": 5
+   },
+   {
+    "w": "corvid",
+    "pos": "noun",
+    "def": "A bird of the crow family, which includes ravens, jays and magpies.",
+    "ex": "A clever corvid can use a stick as a tool.",
+    "say": "KOR-vid",
+    "note": "From Latin corvus, a raven.",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wader",
+    "pos": "noun",
+    "def": "A long-legged bird that walks in shallow water to find food.",
+    "ex": "A small brown wader ran along the edge of the waves.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gizzard",
+    "pos": "noun",
+    "def": "A strong part of a bird's stomach that grinds up food.",
+    "ex": "A chicken swallows little stones to help its gizzard.",
+    "say": "GIZ-erd",
+    "note": "",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "syrinx",
+    "pos": "noun",
+    "def": "The part deep in a bird's chest that makes its song.",
+    "ex": "With its syrinx, a wood thrush can sing two notes at once.",
+    "say": "SEER-inks",
+    "note": "From Greek for a pipe.",
+    "themes": [
+     "birds",
+     "sound",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "barbule",
+    "pos": "noun",
+    "def": "One of the tiny hooks that hold a feather together like a zipper.",
+    "ex": "When a feather splits, the bird hooks each barbule back with its beak.",
+    "say": "BAR-byool",
+    "note": "From Latin for a little beard.",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "alula",
+    "pos": "noun",
+    "def": "A few small feathers at the bend of a wing that help a bird land without falling.",
+    "ex": "The gull raised its alula just before it touched the post.",
+    "say": "AL-yuh-luh",
+    "note": "From Latin for a little wing.",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "torpor",
+    "pos": "noun",
+    "def": "A deep sleep that saves strength, in which the body turns cold and slow.",
+    "ex": "On chilly nights a hummingbird goes into torpor.",
+    "say": "TOR-per",
+    "note": "From Latin for being numb.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "brood parasite",
+    "pos": "noun",
+    "def": "A bird that lays its eggs in another bird's nest and lets that bird raise its young.",
+    "ex": "The cowbird is a brood parasite.",
+    "say": "PAIR-uh-syt",
+    "note": "",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kleptoparasite",
+    "pos": "noun",
+    "def": "An animal that lives by stealing food from others.",
+    "ex": "The skua is a kleptoparasite that chases gulls until they drop their fish.",
+    "say": "klep-toh-PAIR-uh-syt",
+    "note": "From Greek for a thief.",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lek",
+    "pos": "noun",
+    "def": "A place where male birds gather each spring to dance and show off to the females.",
+    "ex": "At sunrise forty grouse were dancing at the lek.",
+    "say": "LEK",
+    "note": "From a Swedish word for play.",
+    "themes": [
+     "birds",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "love dart",
+    "pos": "noun",
+    "def": "A tiny, sharp dart that some snails push into each other when they mate.",
+    "ex": "The scientist found a love dart, thin as a needle, inside the snail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "lyrebird",
+    "pos": "noun",
+    "def": "An Australian bird that can copy almost any sound it hears.",
+    "ex": "The lyrebird sang like a kookaburra and then like a camera.",
+    "say": "LYR-burd",
+    "note": "Its tail is shaped like a lyre (a small harp).",
+    "themes": [
+     "birds",
+     "world",
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bowerbird",
+    "pos": "noun",
+    "def": "A bird of Australia and New Guinea. The male builds a little arch of sticks and decorates it to please a female.",
+    "ex": "The bowerbird laid out blue bottle caps in a neat row.",
+    "say": "BOW-er-burd",
+    "note": "A bower is a shady seat under leaves.",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "secretary bird",
+    "pos": "noun",
+    "def": "A tall African bird that walks through the grass and stamps on snakes.",
+    "ex": "The secretary bird kicked the snake with its long leg.",
+    "say": "",
+    "note": "Perhaps named for the feathers behind its head, which look like pens stuck behind an ear.",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "frigatebird",
+    "pos": "noun",
+    "def": "A black sea bird with very long wings. The male can blow up his red throat like a balloon.",
+    "ex": "A frigatebird can stay in the air for weeks.",
+    "say": "FRIG-it-burd",
+    "note": "A frigate was a fast warship.",
+    "themes": [
+     "birds"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oxpecker",
+    "pos": "noun",
+    "def": "An African bird that rides on big animals and eats the ticks in their skin.",
+    "ex": "An oxpecker clung to the zebra's neck.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "honeyguide",
+    "pos": "noun",
+    "def": "An African bird that leads people to wild bees' nests and then eats the wax.",
+    "ex": "The honeyguide called and flew ahead from tree to tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "coelacanth",
+    "pos": "noun",
+    "def": "A big, blue deep-sea fish that was thought to have died out with the dinosaurs.",
+    "ex": "In 1938 a coelacanth turned up in a fishing net in South Africa.",
+    "say": "SEE-luh-kanth",
+    "note": "",
+    "themes": [
+     "fish",
+     "history",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lamprey",
+    "pos": "noun",
+    "def": "A long fish with no jaws. Many kinds stick to other fish with a round, toothy mouth and drink their blood.",
+    "ex": "The lamprey is a serious pest in the Great Lakes.",
+    "say": "LAM-pree",
+    "note": "",
+    "themes": [
+     "fish",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hagfish",
+    "pos": "noun",
+    "def": "A deep-sea fish, shaped like an eel, that makes heaps of slime when something bites it.",
+    "ex": "The shark let go of the hagfish with a mouth full of goo.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 6
+   },
+   {
+    "w": "oarfish",
+    "pos": "noun",
+    "def": "A deep-sea fish, thin as a ribbon and longer than a car.",
+    "ex": "A dead oarfish on the beach may have started tales of sea serpents.",
+    "say": "OR-fish",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 5
+   },
+   {
+    "w": "remora",
+    "pos": "noun",
+    "def": "A fish with a sucker on its head that rides along on sharks and turtles.",
+    "ex": "A remora hitched a ride under the shark.",
+    "say": "REM-er-uh",
+    "note": "From Latin for a delay: sailors believed that it could hold back a ship.",
+    "themes": [
+     "fish"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mudskipper",
+    "pos": "noun",
+    "def": "A small fish that can walk and hop on mud with its fins.",
+    "ex": "The mudskipper climbed onto a root and looked around.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "leafcutter ant",
+    "pos": "noun",
+    "def": "An ant of warm parts of the Americas that cuts leaves and uses them to grow a fungus (a kind of mould) for food.",
+    "ex": "Each leafcutter ant carried a green sail over its head.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mayfly",
+    "pos": "noun",
+    "def": "A thin insect that lives in the water for months, or even years, and then flies for only a day or so.",
+    "ex": "The mayfly had one evening to dance.",
+    "say": "",
+    "note": "The grown-up mayfly has no working mouth and never eats.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stag beetle",
+    "pos": "noun",
+    "def": "A large beetle whose jaws look like the antlers of a deer.",
+    "ex": "Two male stag beetles wrestled on the log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bombardier beetle",
+    "pos": "noun",
+    "def": "A beetle that shoots an almost boiling spray from its tail when it is attacked.",
+    "ex": "The toad spat out the bombardier beetle at once.",
+    "say": "bom-buh-DEER",
+    "note": "",
+    "themes": [
+     "insects",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antlion",
+    "pos": "noun",
+    "def": "An insect whose young digs a pit in the sand and waits at the bottom for ants to fall in.",
+    "ex": "A careless ant slid down to the antlion.",
+    "say": "",
+    "note": "In North America, the young one is also called a doodlebug.",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "velvet worm",
+    "pos": "noun",
+    "def": "A soft little animal with many stubby legs that catches insects by squirting glue at them.",
+    "ex": "The velvet worm has hardly changed in hundreds of millions of years.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "silverfish",
+    "pos": "noun",
+    "def": "A small, shiny, silver insect with no wings that hides in bathrooms and books.",
+    "ex": "A silverfish slid behind the bathtub.",
+    "say": "",
+    "note": "It is not a fish.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hornet",
+    "pos": "noun",
+    "def": "A large wasp.",
+    "ex": "A hornet built a paper nest under the roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "horsefly",
+    "pos": "noun",
+    "def": "A big fly whose bite really hurts.",
+    "ex": "A horsefly chased us all the way back to the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "entomologist",
+    "pos": "noun",
+    "def": "A scientist who studies insects.",
+    "ex": "The entomologist let the beetle walk over her hand.",
+    "say": "en-tuh-MOL-uh-jist",
+    "note": "",
+    "themes": [
+     "jobs",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "birder",
+    "pos": "noun",
+    "def": "A person who goes out to look for birds as a hobby.",
+    "ex": "The birder wrote down every kind she saw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "birds"
+    ],
+    "g": 3
+   }
+  ],
+  "treasure": [
+   {
+    "w": "popinjay",
+    "pos": "noun",
+    "def": "A very old word for a parrot. Later it meant a person who is proud of fine clothes.",
+    "ex": "The king kept a green popinjay in a golden cage.",
+    "say": "POP-in-jay",
+    "note": "It came through French from an Arabic word for a parrot.",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mavis",
+    "pos": "noun",
+    "def": "An old, poetic name for the song thrush, a brown bird with a lovely song.",
+    "ex": "The mavis sang from the top of the pear tree.",
+    "say": "MAY-vis",
+    "note": "",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "merle",
+    "pos": "noun",
+    "def": "An old word for the blackbird of Europe.",
+    "ex": "The merle whistled in the hedge.",
+    "say": "MURL",
+    "note": "From French.",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ouzel",
+    "pos": "noun",
+    "def": "An old name for the blackbird. One cousin, the ring ouzel, has a white chest band.",
+    "ex": "An ouzel flew up from the stones.",
+    "say": "OO-zul",
+    "note": "",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gowk",
+    "pos": "noun",
+    "def": "A Scottish word for a cuckoo, and for a silly person.",
+    "ex": "The gowk called twice from the far hill.",
+    "say": "GOWK",
+    "note": "From an Old Norse word for a cuckoo.",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stormcock",
+    "pos": "noun",
+    "def": "A country name for the mistle thrush, which sings even in wild winter weather.",
+    "ex": "The stormcock sang while the wind bent the trees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dabchick",
+    "pos": "noun",
+    "def": "A small, round water bird that dives with a plop.",
+    "ex": "The dabchick went under and came up by the reeds.",
+    "say": "",
+    "note": "Dab here means to dip.",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moorhen",
+    "pos": "noun",
+    "def": "A black water bird with a red beak and big green feet.",
+    "ex": "The moorhen walked over the lily pads.",
+    "say": "MOR-hen",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lapwing",
+    "pos": "noun",
+    "def": "A black and white bird of fields and marshes with a thin, curved crest.",
+    "ex": "A lapwing tumbled through the air above the ploughed field.",
+    "say": "",
+    "note": "The old English name had nothing to do with laps. It joined leap with a word for wobbling.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peewit",
+    "pos": "noun",
+    "def": "Another name for the lapwing, a black and white field bird. It says its own name.",
+    "ex": "Peewit, peewit, called the peewit.",
+    "say": "PEE-wit",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hornywink",
+    "pos": "noun",
+    "def": "An old word from the west of England for a lapwing (a field bird with a crest).",
+    "ex": "The farm boy knew where the hornywink had her eggs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hoopoe",
+    "pos": "noun",
+    "def": "A pinkish-orange bird with black and white wings and a crest like a fan. It is named for its call.",
+    "ex": "The hoopoe opened its crest and said \"oop, oop, oop.\"",
+    "say": "HOO-poo",
+    "note": "",
+    "themes": [
+     "birds",
+     "world",
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wryneck",
+    "pos": "noun",
+    "def": "A small brown woodpecker that can twist its head around like a snake.",
+    "ex": "The wryneck hissed and turned its head right around.",
+    "say": "RY-nek",
+    "note": "Wry is an old word for twisted.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "yellowhammer",
+    "pos": "noun",
+    "def": "A small, bright yellow bird of European fields.",
+    "ex": "A yellowhammer sang from the top of the hedge.",
+    "say": "",
+    "note": "It carries no hammer: an old word for a bird was changed to one that people knew.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dunnock",
+    "pos": "noun",
+    "def": "A small, shy, brown bird of European gardens.",
+    "ex": "A dunnock crept about under the roses.",
+    "say": "DUN-uk",
+    "note": "From dun, a dull brown colour.",
+    "themes": [
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bittern",
+    "pos": "noun",
+    "def": "A brown marsh bird that hides by pointing its beak at the sky and swaying like the reeds.",
+    "ex": "We heard a bittern boom across the marsh.",
+    "say": "BIT-ern",
+    "note": "",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "corncrake",
+    "pos": "noun",
+    "def": "A shy bird that hides in long grass and makes a sound like a comb being scraped.",
+    "ex": "The corncrake rasped all night in the hayfield.",
+    "say": "KORN-krayk",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ptarmigan",
+    "pos": "noun",
+    "def": "A northern bird that is brown in summer and turns white in winter.",
+    "ex": "We nearly stepped on a ptarmigan in the snow.",
+    "say": "TAR-mih-gun",
+    "note": "From Scottish Gaelic. Someone who thought it was Greek added the silent p.",
+    "themes": [
+     "birds",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "capercaillie",
+    "pos": "noun",
+    "def": "The biggest grouse (a plump forest bird), found in the pine woods of Scotland and northern Europe.",
+    "ex": "The capercaillie clicked and popped in the dark forest.",
+    "say": "kap-er-KAY-lee",
+    "note": "From Scottish Gaelic for horse of the woods.",
+    "themes": [
+     "birds",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nightjar",
+    "pos": "noun",
+    "def": "A bird that flies at night, catching moths in its wide mouth, and makes a long, churring sound.",
+    "ex": "A nightjar churred on the dark heath (open, bushy land).",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds",
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "goatsucker",
+    "pos": "noun",
+    "def": "An old name for the nightjar (a bird that hunts moths at night).",
+    "ex": "The goatsucker flitted silently around the goats.",
+    "say": "",
+    "note": "People believed that it drank milk from goats. It was really after the insects around them.",
+    "themes": [
+     "birds",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "miller's thumb",
+    "pos": "noun",
+    "def": "A tiny river fish with a big, flat head.",
+    "ex": "A miller's thumb darted under the stone.",
+    "say": "",
+    "note": "The name compares its head to the wide thumb of a miller, who tested flour with it all day.",
+    "themes": [
+     "fish",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stickleback",
+    "pos": "noun",
+    "def": "A tiny fish with sharp spines on its back.",
+    "ex": "The male stickleback builds a nest and guards the eggs.",
+    "say": "",
+    "note": "Stickle is an old word for a prickle.",
+    "themes": [
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gudgeon",
+    "pos": "noun",
+    "def": "A small river fish that is easy to catch. The word also meant a person who is easy to fool.",
+    "ex": "He swallowed the story as a gudgeon swallows bait.",
+    "say": "GUJ-un",
+    "note": "",
+    "themes": [
+     "fish",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "burbot",
+    "pos": "noun",
+    "def": "A long lake fish with one whisker on its chin.",
+    "ex": "Up north, people catch burbot through the ice.",
+    "say": "BUR-but",
+    "note": "From French, and in the end from the word for a beard.",
+    "themes": [
+     "fish",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gurnard",
+    "pos": "noun",
+    "def": "A sea fish with a bony head that seems to walk on the bottom with its fins.",
+    "ex": "The gurnard grunted when it was lifted from the net.",
+    "say": "GUR-nerd",
+    "note": "The name comes from a French word for grunting.",
+    "themes": [
+     "fish",
+     "sound"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lumpsucker",
+    "pos": "noun",
+    "def": "A round, bumpy little sea fish that holds on to rocks with a sucker on its belly.",
+    "ex": "The lumpsucker sat on the rock like a wet tennis ball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fish"
+    ],
+    "g": 4
+   },
+   {
+    "w": "John Dory",
+    "pos": "noun",
+    "def": "A flat, golden sea fish with a dark spot on its side.",
+    "ex": "The cook fried a John Dory in butter.",
+    "say": "",
+    "note": "Nobody is sure who John Dory was, or if he was anyone at all.",
+    "themes": [
+     "fish",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pilchard",
+    "pos": "noun",
+    "def": "A small, silver sea fish. A young one is often called a sardine.",
+    "ex": "The boats came home loaded with pilchards.",
+    "say": "PIL-cherd",
+    "note": "",
+    "themes": [
+     "fish",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "devil's coach-horse",
+    "pos": "noun",
+    "def": "A long, black beetle that lifts its tail like a scorpion when it is scared.",
+    "ex": "The devil's coach-horse opened its jaws and raised its tail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "deathwatch beetle",
+    "pos": "noun",
+    "def": "A small beetle that lives in old wood and knocks on it with its head.",
+    "ex": "In the quiet of the night we could hear a deathwatch beetle ticking in the beam.",
+    "say": "",
+    "note": "People sitting up with the dying heard it ticking like a watch and thought that it meant death.",
+    "themes": [
+     "insects",
+     "history",
+     "sound"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whirligig beetle",
+    "pos": "noun",
+    "def": "A shiny black beetle that spins around and around on top of a pond.",
+    "ex": "A whirligig beetle twirled past my canoe.",
+    "say": "",
+    "note": "Each of its eyes has two parts, one to look up into the air and one to look down into the water.",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cockchafer",
+    "pos": "noun",
+    "def": "A big brown beetle that buzzes loudly on evenings in May.",
+    "ex": "A cockchafer bumped against the lamp.",
+    "say": "KOK-chay-fer",
+    "note": "Chafer is an old word for a beetle. It is also called the maybug.",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gadfly",
+    "pos": "noun",
+    "def": "A fly that bites cows and horses. It can also mean a person who keeps bothering others with questions.",
+    "ex": "One gadfly sent the whole herd running.",
+    "say": "",
+    "note": "In the writings of Plato, Socrates compares himself to such a fly.",
+    "themes": [
+     "insects",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "no-see-um",
+    "pos": "noun",
+    "def": "A biting fly so tiny that you can hardly see it.",
+    "ex": "A no-see-um got in through the tent screen.",
+    "say": "noh-SEE-um",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lacewing",
+    "pos": "noun",
+    "def": "A pale green insect with clear wings full of fine lines, like lace.",
+    "ex": "The lacewing is a gardener's friend.",
+    "say": "",
+    "note": "Its young eat aphids (tiny green insects that suck plants).",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "caddisfly",
+    "pos": "noun",
+    "def": "An insect whose young lives in a stream and builds itself a tube of sand and twigs.",
+    "ex": "The young caddisfly had glued tiny pebbles to its tube.",
+    "say": "KAD-is-fly",
+    "note": "",
+    "themes": [
+     "insects",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bookworm",
+    "pos": "noun",
+    "def": "A small insect that eats books. It is also a person who loves to read.",
+    "ex": "My brother is a bookworm with a flashlight under the covers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "reading"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crane fly",
+    "pos": "noun",
+    "def": "A big, wobbly fly with very long, thin legs that does not bite.",
+    "ex": "A crane fly bumped along the ceiling.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cleg",
+    "pos": "noun",
+    "def": "A Scottish and northern English word for a horsefly (a big biting fly).",
+    "ex": "A cleg bit me through my shirt.",
+    "say": "KLEG",
+    "note": "From Old Norse, the language of the Vikings.",
+    "themes": [
+     "insects",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pismire",
+    "pos": "noun",
+    "def": "A very old word for an ant.",
+    "ex": "She has as many plans as a pismire has crumbs.",
+    "say": "PIS-myr",
+    "note": "Anthills can smell a bit like pee, and that is where the name comes from.",
+    "themes": [
+     "insects",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cheeselog",
+    "pos": "noun",
+    "def": "A word for a woodlouse (a small grey creature that lives under logs) from Berkshire in England.",
+    "ex": "There was a cheeselog under every flowerpot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "roly-poly",
+    "pos": "noun",
+    "def": "A small grey creature that rolls up into a ball when you touch it.",
+    "ex": "The roly-poly turned into a tiny marble in my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "battle-twig",
+    "pos": "noun",
+    "def": "An old English country word for an earwig (an insect with pincers at its tail).",
+    "ex": "A battle-twig fell out of the dahlia.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "old words"
+    ],
+    "g": 4
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE)",
+  "Wikipedia (facts in the notes: records, habits, extinct birds, provincial birds)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. No Phrontistery glossary covers these animals. Young animals and their homes are in Baby Animals and Animal Homes, groups are in the collective nouns, and seashore animals are in Beach and Seashore; they are not repeated here. No names from Indigenous languages were added."
+}

@@ -1,0 +1,2451 @@
+{
+ "id": "land-and-maps",
+ "title": "Land and Maps",
+ "shelf": "G",
+ "inspiredBy": "",
+ "intro": "Hills, valleys, rivers, coasts and deserts, and the maps that show us where they are. Start with the hill you slide down, learn how a map works, then travel the world with words from many landscapes, such as wadi, geyser and strath.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "hill",
+    "pos": "noun",
+    "def": "A piece of ground that is higher than the land around it.",
+    "ex": "We slid down the hill on a sled.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mountain",
+    "pos": "noun",
+    "def": "A very, very high hill made of rock.",
+    "ex": "There was snow on top of the mountain.",
+    "say": "MOWN-tin",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "river",
+    "pos": "noun",
+    "def": "A long, wide stream of water that flows across the land.",
+    "ex": "A boat went slowly down the river.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lake",
+    "pos": "noun",
+    "def": "A big piece of water with land all around it.",
+    "ex": "We swim in the lake every summer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pond",
+    "pos": "noun",
+    "def": "A small piece of still water.",
+    "ex": "Frogs live in the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "road",
+    "pos": "noun",
+    "def": "A long, hard strip of ground that cars drive on.",
+    "ex": "Look both ways before you cross the road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bridge",
+    "pos": "noun",
+    "def": "Something built over water or a road so that you can cross.",
+    "ex": "We threw sticks off the bridge and watched them float.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "map",
+    "pos": "noun",
+    "def": "A drawing that shows where places are.",
+    "ex": "I drew a map of my bedroom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 0
+   },
+   {
+    "w": "island",
+    "pos": "noun",
+    "def": "A piece of land with water all around it.",
+    "ex": "We paddled out to a tiny island.",
+    "say": "EYE-lund",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "beach",
+    "pos": "noun",
+    "def": "The sandy or stony edge of the sea or a lake.",
+    "ex": "I found a pink shell on the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "field",
+    "pos": "noun",
+    "def": "A big open piece of land with grass or plants.",
+    "ex": "Cows were eating in the field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sand",
+    "pos": "noun",
+    "def": "Tiny, loose grains of rock.",
+    "ex": "The desert is full of sand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mud",
+    "pos": "noun",
+    "def": "Soft, wet dirt.",
+    "ex": "My boot got stuck in the mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rock",
+    "pos": "noun",
+    "def": "A hard piece of the ground.",
+    "ex": "I climbed up on a big rock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cave",
+    "pos": "noun",
+    "def": "A big hole in the side of a hill or under the ground.",
+    "ex": "Bats sleep in the cave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "path",
+    "pos": "noun",
+    "def": "A narrow way for people to walk.",
+    "ex": "The path goes through the trees.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "town",
+    "pos": "noun",
+    "def": "A place with many houses and shops, smaller than a city.",
+    "ex": "Everyone in our town knows the baker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 2
+   },
+   {
+    "w": "city",
+    "pos": "noun",
+    "def": "A very big town with many streets and tall buildings.",
+    "ex": "The city lights shone all night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "country",
+    "pos": "noun",
+    "def": "A big land with its own people, flag and rules.",
+    "ex": "Canada is a very large country.",
+    "say": "KUN-tree",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 1
+   },
+   {
+    "w": "jungle",
+    "pos": "noun",
+    "def": "A hot, wet forest with thick trees and many animals.",
+    "ex": "A monkey swung through the jungle.",
+    "say": "JUNG-gul",
+    "note": "",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "desert",
+    "pos": "noun",
+    "def": "A very dry place where hardly anything grows.",
+    "ex": "A camel can walk across the desert.",
+    "say": "DEZ-ert",
+    "note": "Do not mix it up with dessert, which has two s's and tastes better.",
+    "themes": [
+     "land"
+    ],
+    "g": 1
+   },
+   {
+    "w": "volcano",
+    "pos": "noun",
+    "def": "A mountain that can blow out hot melted rock.",
+    "ex": "Smoke came out of the volcano.",
+    "say": "vol-KAY-noh",
+    "note": "From Vulcan, the Roman god of fire.",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 1
+   },
+   {
+    "w": "waterfall",
+    "pos": "noun",
+    "def": "A place where a river drops over a high edge.",
+    "ex": "The waterfall was so loud that we had to shout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "puddle",
+    "pos": "noun",
+    "def": "A little pool of rainwater on the ground.",
+    "ex": "I jumped in the puddle with both feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cliff",
+    "pos": "noun",
+    "def": "A high, steep side of rock.",
+    "ex": "Birds build nests on the cliff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 2
+   },
+   {
+    "w": "left",
+    "pos": "noun",
+    "def": "The side of your body where your heart beats most strongly.",
+    "ex": "Turn to the left at the big tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 0
+   },
+   {
+    "w": "right",
+    "pos": "noun",
+    "def": "The side opposite to left.",
+    "ex": "Our house is on the right.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 0
+   },
+   {
+    "w": "up",
+    "pos": "adverb",
+    "def": "Toward the sky.",
+    "ex": "The path goes up to the castle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 0
+   },
+   {
+    "w": "globe",
+    "pos": "noun",
+    "def": "A round ball with a map of the world on it.",
+    "ex": "Spin the globe and stop it with your finger.",
+    "say": "GLOHB",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 0
+   },
+   {
+    "w": "north",
+    "pos": "noun",
+    "def": "The direction that a compass needle points to.",
+    "ex": "Polar bears live far in the north.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 2
+   },
+   {
+    "w": "south",
+    "pos": "noun",
+    "def": "The direction opposite to north.",
+    "ex": "Many birds fly south for the winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 2
+   },
+   {
+    "w": "east",
+    "pos": "noun",
+    "def": "The direction where the sun comes up.",
+    "ex": "The morning sun shines in from the east.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 2
+   },
+   {
+    "w": "west",
+    "pos": "noun",
+    "def": "The direction where the sun goes down.",
+    "ex": "We watched the sunset in the west.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "directions"
+    ],
+    "g": 2
+   },
+   {
+    "w": "valley",
+    "pos": "noun",
+    "def": "Low land between hills or mountains.",
+    "ex": "A river runs along the bottom of the valley.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stream",
+    "pos": "noun",
+    "def": "A small, narrow river.",
+    "ex": "We hopped across the stream on stones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "shore",
+    "pos": "noun",
+    "def": "The land along the edge of the water.",
+    "ex": "Waves pushed the log up onto the shore.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "forest",
+    "pos": "noun",
+    "def": "A big place full of trees.",
+    "ex": "It is dark and quiet in the forest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 0
+   },
+   {
+    "w": "meadow",
+    "pos": "noun",
+    "def": "A field full of grass and wildflowers.",
+    "ex": "Butterflies danced over the meadow.",
+    "say": "MED-oh",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 2
+   },
+   {
+    "w": "address",
+    "pos": "noun",
+    "def": "The number, street and town that tell where a building is.",
+    "ex": "I know my address and my phone number.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "peak",
+    "pos": "noun",
+    "def": "The pointed top of a mountain.",
+    "ex": "Clouds hid the peak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 3
+   },
+   {
+    "w": "summit",
+    "pos": "noun",
+    "def": "The very top of a mountain.",
+    "ex": "They reached the summit at noon and ate frozen chocolate.",
+    "say": "SUM-it",
+    "note": "From the Latin word for highest.",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "slope",
+    "pos": "noun",
+    "def": "Ground that goes up or down.",
+    "ex": "The skiers waited at the top of the slope.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 3
+   },
+   {
+    "w": "plain",
+    "pos": "noun",
+    "def": "A wide stretch of flat land with few trees.",
+    "ex": "You can see a storm coming for miles across the plain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prairie",
+    "pos": "noun",
+    "def": "A wide, flat, grassy land, above all the one in the middle of North America.",
+    "ex": "The wind made waves in the prairie grass.",
+    "say": "PRAIR-ee",
+    "note": "From the French word for a meadow.",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "plateau",
+    "pos": "noun",
+    "def": "A high piece of land that is flat on top.",
+    "ex": "The whole town sits on a plateau.",
+    "say": "pla-TOH",
+    "note": "From French plat, flat.",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "canyon",
+    "pos": "noun",
+    "def": "A deep valley with steep walls of rock, cut by a river.",
+    "ex": "I shouted hello, and the canyon shouted back.",
+    "say": "KAN-yun",
+    "note": "From Spanish.",
+    "themes": [
+     "land"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gorge",
+    "pos": "noun",
+    "def": "A deep, narrow valley with steep sides.",
+    "ex": "A rope bridge swings over the gorge.",
+    "say": "GORJ",
+    "note": "From the French word for throat.",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "range",
+    "pos": "noun",
+    "def": "A long row of mountains.",
+    "ex": "The Rockies are the best-known range in Canada.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foothills",
+    "pos": "noun (plural)",
+    "def": "Low hills at the bottom of a mountain range.",
+    "ex": "Ranches lie in the foothills west of Calgary.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "glacier",
+    "pos": "noun",
+    "def": "A huge, slow river of ice that never melts away.",
+    "ex": "The glacier moves about as far in a day as your hand is wide.",
+    "say": "GLAY-shur",
+    "note": "",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tundra",
+    "pos": "noun",
+    "def": "Flat, frozen land in the Far North where no trees can grow.",
+    "ex": "In summer the tundra turns into a carpet of tiny flowers.",
+    "say": "TUN-druh",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "marsh",
+    "pos": "noun",
+    "def": "Soft, wet land covered with grass and reeds.",
+    "ex": "A blackbird sang in the marsh.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "swamp",
+    "pos": "noun",
+    "def": "Wet land where trees grow.",
+    "ex": "The boardwalk goes right through the swamp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "oasis",
+    "pos": "noun",
+    "def": "A green place with water in the middle of a desert.",
+    "ex": "The camels began to run when they smelled the oasis.",
+    "say": "oh-AY-sis",
+    "note": "For more than one, say oases (oh-AY-seez).",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dune",
+    "pos": "noun",
+    "def": "A hill of sand made by the wind.",
+    "ex": "We rolled down the dune and got sand in our ears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 2
+   },
+   {
+    "w": "geyser",
+    "pos": "noun",
+    "def": "A hot spring that shoots steam and water into the air.",
+    "ex": "The geyser went off every ninety minutes.",
+    "say": "GY-zer",
+    "note": "From Geysir, the name of a hot spring in Iceland.",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hot spring",
+    "pos": "noun",
+    "def": "A pool of warm water that comes up from deep in the ground.",
+    "ex": "We sat in the hot spring while snow fell on our hair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crater",
+    "pos": "noun",
+    "def": "A bowl-shaped hole made by a volcano or by a rock from space.",
+    "ex": "A round lake now fills the crater.",
+    "say": "KRAY-ter",
+    "note": "From a Greek word for a mixing bowl.",
+    "themes": [
+     "land",
+     "space"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lava",
+    "pos": "noun",
+    "def": "Hot, melted rock that comes out of a volcano.",
+    "ex": "The lava glowed orange in the dark.",
+    "say": "LAH-vuh",
+    "note": "",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 2
+   },
+   {
+    "w": "earthquake",
+    "pos": "noun",
+    "def": "A shaking of the ground.",
+    "ex": "In an earthquake, drop down, cover your head and hold on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "landslide",
+    "pos": "noun",
+    "def": "A lot of rock and earth that suddenly slides down a slope.",
+    "ex": "A landslide closed the highway for a week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "riverbank",
+    "pos": "noun",
+    "def": "The land along the side of a river.",
+    "ex": "An otter slid down the muddy riverbank.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mouth",
+    "pos": "noun",
+    "def": "The place where a river runs into the sea or a lake.",
+    "ex": "Seals wait at the mouth of the river for salmon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "source",
+    "pos": "noun",
+    "def": "The place where a river begins.",
+    "ex": "The source of this great river is a spring you could step across.",
+    "say": "SORS",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "delta",
+    "pos": "noun",
+    "def": "Flat land where a river splits into many small streams before it meets the sea.",
+    "ex": "Rice grows well in the wet delta.",
+    "say": "DEL-tuh",
+    "note": "Named after the Greek letter delta, which is shaped like a triangle.",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tributary",
+    "pos": "noun",
+    "def": "A smaller river that flows into a bigger one.",
+    "ex": "The Ottawa River is a tributary of the St. Lawrence.",
+    "say": "TRIB-yuh-tair-ee",
+    "note": "",
+    "themes": [
+     "land",
+     "water",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "waterway",
+    "pos": "noun",
+    "def": "A river or canal that boats can travel on.",
+    "ex": "The Rideau Canal is a waterway in summer and a skating rink in winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "canal",
+    "pos": "noun",
+    "def": "A long, narrow stretch of water dug by people.",
+    "ex": "The boat waited in the canal for the gate to open.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coast",
+    "pos": "noun",
+    "def": "The land beside the sea.",
+    "ex": "There is a lighthouse on the coast.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cape",
+    "pos": "noun",
+    "def": "A piece of land that sticks out into the sea.",
+    "ex": "Whales swim close to the cape.",
+    "say": "",
+    "note": "From the Latin word for head.",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "continent",
+    "pos": "noun",
+    "def": "One of the seven great pieces of land on Earth.",
+    "ex": "Penguins live on the coldest continent, Antarctica.",
+    "say": "KON-tih-nunt",
+    "note": "",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "equator",
+    "pos": "noun",
+    "def": "A line on the map that runs around the middle of the Earth.",
+    "ex": "It is hot all year at the equator.",
+    "say": "ih-KWAY-ter",
+    "note": "It makes two equal halves.",
+    "themes": [
+     "maps",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "North Pole",
+    "pos": "noun",
+    "def": "The place at the very top of the Earth.",
+    "ex": "At the North Pole, every way you walk is south.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "world"
+    ],
+    "g": 1
+   },
+   {
+    "w": "compass",
+    "pos": "noun",
+    "def": "A tool with a needle that always points north.",
+    "ex": "The fog was thick, but we had a compass.",
+    "say": "KUM-pus",
+    "note": "",
+    "themes": [
+     "maps",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "compass rose",
+    "pos": "noun",
+    "def": "The star on a map that shows north, south, east and west.",
+    "ex": "I drew a compass rose in the corner of my treasure map.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 3
+   },
+   {
+    "w": "atlas",
+    "pos": "noun",
+    "def": "A book of maps.",
+    "ex": "Find Iceland in the atlas.",
+    "say": "",
+    "note": "Named after Atlas, a giant in Greek myths who held up the sky.",
+    "themes": [
+     "maps",
+     "books"
+    ],
+    "g": 2
+   },
+   {
+    "w": "key",
+    "pos": "noun",
+    "def": "The list on a map that tells you what the colours and little pictures mean.",
+    "ex": "The key says that a blue line is a river.",
+    "say": "",
+    "note": "It is also called a legend.",
+    "themes": [
+     "maps"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scale",
+    "pos": "noun",
+    "def": "The part of a map that tells you how far a real distance is.",
+    "ex": "By the scale, one centimetre is ten kilometres.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps",
+     "measuring"
+    ],
+    "g": 4
+   },
+   {
+    "w": "grid",
+    "pos": "noun",
+    "def": "Lines that cross to make squares on a map, so that you can find a place.",
+    "ex": "The campsite is in square B4 on the grid.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bird's-eye view",
+    "pos": "noun",
+    "def": "How a place looks from high above.",
+    "ex": "From the plane we had a bird's-eye view of the farm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 3
+   },
+   {
+    "w": "landmark",
+    "pos": "noun",
+    "def": "Something big or special that helps you know where you are.",
+    "ex": "The red barn is our landmark, so turn left there.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places",
+     "maps"
+    ],
+    "g": 3
+   },
+   {
+    "w": "border",
+    "pos": "noun",
+    "def": "The line where one country or province ends and the next begins.",
+    "ex": "We stopped at the border to show our papers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps",
+     "places"
+    ],
+    "g": 3
+   },
+   {
+    "w": "province",
+    "pos": "noun",
+    "def": "One of the ten big parts that Canada is divided into.",
+    "ex": "Prince Edward Island is the smallest province.",
+    "say": "PROV-ins",
+    "note": "Canada also has three territories.",
+    "themes": [
+     "places",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "territory",
+    "pos": "noun",
+    "def": "One of the three big northern parts of Canada, or any land that belongs to a person, an animal or a country.",
+    "ex": "Yukon is a territory next to Alaska.",
+    "say": "TAIR-ih-tor-ee",
+    "note": "",
+    "themes": [
+     "places",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "capital",
+    "pos": "noun",
+    "def": "The city where the government of a country or province works.",
+    "ex": "Ottawa is the capital of Canada.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crossroads",
+    "pos": "noun",
+    "def": "A place where two roads cross.",
+    "ex": "There is an old store at the crossroads.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shortcut",
+    "pos": "noun",
+    "def": "A quicker way to get somewhere.",
+    "ex": "The shortcut goes behind the library.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 2
+   },
+   {
+    "w": "detour",
+    "pos": "noun",
+    "def": "A longer way around, because the usual road is blocked.",
+    "ex": "The bridge was closed, so we made a detour.",
+    "say": "DEE-toor",
+    "note": "From the French word for a turning away.",
+    "themes": [
+     "places"
+    ],
+    "g": 4
+   },
+   {
+    "w": "latitude",
+    "pos": "noun",
+    "def": "How far north or south of the equator (the line around the Earth's middle) a place is.",
+    "ex": "Toronto and the French Riviera have nearly the same latitude.",
+    "say": "LAT-ih-tood",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "longitude",
+    "pos": "noun",
+    "def": "How far east or west a place is on the globe.",
+    "ex": "Sailors needed a very good clock to find their longitude.",
+    "say": "LON-jih-tood",
+    "note": "It is counted from a line through Greenwich, in London.",
+    "themes": [
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hemisphere",
+    "pos": "noun",
+    "def": "Half of the Earth.",
+    "ex": "When it is winter here, it is summer in the southern hemisphere.",
+    "say": "HEM-is-feer",
+    "note": "From Greek for half a ball.",
+    "themes": [
+     "maps",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "elevation",
+    "pos": "noun",
+    "def": "How high a place is above the sea.",
+    "ex": "The air is thinner at this elevation.",
+    "say": "el-uh-VAY-shun",
+    "note": "",
+    "themes": [
+     "maps",
+     "measuring"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cartographer",
+    "pos": "noun",
+    "def": "A person who makes maps.",
+    "ex": "The cartographer drew sea monsters where nobody had been.",
+    "say": "kar-TOG-ruh-fer",
+    "note": "",
+    "themes": [
+     "jobs",
+     "maps"
+    ],
+    "g": 4
+   },
+   {
+    "w": "surveyor",
+    "pos": "noun",
+    "def": "A person who measures land to find its exact shape and borders.",
+    "ex": "The surveyor looked through a small telescope on three legs.",
+    "say": "ser-VAY-er",
+    "note": "",
+    "themes": [
+     "jobs",
+     "maps"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "altitude",
+    "pos": "noun",
+    "def": "Height above the sea or the ground.",
+    "ex": "The plane flew at an altitude of ten thousand metres.",
+    "say": "AL-tih-tood",
+    "note": "From Latin altus, high.",
+    "themes": [
+     "measuring",
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "topography",
+    "pos": "noun",
+    "def": "The shape of the land, with all its hills, valleys and rivers.",
+    "ex": "The topography of Newfoundland is rough and rocky.",
+    "say": "tuh-POG-ruh-fee",
+    "note": "From Greek for writing about a place.",
+    "themes": [
+     "land",
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "contour line",
+    "pos": "noun",
+    "def": "A line on a map that joins places of the same height.",
+    "ex": "Where the contour lines are close together, the hill is steep.",
+    "say": "KON-toor",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "meridian",
+    "pos": "noun",
+    "def": "A line on a globe that runs from the North Pole to the South Pole.",
+    "ex": "All the meridians meet at the poles.",
+    "say": "muh-RID-ee-un",
+    "note": "From Latin for midday, because the sun is highest for every place on the line at the same time.",
+    "themes": [
+     "maps"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antipodes",
+    "pos": "noun (plural)",
+    "def": "The place exactly on the other side of the world.",
+    "ex": "If you could dig straight down from Spain, you would come out in New Zealand, its antipodes.",
+    "say": "an-TIP-uh-deez",
+    "note": "From Greek for having the feet opposite.",
+    "themes": [
+     "world",
+     "maps"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gazetteer",
+    "pos": "noun",
+    "def": "A list of place names, often at the back of an atlas, that tells where each one is.",
+    "ex": "Look up the village in the gazetteer.",
+    "say": "gaz-uh-TEER",
+    "note": "",
+    "themes": [
+     "maps",
+     "books"
+    ],
+    "g": 7
+   },
+   {
+    "w": "isobar",
+    "pos": "noun",
+    "def": "A line on a weather map that joins places with the same air pressure.",
+    "ex": "Tightly packed isobars mean strong wind.",
+    "say": "EYE-suh-bar",
+    "note": "From Greek isos, equal, and baros, weight.",
+    "themes": [
+     "maps",
+     "weather"
+    ],
+    "g": 7
+   },
+   {
+    "w": "isotherm",
+    "pos": "noun",
+    "def": "A line on a map that joins places with the same temperature.",
+    "ex": "The isotherm for freezing ran right across the province.",
+    "say": "EYE-suh-thurm",
+    "note": "From Greek words for equal heat.",
+    "themes": [
+     "maps",
+     "weather"
+    ],
+    "g": 7
+   },
+   {
+    "w": "isobath",
+    "pos": "noun",
+    "def": "A line on a sea chart that joins places of the same depth.",
+    "ex": "The captain kept outside the ten-metre isobath.",
+    "say": "EYE-suh-bath",
+    "note": "From Greek words for equal depth.",
+    "themes": [
+     "maps",
+     "water"
+    ],
+    "g": 8
+   },
+   {
+    "w": "azimuth",
+    "pos": "noun",
+    "def": "The direction of something, measured in degrees around the horizon.",
+    "ex": "The surveyor (land measurer) read the azimuth of the church tower.",
+    "say": "AZ-ih-muth",
+    "note": "From an Arabic word for the ways or directions.",
+    "themes": [
+     "maps",
+     "measuring"
+    ],
+    "g": 8
+   },
+   {
+    "w": "theodolite",
+    "pos": "noun",
+    "def": "A small telescope on three legs that surveyors (land measurers) use to measure angles.",
+    "ex": "Set up the theodolite where the ground is firm.",
+    "say": "thee-OD-uh-lyt",
+    "note": "",
+    "themes": [
+     "tools",
+     "maps"
+    ],
+    "g": 7
+   },
+   {
+    "w": "watershed",
+    "pos": "noun",
+    "def": "The land from which all the rain runs into the same river or lake.",
+    "ex": "A plastic bag dropped here can end up anywhere in the watershed.",
+    "say": "WAH-ter-shed",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "floodplain",
+    "pos": "noun",
+    "def": "The flat land beside a river that goes under water when the river rises.",
+    "ex": "The soil of the floodplain is rich, but building there is risky.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "levee",
+    "pos": "noun",
+    "def": "A long bank of earth beside a river that keeps it from flooding the land.",
+    "ex": "They piled sandbags on top of the levee.",
+    "say": "LEV-ee",
+    "note": "From French for raised.",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polder",
+    "pos": "noun",
+    "def": "Low land that was once under water and is kept dry with walls and pumps.",
+    "ex": "Cows graze on the polder where fish used to swim.",
+    "say": "POHL-der",
+    "note": "From Dutch. The Netherlands has thousands of them.",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "confluence",
+    "pos": "noun",
+    "def": "The place where two rivers join.",
+    "ex": "Winnipeg grew up at the confluence of the Red and Assiniboine rivers.",
+    "say": "KON-floo-uns",
+    "note": "From Latin for flowing together.",
+    "themes": [
+     "land",
+     "water",
+     "Canada"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oxbow lake",
+    "pos": "noun",
+    "def": "A curved lake left behind when a river cuts off one of its bends.",
+    "ex": "The oxbow lake still has the shape of the old river.",
+    "say": "",
+    "note": "An oxbow is the U-shaped piece of wood around the neck of a working ox.",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "moraine",
+    "pos": "noun",
+    "def": "A heap of stones and earth pushed together by a glacier (a slow river of ice).",
+    "ex": "The trail follows the top of a moraine.",
+    "say": "muh-RAYN",
+    "note": "From French.",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 5
+   },
+   {
+    "w": "drumlin",
+    "pos": "noun",
+    "def": "A smooth, egg-shaped hill made by the ice of long ago.",
+    "ex": "From the air, the drumlins looked like a basket of eggs.",
+    "say": "DRUM-lin",
+    "note": "From Irish druim, a back or ridge.",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 5
+   },
+   {
+    "w": "esker",
+    "pos": "noun",
+    "def": "A long, winding ridge of sand and gravel left by a river that ran under the ice.",
+    "ex": "Caribou walk along the esker because it is dry.",
+    "say": "ES-ker",
+    "note": "From Irish.",
+    "themes": [
+     "land",
+     "ice",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fjord",
+    "pos": "noun",
+    "def": "A long, narrow arm of the sea between steep cliffs.",
+    "ex": "The ship sailed up the fjord under a dozen waterfalls.",
+    "say": "fee-ORD",
+    "note": "From Norwegian. Glaciers (slow rivers of ice) carved them.",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crevasse",
+    "pos": "noun",
+    "def": "A deep crack in the ice of a glacier (a slow river of ice).",
+    "ex": "The climbers tied themselves together in case one fell into a crevasse.",
+    "say": "kruh-VAS",
+    "note": "From French. A crevice (KREV-is) is only a small crack in rock.",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 4
+   },
+   {
+    "w": "permafrost",
+    "pos": "noun",
+    "def": "Ground that stays frozen all year long.",
+    "ex": "Houses on permafrost stand on posts so that they do not melt the ground.",
+    "say": "PUR-muh-frost",
+    "note": "",
+    "themes": [
+     "land",
+     "ice",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "steppe",
+    "pos": "noun",
+    "def": "The wide, dry, grassy plain that runs from eastern Europe across Asia.",
+    "ex": "Riders crossed the steppe with their herds.",
+    "say": "STEP",
+    "note": "From Russian.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rift valley",
+    "pos": "noun",
+    "def": "A long valley made where the Earth's crust is slowly pulling apart.",
+    "ex": "Some of the oldest human bones were found in the Rift Valley of East Africa.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "science",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fault",
+    "pos": "noun",
+    "def": "A long crack in the Earth's crust where the two sides can slip.",
+    "ex": "The earthquake happened along a fault.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "caldera",
+    "pos": "noun",
+    "def": "A huge, bowl-shaped hole made when the top of a volcano falls in.",
+    "ex": "A blue lake fills the caldera.",
+    "say": "kal-DAIR-uh",
+    "note": "From Spanish for a cauldron (a big cooking pot).",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fumarole",
+    "pos": "noun",
+    "def": "A hole in the ground near a volcano that lets out steam and gas.",
+    "ex": "The fumarole hissed and smelled of rotten eggs.",
+    "say": "FYOO-muh-rohl",
+    "note": "From Latin fumus, smoke.",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "escarpment",
+    "pos": "noun",
+    "def": "A long cliff that divides high land from low land.",
+    "ex": "The Niagara River drops over the Niagara Escarpment and makes the falls.",
+    "say": "ih-SKARP-munt",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "badlands",
+    "pos": "noun (plural)",
+    "def": "Dry, bare land cut into strange shapes by wind and rain.",
+    "ex": "Dinosaur bones stick out of the badlands of Alberta.",
+    "say": "",
+    "note": "French traders called such land bad to cross.",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hoodoo",
+    "pos": "noun",
+    "def": "A tall, thin tower of soft rock with a hard rock on top like a hat.",
+    "ex": "We walked between the hoodoos near Drumheller.",
+    "say": "HOO-doo",
+    "note": "",
+    "themes": [
+     "land",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mesa",
+    "pos": "noun",
+    "def": "A wide hill with a flat top and steep sides.",
+    "ex": "The village stood safe on top of the mesa.",
+    "say": "MAY-suh",
+    "note": "Spanish for table.",
+    "themes": [
+     "land"
+    ],
+    "g": 5
+   },
+   {
+    "w": "butte",
+    "pos": "noun",
+    "def": "A narrow hill with a flat top and steep sides.",
+    "ex": "A single butte stood up from the plain like a tooth.",
+    "say": "BYOOT",
+    "note": "From French.",
+    "themes": [
+     "land"
+    ],
+    "g": 6
+   },
+   {
+    "w": "karst",
+    "pos": "noun",
+    "def": "Land of limestone (a soft, pale rock) that water has eaten into caves and holes.",
+    "ex": "In karst, a river can vanish into the ground.",
+    "say": "KARST",
+    "note": "Named after a region in Slovenia and Italy.",
+    "themes": [
+     "land",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sinkhole",
+    "pos": "noun",
+    "def": "A hole that opens when the ground falls into an empty space below.",
+    "ex": "A sinkhole swallowed the corner of the parking lot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 5
+   },
+   {
+    "w": "archipelago",
+    "pos": "noun",
+    "def": "A group of many islands.",
+    "ex": "Canada's Arctic archipelago has more than 36,000 islands.",
+    "say": "ar-kih-PEL-uh-goh",
+    "note": "From Italian. It was first the name of the Aegean Sea, which is full of islands.",
+    "themes": [
+     "land",
+     "water",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "isthmus",
+    "pos": "noun",
+    "def": "A narrow strip of land that joins two bigger pieces.",
+    "ex": "The isthmus of Chignecto joins Nova Scotia to New Brunswick.",
+    "say": "IS-mus",
+    "note": "From the Greek word for a neck of land.",
+    "themes": [
+     "land",
+     "water",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cordillera",
+    "pos": "noun",
+    "def": "A great system of mountain ranges side by side.",
+    "ex": "The cordillera runs down the whole west side of the Americas.",
+    "say": "kor-dil-YAIR-uh",
+    "note": "From Spanish, and in the end from a word for a cord.",
+    "themes": [
+     "land"
+    ],
+    "g": 8
+   },
+   {
+    "w": "treeline",
+    "pos": "noun",
+    "def": "The edge past which it is too cold for trees to grow.",
+    "ex": "Above the treeline there was only rock, moss and wind.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "no man's land",
+    "pos": "noun",
+    "def": "Land that nobody owns or that lies between two armies.",
+    "ex": "Between the trenches lay no man's land.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "enclave",
+    "pos": "noun",
+    "def": "A piece of land that is completely surrounded by another country.",
+    "ex": "Lesotho is an enclave inside South Africa.",
+    "say": "EN-klayv",
+    "note": "From French for shut in, as if with a key.",
+    "themes": [
+     "maps",
+     "world"
+    ],
+    "g": 8
+   },
+   {
+    "w": "exclave",
+    "pos": "noun",
+    "def": "A part of a country that is cut off from the rest by another country.",
+    "ex": "Kaliningrad, on the Baltic Sea, is an exclave of Russia.",
+    "say": "EKS-klayv",
+    "note": "",
+    "themes": [
+     "maps",
+     "world"
+    ],
+    "g": 8
+   },
+   {
+    "w": "panhandle",
+    "pos": "noun",
+    "def": "A narrow strip of a state or territory that sticks out like the handle of a pan.",
+    "ex": "The Alaska panhandle runs down beside British Columbia.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ],
+    "g": 5
+   },
+   {
+    "w": "metropolis",
+    "pos": "noun",
+    "def": "A very large and important city.",
+    "ex": "The quiet village grew into a metropolis.",
+    "say": "muh-TROP-uh-lis",
+    "note": "From Greek for mother city.",
+    "themes": [
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Mercator",
+    "pos": "noun",
+    "def": "A way of drawing the round Earth on a flat map that makes the far north look much too big.",
+    "ex": "On a Mercator map, Greenland looks as big as Africa, which is really fourteen times larger.",
+    "say": "mer-KAY-ter",
+    "note": "Named after Gerardus Mercator, who made his map in 1569.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "GPS",
+    "pos": "noun",
+    "def": "A system that tells you where you are with the help of signals from space.",
+    "ex": "The GPS sent us down a road that was not there.",
+    "say": "",
+    "note": "Short for Global Positioning System.",
+    "themes": [
+     "maps",
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gerrymander",
+    "pos": "verb",
+    "def": "To draw the borders of voting areas in an unfair way that helps one side win.",
+    "ex": "They tried to gerrymander the city so that they could not lose.",
+    "say": "JAIR-ee-man-der",
+    "note": "From Governor Gerry of Massachusetts and salamander, because of the shape of an area drawn in 1812.",
+    "themes": [
+     "maps",
+     "government"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "mappa mundi",
+    "pos": "noun",
+    "def": "A map of the world from the Middle Ages, full of stories and beasts.",
+    "ex": "The mappa mundi put Jerusalem in the middle and east at the top.",
+    "say": "MAP-uh MUN-dee",
+    "note": "From Latin for cloth and world: many maps were painted on cloth or skin.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "portolan",
+    "pos": "noun",
+    "def": "An old sea chart, drawn on skin, that showed harbours and was covered with crossing lines.",
+    "ex": "The captain unrolled a portolan of the Black Sea.",
+    "say": "POR-tuh-lan",
+    "note": "From Italian. The oldest ones known are from about 1300.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "terra incognita",
+    "pos": "noun",
+    "def": "Land that nobody on the map maker's side of the world knew.",
+    "ex": "South of the last river the map said only terra incognita.",
+    "say": "TAIR-uh in-KOG-nih-tuh",
+    "note": "Latin for unknown land. People often lived there and knew it well.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "here be dragons",
+    "pos": "phrase",
+    "def": "Words that people think were written on old maps where the land was unknown.",
+    "ex": "Under his bed the map said \"Here be dragons.\"",
+    "say": "",
+    "note": "Only one or two old globes really have them, in Latin.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Ultima Thule",
+    "pos": "noun",
+    "def": "The farthest, coldest place at the edge of the known world.",
+    "ex": "To the sailors, the frozen island was Ultima Thule.",
+    "say": "UL-tih-muh THOO-lee",
+    "note": "Thule was the name that ancient writers gave to a land in the far north.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Gunter's chain",
+    "pos": "noun",
+    "def": "A chain with 100 links, about 20 metres long, that was once used to measure land.",
+    "ex": "Two men dragged Gunter's chain from tree to tree.",
+    "say": "",
+    "note": "Edmund Gunter brought it out in 1620. Many old Canadian road allowances (land kept for roads) are one chain wide.",
+    "themes": [
+     "tools",
+     "measuring",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "beating the bounds",
+    "pos": "phrase",
+    "def": "The old custom of walking around the edges of a parish (a church area) and hitting the marker stones with sticks.",
+    "ex": "Every spring the whole village went beating the bounds.",
+    "say": "",
+    "note": "Before there were maps, this taught the children where the borders were.",
+    "themes": [
+     "history",
+     "land"
+    ],
+    "g": 6
+   },
+   {
+    "w": "metes and bounds",
+    "pos": "noun (plural)",
+    "def": "A way of describing a piece of land by walking its edges in words, from tree to stone to stream.",
+    "ex": "The old deed (paper that proves who owns land) gave the farm in metes and bounds.",
+    "say": "MEETS",
+    "note": "",
+    "themes": [
+     "land",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hachure",
+    "pos": "noun",
+    "def": "One of the short lines that old maps used to show how steep a hill was.",
+    "ex": "Thick hachures on the map warned of a cliff.",
+    "say": "ha-SHOOR",
+    "note": "From French.",
+    "themes": [
+     "maps",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "march",
+    "pos": "noun",
+    "def": "An old word for the borderland between two countries.",
+    "ex": "The lords of the march guarded the road into Wales.",
+    "say": "",
+    "note": "A marquis was at first the lord of a march.",
+    "themes": [
+     "land",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hundred",
+    "pos": "noun",
+    "def": "In old England, a part of a county with its own court.",
+    "ex": "The men of the hundred met under the great oak.",
+    "say": "",
+    "note": "It may first have been the land of a hundred families.",
+    "themes": [
+     "land",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "wapentake",
+    "pos": "noun",
+    "def": "The name for a hundred (a part of a county) in the parts of England where the Vikings had settled.",
+    "ex": "The wapentake met on a low hill by the river.",
+    "say": "WOP-un-tayk",
+    "note": "From Old Norse for taking weapons, perhaps because people waved theirs to vote.",
+    "themes": [
+     "land",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "league",
+    "pos": "noun",
+    "def": "An old measure of distance, about as far as a person can walk in an hour.",
+    "ex": "It was seven leagues to the next town.",
+    "say": "LEEG",
+    "note": "",
+    "themes": [
+     "measuring",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "widdershins",
+    "pos": "adverb",
+    "def": "In the opposite direction to the hands of a clock.",
+    "ex": "Never walk widdershins around the old church, said Granny.",
+    "say": "WID-er-shinz",
+    "note": "",
+    "themes": [
+     "directions",
+     "old words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "deasil",
+    "pos": "adverb",
+    "def": "In the direction of the hands of a clock, the way the sun goes.",
+    "ex": "The dancers moved deasil around the fire.",
+    "say": "DEE-zul",
+    "note": "From Scottish Gaelic.",
+    "themes": [
+     "directions",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "occident",
+    "pos": "noun",
+    "def": "An old, grand word for the west.",
+    "ex": "The sun sank slowly into the occident.",
+    "say": "OK-sih-dunt",
+    "note": "From Latin for falling, because the sun goes down there.",
+    "themes": [
+     "directions",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "septentrion",
+    "pos": "noun",
+    "def": "A very old word for the north.",
+    "ex": "A cold wind blew out of the septentrion.",
+    "say": "sep-TEN-tree-on",
+    "note": "From Latin for seven oxen, a name for the stars of the Big Dipper.",
+    "themes": [
+     "directions",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hyperborean",
+    "pos": "adjective",
+    "def": "Of the farthest north, and very cold.",
+    "ex": "Hyperborean winds shook the cabin.",
+    "say": "hy-per-BOR-ee-un",
+    "note": "In Greek stories, the Hyperboreans lived beyond the north wind.",
+    "themes": [
+     "directions",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "strath",
+    "pos": "noun",
+    "def": "A wide river valley in Scotland.",
+    "ex": "Sheep dotted the green strath.",
+    "say": "STRATH",
+    "note": "From Scottish Gaelic.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "glen",
+    "pos": "noun",
+    "def": "A narrow valley, above all in Scotland or Ireland.",
+    "ex": "Mist lay in the glen all morning.",
+    "say": "",
+    "note": "From Gaelic.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dale",
+    "pos": "noun",
+    "def": "An old word for a valley, still used in the north of England.",
+    "ex": "They walked over hill and dale.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dell",
+    "pos": "noun",
+    "def": "A small, hidden valley with trees.",
+    "ex": "Bluebells covered the floor of the dell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 3
+   },
+   {
+    "w": "combe",
+    "pos": "noun",
+    "def": "A short valley in the side of a hill in the south of England.",
+    "ex": "The village hides in a wooded combe.",
+    "say": "KOOM",
+    "note": "",
+    "themes": [
+     "land",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "corrie",
+    "pos": "noun",
+    "def": "A round hollow with steep walls high on a mountain, cut by ice.",
+    "ex": "A dark little lake filled the corrie.",
+    "say": "KOR-ee",
+    "note": "From Scottish Gaelic for a cauldron (a big pot). The French word is cirque, and the Welsh one is cwm (KOOM).",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arete",
+    "pos": "noun",
+    "def": "A sharp, narrow mountain ridge with a drop on both sides.",
+    "ex": "They crept along the arete on hands and knees.",
+    "say": "uh-RAYT",
+    "note": "From French for a fishbone.",
+    "themes": [
+     "land",
+     "ice"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tor",
+    "pos": "noun",
+    "def": "A rocky hilltop, common in the southwest of England.",
+    "ex": "Wild ponies grazed below the tor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fell",
+    "pos": "noun",
+    "def": "A high, bare hill in the north of England.",
+    "ex": "The runners raced up the fell in the rain.",
+    "say": "",
+    "note": "From Old Norse, the language of the Vikings.",
+    "themes": [
+     "land",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "knoll",
+    "pos": "noun",
+    "def": "A small, round hill.",
+    "ex": "We flew our kites from the grassy knoll.",
+    "say": "NOHL",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hummock",
+    "pos": "noun",
+    "def": "A small bump of earth or ice.",
+    "ex": "He jumped from hummock to hummock across the bog.",
+    "say": "HUM-uk",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "brae",
+    "pos": "noun",
+    "def": "A Scottish word for a hillside.",
+    "ex": "The cottage stands on a brae above the loch (lake).",
+    "say": "BRAY",
+    "note": "",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ait",
+    "pos": "noun",
+    "def": "A small island in a river, above all in the Thames in England.",
+    "ex": "Herons nest on the ait.",
+    "say": "AYT",
+    "note": "Also spelled eyot. Dickens uses it.",
+    "themes": [
+     "land",
+     "water",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "beck",
+    "pos": "noun",
+    "def": "A northern English word for a stream.",
+    "ex": "They paddled in the beck until their toes went blue.",
+    "say": "",
+    "note": "From Old Norse, the language of the Vikings.",
+    "themes": [
+     "water",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "burn",
+    "pos": "noun",
+    "def": "A Scottish word for a small stream.",
+    "ex": "The burn ran brown and quick after the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rill",
+    "pos": "noun",
+    "def": "A very small stream.",
+    "ex": "A rill trickled down between the stones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "runnel",
+    "pos": "noun",
+    "def": "A tiny stream, or the narrow track that water runs in.",
+    "ex": "Rain ran down the runnel in the middle of the lane.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "freshet",
+    "pos": "noun",
+    "def": "A sudden rush of high water in a river when the snow melts.",
+    "ex": "The spring freshet carried away the footbridge.",
+    "say": "FRESH-it",
+    "note": "Canadian news still uses it every spring.",
+    "themes": [
+     "water",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fen",
+    "pos": "noun",
+    "def": "Low, wet land with reeds and grass, fed by water from the ground.",
+    "ex": "Eels and dragonflies live in the fen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "moor",
+    "pos": "noun",
+    "def": "High, open land covered with rough grass and heather (a low purple bush).",
+    "ex": "The wind never stops on the moor.",
+    "say": "MOR",
+    "note": "",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quag",
+    "pos": "noun",
+    "def": "An old word for ground so soft and wet that it shakes when you walk on it.",
+    "ex": "One cow had sunk to her knees in the quag.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "slough",
+    "pos": "noun",
+    "def": "A muddy, swampy place that is hard to get out of.",
+    "ex": "The wagon stuck fast in the slough.",
+    "say": "SLOW (rhymes with cow)",
+    "note": "On the Canadian Prairies it is a pond of melted snow, and people say SLOO.",
+    "themes": [
+     "land",
+     "water",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wadi",
+    "pos": "noun",
+    "def": "A dry riverbed in the desert that fills suddenly when it rains.",
+    "ex": "Never camp in a wadi.",
+    "say": "WOD-ee",
+    "note": "From Arabic.",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arroyo",
+    "pos": "noun",
+    "def": "A small, steep valley, dry most of the year, in the American southwest.",
+    "ex": "A roadrunner ran down the arroyo.",
+    "say": "uh-ROY-oh",
+    "note": "From Spanish for a stream.",
+    "themes": [
+     "land",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "erg",
+    "pos": "noun",
+    "def": "A wide sea of sand dunes in the desert.",
+    "ex": "It took the caravan nine days to cross the erg.",
+    "say": "URG",
+    "note": "From Arabic.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "barchan",
+    "pos": "noun",
+    "def": "A sand dune shaped like a new moon, with its tips pointing away from the wind.",
+    "ex": "The barchan creeps forward a few metres every year.",
+    "say": "BAR-kan",
+    "note": "From a Central Asian Turkic language.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "qanat",
+    "pos": "noun",
+    "def": "A long underground tunnel that brings water from the hills to dry fields.",
+    "ex": "The village has been fed by the same qanat for a thousand years.",
+    "say": "kuh-NAHT",
+    "note": "From Arabic. Such tunnels were first dug in ancient Persia (now Iran).",
+    "themes": [
+     "water",
+     "history",
+     "world"
+    ],
+    "g": 8
+   },
+   {
+    "w": "veld",
+    "pos": "noun",
+    "def": "The open, grassy land of southern Africa.",
+    "ex": "Zebras grazed on the veld.",
+    "say": "VELT",
+    "note": "From Afrikaans for field.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "puszta",
+    "pos": "noun",
+    "def": "The flat, treeless plain of Hungary.",
+    "ex": "A herdsman in a blue shirt galloped across the puszta.",
+    "say": "POOS-taw",
+    "note": "From a Hungarian word for bare or empty.",
+    "themes": [
+     "land",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "turlough",
+    "pos": "noun",
+    "def": "A lake in Ireland that comes and goes. It fills through holes in the rock after rain and drains away again.",
+    "ex": "In summer, sheep graze on the floor of the turlough.",
+    "say": "TUR-lokh",
+    "note": "From Irish for dry lake.",
+    "themes": [
+     "land",
+     "water",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "condominium",
+    "pos": "noun",
+    "def": "Land that two countries rule together.",
+    "ex": "Hans Island was never a condominium: in 2022, Canada and Denmark split it down the middle.",
+    "say": "kon-duh-MIN-ee-um",
+    "note": "From Latin for shared rule. The word for an owned apartment comes from the same idea.",
+    "themes": [
+     "maps",
+     "government",
+     "Canada"
+    ],
+    "g": 9
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, GCIDE)",
+  "Wikipedia (facts in the notes: records, borders, surveying, map history)",
+  "Canadian Oxford Dictionary (spelling)"
+ ],
+ "notes": "New collection, 27 December 2026. Contour, isobar and isotherm are also on the Phrontistery list of contour lines; our meanings are our own. Words of the shore itself (cove, spit, tide pool) are in Beach and Seashore and are mostly left there. No words from Indigenous languages were added, so savanna, pampas, bayou, pingo and nunatak are left out until speakers have checked them."
+}
