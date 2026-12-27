@@ -3,7 +3,7 @@
  "title": "Times of Day and Seasons, Plain to Poetic",
  "shelf": "C",
  "inspiredBy": "our own",
- "intro": "\"One morning\" is a fine way to start a story. \"In the grey hush of daybreak\" is another. Here are words for every part of the day and every season of the year, from plain to poetic, including a few that only Canadians need, like freeze-up and breakup.",
+ "intro": "\"One morning\" is a fine way to start a story. \"In the grey hush of daybreak\" is another. Here are words for every part of the day and every season of the year, from plain to poetic. Some are lost words that deserve to come back, such as overmorrow, the day after tomorrow. A few are needed mostly in Canada, such as freeze-up, breakup and sugaring-off.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "noon",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "afternoon",
@@ -37,7 +39,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "evening",
@@ -48,7 +51,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "night",
@@ -59,7 +63,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "midnight",
@@ -70,7 +75,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "sunrise",
@@ -81,7 +87,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sunset",
@@ -92,7 +99,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "bedtime",
@@ -103,7 +111,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "today",
@@ -114,7 +123,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tomorrow",
@@ -125,7 +135,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "yesterday",
@@ -136,7 +147,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "weekend",
@@ -147,7 +159,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "season",
@@ -158,7 +171,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "spring",
@@ -169,7 +183,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "summer",
@@ -180,7 +195,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "fall",
@@ -188,10 +204,11 @@
     "def": "The season when leaves change colour and drop.",
     "ex": "In the fall, we jump in leaf piles.",
     "say": "",
-    "note": "Also called autumn.",
+    "note": "Also called autumn. The name comes from the falling leaves.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "winter",
@@ -202,7 +219,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "daytime",
@@ -213,7 +231,251 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "day",
+    "pos": "noun",
+    "def": "The time from one morning to the next; also, the time when it is light.",
+    "ex": "It was a sunny day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tonight",
+    "pos": "noun",
+    "def": "The night at the end of today.",
+    "ex": "Tonight we are having pizza.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lunchtime",
+    "pos": "noun",
+    "def": "The time in the middle of the day when we eat.",
+    "ex": "At lunchtime, I opened my lunch box.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "suppertime",
+    "pos": "noun",
+    "def": "The time when we eat our evening meal.",
+    "ex": "Come home at suppertime!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nap time",
+    "pos": "noun",
+    "def": "A quiet time in the day for a short sleep.",
+    "ex": "The baby rubs her eyes at nap time.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "playtime",
+    "pos": "noun",
+    "def": "The time for playing.",
+    "ex": "At playtime, we built a tower of blocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "story time",
+    "pos": "noun",
+    "def": "The time when someone reads or tells a story to a group.",
+    "ex": "We sat on the rug for story time.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "recess",
+    "pos": "noun",
+    "def": "A break in the school day when children play.",
+    "ex": "We played tag at recess.",
+    "say": "REE-sess",
+    "note": "",
+    "themes": [
+     "day",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "birthday",
+    "pos": "noun",
+    "def": "The day of the year when you were born.",
+    "ex": "I had a cake on my birthday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snow day",
+    "pos": "noun",
+    "def": "A day when school is closed because of a snowstorm.",
+    "ex": "It was a snow day, so we built a fort.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day",
+     "season",
+     "canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "holiday",
+    "pos": "noun",
+    "def": "A special day when most people do not work or go to school.",
+    "ex": "Canada Day is a summer holiday.",
+    "say": "",
+    "note": "From \"holy day\".",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "week",
+    "pos": "noun",
+    "def": "Seven days in a row.",
+    "ex": "There are five school days in a week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "month",
+    "pos": "noun",
+    "def": "One of the twelve parts of a year, such as May or June.",
+    "ex": "February is the shortest month.",
+    "say": "",
+    "note": "The word is a relative of moon, because the moon goes through its shapes in about a month.",
+    "themes": [
+     "season"
+    ],
+    "g": 1
+   },
+   {
+    "w": "year",
+    "pos": "noun",
+    "def": "Twelve months; the time from one birthday to the next.",
+    "ex": "Next year I will be six.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 0
+   },
+   {
+    "w": "weekday",
+    "pos": "noun",
+    "def": "Any day from Monday to Friday.",
+    "ex": "I get up early on every weekday.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 1
+   },
+   {
+    "w": "daylight",
+    "pos": "noun",
+    "def": "The light of the sun in the day.",
+    "ex": "We set up the tent while there was still daylight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 1
+   },
+   {
+    "w": "moonlight",
+    "pos": "noun",
+    "def": "The soft light of the moon.",
+    "ex": "The snow sparkled in the moonlight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "starlight",
+    "pos": "noun",
+    "def": "The faint light that comes from the stars.",
+    "ex": "The barn was hard to see by starlight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 1
+   },
+   {
+    "w": "o'clock",
+    "pos": "adverb",
+    "def": "A word we put after a number to tell the hour.",
+    "ex": "School starts at nine o'clock.",
+    "say": "uh-KLOK",
+    "note": "Short for \"of the clock\".",
+    "themes": [
+     "day"
+    ],
+    "g": 0
+   },
+   {
+    "w": "half past",
+    "pos": "preposition",
+    "def": "Thirty minutes after the hour.",
+    "ex": "We eat supper at half past five.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -226,7 +488,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "daybreak",
@@ -237,7 +500,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "dusk",
@@ -248,7 +512,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "twilight",
@@ -259,7 +524,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "nightfall",
@@ -270,7 +536,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sundown",
@@ -281,7 +548,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "midday",
@@ -292,7 +560,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "wee hours",
@@ -303,7 +572,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "autumn",
@@ -314,18 +584,20 @@
     "note": "The N is silent.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "harvest",
     "pos": "noun",
-    "def": "The time of year when crops are gathered.",
-    "ex": "At harvest, the combines work late into the night.",
+    "def": "The time of year when crops (plants grown on farms) are gathered.",
+    "ex": "At harvest, the farm machines work late into the night.",
     "say": "",
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "thaw",
@@ -336,7 +608,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "solstice",
@@ -348,7 +621,8 @@
     "themes": [
      "season",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "equinox",
@@ -360,7 +634,8 @@
     "themes": [
      "season",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "midsummer",
@@ -371,7 +646,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "midwinter",
@@ -382,7 +658,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "freeze-up",
@@ -390,11 +667,12 @@
     "def": "The time in late fall when lakes and rivers freeze over.",
     "ex": "After freeze-up, the ferry stops running.",
     "say": "",
-    "note": "A Canadian word, much used in the North.",
+    "note": "Used mostly in Canada's North and in Alaska.",
     "themes": [
      "season",
      "canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "breakup",
@@ -402,11 +680,12 @@
     "def": "The time in spring when river and lake ice cracks and moves.",
     "ex": "The whole town came to watch the breakup on the Yukon River.",
     "say": "",
-    "note": "A Canadian word, much used in the North.",
+    "note": "Used mostly in Canada's North and in Alaska.",
     "themes": [
      "season",
      "canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mud season",
@@ -418,7 +697,8 @@
     "themes": [
      "season",
      "canada"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "dog days",
@@ -426,10 +706,11 @@
     "def": "The hottest, sleepiest days of summer.",
     "ex": "In the dog days of August, even the cat stays indoors.",
     "say": "",
-    "note": "Named after Sirius, the Dog Star, which rises with the sun in late summer.",
+    "note": "Named after Sirius, the Dog Star, which in ancient times first rose together with the sun in the hottest weeks of the year.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sunup",
@@ -440,7 +721,459 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 1
+   },
+   {
+    "w": "mid-morning",
+    "pos": "noun",
+    "def": "The time halfway between breakfast and lunch.",
+    "ex": "By mid-morning, I was hungry again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 1
+   },
+   {
+    "w": "overnight",
+    "pos": "adverb",
+    "def": "All through the night, or in a single night.",
+    "ex": "The pond froze overnight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eve",
+    "pos": "noun",
+    "def": "The evening or the day before a special day.",
+    "ex": "On the eve of my birthday, I could not sleep.",
+    "say": "",
+    "note": "A short form of even, an old word for evening.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "teatime",
+    "pos": "noun",
+    "def": "The time in the afternoon for tea and a snack.",
+    "ex": "Grandpa puts out the biscuits at teatime.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "elevenses",
+    "pos": "noun",
+    "def": "A snack at about eleven in the morning.",
+    "ex": "The gardeners stopped for elevenses under the apple tree.",
+    "say": "ih-LEV-en-ziz",
+    "note": "Said mostly in Britain. It comes from eleven o'clock.",
+    "themes": [
+     "day",
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "siesta",
+    "pos": "noun",
+    "def": "A rest or nap in the hottest part of the afternoon.",
+    "ex": "The shop closed while the owner took a siesta.",
+    "say": "see-ESS-tuh",
+    "note": "A Spanish word, from the Latin for \"sixth hour\" after sunrise: noon.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lights out",
+    "pos": "noun",
+    "def": "The time at camp or in a dormitory (a large room with many beds) when everyone must go to sleep.",
+    "ex": "We whispered until lights out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "matinee",
+    "pos": "noun",
+    "def": "A play or film shown in the afternoon.",
+    "ex": "We went to the matinee, so we were home for supper.",
+    "say": "mat-ih-NAY",
+    "note": "From the French matin, morning, although most matinees are now in the afternoon.",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rush hour",
+    "pos": "noun",
+    "def": "The time when many people travel to or from work at once.",
+    "ex": "The bus crawled along in rush hour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "night shift",
+    "pos": "noun",
+    "def": "A turn of work during the night.",
+    "ex": "Mom is a nurse, and she sleeps in the day when she has the night shift.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "curfew",
+    "pos": "noun",
+    "def": "A time by which people must be home or indoors.",
+    "ex": "Her curfew is nine o'clock on school nights.",
+    "say": "KUR-fyoo",
+    "note": "From Old French words for \"cover the fire\": in the Middle Ages a bell told people to cover their fires for the night.",
+    "themes": [
+     "day",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moonrise",
+    "pos": "noun",
+    "def": "The time when the moon comes up.",
+    "ex": "We sat on the dock and waited for moonrise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "break of day",
+    "pos": "noun",
+    "def": "The first light of morning; dawn.",
+    "ex": "The boats left the harbour at the break of day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "peep of day",
+    "pos": "noun",
+    "def": "The moment when a little light first shows in the sky.",
+    "ex": "The birds woke us at the peep of day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crack of dawn",
+    "pos": "noun",
+    "def": "Very early in the morning.",
+    "ex": "We got up at the crack of dawn to go fishing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "small hours",
+    "pos": "noun",
+    "def": "The hours after midnight, such as one, two and three o'clock.",
+    "ex": "The baker starts work in the small hours.",
+    "say": "",
+    "note": "They are called small because their numbers are small.",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "long weekend",
+    "pos": "noun",
+    "def": "A weekend with an extra day off.",
+    "ex": "We went camping on the long weekend in May.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day",
+     "canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fortnight",
+    "pos": "noun",
+    "def": "Two weeks.",
+    "ex": "Our cousins stayed for a fortnight.",
+    "say": "FORT-nite",
+    "note": "Short for \"fourteen nights\". Heard more often in Britain, Australia and India than in Canada.",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "leap year",
+    "pos": "noun",
+    "def": "A year with 366 days, because February has an extra day.",
+    "ex": "In a leap year, February has 29 days.",
+    "say": "",
+    "note": "The Earth takes about 365 and a quarter days to go around the sun, so the quarters are saved up for an extra day.",
+    "themes": [
+     "season",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "leap day",
+    "pos": "noun",
+    "def": "February 29, the extra day in a leap year.",
+    "ex": "Aunt Rosa was born on a leap day, so she jokes that she is only nine.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 3
+   },
+   {
+    "w": "time zone",
+    "pos": "noun",
+    "def": "A part of the world where all the clocks show the same time.",
+    "ex": "When it is noon in our time zone in Halifax, it is eight in the morning in Vancouver.",
+    "say": "",
+    "note": "Sandford Fleming, a Canadian engineer, was one of the people who worked for time zones around the world in the 1870s and 1880s.",
+    "themes": [
+     "day",
+     "science",
+     "canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "daylight saving time",
+    "pos": "noun",
+    "def": "The part of the year when clocks are set one hour ahead, so that evenings stay light longer.",
+    "ex": "In daylight saving time, we can play outside after supper.",
+    "say": "",
+    "note": "Most of Saskatchewan does not change its clocks.",
+    "themes": [
+     "day",
+     "season",
+     "canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rainy season",
+    "pos": "noun",
+    "def": "The time of year when a warm country gets most of its rain.",
+    "ex": "In the rainy season, the dirt road turns to mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dry season",
+    "pos": "noun",
+    "def": "The time of year when a warm country gets little or no rain.",
+    "ex": "In the dry season, elephants walk far to find water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 3
+   },
+   {
+    "w": "monsoon",
+    "pos": "noun",
+    "def": "A wind that brings months of heavy rain to South Asia; also, that rainy season.",
+    "ex": "The farmers planted rice when the monsoon began.",
+    "say": "mon-SOON",
+    "note": "From an Arabic word for season.",
+    "themes": [
+     "season",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "growing season",
+    "pos": "noun",
+    "def": "The part of the year that is warm enough for plants to grow.",
+    "ex": "The growing season in Yukon is short, but the summer days are very long.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sugaring-off",
+    "pos": "noun",
+    "def": "The time in early spring when maple sap (the watery juice of the tree) is boiled into syrup.",
+    "ex": "At sugaring-off, the whole family helped in the maple woods.",
+    "say": "",
+    "note": "Used in eastern Canada and New England.",
+    "themes": [
+     "season",
+     "food",
+     "canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "January thaw",
+    "pos": "noun",
+    "def": "A few mild days in the middle of winter, when some of the snow melts.",
+    "ex": "The January thaw turned our rink into a puddle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cold snap",
+    "pos": "noun",
+    "def": "A few very cold days that come suddenly.",
+    "ex": "In the cold snap, my eyelashes froze.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "heat wave",
+    "pos": "noun",
+    "def": "Many very hot days in a row.",
+    "ex": "We ate supper in the basement during the heat wave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "blackfly season",
+    "pos": "noun",
+    "def": "The weeks of late spring when small biting flies are everywhere.",
+    "ex": "Wear a hat with a net in blackfly season.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "canada"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ice-out",
+    "pos": "noun",
+    "def": "The time in spring when the ice on a lake has melted.",
+    "ex": "At ice-out, we could take the canoe out again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 3
+   },
+   {
+    "w": "harvest moon",
+    "pos": "noun",
+    "def": "The bright full moon closest to the first day of autumn.",
+    "ex": "The farmers worked by the light of the harvest moon.",
+    "say": "",
+    "note": "It rises soon after sunset for several evenings in a row, which gave farmers extra light.",
+    "themes": [
+     "season",
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blue moon",
+    "pos": "noun",
+    "def": "The second full moon in one month.",
+    "ex": "A blue moon comes only once every two or three years.",
+    "say": "",
+    "note": "The moon is not really blue. \"Once in a blue moon\" means almost never. An older rule gave the name to an extra full moon in a season.",
+    "themes": [
+     "season",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eleventh hour",
+    "pos": "noun",
+    "def": "The last possible moment.",
+    "ex": "They finished the costumes at the eleventh hour, just before the curtain opened.",
+    "say": "",
+    "note": "From a story in the Bible about workers who were hired late in the day.",
+    "themes": [
+     "day"
+    ],
+    "g": 5
+   },
+   {
+    "w": "all-nighter",
+    "pos": "noun",
+    "def": "A whole night without sleep, spent working or studying.",
+    "ex": "After an all-nighter on her project, she fell asleep on the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 6
    }
   ],
   "expert": [
@@ -453,7 +1186,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "golden hour",
@@ -464,7 +1198,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "blue hour",
@@ -475,7 +1210,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "a.m.",
@@ -486,7 +1222,8 @@
     "note": "Short for the Latin ante meridiem, \"before midday\".",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "p.m.",
@@ -497,30 +1234,33 @@
     "note": "Short for the Latin post meridiem, \"after midday\".",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "high noon",
     "pos": "noun",
-    "def": "Exactly noon, when the sun is highest.",
+    "def": "Exactly noon, when the sun is about at its highest.",
     "ex": "At high noon, there was no shade at all.",
     "say": "",
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "zenith",
     "pos": "noun",
     "def": "The point in the sky straight above you; the highest point.",
-    "ex": "Near the equator, the sun can reach the zenith.",
+    "ex": "Near the equator (the line around the middle of the Earth), the sun can reach the zenith.",
     "say": "ZEE-nith",
     "note": "",
     "themes": [
      "day",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "eventide",
@@ -528,69 +1268,75 @@
     "def": "Evening.",
     "ex": "Bells rang across the valley at eventide.",
     "say": "EE-vun-tide",
-    "note": "",
+    "note": "An old word. Tide once meant time, as in Yuletide.",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "crepuscular",
     "pos": "adjective",
-    "def": "Active or happening at twilight.",
-    "ex": "Deer and rabbits are crepuscular.",
+    "def": "Active or happening at twilight (the dim light just before sunrise or after sunset).",
+    "ex": "Rabbits are crepuscular, so look for them at dusk.",
     "say": "krih-PUS-kyoo-ler",
     "note": "From the Latin crepusculum, twilight.",
     "themes": [
      "day",
      "animals"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "diurnal",
     "pos": "adjective",
-    "def": "Active in the daytime.",
+    "def": "Awake and active in the daytime.",
     "ex": "Squirrels are diurnal.",
     "say": "dy-UR-nul",
     "note": "",
     "themes": [
      "day",
      "animals"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "nocturnal",
     "pos": "adjective",
-    "def": "Active at night.",
+    "def": "Awake and active at night.",
     "ex": "Raccoons are nocturnal.",
     "say": "nok-TUR-nul",
     "note": "",
     "themes": [
      "day",
      "animals"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "circadian",
     "pos": "adjective",
-    "def": "Following a daily, roughly 24-hour cycle.",
-    "ex": "Jet lag upsets your circadian rhythm.",
+    "def": "Following a cycle (a pattern that repeats) of about 24 hours.",
+    "ex": "Flying across the ocean upsets your circadian rhythm, so you feel sleepy at noon.",
     "say": "sur-KAY-dee-un",
     "note": "From Latin words meaning \"about a day\".",
     "themes": [
      "day",
      "science"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "vernal",
     "pos": "adjective",
     "def": "To do with spring.",
-    "ex": "Vernal pools fill with frogs in April.",
+    "ex": "A vernal shower made the tulips open.",
     "say": "VUR-nul",
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "estival",
@@ -601,7 +1347,8 @@
     "note": "Also spelled aestival.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "autumnal",
@@ -612,7 +1359,8 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hibernal",
@@ -623,12 +1371,13 @@
     "note": "Shares a root with hibernate.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "midnight sun",
     "pos": "noun",
-    "def": "The sun still shining at midnight in summer, far north of the Arctic Circle.",
+    "def": "The sun still shining at midnight in summer, far north of the Arctic Circle (the line around the top of the Earth).",
     "ex": "In Inuvik in June, we played ball under the midnight sun.",
     "say": "",
     "note": "",
@@ -636,7 +1385,8 @@
      "day",
      "season",
      "canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "polar night",
@@ -649,19 +1399,21 @@
      "day",
      "season",
      "canada"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "meridian",
     "pos": "noun",
     "def": "Noon; or the highest point of the sun's path.",
-    "ex": "The sun crossed the meridian at noon.",
+    "ex": "The sun crossed the meridian, and our shadows were at their shortest.",
     "say": "muh-RID-ee-un",
-    "note": "",
+    "note": "From Latin words meaning \"middle of the day\".",
     "themes": [
      "day",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "nightwatch",
@@ -672,7 +1424,292 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "civil twilight",
+    "pos": "noun",
+    "def": "The brightest part of twilight, when the sun is just below the horizon and you can still see without lamps.",
+    "ex": "We put away the soccer nets during civil twilight.",
+    "say": "",
+    "note": "It lasts while the sun is less than six degrees below the horizon (the line where land and sky meet).",
+    "themes": [
+     "day",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nautical twilight",
+    "pos": "noun",
+    "def": "The darker part of twilight, when sailors can see both the horizon (the line where sea and sky meet) and the brightest stars.",
+    "ex": "In nautical twilight, the sailor measured the height of a star.",
+    "say": "NAW-tih-kul",
+    "note": "It lasts while the sun is between six and twelve degrees below the horizon.",
+    "themes": [
+     "day",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "green flash",
+    "pos": "noun",
+    "def": "A spot of green light seen for a second or two at the top edge of the sun as it sets or rises.",
+    "ex": "We watched the ocean horizon and hoped for a green flash.",
+    "say": "",
+    "note": "Air bends the colours of sunlight by slightly different amounts, and the green is the last to be seen.",
+    "themes": [
+     "day",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dogwatch",
+    "pos": "noun",
+    "def": "One of two short turns of duty on a ship, from 4 to 6 or from 6 to 8 in the evening.",
+    "ex": "The cook told stories during the second dogwatch.",
+    "say": "",
+    "note": "The short turns gave an odd number of watches in a day, so that sailors did not have the same hours every night.",
+    "themes": [
+     "day",
+     "sea"
+    ],
+    "g": 5
+   },
+   {
+    "w": "graveyard shift",
+    "pos": "noun",
+    "def": "A turn of work from about midnight to morning.",
+    "ex": "The bakers on the graveyard shift watch the sun come up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reveille",
+    "pos": "noun",
+    "def": "The bugle (small brass horn) call that wakes soldiers in the morning.",
+    "ex": "At reveille, the cadets jumped out of bed.",
+    "say": "REV-uh-lee",
+    "note": "From the French for \"wake up!\"",
+    "themes": [
+     "day",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nocturne",
+    "pos": "noun",
+    "def": "A calm, dreamy piece of music that makes you think of night.",
+    "ex": "The pianist ended with a nocturne by Chopin.",
+    "say": "NOK-turn",
+    "note": "John Field, an Irish composer, wrote the first piano pieces with this name in the 1810s.",
+    "themes": [
+     "day",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aubade",
+    "pos": "noun",
+    "def": "A song or poem for the dawn.",
+    "ex": "The poet wrote an aubade about the city waking up.",
+    "say": "oh-BAHD",
+    "note": "From French and older Spanish words for dawn. It is the opposite of a serenade, which is sung in the evening.",
+    "themes": [
+     "day",
+     "music",
+     "poetry"
+    ],
+    "g": 7
+   },
+   {
+    "w": "circannual",
+    "pos": "adjective",
+    "def": "Following a cycle (a pattern that repeats) of about a year.",
+    "ex": "Even in a room with steady light, ground squirrels keep a circannual rhythm of sleep.",
+    "say": "sur-KAN-yoo-ul",
+    "note": "From Latin words meaning \"about a year\".",
+    "themes": [
+     "season",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cathemeral",
+    "pos": "adjective",
+    "def": "Active off and on through both day and night.",
+    "ex": "Some lemurs are cathemeral, so they may be awake at noon or at midnight.",
+    "say": "kuh-THEM-er-ul",
+    "note": "From Greek words meaning roughly \"through the day\".",
+    "themes": [
+     "day",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ephemeral",
+    "pos": "adjective",
+    "def": "Lasting only a very short time.",
+    "ex": "The frost flowers on the window were ephemeral.",
+    "say": "ih-FEM-er-ul",
+    "note": "From the Greek for \"lasting a day\".",
+    "themes": [
+     "day"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quotidian",
+    "pos": "adjective",
+    "def": "Happening every day; ordinary.",
+    "ex": "She writes poems about quotidian things, such as socks and toast.",
+    "say": "kwoh-TID-ee-un",
+    "note": "From the Latin for \"every day\".",
+    "themes": [
+     "day"
+    ],
+    "g": 8
+   },
+   {
+    "w": "postprandial",
+    "pos": "adjective",
+    "def": "After a meal.",
+    "ex": "Dad took his postprandial nap on the couch.",
+    "say": "post-PRAN-dee-ul",
+    "note": "From Latin post, after, and prandium, a late breakfast or lunch.",
+    "themes": [
+     "day",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "equinoctial",
+    "pos": "adjective",
+    "def": "To do with an equinox (a day when day and night are about equally long).",
+    "ex": "The equinoctial storm blew leaves across the yard.",
+    "say": "ee-kwih-NOK-shul",
+    "note": "",
+    "themes": [
+     "season",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "leap second",
+    "pos": "noun",
+    "def": "One extra second now and then added to the world's clocks.",
+    "ex": "With a leap second, one minute lasts 61 seconds.",
+    "say": "",
+    "note": "The first was added in 1972, because the Earth does not spin at a perfectly steady speed.",
+    "themes": [
+     "day",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "estivate",
+    "pos": "verb",
+    "def": "To sleep or rest through a hot, dry summer, as some animals do.",
+    "ex": "Some snails seal their shells and estivate until the rain comes.",
+    "say": "ES-tih-vate",
+    "note": "The summer partner of hibernate. Also spelled aestivate.",
+    "themes": [
+     "season",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "frondescence",
+    "pos": "noun",
+    "def": "The time when a plant opens its new leaves.",
+    "ex": "In the week of frondescence, the whole forest turns pale green.",
+    "say": "fron-DES-uns",
+    "note": "From the Latin for leaf.",
+    "themes": [
+     "season",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shoulder season",
+    "pos": "noun",
+    "def": "The quieter time between the busy and the slow parts of the travel year.",
+    "ex": "Hotel rooms in Banff cost less in the shoulder season.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season",
+     "canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "zero hour",
+    "pos": "noun",
+    "def": "The exact time when something important is planned to begin.",
+    "ex": "At zero hour, the rocket lifted off.",
+    "say": "",
+    "note": "First used by soldiers in the First World War for the start of an attack.",
+    "themes": [
+     "day",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "salad days",
+    "pos": "noun",
+    "def": "The time when someone is young and has little experience.",
+    "ex": "In his salad days, Uncle Joe tried to cross Canada on a unicycle.",
+    "say": "",
+    "note": "From Shakespeare's play Antony and Cleopatra: \"My salad days, when I was green in judgment\".",
+    "themes": [
+     "season",
+     "Shakespeare"
+    ],
+    "g": 8
+   },
+   {
+    "w": "fiscal year",
+    "pos": "noun",
+    "def": "The twelve months that a business or government uses for its accounts.",
+    "ex": "The fiscal year of the Government of Canada starts on April 1.",
+    "say": "FISS-kul",
+    "note": "",
+    "themes": [
+     "season",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "happy hour",
+    "pos": "noun",
+    "def": "A time, often in the late afternoon, when a bar sells drinks at lower prices.",
+    "ex": "The bar was crowded at happy hour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 12,
+    "adult": true
    }
   ],
   "treasure": [
@@ -682,21 +1719,23 @@
     "def": "Evening twilight.",
     "ex": "We walked home through the gloaming.",
     "say": "GLOH-ming",
-    "note": "A Scots word, made famous by old songs.",
+    "note": "From Scots, a language of Scotland, and made famous by old songs.",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "vespertine",
     "pos": "adjective",
     "def": "Of the evening; active or blooming in the evening.",
-    "ex": "Evening primroses are vespertine flowers.",
+    "ex": "The evening primrose is a vespertine flower.",
     "say": "VES-per-tine",
     "note": "From the Latin vesper, evening.",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "matutinal",
@@ -707,7 +1746,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "antelucan",
@@ -718,7 +1758,8 @@
     "note": "From Latin words meaning \"before light\".",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cockcrow",
@@ -729,7 +1770,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "owl-light",
@@ -740,7 +1782,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "dayspring",
@@ -751,7 +1794,8 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "evenfall",
@@ -762,18 +1806,20 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "crepuscule",
     "pos": "noun",
-    "def": "Twilight.",
+    "def": "Twilight (the dim light just before sunrise or after sunset).",
     "ex": "In the crepuscule, the hills turned purple.",
     "say": "KREP-us-kyool",
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "forenoon",
@@ -784,18 +1830,20 @@
     "note": "",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "noontide",
     "pos": "noun",
     "def": "Noon (old, poetic).",
-    "ex": "At noontide, the reapers rested under the oak.",
+    "ex": "At noontide, the farm workers rested under the oak.",
     "say": "",
-    "note": "",
+    "note": "Here tide is an old word for time.",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sennight",
@@ -803,22 +1851,24 @@
     "def": "A week (seven nights).",
     "ex": "The knight returned a sennight later.",
     "say": "SEN-it",
-    "note": "Just as fortnight means fourteen nights.",
+    "note": "Short for \"seven nights\", just as fortnight is short for \"fourteen nights\".",
     "themes": [
      "day"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "witching hour",
     "pos": "noun",
-    "def": "Midnight, when in stories magical things happen.",
+    "def": "Midnight, when magical things happen in stories.",
     "ex": "At the witching hour, the old clock struck twelve.",
     "say": "",
     "note": "",
     "themes": [
      "day",
      "stories"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "brumal",
@@ -829,7 +1879,8 @@
     "note": "From the Latin bruma, the shortest day.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "hiemal",
@@ -840,19 +1891,21 @@
     "note": "",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "prevernal",
     "pos": "adjective",
-    "def": "Of very early spring, before the trees leaf out.",
+    "def": "Of very early spring, before the trees have leaves.",
     "ex": "Prevernal flowers bloom on the forest floor.",
     "say": "pree-VUR-nul",
     "note": "",
     "themes": [
      "season",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "serotinal",
@@ -860,11 +1913,12 @@
     "def": "Of late summer.",
     "ex": "The serotinal fields were golden.",
     "say": "suh-ROT-ih-nul",
-    "note": "Ecologists divide the year into six seasons: prevernal, vernal, estival, serotinal, autumnal and hibernal.",
+    "note": "Ecologists (scientists who study how living things share a place) may divide the year into six seasons: prevernal, vernal, estival, serotinal, autumnal and hibernal.",
     "themes": [
      "season",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "halcyon days",
@@ -872,10 +1926,422 @@
     "def": "A time of calm and happiness, often remembered fondly.",
     "ex": "Grandpa talks about the halcyon days of his youth.",
     "say": "HAL-see-un",
-    "note": "From an old Greek legend that the sea stayed calm while the kingfisher (halcyon) nested in midwinter.",
+    "note": "From an old Greek legend that the sea stayed calm in midwinter while the halcyon, a kingfisher (a bird that dives for fish), sat on its nest.",
     "themes": [
      "season"
-    ]
+    ],
+    "g": 7
+   },
+   {
+    "w": "overmorrow",
+    "pos": "noun",
+    "def": "The day after tomorrow.",
+    "ex": "Today is Monday, so overmorrow is Wednesday.",
+    "say": "",
+    "note": "A lost word from the 1500s. German still has one: übermorgen.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ereyesterday",
+    "pos": "noun",
+    "def": "The day before yesterday.",
+    "ex": "It snowed ereyesterday, and yesterday it snowed again.",
+    "say": "air-YES-ter-day",
+    "note": "Ere is an old word for before.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yestreen",
+    "pos": "noun",
+    "def": "Yesterday evening.",
+    "ex": "I saw a fox by the gate yestreen.",
+    "say": "yes-TREEN",
+    "note": "A Scots and poetic word, squeezed together from yester and even, an old word for evening.",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "morrow",
+    "pos": "noun",
+    "def": "The next day, or the morning.",
+    "ex": "They would sail on the morrow.",
+    "say": "MOR-oh",
+    "note": "\"Good morrow\" was once a way to say good morning.",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "twelvemonth",
+    "pos": "noun",
+    "def": "A year.",
+    "ex": "The knight promised to return in a twelvemonth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yesteryear",
+    "pos": "noun",
+    "def": "Years long gone by.",
+    "ex": "The museum shows toys of yesteryear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "season"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dimpsy",
+    "pos": "noun",
+    "def": "Dusk, when the light grows dim.",
+    "ex": "We walked the dog home in the dimpsy.",
+    "say": "DIMP-see",
+    "note": "From the south-west of England. Also spelled dimpsey.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dimmet",
+    "pos": "noun",
+    "def": "Dusk.",
+    "ex": "Bats flew over the garden at dimmet.",
+    "say": "DIM-it",
+    "note": "From the south-west of England; probably from dim.",
+    "themes": [
+     "day"
+    ],
+    "g": 2
+   },
+   {
+    "w": "simmer dim",
+    "pos": "noun",
+    "def": "The long, soft twilight of a summer night in the far north of Scotland.",
+    "ex": "In the simmer dim, we could read outside at midnight.",
+    "say": "",
+    "note": "From the Shetland Islands. Simmer is a Scots form of summer.",
+    "themes": [
+     "day",
+     "season"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blindman's holiday",
+    "pos": "noun",
+    "def": "The time of evening when it is too dark to work but too early to light a lamp.",
+    "ex": "In the blindman's holiday, Grandmother put down her sewing and told a tale.",
+    "say": "",
+    "note": "A saying from hundreds of years ago, before electric light.",
+    "themes": [
+     "day",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "undern",
+    "pos": "noun",
+    "def": "An old name for about nine o'clock in the morning.",
+    "ex": "They had walked since dawn, and at undern they stopped to eat.",
+    "say": "UN-dern",
+    "note": "In Old English it was the third hour after sunrise. Later it slid to noon, and then to the afternoon.",
+    "themes": [
+     "day",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nooning",
+    "pos": "noun",
+    "def": "A rest or a meal at noon.",
+    "ex": "The wagon stopped by the river for a nooning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "darkling",
+    "pos": "adverb",
+    "def": "In the dark.",
+    "ex": "The nightingale sang darkling in the wood.",
+    "say": "",
+    "note": "A poets' word. Shakespeare, Milton and Keats all used it.",
+    "themes": [
+     "day",
+     "poetry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "noctivagant",
+    "pos": "adjective",
+    "def": "Wandering about at night.",
+    "ex": "Our noctivagant cat comes home at breakfast time.",
+    "say": "nok-TIV-uh-gunt",
+    "note": "From Latin words for night and wander.",
+    "themes": [
+     "day",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "noctambulist",
+    "pos": "noun",
+    "def": "A person who walks in their sleep.",
+    "ex": "The noctambulist was found asleep in the bathtub.",
+    "say": "nok-TAM-byoo-list",
+    "note": "From Latin words for night and walk.",
+    "themes": [
+     "day"
+    ],
+    "g": 4
+   },
+   {
+    "w": "benighted",
+    "pos": "adjective",
+    "def": "Caught by the darkness before the end of a journey.",
+    "ex": "The benighted hikers saw a light in a cabin window.",
+    "say": "bih-NITE-id",
+    "note": "Today it is mostly used to mean \"without knowledge\".",
+    "themes": [
+     "day"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lucubration",
+    "pos": "noun",
+    "def": "Study or writing late at night by lamplight.",
+    "ex": "After weeks of lucubration, her book was done.",
+    "say": "loo-kyoo-BRAY-shun",
+    "note": "From the Latin for working by artificial light.",
+    "themes": [
+     "day"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lychnobite",
+    "pos": "noun",
+    "def": "A person who works at night and sleeps in the day.",
+    "ex": "The night baker is a true lychnobite.",
+    "say": "LIK-noh-bite",
+    "note": "From Greek words for lamp and life.",
+    "themes": [
+     "day"
+    ],
+    "g": 6
+   },
+   {
+    "w": "nychthemeron",
+    "pos": "noun",
+    "def": "One whole day and night: 24 hours.",
+    "ex": "The snowstorm lasted a full nychthemeron.",
+    "say": "nik-THEE-mer-on",
+    "note": "From Greek words for night and day.",
+    "themes": [
+     "day"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hodiernal",
+    "pos": "adjective",
+    "def": "Of today.",
+    "ex": "The hodiernal weather is much better than yesterday's.",
+    "say": "hoh-dee-UR-nul",
+    "note": "From the Latin hodie, today.",
+    "themes": [
+     "day"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hesternal",
+    "pos": "adjective",
+    "def": "Of yesterday.",
+    "ex": "He was still eating the hesternal soup.",
+    "say": "hes-TUR-nul",
+    "note": "From the Latin for \"of yesterday\".",
+    "themes": [
+     "day"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hebdomadal",
+    "pos": "adjective",
+    "def": "Weekly; happening every seven days.",
+    "ex": "Our hebdomadal pancake breakfast is on Saturday.",
+    "say": "heb-DOM-uh-dul",
+    "note": "From the Greek and Latin word for a group of seven.",
+    "themes": [
+     "day"
+    ],
+    "g": 6
+   },
+   {
+    "w": "acronychal",
+    "pos": "adjective",
+    "def": "Happening at sunset, as when a star rises just as the sun goes down.",
+    "ex": "The acronychal rising of the star told farmers that the season had changed.",
+    "say": "uh-KRON-ih-kul",
+    "note": "From Greek words for tip and night.",
+    "themes": [
+     "day",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lustrum",
+    "pos": "noun",
+    "def": "A period of five years.",
+    "ex": "A lustrum passed before she saw her brother again.",
+    "say": "LUS-trum",
+    "note": "In ancient Rome, a special ceremony was held every five years, after the people had been counted.",
+    "themes": [
+     "season",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sunstead",
+    "pos": "noun",
+    "def": "The solstice (the longest or the shortest day of the year).",
+    "ex": "At the winter sunstead, the candles burned all afternoon.",
+    "say": "",
+    "note": "An old word made of sun and stead, a place: the sun seems to stand still.",
+    "themes": [
+     "season"
+    ],
+    "g": 4
+   },
+   {
+    "w": "uhtceare",
+    "pos": "noun",
+    "def": "Worry that keeps you awake before dawn.",
+    "ex": "His uhtceare about the test went away when the sun came up.",
+    "say": "OOKT-key-ar-uh",
+    "note": "An Old English word found in only one old poem.",
+    "themes": [
+     "day",
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "St. Martin's summer",
+    "pos": "noun",
+    "def": "A spell of warm, sunny weather in November.",
+    "ex": "In St. Martin's summer, we ate lunch in the garden one last time.",
+    "say": "",
+    "note": "Named after the feast day of Saint Martin on November 11.",
+    "themes": [
+     "season"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blackthorn winter",
+    "pos": "noun",
+    "def": "A spell of cold weather in spring, when the blackthorn (a thorny bush with white flowers) is in bloom.",
+    "ex": "Just when we had put away our coats, the blackthorn winter came.",
+    "say": "",
+    "note": "An old country saying from Britain.",
+    "themes": [
+     "season",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "blackberry winter",
+    "pos": "noun",
+    "def": "A few cold days in late spring, when blackberry bushes are in bloom.",
+    "ex": "In the blackberry winter, frost covered the new bean plants.",
+    "say": "",
+    "note": "A saying from the southern and central United States.",
+    "themes": [
+     "season",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ice saints",
+    "pos": "noun",
+    "def": "A few days in the middle of May that are often cold, when gardeners fear frost.",
+    "ex": "Wait until after the ice saints to plant your tomatoes.",
+    "say": "",
+    "note": "Named after saints whose feast days fall from May 11 to 15. The idea is well known in Germany, France and Quebec.",
+    "themes": [
+     "season",
+     "plants",
+     "canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Hogmanay",
+    "pos": "noun",
+    "def": "The last day of the year in Scotland, and the party that goes with it.",
+    "ex": "At Hogmanay, we sang and visited the neighbours after midnight.",
+    "say": "hog-muh-NAY",
+    "note": "A Scots word, probably from an old French New Year's greeting.",
+    "themes": [
+     "season",
+     "Scotland"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moonglade",
+    "pos": "noun",
+    "def": "The bright track that moonlight makes on water.",
+    "ex": "A moonglade stretched from our dock to the far shore.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "day"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sundowner",
+    "pos": "noun",
+    "def": "An alcoholic drink taken at sunset.",
+    "ex": "The guests had a sundowner on the porch.",
+    "say": "",
+    "note": "In Australia it once also meant a traveller who came to a farm at sundown, too late to work for a meal.",
+    "themes": [
+     "day"
+    ],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -885,7 +2351,8 @@
   "Canadian Oxford Dictionary (freeze-up, breakup)",
   "Dictionary of Canadianisms on Historical Principles (freeze-up, breakup)",
   "Webster's Revised Unabridged Dictionary (1913)",
-  "National Research Council Canada, sunrise and sunset pages (twilight, polar night)"
+  "National Research Council Canada, sunrise and sunset pages (twilight, polar night)",
+  "Wiktionary and the GNU Collaborative International Dictionary of English (Webster 1913), checked December 2026 for the rare and old words"
  ],
  "notes": "The themes field marks each word as a time of day or a season. Estival is also spelled aestival; both are used in Canada. Halcyon days rests on an old Greek legend, and the note says so. Left out and logged: Indian summer (Your call: a common phrase for a warm spell in autumn, but many now avoid it; we list it here so Dave can decide); matins, lauds and vespers (left out because they are names of church prayer services, not only times of day)."
 }

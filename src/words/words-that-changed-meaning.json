@@ -3,7 +3,7 @@
  "title": "Words That Changed Their Meaning",
  "shelf": "D",
  "inspiredBy": "our own",
- "intro": "Words change over time, just like fashions. Long ago, \"nice\" meant foolish, \"silly\" meant happy and a \"clue\" was a ball of thread. Each word here tells you what it means now and what it used to mean.",
+ "intro": "Words change over time, just like fashions. Long ago, \"nice\" meant foolish, \"silly\" meant happy and a \"clue\" was a ball of thread. A spoon was a chip of wood, a worm could be a dragon, and even a rose could stink. Each word here tells you what it means now and what it used to mean.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "About 700 years ago, nice meant foolish. It comes from a Latin word for not knowing.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "silly",
@@ -26,7 +27,8 @@
     "note": "In Old English, silly meant happy or blessed.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "awful",
@@ -34,10 +36,11 @@
     "def": "Very bad or unpleasant.",
     "ex": "The swamp had an awful smell.",
     "say": "",
-    "note": "It first meant full of awe: so grand it made you gasp.",
+    "note": "It first meant full of awe (wonder mixed with fear): so grand it made you gasp.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "girl",
@@ -48,7 +51,8 @@
     "note": "About 700 years ago, a girl could be any child, boy or girl.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "bird",
@@ -59,7 +63,8 @@
     "note": "In Old English a brid was a baby bird. Grown birds were called fowl.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "deer",
@@ -70,7 +75,8 @@
     "note": "In Old English, deor meant any wild animal.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "meat",
@@ -78,10 +84,11 @@
     "def": "Food that comes from animals.",
     "ex": "We had meat and potatoes for supper.",
     "say": "",
-    "note": "Long ago, meat meant any food at all. That is why candy was once called sweetmeat.",
+    "note": "Long ago, meat meant any food at all. That is why candy was once called sweetmeats.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "clue",
@@ -89,10 +96,11 @@
     "def": "Something that helps you solve a mystery.",
     "ex": "The muddy boot print was a clue.",
     "say": "",
-    "note": "A clew was a ball of thread. In a Greek myth, a hero used one to find his way out of a maze.",
+    "note": "A clew was a ball of thread. In a Greek myth, the hero Theseus used one to find his way out of a maze.",
     "themes": [
      "mystery"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cute",
@@ -103,7 +111,8 @@
     "note": "Cute is short for acute and first meant clever or sharp, about 300 years ago.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "fast",
@@ -114,7 +123,8 @@
     "note": "Fast first meant firm or stuck tight. We still say \"hold fast\" and \"stuck fast\".",
     "themes": [
      "movement"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "naughty",
@@ -125,7 +135,8 @@
     "note": "Naughty comes from naught, nothing. It first meant poor, having nothing.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "pretty",
@@ -136,7 +147,8 @@
     "note": "In Old English it meant tricky or crafty. Later it meant clever, then lovely.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cool",
@@ -148,7 +160,8 @@
     "themes": [
      "describing words",
      "slang"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "mouse",
@@ -160,7 +173,8 @@
     "themes": [
      "animals",
      "computers"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "tablet",
@@ -168,10 +182,11 @@
     "def": "A flat computer you touch to use.",
     "ex": "We read a story on the tablet.",
     "say": "",
-    "note": "A tablet was first a small flat slab of clay, wax or stone for writing on.",
+    "note": "A tablet was first a small flat slab (a thick, flat piece) of clay, wax or stone for writing on.",
     "themes": [
      "computers"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "web",
@@ -183,7 +198,8 @@
     "themes": [
      "computers",
      "animals"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pen",
@@ -194,7 +210,8 @@
     "note": "Pen comes from the Latin word penna, a feather. The first pens were feather quills.",
     "themes": [
      "school"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "hound",
@@ -205,7 +222,8 @@
     "note": "In Old English, hund meant any dog.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "sad",
@@ -216,7 +234,8 @@
     "note": "In Old English, sad meant full, having had enough. Later it meant serious.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cloud",
@@ -224,10 +243,374 @@
     "def": "A white or grey puff floating in the sky, made of tiny drops.",
     "ex": "A cloud covered the sun.",
     "say": "",
-    "note": "In Old English, clud meant a lump of rock or a hill, probably because clouds look like piled-up rocks.",
+    "note": "In Old English, clud meant a lump of rock or a hill. Big clouds look like piled-up rocks.",
     "themes": [
      "weather"
-    ]
+    ],
+    "g": 1
+   },
+   {
+    "w": "kid",
+    "pos": "noun",
+    "def": "A child (informal).",
+    "ex": "Every kid got a balloon.",
+    "say": "",
+    "note": "A kid was first a young goat, and it still is on a farm.",
+    "themes": [
+     "people",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "happy",
+    "pos": "adjective",
+    "def": "Glad; feeling good.",
+    "ex": "I am happy when my grandma visits.",
+    "say": "",
+    "note": "It first meant lucky. Hap was an old word for luck.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sky",
+    "pos": "noun",
+    "def": "The space above us, where the clouds and the sun are.",
+    "ex": "The sky is blue today.",
+    "say": "",
+    "note": "About 800 years ago, sky meant a cloud. It comes from an Old Norse word.",
+    "themes": [
+     "weather"
+    ],
+    "g": 0
+   },
+   {
+    "w": "orange",
+    "pos": "noun",
+    "def": "A round, juicy fruit, and the colour of its skin.",
+    "ex": "I peeled an orange.",
+    "say": "",
+    "note": "The fruit came first. People in England used the word for the colour only about 500 years ago.",
+    "themes": [
+     "food",
+     "colours"
+    ],
+    "g": 0
+   },
+   {
+    "w": "apple",
+    "pos": "noun",
+    "def": "A round, crunchy fruit that grows on a tree.",
+    "ex": "The apple was red and shiny.",
+    "say": "",
+    "note": "Long ago, apple could mean any kind of fruit.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bread",
+    "pos": "noun",
+    "def": "Food made of flour and water and baked in an oven.",
+    "ex": "I had bread and jam.",
+    "say": "",
+    "note": "In Old English, bread could mean a bit or a crumb. The food itself was called loaf.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "spoon",
+    "pos": "noun",
+    "def": "A tool with a small bowl at the end, for eating soup.",
+    "ex": "I ate my soup with a big spoon.",
+    "say": "",
+    "note": "In Old English, a spoon was a chip of wood.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fork",
+    "pos": "noun",
+    "def": "A tool with points, for picking up food.",
+    "ex": "I picked up a pea with my fork.",
+    "say": "",
+    "note": "The first forks in England were big ones for hay. Few people there ate with a fork before the 1600s.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sock",
+    "pos": "noun",
+    "def": "A soft, warm cover for your foot.",
+    "ex": "I can only find one sock.",
+    "say": "",
+    "note": "A sock was first a kind of light shoe.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clock",
+    "pos": "noun",
+    "def": "A thing on the wall that shows the time.",
+    "ex": "The clock says three.",
+    "say": "",
+    "note": "It comes from a word for bell. The first clocks had no hands; they just rang the hours.",
+    "themes": [
+     "time"
+    ],
+    "g": 0
+   },
+   {
+    "w": "barn",
+    "pos": "noun",
+    "def": "A big farm building for animals and hay.",
+    "ex": "The cows sleep in the barn.",
+    "say": "",
+    "note": "In Old English it meant barley house: a place to keep grain.",
+    "themes": [
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "worm",
+    "pos": "noun",
+    "def": "A long, soft animal with no legs.",
+    "ex": "The robin pulled a worm out of the grass.",
+    "say": "",
+    "note": "In Old English, a worm could be a snake or even a dragon!",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "puppy",
+    "pos": "noun",
+    "def": "A baby dog.",
+    "ex": "The puppy licked my nose.",
+    "say": "",
+    "note": "It probably comes from a French word for doll. About 500 years ago, a puppy was a little lapdog, a lady's pet.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doll",
+    "pos": "noun",
+    "def": "A toy that looks like a person.",
+    "ex": "My doll has red hair.",
+    "say": "",
+    "note": "Doll was first a short name for Dorothy.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blanket",
+    "pos": "noun",
+    "def": "A big, warm cover for a bed.",
+    "ex": "I hid under my blanket.",
+    "say": "",
+    "note": "It comes from an old French word for white. The first blankets were white woollen cloth.",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pocket",
+    "pos": "noun",
+    "def": "A little bag sewn into your clothes.",
+    "ex": "I have a stone in my pocket.",
+    "say": "",
+    "note": "It first meant any small bag.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cupboard",
+    "pos": "noun",
+    "def": "A closet with shelves for dishes or food.",
+    "ex": "The cups are in the cupboard.",
+    "say": "KUB-erd",
+    "note": "It was first a board, or table, to set cups on.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 1
+   },
+   {
+    "w": "car",
+    "pos": "noun",
+    "def": "A machine with four wheels that people drive.",
+    "ex": "Our car is green.",
+    "say": "",
+    "note": "A car was first a cart with two wheels, pulled by a horse.",
+    "themes": [
+     "vehicles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "train",
+    "pos": "noun",
+    "def": "A long line of cars pulled along a track by an engine.",
+    "ex": "The train went through a tunnel.",
+    "say": "",
+    "note": "A train was first the long back part of a gown, trailing behind.",
+    "themes": [
+     "vehicles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "small",
+    "pos": "adjective",
+    "def": "Not big.",
+    "ex": "The ant is very small.",
+    "say": "",
+    "note": "In Old English it could also mean thin or narrow.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "glad",
+    "pos": "adjective",
+    "def": "Happy; pleased.",
+    "ex": "I am glad you came.",
+    "say": "",
+    "note": "In Old English, glad meant bright and shining.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dizzy",
+    "pos": "adjective",
+    "def": "Feeling as if everything is spinning.",
+    "ex": "I got dizzy on the merry-go-round.",
+    "say": "",
+    "note": "In Old English it meant foolish.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pudding",
+    "pos": "noun",
+    "def": "A soft, sweet dessert.",
+    "ex": "We had chocolate pudding.",
+    "say": "",
+    "note": "About 700 years ago, a pudding was a kind of sausage.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snack",
+    "pos": "noun",
+    "def": "A little food between meals.",
+    "ex": "My snack was cheese and crackers.",
+    "say": "",
+    "note": "It first meant a snap or a bite, as from a dog.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lunch",
+    "pos": "noun",
+    "def": "The meal in the middle of the day.",
+    "ex": "We ate lunch outside.",
+    "say": "",
+    "note": "A lunch was once a thick piece of bread or cheese.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "picnic",
+    "pos": "noun",
+    "def": "A meal that you eat outside.",
+    "ex": "We had a picnic by the river.",
+    "say": "",
+    "note": "A picnic was first a party where each guest brought some of the food. It could be indoors.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pencil",
+    "pos": "noun",
+    "def": "A stick for writing or drawing that you can sharpen.",
+    "ex": "My pencil is too short.",
+    "say": "",
+    "note": "A pencil was first a fine paintbrush.",
+    "themes": [
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "neighbour",
+    "pos": "noun",
+    "def": "A person who lives near you.",
+    "ex": "Our neighbour gave us tomatoes.",
+    "say": "NAY-ber",
+    "note": "In Old English it meant \"near farmer\".",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stink",
+    "pos": "verb",
+    "def": "To smell very bad.",
+    "ex": "Your hockey socks stink!",
+    "say": "",
+    "note": "In Old English, even a rose could stink. The word meant to have any smell, good or bad.",
+    "themes": [
+     "five senses"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pink",
+    "pos": "adjective",
+    "def": "Of a colour between red and white.",
+    "ex": "My pink boots are wet.",
+    "say": "",
+    "note": "Pink was first the name of a garden flower. The colour was named after it.",
+    "themes": [
+     "colours",
+     "plants"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -241,19 +624,21 @@
     "themes": [
      "people",
      "Old English"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "lord",
     "pos": "noun",
-    "def": "A nobleman or ruler.",
+    "def": "A man of high rank who owned land and ruled over the people on it.",
     "ex": "The lord lived in a stone castle.",
     "say": "",
     "note": "In Old English, hlafweard meant loaf-keeper: the man who guarded the bread.",
     "themes": [
      "people",
      "Old English"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bully",
@@ -265,7 +650,8 @@
     "themes": [
      "people",
      "behaviour"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "fun",
@@ -276,7 +662,8 @@
     "note": "In the late 1600s, to fun someone meant to trick or cheat them.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "nervous",
@@ -284,10 +671,11 @@
     "def": "Worried or a bit scared.",
     "ex": "I was nervous before my piano recital.",
     "say": "",
-    "note": "Nervous once meant strong and sinewy, because nerve once meant a tendon.",
+    "note": "Nervous once meant strong, because nerve once meant a sinew (the tough cord that ties muscle to bone).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "terrific",
@@ -298,7 +686,8 @@
     "note": "In the 1600s it meant causing terror.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "fantastic",
@@ -306,10 +695,11 @@
     "def": "Wonderful; amazing.",
     "ex": "The fireworks on Canada Day were fantastic.",
     "say": "",
-    "note": "It first meant existing only in the imagination, like a fantasy.",
+    "note": "It first meant existing only in the imagination, as in a fantasy (a made-up story).",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "villain",
@@ -321,7 +711,8 @@
     "themes": [
      "people",
      "stories"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "knight",
@@ -333,7 +724,8 @@
     "themes": [
      "people",
      "castles"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "uncouth",
@@ -344,7 +736,8 @@
     "note": "It first meant unknown or strange. Couth meant known.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "crafty",
@@ -355,18 +748,20 @@
     "note": "It first meant skilful, good at a craft.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "manufacture",
     "pos": "verb",
     "def": "To make things in large numbers, often in a factory.",
-    "ex": "That factory manufactures snowmobiles.",
+    "ex": "Factories in Quebec manufacture snowmobiles.",
     "say": "man-yoo-FAK-cher",
-    "note": "From Latin for made by hand. Now it usually means made by machines.",
+    "note": "From Latin words for \"made by hand\". Now it usually means made by machines.",
     "themes": [
      "work"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "computer",
@@ -378,19 +773,21 @@
     "themes": [
      "computers",
      "old jobs"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "broadcast",
     "pos": "verb",
     "def": "To send out a show on radio, TV or the Internet.",
-    "ex": "The game was broadcast across Canada.",
+    "ex": "The radio station will broadcast the game across Canada.",
     "say": "",
     "note": "It first meant to scatter seed widely by hand. The radio meaning began in the 1920s.",
     "themes": [
      "farm",
      "media"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "surf",
@@ -402,7 +799,8 @@
     "themes": [
      "computers",
      "sports"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bead",
@@ -413,7 +811,8 @@
     "note": "In Old English, gebed meant a prayer. People counted prayers on strings of beads, and the word moved to the beads.",
     "themes": [
      "crafts"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tell",
@@ -424,7 +823,8 @@
     "note": "Tell also meant to count. A bank teller counts money, and \"all told\" means counted all together.",
     "themes": [
      "talking"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "mess",
@@ -436,7 +836,8 @@
     "themes": [
      "food",
      "home"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "quaint",
@@ -447,7 +848,8 @@
     "note": "In the Middle Ages it meant clever or skilful.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "dinner",
@@ -458,7 +860,8 @@
     "note": "From an old French word meaning to break your fast. For centuries dinner was eaten around noon.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cell",
@@ -469,7 +872,8 @@
     "note": "A cell was first a monk's small room. In 1665 Robert Hooke saw tiny boxes in cork and called them cells.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "toilet",
@@ -481,7 +885,8 @@
     "themes": [
      "home",
      "French"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "fond",
@@ -492,7 +897,8 @@
     "note": "In the Middle Ages, fond meant foolish.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "awesome",
@@ -504,7 +910,904 @@
     "themes": [
      "describing words",
      "slang"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "queen",
+    "pos": "noun",
+    "def": "A woman who rules a country, or the wife of a king.",
+    "ex": "The queen waved from her carriage.",
+    "say": "",
+    "note": "In Old English, cwen meant a woman or a wife.",
+    "themes": [
+     "people",
+     "Old English"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wife",
+    "pos": "noun",
+    "def": "A married woman.",
+    "ex": "My uncle and his wife have three cats.",
+    "say": "",
+    "note": "In Old English, wif meant any woman. A midwife is still a \"with-woman\": someone who is with a woman as she gives birth.",
+    "themes": [
+     "people",
+     "Old English"
+    ],
+    "g": 2
+   },
+   {
+    "w": "husband",
+    "pos": "noun",
+    "def": "A married man.",
+    "ex": "My aunt and her husband sing in a choir.",
+    "say": "",
+    "note": "It first meant the master of a house.",
+    "themes": [
+     "people",
+     "Old English"
+    ],
+    "g": 3
+   },
+   {
+    "w": "uncle",
+    "pos": "noun",
+    "def": "The brother of your mother or father.",
+    "ex": "My uncle taught me to skate.",
+    "say": "",
+    "note": "The Latin word meant only your mother's brother. Your father's brother had another name.",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "town",
+    "pos": "noun",
+    "def": "A place with houses and shops, smaller than a city.",
+    "ex": "We live in a small town near the sea.",
+    "say": "",
+    "note": "In Old English, tun meant a yard with a fence around it.",
+    "themes": [
+     "places",
+     "Old English"
+    ],
+    "g": 2
+   },
+   {
+    "w": "road",
+    "pos": "noun",
+    "def": "A long, hard strip of ground for cars and trucks.",
+    "ex": "The road runs along the river.",
+    "say": "",
+    "note": "In Old English, a road was a ride on horseback. It is a cousin of the word ride.",
+    "themes": [
+     "travel"
+    ],
+    "g": 3
+   },
+   {
+    "w": "journey",
+    "pos": "noun",
+    "def": "A long trip.",
+    "ex": "The journey from Halifax to Vancouver takes several days by train.",
+    "say": "JUR-nee",
+    "note": "From the French for day. A journey was as far as you could go in one day.",
+    "themes": [
+     "travel"
+    ],
+    "g": 3
+   },
+   {
+    "w": "carol",
+    "pos": "noun",
+    "def": "A happy song, often for Christmas.",
+    "ex": "We sang a carol at every door.",
+    "say": "",
+    "note": "A carol was first a dance in a ring, with singing.",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "smart",
+    "pos": "adjective",
+    "def": "Clever; also, neat and stylish.",
+    "ex": "The smart crow opened the lunch box.",
+    "say": "",
+    "note": "In Old English it meant painful. That is why a scraped knee \"smarts\".",
+    "themes": [
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tall",
+    "pos": "adjective",
+    "def": "High; of more than usual height.",
+    "ex": "The tall girl reached the top shelf.",
+    "say": "",
+    "note": "It once meant brave or good-looking. People spoke of \"a tall man of his hands\", a good fighter.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "handsome",
+    "pos": "adjective",
+    "def": "Good-looking.",
+    "ex": "The handsome horse shook its mane.",
+    "say": "HAN-sum",
+    "note": "It first meant easy to handle.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cheer",
+    "pos": "verb",
+    "def": "To shout because you are happy or to help a team.",
+    "ex": "We cheer when our team scores.",
+    "say": "",
+    "note": "A cheer was first a face. \"Be of good cheer\" meant put on a happy face.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "glee",
+    "pos": "noun",
+    "def": "Great joy.",
+    "ex": "She laughed with glee when the snow began.",
+    "say": "",
+    "note": "In Old English it meant music and entertainment. A glee club still sings.",
+    "themes": [
+     "feelings",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dream",
+    "pos": "noun",
+    "def": "A story that your mind makes while you sleep.",
+    "ex": "In my dream, I could fly.",
+    "say": "",
+    "note": "In Old English, dream meant joy or music. Nobody is sure how it came to mean what we see in our sleep.",
+    "themes": [
+     "sleep",
+     "Old English"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fear",
+    "pos": "noun",
+    "def": "The feeling of being afraid.",
+    "ex": "His fear of dogs slowly went away.",
+    "say": "",
+    "note": "In Old English it meant a sudden danger, not the feeling.",
+    "themes": [
+     "feelings",
+     "Old English"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stove",
+    "pos": "noun",
+    "def": "A machine for cooking or for heating a room.",
+    "ex": "The soup is hot on the stove.",
+    "say": "",
+    "note": "A stove was first a heated room, like a sauna.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fowl",
+    "pos": "noun",
+    "def": "A bird kept for its eggs or meat, such as a hen or a duck.",
+    "ex": "The farmer fed the fowl at dawn.",
+    "say": "",
+    "note": "In Old English it meant any bird.",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "harvest",
+    "pos": "noun",
+    "def": "The gathering of crops (plants grown for food).",
+    "ex": "After the harvest, the barn was full of pumpkins.",
+    "say": "",
+    "note": "In Old English it was simply the name for autumn.",
+    "themes": [
+     "farm",
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "acorn",
+    "pos": "noun",
+    "def": "The nut of an oak tree.",
+    "ex": "A squirrel buried the acorn.",
+    "say": "AY-korn",
+    "note": "In Old English it meant the nut of any forest tree. It has nothing to do with corn.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mail",
+    "pos": "noun",
+    "def": "Letters and parcels that are sent through the post.",
+    "ex": "A birthday card came in the mail.",
+    "say": "",
+    "note": "A mail was first a bag. People spoke of \"a mail of letters\".",
+    "themes": [
+     "travel"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bus",
+    "pos": "noun",
+    "def": "A big vehicle that carries many people.",
+    "ex": "We took the bus to the museum.",
+    "say": "",
+    "note": "Short for omnibus, which is Latin for \"for everybody\".",
+    "themes": [
+     "vehicles"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hose",
+    "pos": "noun",
+    "def": "A long, bendy tube that carries water.",
+    "ex": "Dad sprayed us with the garden hose.",
+    "say": "",
+    "note": "Hose were first long stockings (socks that cover the legs), and in some shops they still are.",
+    "themes": [
+     "clothing",
+     "garden"
+    ],
+    "g": 3
+   },
+   {
+    "w": "penknife",
+    "pos": "noun",
+    "def": "A small knife that folds up.",
+    "ex": "Grandpa peeled the apple with his penknife.",
+    "say": "",
+    "note": "It was made for cutting feathers into pens.",
+    "themes": [
+     "school",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "easel",
+    "pos": "noun",
+    "def": "A stand that holds a painting.",
+    "ex": "She put a fresh sheet of paper on the easel.",
+    "say": "EE-zul",
+    "note": "From the Dutch for donkey, because both carry a load.",
+    "themes": [
+     "art",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "muscle",
+    "pos": "noun",
+    "def": "A part of the body that pulls to make you move.",
+    "ex": "The heart is a muscle.",
+    "say": "MUS-ul",
+    "note": "From the Latin for \"little mouse\". Romans thought that a moving muscle looked like a mouse under the skin.",
+    "themes": [
+     "body",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skeleton",
+    "pos": "noun",
+    "def": "All the bones of a body, joined together.",
+    "ex": "The museum has the skeleton of a whale.",
+    "say": "",
+    "note": "From the Greek for \"dried up\".",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clown",
+    "pos": "noun",
+    "def": "A performer who makes people laugh.",
+    "ex": "The clown fell over his own huge shoes.",
+    "say": "",
+    "note": "In the 1500s, a clown was a clumsy man from the country.",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "doctor",
+    "pos": "noun",
+    "def": "A person who treats sick people.",
+    "ex": "The doctor listened to my heart.",
+    "say": "",
+    "note": "From the Latin for teacher. A person with the highest university degree is still called a doctor.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wizard",
+    "pos": "noun",
+    "def": "A man in stories who does magic.",
+    "ex": "The wizard turned the frog into a teapot.",
+    "say": "",
+    "note": "It first meant a wise man.",
+    "themes": [
+     "magic"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spell",
+    "pos": "noun",
+    "def": "Magic words in a story.",
+    "ex": "The witch's spell made the broom dance.",
+    "say": "",
+    "note": "In Old English, a spell was a story or a speech.",
+    "themes": [
+     "magic",
+     "Old English"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tease",
+    "pos": "verb",
+    "def": "To make fun of someone, in play or to be mean.",
+    "ex": "My brothers tease me about my green boots.",
+    "say": "",
+    "note": "It first meant to comb wool, pulling the hairs apart.",
+    "themes": [
+     "farm",
+     "behaviour"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hobby",
+    "pos": "noun",
+    "def": "Something you like to do in your free time.",
+    "ex": "My hobby is collecting stamps.",
+    "say": "",
+    "note": "A hobby was a small horse, and then a toy horse on a stick. A hobby is a \"horse\" you ride just for fun.",
+    "themes": [
+     "play",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sport",
+    "pos": "noun",
+    "def": "A game or activity in which people use their bodies and often compete.",
+    "ex": "Her favourite sport is soccer.",
+    "say": "",
+    "note": "In the Middle Ages, sport meant any kind of fun.",
+    "themes": [
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "team",
+    "pos": "noun",
+    "def": "A group of people who play or work together.",
+    "ex": "Our team won by one goal.",
+    "say": "",
+    "note": "In Old English, a team was a family, or a set of oxen or horses pulling together.",
+    "themes": [
+     "sports",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "score",
+    "pos": "noun",
+    "def": "The number of points in a game.",
+    "ex": "The final score was four to three.",
+    "say": "",
+    "note": "A score was first a cut on a stick, used for counting sheep. A big cut was made at twenty, so a score is also twenty.",
+    "themes": [
+     "sports",
+     "numbers"
+    ],
+    "g": 3
+   },
+   {
+    "w": "target",
+    "pos": "noun",
+    "def": "Something that you aim at.",
+    "ex": "The snowball missed its target.",
+    "say": "TAR-git",
+    "note": "A target was first a small round shield.",
+    "themes": [
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "planet",
+    "pos": "noun",
+    "def": "A large round body that travels around a star.",
+    "ex": "Mars is the red planet.",
+    "say": "",
+    "note": "From the Greek for wanderer. The planets seemed to wander among the stars that stood still.",
+    "themes": [
+     "space"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cartoon",
+    "pos": "noun",
+    "def": "A funny drawing, or a film made of drawings.",
+    "ex": "I watched a cartoon about a duck.",
+    "say": "kar-TOON",
+    "note": "From the Italian for a big sheet of strong paper. A cartoon was first a full-size drawing that a painter copied onto a wall.",
+    "themes": [
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dude",
+    "pos": "noun",
+    "def": "A man or boy; a way to greet a friend (slang).",
+    "ex": "Dude, that was a great trick!",
+    "say": "",
+    "note": "In the 1880s, a dude was a man from the city who cared too much about his clothes.",
+    "themes": [
+     "people",
+     "slang"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moment",
+    "pos": "noun",
+    "def": "A very short time.",
+    "ex": "Wait a moment while I find my hat.",
+    "say": "",
+    "note": "In the Middle Ages it was an exact time: a fortieth part of an hour, or about ninety seconds.",
+    "themes": [
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "acre",
+    "pos": "noun",
+    "def": "A piece of land smaller than a football field.",
+    "ex": "The house stands on an acre of trees.",
+    "say": "AY-ker",
+    "note": "In Old English it meant any open field. Later it was as much land as one team of oxen could plough in a day.",
+    "themes": [
+     "farm",
+     "measurement"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dear",
+    "pos": "adjective",
+    "def": "Much loved; also, costly.",
+    "ex": "He is a dear friend.",
+    "say": "",
+    "note": "In Old English it meant precious or of great value.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cheap",
+    "pos": "adjective",
+    "def": "Not costing much money.",
+    "ex": "The pencils were cheap, so I bought ten.",
+    "say": "",
+    "note": "Cheap was first a noun that meant buying and selling. A \"good cheap\" was a good bargain.",
+    "themes": [
+     "money"
+    ],
+    "g": 3
+   },
+   {
+    "w": "album",
+    "pos": "noun",
+    "def": "A book for photos or stamps; also, a set of songs.",
+    "ex": "We looked at our baby pictures in the album.",
+    "say": "",
+    "note": "From the Latin for white. In ancient Rome, an album was a white board for public notices.",
+    "themes": [
+     "music",
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "canopy",
+    "pos": "noun",
+    "def": "A cover that hangs over a bed or a throne; also, the highest branches of a forest.",
+    "ex": "Monkeys live in the canopy of the rainforest.",
+    "say": "KAN-uh-pee",
+    "note": "From the Greek for a bed with a net to keep out mosquitoes.",
+    "themes": [
+     "home",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "engine",
+    "pos": "noun",
+    "def": "A machine that uses fuel to make things move.",
+    "ex": "The engine coughed and stopped.",
+    "say": "",
+    "note": "It first meant cleverness, and then any clever device. Ingenious is a relative.",
+    "themes": [
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hospital",
+    "pos": "noun",
+    "def": "A place where sick or hurt people are cared for.",
+    "ex": "He was in the hospital for two nights.",
+    "say": "",
+    "note": "It was first a house where travellers and other guests could rest. Hotel and hostel come from the same Latin word.",
+    "themes": [
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stomach",
+    "pos": "noun",
+    "def": "The part of the body where food goes after you swallow it.",
+    "ex": "My stomach growled in the quiet room.",
+    "say": "STUM-uk",
+    "note": "The Greek word first meant the throat.",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vegetable",
+    "pos": "noun",
+    "def": "A plant, or a part of one, that people eat, such as a carrot.",
+    "ex": "My favourite vegetable is corn.",
+    "say": "",
+    "note": "It first meant anything that grows as a plant does.",
+    "themes": [
+     "food",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cattle",
+    "pos": "noun",
+    "def": "Cows and bulls.",
+    "ex": "The cattle stood in the shade.",
+    "say": "",
+    "note": "It first meant property. On a farm, the animals were the most valuable things a family owned.",
+    "themes": [
+     "farm",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plastic",
+    "pos": "noun",
+    "def": "A light, strong material made in factories, used for bottles, toys and bags.",
+    "ex": "The bowl is made of plastic, so it did not break.",
+    "say": "",
+    "note": "From the Greek for \"able to be shaped\". For hundreds of years it described clay and wax.",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "focus",
+    "pos": "noun",
+    "def": "The point where attention or light comes together.",
+    "ex": "The focus of today's lesson is maps.",
+    "say": "FOH-kus",
+    "note": "In Latin, focus meant fireplace, the centre of the home.",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quiz",
+    "pos": "noun",
+    "def": "A short test or a game of questions.",
+    "ex": "We had a quiz on the planets.",
+    "say": "",
+    "note": "In the 1780s, a quiz was an odd-looking person. Nobody knows where the word came from.",
+    "themes": [
+     "school",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "weird",
+    "pos": "adjective",
+    "def": "Strange.",
+    "ex": "A weird green light glowed in the pond.",
+    "say": "WEERD",
+    "note": "In Old English, wyrd was a noun that meant fate (what is bound to happen). The Weird Sisters in Shakespeare's Macbeth can see the future.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "haunt",
+    "pos": "verb",
+    "def": "Of a ghost: to visit a place often.",
+    "ex": "People say that two sea captains haunt the lighthouse.",
+    "say": "HAWNT",
+    "note": "It first meant only to visit a place often. A cafe can still be your favourite haunt.",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eager",
+    "pos": "adjective",
+    "def": "Wanting very much to do something.",
+    "ex": "The eager puppy ran to the door.",
+    "say": "",
+    "note": "It once meant sharp or sour. Vinegar is \"sour wine\".",
+    "themes": [
+     "feelings",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "keen",
+    "pos": "adjective",
+    "def": "Eager and interested.",
+    "ex": "She is keen to join the chess club.",
+    "say": "",
+    "note": "In Old English it meant brave.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "monster",
+    "pos": "noun",
+    "def": "A frightening creature in stories.",
+    "ex": "The monster under the bridge only wanted a friend.",
+    "say": "",
+    "note": "From the Latin for a warning sign from the gods.",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pupil",
+    "pos": "noun",
+    "def": "The black circle in the middle of the eye; also, a student.",
+    "ex": "In the dark, each pupil grows bigger.",
+    "say": "PYOO-pul",
+    "note": "From the Latin for \"little doll\". Look into someone's eye, and you will see a tiny picture of yourself.",
+    "themes": [
+     "body",
+     "school"
+    ],
+    "g": 4
+   },
+   {
+    "w": "secretary",
+    "pos": "noun",
+    "def": "A person who writes letters and keeps things in order in an office.",
+    "ex": "The school secretary knows every student's name.",
+    "say": "SEK-ruh-tair-ee",
+    "note": "A secretary was first a person trusted with secrets.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "clerk",
+    "pos": "noun",
+    "def": "A person who works in a shop or an office.",
+    "ex": "The clerk wrapped the vase in paper.",
+    "say": "",
+    "note": "It first meant a priest. In the Middle Ages, churchmen were almost the only people who could write.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cunning",
+    "pos": "adjective",
+    "def": "Clever at getting what you want by tricks.",
+    "ex": "The cunning fox waited until the farmer slept.",
+    "say": "",
+    "note": "It first meant full of knowledge. It comes from an old word for know.",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 4
+   },
+   {
+    "w": "amuse",
+    "pos": "verb",
+    "def": "To make someone smile or laugh.",
+    "ex": "Card tricks always amuse my grandfather.",
+    "say": "uh-MYOOZ",
+    "note": "It once meant to fool someone by holding their attention.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "browse",
+    "pos": "verb",
+    "def": "To look around without hurry, in a shop, a book or online.",
+    "ex": "I love to browse in the library.",
+    "say": "",
+    "note": "It first meant to nibble leaves and twigs, as deer do.",
+    "themes": [
+     "computers",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dashboard",
+    "pos": "noun",
+    "def": "The panel in front of the driver of a car.",
+    "ex": "The clock on the dashboard is always wrong.",
+    "say": "",
+    "note": "It was first a board at the front of a carriage. It kept off the mud \"dashed\" up by the horses.",
+    "themes": [
+     "vehicles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pioneer",
+    "pos": "noun",
+    "def": "One of the first people to do something or to settle in a place.",
+    "ex": "She was a pioneer of women's hockey.",
+    "say": "py-uh-NEER",
+    "note": "From the French for foot soldier. Pioneers were soldiers who went ahead to dig and to clear the road.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rehearse",
+    "pos": "verb",
+    "def": "To practise a play or a song before you perform it.",
+    "ex": "We rehearse every day after school.",
+    "say": "rih-HURSS",
+    "note": "It first meant to go over the ground again with a harrow (a big rake pulled by horses).",
+    "themes": [
+     "theatre",
+     "farm"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ballot",
+    "pos": "noun",
+    "def": "A paper on which you mark your vote.",
+    "ex": "Fold your ballot and put it in the box.",
+    "say": "BAL-ut",
+    "note": "From the Italian for \"little ball\". People once voted by dropping a small ball into a box.",
+    "themes": [
+     "government"
+    ],
+    "g": 4
+   },
+   {
+    "w": "arena",
+    "pos": "noun",
+    "def": "A big building with seats around a rink or a stage.",
+    "ex": "Our town's arena is full on hockey nights.",
+    "say": "uh-REE-nuh",
+    "note": "From the Latin for sand, which covered the floor of the Roman arenas.",
+    "themes": [
+     "sports",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stadium",
+    "pos": "noun",
+    "def": "A big sports field with rows of seats all around.",
+    "ex": "Forty thousand people sang in the stadium.",
+    "say": "STAY-dee-um",
+    "note": "For the Greeks, a stadion was a length of about 185 metres, and also a race of that length.",
+    "themes": [
+     "sports",
+     "measurement"
+    ],
+    "g": 4
+   },
+   {
+    "w": "orchestra",
+    "pos": "noun",
+    "def": "A large group of musicians who play together, with strings, winds and drums.",
+    "ex": "The orchestra tuned up before the concert.",
+    "say": "OR-kih-struh",
+    "note": "From the Greek for dancing place: the space in front of the stage where the chorus danced.",
+    "themes": [
+     "music",
+     "theatre"
+    ],
+    "g": 4
+   },
+   {
+    "w": "virus",
+    "pos": "noun",
+    "def": "A tiny thing that gets into cells and can make you ill, such as a cold; also, a harmful computer program.",
+    "ex": "A virus gave the whole class a cold.",
+    "say": "VY-rus",
+    "note": "In Latin it meant poison or slime.",
+    "themes": [
+     "health",
+     "computers"
+    ],
+    "g": 4
    }
   ],
   "expert": [
@@ -517,7 +1820,8 @@
     "note": "From Latin for standing out from the flock. In the 1500s it meant outstandingly good.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "artificial",
@@ -525,10 +1829,11 @@
     "def": "Made by people, not by nature; not real.",
     "ex": "The rink is lit by artificial light.",
     "say": "ar-tih-FISH-ul",
-    "note": "In the 1600s it was praise: skilfully made. A famous story, probably made up, says a king called St Paul's Cathedral \"amusing, awful and artificial\", meaning delightful, awe-inspiring and skilful.",
+    "note": "In the 1600s it was praise: skilfully made. A famous story, probably made up, says a king called St. Paul's Cathedral \"amusing, awful and artificial\", meaning delightful, awe-inspiring and skilful.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "counterfeit",
@@ -539,18 +1844,20 @@
     "note": "In the Middle Ages it could simply mean a copy or likeness, with no cheating meant.",
     "themes": [
      "money"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "garble",
     "pos": "verb",
     "def": "To mix up words or facts so they become confusing.",
-    "ex": "The bad phone line garbled her message.",
+    "ex": "A bad phone line can garble a message.",
     "say": "GAR-bul",
     "note": "It first meant to sift or sort, picking the best spices out of a sack.",
     "themes": [
      "talking"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "sophisticated",
@@ -561,7 +1868,8 @@
     "note": "In the 1600s it meant spoiled by mixing in something cheaper.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "enthusiasm",
@@ -569,10 +1877,11 @@
     "def": "Great eagerness and interest.",
     "ex": "She played with enthusiasm.",
     "say": "en-THOO-zee-az-um",
-    "note": "From Greek for having a god inside you. In the 1600s it was often an insult for too much religious excitement.",
+    "note": "From the Greek for having a god inside you. In the 1600s it was often an insult for people who were too excited about religion.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "meticulous",
@@ -583,18 +1892,20 @@
     "note": "From Latin metus, fear. In the 1500s it meant timid or fearful.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "officious",
     "pos": "adjective",
-    "def": "Too eager to give orders or interfere.",
+    "def": "Too eager to give orders or to meddle (get involved where you are not wanted).",
     "ex": "The officious hall monitor checked every pass twice.",
     "say": "uh-FISH-us",
     "note": "In the 1500s it meant helpful and dutiful.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "prestigious",
@@ -602,22 +1913,24 @@
     "def": "Highly respected and admired.",
     "ex": "She won a prestigious science prize.",
     "say": "preh-STIJ-us",
-    "note": "From Latin praestigiae, conjuring tricks. It once meant tricky or deceptive.",
+    "note": "From the Latin for a magician's tricks. It once meant full of trickery.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "explode",
     "pos": "verb",
     "def": "To burst apart with a loud bang.",
-    "ex": "The popcorn kernels exploded in the pot.",
+    "ex": "Popcorn kernels explode in a hot pot.",
     "say": "",
-    "note": "From Latin for to clap or hiss an actor off the stage.",
+    "note": "It once meant to drive an actor off the stage with loud claps and boos. It comes from the Latin for clap.",
     "themes": [
      "science",
      "theatre"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "harbinger",
@@ -625,10 +1938,11 @@
     "def": "A sign of something to come.",
     "ex": "The first robin is a harbinger of spring.",
     "say": "HAR-bin-jer",
-    "note": "A harbinger was once a person who rode ahead to find lodgings for an army or a royal party.",
+    "note": "A harbinger was once a person who rode ahead to find lodgings (a place to sleep) for an army or a royal party.",
     "themes": [
      "old jobs"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "myriad",
@@ -639,7 +1953,8 @@
     "note": "In Greek it meant exactly ten thousand.",
     "themes": [
      "numbers"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sinister",
@@ -647,10 +1962,11 @@
     "def": "Seeming evil or threatening.",
     "ex": "A sinister laugh echoed down the hall.",
     "say": "SIN-is-ter",
-    "note": "In Latin it simply meant left, as in the left hand. In heraldry it still means the left side of a shield.",
+    "note": "In Latin it simply meant left, as in the left hand. On a coat of arms (the painted shield of a noble family), sinister still means the left side for the person holding it.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "candidate",
@@ -658,10 +1974,11 @@
     "def": "A person who is trying to be chosen, for a job or in an election.",
     "ex": "Each candidate gave a speech in the gym.",
     "say": "",
-    "note": "From Latin candidatus, dressed in white. Romans seeking office wore white togas.",
+    "note": "From the Latin for \"dressed in white\". Romans who wanted to be elected wore white togas (long, loose robes).",
     "themes": [
      "government"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "gossip",
@@ -673,18 +1990,20 @@
     "themes": [
      "talking",
      "people"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "travel",
     "pos": "verb",
     "def": "To go on a trip from one place to another.",
-    "ex": "We travelled to Halifax by train.",
+    "ex": "Next summer we will travel to Halifax by train.",
     "say": "",
     "note": "It comes from travail, hard work. Long ago, journeys were very hard work.",
     "themes": [
      "movement"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "magazine",
@@ -695,7 +2014,8 @@
     "note": "From Arabic makhazin, storehouses. It first meant a storehouse, then a storehouse of reading.",
     "themes": [
      "reading"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "quarantine",
@@ -703,11 +2023,12 @@
     "def": "A time kept apart from others to stop a disease from spreading.",
     "ex": "The new fish stayed in quarantine for a week.",
     "say": "KWOR-un-teen",
-    "note": "From Italian quaranta giorni, forty days. Ships arriving at Venice had to wait forty days.",
+    "note": "From the Italian for forty days. In the 1300s and 1400s, ships that might carry the plague (a deadly sickness) had to wait outside Venice for that long.",
     "themes": [
      "health",
      "numbers"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "sly",
@@ -718,7 +2039,8 @@
     "note": "From an old Norse word meaning skilful or wise.",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "anecdote",
@@ -729,7 +2051,8 @@
     "note": "From Greek for not published. It first meant secret history.",
     "themes": [
      "stories"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "nostalgia",
@@ -737,10 +2060,11 @@
     "def": "A warm, wistful longing for the past.",
     "ex": "Old cartoons fill my dad with nostalgia.",
     "say": "nos-TAL-juh",
-    "note": "Coined in 1688 for a homesickness so strong doctors thought it was an illness.",
+    "note": "A Swiss medical student made the word in 1688 for homesickness so strong that doctors thought it was an illness.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "trivial",
@@ -748,10 +2072,11 @@
     "def": "Small and unimportant.",
     "ex": "Don't fuss over trivial details.",
     "say": "TRIV-ee-ul",
-    "note": "From Latin trivium, a place where three roads meet, where people chatted about everyday things.",
+    "note": "From the Latin for a place where three roads meet: a place for ordinary, everyday talk.",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "pedagogue",
@@ -759,11 +2084,12 @@
     "def": "A teacher, often a strict or fussy one.",
     "ex": "The old pedagogue made us recite poems.",
     "say": "PED-uh-gog",
-    "note": "In ancient Greece, a paidagogos was a servant who walked children to school.",
+    "note": "In ancient Greece, a paidagogos was an enslaved man who walked the children of the house to school.",
     "themes": [
      "school",
      "old jobs"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "gay",
@@ -774,7 +2100,766 @@
     "note": "For hundreds of years it meant cheerful and bright, as in the carol line \"Don we now our gay apparel.\" Its main meaning today took over during the 1900s.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "fan",
+    "pos": "noun",
+    "def": "A person who loves a team, a singer or a show.",
+    "ex": "I have been a Raptors fan since I was four.",
+    "say": "",
+    "note": "Probably short for fanatic, which came from the Latin for someone made wild by a god.",
+    "themes": [
+     "sports",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "buff",
+    "pos": "noun",
+    "def": "A person who knows a lot about one subject and loves it.",
+    "ex": "My sister is a train buff.",
+    "say": "",
+    "note": "Buff was a yellow leather. Volunteer firefighters in New York wore coats of that colour, so people who loved to watch fires were called buffs.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "knave",
+    "pos": "noun",
+    "def": "A dishonest man (old).",
+    "ex": "The knave stole the queen's tarts.",
+    "say": "NAYV",
+    "note": "In Old English, cnafa meant simply a boy.",
+    "themes": [
+     "people",
+     "Old English"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hazard",
+    "pos": "noun",
+    "def": "Something that could hurt you.",
+    "ex": "A wet floor is a hazard.",
+    "say": "HAZ-erd",
+    "note": "Hazard was first a game played with dice.",
+    "themes": [
+     "games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jeopardy",
+    "pos": "noun",
+    "def": "Danger of loss or harm.",
+    "ex": "The storm put the whole harvest in jeopardy.",
+    "say": "JEP-er-dee",
+    "note": "From the Old French for \"divided game\", such as a chess problem that either side could win.",
+    "themes": [
+     "games"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fee",
+    "pos": "noun",
+    "def": "Money that you pay for a service or to join something.",
+    "ex": "The fee for the pottery class is fifty dollars.",
+    "say": "",
+    "note": "In Old English it meant cattle, which people used like money.",
+    "themes": [
+     "money",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "salary",
+    "pos": "noun",
+    "def": "Fixed pay for a job, usually given every month.",
+    "ex": "Her new job has a better salary.",
+    "say": "SAL-uh-ree",
+    "note": "From a Latin word linked with salt. Many people say that Roman soldiers were paid in salt, but there is no proof.",
+    "themes": [
+     "money"
+    ],
+    "g": 5
+   },
+   {
+    "w": "heckle",
+    "pos": "verb",
+    "def": "To shout rude remarks at a speaker or performer.",
+    "ex": "It is mean to heckle a new comedian.",
+    "say": "",
+    "note": "A heckle was a comb with sharp teeth for flax (the plant that gives linen thread). In Scotland, asking hard questions was like combing.",
+    "themes": [
+     "farm",
+     "behaviour"
+    ],
+    "g": 5
+   },
+   {
+    "w": "humour",
+    "pos": "noun",
+    "def": "The quality of being funny.",
+    "ex": "Her stories are full of humour.",
+    "say": "HYOO-mer",
+    "note": "It first meant a liquid. Doctors once thought four liquids in the body decided your mood.",
+    "themes": [
+     "feelings",
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vaccine",
+    "pos": "noun",
+    "def": "A medicine that teaches your body to fight a disease.",
+    "ex": "The nurse gave me the flu vaccine.",
+    "say": "vak-SEEN",
+    "note": "From the Latin for cow. In 1796 Edward Jenner used cowpox, a mild sickness of cows, to protect people from deadly smallpox.",
+    "themes": [
+     "health",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nausea",
+    "pos": "noun",
+    "def": "The feeling that you are about to throw up.",
+    "ex": "Winding roads give me nausea.",
+    "say": "NAW-zee-uh",
+    "note": "From the Greek for ship: it first meant seasickness.",
+    "themes": [
+     "health",
+     "sea"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cancel",
+    "pos": "verb",
+    "def": "To call off a plan.",
+    "ex": "They had to cancel the picnic because of the rain.",
+    "say": "",
+    "note": "From the Latin for lattice (crossed bars). It first meant to cross out writing with lines like bars.",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rubric",
+    "pos": "noun",
+    "def": "A chart that shows how work will be marked.",
+    "ex": "The rubric says that spelling counts.",
+    "say": "ROO-brik",
+    "note": "From the Latin for red. In old books, titles and instructions were written in red ink.",
+    "themes": [
+     "school",
+     "colours"
+    ],
+    "g": 5
+   },
+   {
+    "w": "legend",
+    "pos": "noun",
+    "def": "An old story that many people know, but that may not be true.",
+    "ex": "The legend says that a giant shaped the island.",
+    "say": "LEJ-und",
+    "note": "From the Latin for \"things to be read\". It was first the story of a saint's life.",
+    "themes": [
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "amateur",
+    "pos": "noun",
+    "def": "A person who does something for love, not for money.",
+    "ex": "The astronomer who found the comet was an amateur.",
+    "say": "AM-uh-ter",
+    "note": "From the French for lover.",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pedigree",
+    "pos": "noun",
+    "def": "A list of the parents, grandparents and earlier family of an animal or a person.",
+    "ex": "Our mutt has no pedigree, but we love her.",
+    "say": "PED-ih-gree",
+    "note": "From the French for \"crane's foot\", because the lines of a family tree look like a bird's toes.",
+    "themes": [
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bureau",
+    "pos": "noun",
+    "def": "An office; also, a chest of drawers.",
+    "ex": "She works for a news bureau in Ottawa.",
+    "say": "BYOOR-oh",
+    "note": "From the French for a rough brown cloth. The cloth covered desks, so the name moved to the desk, and then to the office.",
+    "themes": [
+     "home",
+     "jobs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "budget",
+    "pos": "noun",
+    "def": "A plan for how to spend money.",
+    "ex": "Our budget for the party is forty dollars.",
+    "say": "BUJ-it",
+    "note": "From the French for \"little leather bag\".",
+    "themes": [
+     "money"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rival",
+    "pos": "noun",
+    "def": "A person or team that competes with another.",
+    "ex": "Our rival from across the lake won the canoe race.",
+    "say": "RY-vul",
+    "note": "From the Latin for someone who uses the same stream as you do.",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cemetery",
+    "pos": "noun",
+    "def": "A place where dead people are buried.",
+    "ex": "We put flowers on Grandma's grave in the cemetery.",
+    "say": "SEM-uh-tair-ee",
+    "note": "From the Greek for sleeping place.",
+    "themes": [
+     "places"
+    ],
+    "g": 5
+   },
+   {
+    "w": "satellite",
+    "pos": "noun",
+    "def": "A moon or a machine that circles a planet.",
+    "ex": "A satellite takes pictures of the clouds.",
+    "say": "SAT-uh-lite",
+    "note": "In Latin it meant a bodyguard or a servant who followed a great man.",
+    "themes": [
+     "space"
+    ],
+    "g": 5
+   },
+   {
+    "w": "constable",
+    "pos": "noun",
+    "def": "A police officer.",
+    "ex": "The constable helped the ducks cross the road.",
+    "say": "KON-stuh-bul",
+    "note": "From the Latin for \"count of the stable\", a nobleman in charge of the king's horses.",
+    "themes": [
+     "jobs",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "marshal",
+    "pos": "noun",
+    "def": "A person in charge at a parade or a race; in some places, an officer of the law.",
+    "ex": "The marshal waved a flag to start the parade.",
+    "say": "MAR-shul",
+    "note": "From an old Germanic word for \"horse servant\".",
+    "themes": [
+     "jobs",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "minister",
+    "pos": "noun",
+    "def": "A person in charge of a part of the government; also, a member of the clergy.",
+    "ex": "The minister of health visited our clinic.",
+    "say": "",
+    "note": "In Latin it meant a servant.",
+    "themes": [
+     "government"
+    ],
+    "g": 5
+   },
+   {
+    "w": "debate",
+    "pos": "noun",
+    "def": "A talk in which two sides give reasons for and against.",
+    "ex": "Our debate was about homework.",
+    "say": "dih-BAYT",
+    "note": "From the Old French for \"to beat\". It once meant a real fight.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "syllable",
+    "pos": "noun",
+    "def": "A beat in a word.",
+    "ex": "The word \"banana\" has three beats, so it has more than one syllable.",
+    "say": "SIL-uh-bul",
+    "note": "From the Greek for \"held together\": letters that are said together.",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spam",
+    "pos": "noun",
+    "def": "Junk messages sent to a great many people.",
+    "ex": "My inbox was full of spam.",
+    "say": "",
+    "note": "Spam is a brand of canned meat from 1937. In a funny 1970 TV sketch by Monty Python, the word drowns out all other talk.",
+    "themes": [
+     "computers",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cursor",
+    "pos": "noun",
+    "def": "The blinking mark that shows where you are on a screen.",
+    "ex": "Move the cursor to the end of the line.",
+    "say": "KUR-ser",
+    "note": "In Latin it meant a runner.",
+    "themes": [
+     "computers"
+    ],
+    "g": 5
+   },
+   {
+    "w": "avatar",
+    "pos": "noun",
+    "def": "A picture or figure that stands for you in a game or online.",
+    "ex": "My avatar has blue hair and wings.",
+    "say": "AV-uh-tar",
+    "note": "From the Sanskrit (an old language of India) for \"coming down\". In the Hindu religion, it is the form a god takes on Earth.",
+    "themes": [
+     "computers"
+    ],
+    "g": 5
+   },
+   {
+    "w": "robot",
+    "pos": "noun",
+    "def": "A machine that can do jobs by itself.",
+    "ex": "The robot swept the floor.",
+    "say": "",
+    "note": "From the Czech for forced labour. In a 1920 play by Karel Capek, the robots were made-up workers who looked just like people.",
+    "themes": [
+     "machines",
+     "theatre"
+    ],
+    "g": 6
+   },
+   {
+    "w": "aftermath",
+    "pos": "noun",
+    "def": "What follows a bad event.",
+    "ex": "In the aftermath of the storm, neighbours shared food and candles.",
+    "say": "AF-ter-math",
+    "note": "It first meant \"after-mowing\": the new grass that grows once the hay is cut.",
+    "themes": [
+     "farm"
+    ],
+    "g": 6
+   },
+   {
+    "w": "backlog",
+    "pos": "noun",
+    "def": "A pile of work that has not been done yet.",
+    "ex": "The post office has a backlog of parcels.",
+    "say": "",
+    "note": "It was first a large log at the back of a fire, which kept it burning.",
+    "themes": [
+     "home"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shrewd",
+    "pos": "adjective",
+    "def": "Clever at judging people and making good choices.",
+    "ex": "The shrewd shopper waited for the sale.",
+    "say": "",
+    "note": "In the Middle Ages it meant wicked.",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "snob",
+    "pos": "noun",
+    "def": "A person who thinks they are better than people with less money or other tastes.",
+    "ex": "Don't be a snob about store-brand cookies.",
+    "say": "",
+    "note": "In the 1780s, a snob was a shoemaker. At Cambridge, students used it for the people of the town.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hectic",
+    "pos": "adjective",
+    "def": "Very busy and rushed.",
+    "ex": "The last week of school is always hectic.",
+    "say": "HEK-tik",
+    "note": "It first described the fever and red cheeks of people with a lung disease.",
+    "themes": [
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hypocrite",
+    "pos": "noun",
+    "def": "A person who says one thing and does another.",
+    "ex": "He tells us not to shout, but he shouts, so he is a hypocrite.",
+    "say": "HIP-uh-krit",
+    "note": "From the Greek for an actor on a stage.",
+    "themes": [
+     "theatre",
+     "behaviour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "melancholy",
+    "pos": "noun",
+    "def": "A deep, quiet sadness.",
+    "ex": "The empty beach filled her with melancholy.",
+    "say": "MEL-un-kol-ee",
+    "note": "From the Greek for \"black bile\", a liquid that doctors once thought made people sad.",
+    "themes": [
+     "feelings",
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "barbarian",
+    "pos": "noun",
+    "def": "A rough person without manners.",
+    "ex": "He ate like a barbarian, with both hands.",
+    "say": "bar-BAIR-ee-un",
+    "note": "The Greeks used it for anyone who did not speak Greek. To them, other languages sounded like \"bar-bar\".",
+    "themes": [
+     "people",
+     "languages"
+    ],
+    "g": 6
+   },
+   {
+    "w": "obnoxious",
+    "pos": "adjective",
+    "def": "Very unpleasant and annoying.",
+    "ex": "The obnoxious ringtone went off three times during the film.",
+    "say": "ob-NOK-shus",
+    "note": "In the 1500s it meant open to harm.",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ambition",
+    "pos": "noun",
+    "def": "A strong wish to succeed.",
+    "ex": "Her ambition is to walk on Mars.",
+    "say": "am-BISH-un",
+    "note": "From the Latin for \"going around\". Romans who wanted to be elected walked around asking for votes.",
+    "themes": [
+     "government"
+    ],
+    "g": 6
+   },
+   {
+    "w": "freelance",
+    "pos": "adjective",
+    "def": "Working for many different customers, not for one boss.",
+    "ex": "My mother is a freelance photographer.",
+    "say": "",
+    "note": "A free lance was a knight whose lance (long spear) was free for anyone to hire. Walter Scott used the words in his novel Ivanhoe (1819).",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "undertaker",
+    "pos": "noun",
+    "def": "A person whose job is to arrange funerals.",
+    "ex": "The undertaker spoke kindly to the family.",
+    "say": "UN-der-tay-ker",
+    "note": "It first meant anyone who took on a job.",
+    "themes": [
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bonfire",
+    "pos": "noun",
+    "def": "A big outdoor fire.",
+    "ex": "We sang around the bonfire on the beach.",
+    "say": "",
+    "note": "It was once bone-fire: a fire in which people burned old animal bones.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hearse",
+    "pos": "noun",
+    "def": "A car that carries a coffin to a funeral.",
+    "ex": "The hearse drove slowly past the school.",
+    "say": "HURSS",
+    "note": "From the French for a large rake used by farmers. A frame of candles over a coffin looked like one, and the name moved to the carriage.",
+    "themes": [
+     "history",
+     "farm"
+    ],
+    "g": 7
+   },
+   {
+    "w": "syllabus",
+    "pos": "noun",
+    "def": "A list of what a course will cover.",
+    "ex": "The syllabus says that we read three plays.",
+    "say": "SIL-uh-bus",
+    "note": "It began as a mistake: someone misread a Greek word for the label on a scroll.",
+    "themes": [
+     "school"
+    ],
+    "g": 8
+   },
+   {
+    "w": "candid",
+    "pos": "adjective",
+    "def": "Honest and open.",
+    "ex": "She gave me a candid opinion of my haircut.",
+    "say": "KAN-did",
+    "note": "From the Latin for white. Then it meant pure, and then honest.",
+    "themes": [
+     "behaviour",
+     "colours"
+    ],
+    "g": 7
+   },
+   {
+    "w": "notorious",
+    "pos": "adjective",
+    "def": "Famous for something bad.",
+    "ex": "The bridge is notorious for its potholes.",
+    "say": "noh-TOR-ee-us",
+    "note": "It first meant only well known.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "pompous",
+    "pos": "adjective",
+    "def": "Acting too important.",
+    "ex": "The pompous mayor would not carry his own umbrella.",
+    "say": "POM-pus",
+    "note": "It once meant splendid, full of pomp (grand show).",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ordeal",
+    "pos": "noun",
+    "def": "A very hard and painful experience.",
+    "ex": "Being lost in the woods overnight was an ordeal.",
+    "say": "or-DEEL",
+    "note": "In early England, an ordeal was a trial by fire or water. People believed that God would protect a person who told the truth.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ostracize",
+    "pos": "verb",
+    "def": "To shut someone out of a group on purpose.",
+    "ex": "They promised never to ostracize a new student again.",
+    "say": "OSS-truh-size",
+    "note": "In ancient Athens, people could vote to send a man away for ten years. They scratched his name on an ostrakon, a piece of broken pottery.",
+    "themes": [
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quell",
+    "pos": "verb",
+    "def": "To put an end to something, such as a fear or a riot.",
+    "ex": "The pilot's calm voice helped to quell our fears.",
+    "say": "",
+    "note": "In Old English it meant to kill.",
+    "themes": [
+     "history",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mortify",
+    "pos": "verb",
+    "def": "To make someone feel very ashamed.",
+    "ex": "It would mortify me to call the teacher \"Mom\" again.",
+    "say": "MOR-tih-fy",
+    "note": "From the Latin for \"to put to death\". People still say \"I nearly died of shame\".",
+    "themes": [
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "starve",
+    "pos": "verb",
+    "def": "To be very ill or die because there is no food.",
+    "ex": "Birds can starve in a long, icy winter.",
+    "say": "",
+    "note": "In Old English it meant to die in any way. In parts of England, to starve can still mean to be very cold.",
+    "themes": [
+     "history",
+     "Old English"
+    ],
+    "g": 7
+   },
+   {
+    "w": "propaganda",
+    "pos": "noun",
+    "def": "Information, often twisted, that is spread to make people believe something.",
+    "ex": "The poster was wartime propaganda.",
+    "say": "prop-uh-GAN-duh",
+    "note": "From the Latin name of a group set up by the Pope in 1622 to spread the Catholic faith.",
+    "themes": [
+     "government"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sanctimonious",
+    "pos": "adjective",
+    "def": "Acting as if you are better and more moral (good) than everybody else.",
+    "ex": "He gave us a sanctimonious speech about sharing and then kept the last cookie.",
+    "say": "sank-tih-MOH-nee-us",
+    "note": "It once meant truly holy.",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 8
+   },
+   {
+    "w": "specious",
+    "pos": "adjective",
+    "def": "Seeming right or true, but really false.",
+    "ex": "His specious argument fooled us for a minute.",
+    "say": "SPEE-shus",
+    "note": "In the Middle Ages it meant beautiful.",
+    "themes": [
+     "talking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "decimate",
+    "pos": "verb",
+    "def": "To destroy a large part of something.",
+    "ex": "A new disease could decimate the herd.",
+    "say": "DESS-ih-mayt",
+    "note": "From the Latin for a tenth. Roman generals could punish a rebellious unit by killing one man in every ten.",
+    "themes": [
+     "history",
+     "numbers"
+    ],
+    "g": 7
+   },
+   {
+    "w": "deadline",
+    "pos": "noun",
+    "def": "The time by which something must be done.",
+    "ex": "The deadline for the essay is Friday.",
+    "say": "",
+    "note": "In prison camps of the American Civil War, it was a line inside the fence. Guards could shoot any prisoner who crossed it. Today's meaning, from the early 1900s, probably comes from that.",
+    "themes": [
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "assassin",
+    "pos": "noun",
+    "def": "A person who murders someone important, for money or for a cause.",
+    "ex": "The assassin was caught before he reached the king.",
+    "say": "uh-SASS-in",
+    "note": "From the Arabic for \"users of hashish\" (a drug made from cannabis), the name that enemies gave to a Muslim group in Persia and Syria around 1100. The drug story is probably false.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "bootleg",
+    "pos": "adjective",
+    "def": "Made or sold illegally, first of alcohol and later of music and films.",
+    "ex": "He sold bootleg whisky across the border in the 1920s.",
+    "say": "",
+    "note": "A bootleg is the top part of a tall boot. Smugglers hid their goods there.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "addict",
+    "pos": "noun",
+    "def": "A person who cannot stop using a drug.",
+    "ex": "The clinic helps each addict to get well.",
+    "say": "AD-ikt",
+    "note": "In ancient Rome, a person who was addictus had been handed over by a judge to someone he owed money to.",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
    }
   ],
   "treasure": [
@@ -784,10 +2869,11 @@
     "def": "A thick, dark syrup; molasses.",
     "ex": "Treacle tart is a sticky English dessert.",
     "say": "TREE-kul",
-    "note": "From Greek theriake, a medicine against snakebites. Syrup was used to make the medicine taste better.",
+    "note": "From the Greek for a medicine against the bites of wild animals. Syrup was used to make the medicine taste better.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "glamour",
@@ -798,7 +2884,8 @@
     "note": "A Scottish form of the word grammar. It once meant a magic spell, because learned people were thought to know magic.",
     "themes": [
      "magic"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lumber",
@@ -806,11 +2893,12 @@
     "def": "Wood that has been sawn into boards.",
     "ex": "We bought lumber to build a treehouse.",
     "say": "",
-    "note": "In England it meant old junk stored away, probably from Lombard pawnshops. In North America, from the 1600s, it came to mean cut wood.",
+    "note": "In England it meant old junk stored away, perhaps from the shops of the Lombards, who lent money and kept people's goods. In North America, from the 1600s, it came to mean cut wood.",
     "themes": [
      "Canadian",
      "building"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "jovial",
@@ -822,7 +2910,8 @@
     "themes": [
      "stars and planets",
      "feelings"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "mercurial",
@@ -830,11 +2919,12 @@
     "def": "Changing moods quickly and often.",
     "ex": "Our mercurial cat purrs, then hisses.",
     "say": "mer-KYOOR-ee-ul",
-    "note": "From the quick god and planet Mercury.",
+    "note": "From Mercury, the quick messenger god of the Romans and the planet named after him.",
     "themes": [
      "stars and planets",
      "feelings"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "saturnine",
@@ -846,7 +2936,8 @@
     "themes": [
      "stars and planets",
      "feelings"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "disaster",
@@ -857,7 +2948,8 @@
     "note": "From Italian for bad star. People once blamed bad luck on the stars.",
     "themes": [
      "stars and planets"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "influence",
@@ -868,7 +2960,8 @@
     "note": "It first meant an invisible fluid thought to flow from the stars into people.",
     "themes": [
      "stars and planets"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "nightmare",
@@ -876,11 +2969,12 @@
     "def": "A frightening dream.",
     "ex": "I had a nightmare about a giant spider.",
     "say": "",
-    "note": "The mare was not a horse but a goblin that was said to sit on sleepers' chests.",
+    "note": "The mare was not a horse but an evil spirit that was said to sit on sleepers' chests.",
     "themes": [
      "sleep",
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tabby",
@@ -888,11 +2982,12 @@
     "def": "A cat with a striped coat.",
     "ex": "Our tabby sleeps in the sun.",
     "say": "",
-    "note": "Tabby first meant a striped silk cloth from a part of Baghdad called al-Attabiyya.",
+    "note": "Tabby first meant a striped silk cloth, named after al-Attabiyya, a part of Baghdad where such cloth was made.",
     "themes": [
      "animals",
      "cloth"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "noon",
@@ -903,18 +2998,20 @@
     "note": "From Latin nona hora, the ninth hour after sunrise, about 3 p.m. Over time noon moved to midday.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "doom",
     "pos": "noun",
     "def": "A terrible fate that cannot be avoided.",
-    "ex": "The heroes thought the ship was doomed.",
+    "ex": "The sailors thought the storm would be their doom.",
     "say": "",
     "note": "In Old English, dom meant a judgment or a law.",
     "themes": [
      "stories"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "boor",
@@ -922,45 +3019,49 @@
     "def": "A rude, bad-mannered person.",
     "ex": "Only a boor talks during a movie.",
     "say": "BOOR",
-    "note": "From Dutch boer, a farmer.",
+    "note": "From the Dutch boer, a farmer.",
     "themes": [
      "people",
      "behaviour"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "churl",
     "pos": "noun",
-    "def": "A rude, grumpy person.",
+    "def": "A rude, bad-tempered person.",
     "ex": "The churl refused to say thank you.",
     "say": "CHURL",
     "note": "In Old English, ceorl meant an ordinary free man.",
     "themes": [
      "people",
      "behaviour"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "minion",
     "pos": "noun",
     "def": "A follower who does whatever a leader says.",
-    "ex": "The villain sent his minions after the hero.",
+    "ex": "The villain sent a minion to steal the map.",
     "say": "MIN-yun",
     "note": "From French mignon, darling or favourite.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "smirk",
     "pos": "verb",
     "def": "To smile in a smug or silly way.",
-    "ex": "He smirked when he won the round.",
+    "ex": "Try not to smirk when you win.",
     "say": "",
     "note": "In Old English, smearcian simply meant to smile.",
     "themes": [
      "faces"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "flour",
@@ -971,7 +3072,8 @@
     "note": "Flour and flower were once the same word: flour was the flower, or best part, of the wheat.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "corn",
@@ -983,7 +3085,8 @@
     "themes": [
      "food",
      "Canadian"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "awkward",
@@ -994,7 +3097,162 @@
     "note": "Awk meant turned the wrong way. Awkward first meant in the wrong direction.",
     "themes": [
      "movement"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "reek",
+    "pos": "verb",
+    "def": "To smell strongly and badly.",
+    "ex": "Those old running shoes reek.",
+    "say": "",
+    "note": "In Old English it meant to give off smoke. Edinburgh was once called \"Auld Reekie\" (Old Smoky).",
+    "themes": [
+     "five senses"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eerie",
+    "pos": "adjective",
+    "def": "Strange and a little frightening.",
+    "ex": "An eerie quiet fell over the forest.",
+    "say": "EER-ee",
+    "note": "It is a Scots word that first meant feeling afraid, not causing fear.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "giddy",
+    "pos": "adjective",
+    "def": "So excited that you feel light and silly; also, dizzy.",
+    "ex": "We were giddy after the roller coaster.",
+    "say": "GID-ee",
+    "note": "In Old English it meant mad, as if a spirit had hold of you.",
+    "themes": [
+     "feelings",
+     "Old English"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fret",
+    "pos": "verb",
+    "def": "To worry about something again and again.",
+    "ex": "Don't fret about the test; you know it all.",
+    "say": "",
+    "note": "In Old English it meant to eat up. A worry eats at you.",
+    "themes": [
+     "feelings",
+     "Old English"
+    ],
+    "g": 4
+   },
+   {
+    "w": "steward",
+    "pos": "noun",
+    "def": "A person who looks after a place, an event or passengers.",
+    "ex": "The steward showed us to our cabin on the ship.",
+    "say": "STOO-erd",
+    "note": "In Old English, a stigweard was the guard of a hall or house.",
+    "themes": [
+     "jobs",
+     "Old English"
+    ],
+    "g": 4
+   },
+   {
+    "w": "companion",
+    "pos": "noun",
+    "def": "Someone who spends time or travels with you.",
+    "ex": "Her dog was her only companion on the trail.",
+    "say": "kum-PAN-yun",
+    "note": "From the Latin for a person you share bread with.",
+    "themes": [
+     "people",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "carpet",
+    "pos": "noun",
+    "def": "A thick, soft covering for a floor.",
+    "ex": "We sat on the carpet and played cards.",
+    "say": "",
+    "note": "In the Middle Ages, carpets went on tables and beds. They were too good to walk on.",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ham",
+    "pos": "noun",
+    "def": "Meat from the back leg of a pig.",
+    "ex": "We had ham and pineapple.",
+    "say": "",
+    "note": "In Old English, ham was the back of a person's knee.",
+    "themes": [
+     "food",
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lewd",
+    "pos": "adjective",
+    "def": "Rude in a sexual way.",
+    "ex": "The bus driver told the man to stop his lewd jokes.",
+    "say": "LOOD",
+    "note": "In Old English it meant not of the clergy; then uneducated, then low, and last indecent.",
+    "themes": [
+     "behaviour"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "harlot",
+    "pos": "noun",
+    "def": "An old, unkind word for a woman who sells sex.",
+    "ex": "In the old play, the neighbours call her a harlot.",
+    "say": "HAR-lut",
+    "note": "About 800 years ago, a harlot was a male beggar or rascal.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "buxom",
+    "pos": "adjective",
+    "def": "Of a woman: having a full figure and large breasts.",
+    "ex": "The painter liked to show buxom goddesses.",
+    "say": "BUK-sum",
+    "note": "In the Middle Ages it meant obedient and easy to bend.",
+    "themes": [
+     "describing words",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "fizzle",
+    "pos": "verb",
+    "def": "To end in a weak, disappointing way.",
+    "ex": "We watched the damp fireworks fizzle.",
+    "say": "",
+    "note": "In the 1500s it meant to pass gas quietly.",
+    "themes": [
+     "sound"
+    ],
+    "g": 4
    }
   ]
  },
@@ -1003,7 +3261,8 @@
   "Oxford English Dictionary (online etymologies)",
   "Merriam-Webster online (etymologies and word histories)",
   "Webster's Revised Unabridged Dictionary (1913)",
-  "Chambers Dictionary of Etymology"
+  "Chambers Dictionary of Etymology",
+  "Wiktionary and the GNU Collaborative International Dictionary of English (Webster 1913), checked December 2026 for the added words"
  ],
- "notes": "Each definition gives today's meaning; the note gives the older meaning and roughly when it changed. Where a word history is only probable (lumber, cloud) or a famous story is likely made up (artificial), the note says so. No Phrontistery glossary covers this theme, so overlap is 0. Many words that changed meaning had a rude, cruel or unkind stage, so these were left out and logged: lewd, buxom, harlot (S, Removed); decimate, deadline, starve, quell, mortify, assassin (G, Removed); bonfire, hearse (G, Your call); hussy, bimbo, wench, cretin (O, Removed); spinster, lunatic (O, Your call); fizzle (B, Removed: its old meaning was crude); bootleg, addict (D, Removed); Gay was first left out (Your call), then put back by Dave (17 Dec 2026: \"put it back on\")."
+ "notes": "Each definition gives today's meaning; the note gives the older meaning and roughly when it changed. Where a word history is only probable or a famous story is likely made up (lumber, artificial, salary, assassin, fan), the note says so. No Phrontistery glossary covers this theme, so overlap is 0. Words about sex, drugs, killing or bodily functions are marked adult and appear only in the full version: decimate, deadline, assassin, bootleg, addict, lewd, harlot, buxom, fizzle. Everyday words with a hard old meaning (starve, quell, mortify, hearse, bonfire) are graded instead, with a calm note. Still left out: four insults for women or for people with disabilities (offensive), and spinster and lunatic (for Dave to decide). Gay was first left out, then put back by Dave (17 Dec 2026: \"put it back on\")."
 }
