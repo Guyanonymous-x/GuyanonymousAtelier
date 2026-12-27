@@ -3,7 +3,7 @@
  "title": "Colours, Plain to Fancy",
  "shelf": "B",
  "inspiredBy": "Phrontistery: Colours (for the idea of fancy and old colour words only)",
- "intro": "Red, blue and yellow are just the start. Here are everyday colours, then fancier ones like cerulean and vermilion, then the old pigments and dyes that painters and weavers made from rocks, roots and even tiny insects.",
+ "intro": "Red, blue and yellow are just the start. Here are everyday colours, colour names borrowed from fruit, birds and stones, words for spots, stripes and patches, and the old pigments and dyes that painters and weavers made from rocks, roots and even tiny insects.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "Canada"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "orange",
@@ -26,7 +27,8 @@
     "note": "The fruit gave the colour its name, not the other way round.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "yellow",
@@ -35,7 +37,8 @@
     "ex": "Dandelions are bright yellow.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "green",
@@ -46,7 +49,8 @@
     "note": "",
     "themes": [
      "plants"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "blue",
@@ -57,7 +61,8 @@
     "note": "",
     "themes": [
      "sky"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "purple",
@@ -66,7 +71,8 @@
     "ex": "Grapes can be green or purple.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "pink",
@@ -75,7 +81,8 @@
     "ex": "The cherry blossoms are pink.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "brown",
@@ -84,7 +91,8 @@
     "ex": "Our dog has soft brown fur.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "black",
@@ -93,7 +101,8 @@
     "ex": "The crow has shiny black feathers.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "white",
@@ -104,7 +113,8 @@
     "note": "",
     "themes": [
      "snow"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "grey",
@@ -115,7 +125,8 @@
     "note": "Canadian and British spelling.",
     "themes": [
      "weather"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "gold",
@@ -126,7 +137,8 @@
     "note": "",
     "themes": [
      "metals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "silver",
@@ -137,7 +149,8 @@
     "note": "",
     "themes": [
      "metals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "rainbow",
@@ -149,7 +162,8 @@
     "themes": [
      "weather",
      "shapes"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "colour",
@@ -158,7 +172,8 @@
     "ex": "Blue is my favourite colour.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "bright",
@@ -169,7 +184,8 @@
     "note": "",
     "themes": [
      "senses"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "dark",
@@ -178,7 +194,8 @@
     "ex": "His coat is dark blue.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "light",
@@ -187,7 +204,8 @@
     "ex": "The baby's room is light green.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "colourful",
@@ -196,7 +214,8 @@
     "ex": "The parrot was very colourful.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "mix",
@@ -207,7 +226,242 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "golden",
+    "pos": "adjective",
+    "def": "Shiny yellow, like gold or honey.",
+    "ex": "The wheat field was golden in the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "peach",
+    "pos": "adjective",
+    "def": "A soft mix of pink and orange, like the inside of a peach.",
+    "ex": "The morning sky was pale peach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rosy",
+    "pos": "adjective",
+    "def": "Pink, like a rose or a cold cheek.",
+    "ex": "Our cheeks were rosy after sledding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sky blue",
+    "pos": "adjective",
+    "def": "Light blue, like the sky on a sunny day.",
+    "ex": "Kofi painted the birdhouse sky blue.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lime green",
+    "pos": "adjective",
+    "def": "A bright yellow-green, like the skin of a lime.",
+    "ex": "You can't miss her lime green rubber boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hot pink",
+    "pos": "adjective",
+    "def": "A very bright, strong pink.",
+    "ex": "The flamingo float was hot pink.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "spotted",
+    "pos": "adjective",
+    "def": "Covered with round marks of another colour.",
+    "ex": "The spotted ladybug landed on my thumb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "patterns",
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "striped",
+    "pos": "adjective",
+    "def": "Marked with long bands of colour.",
+    "ex": "A zebra is striped black and white.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "patterns",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shiny",
+    "pos": "adjective",
+    "def": "Bright because light bounces off it.",
+    "ex": "The new coin was round and shiny.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "senses"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pale",
+    "pos": "adjective",
+    "def": "Very light, with only a little colour.",
+    "ex": "The winter sun looked pale.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "clear",
+    "pos": "adjective",
+    "def": "With no colour, so that you can see through it.",
+    "ex": "The water was so clear that we could count the fish.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "paint",
+    "pos": "noun",
+    "def": "Coloured liquid that you brush on paper, walls or wood.",
+    "ex": "Yuki dipped her brush in the blue paint.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crayon",
+    "pos": "noun",
+    "def": "A stick of coloured wax for drawing.",
+    "ex": "My green crayon broke in half.",
+    "say": "KRAY-on",
+    "note": "From French, where crayon means pencil.",
+    "themes": [
+     "art",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sparkly",
+    "pos": "adjective",
+    "def": "Shining with many tiny flashes of light.",
+    "ex": "Dad wore a sparkly hat on New Year's Eve.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "glow",
+    "pos": "verb",
+    "def": "To shine with a soft, steady light.",
+    "ex": "The stars on my ceiling glow in the dark.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "fade",
+    "pos": "verb",
+    "def": "To lose colour little by little.",
+    "ex": "Old jeans fade each time you wash them.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stain",
+    "pos": "noun",
+    "def": "A mark of colour that is hard to wash out.",
+    "ex": "The blueberries left a purple stain on my shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sandy",
+    "pos": "adjective",
+    "def": "Yellowish brown, like a beach.",
+    "ex": "The lion's sandy fur is hard to see in dry grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beach",
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "blond",
+    "pos": "adjective",
+    "def": "Pale yellow, said of hair or wood.",
+    "ex": "The desk was made of blond wood.",
+    "say": "",
+    "note": "From French. For a woman's hair it is often spelled blonde.",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "checkered",
+    "pos": "adjective",
+    "def": "Covered with squares in two colours, like a checkerboard.",
+    "ex": "We ate lunch on a checkered blanket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "patterns"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -221,18 +475,20 @@
     "themes": [
      "art",
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "secondary colours",
     "pos": "noun",
     "def": "Colours made by mixing two primary colours: orange, green and purple.",
-    "ex": "Green is a secondary colour made from blue and yellow.",
+    "ex": "Mix two paints at a time to make the secondary colours.",
     "say": "",
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "shade",
@@ -243,7 +499,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tint",
@@ -254,7 +511,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pastel",
@@ -265,7 +523,8 @@
     "note": "Also a stick of soft chalky colour for drawing.",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "beige",
@@ -274,7 +533,8 @@
     "ex": "The walls were painted plain beige.",
     "say": "BAYZH",
     "note": "From French; it first meant undyed wool.",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "tan",
@@ -283,7 +543,8 @@
     "ex": "He wore tan hiking boots.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "cream",
@@ -294,7 +555,8 @@
     "note": "",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "navy",
@@ -305,7 +567,8 @@
     "note": "Named after the dark blue uniforms of the British navy.",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "turquoise",
@@ -316,7 +579,8 @@
     "note": "Named after the turquoise stone. The name means Turkish stone in French.",
     "themes": [
      "rocks"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "teal",
@@ -327,7 +591,8 @@
     "note": "Named after the teal duck, which has a stripe of this colour on its head.",
     "themes": [
      "birds"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "maroon",
@@ -336,7 +601,8 @@
     "ex": "The team's jerseys are maroon and gold.",
     "say": "muh-ROON",
     "note": "From the French word for a chestnut.",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "crimson",
@@ -345,7 +611,8 @@
     "ex": "The maple leaves turned crimson in the fall.",
     "say": "KRIM-zun",
     "note": "The name comes from kermes, an insect that gave a red dye.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "scarlet",
@@ -353,10 +620,11 @@
     "def": "A bright red with a touch of orange.",
     "ex": "The Mounties wear scarlet tunics.",
     "say": "SKAR-lit",
-    "note": "The red serge jacket of the RCMP is often called the scarlet.",
+    "note": "The red serge (strong wool cloth) jacket of the RCMP is often called the scarlet.",
     "themes": [
      "Canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "violet",
@@ -367,7 +635,8 @@
     "note": "",
     "themes": [
      "plants"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "indigo",
@@ -378,7 +647,8 @@
     "note": "Named after a dye plant from India.",
     "themes": [
      "dyes"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lavender",
@@ -389,7 +659,8 @@
     "note": "",
     "themes": [
      "plants"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "olive",
@@ -400,7 +671,8 @@
     "note": "",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "coral",
@@ -411,7 +683,8 @@
     "note": "",
     "themes": [
      "sea"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "magenta",
@@ -419,8 +692,9 @@
     "def": "A bright purplish red.",
     "ex": "The printer ran out of magenta ink.",
     "say": "muh-JEN-tuh",
-    "note": "Named after a battle near Magenta, Italy, in 1859, the year the dye was made.",
-    "themes": []
+    "note": "The dye was new in 1859 and was named after Magenta, a town in Italy.",
+    "themes": [],
+    "g": 3
    },
    {
     "w": "hue",
@@ -429,7 +703,8 @@
     "ex": "The sky changed hue from pink to gold.",
     "say": "HYOO",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "neon",
@@ -440,7 +715,482 @@
     "note": "Neon is a gas that glows red-orange in signs.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "bronze",
+    "pos": "adjective",
+    "def": "A shiny yellowish brown, like the metal bronze.",
+    "ex": "The third-place medal was bronze.",
+    "say": "",
+    "note": "Bronze is copper mixed with tin.",
+    "themes": [
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "copper",
+    "pos": "adjective",
+    "def": "A shiny orange-brown, like a new copper pipe.",
+    "ex": "Her copper hair shone in the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "aqua",
+    "pos": "adjective",
+    "def": "A light blue-green, like shallow sea water.",
+    "ex": "The bottom of the pool is painted aqua.",
+    "say": "AK-wuh",
+    "note": "Latin for water.",
+    "themes": [
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mint green",
+    "pos": "adjective",
+    "def": "A pale, cool green.",
+    "ex": "The ice cream shop has mint green chairs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lilac",
+    "pos": "adjective",
+    "def": "A pale pinkish purple, like lilac blossoms.",
+    "ex": "She tied the gift with a lilac ribbon.",
+    "say": "LY-lak",
+    "note": "The name goes back through Arabic to a Persian word for bluish.",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mustard",
+    "pos": "adjective",
+    "def": "A dark, brownish yellow, like the sauce on a hot dog.",
+    "ex": "Grandpa found his old mustard cardigan.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "plum",
+    "pos": "adjective",
+    "def": "A dark reddish purple, like a ripe plum.",
+    "ex": "The theatre had soft plum curtains.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "salmon",
+    "pos": "adjective",
+    "def": "A pinkish orange, like the inside of a salmon.",
+    "ex": "The bathroom tiles were an odd salmon pink.",
+    "say": "SAM-un",
+    "note": "The l is silent.",
+    "themes": [
+     "food",
+     "fish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "apricot",
+    "pos": "adjective",
+    "def": "A soft yellowish orange, like the fruit.",
+    "ex": "Our apricot poodle looks like a small cloud at sunset.",
+    "say": "AP-rih-kot",
+    "note": "Some people say AY-prih-kot.",
+    "themes": [
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "rust",
+    "pos": "adjective",
+    "def": "A reddish brown, like old iron left in the rain.",
+    "ex": "The larch cones were a deep rust colour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ginger",
+    "pos": "adjective",
+    "def": "Orange-brown, said of hair or fur.",
+    "ex": "A ginger cat slept on the woodpile.",
+    "say": "JIN-jer",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hazel",
+    "pos": "adjective",
+    "def": "A mix of light brown and green, said of eyes.",
+    "ex": "Amir has hazel eyes like his mother's.",
+    "say": "HAY-zul",
+    "note": "Named after the brown shell of the hazelnut.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "chestnut",
+    "pos": "adjective",
+    "def": "A deep reddish brown, like a shiny chestnut.",
+    "ex": "She brushed the chestnut horse until it gleamed.",
+    "say": "CHES-nut",
+    "note": "The first t is silent.",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jet black",
+    "pos": "adjective",
+    "def": "As black as black can be.",
+    "ex": "The raven's feathers were jet black.",
+    "say": "",
+    "note": "Jet is a shiny black stone made from ancient wood.",
+    "themes": [
+     "rocks",
+     "birds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "charcoal",
+    "pos": "adjective",
+    "def": "A very dark grey, like burnt wood.",
+    "ex": "The storm clouds turned charcoal.",
+    "say": "CHAR-kohl",
+    "note": "Artists also draw with sticks of charcoal.",
+    "themes": [
+     "weather",
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "multicoloured",
+    "pos": "adjective",
+    "def": "Having many colours.",
+    "ex": "Kites with multicoloured tails filled the sky.",
+    "say": "",
+    "note": "Multi- comes from Latin for many.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "dye",
+    "pos": "noun",
+    "def": "Something that soaks in and gives cloth or hair a new colour.",
+    "ex": "We used beet juice as a pink dye for the eggs.",
+    "say": "DY",
+    "note": "Sounds just like die.",
+    "themes": [
+     "dyes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "blend",
+    "pos": "verb",
+    "def": "To mix colours so smoothly that you see no line between them.",
+    "ex": "Use your finger to blend the red chalk into the yellow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "colour wheel",
+    "pos": "noun",
+    "def": "A circle that shows the colours in order, with mixed colours between the ones that make them.",
+    "ex": "Orange sits between red and yellow on the colour wheel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "warm colours",
+    "pos": "noun",
+    "def": "Reds, oranges and yellows, which make us think of fire and sun.",
+    "ex": "She painted the desert in warm colours.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cool colours",
+    "pos": "noun",
+    "def": "Blues, greens and purples, which make us think of water and shade.",
+    "ex": "The ice cave was painted in cool colours.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "burgundy",
+    "pos": "adjective",
+    "def": "A deep, dark, purplish red.",
+    "ex": "The old library chairs were burgundy leather.",
+    "say": "BUR-gun-dee",
+    "note": "Named after Burgundy, a part of France known for its dark red grapes.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "fuchsia",
+    "pos": "adjective",
+    "def": "A strong purplish pink.",
+    "ex": "Priya wore a fuchsia sari to the party.",
+    "say": "FYOO-shuh",
+    "note": "Named after a flower, which was named after Leonhart Fuchs, a German plant expert.",
+    "themes": [
+     "plants",
+     "eponyms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "khaki",
+    "pos": "adjective",
+    "def": "A dull yellowish brown.",
+    "ex": "The park ranger wore khaki shorts.",
+    "say": "KAK-ee",
+    "note": "From a word for dusty in Urdu, a language of Pakistan and India.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ivory",
+    "pos": "adjective",
+    "def": "A creamy white, like an elephant's tusk.",
+    "ex": "The candles were ivory and gold.",
+    "say": "EYE-vuh-ree",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "amber",
+    "pos": "adjective",
+    "def": "A deep yellow-orange, like honey held up to the light.",
+    "ex": "The traffic light turned amber.",
+    "say": "",
+    "note": "Amber is hardened sap from ancient trees.",
+    "themes": [
+     "rocks"
+    ],
+    "g": 3
+   },
+   {
+    "w": "emerald green",
+    "pos": "adjective",
+    "def": "A bright, rich green, like the gem.",
+    "ex": "After the rain the hills of Ireland were emerald green.",
+    "say": "EM-er-uld",
+    "note": "",
+    "themes": [
+     "rocks"
+    ],
+    "g": 3
+   },
+   {
+    "w": "periwinkle",
+    "pos": "adjective",
+    "def": "A soft blue with a touch of purple, like the flower.",
+    "ex": "The front door was painted periwinkle.",
+    "say": "PAIR-ih-wing-kul",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sage green",
+    "pos": "adjective",
+    "def": "A soft greyish green, like the leaves of the herb sage.",
+    "ex": "They painted the kitchen sage green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "contrast",
+    "pos": "noun",
+    "def": "A big difference, such as light beside dark.",
+    "ex": "White letters on a black sign make a strong contrast.",
+    "say": "KON-trast",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "camouflage",
+    "pos": "noun",
+    "def": "Colours and patterns that help an animal or person blend in and hide.",
+    "ex": "The snowshoe hare's white coat is winter camouflage.",
+    "say": "KAM-uh-flahzh",
+    "note": "From French.",
+    "themes": [
+     "animals",
+     "snow"
+    ],
+    "g": 3
+   },
+   {
+    "w": "transparent",
+    "pos": "adjective",
+    "def": "Letting light through so that you can see clearly to the other side.",
+    "ex": "The window was so transparent that a bird bumped into it.",
+    "say": "trans-PAIR-unt",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "opaque",
+    "pos": "adjective",
+    "def": "Not letting any light through.",
+    "ex": "Close the opaque blinds and the room goes dark.",
+    "say": "oh-PAYK",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "colour-blind",
+    "pos": "adjective",
+    "def": "Not able to tell some colours apart, most often red and green.",
+    "ex": "My uncle is colour-blind, so he checks where the light is, not what colour it is.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tabby",
+    "pos": "noun",
+    "def": "A cat with dark stripes or swirls on its coat.",
+    "ex": "Our tabby has a letter M on its forehead.",
+    "say": "",
+    "note": "First a name for striped silk from Attabiy, a part of Baghdad.",
+    "themes": [
+     "animals",
+     "pets",
+     "patterns"
+    ],
+    "g": 1
+   },
+   {
+    "w": "calico",
+    "pos": "adjective",
+    "def": "White with patches of orange and black, said of a cat.",
+    "ex": "The calico kitten had one black ear.",
+    "say": "KAL-ih-koh",
+    "note": "Calico was first a printed cotton cloth, named after Calicut, a city in India.",
+    "themes": [
+     "animals",
+     "pets",
+     "patterns"
+    ],
+    "g": 2
+   },
+   {
+    "w": "piebald",
+    "pos": "adjective",
+    "def": "With large patches of two colours, usually black and white.",
+    "ex": "The piebald pony was easy to spot in the snow.",
+    "say": "PY-bawld",
+    "note": "From pie, an old name for the magpie, a black and white bird.",
+    "themes": [
+     "animals",
+     "patterns"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dappled",
+    "pos": "adjective",
+    "def": "Marked with spots of light and dark.",
+    "ex": "We rested in the dappled shade of a birch tree.",
+    "say": "DAP-uld",
+    "note": "",
+    "themes": [
+     "patterns",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "brindled",
+    "pos": "adjective",
+    "def": "Brown or grey with darker streaks.",
+    "ex": "A brindled dog trotted beside the cart.",
+    "say": "BRIN-duld",
+    "note": "",
+    "themes": [
+     "animals",
+     "patterns"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -453,7 +1203,8 @@
     "note": "From Latin caeruleus, dark blue.",
     "themes": [
      "sky"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "vermilion",
@@ -461,10 +1212,11 @@
     "def": "A brilliant red with a hint of orange.",
     "ex": "The temple gates were painted vermilion.",
     "say": "ver-MIL-yun",
-    "note": "The pigment was first made from the mineral cinnabar.",
+    "note": "The pigment (colour powder) was first made from cinnabar, a red mineral.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chartreuse",
@@ -472,76 +1224,83 @@
     "def": "A bright yellowish green.",
     "ex": "New spring leaves are almost chartreuse.",
     "say": "shar-TROOZ",
-    "note": "Named after the Grande Chartreuse, a monastery in the French Alps.",
-    "themes": []
+    "note": "Named after a green herb drink made by the monks of the Grande Chartreuse, high in the French Alps.",
+    "themes": [],
+    "g": 4
    },
    {
     "w": "ochre",
     "pos": "noun",
-    "def": "A natural earth pigment, yellow to reddish brown, and its colour.",
+    "def": "A natural earth pigment (colour powder for paint), yellow to reddish brown, and its colour.",
     "ex": "Ancient cave paintings were made with red and yellow ochre.",
     "say": "OH-ker",
     "note": "One of the oldest pigments people have used. Also spelled ocher.",
     "themes": [
      "pigments",
      "rocks"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sienna",
     "pos": "noun",
-    "def": "An earth pigment that is yellow-brown raw and reddish brown when burnt.",
+    "def": "An earth pigment (colour powder for paint) that is yellow-brown when raw and reddish brown when burnt.",
     "ex": "She painted the barn with burnt sienna.",
     "say": "see-EN-uh",
     "note": "Named after Siena, in Italy, where it was dug up.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "umber",
     "pos": "noun",
-    "def": "A dark brown earth pigment.",
+    "def": "A dark brown earth pigment (colour powder for paint).",
     "ex": "The artist shaded the tree trunk with raw umber.",
     "say": "UM-ber",
     "note": "Probably from Umbria, in Italy, or from Latin umbra, shadow.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ultramarine",
     "pos": "noun",
-    "def": "A deep, vivid blue pigment, first made from ground lapis lazuli.",
+    "def": "A deep, vivid blue pigment (colour powder for paint), first made from ground lapis lazuli (a dark blue stone).",
     "ex": "The robe in the painting was ultramarine.",
     "say": "ul-truh-muh-REEN",
     "note": "Latin for beyond the sea, since the stone came from far-off Afghanistan.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cobalt blue",
     "pos": "noun",
-    "def": "A strong, pure blue pigment made with the metal cobalt.",
+    "def": "A strong, pure blue pigment (colour powder for paint) made with the metal cobalt.",
     "ex": "The pottery was glazed cobalt blue.",
     "say": "KOH-bolt",
     "note": "",
     "themes": [
      "pigments",
      "metals"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "viridian",
     "pos": "noun",
-    "def": "A cool bluish green pigment.",
+    "def": "A cool bluish green pigment (colour powder for paint).",
     "ex": "He mixed viridian for the pine trees.",
     "say": "vih-RID-ee-un",
     "note": "From Latin viridis, green.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "taupe",
@@ -552,7 +1311,8 @@
     "note": "French for mole, after the colour of its fur.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mauve",
@@ -560,11 +1320,12 @@
     "def": "A pale purple.",
     "ex": "The bridesmaids wore mauve.",
     "say": "MOHV",
-    "note": "Named after the French word for the mallow flower. Mauveine, made in 1856, was one of the first man-made dyes.",
+    "note": "Named after the French word for the mallow, a purple wildflower. Mauveine, made in 1856, was one of the first man-made dyes.",
     "themes": [
      "dyes",
      "plants"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "saffron",
@@ -576,7 +1337,8 @@
     "themes": [
      "food",
      "plants"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "celadon",
@@ -587,18 +1349,20 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "spectrum",
     "pos": "noun",
     "def": "The band of colours made when light is split, as in a rainbow.",
-    "ex": "A prism spreads white light into a spectrum.",
+    "ex": "A prism (a clear block of glass) spreads white light into a spectrum.",
     "say": "SPEK-trum",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "complementary colours",
@@ -609,7 +1373,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "saturation",
@@ -621,7 +1386,8 @@
     "themes": [
      "art",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "monochrome",
@@ -632,7 +1398,8 @@
     "note": "Greek for one colour.",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "iridescent",
@@ -643,7 +1410,8 @@
     "note": "From Iris, the Greek goddess of the rainbow.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pigment",
@@ -655,7 +1423,8 @@
     "themes": [
      "art",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "palette",
@@ -667,7 +1436,344 @@
     "themes": [
      "art",
      "Canada"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "tertiary colours",
+    "pos": "noun",
+    "def": "Colours made by mixing a primary colour with the secondary colour beside it, such as red-orange.",
+    "ex": "Blue-green and yellow-green are tertiary colours.",
+    "say": "TUR-shuh-ree",
+    "note": "From Latin for third.",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "neutral",
+    "pos": "adjective",
+    "def": "Quiet and going with everything, such as grey, beige, black or white.",
+    "ex": "The gallery walls are neutral so that the paintings stand out.",
+    "say": "NOO-trul",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "translucent",
+    "pos": "adjective",
+    "def": "Letting some light through, but not a clear view.",
+    "ex": "The bathroom window is translucent, like frosted ice.",
+    "say": "trans-LOO-sunt",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fluorescent",
+    "pos": "adjective",
+    "def": "Taking in light you cannot see and giving it back as a bright glow.",
+    "ex": "Road crews wear fluorescent orange vests.",
+    "say": "flor-ES-unt",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "auburn",
+    "pos": "adjective",
+    "def": "A warm reddish brown, said of hair.",
+    "ex": "Anne of Green Gables wished for auburn hair.",
+    "say": "AW-burn",
+    "note": "Once it meant whitish; people mixed up the sound with brown, and the meaning changed.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "russet",
+    "pos": "adjective",
+    "def": "A reddish brown, like autumn leaves.",
+    "ex": "The oak trees turned russet in October.",
+    "say": "RUS-it",
+    "note": "Also an old name for rough homemade cloth, and for some apples and potatoes.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tawny",
+    "pos": "adjective",
+    "def": "An orange-brown or yellowish brown, like a lion.",
+    "ex": "A tawny owl called from the barn.",
+    "say": "TAW-nee",
+    "note": "Related to tan.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sepia",
+    "pos": "noun",
+    "def": "A soft brown colour, seen in very old photographs.",
+    "ex": "The picture of my great-great-grandmother is in sepia.",
+    "say": "SEE-pee-uh",
+    "note": "Greek for cuttlefish, a sea animal whose brown ink was used for drawing.",
+    "themes": [
+     "art",
+     "sea"
+    ],
+    "g": 4
+   },
+   {
+    "w": "terracotta",
+    "pos": "noun",
+    "def": "A brownish orange, like a clay flowerpot.",
+    "ex": "The roofs of the village were all terracotta.",
+    "say": "tair-uh-KOT-uh",
+    "note": "Italian for baked earth.",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aquamarine",
+    "pos": "adjective",
+    "def": "A pale, clear blue-green, like the gem.",
+    "ex": "The lagoon was a sparkling aquamarine.",
+    "say": "ak-wuh-muh-REEN",
+    "note": "Latin for sea water.",
+    "themes": [
+     "rocks",
+     "sea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ebony",
+    "pos": "adjective",
+    "def": "Deep black, like the dark wood of the ebony tree.",
+    "ex": "The ebony piano shone under the lights.",
+    "say": "EB-uh-nee",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cyan",
+    "pos": "noun",
+    "def": "A bright greenish blue, one of the inks in every colour printer.",
+    "ex": "Printers mix cyan, magenta, yellow and black to make all the other colours.",
+    "say": "SY-an",
+    "note": "From Greek for dark blue.",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ecru",
+    "pos": "adjective",
+    "def": "A pale, greyish yellow, like cotton that has not been bleached.",
+    "ex": "The tablecloth was made of ecru lace.",
+    "say": "AY-kroo",
+    "note": "French for raw.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "puce",
+    "pos": "adjective",
+    "def": "A dark purplish brown.",
+    "ex": "The hotel carpet was a gloomy puce.",
+    "say": "PYOOS",
+    "note": "French for flea, because the insect is about that colour.",
+    "themes": [
+     "insects"
+    ],
+    "g": 5
+   },
+   {
+    "w": "patina",
+    "pos": "noun",
+    "def": "The green or brown surface that slowly forms on old metal or wood.",
+    "ex": "The bronze statue has a green patina.",
+    "say": "puh-TEE-nuh",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tinge",
+    "pos": "noun",
+    "def": "A very small amount of a colour.",
+    "ex": "The white petals had a tinge of pink.",
+    "say": "TINJ",
+    "note": "From Latin tingere, to dye.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "ruddy",
+    "pos": "adjective",
+    "def": "Red and healthy-looking, said of a face.",
+    "ex": "The skier came in with ruddy cheeks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sallow",
+    "pos": "adjective",
+    "def": "Yellowish and unhealthy-looking, said of skin.",
+    "ex": "He looked sallow after a week with the flu.",
+    "say": "SAL-oh",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "livid",
+    "pos": "adjective",
+    "def": "Bluish grey, like a bruise; today more often it means very angry.",
+    "ex": "A livid mark showed where the puck had hit his arm.",
+    "say": "LIV-id",
+    "note": "From Latin for bluish.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "lurid",
+    "pos": "adjective",
+    "def": "Glowing with an ugly, too-strong colour; also shocking on purpose.",
+    "ex": "The forest fire lit the clouds with a lurid orange light.",
+    "say": "LOOR-id",
+    "note": "In Latin it meant pale yellow.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "opalescent",
+    "pos": "adjective",
+    "def": "Milky, with soft colours that shift like those in an opal (a rainbow-flecked gem).",
+    "ex": "The inside of the shell was opalescent.",
+    "say": "oh-puh-LES-unt",
+    "note": "",
+    "themes": [
+     "rocks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "polychrome",
+    "pos": "adjective",
+    "def": "Painted or made in several colours.",
+    "ex": "Many Greek statues now look white, but they were once polychrome.",
+    "say": "POL-ee-krohm",
+    "note": "Greek for many colours.",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chiaroscuro",
+    "pos": "noun",
+    "def": "The use of strong light and deep shadow in a picture.",
+    "ex": "The candlelit faces are a fine example of chiaroscuro.",
+    "say": "kee-ar-uh-SKYOOR-oh",
+    "note": "Italian for light-dark.",
+    "themes": [
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "grisaille",
+    "pos": "noun",
+    "def": "A painting done only in greys.",
+    "ex": "From a distance the grisaille looks like carved stone.",
+    "say": "grih-ZY",
+    "note": "From French gris, grey.",
+    "themes": [
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mordant",
+    "pos": "noun",
+    "def": "A substance that makes a dye stick to cloth so that it does not wash out.",
+    "ex": "The dyer soaked the wool in a mordant before the madder bath.",
+    "say": "MOR-dunt",
+    "note": "French for biting: people thought it bit into the threads.",
+    "themes": [
+     "dyes",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cosmic latte",
+    "pos": "noun",
+    "def": "The pale beige that scientists got when they averaged the light of about 200,000 galaxies.",
+    "ex": "If you could see all the stars mixed together, they might look cosmic latte.",
+    "say": "KOZ-mik LAH-tay",
+    "note": "Astronomers in the United States chose the name in 2002.",
+    "themes": [
+     "space",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "YInMn blue",
+    "pos": "noun",
+    "def": "A bright blue pigment (colour powder for paint) found by chance in a laboratory in 2009.",
+    "ex": "The artist was proud to try YInMn blue, one of the newest blues in the world.",
+    "say": "YIN-min",
+    "note": "Named after three of the metals in it: yttrium (Y), indium (In) and manganese (Mn).",
+    "themes": [
+     "science",
+     "pigments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Payne's grey",
+    "pos": "noun",
+    "def": "A dark blue-grey that painters mix for shadows and storm clouds.",
+    "ex": "She brushed Payne's grey along the bottom of the clouds.",
+    "say": "",
+    "note": "Named after William Payne, an English painter of the 1700s.",
+    "themes": [
+     "art",
+     "eponyms"
+    ],
+    "g": 4
    }
   ],
   "treasure": [
@@ -682,7 +1788,8 @@
      "dyes",
      "plants",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "madder",
@@ -695,7 +1802,8 @@
      "dyes",
      "plants",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cochineal",
@@ -708,7 +1816,8 @@
      "dyes",
      "insects",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Tyrian purple",
@@ -721,42 +1830,46 @@
      "dyes",
      "sea",
      "history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "lapis lazuli",
     "pos": "noun",
     "def": "A deep blue stone, ground up long ago to make ultramarine paint.",
-    "ex": "The mask of King Tut has stripes of lapis lazuli.",
+    "ex": "The gold mask of King Tut has details of blue lapis lazuli.",
     "say": "LAP-is LAZ-yoo-lee",
-    "note": "",
+    "note": "The name mixes Latin for stone with an old Persian word for the blue stone.",
     "themes": [
      "rocks",
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cinnabar",
     "pos": "noun",
-    "def": "A bright red mineral once ground to make vermilion.",
-    "ex": "Chinese lacquer boxes were coloured with cinnabar.",
+    "def": "A bright red mineral once ground to make vermilion (an orange-red paint).",
+    "ex": "Chinese lacquer (hard, shiny varnish) boxes were coloured with cinnabar.",
     "say": "SIN-uh-bar",
     "note": "It contains mercury and is poisonous, so painters today use safer reds.",
     "themes": [
      "rocks",
      "pigments"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "gamboge",
     "pos": "noun",
-    "def": "A deep yellow pigment made from the sap of a tree in Southeast Asia.",
+    "def": "A deep yellow pigment (colour powder for paint) made from the sap of a tree in Southeast Asia.",
     "ex": "The painter used gamboge for the sunlit wheat.",
     "say": "gam-BOHZH",
     "note": "Named after Cambodia.",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "verdigris",
@@ -768,52 +1881,57 @@
     "themes": [
      "metals",
      "Canada"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "Prussian blue",
     "pos": "noun",
-    "def": "A deep blue pigment, the first modern made-in-a-lab colour, from about 1706.",
+    "def": "A deep blue pigment (colour powder for paint) from about 1706, often called the first modern one made by chemistry.",
     "ex": "Hokusai's famous wave print uses Prussian blue.",
     "say": "PRUSH-un",
-    "note": "Discovered by accident in Berlin, then in Prussia.",
+    "note": "Discovered by accident in Berlin, then the capital of Prussia (an old German kingdom).",
     "themes": [
      "pigments",
      "history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "smalt",
     "pos": "noun",
-    "def": "A blue pigment made from ground blue glass.",
+    "def": "A blue pigment (colour powder for paint) made from ground blue glass.",
     "ex": "Old painters used smalt when ultramarine was too costly.",
     "say": "SMOLT",
     "note": "",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "carmine",
     "pos": "noun",
-    "def": "A rich crimson red made from cochineal.",
+    "def": "A rich crimson red made from cochineal (a dye from tiny insects).",
     "ex": "Her cheeks were carmine from the cold.",
     "say": "KAR-min",
     "note": "",
     "themes": [
      "dyes"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lamp black",
     "pos": "noun",
-    "def": "A black pigment made from the soot of oil lamps.",
+    "def": "A black pigment (colour powder for paint) made from soot (the black powder left by smoke) of oil lamps.",
     "ex": "Old inks were made from lamp black and glue.",
     "say": "",
     "note": "",
     "themes": [
      "pigments"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Lincoln green",
@@ -821,64 +1939,69 @@
     "def": "A bright green cloth once woven in Lincoln, England.",
     "ex": "Robin Hood's band is said to have worn Lincoln green.",
     "say": "",
-    "note": "Made by dyeing cloth blue with woad and then yellow with weld.",
+    "note": "Made by dyeing cloth blue with woad and then yellow with weld (two dye plants).",
     "themes": [
      "dyes",
      "clothing",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "weld",
     "pos": "noun",
     "def": "A plant that gives a bright yellow dye.",
-    "ex": "Dyers mixed weld with woad to make green.",
+    "ex": "Dyers mixed weld with blue woad to make green.",
     "say": "",
     "note": "Also called dyer's rocket.",
     "themes": [
      "dyes",
      "plants"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "gules",
     "pos": "noun",
-    "def": "The word for red in heraldry.",
+    "def": "The word for red in heraldry (the art of coats of arms).",
     "ex": "The shield showed a gold lion on gules.",
     "say": "GYOOLZ",
     "note": "",
     "themes": [
      "castle",
      "heraldry"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "azure",
     "pos": "adjective",
-    "def": "Bright sky blue; also the word for blue in heraldry.",
+    "def": "Bright sky blue; also the word for blue in heraldry (the art of coats of arms).",
     "ex": "The azure lake sparkled below the peaks.",
     "say": "AZH-er",
     "note": "",
     "themes": [
      "sky",
      "heraldry"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "isabelline",
     "pos": "adjective",
-    "def": "A pale greyish yellow, like old parchment.",
+    "def": "A pale greyish yellow, like old parchment (animal skin for writing on).",
     "ex": "The isabelline wheatear is a sandy-coloured bird.",
     "say": "iz-uh-BEL-in",
     "note": "A legend links it to a princess named Isabella, but the true origin is unknown.",
     "themes": [
      "birds"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "glaucous",
     "pos": "adjective",
-    "def": "Pale bluish green or grey, often with a powdery bloom.",
+    "def": "Pale bluish green or grey, often with a powdery coating like the one on a plum.",
     "ex": "The glaucous gull nests in the Canadian Arctic.",
     "say": "GLAW-kus",
     "note": "",
@@ -886,7 +2009,8 @@
      "birds",
      "plants",
      "Canada"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "eau de Nil",
@@ -895,19 +2019,517 @@
     "ex": "The old kitchen was painted eau de Nil.",
     "say": "oh duh NEEL",
     "note": "French for water of the Nile.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "orchil",
     "pos": "noun",
-    "def": "A purple dye made from certain lichens.",
-    "ex": "Weavers on the Scottish islands dyed tweed with orchil.",
+    "def": "A purple dye made from certain lichens (crusty growths on rocks and trees).",
+    "ex": "Weavers in Scotland once dyed wool purple with orchil.",
     "say": "OR-kil",
     "note": "",
     "themes": [
      "dyes",
      "plants"
-    ]
+    ],
+    "g": 5
+   },
+   {
+    "w": "murrey",
+    "pos": "adjective",
+    "def": "A dark purplish red, like a mulberry (a soft, dark berry).",
+    "ex": "The king's servants wore murrey and blue.",
+    "say": "MUR-ee",
+    "note": "From old French and Latin words for the mulberry.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "watchet",
+    "pos": "adjective",
+    "def": "Pale blue.",
+    "ex": "The dancers wore ribbons of watchet silk.",
+    "say": "WOCH-it",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "filemot",
+    "pos": "adjective",
+    "def": "The yellowish brown of a dead leaf.",
+    "ex": "His filemot coat matched the autumn woods.",
+    "say": "FIL-ih-mot",
+    "note": "An English way of saying the French feuille morte, dead leaf.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gridelin",
+    "pos": "adjective",
+    "def": "A pale greyish purple.",
+    "ex": "The lady chose gridelin ribbons for her hat.",
+    "say": "GRID-uh-lin",
+    "note": "From French gris de lin, the grey of flax (a plant with pale blue flowers).",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "perse",
+    "pos": "adjective",
+    "def": "A dark greyish blue or purple.",
+    "ex": "The doctor in the old tale wore robes of red and perse.",
+    "say": "PURSS",
+    "note": "Chaucer used this word in the 1300s.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "incarnadine",
+    "pos": "adjective",
+    "def": "Pinkish red; later, blood red.",
+    "ex": "The sunset turned the sea incarnadine.",
+    "say": "in-KAR-nuh-dyne",
+    "note": "From Italian for flesh-coloured. Shakespeare used it as a verb in Macbeth: to turn the seas red.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "cramoisy",
+    "pos": "adjective",
+    "def": "Crimson (deep red), said of rich cloth.",
+    "ex": "The queen's cloak was cramoisy velvet.",
+    "say": "KRAM-oy-zee",
+    "note": "From the same Arabic word as crimson: qirmiz, a red dye insect.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mazarine",
+    "pos": "noun",
+    "def": "A deep, rich blue.",
+    "ex": "The plate had a border of mazarine and gold.",
+    "say": "maz-uh-REEN",
+    "note": "Perhaps named after Cardinal Mazarin, who ran France for the young Louis XIV.",
+    "themes": [
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bice",
+    "pos": "noun",
+    "def": "An old blue or green paint made from ground copper minerals.",
+    "ex": "The mapmaker coloured the rivers with blue bice.",
+    "say": "BYCE",
+    "note": "From French bis, which meant dark grey.",
+    "themes": [
+     "pigments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "massicot",
+    "pos": "noun",
+    "def": "A yellow powder made by heating lead, once used as paint.",
+    "ex": "The lemon in the old still life was painted with massicot.",
+    "say": "MAS-ih-kot",
+    "note": "Lead is poisonous, so it is no longer used.",
+    "themes": [
+     "pigments",
+     "metals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "orpiment",
+    "pos": "noun",
+    "def": "A golden yellow mineral once ground up for paint.",
+    "ex": "Egyptian artists used orpiment to paint things that should look like gold.",
+    "say": "OR-pih-munt",
+    "note": "From Latin for gold paint. It contains arsenic, a strong poison.",
+    "themes": [
+     "rocks",
+     "pigments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "realgar",
+    "pos": "noun",
+    "def": "An orange-red mineral once ground up for paint.",
+    "ex": "Until people learned to make safer oranges, painters used realgar.",
+    "say": "ree-AL-gar",
+    "note": "From Arabic for powder of the mine. It contains arsenic, a strong poison.",
+    "themes": [
+     "rocks",
+     "pigments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "annatto",
+    "pos": "noun",
+    "def": "An orange-red colouring from the seeds of a tropical tree.",
+    "ex": "Annatto gives many orange cheeses their colour.",
+    "say": "uh-NAH-toh",
+    "note": "It comes from tropical America, where people also cook with the seeds.",
+    "themes": [
+     "dyes",
+     "food",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "logwood",
+    "pos": "noun",
+    "def": "A Central American tree whose dark heartwood gives purple, blue and black dyes.",
+    "ex": "Ships carried logwood across the ocean to the dyers of Europe.",
+    "say": "",
+    "note": "Named so because it was shipped as logs.",
+    "themes": [
+     "dyes",
+     "plants",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fustic",
+    "pos": "noun",
+    "def": "A yellow dye from the wood of a tropical American tree.",
+    "ex": "The weaver boiled chips of fustic to dye her wool yellow.",
+    "say": "FUS-tik",
+    "note": "",
+    "themes": [
+     "dyes",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "litmus",
+    "pos": "noun",
+    "def": "A dye from lichens (crusty growths on rocks and trees) that turns red in acids, such as lemon juice, and blue in their opposites.",
+    "ex": "The strip of litmus paper turned red in the vinegar.",
+    "say": "LIT-mus",
+    "note": "A litmus test has come to mean any one question that settles a matter.",
+    "themes": [
+     "science",
+     "dyes"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bistre",
+    "pos": "noun",
+    "def": "A brown ink or paint made from wood soot (the black powder left by smoke).",
+    "ex": "Rembrandt drew quick sketches in brown inks such as bistre.",
+    "say": "BIS-ter",
+    "note": "",
+    "themes": [
+     "pigments",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zaffre",
+    "pos": "noun",
+    "def": "A blue colouring for glass and pottery, made by roasting cobalt ore (rock with metal in it).",
+    "ex": "A pinch of zaffre turned the melted glass blue.",
+    "say": "ZAF-er",
+    "note": "",
+    "themes": [
+     "pigments",
+     "metals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Egyptian blue",
+    "pos": "noun",
+    "def": "A blue pigment (colour powder for paint) made in Egypt more than 4,000 years ago, by heating sand, copper and lime.",
+    "ex": "The little clay hippo was coated in Egyptian blue.",
+    "say": "",
+    "note": "It is thought to be the first blue pigment made by people.",
+    "themes": [
+     "pigments",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Maya blue",
+    "pos": "noun",
+    "def": "A bright blue made by the Maya of Mexico and Central America from indigo and a special clay.",
+    "ex": "After a thousand years, the wall paintings still glow with Maya blue.",
+    "say": "MY-uh",
+    "note": "It hardly fades, and scientists worked for years to learn why.",
+    "themes": [
+     "pigments",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hodden grey",
+    "pos": "noun",
+    "def": "A rough, undyed wool cloth once worn by Scottish farmers.",
+    "ex": "He came to market in hodden grey and stout boots.",
+    "say": "HOD-un",
+    "note": "Made by mixing the wool of black sheep and white sheep.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Kendal green",
+    "pos": "noun",
+    "def": "A strong green wool cloth once made in Kendal, a town in northern England.",
+    "ex": "The archers wore coats of Kendal green.",
+    "say": "",
+    "note": "Dyed with woad (a plant that gives blue) and a yellow-flowered plant called dyer's greenweed.",
+    "themes": [
+     "dyes",
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sad-coloured",
+    "pos": "adjective",
+    "def": "Dull and dark, said of clothes.",
+    "ex": "The sad-coloured cloaks of the crowd made the church look grey.",
+    "say": "",
+    "note": "Sad once meant heavy or deep, so this did not mean unhappy.",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bone black",
+    "pos": "noun",
+    "def": "A deep black pigment (colour powder for paint) made by heating animal bones until they turn to charcoal.",
+    "ex": "The painter used bone black for the darkest shadows.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "pigments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caput mortuum",
+    "pos": "noun",
+    "def": "A dull purplish brown pigment (colour powder for paint) made from iron.",
+    "ex": "The monk's robe was painted in caput mortuum.",
+    "say": "KAP-ut MOR-too-um",
+    "note": "Latin for dead head. Alchemists (early chemists) used it for the worthless leftovers in the pot.",
+    "themes": [
+     "pigments"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Scheele's green",
+    "pos": "noun",
+    "def": "A bright green of the late 1700s and 1800s, used on wallpaper and cloth until people learned that its arsenic (a strong poison) was harming them.",
+    "ex": "The museum keeps the wallpaper with Scheele's green behind glass.",
+    "say": "SHAY-luz",
+    "note": "Named after the chemist Carl Wilhelm Scheele, who made it in 1775.",
+    "themes": [
+     "pigments",
+     "history",
+     "eponyms"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mummy brown",
+    "pos": "noun",
+    "def": "A brown paint once made from ground-up Egyptian mummies.",
+    "ex": "Some painters gave up mummy brown when they learned what was in it.",
+    "say": "",
+    "note": "It was sold from about the 1500s until the 1900s.",
+    "themes": [
+     "pigments",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Indian yellow",
+    "pos": "noun",
+    "def": "A glowing yellow paint from India, said to have been made from the urine of cows fed on mango leaves.",
+    "ex": "Only a few tubes of real Indian yellow are left in museums.",
+    "say": "",
+    "note": "The paint sold under this name today is made in a factory.",
+    "themes": [
+     "pigments",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "argent",
+    "pos": "noun",
+    "def": "The word for silver or white in heraldry (the art of coats of arms).",
+    "ex": "The shield has a blue bear on argent.",
+    "say": "AR-junt",
+    "note": "From Latin argentum, silver. Argentina gets its name from the same word.",
+    "themes": [
+     "castle",
+     "heraldry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sable",
+    "pos": "noun",
+    "def": "The word for black in heraldry (the art of coats of arms).",
+    "ex": "A gold star shone on a field of sable.",
+    "say": "SAY-bul",
+    "note": "",
+    "themes": [
+     "castle",
+     "heraldry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vert",
+    "pos": "noun",
+    "def": "The word for green in heraldry (the art of coats of arms).",
+    "ex": "Three white fish swim across a band of vert.",
+    "say": "VURT",
+    "note": "From French vert, green.",
+    "themes": [
+     "castle",
+     "heraldry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "purpure",
+    "pos": "noun",
+    "def": "The word for purple in heraldry (the art of coats of arms).",
+    "ex": "Few old shields use purpure, because purple dye cost so much.",
+    "say": "PUR-pyoor",
+    "note": "",
+    "themes": [
+     "castle",
+     "heraldry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "roan",
+    "pos": "adjective",
+    "def": "With white hairs mixed evenly into a darker coat, said of a horse or cow.",
+    "ex": "The roan mare looked almost pink in the sun.",
+    "say": "ROHN",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "niveous",
+    "pos": "adjective",
+    "def": "Snowy white.",
+    "ex": "The mountain goat's niveous coat hid it on the snowfield.",
+    "say": "NIV-ee-us",
+    "note": "From Latin nix, snow.",
+    "themes": [
+     "snow"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nacreous",
+    "pos": "adjective",
+    "def": "Shining like mother-of-pearl (the rainbow lining of some shells).",
+    "ex": "Rare nacreous clouds glow in the cold skies near the poles.",
+    "say": "NAY-kree-us",
+    "note": "",
+    "themes": [
+     "sea",
+     "sky"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pavonine",
+    "pos": "adjective",
+    "def": "Coloured like a peacock's tail.",
+    "ex": "Her pavonine shawl flashed blue and green.",
+    "say": "PAV-uh-nyne",
+    "note": "From Latin pavo, peacock.",
+    "themes": [
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "smaragdine",
+    "pos": "adjective",
+    "def": "Emerald green.",
+    "ex": "The dragon in the tale had smaragdine scales.",
+    "say": "smuh-RAG-din",
+    "note": "From smaragdus, the Latin for emerald.",
+    "themes": [
+     "rocks"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hoary",
+    "pos": "adjective",
+    "def": "Greyish white, as with frost or old age.",
+    "ex": "The hoary marmot whistled from its rock in the Rockies.",
+    "say": "HOR-ee",
+    "note": "",
+    "themes": [
+     "animals",
+     "winter",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "grue",
+    "pos": "adjective",
+    "def": "Green or blue, a word made up by joining the two.",
+    "ex": "Some languages have one word for both leaves and sky, and scholars call that colour grue.",
+    "say": "GROO",
+    "note": "First made up by the thinker Nelson Goodman for a puzzle about how we know things.",
+    "themes": [],
+    "g": 7
    }
   ]
  },
@@ -919,5 +2541,5 @@
   "Pigments through the Ages (Webexhibits)",
   "Canadian Oxford Dictionary (spelling)"
  ],
- "notes": "Inspired by the Phrontistery Colours glossary, but its definitions were not read. Overlap estimate: about 20 of 82 words may also be on that glossary (likely: cerulean, vermilion, chartreuse, ochre, sienna, umber, viridian, taupe, mauve, saffron, celadon, cinnabar, gamboge, verdigris, smalt, gules, azure, isabelline, glaucous), about 24%, under the one-third limit. Left out and logged: mummy brown (G, Removed: made from ground-up Egyptian mummies); Indian yellow (B, Removed: said to be made from cow waste); caput mortuum (G, Your call: Latin for dead head, a purple-brown pigment); bone black (Your call: made from charred bones); puce (Your call: French for flea, harmless but a pest name; left out for room); Paris green and Scheele's green (Your call: arsenic pigments, harmless as words). Isabelline: an old, unproven legend about a queen and her laundry is left out (Your call). Cinnabar is noted as poisonous."
+ "notes": "Inspired by the Phrontistery Colours glossary, but its definitions were not read. Overlap estimate: about 20 of 82 words may also be on that glossary (likely: cerulean, vermilion, chartreuse, ochre, sienna, umber, viridian, taupe, mauve, saffron, celadon, cinnabar, gamboge, verdigris, smalt, gules, azure, isabelline, glaucous), about 24%, under the one-third limit. Left out and logged: mummy brown (G, Removed: made from ground-up Egyptian mummies); Indian yellow (B, Removed: said to be made from cow waste); caput mortuum (G, Your call: Latin for dead head, a purple-brown pigment); bone black (Your call: made from charred bones); puce (Your call: French for flea, harmless but a pest name; left out for room); Paris green and Scheele's green (Your call: arsenic pigments, harmless as words). Isabelline: an old, unproven legend about a queen and her laundry is left out (Your call). Cinnabar is noted as poisonous. Checked and doubled 27 December 2026: every word has a grade (g). Now in: puce, bone black, caput mortuum, Scheele's green, orpiment (all from the left-out list; harmless words, graded). Mummy brown and Indian yellow are in with adult: true. New words were checked in Webster 1913 (GCIDE) and in Wiktionary data; everyday words were not looked up."
 }

@@ -3,7 +3,7 @@
  "title": "Rocks, Minerals and Gems",
  "shelf": "B",
  "inspiredBy": "Phrontistery: Stones (-lith), for the idea of the -lith words only; the rest is our own",
- "intro": "Pick up any pebble and you are holding a story millions of years old. Here are words for rocks, the minerals they are made of, and the shining gems people treasure.",
+ "intro": "Pick up a pebble and you may be holding something millions of years old. Here are words for rocks, the minerals they are made of, the land they shape, the shining gems people treasure, and the stones of old tales.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "stone",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "pebble",
@@ -38,7 +40,8 @@
     "themes": [
      "nature",
      "beach"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "boulder",
@@ -49,7 +52,8 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sand",
@@ -60,7 +64,8 @@
     "note": "",
     "themes": [
      "beach"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "gravel",
@@ -71,7 +76,8 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "gem",
@@ -82,7 +88,8 @@
     "note": "",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "jewel",
@@ -93,18 +100,20 @@
     "note": "",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "crystal",
     "pos": "noun",
-    "def": "A clear rock with flat sides and sharp edges.",
+    "def": "A stone that grew with flat sides and sharp edges, often as clear as glass.",
     "ex": "The crystal sparkled in the sun.",
     "say": "",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "gold",
@@ -116,7 +125,8 @@
     "themes": [
      "treasure",
      "metals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "silver",
@@ -128,7 +138,8 @@
     "themes": [
      "treasure",
      "metals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "diamond",
@@ -139,7 +150,8 @@
     "note": "Canada has diamond mines in the Northwest Territories.",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "ruby",
@@ -151,7 +163,8 @@
     "themes": [
      "treasure",
      "colours"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "chalk",
@@ -162,7 +175,8 @@
     "note": "",
     "themes": [
      "school"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "clay",
@@ -173,7 +187,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "salt",
@@ -184,7 +199,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "fossil",
@@ -196,7 +212,8 @@
     "themes": [
      "dinosaurs",
      "science"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "coal",
@@ -204,10 +221,11 @@
     "def": "A black rock that burns.",
     "ex": "The old train ran on coal.",
     "say": "",
-    "note": "",
+    "note": "Coal is made of plants that were pressed under the ground for millions of years.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cave",
@@ -218,31 +236,231 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "mud",
+    "pos": "noun",
+    "def": "Soft, wet dirt.",
+    "ex": "Our boots got stuck in the mud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dirt",
+    "pos": "noun",
+    "def": "The loose brown earth that plants grow in.",
+    "ex": "Dig a hole in the dirt for the seed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mountain",
+    "pos": "noun",
+    "def": "A very high piece of land made of rock.",
+    "ex": "There is snow on top of the mountain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dig",
+    "pos": "verb",
+    "def": "To make a hole by moving earth or sand.",
+    "ex": "We dig for shells with a red shovel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beach"
+    ],
+    "g": 0
+   },
+   {
+    "w": "smooth",
+    "pos": "adjective",
+    "def": "Even, with no bumps or rough bits.",
+    "ex": "The river made this stone round and smooth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "senses"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rough",
+    "pos": "adjective",
+    "def": "Bumpy or scratchy, not smooth.",
+    "ex": "The rock felt rough under my hands.",
+    "say": "RUF",
+    "note": "An uncut gem is also called rough.",
+    "themes": [
+     "senses"
+    ],
+    "g": 0
+   },
+   {
+    "w": "magnet",
+    "pos": "noun",
+    "def": "A piece of metal that pulls iron things to it.",
+    "ex": "The magnet picked up all the pins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science",
+     "metals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "treasure",
+    "pos": "noun",
+    "def": "A pile of gold, jewels or other precious things.",
+    "ex": "The dragon slept on its treasure.",
+    "say": "TREZH-er",
+    "note": "",
+    "themes": [
+     "treasure"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ice",
+    "pos": "noun",
+    "def": "Water that has frozen hard.",
+    "ex": "The puddle turned to ice in the night.",
+    "say": "",
+    "note": "Surprise: ice that forms in nature counts as a mineral.",
+    "themes": [
+     "winter",
+     "science"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cliff",
+    "pos": "noun",
+    "def": "A high, steep wall of rock.",
+    "ex": "Seabirds nest on the cliff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "volcano",
+    "pos": "noun",
+    "def": "A mountain with an opening where hot melted rock can come out.",
+    "ex": "Smoke rose from the top of the volcano.",
+    "say": "vol-KAY-noh",
+    "note": "Named after Vulcan, the Roman god of fire.",
+    "themes": [
+     "volcanoes"
+    ],
+    "g": 1
+   },
+   {
+    "w": "skipping stone",
+    "pos": "noun",
+    "def": "A flat stone that you throw so that it bounces across the water.",
+    "ex": "My best skipping stone bounced seven times.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature",
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stepping stones",
+    "pos": "noun",
+    "def": "Flat rocks set in a stream so that you can walk across.",
+    "ex": "We hopped over the creek on the stepping stones.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature",
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sea glass",
+    "pos": "noun",
+    "def": "Bits of broken bottle that the waves have worn smooth.",
+    "ex": "I found a piece of green sea glass on the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beach"
+    ],
+    "g": 1
+   },
+   {
+    "w": "soil",
+    "pos": "noun",
+    "def": "The top layer of earth, made of tiny bits of rock and dead plants.",
+    "ex": "Worms keep the soil loose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature",
+     "farm"
+    ],
+    "g": 1
+   },
+   {
+    "w": "mine",
+    "pos": "noun",
+    "def": "A deep hole or tunnel where people dig out metal, coal or gems.",
+    "ex": "A little train carries the workers into the mine.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
    {
     "w": "mineral",
     "pos": "noun",
-    "def": "A natural solid, such as quartz or salt, that rocks are made of.",
+    "def": "A natural solid, such as salt or quartz (a hard, glassy stone), that rocks are made of.",
     "ex": "Granite is made of several different minerals.",
     "say": "",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "granite",
     "pos": "noun",
-    "def": "A hard, speckled rock that formed from cooled magma deep underground.",
+    "def": "A hard, speckled rock that formed from magma (melted rock) cooling deep underground.",
     "ex": "Much of the Canadian Shield is old granite.",
     "say": "GRAN-it",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "marble",
@@ -253,29 +471,32 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sandstone",
     "pos": "noun",
     "def": "A rock made of grains of sand pressed and stuck together.",
-    "ex": "The hoodoos in Drumheller are worn sandstone.",
+    "ex": "The hoodoos (tall, thin rock towers) in Drumheller are worn sandstone.",
     "say": "",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "limestone",
     "pos": "noun",
     "def": "A pale rock made mostly from old shells and sea creatures.",
-    "ex": "The Niagara Escarpment is a long ridge of limestone.",
+    "ex": "Water slowly ate a cave into the limestone.",
     "say": "",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "slate",
@@ -286,30 +507,33 @@
     "note": "",
     "themes": [
      "school"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "quartz",
     "pos": "noun",
-    "def": "A very common mineral, often clear or white, that forms six-sided crystals.",
+    "def": "A very common, glassy mineral, often clear or white, that forms six-sided crystals.",
     "ex": "The hiker found a quartz crystal in the stream.",
     "say": "KWORTS",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "amethyst",
     "pos": "noun",
-    "def": "A purple kind of quartz.",
+    "def": "A purple kind of quartz (a hard, glassy stone).",
     "ex": "Thunder Bay is famous for its amethyst.",
     "say": "AM-uh-thist",
     "note": "Amethyst is the official mineral of Ontario.",
     "themes": [
      "colours",
      "canada"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "emerald",
@@ -321,7 +545,8 @@
     "themes": [
      "colours",
      "treasure"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sapphire",
@@ -329,11 +554,12 @@
     "def": "A hard gem, usually deep blue.",
     "ex": "Her necklace had a sapphire as blue as the lake.",
     "say": "SAF-ire",
-    "note": "A sapphire and a ruby are the same mineral, corundum, in different colours.",
+    "note": "A sapphire and a ruby are the same mineral, called corundum, in different colours.",
     "themes": [
      "colours",
      "treasure"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "opal",
@@ -345,7 +571,8 @@
     "themes": [
      "colours",
      "treasure"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pearl",
@@ -357,7 +584,8 @@
     "themes": [
      "treasure",
      "beach"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "jade",
@@ -370,7 +598,8 @@
      "colours",
      "canada",
      "art"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "geode",
@@ -381,7 +610,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "lava",
@@ -393,7 +623,8 @@
     "themes": [
      "science",
      "volcanoes"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pumice",
@@ -405,7 +636,8 @@
     "themes": [
      "science",
      "volcanoes"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "obsidian",
@@ -417,7 +649,8 @@
     "themes": [
      "science",
      "volcanoes"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pyrite",
@@ -428,7 +661,8 @@
     "note": "Its nickname comes from miners who mistook it for real gold.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mica",
@@ -439,7 +673,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ore",
@@ -451,7 +686,323 @@
     "themes": [
      "science",
      "metals"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "iron",
+    "pos": "noun",
+    "def": "A strong grey metal that turns red with rust.",
+    "ex": "The old gate is made of iron.",
+    "say": "EYE-ern",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "copper",
+    "pos": "noun",
+    "def": "A soft, orange-brown metal that carries electricity well.",
+    "ex": "The wires inside the wall are made of copper.",
+    "say": "KOP-er",
+    "note": "Named after Cyprus, an island rich in copper long ago.",
+    "themes": [
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "cobblestone",
+    "pos": "noun",
+    "def": "A rounded stone used to pave old streets.",
+    "ex": "The wagon rattled over the cobblestones.",
+    "say": "KOB-ul-stohn",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nugget",
+    "pos": "noun",
+    "def": "A small lump of gold as it is found in nature.",
+    "ex": "She found a nugget the size of a pea in her pan.",
+    "say": "NUG-it",
+    "note": "",
+    "themes": [
+     "treasure",
+     "metals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "birthstone",
+    "pos": "noun",
+    "def": "A gem linked to the month you were born in.",
+    "ex": "Opal is the birthstone for October.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "treasure"
+    ],
+    "g": 2
+   },
+   {
+    "w": "turquoise",
+    "pos": "noun",
+    "def": "A blue-green stone used in jewellery for thousands of years.",
+    "ex": "His belt buckle had a piece of turquoise in it.",
+    "say": "TUR-kwoyz",
+    "note": "French for Turkish: the stones came to Europe through Turkey.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 2
+   },
+   {
+    "w": "amber",
+    "pos": "noun",
+    "def": "Hard, golden, see-through stone that was once sticky sap from a tree.",
+    "ex": "A tiny fly was trapped in the amber.",
+    "say": "",
+    "note": "Some amber is older than Tyrannosaurus rex.",
+    "themes": [
+     "treasure",
+     "dinosaurs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "flint",
+    "pos": "noun",
+    "def": "A hard grey stone that makes sparks when struck with steel.",
+    "ex": "Early people made sharp tools from flint.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stalactite",
+    "pos": "noun",
+    "def": "A stone icicle that hangs from the roof of a cave.",
+    "ex": "Water dripped from the tip of the stalactite.",
+    "say": "stuh-LAK-tyte",
+    "note": "A trick: stalactites hold tight to the ceiling.",
+    "themes": [
+     "caves"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stalagmite",
+    "pos": "noun",
+    "def": "A stone cone that grows up from the floor of a cave.",
+    "ex": "The stalagmite was taller than our guide.",
+    "say": "stuh-LAG-myte",
+    "note": "A trick: stalagmites might reach the ceiling one day.",
+    "themes": [
+     "caves"
+    ],
+    "g": 3
+   },
+   {
+    "w": "geologist",
+    "pos": "noun",
+    "def": "A scientist who studies rocks and how the Earth was made.",
+    "ex": "The geologist tapped the cliff with her hammer.",
+    "say": "jee-OL-uh-jist",
+    "note": "",
+    "themes": [
+     "jobs",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quarry",
+    "pos": "noun",
+    "def": "A large open pit where stone is cut out of the ground.",
+    "ex": "The blocks for the town hall came from this quarry.",
+    "say": "KWOR-ee",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vein",
+    "pos": "noun",
+    "def": "A thin line of metal or mineral running through rock.",
+    "ex": "A vein of gold glittered in the tunnel wall.",
+    "say": "VAYN",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "erosion",
+    "pos": "noun",
+    "def": "The slow wearing away of rock and soil by water, wind or ice.",
+    "ex": "Erosion has made the canyon deeper each year.",
+    "say": "ih-ROH-zhun",
+    "note": "From Latin for to gnaw away.",
+    "themes": [
+     "science",
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crust",
+    "pos": "noun",
+    "def": "The thin, hard outer layer of the Earth.",
+    "ex": "We live on the crust, like ants on the skin of an apple.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "meteorite",
+    "pos": "noun",
+    "def": "A rock from space that has landed on Earth.",
+    "ex": "You can touch a real meteorite at the science centre.",
+    "say": "MEE-tee-uh-ryte",
+    "note": "In space it is a meteoroid, and the streak of light is a meteor.",
+    "themes": [
+     "space",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crater",
+    "pos": "noun",
+    "def": "A bowl-shaped hole made by a rock from space or at the top of a volcano.",
+    "ex": "The lake at Pingualuit in Quebec fills an old crater.",
+    "say": "KRAY-ter",
+    "note": "Greek for a mixing bowl.",
+    "themes": [
+     "space",
+     "volcanoes",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prospector",
+    "pos": "noun",
+    "def": "A person who searches the land for gold or other minerals.",
+    "ex": "The prospector followed the creek into the Yukon hills.",
+    "say": "PROS-pek-ter",
+    "note": "",
+    "themes": [
+     "jobs",
+     "Canada",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gold rush",
+    "pos": "noun",
+    "def": "A time when crowds hurry to a place where gold has been found.",
+    "ex": "The Klondike gold rush brought thousands of people to the Yukon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hoodoo",
+    "pos": "noun",
+    "def": "A tall, thin tower of soft rock with a hard rock on top like a hat.",
+    "ex": "The wind whistled around the hoodoo.",
+    "say": "HOO-doo",
+    "note": "",
+    "themes": [
+     "nature",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "petrified wood",
+    "pos": "noun",
+    "def": "Wood that slowly turned to stone as minerals took its place.",
+    "ex": "You can still count the rings in the petrified wood.",
+    "say": "PET-rih-fyde",
+    "note": "From Greek petra, rock.",
+    "themes": [
+     "fossils"
+    ],
+    "g": 3
+   },
+   {
+    "w": "graphite",
+    "pos": "noun",
+    "def": "A soft, grey-black mineral that leaves a mark on paper.",
+    "ex": "The lead in your pencil is really graphite and clay.",
+    "say": "GRAF-yte",
+    "note": "From Greek for to write.",
+    "themes": [
+     "school"
+    ],
+    "g": 3
+   },
+   {
+    "w": "soapstone",
+    "pos": "noun",
+    "def": "A soft stone that feels like soap and is easy to carve.",
+    "ex": "The Inuit artist carved a dancing bear from soapstone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rhinestone",
+    "pos": "noun",
+    "def": "A sparkling fake gem made of glass.",
+    "ex": "Her skating dress was covered in rhinestones.",
+    "say": "RYNE-stohn",
+    "note": "The first ones were real crystals from the River Rhine in Europe.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 3
+   },
+   {
+    "w": "glacial erratic",
+    "pos": "noun",
+    "def": "A huge rock carried far from home by a glacier (a slow river of ice) and left behind.",
+    "ex": "Big Rock near Okotoks, Alberta, is a glacial erratic the size of a building.",
+    "say": "GLAY-shul ih-RAT-ik",
+    "note": "From Latin errare, to wander.",
+    "themes": [
+     "nature",
+     "Canada"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -464,7 +1015,8 @@
     "note": "From the Latin ignis, fire.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sedimentary",
@@ -475,7 +1027,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "metamorphic",
@@ -486,7 +1039,8 @@
     "note": "From Greek words meaning \"change of shape\".",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "magma",
@@ -498,7 +1052,8 @@
     "themes": [
      "science",
      "volcanoes"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "stratum",
@@ -509,7 +1064,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "lustre",
@@ -520,7 +1076,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "streak",
@@ -531,7 +1088,8 @@
     "note": "Geologists use the streak test because powder colour is more reliable than the colour of the whole stone.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "facet",
@@ -542,7 +1100,8 @@
     "note": "",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "carat",
@@ -554,42 +1113,46 @@
     "themes": [
      "treasure",
      "measurement"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "gneiss",
     "pos": "noun",
-    "def": "A metamorphic rock with light and dark stripes.",
+    "def": "A metamorphic rock (one changed by heat and pressure) with light and dark stripes.",
     "ex": "Some of the oldest rocks on Earth are gneiss from the Northwest Territories.",
     "say": "NICE",
     "note": "The Acasta Gneiss, about four billion years old, is among the oldest known rocks.",
     "themes": [
      "science",
      "canada"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "schist",
     "pos": "noun",
-    "def": "A metamorphic rock that sparkles with flakes of mica and splits easily.",
+    "def": "A metamorphic rock (one changed by heat and pressure) that sparkles with flakes of mica (a shiny, thin-layered mineral) and splits easily.",
     "ex": "The schist glittered on the mountain path.",
     "say": "SHIST",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "basalt",
     "pos": "noun",
-    "def": "A dark, fine-grained volcanic rock.",
+    "def": "A dark volcanic rock with grains too small to see.",
     "ex": "Most of the ocean floor is made of basalt.",
     "say": "buh-SALT",
     "note": "",
     "themes": [
      "science",
      "volcanoes"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "feldspar",
@@ -600,19 +1163,21 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "garnet",
     "pos": "noun",
     "def": "A gem that is usually a deep red.",
-    "ex": "The old brooch was set with small garnets.",
+    "ex": "The old pin was set with small red garnets.",
     "say": "GAR-nit",
     "note": "",
     "themes": [
      "treasure",
      "colours"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "topaz",
@@ -624,7 +1189,8 @@
     "themes": [
      "treasure",
      "colours"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tourmaline",
@@ -636,7 +1202,8 @@
     "themes": [
      "treasure",
      "colours"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "labradorite",
@@ -648,19 +1215,21 @@
     "themes": [
      "canada",
      "places"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ammolite",
     "pos": "noun",
-    "def": "A rare rainbow-coloured gem made from the shells of fossil ammonites.",
+    "def": "A rare rainbow-coloured gem made from the fossil shells of ammonites (sea animals of dinosaur times).",
     "ex": "The jeweller showed us ammolite from southern Alberta.",
     "say": "AM-oh-lite",
     "note": "Gem-quality ammolite is found mainly in southern Alberta.",
     "themes": [
      "canada",
      "fossils"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "agate",
@@ -671,7 +1240,8 @@
     "note": "",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "malachite",
@@ -682,7 +1252,429 @@
     "note": "",
     "themes": [
      "colours"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "shale",
+    "pos": "noun",
+    "def": "A soft rock made of thin layers of old mud.",
+    "ex": "The fossils of the Burgess Shale lay hidden in the Rockies for 500 million years.",
+    "say": "SHAYL",
+    "note": "",
+    "themes": [
+     "science",
+     "fossils",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "potash",
+    "pos": "noun",
+    "def": "A salty mineral dug up to feed crops.",
+    "ex": "Saskatchewan mines more potash than anywhere else in the world.",
+    "say": "POT-ash",
+    "note": "People once made it by boiling wood ash in pots.",
+    "themes": [
+     "farm",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bedrock",
+    "pos": "noun",
+    "def": "The solid rock beneath the soil.",
+    "ex": "The tower stands on bedrock.",
+    "say": "",
+    "note": "It also means the facts or beliefs that everything else rests on.",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gypsum",
+    "pos": "noun",
+    "def": "A soft white mineral used to make plaster and wallboard.",
+    "ex": "The walls of your room may be filled with gypsum.",
+    "say": "JIP-sum",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Mohs scale",
+    "pos": "noun",
+    "def": "A list from 1 to 10 that shows how hard minerals are, from soft talc to diamond.",
+    "ex": "Quartz is a 7 on the Mohs scale.",
+    "say": "MOHZ",
+    "note": "Named after the German scientist Friedrich Mohs, who made it in 1812.",
+    "themes": [
+     "science",
+     "eponyms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hematite",
+    "pos": "noun",
+    "def": "A heavy iron mineral, grey or red, that leaves a red mark.",
+    "ex": "Mars looks red because of dust full of iron minerals such as hematite.",
+    "say": "HEE-muh-tyte",
+    "note": "From Greek for blood, because of its red powder.",
+    "themes": [
+     "space",
+     "metals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aquamarine",
+    "pos": "noun",
+    "def": "A clear, pale blue-green gem.",
+    "ex": "The aquamarine in her ring looked like a drop of the sea.",
+    "say": "ak-wuh-muh-REEN",
+    "note": "The same mineral as emerald, in another colour.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peridot",
+    "pos": "noun",
+    "def": "A clear yellow-green gem.",
+    "ex": "Peridot is the birthstone for August.",
+    "say": "PAIR-ih-doh",
+    "note": "Some peridot has come to Earth inside meteorites.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "carnelian",
+    "pos": "noun",
+    "def": "A reddish orange stone, used for beads and seals since ancient times.",
+    "ex": "The Egyptian necklace had beads of carnelian and gold.",
+    "say": "kar-NEEL-yun",
+    "note": "",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "onyx",
+    "pos": "noun",
+    "def": "A stone with straight bands, often black and white.",
+    "ex": "The chess set was carved from onyx.",
+    "say": "ON-iks",
+    "note": "Greek for claw or fingernail.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tanzanite",
+    "pos": "noun",
+    "def": "A violet-blue gem found only in Tanzania, in East Africa.",
+    "ex": "The tanzanite looked blue from one side and purple from the other.",
+    "say": "TAN-zuh-nyte",
+    "note": "Discovered in 1967.",
+    "themes": [
+     "treasure",
+     "places"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fluorite",
+    "pos": "noun",
+    "def": "A glassy mineral in many colours that often grows in cubes.",
+    "ex": "Under a special lamp the fluorite glowed blue.",
+    "say": "FLOR-yte",
+    "note": "",
+    "themes": [
+     "science",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "conglomerate",
+    "pos": "noun",
+    "def": "A rock made of round pebbles stuck together.",
+    "ex": "The conglomerate looked like a pudding full of raisins.",
+    "say": "kun-GLOM-er-it",
+    "note": "From Latin for rolled into a ball.",
+    "themes": [
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scree",
+    "pos": "noun",
+    "def": "Loose broken stones lying on the side of a mountain.",
+    "ex": "We slid down the scree in a cloud of dust.",
+    "say": "SKREE",
+    "note": "From Old Norse for landslide.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moraine",
+    "pos": "noun",
+    "def": "A long pile of rocks and dirt left by a glacier (a slow river of ice).",
+    "ex": "The trail to the lake climbs over an old moraine.",
+    "say": "muh-RAYN",
+    "note": "",
+    "themes": [
+     "nature",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "petroglyph",
+    "pos": "noun",
+    "def": "A picture carved into rock long ago.",
+    "ex": "Each petroglyph is a gift from people who lived here long before us.",
+    "say": "PET-ruh-glif",
+    "note": "Greek for rock carving.",
+    "themes": [
+     "history",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "breccia",
+    "pos": "noun",
+    "def": "A rock made of sharp broken pieces stuck together.",
+    "ex": "The breccia formed where the cliff had fallen.",
+    "say": "BRECH-uh",
+    "note": "Italian. When the pieces are round, the rock is conglomerate.",
+    "themes": [
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stromatolite",
+    "pos": "noun",
+    "def": "A layered mound of rock built by tiny living things in shallow water.",
+    "ex": "Some stromatolites are more than three billion years old.",
+    "say": "stroh-MAT-uh-lyte",
+    "note": "Greek for layer and stone.",
+    "themes": [
+     "fossils",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "concretion",
+    "pos": "noun",
+    "def": "A hard, often round lump that grew inside softer rock.",
+    "ex": "Red Rock Coulee in Alberta is dotted with giant round concretions.",
+    "say": "kun-KREE-shun",
+    "note": "",
+    "themes": [
+     "science",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "esker",
+    "pos": "noun",
+    "def": "A long, winding ridge of sand and gravel left by a river that ran under the ice.",
+    "ex": "Caribou walk along the esker to stay out of the wet ground.",
+    "say": "ES-ker",
+    "note": "From Irish.",
+    "themes": [
+     "nature",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "drumlin",
+    "pos": "noun",
+    "def": "A smooth, egg-shaped hill made by a moving glacier (a slow river of ice).",
+    "ex": "The farmhouse sits on top of a drumlin.",
+    "say": "DRUM-lin",
+    "note": "From Irish for a small ridge.",
+    "themes": [
+     "nature"
+    ],
+    "g": 5
+   },
+   {
+    "w": "karst",
+    "pos": "noun",
+    "def": "Land full of caves and sinkholes, where water has eaten away the limestone (a soft, pale rock).",
+    "ex": "Streams vanish underground in the karst.",
+    "say": "KARST",
+    "note": "Named after a stony region between Slovenia and Italy.",
+    "themes": [
+     "nature",
+     "caves"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kimberlite",
+    "pos": "noun",
+    "def": "A volcanic rock that can carry diamonds up from deep in the Earth.",
+    "ex": "The diamond mine follows a pipe of kimberlite.",
+    "say": "KIM-ber-lyte",
+    "note": "Named after Kimberley, in South Africa.",
+    "themes": [
+     "science",
+     "treasure",
+     "volcanoes"
+    ],
+    "g": 5
+   },
+   {
+    "w": "galena",
+    "pos": "noun",
+    "def": "A shiny grey mineral that is the main source of lead.",
+    "ex": "The galena had broken into perfect little cubes.",
+    "say": "guh-LEE-nuh",
+    "note": "",
+    "themes": [
+     "metals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "corundum",
+    "pos": "noun",
+    "def": "A very hard mineral; red corundum is ruby, and the other colours are sapphire.",
+    "ex": "Only diamond is a harder natural gem than corundum.",
+    "say": "kuh-RUN-dum",
+    "note": "From Tamil, a language of southern India and Sri Lanka.",
+    "themes": [
+     "science",
+     "treasure"
+    ],
+    "g": 5
+   },
+   {
+    "w": "beryl",
+    "pos": "noun",
+    "def": "A hard mineral; green beryl is emerald, and pale blue beryl is aquamarine.",
+    "ex": "Miners have found crystals of beryl longer than a bus.",
+    "say": "BAIR-ul",
+    "note": "",
+    "themes": [
+     "science",
+     "treasure"
+    ],
+    "g": 5
+   },
+   {
+    "w": "zircon",
+    "pos": "noun",
+    "def": "A tough mineral whose tiny grains can tell scientists how old a rock is.",
+    "ex": "A grain of zircon from Australia is about 4.4 billion years old.",
+    "say": "ZUR-kon",
+    "note": "",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "loess",
+    "pos": "noun",
+    "def": "Fine yellow dust that the wind has piled into thick layers.",
+    "ex": "Farms in northern China grow on deep loess.",
+    "say": "LESS",
+    "note": "From German for loose. It is also said as LOH-ess.",
+    "themes": [
+     "nature",
+     "farm"
+    ],
+    "g": 6
+   },
+   {
+    "w": "batholith",
+    "pos": "noun",
+    "def": "A huge mass of rock that cooled deep underground and was later uncovered.",
+    "ex": "Much of British Columbia's Coast Mountains is one great batholith.",
+    "say": "BATH-uh-lith",
+    "note": "Greek for deep stone.",
+    "themes": [
+     "science",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "travertine",
+    "pos": "noun",
+    "def": "A pale stone, full of small holes, left behind by hot springs.",
+    "ex": "The outside of the Colosseum in Rome is built of travertine.",
+    "say": "TRAV-er-teen",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cleavage",
+    "pos": "noun",
+    "def": "The way a mineral splits along flat, smooth planes.",
+    "ex": "Mica has perfect cleavage, so it peels into sheets.",
+    "say": "KLEE-vij",
+    "note": "From cleave, to split.",
+    "themes": [
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "asbestos",
+    "pos": "noun",
+    "def": "A mineral of soft threads that does not burn, once used in buildings until people learned that its dust harms the lungs.",
+    "ex": "Workers in masks took the asbestos out of the old school.",
+    "say": "as-BES-tus",
+    "note": "From Greek for something that cannot be put out.",
+    "themes": [
+     "science",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "conflict diamond",
+    "pos": "noun",
+    "def": "A diamond mined in a war zone and sold to pay for the fighting.",
+    "ex": "The jeweller asks for papers to prove that no stone is a conflict diamond.",
+    "say": "",
+    "note": "Since 2003 many countries have checked diamonds under an agreement called the Kimberley Process.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 9
    }
   ],
   "treasure": [
@@ -695,19 +1687,21 @@
     "note": "From Greek monos, one, and lithos, stone.",
     "themes": [
      "stones"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "megalith",
     "pos": "noun",
-    "def": "A very large stone used to build an ancient monument.",
+    "def": "A very large stone used to build an ancient monument (a great work made to last).",
     "ex": "Stonehenge is built from megaliths.",
     "say": "MEG-uh-lith",
     "note": "From Greek megas, great, and lithos, stone.",
     "themes": [
      "stones",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "menhir",
@@ -719,7 +1713,8 @@
     "themes": [
      "stones",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "gastrolith",
@@ -731,7 +1726,8 @@
     "themes": [
      "stones",
      "dinosaurs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lodestone",
@@ -742,7 +1738,8 @@
     "note": "Lodestones were used to make the first compasses.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "touchstone",
@@ -753,7 +1750,8 @@
     "note": "Real gold left a streak of a certain colour on the stone.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "chalcedony",
@@ -764,18 +1762,20 @@
     "note": "Agate is one kind of chalcedony.",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "cabochon",
     "pos": "noun",
-    "def": "A gem polished into a smooth dome instead of being cut with facets.",
+    "def": "A gem polished into a smooth dome instead of being cut with facets (small flat faces).",
     "ex": "The opal was shaped as a cabochon.",
     "say": "KAB-uh-shon",
     "note": "From an old French word for head.",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "druse",
@@ -786,7 +1786,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "tektite",
@@ -798,18 +1799,20 @@
     "themes": [
      "space",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "thunderegg",
     "pos": "noun",
-    "def": "A dull round rock with a starry pattern of agate inside.",
+    "def": "A dull round rock with a starry pattern of agate (a stone with bands of colour) inside.",
     "ex": "We sawed the thunderegg in half to see the star.",
     "say": "THUN-der-egg",
     "note": "Its name comes from an old story; thunder does not really make them.",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "jet",
@@ -821,7 +1824,8 @@
     "themes": [
      "colours",
      "treasure"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "moonstone",
@@ -832,7 +1836,8 @@
     "note": "",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "alexandrite",
@@ -840,11 +1845,12 @@
     "def": "A rare gem that looks green in daylight and red in lamplight.",
     "ex": "Under the lamp, the alexandrite turned red.",
     "say": "al-ig-ZAN-drite",
-    "note": "Found in Russia in the 1830s and named after the future Tsar Alexander II.",
+    "note": "Found in Russia in the 1830s and named after the boy who later became Tsar (emperor) Alexander II.",
     "themes": [
      "treasure",
      "eponyms"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "spinel",
@@ -855,7 +1861,8 @@
     "note": "The Black Prince's Ruby in the British crown is a spinel.",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lapis lazuli",
@@ -867,7 +1874,8 @@
     "themes": [
      "colours",
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lapidary",
@@ -879,18 +1887,499 @@
     "themes": [
      "jobs",
      "treasure"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "aventurine",
     "pos": "noun",
-    "def": "A green quartz that glitters with tiny flakes.",
+    "def": "A green quartz (a hard, glassy stone) that glitters with tiny flakes.",
     "ex": "The aventurine twinkled like a starry sky.",
     "say": "uh-VEN-chur-een",
     "note": "Named after a sparkly Italian glass that was said to be made by chance.",
     "themes": [
      "treasure"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "fulgurite",
+    "pos": "noun",
+    "def": "A tube of natural glass made when lightning strikes sand.",
+    "ex": "The fulgurite looked like a crusty root.",
+    "say": "FUL-gyuh-ryte",
+    "note": "From Latin fulgur, lightning.",
+    "themes": [
+     "weather",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cairn",
+    "pos": "noun",
+    "def": "A pile of stones built to mark a path, a hilltop or a special place.",
+    "ex": "In the fog we walked from cairn to cairn.",
+    "say": "KAIRN",
+    "note": "From Scottish Gaelic.",
+    "themes": [
+     "nature",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dolmen",
+    "pos": "noun",
+    "def": "An ancient tomb of standing stones with a great flat stone on top.",
+    "ex": "Sheep sheltered under the dolmen from the rain.",
+    "say": "DOHL-mun",
+    "note": "From Breton, perhaps for stone table.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cromlech",
+    "pos": "noun",
+    "def": "An old Welsh word for a tomb built of huge stones, also used for a circle of standing stones.",
+    "ex": "The cromlech has stood on the hill for five thousand years.",
+    "say": "KROM-lek",
+    "note": "Welsh for bent flat stone.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trilithon",
+    "pos": "noun",
+    "def": "Two standing stones with a third laid across the top like a door frame.",
+    "ex": "The tallest trilithon at Stonehenge stands over seven metres high.",
+    "say": "TRY-lih-thon",
+    "note": "Greek for three stones.",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sarsen",
+    "pos": "noun",
+    "def": "One of the big sandstone blocks that lie on the hills of southern England.",
+    "ex": "The largest stones at Stonehenge are sarsens.",
+    "say": "SAR-sun",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stele",
+    "pos": "noun",
+    "def": "A tall carved stone slab, set up long ago to tell a story or honour a person.",
+    "ex": "The king's laws were carved on a black stele.",
+    "say": "STEE-lee",
+    "note": "Greek. The plural is steles or stelae.",
+    "themes": [
+     "history",
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ashlar",
+    "pos": "noun",
+    "def": "Stone cut into neat square blocks for building.",
+    "ex": "The palace walls are of fine white ashlar.",
+    "say": "ASH-ler",
+    "note": "",
+    "themes": [
+     "buildings",
+     "castle"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tor",
+    "pos": "noun",
+    "def": "A rocky peak or hill, especially in the southwest of England.",
+    "ex": "Ponies grazed below the tor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "grike",
+    "pos": "noun",
+    "def": "A deep crack between flat blocks of limestone (a soft, pale rock).",
+    "ex": "Ferns grow in the shade of the grike.",
+    "say": "GRYKE",
+    "note": "The flat blocks between the cracks are called clints.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "whinstone",
+    "pos": "noun",
+    "def": "A northern English and Scottish name for any hard, dark rock.",
+    "ex": "The old road was paved with whinstone.",
+    "say": "WIN-stohn",
+    "note": "",
+    "themes": [
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "puddingstone",
+    "pos": "noun",
+    "def": "A rock full of round, coloured pebbles, like fruit in a pudding.",
+    "ex": "The puddingstone near Bruce Mines, Ontario, has red pebbles in white rock.",
+    "say": "PUUD-ing-stohn",
+    "note": "",
+    "themes": [
+     "food",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hagstone",
+    "pos": "noun",
+    "def": "A stone with a natural hole through it, once hung up for good luck.",
+    "ex": "The fisherman tied a hagstone to his boat.",
+    "say": "",
+    "note": "People said that it kept witches away.",
+    "themes": [
+     "folklore",
+     "beach"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snakestone",
+    "pos": "noun",
+    "def": "An old name for an ammonite, a fossil shell curled like a sleeping snake.",
+    "ex": "The shop in Whitby sold a snakestone with a carved head.",
+    "say": "",
+    "note": "A legend says that Saint Hilda turned all the snakes to stone.",
+    "themes": [
+     "fossils",
+     "folklore"
+    ],
+    "g": 3
+   },
+   {
+    "w": "toadstone",
+    "pos": "noun",
+    "def": "A round brown stone once believed to grow in the head of a toad.",
+    "ex": "The queen's ring held a toadstone to warn her of poison.",
+    "say": "",
+    "note": "Many toadstones are really the fossil teeth of fish.",
+    "themes": [
+     "fossils",
+     "folklore"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thunderstone",
+    "pos": "noun",
+    "def": "An old name for a fossil or stone tool that people thought had fallen with the lightning.",
+    "ex": "Grandfather kept a thunderstone on the roof beam to protect the house.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "folklore",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philosopher's stone",
+    "pos": "noun",
+    "def": "A magical stone, believed to turn plain metal into gold and give long life.",
+    "ex": "The old alchemist (an early chemist) searched all his life for the philosopher's stone.",
+    "say": "fih-LOS-uh-ferz",
+    "note": "",
+    "themes": [
+     "folklore",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bezoar",
+    "pos": "noun",
+    "def": "A hard lump from the stomach of a goat or other animal, once prized as a cure for poison.",
+    "ex": "The prince kept a bezoar in a golden case.",
+    "say": "BEE-zor",
+    "note": "From Persian for protection from poison.",
+    "themes": [
+     "history",
+     "animals"
+    ],
+    "g": 6
+   },
+   {
+    "w": "adamant",
+    "pos": "noun",
+    "def": "A stone in old stories, too hard for anything to break.",
+    "ex": "The giant's gate was made of adamant.",
+    "say": "AD-uh-munt",
+    "note": "Greek for unbreakable. Diamond comes from the same word, and so does being adamant: refusing to change your mind.",
+    "themes": [
+     "folklore"
+    ],
+    "g": 5
+   },
+   {
+    "w": "carbuncle",
+    "pos": "noun",
+    "def": "An old name for a glowing red gem, most often a garnet.",
+    "ex": "In the tale, one carbuncle lit the whole cave.",
+    "say": "KAR-bung-kul",
+    "note": "Latin for little coal. Today it more often means a painful lump on the skin.",
+    "themes": [
+     "treasure",
+     "folklore"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bloodstone",
+    "pos": "noun",
+    "def": "A dark green stone with small red spots.",
+    "ex": "The seal ring was cut from bloodstone.",
+    "say": "",
+    "note": "Also called heliotrope, from Greek for sun-turner.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chrysoprase",
+    "pos": "noun",
+    "def": "An apple-green stone, a kind of quartz (a hard, glassy mineral).",
+    "ex": "The chapel wall was set with polished chrysoprase.",
+    "say": "KRIS-uh-prayz",
+    "note": "Greek for gold and leek, a green vegetable.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sardonyx",
+    "pos": "noun",
+    "def": "A stone with straight bands of brownish red and white.",
+    "ex": "The Roman ring was carved from sardonyx.",
+    "say": "sar-DON-iks",
+    "note": "",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jacinth",
+    "pos": "noun",
+    "def": "A reddish orange gem, a kind of zircon (a hard, sparkling mineral).",
+    "ex": "The crown had a jacinth on each point.",
+    "say": "JAY-sinth",
+    "note": "From the same word as hyacinth.",
+    "themes": [
+     "treasure"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cairngorm",
+    "pos": "noun",
+    "def": "A smoky brown or yellow quartz (a hard, glassy stone) from the Scottish mountains of the same name.",
+    "ex": "His kilt pin had a cairngorm in it.",
+    "say": "KAIRN-gorm",
+    "note": "",
+    "themes": [
+     "treasure"
+    ],
+    "g": 4
+   },
+   {
+    "w": "iolite",
+    "pos": "noun",
+    "def": "A violet-blue gem that changes colour as you turn it.",
+    "ex": "Hold the iolite sideways and the blue turns to pale yellow.",
+    "say": "EYE-uh-lyte",
+    "note": "From Greek for violet.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sunstone",
+    "pos": "noun",
+    "def": "A stone with bright flakes inside that flash like sparks.",
+    "ex": "The sunstone flickered as if it held a fire.",
+    "say": "",
+    "note": "Vikings are said to have used another sunstone to find the sun on cloudy days.",
+    "themes": [
+     "treasure",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moldavite",
+    "pos": "noun",
+    "def": "A green natural glass made when a rock from space hit Europe about 15 million years ago.",
+    "ex": "The moldavite was full of tiny bubbles.",
+    "say": "MOHL-duh-vyte",
+    "note": "Named after the Moldau, a Czech river.",
+    "themes": [
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Pele's hair",
+    "pos": "noun",
+    "def": "Thin golden threads of volcanic glass, spun by the wind from flying lava.",
+    "ex": "Pele's hair lay on the black rock like dry grass.",
+    "say": "PEH-lehz",
+    "note": "Named after Pele, the Hawaiian goddess of volcanoes.",
+    "themes": [
+     "volcanoes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "desert rose",
+    "pos": "noun",
+    "def": "A cluster of flat crystals shaped like a flower, found in dry, sandy places.",
+    "ex": "Khadija brought home a desert rose from Tunisia.",
+    "say": "",
+    "note": "Most are made of gypsum (a soft white mineral) and sand.",
+    "themes": [
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Blue John",
+    "pos": "noun",
+    "def": "A banded purple and yellow stone found in one hill in Derbyshire, England.",
+    "ex": "The vase was carved from a single piece of Blue John.",
+    "say": "",
+    "note": "Perhaps from the French bleu-jaune, blue-yellow.",
+    "themes": [
+     "treasure",
+     "colours"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ventifact",
+    "pos": "noun",
+    "def": "A stone shaped and polished by sand blowing in the wind.",
+    "ex": "Every ventifact in the valley faces the wind.",
+    "say": "VEN-tih-fakt",
+    "note": "Latin for made by wind.",
+    "themes": [
+     "nature",
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "electrum",
+    "pos": "noun",
+    "def": "A natural mix of gold and silver.",
+    "ex": "Some of the first coins in the world were stamped from electrum.",
+    "say": "ih-LEK-trum",
+    "note": "From the Greek for amber, which gave us the word electric too.",
+    "themes": [
+     "metals",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "intaglio",
+    "pos": "noun",
+    "def": "A picture cut down into a gem, so that it stands up when pressed into wax.",
+    "ex": "He sealed the letter with an intaglio of a lion.",
+    "say": "in-TAL-yoh",
+    "note": "Italian for carving.",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pietra dura",
+    "pos": "noun",
+    "def": "A picture made of coloured stones cut to fit together like a puzzle.",
+    "ex": "The table top is pietra dura, with birds and lemons.",
+    "say": "PYEH-truh DOOR-uh",
+    "note": "Italian for hard stone. The flowers on the Taj Mahal are made in a similar way.",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scagliola",
+    "pos": "noun",
+    "def": "Coloured plaster polished to look like marble.",
+    "ex": "Knock on the column and you can tell that it is scagliola, not stone.",
+    "say": "skal-YOH-luh",
+    "note": "From Italian for small chips.",
+    "themes": [
+     "buildings",
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "asterism",
+    "pos": "noun",
+    "def": "A star of light that seems to float on a rounded gem.",
+    "ex": "The sapphire is famous for its six-pointed asterism.",
+    "say": "AS-tuh-riz-um",
+    "note": "From Greek for star. It also means a small group of stars in the sky.",
+    "themes": [
+     "treasure",
+     "space"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cinnabar",
+    "pos": "noun",
+    "def": "A bright red mineral that contains mercury (a poisonous liquid metal).",
+    "ex": "Look at the cinnabar, but do not touch it.",
+    "say": "SIN-uh-bar",
+    "note": "",
+    "themes": [
+     "colours",
+     "metals"
+    ],
+    "g": 5
    }
   ]
  },
@@ -902,5 +2391,5 @@
   "Mindat.org mineral database (facts only)",
   "Royal Ontario Museum and Royal Tyrrell Museum pages (amethyst, ammolite)"
  ],
- "notes": "Overlap with the Stones (-lith) glossary: only monolith, megalith and gastrolith could be on it (3 of 74 words). Provincial emblems checked: amethyst is the official mineral of Ontario (1975) and jade the official gemstone of British Columbia (1968). Ammolite is called \"Alberta's gem\" in many sources but is not the province's official stone, so the entry only says where it is found. Left out and logged: cleavage (R, Your call: it is the right mineral word for how a crystal splits, but the everyday meaning makes it awkward for a class sheet); carbuncle (Your call: an old name for a red gem, but today mostly a skin boil); bloodstone (G, Your call: a harmless green stone, but the name and its old legend are gory); bezoar (B, Removed: a lump formed in an animal's stomach); cinnabar and orpiment (Your call: poisonous minerals, left out to keep the list light)."
+ "notes": "Overlap with the Stones (-lith) glossary: only monolith, megalith and gastrolith could be on it (3 of 74 words). Provincial emblems checked: amethyst is the official mineral of Ontario (1975) and jade the official gemstone of British Columbia (1968). Ammolite is called \"Alberta's gem\" in many sources but is not the province's official stone, so the entry only says where it is found. Left out and logged: cleavage (R, Your call: it is the right mineral word for how a crystal splits, but the everyday meaning makes it awkward for a class sheet); carbuncle (Your call: an old name for a red gem, but today mostly a skin boil); bloodstone (G, Your call: a harmless green stone, but the name and its old legend are gory); bezoar (B, Removed: a lump formed in an animal's stomach); cinnabar and orpiment (Your call: poisonous minerals, left out to keep the list light). Checked and doubled 27 December 2026: every word has a grade (g). Now in from the left-out list: bloodstone, carbuncle, bezoar, cinnabar and cleavage (graded; cleavage only in its mineral sense). Coprolite is in the dinosaur collection, orpiment in Colours. Asbestos (7) and conflict diamond (9) carry the hardest facts."
 }

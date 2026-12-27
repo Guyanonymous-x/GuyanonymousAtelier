@@ -3,7 +3,7 @@
  "title": "Shapes",
  "shelf": "B",
  "inspiredBy": "Phrontistery: Shapes (-iform) (for the Treasure -iform words only)",
- "intro": "Shapes are everywhere: in stop signs, honeycombs, snowflakes and stars. Here are flat shapes, solid shapes, shape words for geometry and art, and some old shape adjectives ending in -iform, which means shaped like.",
+ "intro": "Shapes are everywhere: in stop signs, honeycombs, snowflakes and stars. Here are flat shapes, solid shapes, words for lines and angles, odd shapes that puzzle the eye, and old shape adjectives, many of them ending in -iform, which means shaped like.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "square",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "triangle",
@@ -38,7 +40,8 @@
     "themes": [
      "math",
      "music"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "rectangle",
@@ -49,7 +52,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "oval",
@@ -60,7 +64,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "star",
@@ -71,7 +76,8 @@
     "note": "",
     "themes": [
      "space"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "heart",
@@ -80,7 +86,8 @@
     "ex": "She cut a red heart out of paper.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "diamond",
@@ -91,7 +98,8 @@
     "note": "",
     "themes": [
      "rocks"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "line",
@@ -103,7 +111,8 @@
     "themes": [
      "math",
      "art"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "dot",
@@ -114,7 +123,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "curve",
@@ -125,7 +135,8 @@
     "note": "",
     "themes": [
      "art"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "zigzag",
@@ -136,7 +147,8 @@
     "note": "",
     "themes": [
      "patterns"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "corner",
@@ -147,7 +159,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "side",
@@ -158,7 +171,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cube",
@@ -169,7 +183,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "ball",
@@ -180,7 +195,8 @@
     "note": "",
     "themes": [
      "toys"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cone",
@@ -192,7 +208,8 @@
     "themes": [
      "math",
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "box",
@@ -201,7 +218,8 @@
     "ex": "The new boots came in a big box.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "round",
@@ -210,7 +228,8 @@
     "ex": "The table in our kitchen is round.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "straight",
@@ -219,7 +238,204 @@
     "ex": "Use a ruler to draw a straight line.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "shape",
+    "pos": "noun",
+    "def": "The outline or form of a thing, such as round, square or like a star.",
+    "ex": "What shape is this cookie?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ring",
+    "pos": "noun",
+    "def": "A round band with a hole in the middle.",
+    "ex": "We stood in a ring around the campfire.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "cross",
+    "pos": "noun",
+    "def": "A shape made by two lines that go over each other.",
+    "ex": "Put a cross on the map where we hid the box.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "arrow",
+    "pos": "noun",
+    "def": "A line with a pointed end that shows which way to go.",
+    "ex": "Follow the arrow to the washroom.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "loop",
+    "pos": "noun",
+    "def": "A line, rope or road that goes around and meets itself.",
+    "ex": "Make a loop with your shoelace.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "point",
+    "pos": "noun",
+    "def": "The sharp end of something.",
+    "ex": "The point of my pencil broke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 0
+   },
+   {
+    "w": "swirl",
+    "pos": "noun",
+    "def": "A shape that twists around, like cream stirred into cocoa.",
+    "ex": "The baker made a swirl of icing on each cupcake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flat",
+    "pos": "adjective",
+    "def": "Smooth and level, with no bumps.",
+    "ex": "The Prairies look flat for miles and miles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pointy",
+    "pos": "adjective",
+    "def": "Having a sharp end or tip.",
+    "ex": "The gnome wore a tall, pointy hat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "wavy",
+    "pos": "adjective",
+    "def": "Going gently up and down, like water.",
+    "ex": "Draw a wavy line for the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crooked",
+    "pos": "adjective",
+    "def": "Bent, twisted or not straight.",
+    "ex": "The witch's house had a crooked chimney.",
+    "say": "KROOK-id",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "tube",
+    "pos": "noun",
+    "def": "A long, round, hollow shape, like a straw.",
+    "ex": "We made a telescope from a cardboard tube.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "squiggle",
+    "pos": "noun",
+    "def": "A short, wiggly line.",
+    "ex": "The baby's drawing was one big purple squiggle.",
+    "say": "SKWIG-ul",
+    "note": "Perhaps squirm and wriggle put together.",
+    "themes": [
+     "art"
+    ],
+    "g": 1
+   },
+   {
+    "w": "teardrop",
+    "pos": "noun",
+    "def": "A shape that is round at the bottom and pointed at the top, like a drop of water.",
+    "ex": "Each earring was a tiny glass teardrop.",
+    "say": "TEER-drop",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "outline",
+    "pos": "noun",
+    "def": "The line around the outside of a shape.",
+    "ex": "Trace the outline of your hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 1
+   },
+   {
+    "w": "coil",
+    "pos": "noun",
+    "def": "Something wound around and around in rings.",
+    "ex": "The garden hose lay in a coil.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "half",
+    "pos": "noun",
+    "def": "One of two parts that are the same size.",
+    "ex": "Cut the circle down the middle and give me one half.",
+    "say": "HAF",
+    "note": "The l is silent.",
+    "themes": [
+     "math"
+    ],
+    "g": 1
+   },
+   {
+    "w": "slanted",
+    "pos": "adjective",
+    "def": "Leaning to one side, not straight up and down.",
+    "ex": "Snow slides off our slanted roof.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
    }
   ],
   "stretch": [
@@ -232,7 +448,8 @@
     "note": "Greek pente means five.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "hexagon",
@@ -245,7 +462,8 @@
      "math",
      "patterns",
      "insects"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "octagon",
@@ -256,7 +474,8 @@
     "note": "Octo means eight, as in octopus.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "polygon",
@@ -267,7 +486,8 @@
     "note": "Greek for many angles.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "quadrilateral",
@@ -278,41 +498,45 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "parallelogram",
     "pos": "noun",
-    "def": "A four-sided shape whose opposite sides are parallel.",
+    "def": "A four-sided shape whose opposite sides are parallel (always the same distance apart).",
     "ex": "Push a rectangle sideways and it becomes a parallelogram.",
     "say": "pair-uh-LEL-uh-gram",
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "rhombus",
     "pos": "noun",
     "def": "A four-sided shape with all sides equal, often called a diamond.",
-    "ex": "The argyle socks had a pattern of rhombuses.",
+    "ex": "The socks had a pattern of blue and red rhombuses.",
     "say": "ROM-bus",
     "note": "",
     "themes": [
      "math",
      "patterns"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "trapezoid",
     "pos": "noun",
-    "def": "A four-sided shape with just one pair of parallel sides.",
+    "def": "A four-sided shape with just one pair of parallel sides (sides that never get closer together).",
     "ex": "The red block in the pattern set is a trapezoid.",
     "say": "TRAP-uh-zoyd",
     "note": "In Britain this shape is usually called a trapezium.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "semicircle",
@@ -323,7 +547,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "crescent",
@@ -334,7 +559,8 @@
     "note": "",
     "themes": [
      "space"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "spiral",
@@ -345,7 +571,8 @@
     "note": "",
     "themes": [
      "patterns"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sphere",
@@ -357,7 +584,8 @@
     "themes": [
      "math",
      "space"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cylinder",
@@ -368,7 +596,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pyramid",
@@ -380,7 +609,8 @@
     "themes": [
      "math",
      "history"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "prism",
@@ -393,7 +623,8 @@
      "math",
      "colours",
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "angle",
@@ -404,7 +635,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "edge",
@@ -415,7 +647,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "face",
@@ -426,18 +659,20 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "vertex",
     "pos": "noun",
     "def": "A corner point where sides or edges meet.",
-    "ex": "A triangle has three vertices.",
+    "ex": "Put a red dot on each vertex of the triangle.",
     "say": "VUR-teks",
     "note": "The plural is vertices.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "symmetry",
@@ -450,7 +685,8 @@
      "math",
      "patterns",
      "art"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "diagonal",
@@ -461,7 +697,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "arc",
@@ -472,7 +709,277 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "arch",
+    "pos": "noun",
+    "def": "A curved shape over an opening, like an upside-down letter U.",
+    "ex": "We walked under the stone arch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dome",
+    "pos": "noun",
+    "def": "A round roof like half a ball.",
+    "ex": "The planetarium has a huge dome.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "space"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wedge",
+    "pos": "noun",
+    "def": "A piece that is thick at one end and thin at the other.",
+    "ex": "I ate a wedge of watermelon.",
+    "say": "WEJ",
+    "note": "",
+    "themes": [
+     "food",
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "grid",
+    "pos": "noun",
+    "def": "Straight lines that cross to make rows of squares.",
+    "ex": "Tic-tac-toe is played on a small grid.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "patterns",
+     "math"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lopsided",
+    "pos": "adjective",
+    "def": "Higher or bigger on one side than the other.",
+    "ex": "Our snowman was lopsided but proud.",
+    "say": "lop-SY-did",
+    "note": "",
+    "themes": [
+     "snow"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jagged",
+    "pos": "adjective",
+    "def": "With a rough edge full of sharp points.",
+    "ex": "The mountains made a jagged line against the sky.",
+    "say": "JAG-id",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 2
+   },
+   {
+    "w": "oblong",
+    "pos": "adjective",
+    "def": "Longer than it is wide.",
+    "ex": "The bread was baked in an oblong pan.",
+    "say": "OB-long",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "heptagon",
+    "pos": "noun",
+    "def": "A flat shape with seven sides.",
+    "ex": "The British 50-pence coin is a curvy heptagon.",
+    "say": "HEP-tuh-gon",
+    "note": "Greek hepta means seven.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nonagon",
+    "pos": "noun",
+    "def": "A flat shape with nine sides.",
+    "ex": "He drew a nonagon and gave each side a different colour.",
+    "say": "NON-uh-gon",
+    "note": "Also called an enneagon.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "decagon",
+    "pos": "noun",
+    "def": "A flat shape with ten sides.",
+    "ex": "Ten children, one on each side, could sit around a decagon.",
+    "say": "DEK-uh-gon",
+    "note": "Greek deka means ten.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kite",
+    "pos": "noun",
+    "def": "A four-sided shape with two short sides that meet and two long sides that meet.",
+    "ex": "In math class, a kite never needs any wind.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "right angle",
+    "pos": "noun",
+    "def": "A square corner, like the corner of a book.",
+    "ex": "The wall and the floor meet at a right angle.",
+    "say": "",
+    "note": "Right here comes from an old meaning, straight.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "parallel",
+    "pos": "adjective",
+    "def": "Going side by side and never meeting, like train tracks.",
+    "ex": "The two rows of desks are parallel.",
+    "say": "PAIR-uh-lel",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "perpendicular",
+    "pos": "adjective",
+    "def": "Meeting at a square corner.",
+    "ex": "The flagpole is perpendicular to the ground.",
+    "say": "pur-pun-DIK-yuh-ler",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "horizontal",
+    "pos": "adjective",
+    "def": "Going straight across, like the line where land meets sky.",
+    "ex": "Hang the shelf so that it is perfectly horizontal.",
+    "say": "hor-ih-ZON-tul",
+    "note": "From horizon.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vertical",
+    "pos": "adjective",
+    "def": "Going straight up and down.",
+    "ex": "The tent poles must be vertical.",
+    "say": "VUR-tih-kul",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "equilateral triangle",
+    "pos": "noun",
+    "def": "A triangle with three sides the same length.",
+    "ex": "The yield sign is an equilateral triangle standing on its tip.",
+    "say": "ee-kwih-LAT-er-ul",
+    "note": "Latin for equal sides.",
+    "themes": [
+     "math"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hemisphere",
+    "pos": "noun",
+    "def": "Half of a ball or globe.",
+    "ex": "Canada is in the northern hemisphere.",
+    "say": "HEM-ih-sfeer",
+    "note": "Hemi- is Greek for half.",
+    "themes": [
+     "math",
+     "maps"
+    ],
+    "g": 3
+   },
+   {
+    "w": "perimeter",
+    "pos": "noun",
+    "def": "The distance all the way around a flat shape.",
+    "ex": "We walked the perimeter of the soccer field.",
+    "say": "puh-RIM-ih-ter",
+    "note": "Greek for measure around.",
+    "themes": [
+     "math",
+     "measuring"
+    ],
+    "g": 3
+   },
+   {
+    "w": "silhouette",
+    "pos": "noun",
+    "def": "The dark shape of something with light behind it.",
+    "ex": "The owl was a silhouette against the moon.",
+    "say": "sil-oo-ET",
+    "note": "Named after Étienne de Silhouette, a French minister of the 1700s.",
+    "themes": [
+     "art",
+     "eponyms"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lattice",
+    "pos": "noun",
+    "def": "Strips that cross each other with holes between them.",
+    "ex": "The pie had a lattice of pastry on top.",
+    "say": "LAT-iss",
+    "note": "",
+    "themes": [
+     "patterns",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kitty-corner",
+    "pos": "adverb",
+    "def": "Across from something on the slant, from corner to corner.",
+    "ex": "The library is kitty-corner from the bank.",
+    "say": "",
+    "note": "From cater, an old word for four, as on dice. It has nothing to do with cats.",
+    "themes": [
+     "Canada"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -486,7 +993,8 @@
     "themes": [
      "math",
      "space"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "parabola",
@@ -498,7 +1006,8 @@
     "themes": [
      "math",
      "science"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "helix",
@@ -510,7 +1019,8 @@
     "themes": [
      "math",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "torus",
@@ -521,18 +1031,20 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "polyhedron",
     "pos": "noun",
-    "def": "A solid shape whose faces are all flat polygons.",
+    "def": "A solid shape whose faces are all flat polygons (shapes with straight sides).",
     "ex": "A cube and a pyramid are both polyhedrons.",
     "say": "pol-ee-HEE-drun",
     "note": "The plural can be polyhedra.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "tetrahedron",
@@ -543,7 +1055,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "octahedron",
@@ -555,7 +1068,8 @@
     "themes": [
      "math",
      "rocks"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "dodecahedron",
@@ -566,7 +1080,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "icosahedron",
@@ -577,19 +1092,21 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "Platonic solid",
     "pos": "noun",
-    "def": "One of the five solids whose faces are all the same regular polygon.",
+    "def": "One of the five solids whose faces are all the same regular polygon (flat shape with equal sides and angles).",
     "ex": "The five Platonic solids are the tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
     "say": "pluh-TON-ik",
     "note": "Named after the Greek thinker Plato, who wrote about them.",
     "themes": [
      "math",
      "sacred geometry"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "tessellation",
@@ -602,7 +1119,8 @@
      "math",
      "patterns",
      "art"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "congruent",
@@ -613,7 +1131,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "concave",
@@ -625,7 +1144,8 @@
     "themes": [
      "math",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "convex",
@@ -637,7 +1157,8 @@
     "themes": [
      "math",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "annulus",
@@ -648,7 +1169,8 @@
     "note": "Latin for little ring.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "frustum",
@@ -659,7 +1181,8 @@
     "note": "",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "vesica piscis",
@@ -667,12 +1190,13 @@
     "def": "The almond shape where two equal circles overlap through each other's centres.",
     "ex": "Draw two circles with your compass and shade the vesica piscis between them.",
     "say": "VES-ih-kuh PIS-kis",
-    "note": "Latin, linked to a fish. A key shape in sacred geometry and Gothic windows.",
+    "note": "Latin for the bladder of a fish. A key shape in sacred geometry and Gothic (pointed, medieval) windows.",
     "themes": [
      "math",
      "sacred geometry",
      "art"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "golden rectangle",
@@ -684,7 +1208,8 @@
     "themes": [
      "math",
      "sacred geometry"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "circumference",
@@ -696,7 +1221,8 @@
     "themes": [
      "math",
      "measuring"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "radius",
@@ -708,7 +1234,8 @@
     "themes": [
      "math",
      "measuring"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "tangent",
@@ -719,7 +1246,451 @@
     "note": "To go off on a tangent means to wander off the topic.",
     "themes": [
      "math"
-    ]
+    ],
+    "g": 7
+   },
+   {
+    "w": "isosceles triangle",
+    "pos": "noun",
+    "def": "A triangle with two sides the same length.",
+    "ex": "The front of the tent is an isosceles triangle.",
+    "say": "eye-SOS-uh-leez",
+    "note": "Greek for equal legs.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scalene triangle",
+    "pos": "noun",
+    "def": "A triangle with three sides of different lengths.",
+    "ex": "The torn corner of the page made a scalene triangle.",
+    "say": "SKAY-leen",
+    "note": "From Greek for uneven.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "acute angle",
+    "pos": "noun",
+    "def": "An angle smaller than a square corner.",
+    "ex": "The tip of a pizza slice is an acute angle.",
+    "say": "uh-KYOOT",
+    "note": "From Latin for sharp.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "obtuse angle",
+    "pos": "noun",
+    "def": "An angle bigger than a square corner but less than a straight line.",
+    "ex": "Lean the chair back and it makes an obtuse angle.",
+    "say": "ob-TOOSS",
+    "note": "From Latin for blunt.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "diameter",
+    "pos": "noun",
+    "def": "The distance straight across a circle through its centre.",
+    "ex": "The diameter of the pizza is thirty centimetres.",
+    "say": "dy-AM-ih-ter",
+    "note": "Twice the radius.",
+    "themes": [
+     "math",
+     "measuring"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rectangular prism",
+    "pos": "noun",
+    "def": "A solid shape with six rectangle faces, like a cereal box.",
+    "ex": "A brick is a rectangular prism.",
+    "say": "rek-TANG-gyuh-ler",
+    "note": "Also called a cuboid.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dodecagon",
+    "pos": "noun",
+    "def": "A flat shape with twelve sides.",
+    "ex": "The old Canadian five-cent coin was a dodecagon.",
+    "say": "doh-DEK-uh-gon",
+    "note": "Canada made twelve-sided nickels from 1942 to 1962.",
+    "themes": [
+     "math",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "concentric",
+    "pos": "adjective",
+    "def": "One inside another, sharing the same centre.",
+    "ex": "The stone made concentric rings in the pond.",
+    "say": "kun-SEN-trik",
+    "note": "",
+    "themes": [
+     "math",
+     "patterns"
+    ],
+    "g": 4
+   },
+   {
+    "w": "intersect",
+    "pos": "verb",
+    "def": "To cross at a point.",
+    "ex": "The two paths intersect at the old oak.",
+    "say": "in-ter-SEKT",
+    "note": "From Latin for to cut between.",
+    "themes": [
+     "math"
+    ],
+    "g": 4
+   },
+   {
+    "w": "asymmetrical",
+    "pos": "adjective",
+    "def": "Not the same on both sides.",
+    "ex": "The fiddler crab is asymmetrical, with one giant claw.",
+    "say": "ay-sih-MET-rih-kul",
+    "note": "The a- means not.",
+    "themes": [
+     "math",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "serpentine",
+    "pos": "adjective",
+    "def": "Winding from side to side like a snake.",
+    "ex": "A serpentine road led down to the harbour.",
+    "say": "SUR-pun-tyne",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sector",
+    "pos": "noun",
+    "def": "A part of a circle shaped like a slice of pie.",
+    "ex": "Colour one sector of the circle for each hour of sleep.",
+    "say": "SEK-ter",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chord",
+    "pos": "noun",
+    "def": "A straight line joining two points on a circle.",
+    "ex": "The longest chord of a circle is its diameter.",
+    "say": "KORD",
+    "note": "From Greek for a gut string, like the string of a bow.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tetromino",
+    "pos": "noun",
+    "def": "A shape made of four equal squares joined along their sides.",
+    "ex": "In Tetris, every falling piece is a tetromino.",
+    "say": "teh-TROM-ih-noh",
+    "note": "Coined by the mathematician Solomon Golomb, after domino.",
+    "themes": [
+     "math",
+     "patterns"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fractal",
+    "pos": "noun",
+    "def": "A shape whose small parts look like the whole.",
+    "ex": "A fern leaf looks like a fractal.",
+    "say": "FRAK-tul",
+    "note": "The mathematician Benoit Mandelbrot made up the word in 1975, from Latin for broken.",
+    "themes": [
+     "math",
+     "patterns",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Koch snowflake",
+    "pos": "noun",
+    "def": "A snowflake shape made by adding smaller and smaller triangles to every side.",
+    "ex": "You could zoom in on a Koch snowflake forever and still find more points.",
+    "say": "KOKH",
+    "note": "Named after the Swedish mathematician Helge von Koch, who described the curve in 1904.",
+    "themes": [
+     "math",
+     "snow",
+     "eponyms"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Möbius strip",
+    "pos": "noun",
+    "def": "A band with a half twist, so that it has only one side and one edge.",
+    "ex": "Run your finger along a Möbius strip and you touch all of it without lifting.",
+    "say": "MUR-bee-us",
+    "note": "Named after the German mathematician August Möbius, who studied it in 1858.",
+    "themes": [
+     "math",
+     "eponyms"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hexagram",
+    "pos": "noun",
+    "def": "A six-pointed star made of two triangles.",
+    "ex": "The Star of David is a hexagram.",
+    "say": "HEK-suh-gram",
+    "note": "",
+    "themes": [
+     "math",
+     "sacred geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pentagram",
+    "pos": "noun",
+    "def": "A five-pointed star drawn with five straight strokes.",
+    "ex": "You can draw a pentagram without lifting your pencil.",
+    "say": "PEN-tuh-gram",
+    "note": "",
+    "themes": [
+     "math",
+     "sacred geometry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "truncated",
+    "pos": "adjective",
+    "def": "With the top or the corners cut off.",
+    "ex": "A lampshade looks like a truncated cone.",
+    "say": "TRUNG-kay-tid",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "truncated icosahedron",
+    "pos": "noun",
+    "def": "A solid with twelve pentagons and twenty hexagons, like the classic soccer ball.",
+    "ex": "The black and white soccer ball is a puffed-up truncated icosahedron.",
+    "say": "TRUNG-kay-tid eye-koh-suh-HEE-drun",
+    "note": "A tiny carbon ball called a buckyball has the same shape.",
+    "themes": [
+     "math",
+     "sports",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "geodesic dome",
+    "pos": "noun",
+    "def": "A rounded building made of many flat triangles that share the weight.",
+    "ex": "The Biosphere in Montreal is a geodesic dome.",
+    "say": "jee-uh-DEE-sik",
+    "note": "Made famous by the American designer Buckminster Fuller.",
+    "themes": [
+     "buildings",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sinuous",
+    "pos": "adjective",
+    "def": "Bending smoothly in and out.",
+    "ex": "The otter left a sinuous track in the mud.",
+    "say": "SIN-yoo-us",
+    "note": "",
+    "themes": [
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lozenge",
+    "pos": "noun",
+    "def": "A diamond shape; also a sweet for a sore throat, which once had that shape.",
+    "ex": "The window was made of small glass lozenges set in lead.",
+    "say": "LOZ-inj",
+    "note": "",
+    "themes": [
+     "patterns",
+     "castle"
+    ],
+    "g": 5
+   },
+   {
+    "w": "squircle",
+    "pos": "noun",
+    "def": "A shape between a square and a circle.",
+    "ex": "The buttons on my phone are squircles.",
+    "say": "SKWUR-kul",
+    "note": "Square and circle put together.",
+    "themes": [
+     "math",
+     "blends"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oblate",
+    "pos": "adjective",
+    "def": "Shaped like a ball that has been pressed flat at the top and bottom.",
+    "ex": "Saturn spins so fast that it is clearly oblate.",
+    "say": "OB-layt",
+    "note": "Earth is a tiny bit oblate too.",
+    "themes": [
+     "space",
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hypotenuse",
+    "pos": "noun",
+    "def": "The longest side of a triangle with a square corner, across from that corner.",
+    "ex": "The ramp is the hypotenuse, and the wall and floor are the other sides.",
+    "say": "hy-POT-uh-noos",
+    "note": "From Greek for stretching under.",
+    "themes": [
+     "math"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amorphous",
+    "pos": "adjective",
+    "def": "Without any clear shape.",
+    "ex": "A cloud is an amorphous thing.",
+    "say": "uh-MOR-fus",
+    "note": "Greek for without form.",
+    "themes": [
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Penrose triangle",
+    "pos": "noun",
+    "def": "A drawing of a triangle that looks solid but could never be built.",
+    "ex": "Follow the corners of a Penrose triangle and your eyes get lost.",
+    "say": "PEN-rohz",
+    "note": "Drawn by the Swedish artist Oscar Reutersvärd in 1934, and made famous by Lionel and Roger Penrose.",
+    "themes": [
+     "art",
+     "math",
+     "eponyms"
+    ],
+    "g": 6
+   },
+   {
+    "w": "catenary",
+    "pos": "noun",
+    "def": "The curve made by a chain hanging from both ends.",
+    "ex": "The rope across the doorway hangs in a catenary.",
+    "say": "KAT-uh-nair-ee",
+    "note": "From Latin catena, chain.",
+    "themes": [
+     "math",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cycloid",
+    "pos": "noun",
+    "def": "The curve drawn by one point on the rim of a rolling wheel.",
+    "ex": "A light on a bicycle tire draws a cycloid in the dark.",
+    "say": "SY-kloyd",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cardioid",
+    "pos": "noun",
+    "def": "A heart-shaped curve, traced by a point on a circle that rolls around another circle.",
+    "ex": "Sunlight falling into a round cup can draw a bright curve much like a cardioid.",
+    "say": "KAR-dee-oyd",
+    "note": "Greek for heart-shaped.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hyperbola",
+    "pos": "noun",
+    "def": "A curve in two matching halves that open away from each other.",
+    "ex": "A lamp near a wall throws a hyperbola of light.",
+    "say": "hy-PUR-buh-luh",
+    "note": "",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tesseract",
+    "pos": "noun",
+    "def": "A cube carried into a fourth dimension (one more direction than up, across and forward).",
+    "ex": "We can only draw the shadow of a tesseract, never the thing itself.",
+    "say": "TES-uh-rakt",
+    "note": "The word was first used by the British mathematician Charles Howard Hinton in 1888.",
+    "themes": [
+     "math",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Klein bottle",
+    "pos": "noun",
+    "def": "A closed shape with no inside or outside, whose neck passes back into itself.",
+    "ex": "A Klein bottle could never hold juice, because it has no inside.",
+    "say": "KLYNE",
+    "note": "Named after the German mathematician Felix Klein, who described it in 1882.",
+    "themes": [
+     "math",
+     "eponyms"
+    ],
+    "g": 8
    }
   ],
   "treasure": [
@@ -732,7 +1703,8 @@
     "note": "From Latin crux, cross. The ending -iform means shaped like.",
     "themes": [
      "buildings"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cordiform",
@@ -743,7 +1715,8 @@
     "note": "From Latin cor, heart.",
     "themes": [
      "maps"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "stelliform",
@@ -755,18 +1728,20 @@
     "themes": [
      "space",
      "snow"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pyriform",
     "pos": "adjective",
     "def": "Pear-shaped.",
-    "ex": "The pyriform gourd wobbled on the table.",
+    "ex": "The pyriform gourd wobbled on the table like a fat green pear.",
     "say": "PIR-ih-form",
     "note": "From Latin pirum, pear.",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "oviform",
@@ -775,53 +1750,58 @@
     "ex": "The sculptor carved an oviform stone.",
     "say": "OH-vih-form",
     "note": "From Latin ovum, egg.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "napiform",
     "pos": "adjective",
-    "def": "Shaped like a turnip: round on top and tapering below.",
+    "def": "Shaped like a turnip: round on top and narrow below.",
     "ex": "The radish had a napiform root.",
     "say": "NAY-pih-form",
     "note": "From Latin napus, a turnip.",
     "themes": [
      "plants"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fusiform",
     "pos": "adjective",
-    "def": "Spindle-shaped: thick in the middle and tapering at both ends.",
+    "def": "Thick in the middle and narrow at both ends, like a spindle (a stick for winding thread).",
     "ex": "A tuna's fusiform body slices through the water.",
     "say": "FYOO-zih-form",
     "note": "From Latin fusus, a spindle.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "falciform",
     "pos": "adjective",
-    "def": "Curved like a sickle.",
+    "def": "Curved like a sickle (a curved blade for cutting grain).",
     "ex": "The swift has falciform wings.",
     "say": "FAL-sih-form",
     "note": "From Latin falx, a sickle.",
     "themes": [
      "birds",
      "tools"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cuneiform",
     "pos": "adjective",
-    "def": "Wedge-shaped; also the wedge-shaped writing of ancient Mesopotamia.",
+    "def": "Wedge-shaped (thick at one end, thin at the other); also the wedge-shaped writing of ancient Mesopotamia (now Iraq).",
     "ex": "The clay tablet was covered in cuneiform marks.",
     "say": "kyoo-NEE-ih-form",
-    "note": "One of the oldest kinds of writing, pressed into clay with a reed over 5,000 years ago.",
+    "note": "One of the oldest kinds of writing, pressed into clay with a cut reed over 5,000 years ago.",
     "themes": [
      "writing",
      "history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "dendriform",
@@ -833,7 +1813,8 @@
     "themes": [
      "plants",
      "patterns"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "filiform",
@@ -844,7 +1825,8 @@
     "note": "From Latin filum, a thread.",
     "themes": [
      "insects"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cymbiform",
@@ -856,7 +1838,8 @@
     "themes": [
      "boats",
      "plants"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "scutiform",
@@ -868,32 +1851,35 @@
     "themes": [
      "castle",
      "insects"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lune",
     "pos": "noun",
-    "def": "A crescent-shaped figure made between two overlapping circular arcs.",
+    "def": "A crescent (thin moon) shape made between two overlapping circles.",
     "ex": "Shade the lune where the two circles do not overlap.",
     "say": "LOON",
     "note": "From Latin luna, moon.",
     "themes": [
      "math",
      "space"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "trefoil",
     "pos": "noun",
-    "def": "A shape of three rounded lobes, like a clover leaf.",
+    "def": "A shape of three round lobes (rounded parts), like a clover leaf.",
     "ex": "The cathedral window had a stone trefoil at its top.",
     "say": "TREF-oyl",
-    "note": "A quatrefoil has four lobes.",
+    "note": "From Latin for three leaves.",
     "themes": [
      "patterns",
      "buildings",
      "plants"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ogee",
@@ -905,7 +1891,8 @@
     "themes": [
      "buildings",
      "patterns"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "Reuleaux triangle",
@@ -917,7 +1904,8 @@
     "themes": [
      "math",
      "eponyms"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "hendecagon",
@@ -929,7 +1917,8 @@
     "themes": [
      "math",
      "Canada"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chevron",
@@ -941,7 +1930,591 @@
     "themes": [
      "patterns",
      "castle"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "curlicue",
+    "pos": "noun",
+    "def": "A fancy twist or curl, as in old handwriting.",
+    "ex": "She ended her name with a big curlicue.",
+    "say": "KUR-lih-kyoo",
+    "note": "",
+    "themes": [
+     "art",
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vermiform",
+    "pos": "adjective",
+    "def": "Shaped like a worm.",
+    "ex": "A vermiform squiggle of toothpaste lay in the sink.",
+    "say": "VUR-mih-form",
+    "note": "From Latin vermis, worm, as in vermicelli noodles.",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "campaniform",
+    "pos": "adjective",
+    "def": "Shaped like a bell.",
+    "ex": "Bluebells have campaniform flowers.",
+    "say": "kam-PAN-ih-form",
+    "note": "From Latin campana, bell.",
+    "themes": [
+     "plants",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "infundibuliform",
+    "pos": "adjective",
+    "def": "Shaped like a funnel.",
+    "ex": "The morning glory has an infundibuliform flower.",
+    "say": "in-fun-DIB-yuh-lih-form",
+    "note": "From Latin infundibulum, funnel.",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fungiform",
+    "pos": "adjective",
+    "def": "Shaped like a mushroom.",
+    "ex": "The wind had carved the rock into a fungiform tower.",
+    "say": "FUN-jih-form",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pisiform",
+    "pos": "adjective",
+    "def": "Shaped and sized like a pea.",
+    "ex": "Pisiform hailstones bounced off the porch.",
+    "say": "PY-sih-form",
+    "note": "From Latin pisum, pea. You have a pisiform bone in each wrist.",
+    "themes": [
+     "food",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dentiform",
+    "pos": "adjective",
+    "def": "Shaped like a tooth.",
+    "ex": "A row of dentiform rocks stuck out of the bay.",
+    "say": "DEN-tih-form",
+    "note": "From Latin dens, tooth, as in dentist.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "aliform",
+    "pos": "adjective",
+    "def": "Shaped like a wing.",
+    "ex": "Maple keys have aliform blades that spin as they fall.",
+    "say": "AL-ih-form",
+    "note": "From Latin ala, wing.",
+    "themes": [
+     "birds",
+     "plants"
+    ],
+    "g": 3
+   },
+   {
+    "w": "anguiform",
+    "pos": "adjective",
+    "def": "Shaped like a snake.",
+    "ex": "The river made an anguiform bend.",
+    "say": "ANG-gwih-form",
+    "note": "From Latin anguis, snake.",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hippocrepiform",
+    "pos": "adjective",
+    "def": "Shaped like a horseshoe.",
+    "ex": "The bay was hippocrepiform and calm.",
+    "say": "hip-oh-KREP-ih-form",
+    "note": "From Greek hippos, horse, and krepis, shoe.",
+    "themes": [
+     "farm"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flabelliform",
+    "pos": "adjective",
+    "def": "Shaped like an open fan.",
+    "ex": "The ginkgo tree has flabelliform leaves.",
+    "say": "fluh-BEL-ih-form",
+    "note": "From Latin flabellum, a fan.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moniliform",
+    "pos": "adjective",
+    "def": "Shaped like a string of beads.",
+    "ex": "The beetle waved its moniliform feelers.",
+    "say": "moh-NIL-ih-form",
+    "note": "From Latin monile, necklace.",
+    "themes": [
+     "insects"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scalariform",
+    "pos": "adjective",
+    "def": "Shaped like a ladder.",
+    "ex": "Under the microscope the plant showed scalariform marks.",
+    "say": "skuh-LAIR-ih-form",
+    "note": "From Latin scalaria, stairs or ladder.",
+    "themes": [
+     "plants",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cribriform",
+    "pos": "adjective",
+    "def": "Full of small holes, like a sieve (a kitchen strainer).",
+    "ex": "The dried lotus pod is cribriform.",
+    "say": "KRIB-rih-form",
+    "note": "From Latin cribrum, sieve.",
+    "themes": [
+     "plants",
+     "kitchen"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ensiform",
+    "pos": "adjective",
+    "def": "Shaped like a sword blade.",
+    "ex": "The iris has stiff, ensiform leaves.",
+    "say": "EN-sih-form",
+    "note": "From Latin ensis, sword.",
+    "themes": [
+     "plants",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "securiform",
+    "pos": "adjective",
+    "def": "Shaped like the head of an axe.",
+    "ex": "The museum label called the stone tool securiform.",
+    "say": "sih-KYOOR-ih-form",
+    "note": "From Latin securis, axe.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "reniform",
+    "pos": "adjective",
+    "def": "Shaped like a kidney or a kidney bean.",
+    "ex": "The hotel has a reniform swimming pool.",
+    "say": "REN-ih-form",
+    "note": "From Latin renes, kidneys.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lenticular",
+    "pos": "adjective",
+    "def": "Shaped like a lentil: round, and thicker in the middle than at the edge.",
+    "ex": "A lenticular cloud over the mountain looked like a flying saucer.",
+    "say": "len-TIK-yuh-ler",
+    "note": "Lens comes from the Latin word for lentil too.",
+    "themes": [
+     "food",
+     "clouds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lunate",
+    "pos": "adjective",
+    "def": "Shaped like a thin moon.",
+    "ex": "The bird has a white lunate mark on its chest.",
+    "say": "LOO-nayt",
+    "note": "From Latin luna, moon.",
+    "themes": [
+     "space",
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "acicular",
+    "pos": "adjective",
+    "def": "Shaped like a needle.",
+    "ex": "The pine has acicular leaves.",
+    "say": "uh-SIK-yuh-ler",
+    "note": "From Latin for a small needle.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lanceolate",
+    "pos": "adjective",
+    "def": "Long, narrow and pointed at the tip, said of a leaf.",
+    "ex": "A willow has slim, lanceolate leaves.",
+    "say": "LAN-see-uh-layt",
+    "note": "From Latin for a small spear.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sagittate",
+    "pos": "adjective",
+    "def": "Shaped like an arrowhead.",
+    "ex": "The marsh plant called arrowhead has sagittate leaves.",
+    "say": "SAJ-ih-tayt",
+    "note": "From Latin sagitta, arrow.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "palmate",
+    "pos": "adjective",
+    "def": "Spread out like the fingers of an open hand.",
+    "ex": "A moose has wide, palmate antlers.",
+    "say": "PAL-mayt",
+    "note": "",
+    "themes": [
+     "plants",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pinnate",
+    "pos": "adjective",
+    "def": "Built like a feather, with small leaves on both sides of a stem.",
+    "ex": "The ash tree has pinnate leaves.",
+    "say": "PIN-ayt",
+    "note": "From Latin pinna, feather.",
+    "themes": [
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "botryoidal",
+    "pos": "adjective",
+    "def": "Bumpy and round, like a bunch of grapes.",
+    "ex": "The botryoidal mineral looked good enough to eat.",
+    "say": "bot-ree-OYD-ul",
+    "note": "From Greek for a bunch of grapes.",
+    "themes": [
+     "rocks",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gibbous",
+    "pos": "adjective",
+    "def": "More than half round but not full, said of the moon.",
+    "ex": "A gibbous moon rose over the barn.",
+    "say": "GIB-us",
+    "note": "From Latin gibbus, hump. The g sounds as in give.",
+    "themes": [
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quatrefoil",
+    "pos": "noun",
+    "def": "A shape of four round lobes (rounded parts), like a four-leaf clover.",
+    "ex": "The stone fence had a row of quatrefoils.",
+    "say": "KAT-er-foyl",
+    "note": "From French for four leaves.",
+    "themes": [
+     "patterns",
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cinquefoil",
+    "pos": "noun",
+    "def": "A shape of five round lobes (rounded parts), like a simple flower.",
+    "ex": "A cinquefoil of coloured glass glowed above the door.",
+    "say": "SINK-foyl",
+    "note": "From French for five leaves. It is also the name of a small yellow wildflower.",
+    "themes": [
+     "patterns",
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quincunx",
+    "pos": "noun",
+    "def": "Five things set out like the dots for five on a die.",
+    "ex": "She planted the apple trees in a quincunx.",
+    "say": "KWING-kunks",
+    "note": "Latin for five twelfths. A Roman coin of that value was marked with five dots.",
+    "themes": [
+     "patterns",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "triskelion",
+    "pos": "noun",
+    "def": "A shape with three bent arms or legs turning around a centre.",
+    "ex": "The flag of the Isle of Man shows a triskelion of armoured legs.",
+    "say": "trih-SKEL-ee-on",
+    "note": "Greek for three-legged.",
+    "themes": [
+     "patterns",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "volute",
+    "pos": "noun",
+    "def": "A carved scroll shape, like a curled fern, at the top of some columns.",
+    "ex": "Each column was crowned with a pair of volutes.",
+    "say": "vuh-LOOT",
+    "note": "From Latin for to roll.",
+    "themes": [
+     "buildings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "guilloche",
+    "pos": "noun",
+    "def": "A pattern of bands that weave over and under each other around round spaces.",
+    "ex": "Fine guilloche patterns on banknotes make them hard to copy.",
+    "say": "gih-LOSH",
+    "note": "",
+    "themes": [
+     "patterns",
+     "money"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ogive",
+    "pos": "noun",
+    "def": "A pointed arch, or one of the curved ribs that hold up a Gothic (pointed, medieval) ceiling.",
+    "ex": "The rocket's nose has the same curve as a church ogive.",
+    "say": "OH-jyve",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mullet",
+    "pos": "noun",
+    "def": "A star shape in heraldry (the art of coats of arms), usually with five points.",
+    "ex": "Three silver mullets shine on the family's shield.",
+    "say": "MUL-it",
+    "note": "From an old French word for the little spiked wheel on a rider's spur.",
+    "themes": [
+     "castle",
+     "heraldry"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gyre",
+    "pos": "noun",
+    "def": "A great turning circle or spiral.",
+    "ex": "Ocean currents carry the plastic into a slow gyre.",
+    "say": "JYRE",
+    "note": "Lewis Carroll's toves gyre and gimble in Jabberwocky.",
+    "themes": [
+     "sea"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sigmoid",
+    "pos": "adjective",
+    "def": "Curved like the letter S.",
+    "ex": "Swans hold their necks in a sigmoid curve.",
+    "say": "SIG-moyd",
+    "note": "From sigma, the Greek letter S.",
+    "themes": [
+     "birds"
+    ],
+    "g": 6
+   },
+   {
+    "w": "decussate",
+    "pos": "adjective",
+    "def": "Crossing in the shape of an X; said of leaves, set in pairs that cross the pair below.",
+    "ex": "Mint has decussate leaves: look down from above and you see a cross.",
+    "say": "DEK-uh-sayt",
+    "note": "From the Roman number X, ten.",
+    "themes": [
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "arbelos",
+    "pos": "noun",
+    "def": "A shape made when two half circles are cut out of a larger half circle.",
+    "ex": "The Greek thinker Archimedes loved to study the arbelos.",
+    "say": "AR-buh-los",
+    "note": "Greek for a shoemaker's knife, which has the same shape.",
+    "themes": [
+     "math",
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lemniscate",
+    "pos": "noun",
+    "def": "A curve like a figure 8 lying on its side.",
+    "ex": "The sign for infinity is a lemniscate.",
+    "say": "lem-NIS-kut",
+    "note": "From Latin for decorated with ribbons.",
+    "themes": [
+     "math"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chiliagon",
+    "pos": "noun",
+    "def": "A flat shape with a thousand sides.",
+    "ex": "To your eye, a chiliagon is just a circle.",
+    "say": "KIL-ee-uh-gon",
+    "note": "The thinker Descartes used it to show that we can understand a shape we cannot picture.",
+    "themes": [
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "catawampus",
+    "pos": "adjective",
+    "def": "Crooked or out of line.",
+    "ex": "The wind left our fence all catawampus.",
+    "say": "kat-uh-WOM-pus",
+    "note": "An American word from the 1800s.",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skew-whiff",
+    "pos": "adjective",
+    "def": "Not straight.",
+    "ex": "Your hat is on skew-whiff.",
+    "say": "SKYOO-wif",
+    "note": "Mostly British.",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mammiform",
+    "pos": "adjective",
+    "def": "Shaped like a breast.",
+    "ex": "Two mammiform hills in Ireland are called the Paps of Anu.",
+    "say": "MAM-ih-form",
+    "note": "From Latin mamma, breast.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "papilliform",
+    "pos": "adjective",
+    "def": "Shaped like a nipple or a small bump on the skin.",
+    "ex": "The botanist noted the papilliform bumps on the petal.",
+    "say": "puh-PIL-ih-form",
+    "note": "From Latin papilla, nipple.",
+    "themes": [
+     "plants"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "natiform",
+    "pos": "adjective",
+    "def": "Shaped like buttocks.",
+    "ex": "The museum label calls the double stone natiform.",
+    "say": "NAY-tih-form",
+    "note": "From Latin nates, buttocks.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "scrotiform",
+    "pos": "adjective",
+    "def": "Shaped like a pouch, or like the scrotum.",
+    "ex": "The orchid has a small scrotiform spur.",
+    "say": "SKROH-tih-form",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "vulviform",
+    "pos": "adjective",
+    "def": "Shaped like the vulva; in botany, like a slit with raised edges.",
+    "ex": "The old plant book describes a vulviform opening in the seed.",
+    "say": "VUL-vih-form",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -953,5 +2526,5 @@
   "Wolfram MathWorld (fact checks: Reuleaux triangle, Platonic solids, annulus, frustum)",
   "Canadian Oxford Dictionary (spelling)"
  ],
- "notes": "Inspired by the Phrontistery Shapes (-iform) glossary for the Treasure tier only; its definitions were not read. Our -iform words: cruciform, cordiform, stelliform, pyriform, oviform, napiform, fusiform, falciform, cuneiform, dendriform, filiform, cymbiform, scutiform (13). Assuming all are on that glossary, and perhaps lune or trefoil, overlap is about 13 to 15 of 82 words (16 to 18%). Several -iform words were passed over as Your call or not child-friendly: vermiform (worm-shaped; best known from a body part), reniform (kidney-shaped), securiform (axe-shaped), and any -iform word naming body parts (M). Trapezoid is the term used in Canadian schools."
+ "notes": "Inspired by the Phrontistery Shapes (-iform) glossary for the Treasure tier only; its definitions were not read. Our -iform words: cruciform, cordiform, stelliform, pyriform, oviform, napiform, fusiform, falciform, cuneiform, dendriform, filiform, cymbiform, scutiform (13). Assuming all are on that glossary, and perhaps lune or trefoil, overlap is about 13 to 15 of 82 words (16 to 18%). Several -iform words were passed over as Your call or not child-friendly: vermiform (worm-shaped; best known from a body part), reniform (kidney-shaped), securiform (axe-shaped), and any -iform word naming body parts (M). Trapezoid is the term used in Canadian schools. Checked and doubled 27 December 2026: every word has a grade (g). Mammiform, papilliform, natiform, scrotiform and vulviform came back from the left-out list with adult: true (mammose and mammiliform stay out: the same meaning). Vermiform, reniform and securiform are in, graded."
 }

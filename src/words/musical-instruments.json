@@ -3,7 +3,7 @@
  "title": "Musical Instruments",
  "shelf": "B",
  "inspiredBy": "Phrontistery: Musical Instruments (for the idea of world instruments and oddities only)",
- "intro": "People make music by blowing, plucking, bowing, strumming and banging. Here are everyday instruments, the instruments and words of the orchestra, instruments from around the world, and some wonderful oddities, from the kazoo to the theremin.",
+ "intro": "People make music by blowing, plucking, bowing, shaking and banging. Here are everyday instruments, the instruments and words of the orchestra, instruments from around the world, and some wonderful oddities, from the kazoo to the octobass and the sea organ.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "piano",
@@ -26,7 +27,8 @@
     "note": "Short for pianoforte, Italian for soft-loud, because it can play both.",
     "themes": [
      "keyboards"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "guitar",
@@ -38,7 +40,8 @@
     "themes": [
      "strings",
      "camping"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "violin",
@@ -49,7 +52,8 @@
     "note": "",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "flute",
@@ -60,7 +64,8 @@
     "note": "",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "trumpet",
@@ -71,7 +76,8 @@
     "note": "",
     "themes": [
      "brass"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "recorder",
@@ -83,7 +89,8 @@
     "themes": [
      "woodwinds",
      "school"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "xylophone",
@@ -94,7 +101,8 @@
     "note": "Greek for wood sound.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "triangle",
@@ -106,7 +114,8 @@
     "themes": [
      "percussion",
      "shapes"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tambourine",
@@ -117,7 +126,8 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "maracas",
@@ -128,7 +138,8 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "harmonica",
@@ -139,7 +150,8 @@
     "note": "Also called a mouth organ.",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "ukulele",
@@ -150,7 +162,8 @@
     "note": "Often said to mean jumping flea in Hawaiian, perhaps for the quick fingers of its players.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "harp",
@@ -161,7 +174,8 @@
     "note": "",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "banjo",
@@ -169,10 +183,11 @@
     "def": "A stringed instrument with a round, drum-like body.",
     "ex": "The banjo played a fast, twangy tune.",
     "say": "",
-    "note": "Developed from African instruments brought to the Americas.",
+    "note": "First made in the Americas by African people, from instruments they knew at home.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cymbal",
@@ -183,7 +198,8 @@
     "note": "Sounds like symbol, a sign that stands for something.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "bell",
@@ -194,7 +210,8 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "kazoo",
@@ -205,7 +222,8 @@
     "note": "",
     "themes": [
      "fun to say"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "whistle",
@@ -216,7 +234,8 @@
     "note": "",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "band",
@@ -227,7 +246,217 @@
     "note": "",
     "themes": [
      "school"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "rattle",
+    "pos": "noun",
+    "def": "A toy or instrument with little things inside that make noise when you shake it.",
+    "ex": "The baby shook her rattle and laughed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shaker",
+    "pos": "noun",
+    "def": "A closed tube or egg with beads or seeds inside, shaken to keep the beat.",
+    "ex": "We made a shaker from a jar and some dry rice.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 0
+   },
+   {
+    "w": "drumsticks",
+    "pos": "noun",
+    "def": "Two sticks for playing a drum.",
+    "ex": "He tapped his drumsticks on the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 0
+   },
+   {
+    "w": "jingle bells",
+    "pos": "noun",
+    "def": "Little round bells with a loose bit of metal inside.",
+    "ex": "The jingle bells on my mitts ring when I wave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "music box",
+    "pos": "noun",
+    "def": "A small box that plays a tune when you wind it up or open it.",
+    "ex": "A tiny dancer spins on top of the music box.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "keyboard",
+    "pos": "noun",
+    "def": "A row of keys you press to play notes, or an electric piano.",
+    "ex": "My keyboard can sound like a piano or a barking dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "keyboards"
+    ],
+    "g": 0
+   },
+   {
+    "w": "horn",
+    "pos": "noun",
+    "def": "A tube you blow into to make a loud sound.",
+    "ex": "Toot the horn so they know we are here!",
+    "say": "",
+    "note": "Long ago, people really did blow the horns of animals.",
+    "themes": [
+     "brass"
+    ],
+    "g": 0
+   },
+   {
+    "w": "gong",
+    "pos": "noun",
+    "def": "A big, round metal plate that goes bong when you hit it.",
+    "ex": "The gong rang through the whole hall.",
+    "say": "",
+    "note": "From Malay or Javanese, languages of Southeast Asia.",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cowbell",
+    "pos": "noun",
+    "def": "A metal bell with a clunky sound, made for cows and also played in bands.",
+    "ex": "Fans rang cowbells as the skiers raced past.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "farm"
+    ],
+    "g": 1
+   },
+   {
+    "w": "string",
+    "pos": "noun",
+    "def": "A long, tight thread or wire that makes a sound when you pluck it.",
+    "ex": "One string on my guitar snapped.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "strings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "beat",
+    "pos": "noun",
+    "def": "The steady pulse in music that makes you want to tap your foot.",
+    "ex": "Clap your hands to the beat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "electric guitar",
+    "pos": "noun",
+    "def": "A guitar you plug in so that it can be very loud.",
+    "ex": "Rosa's electric guitar shook the garage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "strings",
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wood block",
+    "pos": "noun",
+    "def": "A small hollow piece of wood you tap to make a sound like a horse's hooves.",
+    "ex": "Clip, clop, went the wood block.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rainstick",
+    "pos": "noun",
+    "def": "A long tube with seeds or pebbles inside that sounds like rain when you tip it.",
+    "ex": "Turn the rainstick slowly and close your eyes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "weather"
+    ],
+    "g": 1
+   },
+   {
+    "w": "drum kit",
+    "pos": "noun",
+    "def": "A set of drums and cymbals played by one person sitting down.",
+    "ex": "She plays the drum kit with both hands and both feet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bugle",
+    "pos": "noun",
+    "def": "A small brass horn with no buttons, used to give signals.",
+    "ex": "The camp bugle woke us at seven.",
+    "say": "BYOO-gul",
+    "note": "From an old French word for a young ox: early bugles were made of ox horn.",
+    "themes": [
+     "brass",
+     "camping"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clappers",
+    "pos": "noun",
+    "def": "Two flat pieces of wood you knock together to make a loud clack.",
+    "ex": "The clappers told the dancers when to turn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -237,21 +466,23 @@
     "def": "A large violin that stands on the floor, with a deep, warm sound.",
     "ex": "The cello player held the instrument between her knees.",
     "say": "CHEL-oh",
-    "note": "Short for violoncello.",
+    "note": "Short for violoncello, an Italian name.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "viola",
     "pos": "noun",
     "def": "A string instrument a little bigger and lower than a violin.",
-    "ex": "The viola plays the middle notes in a string quartet.",
+    "ex": "The viola plays the middle notes in a string quartet (a group of four).",
     "say": "vee-OH-luh",
     "note": "",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "double bass",
@@ -262,52 +493,57 @@
     "note": "Bass here rhymes with face, not with the fish.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fiddle",
     "pos": "noun",
     "def": "Another name for a violin, especially in folk and dance music.",
-    "ex": "The fiddle played a reel at the Cape Breton ceilidh.",
+    "ex": "The fiddle played a fast reel at the Cape Breton dance.",
     "say": "",
     "note": "Fiddling is a big part of Métis, Acadian, Quebec and Cape Breton music.",
     "themes": [
      "strings",
      "Canada"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "clarinet",
     "pos": "noun",
-    "def": "A black wooden pipe played with a single reed.",
+    "def": "A long black pipe with keys, played with a single reed (thin strip of cane).",
     "ex": "The clarinet played a smooth, low melody.",
     "say": "klair-ih-NET",
     "note": "",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "oboe",
     "pos": "noun",
-    "def": "A woodwind with a double reed and a clear, nasal sound.",
+    "def": "A slim woodwind with a double reed (two thin strips of cane) and a clear, nasal sound.",
     "ex": "The orchestra tunes to a note played by the oboe.",
     "say": "OH-boh",
     "note": "From French hautbois, high wood.",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bassoon",
     "pos": "noun",
-    "def": "A long, low woodwind folded in half, with a double reed.",
+    "def": "A long, low woodwind folded in half, with a double reed (two thin strips of cane).",
     "ex": "The bassoon played the grandfather's part in Peter and the Wolf.",
     "say": "buh-SOON",
     "note": "",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "piccolo",
@@ -318,19 +554,21 @@
     "note": "Italian for small.",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "saxophone",
     "pos": "noun",
-    "def": "A curved brass instrument played with a reed.",
+    "def": "A curved metal instrument with many keys, played with a reed (thin strip of cane).",
     "ex": "The jazz band's saxophone played a cool solo.",
     "say": "SAK-suh-fone",
-    "note": "Invented by Adolphe Sax of Belgium in the 1840s.",
+    "note": "Invented by Adolphe Sax of Belgium in the 1840s. It is made of brass but counts as a woodwind, because of its reed.",
     "themes": [
      "woodwinds",
      "eponyms"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "trombone",
@@ -341,7 +579,8 @@
     "note": "Italian for big trumpet.",
     "themes": [
      "brass"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tuba",
@@ -352,7 +591,8 @@
     "note": "",
     "themes": [
      "brass"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "French horn",
@@ -363,7 +603,8 @@
     "note": "",
     "themes": [
      "brass"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "accordion",
@@ -374,7 +615,8 @@
     "note": "",
     "themes": [
      "keyboards"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "bagpipes",
@@ -385,7 +627,8 @@
     "note": "",
     "themes": [
      "Canada"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "glockenspiel",
@@ -396,18 +639,20 @@
     "note": "German for bell play.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "timpani",
     "pos": "noun",
-    "def": "Large copper kettledrums that can be tuned to notes.",
+    "def": "Large copper drums shaped like kettles that can be tuned to notes.",
     "ex": "The timpani rumbled like thunder.",
     "say": "TIM-puh-nee",
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "organ",
@@ -418,7 +663,8 @@
     "note": "",
     "themes": [
      "keyboards"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "synthesizer",
@@ -431,7 +677,8 @@
      "keyboards",
      "machines",
      "Canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "castanets",
@@ -442,7 +689,8 @@
     "note": "From Spanish for chestnuts, which they look like.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bongos",
@@ -453,12 +701,13 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "spoons",
     "pos": "noun",
-    "def": "Two spoons held back to back and clacked on the knee as a rhythm instrument.",
+    "def": "Two spoons held back to back and clacked on the knee to keep the beat.",
     "ex": "Uncle René played the spoons while the fiddler played.",
     "say": "",
     "note": "A favourite in Quebec, Acadian and Newfoundland kitchen parties.",
@@ -466,7 +715,8 @@
      "percussion",
      "Canada",
      "kitchen"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "orchestra",
@@ -475,20 +725,362 @@
     "ex": "We heard the Toronto Symphony Orchestra play.",
     "say": "OR-kes-truh",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "pick",
+    "pos": "noun",
+    "def": "A small flat piece of plastic for plucking guitar strings.",
+    "ex": "I dropped my pick inside the guitar.",
+    "say": "",
+    "note": "Also called a plectrum.",
+    "themes": [
+     "strings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bass drum",
+    "pos": "noun",
+    "def": "The big drum with the deep boom.",
+    "ex": "The bass drum in the parade was bigger than the girl who played it.",
+    "say": "BAYSS drum",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snare drum",
+    "pos": "noun",
+    "def": "A flat drum with wires stretched under it that give it a sharp, buzzy crack.",
+    "ex": "The snare drum rattled as the band marched by.",
+    "say": "SNAIR drum",
+    "note": "The snares are the wires.",
+    "themes": [
+     "percussion"
+    ],
+    "g": 2
+   },
+   {
+    "w": "conga",
+    "pos": "noun",
+    "def": "A tall, narrow drum from Cuba, played with the hands.",
+    "ex": "The conga gave the song a warm, bouncy beat.",
+    "say": "KONG-guh",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sleigh bells",
+    "pos": "noun",
+    "def": "A row of round bells on a strap or stick, first worn by horses pulling sleighs.",
+    "ex": "We heard sleigh bells before we saw the horses.",
+    "say": "SLAY belz",
+    "note": "",
+    "themes": [
+     "percussion",
+     "winter"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ocarina",
+    "pos": "noun",
+    "def": "A small, round, hollow flute with finger holes, often made of clay.",
+    "ex": "His ocarina is shaped like a turtle.",
+    "say": "ok-uh-REE-nuh",
+    "note": "Italian for little goose, because of its shape.",
+    "themes": [
+     "woodwinds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "panpipes",
+    "pos": "noun",
+    "def": "A row of pipes of different lengths, tied side by side and blown across the top.",
+    "ex": "The panpipes sounded like wind in the mountains.",
+    "say": "",
+    "note": "Named after Pan, the Greek god of shepherds.",
+    "themes": [
+     "woodwinds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bass guitar",
+    "pos": "noun",
+    "def": "A guitar, usually with four thick strings, that plays the low notes.",
+    "ex": "You can feel the bass guitar in your chest.",
+    "say": "BAYSS gih-TAR",
+    "note": "",
+    "themes": [
+     "strings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "claves",
+    "pos": "noun",
+    "def": "Two short, thick wooden sticks knocked together to make a clear click.",
+    "ex": "The claves led the whole Cuban band.",
+    "say": "KLAH-vayz",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "güiro",
+    "pos": "noun",
+    "def": "A hollow gourd (a hard, dry squash) with ridges, scraped with a stick.",
+    "ex": "The güiro makes a sound like a noisy frog.",
+    "say": "GWEE-roh",
+    "note": "From the Caribbean.",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cajón",
+    "pos": "noun",
+    "def": "A wooden box you sit on and drum with your hands.",
+    "ex": "All he brought to the campfire was a cajón.",
+    "say": "kah-HOHN",
+    "note": "Spanish for box or drawer. Black musicians in Peru first made drums from shipping crates.",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cornet",
+    "pos": "noun",
+    "def": "A brass horn like a short trumpet, with a softer sound.",
+    "ex": "She played a slow tune on the cornet.",
+    "say": "kor-NET",
+    "note": "From French for little horn.",
+    "themes": [
+     "brass"
+    ],
+    "g": 3
+   },
+   {
+    "w": "concertina",
+    "pos": "noun",
+    "def": "A small, six-sided squeezebox with buttons at both ends.",
+    "ex": "The sailor pulled a concertina from his bag.",
+    "say": "kon-ser-TEE-nuh",
+    "note": "",
+    "themes": [
+     "keyboards"
+    ],
+    "g": 3
+   },
+   {
+    "w": "melodica",
+    "pos": "noun",
+    "def": "A small keyboard that you blow into through a tube.",
+    "ex": "The melodica sounds a little like an accordion.",
+    "say": "muh-LOD-ih-kuh",
+    "note": "",
+    "themes": [
+     "keyboards",
+     "woodwinds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "zither",
+    "pos": "noun",
+    "def": "A flat box with many strings stretched over it, played by plucking.",
+    "ex": "She laid the zither on the table and began to play.",
+    "say": "ZITH-er",
+    "note": "",
+    "themes": [
+     "strings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hammered dulcimer",
+    "pos": "noun",
+    "def": "A flat box of strings played by tapping them with two light hammers.",
+    "ex": "The hammered dulcimer rang like tiny bells.",
+    "say": "DUL-sih-mer",
+    "note": "The piano grew from the same idea of hammers hitting strings.",
+    "themes": [
+     "strings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "harpsichord",
+    "pos": "noun",
+    "def": "A keyboard instrument, older than the piano, that plucks its strings.",
+    "ex": "Bach wrote many pieces for the harpsichord.",
+    "say": "HARP-sih-kord",
+    "note": "",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tubular bells",
+    "pos": "noun",
+    "def": "Long metal tubes hung in a frame and struck with a hammer to sound like church bells.",
+    "ex": "The tubular bells rang out at the end of the piece.",
+    "say": "TOO-byuh-ler",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wind chimes",
+    "pos": "noun",
+    "def": "Small tubes or shells hung up so that the wind knocks them together.",
+    "ex": "The wind chimes on the porch warned us of the storm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vuvuzela",
+    "pos": "noun",
+    "def": "A long plastic horn that South African soccer fans blow.",
+    "ex": "One vuvuzela is loud; a stadium full of them sounds like angry bees.",
+    "say": "voo-voo-ZEH-luh",
+    "note": "",
+    "themes": [
+     "world",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "taiko",
+    "pos": "noun",
+    "def": "A large Japanese drum, or the art of playing such drums in a group.",
+    "ex": "The taiko drummers moved like dancers.",
+    "say": "TY-koh",
+    "note": "Taiko groups play in many Canadian cities.",
+    "themes": [
+     "percussion",
+     "world",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "balalaika",
+    "pos": "noun",
+    "def": "A Russian string instrument with a body shaped like a triangle.",
+    "ex": "The balalaika played faster and faster.",
+    "say": "bal-uh-LY-kuh",
+    "note": "",
+    "themes": [
+     "strings",
+     "world",
+     "shapes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "steel guitar",
+    "pos": "noun",
+    "def": "A guitar played lying flat, with a metal bar that slides along the strings.",
+    "ex": "The steel guitar makes country songs sound as if they are sighing.",
+    "say": "",
+    "note": "First played in Hawaii in the late 1800s.",
+    "themes": [
+     "strings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mouthpiece",
+    "pos": "noun",
+    "def": "The part of a wind instrument that you put to your lips.",
+    "ex": "Rinse the mouthpiece after you play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "brass",
+     "woodwinds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "metronome",
+    "pos": "noun",
+    "def": "A machine that ticks at a steady speed to help you keep time.",
+    "ex": "Tick, tock, went the metronome on the piano.",
+    "say": "MET-ruh-nohm",
+    "note": "From Greek words for measure and law.",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tuning fork",
+    "pos": "noun",
+    "def": "A metal fork with two long tines (points) that hums one exact note when tapped.",
+    "ex": "Touch the tuning fork to water and it splashes.",
+    "say": "",
+    "note": "Invented by an English trumpeter in 1711.",
+    "themes": [
+     "tools",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mute",
+    "pos": "noun",
+    "def": "Something put in or on an instrument to make it softer.",
+    "ex": "With a mute in the bell, the trumpet almost whispered.",
+    "say": "MYOOT",
+    "note": "",
+    "themes": [
+     "brass",
+     "strings"
+    ],
+    "g": 4
    }
   ],
   "expert": [
    {
     "w": "woodwind",
     "pos": "noun",
-    "def": "A wind instrument that uses a reed or an edge to make sound, such as a flute or clarinet.",
+    "def": "A wind instrument that uses a reed (thin strip of cane) or an edge to make sound, such as a clarinet or flute.",
     "ex": "The woodwinds sit just in front of the brass.",
     "say": "",
     "note": "Flutes and saxophones are woodwinds even when made of metal.",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "brass",
@@ -499,7 +1091,8 @@
     "note": "",
     "themes": [
      "brass"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "percussion",
@@ -510,7 +1103,8 @@
     "note": "",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "reed",
@@ -521,7 +1115,8 @@
     "note": "",
     "themes": [
      "woodwinds"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "embouchure",
@@ -530,7 +1125,8 @@
     "ex": "A good embouchure gives the trumpet a clear tone.",
     "say": "OM-boo-shoor",
     "note": "From French bouche, mouth.",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "fret",
@@ -541,7 +1137,8 @@
     "note": "",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "bow",
@@ -552,7 +1149,8 @@
     "note": "Rhymes with go.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "mallet",
@@ -564,7 +1162,8 @@
     "themes": [
      "percussion",
      "tools"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "timbre",
@@ -575,7 +1174,8 @@
     "note": "Sometimes called tone colour.",
     "themes": [
      "sounds"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "luthier",
@@ -583,21 +1183,23 @@
     "def": "A person who makes and repairs stringed instruments.",
     "ex": "The luthier carved the violin from spruce and maple.",
     "say": "LOO-tee-er",
-    "note": "From French luth, a lute.",
+    "note": "From French luth, a lute (an old pear-shaped string instrument).",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "conductor",
     "pos": "noun",
-    "def": "The person who leads an orchestra or choir with hand signals or a baton.",
+    "def": "The person who leads an orchestra or choir with hand signals or a baton (a thin white stick).",
     "ex": "The conductor raised her baton and the music began.",
     "say": "",
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "marimba",
@@ -608,7 +1210,8 @@
     "note": "Came to the Americas from Africa.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sitar",
@@ -616,11 +1219,12 @@
     "def": "A long-necked string instrument from India with a twangy, ringing sound.",
     "ex": "The sitar's strings shimmered and buzzed.",
     "say": "sih-TAR",
-    "note": "Extra strings under the main ones ring along in sympathy.",
+    "note": "Extra strings under the main ones hum along by themselves.",
     "themes": [
      "strings",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tabla",
@@ -632,19 +1236,21 @@
     "themes": [
      "percussion",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "didgeridoo",
     "pos": "noun",
-    "def": "A long wooden tube from Aboriginal Australia that makes a deep droning sound.",
+    "def": "A long wooden tube from Aboriginal Australia that makes a deep humming sound.",
     "ex": "The didgeridoo hummed like a giant bee.",
     "say": "dij-er-ee-DOO",
     "note": "Made from a branch hollowed out by termites. One Aboriginal name for it is yidaki.",
     "themes": [
      "woodwinds",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "kalimba",
@@ -655,7 +1261,8 @@
     "note": "Often called a thumb piano. It belongs to the mbira family of southern Africa.",
     "themes": [
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "steel pan",
@@ -668,7 +1275,8 @@
      "percussion",
      "world",
      "Canada"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "koto",
@@ -680,42 +1288,441 @@
     "themes": [
      "strings",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "djembe",
     "pos": "noun",
-    "def": "A goblet-shaped drum from West Africa played with bare hands.",
+    "def": "A drum from West Africa shaped like a big cup on a stem, played with bare hands.",
     "ex": "Our drum circle had ten djembes.",
     "say": "JEM-bay",
     "note": "",
     "themes": [
      "percussion",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bodhrán",
     "pos": "noun",
-    "def": "An Irish frame drum played with a small double-ended stick.",
+    "def": "An Irish frame drum (a skin on a wide wooden hoop) played with a small double-ended stick.",
     "ex": "The bodhrán kept the beat for the jig.",
     "say": "BOW-rawn",
     "note": "",
     "themes": [
      "percussion",
      "world"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mandolin",
     "pos": "noun",
     "def": "A small string instrument with a rounded back and paired strings.",
-    "ex": "The mandolin played a quick, bright tremolo.",
+    "ex": "The mandolin played a quick, bright tune.",
     "say": "MAN-duh-lin",
     "note": "Spelled without an e, unlike the kitchen slicer, the mandoline.",
     "themes": [
      "strings"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "string quartet",
+    "pos": "noun",
+    "def": "Two violins, a viola and a cello playing together, or music written for them.",
+    "ex": "A string quartet played at my aunt's wedding.",
+    "say": "kwor-TET",
+    "note": "",
+    "themes": [
+     "strings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cor anglais",
+    "pos": "noun",
+    "def": "A larger, lower cousin of the oboe with a dreamy sound.",
+    "ex": "A lonely tune for the cor anglais opens the slow part.",
+    "say": "kor ONG-glay",
+    "note": "French for English horn, though it is neither English nor a horn.",
+    "themes": [
+     "woodwinds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "contrabassoon",
+    "pos": "noun",
+    "def": "A bassoon twice as long as the usual one, with a very deep growl.",
+    "ex": "The contrabassoon growled like a sleepy bear.",
+    "say": "kon-truh-buh-SOON",
+    "note": "",
+    "themes": [
+     "woodwinds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "euphonium",
+    "pos": "noun",
+    "def": "A brass instrument like a small tuba with a warm, round sound.",
+    "ex": "The euphonium has the best tune in the march.",
+    "say": "yoo-FOH-nee-um",
+    "note": "From Greek for sweet-voiced.",
+    "themes": [
+     "brass"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sousaphone",
+    "pos": "noun",
+    "def": "A tuba that wraps around the player's body so that it can be carried in a parade.",
+    "ex": "The bell of the sousaphone gleamed above the marching band.",
+    "say": "SOO-zuh-fone",
+    "note": "Named after the American bandleader John Philip Sousa.",
+    "themes": [
+     "brass",
+     "eponyms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flugelhorn",
+    "pos": "noun",
+    "def": "A brass horn like a wide trumpet with a mellow sound.",
+    "ex": "The jazz player put down her trumpet and picked up a flugelhorn.",
+    "say": "FLOO-gul-horn",
+    "note": "",
+    "themes": [
+     "brass"
+    ],
+    "g": 4
+   },
+   {
+    "w": "celesta",
+    "pos": "noun",
+    "def": "A small keyboard whose hammers strike metal bars to make a sound like tiny bells.",
+    "ex": "The Sugar Plum Fairy dances to the celesta.",
+    "say": "suh-LES-tuh",
+    "note": "From French for heavenly.",
+    "themes": [
+     "keyboards"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vibraphone",
+    "pos": "noun",
+    "def": "A set of metal bars with spinning discs beneath that make the notes shimmer.",
+    "ex": "The vibraphone gave the song a cool, watery sound.",
+    "say": "VY-bruh-fone",
+    "note": "",
+    "themes": [
+     "percussion"
+    ],
+    "g": 4
+   },
+   {
+    "w": "harmonium",
+    "pos": "noun",
+    "def": "A small organ that pushes air past metal reeds (thin strips that shake), pumped by hand or foot.",
+    "ex": "The singer played the harmonium with one hand and pumped with the other.",
+    "say": "har-MOH-nee-um",
+    "note": "Brought from Europe, it is now at home in the music of India and Pakistan.",
+    "themes": [
+     "keyboards",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "erhu",
+    "pos": "noun",
+    "def": "A Chinese fiddle with only two strings, held upright on the knee.",
+    "ex": "The erhu can sound like a person singing.",
+    "say": "AR-hoo",
+    "note": "The er in the name means two.",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pipa",
+    "pos": "noun",
+    "def": "A pear-shaped Chinese string instrument, held upright and plucked very fast.",
+    "ex": "Her fingers flew across the pipa.",
+    "say": "PEE-pah",
+    "note": "",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "shamisen",
+    "pos": "noun",
+    "def": "A Japanese instrument with three strings and a square body covered in skin.",
+    "ex": "The puppet play began with the snap of a shamisen.",
+    "say": "SHAM-ih-sen",
+    "note": "",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "shakuhachi",
+    "pos": "noun",
+    "def": "A Japanese bamboo flute, held straight down like a recorder.",
+    "ex": "One long note from the shakuhachi filled the garden.",
+    "say": "shah-koo-HAH-chee",
+    "note": "The name tells its length: 1.8 shaku, about 55 centimetres.",
+    "themes": [
+     "woodwinds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "oud",
+    "pos": "noun",
+    "def": "A pear-shaped string instrument with a short neck, played across the Middle East and North Africa.",
+    "ex": "Yusuf's grandfather taught him to play the oud.",
+    "say": "OOD",
+    "note": "Lute (an old European string instrument) comes from the Arabic name of this one, al-ud, the wood.",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kora",
+    "pos": "noun",
+    "def": "A West African harp with 21 strings and a body made from half a gourd (a hard, dry squash).",
+    "ex": "The storyteller played the kora while he sang of old kings.",
+    "say": "KOR-uh",
+    "note": "",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "balafon",
+    "pos": "noun",
+    "def": "A West African xylophone with gourds (hard, dry squashes) hung under the bars.",
+    "ex": "The balafon buzzed and rang at the harvest feast.",
+    "say": "BAL-uh-fon",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "talking drum",
+    "pos": "noun",
+    "def": "A West African drum, narrow in the middle, that can copy the rise and fall of speech.",
+    "ex": "Squeeze the cords of the talking drum and its note goes up.",
+    "say": "",
+    "note": "Drummers could send messages from village to village.",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gamelan",
+    "pos": "noun",
+    "def": "An Indonesian orchestra of gongs, drums and metal bars.",
+    "ex": "In a gamelan everyone plays as one team.",
+    "say": "GAM-uh-lan",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "angklung",
+    "pos": "noun",
+    "def": "An Indonesian instrument of bamboo tubes in a frame that ring one note when shaken.",
+    "ex": "Each student held one angklung, and together we played a song.",
+    "say": "ANG-kloong",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "berimbau",
+    "pos": "noun",
+    "def": "A Brazilian instrument shaped like a bow with one wire string, tapped with a stick.",
+    "ex": "The berimbau sets the speed for the capoeira players.",
+    "say": "beh-reem-BOW",
+    "note": "Capoeira is a Brazilian dance and fighting game.",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "charango",
+    "pos": "noun",
+    "def": "A small string instrument from the Andes (the mountains of South America), a bit like a ukulele with ten strings.",
+    "ex": "The charango sounds as bright as a bird.",
+    "say": "chuh-RANG-goh",
+    "note": "Some were once made from the shell of an armadillo.",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cuíca",
+    "pos": "noun",
+    "def": "A Brazilian drum with a stick inside; rubbing it with a wet cloth makes a squeaky voice.",
+    "ex": "The cuíca laughed like a monkey all through the carnival.",
+    "say": "KWEE-kuh",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bandoneon",
+    "pos": "noun",
+    "def": "A large squeezebox with buttons, the heart of tango music.",
+    "ex": "The dancers waited for the first sigh of the bandoneon.",
+    "say": "ban-DOH-nee-on",
+    "note": "Invented in Germany, made famous in Argentina and Uruguay.",
+    "themes": [
+     "keyboards",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dhol",
+    "pos": "noun",
+    "def": "A large, two-headed drum from India and Pakistan, hung from the neck and played with two sticks.",
+    "ex": "When the dhol starts, everyone gets up to dance bhangra.",
+    "say": "DOHL",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bansuri",
+    "pos": "noun",
+    "def": "A bamboo flute from India.",
+    "ex": "In pictures, the god Krishna often plays the bansuri.",
+    "say": "BAHN-soo-ree",
+    "note": "",
+    "themes": [
+     "woodwinds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nyckelharpa",
+    "pos": "noun",
+    "def": "A Swedish fiddle with a row of wooden keys that press the strings.",
+    "ex": "The nyckelharpa played for the midsummer dance.",
+    "say": "NIK-ul-har-puh",
+    "note": "Swedish for key harp.",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kantele",
+    "pos": "noun",
+    "def": "A Finnish instrument with strings stretched over a flat wooden box, plucked with the fingers.",
+    "ex": "In the old Finnish songs, a hero makes the first kantele from the jaw of a giant pike.",
+    "say": "KAN-teh-leh",
+    "note": "",
+    "themes": [
+     "strings",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "alphorn",
+    "pos": "noun",
+    "def": "A wooden horn as long as a car, once used by Swiss herders to call across the valleys.",
+    "ex": "The sound of the alphorn came back from the far mountain.",
+    "say": "ALP-horn",
+    "note": "",
+    "themes": [
+     "brass",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "uilleann pipes",
+    "pos": "noun",
+    "def": "Irish bagpipes filled with air by a bellows (a bag that pumps air) under the elbow.",
+    "ex": "She sat down to play the uilleann pipes.",
+    "say": "IL-un",
+    "note": "From the Irish word for elbow.",
+    "themes": [
+     "woodwinds",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "singing bowl",
+    "pos": "noun",
+    "def": "A metal bowl that hums when you rub a stick around its rim.",
+    "ex": "The class sat still until the singing bowl went quiet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rosin",
+    "pos": "noun",
+    "def": "Hard, dried tree sap rubbed on a bow so that it grips the strings.",
+    "ex": "A puff of rosin dust rose from the fiddler's bow.",
+    "say": "ROZ-in",
+    "note": "Baseball pitchers and dancers use rosin too.",
+    "themes": [
+     "strings"
+    ],
+    "g": 5
    }
   ],
   "treasure": [
@@ -729,7 +1736,8 @@
     "themes": [
      "machines",
      "eponyms"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "vibraslap",
@@ -740,7 +1748,8 @@
     "note": "A modern version of an old Latin American rattle.",
     "themes": [
      "percussion"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "flexatone",
@@ -752,7 +1761,8 @@
     "themes": [
      "percussion",
      "sounds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "waterphone",
@@ -763,7 +1773,8 @@
     "note": "Invented by the American artist Richard Waters in the 1960s.",
     "themes": [
      "sounds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "musical saw",
@@ -775,19 +1786,21 @@
     "themes": [
      "tools",
      "strings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "washboard",
     "pos": "noun",
-    "def": "A ridged board once used for scrubbing clothes, scraped with thimbles as a rhythm instrument.",
+    "def": "A ridged board once used for scrubbing clothes, scraped with metal thimbles to keep the beat.",
     "ex": "The jug band had a banjo, a jug and a washboard.",
     "say": "",
     "note": "",
     "themes": [
      "percussion",
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "slide whistle",
@@ -799,7 +1812,8 @@
     "themes": [
      "woodwinds",
      "sounds"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "jaw harp",
@@ -810,7 +1824,8 @@
     "note": "One of the oldest instruments; it is found in many cultures from Siberia to Austria.",
     "themes": [
      "world"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "qilaut",
@@ -823,7 +1838,8 @@
      "percussion",
      "Canada",
      "Indigenous languages"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hurdy-gurdy",
@@ -835,7 +1851,8 @@
     "themes": [
      "strings",
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sackbut",
@@ -847,7 +1864,8 @@
     "themes": [
      "brass",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "serpent",
@@ -860,20 +1878,22 @@
      "brass",
      "history",
      "shapes"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lute",
     "pos": "noun",
     "def": "An old string instrument with a pear-shaped body and bent-back neck.",
-    "ex": "The minstrel strummed his lute in the great hall.",
+    "ex": "The minstrel (a travelling singer long ago) plucked his lute in the great hall.",
     "say": "LOOT",
     "note": "",
     "themes": [
      "strings",
      "history",
      "castle"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "glass harmonica",
@@ -885,7 +1905,8 @@
     "themes": [
      "history",
      "eponyms"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ondes Martenot",
@@ -893,11 +1914,12 @@
     "def": "An early electronic instrument with a keyboard and a ring you slide along a wire.",
     "ex": "The ondes Martenot sang a wavy, eerie melody.",
     "say": "OND mar-tuh-NOH",
-    "note": "Invented by Maurice Martenot in France in 1928.",
+    "note": "Invented by Maurice Martenot in France in 1928. Ondes is French for waves.",
     "themes": [
      "machines",
      "eponyms"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "calliope",
@@ -905,11 +1927,12 @@
     "def": "A loud organ of steam whistles, played on riverboats and at circuses.",
     "ex": "The calliope tooted as the merry-go-round turned.",
     "say": "kuh-LY-uh-pee",
-    "note": "Named after Calliope, a Muse of Greek myth.",
+    "note": "Named after Calliope, a Muse (goddess of the arts) in Greek myth.",
     "themes": [
      "machines",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Aeolian harp",
@@ -921,7 +1944,8 @@
     "themes": [
      "strings",
      "weather"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lyre",
@@ -933,7 +1957,521 @@
     "themes": [
      "strings",
      "history"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "hautboy",
+    "pos": "noun",
+    "def": "An old name for the oboe.",
+    "ex": "Six hautboys played as the duke came in.",
+    "say": "HOH-boy",
+    "note": "From French for high wood, or loud wood.",
+    "themes": [
+     "woodwinds",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "shawm",
+    "pos": "noun",
+    "def": "A loud reed (thin strip of cane) pipe of the Middle Ages, the grandparent of the oboe.",
+    "ex": "You could hear the shawms from the far side of the market.",
+    "say": "SHAWM",
+    "note": "",
+    "themes": [
+     "woodwinds",
+     "history",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crumhorn",
+    "pos": "noun",
+    "def": "An old wind instrument shaped like a letter J, with a buzzing sound.",
+    "ex": "Four crumhorns buzzed like a jar of bees.",
+    "say": "KRUM-horn",
+    "note": "From German for bent horn.",
+    "themes": [
+     "woodwinds",
+     "history",
+     "shapes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rebec",
+    "pos": "noun",
+    "def": "A small, pear-shaped fiddle of the Middle Ages.",
+    "ex": "A shepherd in the painting plays the rebec.",
+    "say": "REE-bek",
+    "note": "",
+    "themes": [
+     "strings",
+     "history",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "psaltery",
+    "pos": "noun",
+    "def": "A flat box of strings, plucked with the fingers or a feather, popular in the Middle Ages.",
+    "ex": "An angel in the window plays a psaltery.",
+    "say": "SAWL-tuh-ree",
+    "note": "",
+    "themes": [
+     "strings",
+     "history",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "viola da gamba",
+    "pos": "noun",
+    "def": "A bowed string instrument of the 1500s to 1700s, held between the knees.",
+    "ex": "The viola da gamba has frets like a guitar.",
+    "say": "vee-OH-luh duh GAM-buh",
+    "note": "Italian for leg viola.",
+    "themes": [
+     "strings",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cittern",
+    "pos": "noun",
+    "def": "A flat-backed cousin of the guitar with wire strings, popular in Shakespeare's time.",
+    "ex": "A cittern hung on the barber's wall for waiting customers to play.",
+    "say": "SIT-ern",
+    "note": "",
+    "themes": [
+     "strings",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "theorbo",
+    "pos": "noun",
+    "def": "A giant lute (an old pear-shaped string instrument) with a second neck for long, low strings.",
+    "ex": "The theorbo was taller than the man who played it.",
+    "say": "thee-OR-boh",
+    "note": "",
+    "themes": [
+     "strings",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crwth",
+    "pos": "noun",
+    "def": "An old Welsh string instrument with a square frame, played with a bow.",
+    "ex": "The museum in Wales has a crwth from the 1700s.",
+    "say": "KROOTH",
+    "note": "In Welsh, w can be a vowel. The family name Crowther means crwth player.",
+    "themes": [
+     "strings",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "virginal",
+    "pos": "noun",
+    "def": "A small, box-shaped keyboard instrument that plucks its strings, popular in the 1500s and 1600s.",
+    "ex": "Queen Elizabeth I was proud of her playing on the virginal.",
+    "say": "VUR-jih-nul",
+    "note": "Often called a pair of virginals.",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "clavichord",
+    "pos": "noun",
+    "def": "A keyboard instrument so soft that only people in the same room can hear it.",
+    "ex": "He practised the clavichord at night without waking anyone.",
+    "say": "KLAV-ih-kord",
+    "note": "From Latin for key and string.",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spinet",
+    "pos": "noun",
+    "def": "A small harpsichord (a keyboard that plucks its strings) for the home.",
+    "ex": "The Bennet sisters took turns at the spinet.",
+    "say": "SPIN-it",
+    "note": "",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fortepiano",
+    "pos": "noun",
+    "def": "The early piano of Mozart's day, smaller and lighter than ours.",
+    "ex": "On a fortepiano the fast notes sound as crisp as raindrops.",
+    "say": "FOR-tay-pee-AN-oh",
+    "note": "Italian for loud-soft.",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flageolet",
+    "pos": "noun",
+    "def": "A small flute like a tin whistle, popular from the 1600s to the 1800s.",
+    "ex": "He played a sailor's tune on his flageolet.",
+    "say": "FLAJ-uh-let",
+    "note": "",
+    "themes": [
+     "woodwinds",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tabor",
+    "pos": "noun",
+    "def": "A small drum played with one hand while the other hand plays a pipe.",
+    "ex": "With pipe and tabor, one man could play for a whole dance.",
+    "say": "TAY-ber",
+    "note": "",
+    "themes": [
+     "percussion",
+     "history",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "naker",
+    "pos": "noun",
+    "def": "A small round drum of the Middle Ages, usually played in pairs.",
+    "ex": "Two nakers hung from the drummer's belt.",
+    "say": "NAY-ker",
+    "note": "From Arabic, by way of old French.",
+    "themes": [
+     "percussion",
+     "history",
+     "castle"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ophicleide",
+    "pos": "noun",
+    "def": "A tall brass instrument with keys, used before the tuba was invented.",
+    "ex": "The composer Berlioz wrote parts for the ophicleide.",
+    "say": "OF-ih-klyde",
+    "note": "From Greek for serpent with keys.",
+    "themes": [
+     "brass",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "barrel organ",
+    "pos": "noun",
+    "def": "A box that plays tunes when you turn a crank, once common in city streets.",
+    "ex": "Children danced on the corner when the barrel organ came.",
+    "say": "",
+    "note": "A turning barrel with pins inside picks the notes.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "player piano",
+    "pos": "noun",
+    "def": "A piano that plays by itself, following holes in a long roll of paper.",
+    "ex": "The keys of the player piano moved as if a ghost were playing.",
+    "say": "",
+    "note": "One well-known make was the Pianola.",
+    "themes": [
+     "machines",
+     "keyboards",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "orchestrion",
+    "pos": "noun",
+    "def": "A huge machine that copies a whole orchestra, with pipes, drums and bells.",
+    "ex": "You drop in a coin and the orchestrion plays a waltz.",
+    "say": "or-KES-tree-un",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "octobass",
+    "pos": "noun",
+    "def": "A giant double bass, about three and a half metres tall, played with levers and pedals.",
+    "ex": "The player stands on a platform to reach the octobass.",
+    "say": "OK-toh-bayss",
+    "note": "The Montreal Symphony Orchestra has played with one.",
+    "themes": [
+     "strings",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "telharmonium",
+    "pos": "noun",
+    "def": "An early electric organ that weighed as much as a herd of elephants and sent its music over telephone wires.",
+    "ex": "In 1906 people in New York could listen to the telharmonium in restaurants.",
+    "say": "tel-har-MOH-nee-um",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mellotron",
+    "pos": "noun",
+    "def": "A keyboard of the 1960s in which each key plays a strip of recorded tape.",
+    "ex": "The dreamy flutes at the start of the Beatles song are a mellotron.",
+    "say": "MEL-uh-tron",
+    "note": "From melody and electronics.",
+    "themes": [
+     "machines",
+     "keyboards"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stylophone",
+    "pos": "noun",
+    "def": "A tiny electronic organ played by touching a metal pad with a pen on a wire.",
+    "ex": "My stylophone sounds like a robot bee.",
+    "say": "STY-luh-fone",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lithophone",
+    "pos": "noun",
+    "def": "An instrument made of stones that ring when you tap them.",
+    "ex": "Tap the longest stone of the lithophone for the lowest note.",
+    "say": "LITH-uh-fone",
+    "note": "Greek for stone sound.",
+    "themes": [
+     "percussion",
+     "rocks"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hydraulis",
+    "pos": "noun",
+    "def": "A water organ of ancient Greece and Rome, thought to be the first keyboard instrument.",
+    "ex": "The hydraulis was loud enough for a Roman arena.",
+    "say": "hy-DRAW-lis",
+    "note": "From Greek for water and pipe. An engineer named Ctesibius built it more than 2,200 years ago.",
+    "themes": [
+     "keyboards",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "carnyx",
+    "pos": "noun",
+    "def": "A tall bronze war trumpet of the ancient Celts, topped with an animal's head.",
+    "ex": "The boar's head on the carnyx towered over the crowd.",
+    "say": "KAR-niks",
+    "note": "",
+    "themes": [
+     "brass",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lur",
+    "pos": "noun",
+    "def": "A long, curved bronze horn from ancient Scandinavia.",
+    "ex": "Farmers digging in a Danish bog found a pair of lurs.",
+    "say": "LOOR",
+    "note": "",
+    "themes": [
+     "brass",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sistrum",
+    "pos": "noun",
+    "def": "A metal rattle with a handle, shaken in the temples of ancient Egypt.",
+    "ex": "The priestess shook a sistrum for the goddess Hathor.",
+    "say": "SIS-trum",
+    "note": "From Greek for to shake.",
+    "themes": [
+     "percussion",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aulos",
+    "pos": "noun",
+    "def": "A pair of reed pipes from ancient Greece, played both at once.",
+    "ex": "The vase shows a boy blowing the aulos.",
+    "say": "OW-los",
+    "note": "",
+    "themes": [
+     "woodwinds",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tromba marina",
+    "pos": "noun",
+    "def": "A tall, thin instrument with one string that sounds like a trumpet.",
+    "ex": "The tromba marina stood taller than a door.",
+    "say": "TROM-buh muh-REE-nuh",
+    "note": "Italian for sea trumpet, but it is neither a trumpet nor from the sea.",
+    "themes": [
+     "strings",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Stroh violin",
+    "pos": "noun",
+    "def": "A violin with a metal horn instead of a wooden body.",
+    "ex": "The Stroh violin was loud enough for early recordings.",
+    "say": "",
+    "note": "Invented by John Matthias Augustus Stroh in 1899.",
+    "themes": [
+     "strings",
+     "history",
+     "eponyms"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pyrophone",
+    "pos": "noun",
+    "def": "An organ that makes its notes with flames burning inside glass tubes.",
+    "ex": "The pyrophone glowed and moaned in the dark.",
+    "say": "PY-ruh-fone",
+    "note": "Greek for fire sound.",
+    "themes": [
+     "machines",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sea organ",
+    "pos": "noun",
+    "def": "Pipes built into a sea wall that make music when the waves push air through them.",
+    "ex": "We sat on the steps in Zadar, Croatia, and listened to the sea organ.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nose flute",
+    "pos": "noun",
+    "def": "A flute played with air from the nose, known in Hawaii and across the Pacific.",
+    "ex": "She pressed one nostril shut and played the nose flute.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "woodwinds",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bullroarer",
+    "pos": "noun",
+    "def": "A flat piece of wood whirled around on a cord to make a deep, windy roar.",
+    "ex": "The hum of the bullroarer carried across the plain.",
+    "say": "",
+    "note": "Known in many parts of the world for thousands of years, often as something sacred.",
+    "themes": [
+     "history",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bones",
+    "pos": "noun",
+    "def": "Two flat pieces of bone or wood held in one hand and clicked together.",
+    "ex": "He played the bones while his sister danced.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quijada",
+    "pos": "noun",
+    "def": "A rattle made from the dried jawbone of a donkey, whose loose teeth buzz when it is struck.",
+    "ex": "A musician from Peru showed us how to play the quijada.",
+    "say": "kee-HAH-dah",
+    "note": "Spanish for jaw.",
+    "themes": [
+     "percussion",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "war drum",
+    "pos": "noun",
+    "def": "A large drum once beaten to lead soldiers and pass on orders in battle.",
+    "ex": "The old war drum now stands in the museum.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "percussion",
+     "history"
+    ],
+    "g": 6
    }
   ]
  },
@@ -945,5 +2483,5 @@
   "Webster's Revised Unabridged Dictionary (1913)",
   "Wiktionary (fact checks only)"
  ],
- "notes": "Inspired by the Phrontistery Musical Instruments glossary; its definitions were not read. Many of our words are instrument parts, orchestra words, Canadian folk instruments and modern oddities (vibraslap, flexatone, waterphone, slide whistle, qilaut, spoons), which an old-instrument glossary is unlikely to have. Overlap estimate: about 22 to 26 of 81 words (likely world and old instruments such as sitar, tabla, didgeridoo, koto, kalimba, bodhran, glockenspiel, timpani, theremin, hurdy-gurdy, sackbut, serpent, lute, lyre, calliope, Aeolian harp, ondes Martenot, glass harmonica, jaw harp), roughly 27 to 32%, under the one-third limit but close; Dave may want a checker to confirm against the glossary. Left out and logged: Jew's harp (O, Your call: the old name is seen as offensive by some; the entry uses jaw harp); bones as a rhythm instrument (Your call, G-ish); quijada, the donkey jawbone rattle (Your call, G-ish); war drum, bugle calls for battle (G, Removed). Qilaut credit: Inuktitut; it would be good to have an Inuit reader confirm the respelling."
+ "notes": "Inspired by the Phrontistery Musical Instruments glossary; its definitions were not read. Many of our words are instrument parts, orchestra words, Canadian folk instruments and modern oddities (vibraslap, flexatone, waterphone, slide whistle, qilaut, spoons), which an old-instrument glossary is unlikely to have. Overlap estimate: about 22 to 26 of 81 words (likely world and old instruments such as sitar, tabla, didgeridoo, koto, kalimba, bodhran, glockenspiel, timpani, theremin, hurdy-gurdy, sackbut, serpent, lute, lyre, calliope, Aeolian harp, ondes Martenot, glass harmonica, jaw harp), roughly 27 to 32%, under the one-third limit but close; Dave may want a checker to confirm against the glossary. Left out and logged: Jew's harp (O, Your call: the old name is seen as offensive by some; the entry uses jaw harp); bones as a rhythm instrument (Your call, G-ish); quijada, the donkey jawbone rattle (Your call, G-ish); war drum, bugle calls for battle (G, Removed). Qilaut credit: Inuktitut; it would be good to have an Inuit reader confirm the respelling. Checked and doubled 27 December 2026: every word has a grade (g). Now in from the left-out list: bones, quijada, war drum (graded, no violence in the text). Still out: the old name of the jaw harp."
 }
