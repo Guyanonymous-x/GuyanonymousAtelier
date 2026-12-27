@@ -62,10 +62,11 @@ def main():
                     faults.append('%s: %s has a sign that may not be used' % (ident, word))
                 if re.search('[^\u0000-\u00ff\u0152\u0153\u2018-\u201d\u2013\u2026]', text):
                     faults.append('%s: %s has a letter that a PDF cannot show: %s' % (ident, word, re.findall('[^\u0000-\u00ff\u0152\u0153\u2018-\u201d\u2013\u2026]', text)))
-                rows.append([curly(word), one.get('pos', ''), one.get('say', ''), curly(one['def']), curly(one.get('ex', '')), curly(one.get('note', '')), grade, 1 if one.get('adult') else 0])
+                rows.append([curly(word), one.get('pos', ''), one.get('say', ''), curly(one['def']), curly(one.get('ex', '')), curly(one.get('note', '')), grade, 1 if one.get('adult') else 0, tier])
         rows.sort(key=lambda row: (row[7], row[6]))
         total += len(rows)
-        books.append([number, ident, curly(data['title']), data['shelf'], curly(data['intro']), rows])
+        rare = [at for at, row in enumerate(rows) if row.pop() == 'treasure']
+        books.append([number, ident, curly(data['title']), data['shelf'], curly(data['intro']), rows, rare])
         if only is not None:
             print('%s: %d words, no g on %d, probably not for the classroom %d; by grade: %s' % (ident, len(rows), sum('g' not in one for tier in USUAL for one in data['tiers'].get(tier, [])), sum(row[7] for row in rows), ' '.join('%d=%d' % (grade, sum(row[6] == grade for row in rows)) for grade in range(13))))
     if faults:
@@ -77,7 +78,7 @@ def main():
         return
     lines = ',\n'.join(json.dumps(book, ensure_ascii=False, separators=(',', ':')) for book in books)
     text = ('    // The words of the section "Words: collections and dictionary". Made by tools/make-wordbook.py from src/words: change those files, not this one.\n'
-            '    // [sheet number, id, title, shelf, about it, [[word, part of speech, how to say it, meaning, sentence, where it comes from, lowest grade, 1 = probably not for the classroom]]]\n'
+            '    // [sheet number, id, title, shelf, about it, [[word, part of speech, how to say it, meaning, sentence, where it comes from, lowest grade, 1 = probably not for the classroom]], places of the rare and old words in it]\n'
             '    // i18n-skip-start\n    const WORDBOOK = [\n' + lines + '\n    ];\n    // i18n-skip-end\n')
     with io.open(os.path.join(HERE, 'src', 'js', 'wordbook.js'), 'w', encoding='utf-8', newline='\n') as out:
         out.write(text)
