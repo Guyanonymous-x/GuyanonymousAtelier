@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "shapes"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "wiggle",
@@ -24,7 +25,8 @@
     "ex": "I wiggle my loose tooth.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "wobble",
@@ -33,7 +35,8 @@
     "ex": "The jelly wobbles on the plate.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "jiggle",
@@ -42,7 +45,8 @@
     "ex": "Jiggle the key to open the door.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "squiggle",
@@ -53,7 +57,8 @@
     "note": "",
     "themes": [
      "shapes"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "giggle",
@@ -64,7 +69,8 @@
     "note": "",
     "themes": [
      "laughing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "oodles",
@@ -73,7 +79,8 @@
     "ex": "I have oodles of stickers.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "teeny-weeny",
@@ -82,7 +89,8 @@
     "ex": "I found a teeny-weeny ladybug.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "itsy-bitsy",
@@ -91,7 +99,8 @@
     "ex": "The itsy-bitsy spider climbed up.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "topsy-turvy",
@@ -100,7 +109,8 @@
     "ex": "My room is all topsy-turvy.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "flip-flop",
@@ -109,7 +119,8 @@
     "ex": "My flip-flops slap on the dock.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "ping-pong",
@@ -120,7 +131,8 @@
     "note": "",
     "themes": [
      "games"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "okey-dokey",
@@ -129,16 +141,18 @@
     "ex": "\"Okey-dokey,\" said Grandpa.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "knick-knack",
     "pos": "noun",
-    "def": "A small ornament.",
+    "def": "A small, pretty thing you keep on a shelf.",
     "ex": "Grandma has a shelf of knick-knacks.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "pitter-patter",
@@ -149,7 +163,8 @@
     "note": "",
     "themes": [
      "sound words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "seesaw",
@@ -160,7 +175,8 @@
     "note": "",
     "themes": [
      "playground"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hokey-pokey",
@@ -171,7 +187,8 @@
     "note": "",
     "themes": [
      "dances"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "roly-poly",
@@ -180,7 +197,8 @@
     "ex": "The puppy is roly-poly.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "boing",
@@ -191,7 +209,8 @@
     "note": "",
     "themes": [
      "sound words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "yummy",
@@ -202,7 +221,429 @@
     "note": "",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "blob",
+    "pos": "noun",
+    "def": "A soft, round drop of something wet or sticky.",
+    "ex": "A blob of jam fell on my shirt.",
+    "g": 0
+   },
+   {
+    "w": "gooey",
+    "pos": "adjective",
+    "def": "Soft, wet and sticky.",
+    "ex": "The warm cookies were gooey inside.",
+    "say": "GOO-ee",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doodle",
+    "pos": "verb",
+    "def": "To draw for fun without thinking much about it.",
+    "ex": "I doodle stars on every page.",
+    "themes": [
+     "drawing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tummy",
+    "pos": "noun",
+    "def": "Your stomach.",
+    "ex": "My tummy is full of noodles.",
+    "note": "A small child's way of saying stomach.",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bubble",
+    "pos": "noun",
+    "def": "A thin ball of soap or water with air inside.",
+    "ex": "The bubble floated over the fence and popped.",
+    "g": 0
+   },
+   {
+    "w": "yo-yo",
+    "pos": "noun",
+    "def": "A round toy that rolls up and down on a string.",
+    "ex": "My yo-yo went all the way to the floor and back.",
+    "themes": [
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "choo-choo",
+    "pos": "noun",
+    "def": "A little child's word for a train.",
+    "ex": "The choo-choo went through the tunnel.",
+    "themes": [
+     "sound words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "easy-peasy",
+    "pos": "adjective",
+    "def": "Very, very easy.",
+    "ex": "Tying my shoes is easy-peasy now.",
+    "say": "EE-zee-PEE-zee",
+    "g": 0
+   },
+   {
+    "w": "super-duper",
+    "pos": "adjective",
+    "def": "Very, very good.",
+    "ex": "We had a super-duper day at the beach.",
+    "say": "SOO-per-DOO-per",
+    "g": 0
+   },
+   {
+    "w": "silly-billy",
+    "pos": "noun",
+    "def": "A friendly name for somebody who is being silly.",
+    "ex": "Dad put his shoes on his hands, the silly-billy!",
+    "g": 0
+   },
+   {
+    "w": "wibbly-wobbly",
+    "pos": "adjective",
+    "def": "Shaky, as if it might tip over.",
+    "ex": "The baby took three wibbly-wobbly steps.",
+    "g": 0
+   },
+   {
+    "w": "upsy-daisy",
+    "pos": "interjection",
+    "def": "Something you say as you lift up a child.",
+    "ex": "\"Upsy-daisy!\" said Mom, and she put me on her shoulders.",
+    "say": "UP-see-DAY-zee",
+    "g": 0
+   },
+   {
+    "w": "teeter-totter",
+    "pos": "noun",
+    "def": "A long board that goes up on one side as it goes down on the other.",
+    "ex": "Two friends bounced on the teeter-totter.",
+    "say": "TEE-ter-TOT-er",
+    "note": "Many Canadians say this for a seesaw.",
+    "themes": [
+     "playground"
+    ],
+    "g": 0
+   },
+   {
+    "w": "abracadabra",
+    "pos": "interjection",
+    "def": "A magic word for tricks.",
+    "ex": "\"Abracadabra!\" she said, and the coin was gone.",
+    "say": "ab-ruh-kuh-DAB-ruh",
+    "note": "The Romans wrote it on charms to keep illness away.",
+    "g": 0
+   },
+   {
+    "w": "hippety-hop",
+    "pos": "adverb",
+    "def": "With little jumps, like a rabbit.",
+    "ex": "The bunny went hippety-hop across the lawn.",
+    "say": "HIP-ih-tee-HOP",
+    "themes": [
+     "moving"
+    ],
+    "g": 0
+   },
+   {
+    "w": "noodle",
+    "pos": "noun",
+    "def": "A long, thin strip of dough that you cook and eat.",
+    "ex": "A noodle slid off my fork.",
+    "note": "It can also mean your head: use your noodle!",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fuzzy",
+    "pos": "adjective",
+    "def": "Covered with soft, short hair.",
+    "ex": "The fuzzy caterpillar tickled my hand.",
+    "g": 0
+   },
+   {
+    "w": "waddle",
+    "pos": "verb",
+    "def": "To walk with short steps, rocking from side to side.",
+    "ex": "The ducklings waddle after their mother.",
+    "themes": [
+     "moving"
+    ],
+    "g": 0
+   },
+   {
+    "w": "splish-splash",
+    "pos": "noun",
+    "def": "The sound of playing in water.",
+    "ex": "Splish-splash went the twins in the bath.",
+    "themes": [
+     "sound words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "toodle-oo",
+    "pos": "interjection",
+    "def": "A cheery way to say goodbye.",
+    "ex": "\"Toodle-oo!\" called Auntie from the bus.",
+    "say": "TOO-dul-OO",
+    "note": "British, from the early 1900s.",
+    "g": 1
+   },
+   {
+    "w": "yoo-hoo",
+    "pos": "interjection",
+    "def": "A call to get somebody's attention.",
+    "ex": "\"Yoo-hoo! I am up here in the tree!\"",
+    "say": "YOO-hoo",
+    "g": 1
+   },
+   {
+    "w": "hopscotch",
+    "pos": "noun",
+    "def": "A game of hopping on squares drawn on the ground.",
+    "ex": "We drew a hopscotch on the sidewalk with chalk.",
+    "note": "The scotch part is an old word for a scratched line.",
+    "themes": [
+     "games"
+    ],
+    "g": 1
+   },
+   {
+    "w": "teensy-weensy",
+    "pos": "adjective",
+    "def": "Very, very small.",
+    "ex": "A teensy-weensy snail sat on the leaf.",
+    "say": "TEEN-see-WEEN-see",
+    "g": 1
+   },
+   {
+    "w": "squishy-squashy",
+    "pos": "adjective",
+    "def": "Soft, wet and easy to press.",
+    "ex": "The mud was squishy-squashy between my toes.",
+    "g": 1
+   },
+   {
+    "w": "splotch",
+    "pos": "noun",
+    "def": "A big, uneven spot of colour.",
+    "ex": "There was a splotch of blue paint on the floor.",
+    "g": 1
+   },
+   {
+    "w": "goofy",
+    "pos": "adjective",
+    "def": "Silly in a funny way.",
+    "ex": "He made a goofy face for the photo.",
+    "g": 1
+   },
+   {
+    "w": "whoops",
+    "pos": "interjection",
+    "def": "What you say when you make a small mistake.",
+    "ex": "Whoops! I dropped my spoon.",
+    "g": 0
+   },
+   {
+    "w": "itty-bitty",
+    "pos": "adjective",
+    "def": "Very small.",
+    "ex": "The itty-bitty kitten fit in one hand.",
+    "g": 1
+   },
+   {
+    "w": "hunky-dory",
+    "pos": "adjective",
+    "def": "Just fine.",
+    "ex": "Everything was hunky-dory once we found the map.",
+    "say": "HUNG-kee-DOR-ee",
+    "note": "American, from the 1860s.",
+    "g": 2
+   },
+   {
+    "w": "tootsies",
+    "pos": "noun",
+    "def": "Toes or feet.",
+    "ex": "Warm your tootsies by the fire.",
+    "say": "TOOT-seez",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "yackety-yak",
+    "pos": "noun",
+    "def": "Chatter that goes on and on.",
+    "ex": "The yackety-yak on the bus kept me awake.",
+    "say": "YAK-ih-tee-YAK",
+    "themes": [
+     "talking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gazillion",
+    "pos": "noun",
+    "def": "A made-up number that means a huge amount.",
+    "ex": "There are a gazillion stars out tonight.",
+    "say": "guh-ZIL-yun",
+    "themes": [
+     "numbers"
+    ],
+    "g": 2
+   },
+   {
+    "w": "umpteen",
+    "pos": "adjective",
+    "def": "Very many; too many to count.",
+    "ex": "I have told you umpteen times to shut the gate!",
+    "say": "UMP-teen",
+    "themes": [
+     "numbers"
+    ],
+    "g": 2
+   },
+   {
+    "w": "whopper",
+    "pos": "noun",
+    "def": "Something very big; also, a big lie.",
+    "ex": "The fish he caught was a whopper.",
+    "say": "WOP-er",
+    "g": 2
+   },
+   {
+    "w": "rumpus",
+    "pos": "noun",
+    "def": "A noisy, wild commotion (a lot of noise and running about).",
+    "ex": "The puppies made a rumpus in the kitchen.",
+    "say": "RUM-puss",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "jibber-jabber",
+    "pos": "noun",
+    "def": "Fast, silly talk.",
+    "ex": "The parrot's jibber-jabber made us laugh.",
+    "say": "JIB-er-JAB-er",
+    "themes": [
+     "nonsense",
+     "talking"
+    ],
+    "g": 1
+   },
+   {
+    "w": "chitchat",
+    "pos": "noun",
+    "def": "Light, friendly talk.",
+    "ex": "We had some chitchat while we waited in line.",
+    "say": "CHIT-chat",
+    "themes": [
+     "talking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "singsong",
+    "pos": "adjective",
+    "def": "Going up and down like a tune.",
+    "ex": "She read the poem in a singsong voice.",
+    "themes": [
+     "talking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hush-hush",
+    "pos": "adjective",
+    "def": "Very secret.",
+    "ex": "The plan for the party is hush-hush.",
+    "g": 2
+   },
+   {
+    "w": "skew-whiff",
+    "pos": "adjective",
+    "def": "Not straight.",
+    "ex": "Your hat is skew-whiff.",
+    "say": "skyoo-WIF",
+    "note": "British.",
+    "g": 2
+   },
+   {
+    "w": "wonky",
+    "pos": "adjective",
+    "def": "Crooked, shaky or not working well.",
+    "ex": "One leg of the table is wonky.",
+    "say": "WONG-kee",
+    "g": 2
+   },
+   {
+    "w": "skedaddle",
+    "pos": "verb",
+    "def": "To run away quickly.",
+    "ex": "The squirrels skedaddled when the dog came out.",
+    "say": "skih-DAD-ul",
+    "note": "American, from about the time of the US Civil War.",
+    "themes": [
+     "moving"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pitapat",
+    "pos": "adverb",
+    "def": "With quick, light beats.",
+    "ex": "My heart went pitapat before the race.",
+    "say": "PIT-uh-pat",
+    "themes": [
+     "sound words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "rat-a-tat",
+    "pos": "noun",
+    "def": "The sound of quick knocking.",
+    "ex": "There was a rat-a-tat at the door.",
+    "say": "RAT-uh-TAT",
+    "themes": [
+     "sound words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "chortle",
+    "pos": "verb",
+    "def": "To laugh with a happy snort.",
+    "ex": "Grandpa chortled at the cartoon.",
+    "say": "CHOR-tul",
+    "note": "Made up by Lewis Carroll, perhaps from chuckle and snort.",
+    "themes": [
+     "Lewis Carroll",
+     "laughing"
+    ],
+    "g": 2
    }
   ],
   "stretch": [
@@ -215,18 +656,20 @@
     "note": "",
     "themes": [
      "noise and fuss"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "kerfuffle",
     "pos": "noun",
-    "def": "A commotion or fuss, often over something small.",
+    "def": "A noisy fuss, often over something small.",
     "ex": "What's all this kerfuffle about a missing mitten?",
     "say": "ker-FUF-ul",
     "note": "From Scots.",
     "themes": [
      "noise and fuss"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "bamboozle",
@@ -235,7 +678,8 @@
     "ex": "The magician bamboozled the whole class.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "flabbergasted",
@@ -244,7 +688,8 @@
     "ex": "I was flabbergasted when I won the draw.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "lollygag",
@@ -253,7 +698,8 @@
     "ex": "Don't lollygag, the bus is coming!",
     "say": "LOL-ee-gag",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "dilly-dally",
@@ -262,16 +708,18 @@
     "ex": "Stop dilly-dallying and put on your boots.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "shilly-shally",
     "pos": "verb",
     "def": "To be unable to make up your mind.",
-    "ex": "He shilly-shallied over which flavour to get.",
+    "ex": "Don't shilly-shally! Which flavour do you want?",
     "say": "",
     "note": "From the old question \"shall I, shall I?\"",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "helter-skelter",
@@ -280,7 +728,8 @@
     "ex": "The kids ran helter-skelter across the field.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "higgledy-piggledy",
@@ -289,7 +738,8 @@
     "ex": "Boots lay higgledy-piggledy in the hall.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "hodgepodge",
@@ -298,7 +748,8 @@
     "ex": "The lost-and-found was a hodgepodge of hats and mitts.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "mishmash",
@@ -307,7 +758,8 @@
     "ex": "My sock drawer is a mishmash of colours.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "hocus-pocus",
@@ -316,7 +768,8 @@
     "ex": "The wizard waved his wand and said, \"Hocus-pocus!\"",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "razzmatazz",
@@ -325,7 +778,8 @@
     "ex": "The parade had plenty of razzmatazz.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "shenanigans",
@@ -334,7 +788,8 @@
     "ex": "No shenanigans on the field trip, please.",
     "say": "shuh-NAN-ih-gunz",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "thingamajig",
@@ -343,7 +798,8 @@
     "ex": "Pass me that thingamajig for opening jars.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "whatchamacallit",
@@ -352,16 +808,18 @@
     "ex": "Where's the whatchamacallit for the TV?",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "doohickey",
     "pos": "noun",
-    "def": "A small gadget whose name you don't know.",
+    "def": "A small tool or part whose name you don't know.",
     "ex": "This doohickey holds the tent pole.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "lickety-split",
@@ -370,7 +828,8 @@
     "ex": "She ran home lickety-split.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "scrumptious",
@@ -381,7 +840,8 @@
     "note": "",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "wishy-washy",
@@ -390,7 +850,8 @@
     "ex": "The paint looked wishy-washy, so I added more blue.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "gobbledygook",
@@ -401,7 +862,8 @@
     "note": "Made up in 1944 by Maury Maverick, an American congressman, who said it sounded like a turkey.",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "balderdash",
@@ -412,7 +874,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "poppycock",
@@ -423,7 +886,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "malarkey",
@@ -434,7 +898,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "flummox",
@@ -443,7 +908,8 @@
     "ex": "The riddle flummoxed everyone.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "persnickety",
@@ -452,7 +918,559 @@
     "ex": "My cat is persnickety about her food.",
     "say": "per-SNIK-ih-tee",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "zany",
+    "pos": "adjective",
+    "def": "Wild and funny.",
+    "ex": "The zany clown wore a teapot for a hat.",
+    "say": "ZAY-nee",
+    "note": "From an old Italian name for a clown's helper, a form of Giovanni (John).",
+    "g": 3
+   },
+   {
+    "w": "heebie-jeebies",
+    "pos": "noun",
+    "def": "A shaky, creepy feeling.",
+    "ex": "The attic gives me the heebie-jeebies.",
+    "say": "HEE-bee-JEE-beez",
+    "note": "Made up in the 1920s by the American cartoonist Billy DeBeck.",
+    "g": 3
+   },
+   {
+    "w": "humdinger",
+    "pos": "noun",
+    "def": "Something really wonderful.",
+    "ex": "That last goal was a humdinger!",
+    "say": "HUM-ding-er",
+    "note": "American, from about 1900.",
+    "g": 3
+   },
+   {
+    "w": "doozy",
+    "pos": "noun",
+    "def": "Something big, special or very hard.",
+    "ex": "The last puzzle in the book is a doozy.",
+    "say": "DOO-zee",
+    "g": 3
+   },
+   {
+    "w": "hoopla",
+    "pos": "noun",
+    "def": "Noisy excitement.",
+    "ex": "There was a lot of hoopla when the new library opened.",
+    "say": "HOOP-lah",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ruckus",
+    "pos": "noun",
+    "def": "A noisy disturbance.",
+    "ex": "The raccoons made a ruckus by the garbage cans.",
+    "say": "RUK-us",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gibberish",
+    "pos": "noun",
+    "def": "Talk that makes no sense at all.",
+    "ex": "The robot broke down and spoke gibberish.",
+    "say": "JIB-er-ish",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tittle-tattle",
+    "pos": "noun",
+    "def": "Gossip about small things.",
+    "ex": "Nobody listened to his tittle-tattle.",
+    "say": "TIT-ul-TAT-ul",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fuddy-duddy",
+    "pos": "noun",
+    "def": "Somebody who is old-fashioned and fussy.",
+    "ex": "Don't be a fuddy-duddy; try the water slide!",
+    "say": "FUD-ee-DUD-ee",
+    "g": 4
+   },
+   {
+    "w": "loosey-goosey",
+    "pos": "adjective",
+    "def": "Relaxed and floppy.",
+    "ex": "Shake your arms until they are loosey-goosey.",
+    "say": "LOO-see-GOO-see",
+    "g": 3
+   },
+   {
+    "w": "willy-nilly",
+    "pos": "adverb",
+    "def": "In any old way, without a plan.",
+    "ex": "He threw his clothes willy-nilly into the bag.",
+    "say": "WIL-ee-NIL-ee",
+    "note": "From will I, nill I: whether I want to or not.",
+    "g": 3
+   },
+   {
+    "w": "slapdash",
+    "pos": "adjective",
+    "def": "Done too fast and without care.",
+    "ex": "A slapdash coat of paint soon peeled off.",
+    "say": "SLAP-dash",
+    "g": 4
+   },
+   {
+    "w": "chockablock",
+    "pos": "adjective",
+    "def": "Packed full.",
+    "ex": "The ferry was chockablock with cars.",
+    "say": "CHOK-uh-blok",
+    "note": "A sailor's word: two pulley blocks pulled so close that they touch.",
+    "themes": [
+     "boats"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rickety",
+    "pos": "adjective",
+    "def": "Weak and likely to fall apart.",
+    "ex": "We climbed the rickety ladder with care.",
+    "say": "RIK-ih-tee",
+    "g": 3
+   },
+   {
+    "w": "kaput",
+    "pos": "adjective",
+    "def": "Broken and finished.",
+    "ex": "The old toaster is kaput.",
+    "say": "kuh-POOT",
+    "note": "From German.",
+    "g": 3
+   },
+   {
+    "w": "jalopy",
+    "pos": "noun",
+    "def": "An old, worn-out car.",
+    "ex": "Grandpa's jalopy coughed its way up the hill.",
+    "say": "juh-LOP-ee",
+    "note": "American, from the 1920s; nobody knows how it began.",
+    "themes": [
+     "travel"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bric-a-brac",
+    "pos": "noun",
+    "def": "A mix of small, pretty old things.",
+    "ex": "The shop window was full of bric-a-brac.",
+    "say": "BRIK-uh-brak",
+    "note": "From French.",
+    "g": 3
+   },
+   {
+    "w": "tchotchke",
+    "pos": "noun",
+    "def": "A small thing kept for show, such as a souvenir.",
+    "ex": "Every shelf held a tchotchke from some trip.",
+    "say": "CHOCH-kuh",
+    "note": "From Yiddish.",
+    "g": 5
+   },
+   {
+    "w": "harum-scarum",
+    "pos": "adjective",
+    "def": "Wild and careless.",
+    "ex": "It was a harum-scarum ride down the hill on a tray.",
+    "say": "HAIR-um-SKAIR-um",
+    "note": "Probably from hare and scare.",
+    "g": 3
+   },
+   {
+    "w": "pell-mell",
+    "pos": "adverb",
+    "def": "In a rushing, mixed-up crowd.",
+    "ex": "The children ran pell-mell out to recess.",
+    "say": "PEL-MEL",
+    "note": "From French.",
+    "themes": [
+     "moving"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vamoose",
+    "pos": "verb",
+    "def": "To leave in a hurry.",
+    "ex": "\"Let's vamoose before it rains!\"",
+    "say": "vuh-MOOSS",
+    "note": "From Spanish vamos, let us go.",
+    "themes": [
+     "moving"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hootenanny",
+    "pos": "noun",
+    "def": "A party with folk songs where everybody can join in.",
+    "ex": "Bring your banjo to the hootenanny!",
+    "say": "HOOT-uh-nan-ee",
+    "note": "American. It once meant a gadget whose name you forgot.",
+    "themes": [
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jamboree",
+    "pos": "noun",
+    "def": "A big, noisy party; also a large camp for Scouts.",
+    "ex": "Tents filled the field for the jamboree.",
+    "say": "jam-buh-REE",
+    "g": 3
+   },
+   {
+    "w": "gobsmacked",
+    "pos": "adjective",
+    "def": "So surprised you cannot speak.",
+    "ex": "I was gobsmacked when they called my name.",
+    "say": "GOB-smakt",
+    "note": "British: gob is slang for mouth.",
+    "g": 4
+   },
+   {
+    "w": "bumfuzzle",
+    "pos": "verb",
+    "def": "To confuse.",
+    "ex": "The twins bumfuzzle every new teacher.",
+    "say": "BUM-fuz-ul",
+    "note": "American.",
+    "g": 3
+   },
+   {
+    "w": "hogwash",
+    "pos": "noun",
+    "def": "Nonsense.",
+    "ex": "The story about the haunted locker is hogwash.",
+    "say": "HOG-wosh",
+    "note": "At first it was kitchen scraps fed to pigs.",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tommyrot",
+    "pos": "noun",
+    "def": "Foolish talk.",
+    "ex": "\"Tommyrot!\" said the captain. \"Ghosts do not steal soup.\"",
+    "say": "TOM-ee-rot",
+    "note": "British, from the 1880s.",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hokum",
+    "pos": "noun",
+    "def": "Nonsense made to seem clever or true; also, cheap tricks to please a crowd.",
+    "ex": "The magic pills were pure hokum.",
+    "say": "HOH-kum",
+    "note": "From the American theatre of the early 1900s.",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bafflegab",
+    "pos": "noun",
+    "def": "Talk full of big words that hides what it means.",
+    "ex": "The letter from the company was bafflegab from start to end.",
+    "say": "BAF-ul-gab",
+    "note": "Made up in the United States in the 1950s or a little earlier; well liked in Canada.",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 6
+   },
+   {
+    "w": "blarney",
+    "pos": "noun",
+    "def": "Charming talk that flatters or is not quite true.",
+    "ex": "He used plenty of blarney to get a free dessert.",
+    "say": "BLAR-nee",
+    "note": "From Blarney Castle in Ireland, where people kiss a stone to be given the gift of smooth talk.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "flimflam",
+    "pos": "noun",
+    "def": "A trick to cheat people.",
+    "ex": "The magic beans were just a flimflam.",
+    "say": "FLIM-flam",
+    "g": 5
+   },
+   {
+    "w": "hoodwink",
+    "pos": "verb",
+    "def": "To trick somebody.",
+    "ex": "The fox hoodwinked the crow into dropping the cheese.",
+    "say": "HOOD-wink",
+    "note": "First it meant to cover a person's eyes with a hood.",
+    "g": 5
+   },
+   {
+    "w": "cockamamie",
+    "pos": "adjective",
+    "def": "Silly and hard to believe.",
+    "ex": "Whose cockamamie idea was it to paint the dog?",
+    "say": "KOK-uh-may-mee",
+    "note": "Probably from decalcomania, the craze for picture transfers in the 1860s.",
+    "g": 5
+   },
+   {
+    "w": "kibosh",
+    "pos": "noun",
+    "def": "A stop; to put the kibosh on something is to end it.",
+    "ex": "Rain put the kibosh on our picnic.",
+    "say": "KY-bosh",
+    "note": "Charles Dickens wrote it down in the 1830s; nobody knows where it began.",
+    "g": 5
+   },
+   {
+    "w": "pooh-pooh",
+    "pos": "verb",
+    "def": "To say that an idea is not worth much.",
+    "ex": "They pooh-poohed her invention, but it worked.",
+    "say": "POO-POO",
+    "note": "From pooh, a sound of scorn (a feeling that something is worth nothing).",
+    "g": 4
+   },
+   {
+    "w": "argy-bargy",
+    "pos": "noun",
+    "def": "A noisy argument.",
+    "ex": "There was some argy-bargy over the front seat.",
+    "say": "AR-jee-BAR-jee",
+    "note": "From Scots.",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foofaraw",
+    "pos": "noun",
+    "def": "A lot of fuss over little, or too many frills.",
+    "ex": "The foofaraw about the seating plan lasted a week.",
+    "say": "FOO-fuh-raw",
+    "note": "From the American West.",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "crinkum-crankum",
+    "pos": "noun",
+    "def": "Something full of twists and turns.",
+    "ex": "The maze was a crinkum-crankum of hedges.",
+    "say": "KRING-kum-KRANG-kum",
+    "g": 4
+   },
+   {
+    "w": "frou-frou",
+    "pos": "adjective",
+    "def": "Covered with too many frills and ribbons.",
+    "ex": "The dog hated her frou-frou collar.",
+    "say": "FROO-froo",
+    "note": "A French word that copies the rustle of a silk dress.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "niminy-piminy",
+    "pos": "adjective",
+    "def": "Too neat, dainty and proper.",
+    "ex": "Her niminy-piminy cousin ate a pea with a knife and fork.",
+    "say": "NIM-uh-nee-PIM-uh-nee",
+    "note": "From the 1700s or a little later.",
+    "g": 5
+   },
+   {
+    "w": "footle",
+    "pos": "verb",
+    "def": "To waste time on silly things.",
+    "ex": "He footled about with his pencils all morning.",
+    "say": "FOO-tul",
+    "note": "British.",
+    "g": 5
+   },
+   {
+    "w": "ragtag",
+    "pos": "adjective",
+    "def": "Made up of very mixed, untidy parts.",
+    "ex": "A ragtag team of cousins won the game.",
+    "say": "RAG-tag",
+    "g": 4
+   },
+   {
+    "w": "smorgasbord",
+    "pos": "noun",
+    "def": "A big table of many foods to choose from.",
+    "ex": "We tried nine dishes at the smorgasbord.",
+    "say": "SMOR-gus-bord",
+    "note": "From Swedish words for a bread-and-butter table.",
+    "themes": [
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scuttlebutt",
+    "pos": "noun",
+    "def": "Gossip; news passed from person to person.",
+    "ex": "The scuttlebutt is that we are getting a new coach.",
+    "say": "SKUT-ul-but",
+    "note": "On ships, a scuttlebutt was the cask (barrel) of drinking water where sailors met and talked.",
+    "themes": [
+     "talking",
+     "boats"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quibble",
+    "pos": "verb",
+    "def": "To argue about tiny things.",
+    "ex": "Let's not quibble over one cent.",
+    "say": "KWIB-ul",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rambunctious",
+    "pos": "adjective",
+    "def": "Full of noisy energy.",
+    "ex": "The rambunctious goats knocked over the pail.",
+    "say": "ram-BUNK-shus",
+    "note": "American, from the 1800s.",
+    "g": 3
+   },
+   {
+    "w": "hobnob",
+    "pos": "verb",
+    "def": "To spend friendly time with somebody, often a person of importance.",
+    "ex": "She hobnobbed with the mayor at the fair.",
+    "say": "HOB-nob",
+    "note": "From an old phrase, hab nab: have or have not.",
+    "g": 5
+   },
+   {
+    "w": "lackadaisical",
+    "pos": "adjective",
+    "def": "Without energy or care.",
+    "ex": "His lackadaisical try at cleaning left socks on the lamp.",
+    "say": "lak-uh-DAY-zih-kul",
+    "note": "From lackaday, an old sigh of sorrow.",
+    "g": 6
+   },
+   {
+    "w": "pandemonium",
+    "pos": "noun",
+    "def": "Wild, noisy confusion.",
+    "ex": "It was pandemonium when the bees got into the tent.",
+    "say": "pan-duh-MOH-nee-um",
+    "note": "John Milton made it up for the demons' palace in Paradise Lost (1667).",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 5
+   },
+   {
+    "w": "skulk",
+    "pos": "verb",
+    "def": "To move about secretly, up to no good.",
+    "ex": "A cat skulked behind the bird bath.",
+    "say": "SKULK",
+    "themes": [
+     "moving"
+    ],
+    "g": 4
+   },
+   {
+    "w": "slithy",
+    "pos": "adjective",
+    "def": "Quick, smooth and slippery all at once.",
+    "ex": "Slithy eels twisted in the pail.",
+    "say": "SLY-thee",
+    "note": "Lewis Carroll made it from lithe (bending easily) and slimy.",
+    "themes": [
+     "Lewis Carroll"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vorpal",
+    "pos": "adjective",
+    "def": "A word for the hero's sword in \"Jabberwocky\"; readers take it to mean very sharp.",
+    "ex": "She cut the cake with one stroke of her vorpal knife.",
+    "say": "VOR-pul",
+    "note": "Made up by Lewis Carroll, who said he could not explain it.",
+    "themes": [
+     "Lewis Carroll"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Bandersnatch",
+    "pos": "noun",
+    "def": "A fierce, fast beast in Lewis Carroll's poems.",
+    "ex": "Run! The Bandersnatch is snapping at your heels!",
+    "say": "BAN-der-snach",
+    "note": "It is called frumious: fuming and furious together.",
+    "themes": [
+     "Lewis Carroll",
+     "mythical creatures"
+    ],
+    "g": 3
+   },
+   {
+    "w": "runcible",
+    "pos": "adjective",
+    "def": "A nonsense word from Edward Lear's poems, best known in runcible spoon.",
+    "ex": "The Owl and the Pussy-cat ate with a runcible spoon.",
+    "say": "RUN-sih-bul",
+    "note": "Lear made it up in 1870 or 1871 and used it for a cat, a hat and a goose too.",
+    "themes": [
+     "nonsense"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -463,16 +1481,18 @@
     "ex": "The surprise party completely discombobulated him.",
     "say": "dis-kum-BOB-yuh-layt",
     "note": "A playful made-up word from the United States in the 1800s.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "cattywampus",
     "pos": "adjective",
-    "def": "Crooked, askew, or not lined up.",
+    "def": "Crooked; not lined up straight.",
     "ex": "The picture on the wall hung cattywampus.",
     "say": "KAT-ee-wom-pus",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "collywobbles",
@@ -481,16 +1501,18 @@
     "ex": "I get the collywobbles before a piano recital.",
     "say": "KOL-ee-wob-ulz",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "flibbertigibbet",
     "pos": "noun",
-    "def": "A silly, flighty, chattering person.",
+    "def": "A silly person who chatters and cannot settle down.",
     "ex": "He's a flibbertigibbet who can't sit still.",
     "say": "FLIB-er-tee-JIB-it",
-    "note": "Shakespeare used Flibbertigibbet as the name of an imp in King Lear.",
-    "themes": []
+    "note": "Shakespeare used Flibbertigibbet as the name of an imp (a small, naughty demon) in King Lear.",
+    "themes": [],
+    "g": 3
    },
    {
     "w": "codswallop",
@@ -501,7 +1523,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "flapdoodle",
@@ -512,7 +1535,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "piffle",
@@ -523,7 +1547,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "twaddle",
@@ -534,7 +1559,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "bunkum",
@@ -545,7 +1571,8 @@
     "note": "From Buncombe County, North Carolina, whose congressman gave a long, pointless speech in 1820 just to please the voters back home.",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "claptrap",
@@ -556,7 +1583,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "hornswoggle",
@@ -565,7 +1593,8 @@
     "ex": "The con artist hornswoggled the whole town.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "skulduggery",
@@ -574,7 +1603,8 @@
     "ex": "There was some skulduggery in the election for class president.",
     "say": "skul-DUG-er-ee",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "rigmarole",
@@ -583,18 +1613,20 @@
     "ex": "Getting a new passport is such a rigmarole.",
     "say": "RIG-muh-rohl",
     "note": "From ragman roll, an old long list or roll of names.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "folderol",
     "pos": "noun",
-    "def": "Useless fuss, or a showy but worthless trinket.",
+    "def": "Useless fuss, or a showy but worthless trinket (a small, cheap ornament).",
     "ex": "Forget the folderol and just tell me the plan.",
     "say": "FOL-duh-rol",
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "fiddle-faddle",
@@ -605,7 +1637,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "namby-pamby",
@@ -614,7 +1647,8 @@
     "ex": "The movie had a namby-pamby ending.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "mollycoddle",
@@ -623,7 +1657,8 @@
     "ex": "Don't mollycoddle the puppy; it needs to learn.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "jiggery-pokery",
@@ -632,7 +1667,8 @@
     "ex": "The magician's jiggery-pokery fooled us all.",
     "say": "JIG-er-ee-POH-ker-ee",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "argle-bargle",
@@ -643,7 +1679,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "hurly-burly",
@@ -654,7 +1691,8 @@
     "note": "",
     "themes": [
      "noise and fuss"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hoity-toity",
@@ -663,7 +1701,8 @@
     "ex": "The hoity-toity guests sniffed at the hot dogs.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "serendipity",
@@ -672,16 +1711,18 @@
     "ex": "By pure serendipity, I found my lost ring in a snowbank.",
     "say": "sair-un-DIP-ih-tee",
     "note": "Coined by Horace Walpole in 1754, from a fairy tale called The Three Princes of Serendip.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "widdershins",
     "pos": "adverb",
-    "def": "In the direction opposite to the sun's path; anticlockwise.",
+    "def": "The opposite way from the sun; the opposite way from the hands of a clock.",
     "ex": "Stir the pot widdershins for luck.",
     "say": "WID-er-shinz",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "bumbershoot",
@@ -690,7 +1731,28 @@
     "ex": "Grab your bumbershoot; it's pouring!",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "snickersnee",
+    "pos": "noun",
+    "def": "A long knife, or a fight with knives.",
+    "ex": "The villain in the old comic opera drew his snickersnee.",
+    "say": "SNIK-er-snee",
+    "note": "From Dutch words for stab and cut.",
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "hanky-panky",
+    "pos": "noun",
+    "def": "Sly tricks; also, playful sexual behaviour that is kept secret.",
+    "ex": "The chaperone made sure there was no hanky-panky at the dance.",
+    "say": "HANG-kee-PANG-kee",
+    "note": "In the 1840s it meant only trickery, like hocus-pocus.",
+    "g": 12,
+    "adult": true
    }
   ],
   "treasure": [
@@ -701,7 +1763,8 @@
     "ex": "The raccoon absquatulated with our bag of marshmallows.",
     "say": "ab-SKWOCH-uh-layt",
     "note": "A joke word made to look Latin, popular in the United States in the 1830s.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "gallimaufry",
@@ -710,7 +1773,8 @@
     "ex": "The yard sale was a gallimaufry of toys, tools and teacups.",
     "say": "gal-ih-MAW-free",
     "note": "First meant a stew made of leftovers.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "mumpsimus",
@@ -719,7 +1783,8 @@
     "ex": "Saying \"irregardless\" is his favourite mumpsimus.",
     "say": "MUMP-sih-mus",
     "note": "From an old story about a priest who kept reading the Latin word sumpsimus wrongly as mumpsimus and would not change.",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "taradiddle",
@@ -730,7 +1795,8 @@
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "jabberwocky",
@@ -742,7 +1808,8 @@
     "themes": [
      "nonsense",
      "Lewis Carroll"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "galumph",
@@ -753,7 +1820,8 @@
     "note": "Made up by Lewis Carroll, perhaps from gallop and triumphant.",
     "themes": [
      "Lewis Carroll"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "frabjous",
@@ -764,7 +1832,8 @@
     "note": "Made up by Lewis Carroll in \"Jabberwocky.\"",
     "themes": [
      "Lewis Carroll"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "brillig",
@@ -775,7 +1844,8 @@
     "note": "Humpty Dumpty explains it as the time when you begin broiling things for dinner.",
     "themes": [
      "Lewis Carroll"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sesquipedalian",
@@ -784,7 +1854,8 @@
     "ex": "The professor's sesquipedalian speech put us to sleep.",
     "say": "ses-kwih-puh-DAY-lee-un",
     "note": "From Latin for a foot and a half long.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "floccinaucinihilipilification",
@@ -793,36 +1864,40 @@
     "ex": "His floccinaucinihilipilification of my comic book collection hurt my feelings.",
     "say": "FLOK-sih-NAW-sih-NY-hil-ih-PIL-ih-fih-KAY-shun",
     "note": "With 29 letters, it is one of the longest words in many English dictionaries.",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "kickshaw",
     "pos": "noun",
-    "def": "A fancy little dish of food, or a small trinket.",
+    "def": "A fancy little dish of food, or a small trinket (a cheap ornament).",
     "ex": "The table was covered with kickshaws and sweets.",
     "say": "",
     "note": "From the French quelque chose, something.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "gewgaw",
     "pos": "noun",
-    "def": "A showy but worthless trinket.",
+    "def": "A showy but worthless trinket (a small, cheap ornament).",
     "ex": "The stall sold gewgaws and plastic jewellery.",
     "say": "GYOO-gaw",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "flummery",
     "pos": "noun",
-    "def": "Empty flattery or nonsense; also a soft, sweet pudding.",
+    "def": "Empty flattery (praise that is not meant) or nonsense; also a soft, sweet pudding.",
     "ex": "His compliments were nothing but flummery.",
     "say": "FLUM-er-ee",
     "note": "",
     "themes": [
      "nonsense"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "hugger-mugger",
@@ -831,16 +1906,18 @@
     "ex": "There was a lot of hugger-mugger about the surprise party.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "whigmaleerie",
     "pos": "noun",
-    "def": "A fanciful ornament or a strange whim.",
+    "def": "A fanciful ornament, or a whim (a sudden odd idea).",
     "ex": "The old clock was covered in whigmaleeries.",
     "say": "whig-muh-LEER-ee",
     "note": "A Scottish word.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "lollapalooza",
@@ -849,7 +1926,8 @@
     "ex": "That thunderstorm was a lollapalooza.",
     "say": "lol-uh-puh-LOO-zuh",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "gubbins",
@@ -858,7 +1936,8 @@
     "ex": "The drawer was full of wires and gubbins.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "fandangle",
@@ -867,7 +1946,8 @@
     "ex": "The hat was topped with feathers and fandangles.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "gardyloo",
@@ -876,7 +1956,8 @@
     "ex": "Gardyloo! Everyone in the street jumped out of the way.",
     "say": "gar-dee-LOO",
     "note": "From the French \"gardez l'eau\", look out for the water.",
-    "themes": []
+    "themes": [],
+    "g": 3
    }
   ]
  },
@@ -885,7 +1966,9 @@
   "Webster's Revised Unabridged Dictionary (1913)",
   "Oxford English Dictionary (online; bunkum, gobbledygook, serendipity, mumpsimus, rigmarole)",
   "Chambers Dictionary (whigmaleerie, gubbins)",
-  "Lewis Carroll, Through the Looking-Glass (1871), public domain"
+  "Lewis Carroll, Through the Looking-Glass (1871), public domain",
+  "Wiktionary and Wordnik (new words)",
+  "Edward Lear, The Owl and the Pussy-cat (1871), public domain"
  ],
- "notes": "Overlap estimate with the Phrontistery Nonsense glossary: only the words tagged 'nonsense' could be on it (about 17 of 88, under 20%); the reduplicated and fun-to-say words are our own. Left out and logged: hanky-panky (S/R); willy-nilly (R, Your call: innocent, but UK slang); bumfuzzle and cockalorum (Your call); gardyloo (B); snickersnee (G). Insults such as nincompoop and ragamuffin are kept for list 10. Put back in: gardyloo. Dave, 17 Dec 2026: put back in."
+ "notes": "27 December 2026: every word has a grade by its meaning (g) and the list was doubled. Only a small part of the words (those with the theme nonsense, about a tenth) can be on the Phrontistery Nonsense glossary; the rest are our own fun-to-say words. Back in: willy-nilly and bumfuzzle (both harmless); snickersnee and hanky-panky, marked as not for the classroom. Left out: cockalorum, mumbo jumbo (may offend), mugwump and skookum (from Indigenous languages, which wait for a check by speakers). Insults such as nincompoop and ragamuffin are in the list of old exclamations and polite insults."
 }

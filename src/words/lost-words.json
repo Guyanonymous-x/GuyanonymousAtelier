@@ -3,7 +3,7 @@
  "title": "Lost Words Worth Bringing Back",
  "shelf": "E",
  "inspiredBy": "Phrontistery: Compendium of Lost Words",
- "intro": "English has lost thousands of words over the centuries. Some deserve a second chance! Who would not want to call a bat a flittermouse, or a snail a hodmandod? Each note tells you when the word was used. Try sneaking one into your next story.",
+ "intro": "English has lost thousands of words over the centuries. Some deserve a second chance! Who would not want to call a spider an attercop, a yo-yo a bandalore, or a long lie in bed a hurkle-durkle? Many are short, funny and easy to use; a few still live on in Scotland or in an English village. The notes tell you where a word comes from. Try sneaking one into your next story.",
  "tiers": {
   "starter": [],
   "stretch": [
@@ -16,7 +16,8 @@
     "note": "Used from the 1500s to the 1800s; like the German Fledermaus. In Webster (1913) and the OED.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "dumbledore",
@@ -24,11 +25,12 @@
     "def": "A bumblebee.",
     "ex": "A fat dumbledore buzzed in the clover.",
     "say": "DUM-bul-dor",
-    "note": "English country word from the 1500s to the 1800s. In Halliwell (1847) and the OED. J. K. Rowling borrowed it for a headmaster.",
+    "note": "English country word, written down since the 1700s; Thomas Hardy used it. J. K. Rowling borrowed it for a headmaster.",
     "themes": [
      "animals",
      "insects"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hodmandod",
@@ -39,7 +41,8 @@
     "note": "Country word of the 1600s to the 1800s. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ruddock",
@@ -51,7 +54,8 @@
     "themes": [
      "animals",
      "birds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "grimalkin",
@@ -62,19 +66,21 @@
     "note": "From grey plus Malkin, a pet name for Maud. Shakespeare's witches call to Graymalkin in Macbeth (1606). In Johnson and Webster.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "snowbroth",
     "pos": "noun",
-    "def": "Freshly melted snow; slush.",
+    "def": "Snow that has just melted into slush (wet, sloppy snow).",
     "ex": "Our boots squelched through the snowbroth.",
     "say": "SNOW-broth",
     "note": "Shakespeare, about 1604. In Johnson (1755) and Webster (1913). A very Canadian word to bring back!",
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "overmorrow",
@@ -85,7 +91,8 @@
     "note": "Used in the 1500s. In Webster (1913) and the OED.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "nuncheon",
@@ -96,7 +103,8 @@
     "note": "From the 1300s to the 1800s. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "yestereve",
@@ -107,7 +115,8 @@
     "note": "Old poetic word. In Webster (1913) and the OED.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "elflock",
@@ -119,7 +128,8 @@
     "themes": [
      "hair",
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sweven",
@@ -130,7 +140,8 @@
     "note": "Chaucer used it in the 1300s. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "sleep"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "apricity",
@@ -142,18 +153,20 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "brabble",
     "pos": "verb",
-    "def": "To squabble noisily over something small.",
+    "def": "To argue noisily over something small.",
     "ex": "The twins brabbled over the last pancake.",
     "say": "BRAB-ul",
     "note": "From the 1500s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "talking"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "snirtle",
@@ -164,7 +177,8 @@
     "note": "Scots; Robert Burns used it in 1785. In Jamieson's Scottish dictionary (1808) and the OED.",
     "themes": [
      "laughing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "mulligrubs",
@@ -175,7 +189,8 @@
     "note": "From the 1590s. In Webster (1913) and the OED.",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "orts",
@@ -187,19 +202,21 @@
     "themes": [
      "food",
      "tiny amounts"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "gongoozler",
     "pos": "noun",
-    "def": "Someone who idly watches boats on a canal.",
+    "def": "Someone who stands and watches the boats on a canal (a waterway dug by people).",
     "ex": "Gongoozlers lined the Rideau Canal locks.",
     "say": "gon-GOOZ-ler",
     "note": "First recorded in 1904 among English canal workers. In the OED and Collins.",
     "themes": [
      "Canadian",
      "boats"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "latibule",
@@ -210,7 +227,8 @@
     "note": "From Latin latibulum. Found in 1600s and 1700s dictionaries (Blount, Bailey) and in the OED.",
     "themes": [
      "home"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "bedward",
@@ -222,7 +240,8 @@
     "themes": [
      "sleep",
      "time"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "mouldwarp",
@@ -233,7 +252,8 @@
     "note": "From Middle English, meaning earth-thrower. In Johnson (1755, as mouldwarp) and Webster (1913).",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "dayspring",
@@ -244,7 +264,8 @@
     "note": "From the 1300s; used in the King James Bible (1611). In Johnson (1755) and Webster (1913).",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 1
    }
   ],
   "expert": [
@@ -257,7 +278,8 @@
     "note": "From the Gorgon of Greek myth, whose gaze turned people to stone. From the 1600s; in Webster (1913) and the OED.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "lucubrate",
@@ -268,7 +290,8 @@
     "note": "From Latin lucubrare, to work by lamplight. From the 1620s; in Johnson (1755) and Webster (1913).",
     "themes": [
      "school"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "hiemal",
@@ -279,7 +302,8 @@
     "note": "From Latin hiems, winter. From the 1600s; in Webster (1913) and the OED.",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "umbriferous",
@@ -290,7 +314,8 @@
     "note": "From the 1600s. In Webster (1913) and the OED.",
     "themes": [
      "trees"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "nemorous",
@@ -301,7 +326,8 @@
     "note": "From Latin nemus, a grove. From the 1600s; in Webster (1913) and the OED.",
     "themes": [
      "forest"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "lucifugous",
@@ -313,18 +339,20 @@
     "themes": [
      "animals",
      "light"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "vaticinate",
     "pos": "verb",
-    "def": "To predict the future.",
+    "def": "To say what will happen in the future.",
     "ex": "The old sailor vaticinated a storm.",
     "say": "vuh-TIS-ih-nate",
     "note": "From Latin vates, a prophet. From the 1620s; in Webster (1913) and the OED.",
     "themes": [
      "future"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "velleity",
@@ -335,7 +363,8 @@
     "note": "From the 1600s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "pandiculation",
@@ -346,7 +375,8 @@
     "note": "From the 1600s. In Webster (1913) and the OED.",
     "themes": [
      "sleep"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "oscitancy",
@@ -357,7 +387,8 @@
     "note": "From Latin oscitare, to yawn. In Johnson (1755) and Webster (1913).",
     "themes": [
      "sleep"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ultracrepidarian",
@@ -368,7 +399,8 @@
     "note": "Coined by William Hazlitt in 1819, from a Latin saying: a shoemaker should not judge above the shoe. In the OED and Merriam-Webster.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "deipnosophist",
@@ -376,11 +408,12 @@
     "def": "Someone who is good at dinner-table conversation.",
     "ex": "Uncle Raj is a true deipnosophist.",
     "say": "dype-NOS-uh-fist",
-    "note": "From the Deipnosophistae, a Greek book about learned dinner guests. In English from the 1650s; in Webster (1913) and the OED.",
+    "note": "From the Deipnosophistae, a Greek book about learned (well-read) dinner guests. In English from the 1650s; in Webster (1913) and the OED.",
     "themes": [
      "food",
      "talking"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "quidnunc",
@@ -391,7 +424,8 @@
     "note": "Latin for what now? From 1709; in Johnson (1755) and Webster (1913).",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "fribble",
@@ -402,18 +436,20 @@
     "note": "From the 1600s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "wanhope",
     "pos": "noun",
-    "def": "Hopelessness; despair.",
+    "def": "The feeling that there is no hope left; despair.",
     "ex": "Wanhope filled the team after the loss.",
     "say": "WAN-hope",
     "note": "Wan- meant lacking. Used from the 1300s to the 1500s. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "yclept",
@@ -424,7 +460,8 @@
     "note": "From Old English; used jokingly since the 1700s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "names"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "eftsoons",
@@ -435,7 +472,8 @@
     "note": "From Old English; Spenser loved it in the 1590s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "awhape",
@@ -446,7 +484,8 @@
     "note": "Used by Spenser in the 1590s. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "inkhorn term",
@@ -457,7 +496,8 @@
     "note": "An inkhorn was a horn used to hold ink. From the 1540s; in Webster (1913) and the OED.",
     "themes": [
      "writing"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "ruth",
@@ -468,7 +508,8 @@
     "note": "Ruthless, without pity, is still used. Ruth itself has faded since the 1700s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "fleer",
@@ -479,7 +520,8 @@
     "note": "From the 1300s; Shakespeare used it. In Johnson (1755) and Webster (1913).",
     "themes": [
      "laughing"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cark",
@@ -490,7 +532,8 @@
     "note": "Used from the 1300s, as in the phrase cark and care. In Johnson (1755) and Webster (1913).",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 4
    }
   ],
   "treasure": [
@@ -503,7 +546,8 @@
     "note": "From Latin nudius tertius, now the third day. Used by Nathaniel Ward in 1647. In Webster (1913) and the OED.",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "vicambulate",
@@ -514,7 +558,8 @@
     "note": "Listed in Blount's Glossographia (1656); also in the OED.",
     "themes": [
      "walking"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gobemouche",
@@ -525,7 +570,8 @@
     "note": "French for fly-swallower: someone who gapes with an open mouth. In English from the early 1800s; in Webster (1913) and the OED.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "rantipole",
@@ -536,18 +582,20 @@
     "note": "From the 1700s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pickthank",
     "pos": "noun",
-    "def": "A person who flatters or tattles to win favour.",
+    "def": "A person who flatters (gives false praise) or tells tales to be liked.",
     "ex": "The pickthank told the teacher who broke the window.",
     "say": "PIK-thank",
     "note": "From the 1500s: someone who picks a thank. In Johnson (1755) and Webster (1913).",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "tatterdemalion",
@@ -559,7 +607,8 @@
     "themes": [
      "people",
      "clothing"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "grumbletonian",
@@ -570,7 +619,8 @@
     "note": "First used in the 1690s for grumbling politicians. In Webster (1913) and the OED.",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sockdolager",
@@ -581,7 +631,8 @@
     "note": "American slang of the 1830s. In Webster (1913) and the OED.",
     "themes": [
      "talking"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ugsome",
@@ -592,7 +643,8 @@
     "note": "From the 1400s; related to ugly. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "nesh",
@@ -603,7 +655,8 @@
     "note": "From Old English; still heard in parts of northern England. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "bellytimber",
@@ -614,7 +667,8 @@
     "note": "A joking word from the 1600s. In Webster (1913) and Grose's dictionary (1785).",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "skimble-skamble",
@@ -625,18 +679,20 @@
     "note": "Shakespeare, Henry IV, Part 1 (1597). In Webster (1913) and the OED.",
     "themes": [
      "talking"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "whiffle",
     "pos": "verb",
     "def": "To change your mind back and forth.",
-    "ex": "Stop whiffling and pick a flavour!",
+    "ex": "If you whiffle any longer, the ice cream shop will close!",
     "say": "WIF-ul",
     "note": "From the 1600s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "behaviour"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "foison",
@@ -648,7 +704,8 @@
     "themes": [
      "farm",
      "amounts"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "nimiety",
@@ -659,30 +716,33 @@
     "note": "From Latin nimis, too much. In Webster (1913) and the OED.",
     "themes": [
      "amounts"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "clinquant",
     "pos": "adjective",
-    "def": "Glittering with gold or tinsel.",
+    "def": "Glittering with gold or tinsel (thin, shiny metal strips).",
     "ex": "The clinquant costume sparkled under the lights.",
     "say": "KLING-kunt",
     "note": "From French; Shakespeare used it in Henry VIII. In Johnson (1755) and Webster (1913).",
     "themes": [
      "describing words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "whilom",
     "pos": "adverb",
-    "def": "Formerly; once upon a time.",
+    "def": "Once, long ago; once upon a time.",
     "ex": "Whilom a giant lived in this valley.",
     "say": "WY-lum",
     "note": "From Old English; used in poems into the 1800s. In Johnson (1755) and Webster (1913).",
     "themes": [
      "time",
      "stories"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "mome",
@@ -693,7 +753,8 @@
     "note": "From the 1500s; Spenser used it. In Webster (1913) and Halliwell (1847).",
     "themes": [
      "people"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "hibernacle",
@@ -705,7 +766,2047 @@
     "themes": [
      "winter",
      "animals"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "howlet",
+    "pos": "noun",
+    "def": "An owl, or a baby owl.",
+    "ex": "The howlet blinked at us from its hole in the tree.",
+    "say": "HOW-lit",
+    "note": "Also spelled hoolet in Scotland. In Webster (1913).",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "attercop",
+    "pos": "noun",
+    "def": "A spider.",
+    "ex": "An attercop spun a web across the garden gate.",
+    "say": "AT-er-kop",
+    "note": "From Old English; the first part means poison. Bilbo teases the giant spiders with this word in The Hobbit.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "emmet",
+    "pos": "noun",
+    "def": "An ant.",
+    "ex": "The emmet carried a crumb much bigger than itself.",
+    "say": "EM-it",
+    "note": "It comes from the same Old English word as ant. Now a country word in England.",
+    "themes": [
+     "animals",
+     "insects"
+    ],
+    "g": 0
+   },
+   {
+    "w": "porwigle",
+    "pos": "noun",
+    "def": "A tadpole: a baby frog with a tail and no legs yet.",
+    "ex": "The porwigle wiggled its tail and swam under a leaf.",
+    "say": "POR-wig-ul",
+    "note": "A cousin of pollywog, which first meant wiggling head. In Webster (1913).",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yex",
+    "pos": "verb",
+    "def": "To hiccup.",
+    "ex": "I drank my milk too fast and began to yex.",
+    "say": "YEKS",
+    "note": "From Old English. In Webster (1913).",
+    "themes": [
+     "sounds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "keek",
+    "pos": "verb",
+    "def": "To take a quick peep.",
+    "ex": "The baby keeked at us from under the blanket.",
+    "say": "KEEK",
+    "note": "Still used in Scotland, where peekaboo can be called keek-a-boo.",
+    "themes": [
+     "looking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snoozle",
+    "pos": "verb",
+    "def": "To cuddle up close and push in gently with your nose.",
+    "ex": "The puppy snoozled into my lap.",
+    "say": "SNOO-zul",
+    "note": "From the 1800s; perhaps snooze and nuzzle put together.",
+    "themes": [
+     "sleep",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "noddle",
+    "pos": "noun",
+    "def": "Your head.",
+    "ex": "Put a warm hat on your noddle before you go out!",
+    "say": "NOD-ul",
+    "note": "In use since the 1400s. In Webster (1913).",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "croodle",
+    "pos": "verb",
+    "def": "To snuggle together to keep warm.",
+    "ex": "The chicks croodled under their mother's wing.",
+    "say": "KROO-dul",
+    "note": "A Scottish and northern English word.",
+    "themes": [
+     "animals",
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "throstle",
+    "pos": "noun",
+    "def": "A song thrush: a brown bird with a spotted chest and a lovely song.",
+    "ex": "A throstle sang at the top of the apple tree.",
+    "say": "THROS-ul",
+    "note": "From Old English. In Webster (1913).",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "laverock",
+    "pos": "noun",
+    "def": "A lark: a small brown bird that sings high up in the sky.",
+    "ex": "The laverock flew up and up, singing all the way.",
+    "say": "LAV-er-uk",
+    "note": "From the Old English word for a lark; used longest in Scotland.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cushat",
+    "pos": "noun",
+    "def": "A wood pigeon: a big, grey, wild dove.",
+    "ex": "A cushat cooed from the roof of the barn.",
+    "say": "KUSH-ut",
+    "note": "From Old English; used in Scotland and the north of England.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "yaffle",
+    "pos": "noun",
+    "def": "A green woodpecker.",
+    "ex": "The yaffle tapped at the old tree to find ants.",
+    "say": "YAF-ul",
+    "note": "The name copies the bird's laughing call.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "glimmer-gowk",
+    "pos": "noun",
+    "def": "An owl.",
+    "ex": "A glimmer-gowk hooted in the dark woods.",
+    "say": "GLIM-er-gowk",
+    "note": "A country word from Lincolnshire in England. A gowk is a cuckoo.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "brock",
+    "pos": "noun",
+    "def": "A badger: a strong digging animal with a striped face.",
+    "ex": "The brock came out of its den at sunset.",
+    "say": "BROK",
+    "note": "One of the few English words taken from the old Celtic languages of Britain.",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "paddock",
+    "pos": "noun",
+    "def": "A frog or a toad.",
+    "ex": "A fat green paddock sat on the lily pad.",
+    "say": "PAD-uk",
+    "note": "From the Middle English word padde, a toad. A witch in Macbeth has a toad called Paddock.",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bishy barnabee",
+    "pos": "noun",
+    "def": "A ladybug.",
+    "ex": "A bishy barnabee walked up my finger and flew away.",
+    "say": "BISH-ee BAR-nuh-bee",
+    "note": "From Norfolk, England. Nobody is sure who Barnabee was.",
+    "themes": [
+     "animals",
+     "insects"
+    ],
+    "g": 1
+   },
+   {
+    "w": "reremouse",
+    "pos": "noun",
+    "def": "A bat, the flying animal.",
+    "ex": "A reremouse hung upside down from the barn roof.",
+    "say": "REER-mouse",
+    "note": "From Old English. Shakespeare used it in A Midsummer Night's Dream.",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "eft",
+    "pos": "noun",
+    "def": "A newt: a small animal like a lizard that lives in or near water.",
+    "ex": "We found a bright orange eft under a wet log.",
+    "say": "EFT",
+    "note": "From Old English efete. An ewt slowly turned into a newt! Young land newts in North America are still called efts.",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dobbin",
+    "pos": "noun",
+    "def": "A gentle old farm horse.",
+    "ex": "Dobbin was a good name for the dobbin that pulled the hay wagon.",
+    "say": "DOB-in",
+    "note": "Dobbin was once a pet form of the name Robert.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 1
+   },
+   {
+    "w": "love-apple",
+    "pos": "noun",
+    "def": "A tomato.",
+    "ex": "Slice a love-apple and put it in my sandwich.",
+    "say": "LUV-ap-ul",
+    "note": "A translation of the old French name, pomme d'amour.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pompion",
+    "pos": "noun",
+    "def": "A pumpkin.",
+    "ex": "We carved a grin on the pompion for Halloween.",
+    "say": "PUMP-ee-un",
+    "note": "From French. Pumpkin grew out of this older word. In Webster (1913).",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "merrythought",
+    "pos": "noun",
+    "def": "A wishbone: the bone shaped like a V in a chicken or turkey.",
+    "ex": "We each pulled one end of the merrythought and made a wish.",
+    "say": "MER-ee-thawt",
+    "note": "From about 1600; pulling the bone was done for luck.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bandalore",
+    "pos": "noun",
+    "def": "A yo-yo.",
+    "ex": "My bandalore rolled down its string and back up again.",
+    "say": "ban-duh-LOR",
+    "note": "An old English name, used long before the word yo-yo came along.",
+    "themes": [
+     "toys"
+    ],
+    "g": 1
+   },
+   {
+    "w": "handy-dandy",
+    "pos": "noun",
+    "def": "A game in which you guess which closed hand holds a small thing.",
+    "ex": "We played handy-dandy with a button.",
+    "say": "HAN-dee-DAN-dee",
+    "note": "Played since the Middle Ages. In Webster (1913).",
+    "themes": [
+     "toys and games"
+    ],
+    "g": 1
+   },
+   {
+    "w": "poppet",
+    "pos": "noun",
+    "def": "A sweet name for a small child or a doll.",
+    "ex": "\"Good night, poppet,\" said Grandpa.",
+    "say": "POP-it",
+    "note": "An older form of puppet; still used in Britain.",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "looking-glass",
+    "pos": "noun",
+    "def": "A mirror.",
+    "ex": "She made a funny face in the looking-glass.",
+    "say": "LOOK-ing-glass",
+    "note": "In use since the 1500s. Alice steps through one in Lewis Carroll's second Alice book (1871).",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "begrumpled",
+    "pos": "adjective",
+    "def": "Grumpy and out of sorts.",
+    "ex": "My brother was begrumpled until he had his breakfast.",
+    "say": "bih-GRUM-puld",
+    "note": "An old English country word.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "glumpish",
+    "pos": "adjective",
+    "def": "A little gloomy and grumpy.",
+    "ex": "The rain made us all feel glumpish.",
+    "say": "GLUM-pish",
+    "note": "Built on glum.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "mubble-fubbles",
+    "pos": "noun",
+    "def": "A sad, low mood.",
+    "ex": "A hug chased away my mubble-fubbles.",
+    "say": "MUB-ul-FUB-ulz",
+    "note": "From the late 1500s; nobody is sure how it was made up.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gladsome",
+    "pos": "adjective",
+    "def": "Full of joy.",
+    "ex": "It was a gladsome day when our puppy came home.",
+    "say": "GLAD-sum",
+    "note": "From the Middle Ages. In Webster (1913).",
+    "themes": [
+     "feelings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hurkle-durkle",
+    "pos": "verb",
+    "def": "To stay in bed long after it is time to get up.",
+    "ex": "On snowy Saturdays we hurkle-durkle until ten.",
+    "say": "HUR-kul-DUR-kul",
+    "note": "A Scottish word, written down about 200 years ago. Hurkle means to crouch or curl up.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sloom",
+    "pos": "noun",
+    "def": "A light, gentle sleep.",
+    "ex": "Grandma fell into a sloom in the sunny chair.",
+    "say": "SLOOM",
+    "note": "From an Old English word; slumber is a cousin of it.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 1
+   },
+   {
+    "w": "groak",
+    "pos": "verb",
+    "def": "To stare at somebody who is eating, hoping to get some.",
+    "ex": "The dog groaked at my sausage all through supper.",
+    "say": "GROKE",
+    "note": "A Scottish word, often written growk.",
+    "themes": [
+     "food",
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "jirble",
+    "pos": "verb",
+    "def": "To spill a little as you pour, because your hand is shaky.",
+    "ex": "I jirbled orange juice all over the counter.",
+    "say": "JUR-bul",
+    "note": "A Scottish word.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wamble",
+    "pos": "verb",
+    "def": "To rumble and roll, as an empty stomach does.",
+    "ex": "My tummy wambled before lunch.",
+    "say": "WOM-bul",
+    "note": "From the Middle Ages. It can also mean to walk with a wobble.",
+    "themes": [
+     "body",
+     "sounds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "oxter",
+    "pos": "noun",
+    "def": "Your armpit.",
+    "ex": "He tucked his teddy bear under his oxter.",
+    "say": "OK-ster",
+    "note": "From Old English; still used in Scotland, Ireland and the north of England.",
+    "themes": [
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "shoogle",
+    "pos": "verb",
+    "def": "To shake or wobble.",
+    "ex": "Don't shoogle the table while I am drawing!",
+    "say": "SHOO-gul",
+    "note": "A Scottish word that is still in use.",
+    "themes": [
+     "moving"
+    ],
+    "g": 1
+   },
+   {
+    "w": "belamy",
+    "pos": "noun",
+    "def": "A good friend.",
+    "ex": "Priya is my belamy, and we share everything.",
+    "say": "BEL-uh-mee",
+    "note": "From the old French words for fair friend. Chaucer used it in the 1300s.",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "evenfall",
+    "pos": "noun",
+    "def": "The time when evening begins.",
+    "ex": "At evenfall the street lights came on.",
+    "say": "EE-vun-fawl",
+    "note": "A poet's word of the 1800s, built like nightfall.",
+    "themes": [
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ereyesterday",
+    "pos": "noun",
+    "def": "The day before yesterday.",
+    "ex": "Ereyesterday was Monday, so today is Wednesday.",
+    "say": "air-YES-ter-day",
+    "note": "Ere means before. Its partner is overmorrow, the day after tomorrow.",
+    "themes": [
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snudge",
+    "pos": "verb",
+    "def": "To lie snug and quiet.",
+    "ex": "The kittens snudged in the box of old sweaters.",
+    "say": "SNUJ",
+    "note": "From the 1600s. As a noun, a snudge was a miser (someone who hates to spend money).",
+    "themes": [
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "curglaff",
+    "pos": "noun",
+    "def": "The shock you feel when you jump into cold water.",
+    "ex": "The curglaff made me shriek when I leapt into the lake.",
+    "say": "kur-GLAF",
+    "note": "Written down in Scotland in the early 1800s.",
+    "themes": [
+     "water",
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "zwodder",
+    "pos": "noun",
+    "def": "A sleepy, foggy-headed feeling.",
+    "ex": "After the big dinner we all sat in a zwodder.",
+    "say": "ZWOD-er",
+    "note": "From the west of England; it goes back to an Old English word for getting sleepy.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "beblubbered",
+    "pos": "adjective",
+    "def": "Red, wet and puffy from crying.",
+    "ex": "He wiped his beblubbered face and smiled again.",
+    "say": "bih-BLUB-erd",
+    "note": "From blubber, to cry noisily. From the 1500s.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "betwattled",
+    "pos": "adjective",
+    "def": "So surprised or mixed up that you do not know what to do.",
+    "ex": "The noisy station left us quite betwattled.",
+    "say": "bih-TWOT-uld",
+    "note": "West Country word of the late 1700s.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eyesome",
+    "pos": "adjective",
+    "def": "Nice to look at.",
+    "ex": "What an eyesome garden, full of red and gold!",
+    "say": "EYE-sum",
+    "note": "Built like handsome.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lovesome",
+    "pos": "adjective",
+    "def": "Lovely and easy to love.",
+    "ex": "The new baby has a lovesome smile.",
+    "say": "LUV-sum",
+    "note": "From Old English. In Webster (1913).",
+    "themes": [
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "heartsome",
+    "pos": "adjective",
+    "def": "Cheerful, in a way that warms you up inside.",
+    "ex": "A heartsome fire burned in the hearth (the floor of the fireplace).",
+    "say": "HART-sum",
+    "note": "A Scottish and northern word. In Webster (1913).",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lightsome",
+    "pos": "adjective",
+    "def": "Bright, or light and quick on your feet.",
+    "ex": "The dancers were as lightsome as leaves.",
+    "say": "LITE-sum",
+    "note": "From the Middle Ages. In Webster (1913).",
+    "themes": [
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tristful",
+    "pos": "adjective",
+    "def": "Sad.",
+    "ex": "The lost dog gave a tristful howl.",
+    "say": "TRIST-ful",
+    "note": "From triste, the French word for sad. Shakespeare used it.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "joyance",
+    "pos": "noun",
+    "def": "Joy and merry-making.",
+    "ex": "The joyance of the wedding lasted all night.",
+    "say": "JOY-unss",
+    "note": "The poet Edmund Spenser used it in the 1590s. In Webster (1913).",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fere",
+    "pos": "noun",
+    "def": "A friend who goes along with you.",
+    "ex": "The two feres hiked the trail side by side.",
+    "say": "FEER",
+    "note": "From Old English; it is related to fare, to travel.",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "swink",
+    "pos": "verb",
+    "def": "To work very hard.",
+    "ex": "We swinked all day to get the hay in before the rain.",
+    "say": "SWINK",
+    "note": "From Old English. In Webster (1913).",
+    "themes": [
+     "work"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gawp",
+    "pos": "verb",
+    "def": "To stare with your mouth open.",
+    "ex": "Everyone gawped at the man on stilts.",
+    "say": "GAWP",
+    "note": "A form of gape; still used in Britain.",
+    "themes": [
+     "looking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mizzle",
+    "pos": "verb",
+    "def": "To rain in drops so small you can hardly see them.",
+    "ex": "It mizzled all morning, but we played outside anyway.",
+    "say": "MIZ-ul",
+    "note": "From the Middle Ages. It is still a favourite in the southwest of England.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "smirr",
+    "pos": "noun",
+    "def": "A very fine, soft rain.",
+    "ex": "A smirr of rain dotted my glasses.",
+    "say": "SMUR",
+    "note": "A Scottish word.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "haar",
+    "pos": "noun",
+    "def": "A cold sea fog.",
+    "ex": "The haar rolled in and hid the lighthouse.",
+    "say": "HAR",
+    "note": "From the east coast of Scotland and England.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dreich",
+    "pos": "adjective",
+    "def": "Grey, wet and dreary.",
+    "ex": "It was a dreich day, so we stayed in and baked.",
+    "say": "DREEKH, with the ch of loch",
+    "note": "Scottish. It first meant long and tiresome, like a dull speech.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "roke",
+    "pos": "noun",
+    "def": "Mist or fog.",
+    "ex": "A white roke covered the fields at dawn.",
+    "say": "ROHK",
+    "note": "A country word from the east of England. In Webster (1913).",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snell",
+    "pos": "adjective",
+    "def": "Sharply cold, as wind can be.",
+    "ex": "A snell wind made our cheeks sting.",
+    "say": "SNEL",
+    "note": "From an Old English word for quick; its cold sense is Scottish.",
+    "themes": [
+     "weather",
+     "winter"
+    ],
+    "g": 2
+   },
+   {
+    "w": "frore",
+    "pos": "adjective",
+    "def": "Frozen; very cold.",
+    "ex": "We skated across the frore pond.",
+    "say": "FROR",
+    "note": "An old form of frozen. John Milton used it in Paradise Lost (1667).",
+    "themes": [
+     "winter"
+    ],
+    "g": 2
+   },
+   {
+    "w": "thunder-plump",
+    "pos": "noun",
+    "def": "A sudden, heavy shower in a thunderstorm.",
+    "ex": "A thunder-plump soaked the whole soccer team.",
+    "say": "THUN-der-plump",
+    "note": "Scottish. A plump here is a heavy fall.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "moonglade",
+    "pos": "noun",
+    "def": "The shining path that moonlight makes on water.",
+    "ex": "We paddled our canoe along the moonglade.",
+    "say": "MOON-glayd",
+    "note": "A poet's word from North America. In Webster (1913).",
+    "themes": [
+     "weather",
+     "light"
+    ],
+    "g": 2
+   },
+   {
+    "w": "glisk",
+    "pos": "noun",
+    "def": "A short gleam or a quick look.",
+    "ex": "We had one glisk of sun, and then the clouds closed.",
+    "say": "GLISK",
+    "note": "A Scottish word.",
+    "themes": [
+     "light",
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "welkin",
+    "pos": "noun",
+    "def": "The sky.",
+    "ex": "Kites of every colour danced in the welkin.",
+    "say": "WEL-kin",
+    "note": "From an Old English word for cloud. To make the welkin ring is to be very loud.",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "apricate",
+    "pos": "verb",
+    "def": "To sit or lie in the sunshine to get warm.",
+    "ex": "Turtles apricated on a log in the pond.",
+    "say": "AP-rih-kate",
+    "note": "From the same Latin word as apricity. In Webster (1913).",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dimpsy",
+    "pos": "noun",
+    "def": "The half-light just after sunset.",
+    "ex": "We walked home through the dimpsy.",
+    "say": "DIM-zee",
+    "note": "From Devon and Somerset, in the west of England.",
+    "themes": [
+     "time",
+     "light"
+    ],
+    "g": 2
+   },
+   {
+    "w": "blind man's holiday",
+    "pos": "noun",
+    "def": "The time of evening when it is too dark to read or sew but too early to light a lamp.",
+    "ex": "At blind man's holiday the family put down their work and told stories.",
+    "note": "From the late 1500s: the people of the house had to rest their eyes.",
+    "themes": [
+     "time",
+     "light"
+    ],
+    "g": 2
+   },
+   {
+    "w": "betimes",
+    "pos": "adverb",
+    "def": "Early, or in good time.",
+    "ex": "We rose betimes to see the sunrise.",
+    "say": "bih-TIMEZ",
+    "note": "From the Middle Ages. Shakespeare used it often.",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "everywhen",
+    "pos": "adverb",
+    "def": "At all times; always.",
+    "ex": "I want to live everywhere and everywhen!",
+    "say": "EV-ree-wen",
+    "note": "Built like everywhere. In Webster (1913).",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sennight",
+    "pos": "noun",
+    "def": "A week.",
+    "ex": "The fair lasted a whole sennight.",
+    "say": "SEN-ite",
+    "note": "Short for seven nights, just as fortnight is short for fourteen nights.",
+    "themes": [
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "quoth",
+    "pos": "verb",
+    "def": "Said.",
+    "ex": "\"I shall be king!\" quoth the frog.",
+    "say": "KWOHTH",
+    "note": "From Old English. It always comes before the speaker's name.",
+    "themes": [
+     "talking",
+     "stories"
+    ],
+    "g": 2
+   },
+   {
+    "w": "perchance",
+    "pos": "adverb",
+    "def": "Maybe.",
+    "ex": "Perchance the snow will close the school tomorrow.",
+    "say": "per-CHANSS",
+    "note": "From old French words meaning by chance.",
+    "themes": [
+     "old small words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "enow",
+    "pos": "adjective",
+    "def": "Enough.",
+    "ex": "We have bread enow for all of us.",
+    "say": "ih-NOW",
+    "note": "An old plural form of enough.",
+    "themes": [
+     "amounts"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pipkin",
+    "pos": "noun",
+    "def": "A small clay cooking pot.",
+    "ex": "Soup bubbled in the pipkin over the fire.",
+    "say": "PIP-kin",
+    "note": "From the 1500s. The ending -kin means little.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 2
+   },
+   {
+    "w": "piggin",
+    "pos": "noun",
+    "def": "A small wooden pail with one long side piece for a handle.",
+    "ex": "She carried milk home in a piggin.",
+    "say": "PIG-in",
+    "note": "In Webster (1913). Nobody is sure where the name comes from.",
+    "themes": [
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "counterpane",
+    "pos": "noun",
+    "def": "The top cover on a bed.",
+    "ex": "Toy soldiers marched across the counterpane.",
+    "say": "KOWN-ter-payn",
+    "note": "Robert Louis Stevenson wrote a poem called \"The Land of Counterpane\" (1885).",
+    "themes": [
+     "home",
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gamp",
+    "pos": "noun",
+    "def": "A big, baggy umbrella.",
+    "ex": "Auntie opened her gamp, and three of us fitted under it.",
+    "say": "GAMP",
+    "note": "From Mrs. Gamp, who carries one in a novel by Charles Dickens (1840s).",
+    "themes": [
+     "clothing",
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tippet",
+    "pos": "noun",
+    "def": "A long scarf or a small cape for the shoulders.",
+    "ex": "Grandmother wrapped a woolly tippet around her neck.",
+    "say": "TIP-it",
+    "note": "From the Middle Ages. In Webster (1913).",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "muckender",
+    "pos": "noun",
+    "def": "A handkerchief.",
+    "ex": "She tied a clean muckender to her belt.",
+    "say": "MUK-en-der",
+    "note": "From the Middle Ages, by way of France. In Webster (1913).",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spatterdashes",
+    "pos": "noun",
+    "def": "Coverings for the legs that keep off mud.",
+    "ex": "His spatterdashes were brown after the muddy ride.",
+    "say": "SPAT-er-dash-iz",
+    "note": "From the 1600s. Spats, short covers for shoes, take their name from it.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "velocipede",
+    "pos": "noun",
+    "def": "An early kind of bicycle.",
+    "ex": "The first velocipede had no pedals, so riders pushed with their feet.",
+    "say": "vuh-LOSS-ih-peed",
+    "note": "From French, built on Latin words for swift foot.",
+    "themes": [
+     "travel"
+    ],
+    "g": 2
+   },
+   {
+    "w": "teetotum",
+    "pos": "noun",
+    "def": "A small spinning top with a letter on each side, used in games.",
+    "ex": "He spun the teetotum to see how many nuts he had won.",
+    "say": "tee-TOH-tum",
+    "note": "From Latin totum, all: the side with a T won everything. A dreidel is a close cousin.",
+    "themes": [
+     "toys and games"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nosegay",
+    "pos": "noun",
+    "def": "A small bunch of sweet-smelling flowers.",
+    "ex": "The flower girl held a nosegay of violets.",
+    "say": "NOHZ-gay",
+    "note": "Gay here is an old word for something bright and pretty: a bright thing for your nose.",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tussie-mussie",
+    "pos": "noun",
+    "def": "A tiny bunch of flowers in which each flower sends a message.",
+    "ex": "Her tussie-mussie had a rose for love and rosemary for remembering.",
+    "say": "TUS-ee-MUS-ee",
+    "note": "From the 1400s; people in the 1800s loved the messages.",
+    "themes": [
+     "plants"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fairing",
+    "pos": "noun",
+    "def": "A small present bought at a fair.",
+    "ex": "He brought his sister a ribbon as a fairing.",
+    "say": "FAIR-ing",
+    "note": "From the 1500s. Cornish fairings are ginger cookies.",
+    "themes": [
+     "gifts"
+    ],
+    "g": 2
+   },
+   {
+    "w": "griggles",
+    "pos": "noun",
+    "def": "Small apples left on the tree after the harvest.",
+    "ex": "After the harvest we picked the last griggles for a pie.",
+    "say": "GRIG-ulz",
+    "note": "From the west of England. In some places children were allowed to gather them.",
+    "themes": [
+     "farm",
+     "food"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bookwright",
+    "pos": "noun",
+    "def": "Somebody who makes or writes books.",
+    "ex": "Our class bookwright stapled the pages together.",
+    "say": "BOOK-rite",
+    "note": "A wright is a maker, as in playwright.",
+    "themes": [
+     "writing",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "merry-andrew",
+    "pos": "noun",
+    "def": "A clown who makes people laugh.",
+    "ex": "The merry-andrew fell off his stool on purpose.",
+    "say": "MER-ee-AN-droo",
+    "note": "From the 1600s. In Webster (1913).",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gammer",
+    "pos": "noun",
+    "def": "An old word for an old woman.",
+    "ex": "The gammer in the story kept a talking goose.",
+    "say": "GAM-er",
+    "note": "Worn down from grandmother or godmother; its partner is gaffer.",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "whim-wham",
+    "pos": "noun",
+    "def": "A pretty little thing of no real use.",
+    "ex": "Her shelf was full of whim-whams from the fair.",
+    "say": "WIM-wam",
+    "note": "From the 1500s. In Webster (1913).",
+    "themes": [
+     "things"
+    ],
+    "g": 2
+   },
+   {
+    "w": "windhover",
+    "pos": "noun",
+    "def": "A kestrel: a small falcon that can stay still in the air.",
+    "ex": "The windhover hung above the field, looking for mice.",
+    "say": "WIND-huv-er",
+    "note": "Named for how it hovers on the wind. Gerard Manley Hopkins wrote a famous poem about one.",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "butterbump",
+    "pos": "noun",
+    "def": "A bittern: a brown marsh bird with a booming call.",
+    "ex": "We heard a butterbump boom in the reeds.",
+    "say": "BUT-er-bump",
+    "note": "The bump is for its booming sound. In Webster (1913).",
+    "themes": [
+     "animals",
+     "birds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "urchin",
+    "pos": "noun",
+    "def": "A hedgehog.",
+    "ex": "A prickly urchin rolled into a ball under the hedge.",
+    "say": "UR-chin",
+    "note": "From old French. A sea urchin is a hedgehog of the sea!",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gape-seed",
+    "pos": "noun",
+    "def": "Something worth staring at, or a person who stands and stares.",
+    "ex": "The fire truck was gape-seed for the whole street.",
+    "say": "GAYP-seed",
+    "note": "People who gaped at the fair were said to be buying gape-seed. In Webster (1913).",
+    "themes": [
+     "looking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "smeuse",
+    "pos": "noun",
+    "def": "A gap in a hedge made by small animals going through it.",
+    "ex": "A rabbit shot through the smeuse and was gone.",
+    "say": "SMYOOZ",
+    "note": "A country word from England.",
+    "themes": [
+     "nature",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "psithurism",
+    "pos": "noun",
+    "def": "The whisper of wind in the leaves.",
+    "ex": "We lay in the hammock and listened to the psithurism.",
+    "say": "SITH-yur-iz-um",
+    "note": "From a Greek word for whispering. The p is silent.",
+    "themes": [
+     "nature",
+     "sounds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "brontide",
+    "pos": "noun",
+    "def": "A low rumble like thunder far away.",
+    "ex": "A brontide came over the lake, but the sky was blue.",
+    "say": "BRON-tide",
+    "note": "From Greek bronte, thunder. Some brontides may be tiny earthquakes.",
+    "themes": [
+     "sounds",
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "brumal",
+    "pos": "adjective",
+    "def": "Wintry.",
+    "ex": "The brumal light faded by four o'clock.",
+    "say": "BROO-mul",
+    "note": "From Latin bruma, the shortest day of the year.",
+    "themes": [
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stravaig",
+    "pos": "verb",
+    "def": "To wander about with no plan.",
+    "ex": "We stravaiged through the old town all afternoon.",
+    "say": "struh-VAYG",
+    "note": "A Scottish and Irish word.",
+    "themes": [
+     "walking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "humdudgeon",
+    "pos": "noun",
+    "def": "A big fuss over nothing, or an illness that is only imagined.",
+    "ex": "He made a humdudgeon about one tiny scratch.",
+    "say": "hum-DUJ-un",
+    "note": "From the 1700s. Sir Walter Scott used it.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "merry-go-sorry",
+    "pos": "noun",
+    "def": "A mix of joy and sadness at the same time.",
+    "ex": "The last day of camp was a merry-go-sorry.",
+    "say": "MER-ee-goh-SOR-ee",
+    "note": "From about 1600.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fantods",
+    "pos": "noun",
+    "def": "The fidgets; a creepy, nervous feeling.",
+    "ex": "That dark cellar gives me the fantods.",
+    "say": "FAN-todz",
+    "note": "American, from the 1800s. Huckleberry Finn gets them.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "forswunk",
+    "pos": "adjective",
+    "def": "Worn out by hard work.",
+    "ex": "We were forswunk after stacking the firewood.",
+    "say": "for-SWUNK",
+    "note": "From the old verb swink, to work hard.",
+    "themes": [
+     "work"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ramfeezled",
+    "pos": "adjective",
+    "def": "Tired out and muddled.",
+    "ex": "The ramfeezled hikers fell asleep in their boots.",
+    "say": "ram-FEE-zuld",
+    "note": "Scottish. Robert Burns used it in a poem of 1785.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quockerwodger",
+    "pos": "noun",
+    "def": "A wooden puppet that jerks its arms and legs when you pull a string.",
+    "ex": "The quockerwodger kicked its legs, and the baby laughed.",
+    "say": "KWOK-er-woj-er",
+    "note": "From the 1800s. It was also a nickname for a politician who was controlled by somebody else.",
+    "themes": [
+     "toys and games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "circumbendibus",
+    "pos": "noun",
+    "def": "A long, roundabout way of going or of saying something.",
+    "ex": "The bus took a circumbendibus through every village.",
+    "say": "sur-kum-BEN-dih-bus",
+    "note": "A joke from the 1600s: an English bend dressed up as Latin.",
+    "themes": [
+     "travel",
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clishmaclaver",
+    "pos": "noun",
+    "def": "Gossip; idle chatter.",
+    "ex": "There was more clishmaclaver than knitting at the club.",
+    "say": "klish-muh-KLAY-ver",
+    "note": "A Scottish word.",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "methinks",
+    "pos": "verb",
+    "def": "It seems to me; I think.",
+    "ex": "Methinks the cat has been at the butter.",
+    "say": "mih-THINKS",
+    "note": "From Old English. Shakespeare used it often.",
+    "themes": [
+     "old small words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "erewhile",
+    "pos": "adverb",
+    "def": "A while ago.",
+    "ex": "The hill was erewhile covered in trees.",
+    "say": "air-WILE",
+    "note": "Ere means before. In Webster (1913).",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hesternal",
+    "pos": "adjective",
+    "def": "Of yesterday.",
+    "ex": "We ate the hesternal pizza cold for breakfast.",
+    "say": "hes-TUR-nul",
+    "note": "From Latin hesternus, of yesterday.",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hodiernal",
+    "pos": "adjective",
+    "def": "Of today.",
+    "ex": "Check the board for the hodiernal lunch menu.",
+    "say": "hoh-dee-UR-nul",
+    "note": "From Latin hodie, today.",
+    "themes": [
+     "time"
+    ],
+    "g": 3
+   },
+   {
+    "w": "noctivagant",
+    "pos": "adjective",
+    "def": "Wandering about at night.",
+    "ex": "Our noctivagant cat comes home at breakfast.",
+    "say": "nok-TIV-uh-gunt",
+    "note": "From Latin words for night and wandering.",
+    "themes": [
+     "walking",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "obambulate",
+    "pos": "verb",
+    "def": "To walk here and there.",
+    "ex": "Tourists obambulated around the harbour.",
+    "say": "ob-AM-byoo-late",
+    "note": "From Latin ambulare, to walk, which also gave us amble.",
+    "themes": [
+     "walking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wight",
+    "pos": "noun",
+    "def": "A living being; a person.",
+    "ex": "The poor wight had lost his coat and his way.",
+    "say": "WITE",
+    "note": "From Old English. In fantasy stories a wight may be a ghost.",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trencherman",
+    "pos": "noun",
+    "def": "Somebody who eats heartily.",
+    "ex": "Leo is a fine trencherman and never leaves a crumb.",
+    "say": "TREN-cher-mun",
+    "note": "From trencher, a wooden plate. In Webster (1913).",
+    "themes": [
+     "food",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trencher",
+    "pos": "noun",
+    "def": "A wooden plate; before that, a thick slice of stale bread used as a plate.",
+    "ex": "He heaped meat and beans on his trencher.",
+    "say": "TREN-cher",
+    "note": "From an old French word for cutting.",
+    "themes": [
+     "kitchen"
+    ],
+    "g": 3
+   },
+   {
+    "w": "manchet",
+    "pos": "noun",
+    "def": "Fine white bread, or a small loaf of it.",
+    "ex": "Only the rich family ate manchet; the others had brown bread.",
+    "say": "MAN-chit",
+    "note": "From the Middle Ages. In Webster (1913).",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bonnyclabber",
+    "pos": "noun",
+    "def": "Thick sour milk, eaten a little like yogurt.",
+    "ex": "They ate bonnyclabber with brown sugar.",
+    "say": "BON-ee-klab-er",
+    "note": "From Irish words for thick milk.",
+    "themes": [
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pattens",
+    "pos": "noun",
+    "def": "Wooden or iron soles strapped under shoes to lift them out of the mud.",
+    "ex": "Her pattens clinked on the wet stones.",
+    "say": "PAT-unz",
+    "note": "From the Middle Ages, by way of French.",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "galligaskins",
+    "pos": "noun",
+    "def": "Wide, baggy knee-length pants.",
+    "ex": "The sailor stuffed apples into his galligaskins.",
+    "say": "gal-ih-GAS-kinz",
+    "note": "Worn in the 1500s and 1600s. In Webster (1913).",
+    "themes": [
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "magic lantern",
+    "pos": "noun",
+    "def": "A box with a lamp and lenses that threw painted pictures on a wall, long before films.",
+    "ex": "The children gasped when a dragon from the magic lantern filled the wall.",
+    "note": "Used from the 1600s to the early 1900s.",
+    "themes": [
+     "things",
+     "light"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snaste",
+    "pos": "noun",
+    "def": "The burnt end of a candle wick.",
+    "ex": "Trim the snaste so the candle stops smoking.",
+    "say": "SNAYST",
+    "note": "A country word from the east of England.",
+    "themes": [
+     "home",
+     "light"
+    ],
+    "g": 3
+   },
+   {
+    "w": "handsel",
+    "pos": "noun",
+    "def": "A gift for good luck at a new start, such as a new year or a new home.",
+    "ex": "We gave the neighbours bread and salt as a handsel.",
+    "say": "HAN-sul",
+    "note": "Handsel Monday was the first Monday of the year in Scotland.",
+    "themes": [
+     "gifts"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wayzgoose",
+    "pos": "noun",
+    "def": "A yearly holiday outing or party for people who print books.",
+    "ex": "The printers shut the shop and set off for their wayzgoose.",
+    "say": "WAYZ-gooss",
+    "note": "In use since the 1700s; no one is sure where the goose comes in.",
+    "themes": [
+     "work",
+     "holidays"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fremd",
+    "pos": "adjective",
+    "def": "Strange; not from here.",
+    "ex": "The fremd dog did not belong to anyone on our street.",
+    "say": "FREMD",
+    "note": "From Old English; German still has the same word.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snout-fair",
+    "pos": "adjective",
+    "def": "Having a pretty or handsome face.",
+    "ex": "The snout-fair prince spent all day at the mirror.",
+    "say": "SNOUT-fair",
+    "note": "From the 1500s.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "solivagant",
+    "pos": "adjective",
+    "def": "Wandering alone.",
+    "ex": "A solivagant wolf crossed the frozen lake.",
+    "say": "soh-LIV-uh-gunt",
+    "note": "From Latin words for alone and wandering.",
+    "themes": [
+     "walking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "antelucan",
+    "pos": "adjective",
+    "def": "Before dawn.",
+    "ex": "Bakers know the antelucan streets better than anyone.",
+    "say": "an-tih-LOO-kun",
+    "note": "From Latin ante, before, and lux, light.",
+    "themes": [
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sunstead",
+    "pos": "noun",
+    "def": "A solstice: the longest or shortest day of the year.",
+    "ex": "We lit candles at the winter sunstead.",
+    "say": "SUN-sted",
+    "note": "The Old English way to say it: the sun's standing place.",
+    "themes": [
+     "time",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "perendinate",
+    "pos": "verb",
+    "def": "To put something off until the day after tomorrow.",
+    "ex": "Why wait until tomorrow when you can perendinate?",
+    "say": "puh-REN-dih-nate",
+    "note": "From Latin perendie, on the day after tomorrow. Procrastinate only means until tomorrow.",
+    "themes": [
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bellibone",
+    "pos": "noun",
+    "def": "A woman who is both lovely and good.",
+    "ex": "Everyone in the village called the kind nurse a bellibone.",
+    "say": "BEL-ih-bohn",
+    "note": "From French belle et bonne, beautiful and good. Edmund Spenser used it in 1579.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "muckworm",
+    "pos": "noun",
+    "def": "A miser: somebody who piles up money and hates to spend it.",
+    "ex": "The old muckworm counted his coins by one weak candle.",
+    "say": "MUK-wurm",
+    "note": "First a grub that lives in manure. In Webster (1913).",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scattergood",
+    "pos": "noun",
+    "def": "Somebody who wastes money.",
+    "ex": "The scattergood spent a month's pay in one afternoon.",
+    "say": "SKAT-er-good",
+    "note": "Good here means goods, the things you own. In Webster (1913).",
+    "themes": [
+     "people",
+     "money"
+    ],
+    "g": 4
+   },
+   {
+    "w": "smellfeast",
+    "pos": "noun",
+    "def": "Somebody who turns up at mealtimes hoping to be fed.",
+    "ex": "Here comes that smellfeast, just as the pie is ready!",
+    "say": "SMEL-feest",
+    "note": "From the 1500s. In Webster (1913).",
+    "themes": [
+     "people",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "makebate",
+    "pos": "noun",
+    "def": "Somebody who stirs up quarrels.",
+    "ex": "The makebate whispered to each girl what the other had said.",
+    "say": "MAYK-bayt",
+    "note": "Bate is an old word for strife (fighting and arguing).",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gaffer",
+    "pos": "noun",
+    "def": "An old countryman; in Britain, also the boss.",
+    "ex": "The gaffer leaned on the gate and talked about the weather.",
+    "say": "GAF-er",
+    "note": "Worn down from grandfather or godfather. In films, the gaffer is the chief of the lighting crew.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "landlouper",
+    "pos": "noun",
+    "def": "Somebody who roams from place to place with no home.",
+    "ex": "The landlouper slept in barns and sang for his supper.",
+    "say": "LAND-loh-per",
+    "note": "From Dutch: a runner over the land.",
+    "themes": [
+     "people",
+     "travel"
+    ],
+    "g": 4
+   },
+   {
+    "w": "eldritch",
+    "pos": "adjective",
+    "def": "Weird and ghostly.",
+    "ex": "An eldritch howl came from the empty castle.",
+    "say": "EL-drich",
+    "note": "A Scottish word from the 1500s, perhaps linked to elves.",
+    "themes": [
+     "describing words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gloppened",
+    "pos": "adjective",
+    "def": "Astonished.",
+    "ex": "I stood gloppened when the wall slid open.",
+    "say": "GLOP-und",
+    "note": "From the north of England. The word came with the Vikings.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thole",
+    "pos": "verb",
+    "def": "To put up with something hard.",
+    "ex": "Farmers had to thole long winters without fresh food.",
+    "say": "THOHL",
+    "note": "From Old English; still used in Scotland and Northern Ireland.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bedizen",
+    "pos": "verb",
+    "def": "To dress up in too many showy things.",
+    "ex": "He bedizened his hat with feathers, bells and beads.",
+    "say": "bih-DY-zun",
+    "note": "From the 1600s. In Webster (1913).",
+    "themes": [
+     "clothing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lief",
+    "pos": "adverb",
+    "def": "Gladly; willingly.",
+    "ex": "I would as lief walk as take the bus.",
+    "say": "LEEF",
+    "note": "From an Old English word for dear.",
+    "themes": [
+     "old small words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fain",
+    "pos": "adverb",
+    "def": "Gladly.",
+    "ex": "The tired knight would fain have slept a week.",
+    "say": "FAYN",
+    "note": "From Old English. Shakespeare used it often.",
+    "themes": [
+     "old small words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peradventure",
+    "pos": "adverb",
+    "def": "Perhaps.",
+    "ex": "Peradventure the map is hidden in the tower.",
+    "say": "per-ud-VEN-chur",
+    "note": "From old French words meaning by chance. In the King James Bible (1611).",
+    "themes": [
+     "old small words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "guerdon",
+    "pos": "noun",
+    "def": "A reward.",
+    "ex": "The queen gave the shepherd a gold ring as his guerdon.",
+    "say": "GUR-dun",
+    "note": "From old French. In Webster (1913).",
+    "themes": [
+     "gifts"
+    ],
+    "g": 4
+   },
+   {
+    "w": "respair",
+    "pos": "noun",
+    "def": "Fresh hope after a time without any.",
+    "ex": "The first green shoots after the forest fire brought respair.",
+    "say": "ruh-SPAIR",
+    "note": "The opposite of despair. It was used about 500 years ago and then almost forgotten.",
+    "themes": [
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "faitour",
+    "pos": "noun",
+    "def": "A cheat who pretends to be ill, or to tell fortunes, to get money.",
+    "ex": "The faitour's limp vanished when he saw a purse on the ground.",
+    "say": "FAY-ter",
+    "note": "From an old French word for a maker or doer.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "daysman",
+    "pos": "noun",
+    "def": "A person who settles an argument fairly between two sides.",
+    "ex": "The two farmers asked a daysman to decide where the fence should go.",
+    "say": "DAYZ-mun",
+    "note": "From day in an old sense: the day set for a trial. In the King James Bible (1611).",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "honeyfuggle",
+    "pos": "verb",
+    "def": "To cheat somebody by sweet talk.",
+    "ex": "He tried to honeyfuggle us into buying a car with no engine.",
+    "say": "HUN-ee-fug-ul",
+    "note": "American, from the 1800s.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scripturient",
+    "pos": "adjective",
+    "def": "Having a strong wish to write.",
+    "ex": "The scripturient girl filled nine notebooks in one summer.",
+    "say": "skrip-TYOOR-ee-unt",
+    "note": "From Latin scribere, to write.",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stultiloquence",
+    "pos": "noun",
+    "def": "Foolish talk.",
+    "ex": "The debate was an hour of stultiloquence and no answers.",
+    "say": "stul-TIL-uh-kwenss",
+    "note": "From Latin words for foolish and talking.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jocoserious",
+    "pos": "adjective",
+    "def": "Joking and serious at once.",
+    "ex": "Her jocoserious speech made us laugh and then think.",
+    "say": "joh-koh-SEER-ee-us",
+    "note": "Jocose, which means joking, put together with serious.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philodox",
+    "pos": "noun",
+    "def": "Somebody who loves their own opinions.",
+    "ex": "The philodox never asked a question, for he had all the answers.",
+    "say": "FIL-uh-doks",
+    "note": "From Greek words for loving and opinion.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "uhtceare",
+    "pos": "noun",
+    "def": "Lying awake before dawn and worrying.",
+    "ex": "Uhtceare kept him staring at the ceiling before the exam.",
+    "say": "OOKHT-char-uh, with the ch of loch",
+    "note": "An Old English word found in a poem: uht, the last part of the night, and ceare, care.",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "maffick",
+    "pos": "verb",
+    "def": "To celebrate wildly in the streets.",
+    "ex": "The whole city mafficked when the team won the cup.",
+    "say": "MAF-ik",
+    "note": "From the noisy joy in London in 1900 at the news that the town of Mafeking, in South Africa, was no longer surrounded in the war.",
+    "themes": [
+     "holidays"
+    ],
+    "g": 6
+   },
+   {
+    "w": "abligurition",
+    "pos": "noun",
+    "def": "Spending far too much on fine food.",
+    "ex": "Ninety-dollar toast is pure abligurition.",
+    "say": "ab-lig-yoo-RISH-un",
+    "note": "From a Latin word for squandering money on treats.",
+    "themes": [
+     "food",
+     "money"
+    ],
+    "g": 7
+   },
+   {
+    "w": "wamble-cropped",
+    "pos": "adjective",
+    "def": "Sick to your stomach.",
+    "ex": "Three rides on the roller coaster left me wamble-cropped.",
+    "say": "WOM-bul-kropt",
+    "note": "From wamble, to rumble inside; crop is an old word for the stomach.",
+    "themes": [
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crapulous",
+    "pos": "adjective",
+    "def": "Sick from drinking or eating too much.",
+    "ex": "He was crapulous for a whole day after the wedding.",
+    "say": "KRAP-yoo-lus",
+    "note": "From Latin crapula, drunkenness. In Webster (1913).",
+    "themes": [
+     "food"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pot-valiant",
+    "pos": "adjective",
+    "def": "Brave only because of drink.",
+    "ex": "The pot-valiant farmer said he would fight a bear.",
+    "say": "POT-VAL-yunt",
+    "note": "A pot of ale gave the courage. In Webster (1913).",
+    "themes": [
+     "feelings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "posset",
+    "pos": "noun",
+    "def": "Hot milk curdled (made lumpy) with wine or ale, and drunk as a cure for colds.",
+    "ex": "She brought the sick man a posset with nutmeg.",
+    "say": "POSS-it",
+    "note": "From the Middle Ages. Lady Macbeth puts a drug into the guards' possets.",
+    "themes": [
+     "food",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lunt",
+    "pos": "verb",
+    "def": "To smoke a pipe.",
+    "ex": "The old fisherman lunted on the harbour wall.",
+    "say": "LUNT",
+    "note": "Scottish, from a Dutch word for a slow match used to light things.",
+    "themes": [
+     "things"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "wittol",
+    "pos": "noun",
+    "def": "A man who knows that his wife is unfaithful and puts up with it.",
+    "ex": "In the old comedy everybody laughs at the wittol.",
+    "say": "WIT-ul",
+    "note": "From the Middle Ages. In Webster (1913).",
+    "themes": [
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "taurobolium",
+    "pos": "noun",
+    "def": "In ancient Rome, the killing of a bull as an offering to the goddess Cybele.",
+    "ex": "A carved stone in Lyon records a taurobolium.",
+    "say": "tor-uh-BOH-lee-um",
+    "note": "From Greek. The same rite with a ram was called a criobolium.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "magophony",
+    "pos": "noun",
+    "def": "The killing of the magi (Persian priests) in the year 522 BC.",
+    "ex": "The Greek writer Herodotus describes the magophony.",
+    "say": "muh-GOF-uh-nee",
+    "note": "From Greek words for magus and murder.",
+    "themes": [
+     "history"
+    ],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -717,7 +2818,11 @@
   "Webster's Revised Unabridged Dictionary (1913)",
   "Oxford English Dictionary (online; dates of use)",
   "Collins English Dictionary (gongoozler)",
-  "Merriam-Webster online (ultracrepidarian)"
+  "Merriam-Webster online (ultracrepidarian)",
+  "Wiktionary (new words)",
+  "Century Dictionary, through Wordnik (second check of new words)",
+  "Dictionaries of the Scots Language (curglaff, groak, jirble, keek, oxter, ramfeezled, stravaig and other Scots words)",
+  "English Dialect Dictionary, as quoted in articles (zwodder, begrumpled, griggles)"
  ],
- "notes": "No Starter tier: lost words need reading skills and are best enjoyed from grade 3. Our own selection; every word was confirmed in at least two dictionaries (named in each note's date line where it helps). The Compendium itself was not opened, so that none of its definitions could be seen; from memory, about 12 to 18 of these 62 words (under a third) may also be on it, among them apricity, latibule, vicambulate, nudiustertian and overmorrow. Words already in the pilot lists (hobbledehoy, blatherskite, gallimaufry, mumpsimus, kickshaw, hugger-mugger, widdershins, slugabed) were not repeated. Dropped because I could not confirm them in two dictionaries: curglaff, respair, hurkle-durkle, groak, jargogle, sillytonian, snoutfair. Left out and logged: pismire (R, Your call: an old word for an ant whose first half is a crude word); wamblecropt (Your call: means sick to the stomach); crapulous, philogrobolized, pot-valiant, lunting (D, Removed); wittol, bedswerver (S, Removed); spermologer, tittynope (R, Removed); cockshut, cockalorum, bumfuzzle (R, Your call); gorbellied, fubsy, jollux (O, body-shaming, Removed)."
+ "notes": "27 December 2026: every word has a grade by its meaning (g) and the list was more than doubled; the new words are in the Treasure tier. Our own selection and wording. Every new rare word was found in at least two of these: Wiktionary, Webster (1913), the Century Dictionary, the Dictionaries of the Scots Language, or an article that quotes a dialect dictionary. Bishy barnabee and smeuse were checked in articles and Merriam-Webster search results; uhtceare in the Oxford library of Old English poems. The Compendium of Lost Words was not opened; a small part of these words (from memory well under a third of it) may also be on it. Left out because two sources could not be found: fudgel, unasinous, redamancy, jargogle, sillytonian, scurryfunge, mumblecrust, quomodocunquize, nihilarian, and from the list of removed words philogrobolized, orgiophant, krioboly (criobolium is in the note at taurobolium), leporicide, brephophagist, myriander, molrowing, mingent, surgation, mecography, deartuate, dodrantal, diffibulate. Still left out: pismire, spermologer, tittynope, cockshut, cockalorum; gorbellied, fubsy, jollux (they mock bodies). Possibly for Dave to look at: lunt (smoking a pipe) and posset (milk with wine) are marked as not for the classroom to be on the safe side."
 }

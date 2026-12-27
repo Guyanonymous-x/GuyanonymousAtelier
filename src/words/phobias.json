@@ -3,7 +3,7 @@
  "title": "Fear Words: -phobia",
  "shelf": "F",
  "inspiredBy": "Phrontistery: Phobias",
- "intro": "Everybody is scared of something! The ending -phobia comes from Phobos, the Greek word for fear. Arachno- means spider, so arachnophobia is a fear of spiders. This list starts with everyday words for being scared and brave, then builds up to phobias, from spiders and snakes to the number 13.",
+ "intro": "Everybody is scared of something! The ending -phobia comes from Phobos, the Greek word for fear. Arachno- means spider, so arachnophobia is a fear of spiders. This list starts with everyday words for being scared and being brave, then builds up to phobias, from spiders and sharks to buttons and the number 13.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "scared",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "fear",
@@ -37,7 +39,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "frightened",
@@ -48,7 +51,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "nervous",
@@ -60,7 +64,8 @@
     "themes": [
      "fear words",
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "worried",
@@ -71,7 +76,8 @@
     "note": "",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "shy",
@@ -82,18 +88,20 @@
     "note": "",
     "themes": [
      "feelings"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "jumpy",
     "pos": "adjective",
-    "def": "Easily startled.",
+    "def": "Easily scared by a sudden noise or move.",
     "ex": "The thunder made the dog jumpy.",
     "say": "",
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "shiver",
@@ -104,7 +112,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tremble",
@@ -115,7 +124,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "gasp",
@@ -126,7 +136,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "scream",
@@ -138,18 +149,20 @@
     "themes": [
      "fear words",
      "sounds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hide",
     "pos": "verb",
     "def": "To go where no one can see you.",
-    "ex": "The mouse hid under the stove.",
+    "ex": "Mice hide under the stove when the cat comes in.",
     "say": "",
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "nightmare",
@@ -161,7 +174,8 @@
     "themes": [
      "fear words",
      "sleep"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "spooky",
@@ -173,7 +187,8 @@
     "themes": [
      "fear words",
      "Halloween"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "creepy",
@@ -185,7 +200,8 @@
     "themes": [
      "fear words",
      "Halloween"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "goosebumps",
@@ -193,10 +209,11 @@
     "def": "Tiny bumps on your skin when you are cold or scared.",
     "ex": "The ghost story gave me goosebumps.",
     "say": "",
-    "note": "Your skin looks like a plucked goose's skin.",
+    "note": "Your skin looks like the skin of a goose with its feathers pulled out.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "brave",
@@ -207,7 +224,8 @@
     "note": "",
     "themes": [
      "courage words"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "courage",
@@ -218,7 +236,8 @@
     "note": "From French coeur, heart.",
     "themes": [
      "courage words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "startle",
@@ -229,7 +248,312 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
+   },
+   {
+    "w": "boo",
+    "pos": "interjection",
+    "def": "A word you shout to make somebody jump.",
+    "ex": "\"Boo!\" said the little ghost from behind the door.",
+    "themes": [
+     "fear words",
+     "Halloween"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scary",
+    "pos": "adjective",
+    "def": "Making you feel afraid.",
+    "ex": "The mask was too scary for my little brother.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "monster",
+    "pos": "noun",
+    "def": "A big, scary creature in a story.",
+    "ex": "The monster under the bed turned out to be a sock.",
+    "note": "From Latin monstrum, a sign or a wonder.",
+    "themes": [
+     "fear words",
+     "mythical creatures"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ghost",
+    "pos": "noun",
+    "def": "The spirit of a dead person in a spooky story.",
+    "ex": "The ghost in the book was friendly and liked cake.",
+    "note": "From Old English. The h was added later, by printers.",
+    "themes": [
+     "fear words",
+     "Halloween"
+    ],
+    "g": 0
+   },
+   {
+    "w": "eek",
+    "pos": "interjection",
+    "def": "A squeal you make when something scares you.",
+    "ex": "\"Eek! A mouse!\" said the elephant.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "safe",
+    "pos": "adjective",
+    "def": "Away from danger.",
+    "ex": "I feel safe when I hold Grandpa's hand.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "calm",
+    "pos": "adjective",
+    "def": "Quiet and not upset.",
+    "ex": "Take a slow breath and feel calm.",
+    "say": "KAHM",
+    "themes": [
+     "courage words",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "comfort",
+    "pos": "verb",
+    "def": "To help somebody feel better when they are sad or scared.",
+    "ex": "Dad comforted me after the bad dream.",
+    "say": "KUM-fert",
+    "note": "From Latin words for making strong.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "night light",
+    "pos": "noun",
+    "def": "A small lamp that stays on while you sleep.",
+    "ex": "My night light looks like the moon.",
+    "themes": [
+     "courage words",
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scaredy-cat",
+    "pos": "noun",
+    "def": "A playful name for somebody who gets scared easily.",
+    "ex": "I was a scaredy-cat until I met the big dog and patted him.",
+    "say": "SKAIR-dee-kat",
+    "themes": [
+     "fear words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bold",
+    "pos": "adjective",
+    "def": "Brave and not shy.",
+    "ex": "The bold little bird took a seed from my hand.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hero",
+    "pos": "noun",
+    "def": "Somebody who does brave things to help others.",
+    "ex": "The firefighter is a hero in our town.",
+    "say": "HEER-oh",
+    "note": "From Greek.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shudder",
+    "pos": "verb",
+    "def": "To shake all at once because something is scary or nasty.",
+    "ex": "I shudder when I think of cold porridge.",
+    "say": "SHUD-er",
+    "themes": [
+     "fear words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "quiver",
+    "pos": "verb",
+    "def": "To shake with tiny, quick moves.",
+    "ex": "The rabbit's whiskers quivered as the fox passed.",
+    "say": "KWIV-er",
+    "themes": [
+     "fear words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "shriek",
+    "pos": "noun",
+    "def": "A short, very high scream.",
+    "ex": "My sister gave a shriek when the frog jumped.",
+    "say": "SHREEK",
+    "themes": [
+     "fear words",
+     "sounds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fright",
+    "pos": "noun",
+    "def": "A sudden feeling of fear.",
+    "ex": "The loud bang gave us a fright.",
+    "say": "FRITE",
+    "themes": [
+     "fear words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "danger",
+    "pos": "noun",
+    "def": "Something that could hurt you.",
+    "ex": "The red sign warned us of danger on the thin ice.",
+    "say": "DAYN-jer",
+    "themes": [
+     "fear words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "haunted",
+    "pos": "adjective",
+    "def": "Visited by ghosts, in stories.",
+    "ex": "We walked through the haunted house at the fair.",
+    "say": "HAWN-tid",
+    "themes": [
+     "fear words",
+     "Halloween"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bogeyman",
+    "pos": "noun",
+    "def": "A make-believe monster that is said to scare children.",
+    "ex": "There is no bogeyman in the closet, only coats.",
+    "say": "BOH-gee-man",
+    "note": "A bogey is an old word for a goblin (a small, ugly, naughty creature).",
+    "themes": [
+     "fear words",
+     "mythical creatures"
+    ],
+    "g": 1
+   },
+   {
+    "w": "security blanket",
+    "pos": "noun",
+    "def": "A blanket or toy a child holds to feel safe.",
+    "ex": "Mia took her security blanket to the sleepover.",
+    "say": "sih-KYOOR-ih-tee",
+    "note": "Made well known by Linus in the comic strip Peanuts.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "creeps",
+    "pos": "noun",
+    "def": "A nervous, shivery feeling about something strange.",
+    "ex": "That empty barn gives me the creeps.",
+    "note": "Charles Dickens used it in David Copperfield (1849 to 1850).",
+    "themes": [
+     "fear words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "trust",
+    "pos": "noun",
+    "def": "The feeling that somebody will not let you down.",
+    "ex": "With trust in her dad, she jumped into the pool.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "scared stiff",
+    "pos": "adjective",
+    "def": "So frightened that you cannot move.",
+    "ex": "I was scared stiff when the lights went out.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "relief",
+    "pos": "noun",
+    "def": "The happy feeling when a worry goes away.",
+    "ex": "What a relief to find the lost puppy!",
+    "say": "rih-LEEF",
+    "themes": [
+     "feelings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spooked",
+    "pos": "adjective",
+    "def": "Suddenly scared, as an animal can be.",
+    "ex": "The spooked horse ran across the field.",
+    "say": "SPOOKT",
+    "note": "From spook, a Dutch word for a ghost.",
+    "themes": [
+     "fear words",
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stage fright",
+    "pos": "noun",
+    "def": "Fear just before you perform for people.",
+    "ex": "Her stage fright was gone after the first song.",
+    "themes": [
+     "fear words",
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "alarm",
+    "pos": "noun",
+    "def": "Sudden worry that something is wrong.",
+    "ex": "The deer looked up in alarm at the snap of a twig.",
+    "say": "uh-LARM",
+    "note": "From an Italian call to soldiers: to your weapons!",
+    "themes": [
+     "fear words"
+    ],
+    "g": 2
    }
   ],
   "stretch": [
@@ -242,7 +566,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "terror",
@@ -253,7 +578,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "panic",
@@ -265,7 +591,8 @@
     "themes": [
      "fear words",
      "mythology"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "anxious",
@@ -277,7 +604,8 @@
     "themes": [
      "fear words",
      "feelings"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "timid",
@@ -288,7 +616,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "startled",
@@ -299,7 +628,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "petrified",
@@ -310,7 +640,8 @@
     "note": "It also means turned to stone, as in petrified wood.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cower",
@@ -321,7 +652,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "flinch",
@@ -332,7 +664,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "uneasy",
@@ -343,7 +676,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "jitters",
@@ -354,7 +688,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "butterflies",
@@ -365,7 +700,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "phobia",
@@ -376,7 +712,8 @@
     "note": "From Greek phobos, fear.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fearless",
@@ -387,7 +724,8 @@
     "note": "",
     "themes": [
      "courage words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "daring",
@@ -398,7 +736,8 @@
     "note": "",
     "themes": [
      "courage words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "eerie",
@@ -409,7 +748,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hair-raising",
@@ -420,7 +760,8 @@
     "note": "When you are scared, tiny muscles can make your hair stand up.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "arachnophobia",
@@ -432,7 +773,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "claustrophobia",
@@ -443,7 +785,8 @@
     "note": "From Latin claustrum, a closed place.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "acrophobia",
@@ -454,7 +797,972 @@
     "note": "From Greek akron, the top.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "coward",
+    "pos": "noun",
+    "def": "Somebody who gives in to fear and runs from what they should do.",
+    "ex": "The coward left his friends and hid.",
+    "say": "KOW-erd",
+    "note": "From an old French word for tail: a scared animal shows its tail or tucks it in.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "heebie-jeebies",
+    "pos": "noun",
+    "def": "A shaky, creepy feeling.",
+    "ex": "Dolls with moving eyes give me the heebie-jeebies.",
+    "say": "HEE-bee-JEE-beez",
+    "note": "Made up in the 1920s by the American cartoonist Billy DeBeck.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gutsy",
+    "pos": "adjective",
+    "def": "Brave, and ready to try hard things.",
+    "ex": "It was gutsy of her to sing alone in front of the school.",
+    "say": "GUT-see",
+    "themes": [
+     "courage words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "plucky",
+    "pos": "adjective",
+    "def": "Brave, though small or not strong.",
+    "ex": "The plucky kitten stood up to the big dog.",
+    "say": "PLUK-ee",
+    "themes": [
+     "courage words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nerve",
+    "pos": "noun",
+    "def": "Bravery to do something risky.",
+    "ex": "I finally found the nerve to go down the tall slide.",
+    "say": "NURV",
+    "themes": [
+     "courage words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "valiant",
+    "pos": "adjective",
+    "def": "Very brave, above all when things are hard.",
+    "ex": "The valiant crew saved everyone from the sinking boat.",
+    "say": "VAL-yunt",
+    "note": "From a Latin word for being strong.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lionhearted",
+    "pos": "adjective",
+    "def": "As brave as a lion.",
+    "ex": "The lionhearted girl walked into the dark cave first.",
+    "say": "LY-un-har-tid",
+    "note": "King Richard I of England was called the Lionheart.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "heroic",
+    "pos": "adjective",
+    "def": "Very brave, like a hero.",
+    "ex": "The heroic dog pulled the child out of the river.",
+    "say": "hih-ROH-ik",
+    "themes": [
+     "courage words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cautious",
+    "pos": "adjective",
+    "def": "Careful to stay out of danger.",
+    "ex": "Be cautious when you cross the icy bridge.",
+    "say": "KAW-shus",
+    "themes": [
+     "fear words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tense",
+    "pos": "adjective",
+    "def": "So worried that your muscles are tight.",
+    "ex": "We were tense until the last second of the game.",
+    "note": "From a Latin word for stretched.",
+    "themes": [
+     "fear words",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spine-chilling",
+    "pos": "adjective",
+    "def": "So scary that a cold shiver runs down your back.",
+    "ex": "He told a spine-chilling tale about the old mill.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "white-knuckle",
+    "pos": "adjective",
+    "def": "So scary or exciting that you hold on very tightly.",
+    "ex": "It was a white-knuckle drive through the snowstorm.",
+    "say": "WITE-NUK-ul",
+    "note": "When you grip hard, your knuckles (finger joints) turn pale.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cold feet",
+    "pos": "noun",
+    "def": "Fear that makes you want to back out of a plan.",
+    "ex": "He got cold feet and did not audition for the play.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nerve-racking",
+    "pos": "adjective",
+    "def": "Making you very worried and tense.",
+    "ex": "Waiting for the results was nerve-racking.",
+    "say": "NURV-rak-ing",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wary",
+    "pos": "adjective",
+    "def": "Watching out for trouble.",
+    "ex": "The wary fox sniffed the air before it came closer.",
+    "say": "WAIR-ee",
+    "note": "Aware and beware are its relatives.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "threat",
+    "pos": "noun",
+    "def": "A sign that something bad may happen.",
+    "ex": "Dark clouds were a threat to our picnic.",
+    "say": "THRET",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dismay",
+    "pos": "noun",
+    "def": "Worry and disappointment about bad news.",
+    "ex": "To our dismay, the bridge was closed.",
+    "say": "dis-MAY",
+    "themes": [
+     "fear words",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "horrified",
+    "pos": "adjective",
+    "def": "Shocked and very upset.",
+    "ex": "She was horrified to see oil on the seabird's wings.",
+    "say": "HOR-ih-fide",
+    "note": "From a Latin word for hair that stands on end.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quake",
+    "pos": "verb",
+    "def": "To shake hard with fear.",
+    "ex": "The mouse quaked when the cat looked its way.",
+    "say": "KWAYK",
+    "themes": [
+     "fear words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hydrophobia",
+    "pos": "noun",
+    "def": "Fear of water; also an old name for rabies (a deadly illness spread by animal bites).",
+    "ex": "His hydrophobia made swimming lessons hard at first.",
+    "say": "hy-druh-FOH-bee-uh",
+    "note": "From Greek hydor, water. Animals with rabies cannot swallow.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aquaphobia",
+    "pos": "noun",
+    "def": "Fear of water, as in a pool or lake.",
+    "ex": "With a kind teacher, she beat her aquaphobia and learned to float.",
+    "say": "ak-wuh-FOH-bee-uh",
+    "note": "From Latin aqua, water.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "apiphobia",
+    "pos": "noun",
+    "def": "Fear of bees.",
+    "ex": "Apiphobia kept him out of the flower garden.",
+    "say": "ay-pih-FOH-bee-uh",
+    "note": "From Latin apis, bee.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hippophobia",
+    "pos": "noun",
+    "def": "Fear of horses.",
+    "ex": "Her hippophobia faded once a pony ate an apple from her hand.",
+    "say": "hip-uh-FOH-bee-uh",
+    "note": "From Greek hippos, horse. A hippopotamus is a river horse.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "zoophobia",
+    "pos": "noun",
+    "def": "Fear of animals.",
+    "ex": "Zoophobia can make a walk in the park hard.",
+    "say": "zoh-uh-FOH-bee-uh",
+    "note": "From Greek zoion, animal.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coulrophobia",
+    "pos": "noun",
+    "def": "Fear of clowns.",
+    "ex": "His coulrophobia kept him away from the circus.",
+    "say": "kool-ruh-FOH-bee-uh",
+    "note": "A new word from about the 1980s. It may come from Greek for a person on stilts.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ichthyophobia",
+    "pos": "noun",
+    "def": "Fear of fish.",
+    "ex": "Ichthyophobia made the aquarium trip hard for him.",
+    "say": "ik-thee-uh-FOH-bee-uh",
+    "note": "From Greek ichthys, fish.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "herpetophobia",
+    "pos": "noun",
+    "def": "Fear of reptiles, such as lizards and snakes.",
+    "ex": "Her herpetophobia did not stop her from feeding the tortoise.",
+    "say": "hur-pet-uh-FOH-bee-uh",
+    "note": "From Greek herpeton, a creeping thing.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "selachophobia",
+    "pos": "noun",
+    "def": "Fear of sharks.",
+    "ex": "After the shark film, selachophobia kept us out of the waves.",
+    "say": "sel-uh-kuh-FOH-bee-uh",
+    "note": "From Greek selachos, a fish such as a shark.",
+    "themes": [
+     "phobias",
+     "animals",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "alektorophobia",
+    "pos": "noun",
+    "def": "Fear of chickens.",
+    "ex": "Alektorophobia made visits to Auntie's farm tricky.",
+    "say": "uh-lek-tuh-ruh-FOH-bee-uh",
+    "note": "From Greek alektor, rooster.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chiroptophobia",
+    "pos": "noun",
+    "def": "Fear of bats.",
+    "ex": "His chiroptophobia went away when he learned how many mosquitoes bats eat.",
+    "say": "ky-rop-tuh-FOH-bee-uh",
+    "note": "From Greek words for hand and wing: a bat's wing is a long-fingered hand.",
+    "themes": [
+     "phobias",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dendrophobia",
+    "pos": "noun",
+    "def": "Fear of trees.",
+    "ex": "Dendrophobia is rare, but it would make a forest hike no fun.",
+    "say": "den-druh-FOH-bee-uh",
+    "note": "From Greek dendron, tree.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "anthophobia",
+    "pos": "noun",
+    "def": "Fear of flowers.",
+    "ex": "With anthophobia, even a daisy can seem scary.",
+    "say": "an-thuh-FOH-bee-uh",
+    "note": "From Greek anthos, flower.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pyrophobia",
+    "pos": "noun",
+    "def": "Fear of fire.",
+    "ex": "Pyrophobia made him sit far back from the campfire.",
+    "say": "py-ruh-FOH-bee-uh",
+    "note": "From Greek pyr, fire.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "heliophobia",
+    "pos": "noun",
+    "def": "Fear of sunlight.",
+    "ex": "A vampire in a story might have heliophobia.",
+    "say": "hee-lee-uh-FOH-bee-uh",
+    "note": "From Greek helios, sun.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cryophobia",
+    "pos": "noun",
+    "def": "Fear of cold and ice.",
+    "ex": "Cryophobia would be a problem in Yellowknife in January.",
+    "say": "kry-uh-FOH-bee-uh",
+    "note": "From Greek kryos, icy cold.",
+    "themes": [
+     "phobias",
+     "winter"
+    ],
+    "g": 3
+   },
+   {
+    "w": "phasmophobia",
+    "pos": "noun",
+    "def": "Fear of ghosts.",
+    "ex": "Because of his phasmophobia, he skipped the ghost story.",
+    "say": "faz-muh-FOH-bee-uh",
+    "note": "From Greek phasma, a ghost.",
+    "themes": [
+     "phobias",
+     "Halloween"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pediophobia",
+    "pos": "noun",
+    "def": "Fear of dolls.",
+    "ex": "Pediophobia made the toy museum a scary place.",
+    "say": "pee-dee-uh-FOH-bee-uh",
+    "note": "From a Greek word for a small child.",
+    "themes": [
+     "phobias",
+     "toys"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bathmophobia",
+    "pos": "noun",
+    "def": "Fear of stairs or steep slopes.",
+    "ex": "Her bathmophobia means she always takes the elevator.",
+    "say": "bath-muh-FOH-bee-uh",
+    "note": "From Greek bathmos, a step.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gephyrophobia",
+    "pos": "noun",
+    "def": "Fear of crossing bridges.",
+    "ex": "He has gephyrophobia, so his sister drives over the Confederation Bridge.",
+    "say": "jef-ih-ruh-FOH-bee-uh",
+    "note": "From Greek gephyra, bridge.",
+    "themes": [
+     "phobias",
+     "travel"
+    ],
+    "g": 3
+   },
+   {
+    "w": "koumpounophobia",
+    "pos": "noun",
+    "def": "Fear of buttons.",
+    "ex": "Because of his koumpounophobia, he wears only zippers.",
+    "say": "koom-poo-nuh-FOH-bee-uh",
+    "note": "From a modern Greek word for button.",
+    "themes": [
+     "phobias",
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mycophobia",
+    "pos": "noun",
+    "def": "Fear of mushrooms.",
+    "ex": "Mycophobia kept her from picking anything in the woods.",
+    "say": "my-kuh-FOH-bee-uh",
+    "note": "From Greek mykes, mushroom.",
+    "themes": [
+     "phobias",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dentophobia",
+    "pos": "noun",
+    "def": "Fear of the dentist.",
+    "ex": "The dentist's jokes helped with his dentophobia.",
+    "say": "den-tuh-FOH-bee-uh",
+    "note": "From Latin dens, tooth.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "photophobia",
+    "pos": "noun",
+    "def": "Pain or trouble in the eyes from bright light.",
+    "ex": "Photophobia made her pull the curtains during the headache.",
+    "say": "foh-tuh-FOH-bee-uh",
+    "note": "From Greek phos, light. Doctors use it for sore eyes, not for a real fear.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "phonophobia",
+    "pos": "noun",
+    "def": "Fear of loud sounds.",
+    "ex": "He wears earmuffs at the parade because of his phonophobia.",
+    "say": "foh-nuh-FOH-bee-uh",
+    "note": "From Greek phone, sound or voice.",
+    "themes": [
+     "phobias",
+     "sounds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trypophobia",
+    "pos": "noun",
+    "def": "A strong dislike or fear of groups of small holes.",
+    "ex": "The honeycomb set off her trypophobia.",
+    "say": "trip-uh-FOH-bee-uh",
+    "note": "From Greek trypa, a hole. The word began online in 2005.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "megalophobia",
+    "pos": "noun",
+    "def": "Fear of very large things.",
+    "ex": "Standing under the giant ship gave him a burst of megalophobia.",
+    "say": "meg-uh-luh-FOH-bee-uh",
+    "note": "From Greek megas, great.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "neophobia",
+    "pos": "noun",
+    "def": "Fear or dislike of new things.",
+    "ex": "Rats show neophobia and will not touch a strange food at once.",
+    "say": "nee-uh-FOH-bee-uh",
+    "note": "From Greek neos, new.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bibliophobia",
+    "pos": "noun",
+    "def": "Fear or dislike of books.",
+    "ex": "The librarian had never met a case of bibliophobia she could not cure.",
+    "say": "bib-lee-uh-FOH-bee-uh",
+    "note": "From Greek biblion, book.",
+    "themes": [
+     "phobias",
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "didaskaleinophobia",
+    "pos": "noun",
+    "def": "Fear of going to school.",
+    "ex": "A friendly buddy helped with her didaskaleinophobia.",
+    "say": "did-us-kuh-ly-nuh-FOH-bee-uh",
+    "note": "From a Greek word for school. Many students feel this at some time, and telling an adult helps.",
+    "themes": [
+     "phobias",
+     "school"
+    ],
+    "g": 4
+   },
+   {
+    "w": "arithmophobia",
+    "pos": "noun",
+    "def": "Fear of numbers.",
+    "ex": "Playing number games eased his arithmophobia.",
+    "say": "uh-rith-muh-FOH-bee-uh",
+    "note": "From Greek arithmos, number.",
+    "themes": [
+     "phobias",
+     "numbers"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tetraphobia",
+    "pos": "noun",
+    "def": "Fear of the number four.",
+    "ex": "Because of tetraphobia, some elevators in East Asia have no button for floor four.",
+    "say": "tet-ruh-FOH-bee-uh",
+    "note": "From Greek tettares, four. In Chinese, Japanese and Korean the word for four sounds much like the word for death.",
+    "themes": [
+     "phobias",
+     "numbers"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mysophobia",
+    "pos": "noun",
+    "def": "Fear of germs and dirt.",
+    "ex": "Mysophobia made him wash his hands again and again.",
+    "say": "my-suh-FOH-bee-uh",
+    "note": "From Greek mysos, uncleanness.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ablutophobia",
+    "pos": "noun",
+    "def": "Fear of washing or bathing.",
+    "ex": "Our cat seems to have ablutophobia.",
+    "say": "uh-bloo-tuh-FOH-bee-uh",
+    "note": "From a Latin word for washing.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "monophobia",
+    "pos": "noun",
+    "def": "Fear of being alone.",
+    "ex": "A phone call from a friend helps with monophobia.",
+    "say": "mon-uh-FOH-bee-uh",
+    "note": "From Greek monos, alone. Also called autophobia.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "iatrophobia",
+    "pos": "noun",
+    "def": "Fear of doctors.",
+    "ex": "Because of his iatrophobia, the doctor let him hold her stethoscope first.",
+    "say": "eye-at-ruh-FOH-bee-uh",
+    "note": "From Greek iatros, doctor.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ochlophobia",
+    "pos": "noun",
+    "def": "Fear of crowds.",
+    "ex": "Ochlophobia kept her away from the packed stadium.",
+    "say": "ok-luh-FOH-bee-uh",
+    "note": "From Greek ochlos, crowd.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 5
+   },
+   {
+    "w": "automatonophobia",
+    "pos": "noun",
+    "def": "Fear of things that look like people but are not, such as wax figures.",
+    "ex": "The talking robot king set off his automatonophobia.",
+    "say": "aw-tom-uh-ton-uh-FOH-bee-uh",
+    "note": "From automaton (a machine that moves by itself).",
+    "themes": [
+     "phobias"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chronophobia",
+    "pos": "noun",
+    "def": "Fear of time passing.",
+    "ex": "The ticking clocks fed his chronophobia.",
+    "say": "kron-uh-FOH-bee-uh",
+    "note": "From Greek chronos, time.",
+    "themes": [
+     "phobias",
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scopophobia",
+    "pos": "noun",
+    "def": "Fear of being looked at.",
+    "ex": "Scopophobia made him choose the back row.",
+    "say": "skop-uh-FOH-bee-uh",
+    "note": "From Greek skopein, to look.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 5
+   },
+   {
+    "w": "telephobia",
+    "pos": "noun",
+    "def": "Fear of making or taking phone calls.",
+    "ex": "She sends messages because of her telephobia.",
+    "say": "tel-uh-FOH-bee-uh",
+    "themes": [
+     "phobias"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ergophobia",
+    "pos": "noun",
+    "def": "Fear or strong dislike of work.",
+    "ex": "Dad jokes that I get ergophobia when it is time to do the dishes.",
+    "say": "ur-guh-FOH-bee-uh",
+    "note": "From Greek ergon, work.",
+    "themes": [
+     "phobias",
+     "work"
+    ],
+    "g": 5
+   },
+   {
+    "w": "atychiphobia",
+    "pos": "noun",
+    "def": "Fear of failing.",
+    "ex": "Atychiphobia kept him from trying out for the team, so his coach told him about her own mistakes.",
+    "say": "uh-tik-ih-FOH-bee-uh",
+    "note": "From a Greek word for bad luck.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 5
+   },
+   {
+    "w": "algophobia",
+    "pos": "noun",
+    "def": "Fear of pain.",
+    "ex": "Algophobia can make people avoid exercise that would help them.",
+    "say": "al-guh-FOH-bee-uh",
+    "note": "From Greek algos, pain.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "nosophobia",
+    "pos": "noun",
+    "def": "Fear of getting a disease.",
+    "ex": "Reading about illnesses online made his nosophobia worse.",
+    "say": "noh-suh-FOH-bee-uh",
+    "note": "From Greek nosos, disease.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kakorrhaphiophobia",
+    "pos": "noun",
+    "def": "Fear of failing or being beaten.",
+    "ex": "Kakorrhaphiophobia is almost as hard to say as it is to have.",
+    "say": "kak-uh-raf-ee-uh-FOH-bee-uh",
+    "note": "From a Greek word for a wicked plan.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fight or flight",
+    "pos": "noun",
+    "def": "The way the body gets ready to face danger or run from it.",
+    "ex": "Fight or flight made her heart race before the rabbit even saw the hawk.",
+    "note": "The American scientist Walter Cannon described it in the early 1900s.",
+    "themes": [
+     "fear words",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "adrenaline",
+    "pos": "noun",
+    "def": "A chemical the body makes when you are scared or excited; it speeds up your heart.",
+    "ex": "Adrenaline helped him sprint away from the angry goose.",
+    "say": "uh-DREN-uh-lin",
+    "note": "From Latin for near the kidneys (organs that clean the blood), where it is made.",
+    "themes": [
+     "fear words",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "foreboding",
+    "pos": "noun",
+    "def": "A feeling that something bad is on its way.",
+    "ex": "The silence in the woods filled us with foreboding.",
+    "say": "for-BOH-ding",
+    "note": "Bode is an old word for giving a sign of what will come.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ominous",
+    "pos": "adjective",
+    "def": "Making you think that something bad will happen.",
+    "ex": "An ominous creak came from the old bridge.",
+    "say": "OM-ih-nus",
+    "note": "From omen (a sign of what will come).",
+    "themes": [
+     "fear words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sinister",
+    "pos": "adjective",
+    "def": "Seeming evil or dangerous.",
+    "ex": "The villain had a slow, sinister smile.",
+    "say": "SIN-ih-ster",
+    "note": "In Latin it simply meant on the left side, which people thought unlucky.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "daunt",
+    "pos": "verb",
+    "def": "To make somebody feel less brave.",
+    "ex": "The steep mountain did not daunt the climbers.",
+    "say": "DAWNT",
+    "note": "From a Latin word for taming.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dauntless",
+    "pos": "adjective",
+    "def": "Never frightened away from a task.",
+    "ex": "The dauntless explorer crossed the ice alone.",
+    "say": "DAWNT-lis",
+    "themes": [
+     "courage words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "intrepid",
+    "pos": "adjective",
+    "def": "Brave enough to go into unknown or risky places.",
+    "ex": "The intrepid divers went down to the wreck.",
+    "say": "in-TREP-id",
+    "note": "From Latin: not trembling. It has the same root as trepidation.",
+    "themes": [
+     "courage words",
+     "travel"
+    ],
+    "g": 5
+   },
+   {
+    "w": "valour",
+    "pos": "noun",
+    "def": "Great bravery, above all in danger.",
+    "ex": "The rescuer was given a medal for valour.",
+    "say": "VAL-er",
+    "note": "From a Latin word for being strong.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "derring-do",
+    "pos": "noun",
+    "def": "Daring and heroic action.",
+    "ex": "The book is full of swords, storms and derring-do.",
+    "say": "DAIR-ing-DOO",
+    "note": "From Chaucer's phrase daring to do, which later writers misread.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "moxie",
+    "pos": "noun",
+    "def": "Courage and energy.",
+    "ex": "It takes moxie to start your own business.",
+    "say": "MOK-see",
+    "note": "From the name of an American soft drink of the 1880s.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bravado",
+    "pos": "noun",
+    "def": "A show of courage that hides fear.",
+    "ex": "For all his bravado, he did not want to go in first.",
+    "say": "bruh-VAH-doh",
+    "note": "From Spanish.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "resolute",
+    "pos": "adjective",
+    "def": "Firm, and not giving up.",
+    "ex": "Viola Desmond was resolute and would not leave her seat.",
+    "say": "REZ-uh-loot",
+    "themes": [
+     "courage words",
+     "citizenship"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mettle",
+    "pos": "noun",
+    "def": "The strength of spirit you show when things are hard.",
+    "ex": "The long race tested her mettle.",
+    "say": "MET-ul",
+    "note": "Once just another spelling of metal: what a person is made of.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 6
    }
   ],
   "expert": [
@@ -468,7 +1776,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cynophobia",
@@ -480,7 +1789,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ailurophobia",
@@ -492,7 +1802,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ornithophobia",
@@ -504,7 +1815,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "musophobia",
@@ -516,7 +1828,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "entomophobia",
@@ -528,7 +1841,8 @@
     "themes": [
      "phobias",
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "astraphobia",
@@ -540,7 +1854,8 @@
     "themes": [
      "phobias",
      "weather"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "nyctophobia",
@@ -551,7 +1866,8 @@
     "note": "From Greek nyx, night.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "glossophobia",
@@ -563,7 +1879,8 @@
     "themes": [
      "phobias",
      "talking"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "aviophobia",
@@ -575,7 +1892,8 @@
     "themes": [
      "phobias",
      "travel"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "thalassophobia",
@@ -587,7 +1905,8 @@
     "themes": [
      "phobias",
      "ocean"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "trypanophobia",
@@ -599,7 +1918,8 @@
     "themes": [
      "phobias",
      "health"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "agoraphobia",
@@ -610,7 +1930,8 @@
     "note": "From Greek agora, a marketplace.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "technophobia",
@@ -622,7 +1943,8 @@
     "themes": [
      "phobias",
      "computers"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "xenophobia",
@@ -630,11 +1952,12 @@
     "def": "Fear or dislike of people from other countries.",
     "ex": "Learning about other cultures helps fight xenophobia.",
     "say": "zen-uh-FOH-bee-uh",
-    "note": "From Greek xenos, stranger. Unlike most phobias, it is a prejudice, not a medical fear.",
+    "note": "From Greek xenos, stranger. Unlike most phobias, it is a prejudice (an unfair opinion about a group), not a medical fear.",
     "themes": [
      "phobias",
      "citizenship"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "phobic",
@@ -645,7 +1968,8 @@
     "note": "",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "apprehensive",
@@ -656,7 +1980,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "trepidation",
@@ -667,7 +1992,8 @@
     "note": "From Latin trepidare, to tremble.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "intimidated",
@@ -678,7 +2004,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "aghast",
@@ -689,7 +2016,251 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "gerascophobia",
+    "pos": "noun",
+    "def": "Fear of growing old.",
+    "ex": "Her lively grandmother cured her gerascophobia.",
+    "say": "juh-ras-kuh-FOH-bee-uh",
+    "note": "From a Greek word for growing old.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 7
+   },
+   {
+    "w": "homophobia",
+    "pos": "noun",
+    "def": "Unfair dislike or hatred of people because they are gay.",
+    "ex": "Students made posters to stand up against homophobia.",
+    "say": "hoh-muh-FOH-bee-uh",
+    "note": "Like xenophobia, it is a prejudice (an unfair opinion about a group), not a medical fear.",
+    "themes": [
+     "phobias",
+     "citizenship"
+    ],
+    "g": 7
+   },
+   {
+    "w": "transphobia",
+    "pos": "noun",
+    "def": "Unfair dislike or hatred of transgender people.",
+    "ex": "The school's rules say that transphobia is not allowed.",
+    "say": "tranz-FOH-bee-uh",
+    "note": "It is a prejudice (an unfair opinion about a group), not a medical fear.",
+    "themes": [
+     "phobias",
+     "citizenship"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Islamophobia",
+    "pos": "noun",
+    "def": "Unfair dislike or hatred of Muslims or of Islam.",
+    "ex": "People of many faiths marched together against Islamophobia.",
+    "say": "iz-lah-muh-FOH-bee-uh",
+    "note": "It is a prejudice (an unfair opinion about a group), not a medical fear.",
+    "themes": [
+     "phobias",
+     "citizenship"
+    ],
+    "g": 7
+   },
+   {
+    "w": "consternation",
+    "pos": "noun",
+    "def": "Shock and worry that leave you unsure what to do.",
+    "ex": "The news caused consternation in the village.",
+    "say": "kon-ster-NAY-shun",
+    "note": "From Latin words for throwing down.",
+    "themes": [
+     "fear words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "fortitude",
+    "pos": "noun",
+    "def": "Calm courage over a long, hard time.",
+    "ex": "The family faced the drought with fortitude.",
+    "say": "FOR-tih-tood",
+    "note": "From Latin fortis, strong.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "exposure therapy",
+    "pos": "noun",
+    "def": "A treatment in which a person meets a fear in small, safe steps until it fades.",
+    "ex": "Exposure therapy began with a picture of a dog and ended with a walk in the dog park.",
+    "say": "ik-SPOH-zher THAIR-uh-pee",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "alarmist",
+    "pos": "noun",
+    "def": "Somebody who makes others afraid of dangers that are not real or not so great.",
+    "ex": "An alarmist said the shops would run out of food by noon.",
+    "say": "uh-LAR-mist",
+    "themes": [
+     "fear words",
+     "citizenship"
+    ],
+    "g": 8
+   },
+   {
+    "w": "angst",
+    "pos": "noun",
+    "def": "A deep worry about life in general, not about one thing.",
+    "ex": "The song is full of teenage angst.",
+    "say": "AHNGKST",
+    "note": "The German word for fear.",
+    "themes": [
+     "fear words",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Dutch courage",
+    "pos": "noun",
+    "def": "False bravery that comes from drinking alcohol.",
+    "ex": "He would not take Dutch courage before his speech; he took a deep breath.",
+    "note": "From the English habit, in the 1600s to 1800s, of joking at the cost of the Dutch, their rivals at sea.",
+    "themes": [
+     "courage words"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "hemophobia",
+    "pos": "noun",
+    "def": "Fear of blood.",
+    "ex": "Because of his hemophobia, he looked away when the nurse took a sample.",
+    "say": "hee-muh-FOH-bee-uh",
+    "note": "From Greek haima, blood.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "necrophobia",
+    "pos": "noun",
+    "def": "Fear of dead bodies or of dead things.",
+    "ex": "Necrophobia made it hard for her to go to the museum's mummy room.",
+    "say": "nek-ruh-FOH-bee-uh",
+    "note": "From Greek nekros, a dead body.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "thanatophobia",
+    "pos": "noun",
+    "def": "Fear of death or dying.",
+    "ex": "He talked with a counsellor about his thanatophobia.",
+    "say": "than-uh-tuh-FOH-bee-uh",
+    "note": "From Greek thanatos, death.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "taphophobia",
+    "pos": "noun",
+    "def": "Fear of being buried alive.",
+    "ex": "In the 1800s taphophobia led people to invent coffins with bells.",
+    "say": "taf-uh-FOH-bee-uh",
+    "note": "From Greek taphos, a grave.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "genophobia",
+    "pos": "noun",
+    "def": "Fear of sex.",
+    "ex": "A therapist can help a person with genophobia.",
+    "say": "jen-uh-FOH-bee-uh",
+    "note": "From a Greek word for offspring.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "erotophobia",
+    "pos": "noun",
+    "def": "Fear of, or strong unease about, sexual love or sexual matters.",
+    "ex": "The psychologist wrote a paper on erotophobia.",
+    "say": "ih-rot-uh-FOH-bee-uh",
+    "note": "From Greek eros, sexual love.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "gymnophobia",
+    "pos": "noun",
+    "def": "Fear of being naked or of seeing others naked.",
+    "ex": "Gymnophobia made shared changing rooms hard for him.",
+    "say": "jim-nuh-FOH-bee-uh",
+    "note": "From Greek gymnos, naked; a gymnasium was a place to exercise without clothes.",
+    "themes": [
+     "phobias"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pharmacophobia",
+    "pos": "noun",
+    "def": "Fear of taking medicines or drugs.",
+    "ex": "Her pharmacophobia worried the doctor, who explained each pill.",
+    "say": "far-muh-kuh-FOH-bee-uh",
+    "note": "From Greek pharmakon, a drug or a poison.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 6
+   },
+   {
+    "w": "emetophobia",
+    "pos": "noun",
+    "def": "Fear of vomiting.",
+    "ex": "Emetophobia made him afraid of long car rides.",
+    "say": "em-et-uh-FOH-bee-uh",
+    "note": "From a Greek word for vomiting.",
+    "themes": [
+     "phobias",
+     "health"
+    ],
+    "g": 5
    }
   ],
   "treasure": [
@@ -703,7 +2274,8 @@
     "themes": [
      "phobias",
      "numbers"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "paraskevidekatriaphobia",
@@ -715,7 +2287,8 @@
     "themes": [
      "phobias",
      "numbers"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "arachibutyrophobia",
@@ -728,7 +2301,8 @@
      "phobias",
      "food",
      "made-up words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "nomophobia",
@@ -740,7 +2314,8 @@
     "themes": [
      "phobias",
      "computers"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chionophobia",
@@ -753,7 +2328,8 @@
      "phobias",
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bugbear",
@@ -765,7 +2341,8 @@
     "themes": [
      "fear words",
      "mythical creatures"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "afeared",
@@ -773,11 +2350,12 @@
     "def": "Afraid.",
     "ex": "\"Be ye afeared of the storm?\" asked the old sailor.",
     "say": "uh-FEERD",
-    "note": "An old word still heard in some dialects.",
+    "note": "An old word still heard in some places. Shakespeare used it.",
     "themes": [
      "fear words",
      "old words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "craven",
@@ -788,7 +2366,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "timorous",
@@ -799,30 +2378,33 @@
     "note": "Robert Burns called a mouse a \"wee, sleekit, cowrin, tim'rous beastie\".",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "chicken-hearted",
     "pos": "adjective",
-    "def": "Easily scared; cowardly.",
+    "def": "Easily scared; not brave at all.",
     "ex": "The chicken-hearted lion in the story roared at nothing.",
     "say": "",
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lily-livered",
     "pos": "adjective",
-    "def": "Cowardly.",
+    "def": "Cowardly (not brave).",
     "ex": "\"You lily-livered landlubbers!\" yelled the pirate.",
     "say": "",
-    "note": "People once thought courage lived in the liver, and a pale liver meant no courage.",
+    "note": "People once thought courage lived in the liver (a large organ near the stomach), and that a pale one meant no courage.",
     "themes": [
      "fear words",
      "pirates"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "frit",
@@ -833,7 +2415,8 @@
     "note": "A dialect word from England.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "willies",
@@ -844,7 +2427,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "affright",
@@ -856,7 +2440,8 @@
     "themes": [
      "fear words",
      "old words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pavid",
@@ -868,7 +2453,8 @@
     "themes": [
      "fear words",
      "old words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "skittish",
@@ -880,7 +2466,8 @@
     "themes": [
      "fear words",
      "horses"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fainthearted",
@@ -891,7 +2478,8 @@
     "note": "",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pusillanimous",
@@ -902,7 +2490,8 @@
     "note": "From Latin pusillus, very small, and animus, spirit.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "blue funk",
@@ -913,7 +2502,8 @@
     "note": "Funk meant fear in the 1700s.",
     "themes": [
      "fear words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "phobophobia",
@@ -921,10 +2511,11 @@
     "def": "Fear of being afraid.",
     "ex": "Phobophobia is a fear that feeds on itself.",
     "say": "foh-buh-FOH-bee-uh",
-    "note": "Phobos, the Greek god of fear, also named a moon of Mars.",
+    "note": "Phobos, the Greek god of fear, gave his name to a moon of Mars.",
     "themes": [
      "phobias"
-    ]
+    ],
+    "g": 4
    }
   ]
  },
@@ -935,7 +2526,10 @@
   "Liddell and Scott Greek Lexicon (Greek roots)",
   "Lewis and Short Latin Dictionary (Latin roots)",
   "Webster's Revised Unabridged Dictionary (1913; pavid, affright, timorous)",
-  "Canadian Mental Health Association (what a phobia is)"
+  "Canadian Mental Health Association (what a phobia is)",
+  "Wikipedia (list of phobias and single articles)",
+  "Wiktionary (new -phobia words)",
+  "Wordnik, with the American Heritage and Century dictionaries (second check of new words)"
  ],
- "notes": "Starter has everyday fear and courage words so the list works from kindergarten; -phobia words begin in Stretch. Only 24 of the 80 words are -phobia words, so at most about 30% can be on the Phrontistery Phobias glossary; the rest are our own fear and courage words. Real phobias are serious for the people who have them; teachers may want to talk about kindness before using the list. Hippopotomonstrosesquippedaliophobia is in list 36, so it is not repeated. Xenophobia is kept because it is a useful word for talking about prejudice; its note explains it is not a medical fear. Left out and logged: emetophobia, coprophobia, scatophobia (B, Your call: these are clinical, not crude, but were left out as unpleasant for young children); hemophobia, necrophobia, thanatophobia, taphophobia (G, Removed); erotophobia, gymnophobia, genophobia (S, Removed); dipsophobia, methyphobia, pharmacophobia (D, Removed); homophobia (Your call: a prejudice word best taught separately); coulrophobia, pogonophobia (Your call: could make fun of real people, clowns and bearded men)."
+ "notes": "27 December 2026: every word has a grade by its meaning (g) and the list was about doubled, half of it with everyday words for fear and courage. About 70 of the 266 names on Wikipedia's list of phobias are here, under a third. Real phobias are serious for the people who have them; teachers may want to talk about kindness before using the list. Prejudice words that end in -phobia (xenophobia, homophobia, transphobia, Islamophobia) are in from grade 6 or 7, each with a note that it is a prejudice and not a medical fear; homophobia was waiting for Dave's decision, so this is for Dave to check. Marked as not for the classroom: fears of blood, death, dead bodies, burial, sex, nakedness, medicines and vomiting, and Dutch courage. Left out because two sources could not be found: dipsophobia and methyphobia (alcohol), lachanophobia, ombrophobia, samhainophobia, turophobia. Coprophobia and pogonophobia are left out too. Hippopotomonstrosesquippedaliophobia is in the list of very long words."
 }

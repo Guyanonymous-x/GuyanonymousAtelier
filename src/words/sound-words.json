@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "moo",
@@ -27,7 +28,8 @@
     "themes": [
      "animals",
      "farm"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "quack",
@@ -38,7 +40,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "woof",
@@ -49,7 +52,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "meow",
@@ -60,7 +64,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "oink",
@@ -72,7 +77,8 @@
     "themes": [
      "animals",
      "farm"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "honk",
@@ -83,7 +89,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "beep",
@@ -94,7 +101,8 @@
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "boom",
@@ -103,7 +111,8 @@
     "ex": "Boom! went the fireworks.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "pop",
@@ -112,7 +121,8 @@
     "ex": "The balloon will pop!",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "bang",
@@ -121,7 +131,8 @@
     "ex": "The door shut with a bang.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "splash",
@@ -132,7 +143,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "drip",
@@ -143,7 +155,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ding",
@@ -154,7 +167,8 @@
     "note": "",
     "themes": [
      "bells"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tick-tock",
@@ -165,7 +179,8 @@
     "note": "",
     "themes": [
      "time"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hiss",
@@ -176,7 +191,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "zip",
@@ -185,7 +201,8 @@
     "ex": "Zip! I closed my coat.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "crunch",
@@ -196,7 +213,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "achoo",
@@ -205,7 +223,8 @@
     "ex": "\"Achoo!\" sneezed Grandpa.",
     "say": "uh-CHOO",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "cock-a-doodle-doo",
@@ -217,7 +236,8 @@
     "themes": [
      "animals",
      "farm"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "tinkle",
@@ -226,7 +246,8 @@
     "ex": "The ice tinkles in my glass.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "toot",
@@ -235,7 +256,8 @@
     "ex": "The train toots as it leaves the station.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "burp",
@@ -244,7 +266,777 @@
     "ex": "The baby burps after her bottle.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "baa",
+    "pos": "verb",
+    "def": "The sound a sheep makes.",
+    "ex": "The lambs baa when they want their mother.",
+    "say": "BAH",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "neigh",
+    "pos": "verb",
+    "def": "The sound a horse makes.",
+    "ex": "The horses neigh when they see their hay.",
+    "say": "NAY",
+    "note": "From Old English.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cluck",
+    "pos": "verb",
+    "def": "The sound a hen makes.",
+    "ex": "The hens cluck as they peck at the corn.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tweet",
+    "pos": "noun",
+    "def": "The sound a little bird makes.",
+    "ex": "I woke up to the tweet of a sparrow.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ribbit",
+    "pos": "noun",
+    "def": "The sound a frog makes.",
+    "ex": "\"Ribbit!\" said the frog on the lily pad.",
+    "say": "RIB-it",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "roar",
+    "pos": "verb",
+    "def": "To make a big, deep, loud sound, like a lion.",
+    "ex": "The lion roared, and we jumped.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "growl",
+    "pos": "verb",
+    "def": "To make a low, angry sound, like a dog.",
+    "ex": "Our dog growls at the vacuum cleaner.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bark",
+    "pos": "verb",
+    "def": "The loud, short sound a dog makes.",
+    "ex": "The dogs bark when the doorbell rings.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "gobble",
+    "pos": "noun",
+    "def": "The sound a turkey makes.",
+    "ex": "The turkey gave a loud gobble.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hee-haw",
+    "pos": "noun",
+    "def": "The sound a donkey makes.",
+    "ex": "\"Hee-haw!\" said the donkey, and he would not move.",
+    "say": "HEE-haw",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 0
+   },
+   {
+    "w": "coo",
+    "pos": "verb",
+    "def": "To make a soft, low sound, like a dove or a happy baby.",
+    "ex": "The doves coo on the window sill.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "caw",
+    "pos": "noun",
+    "def": "The loud, rough sound a crow makes.",
+    "ex": "We heard the caw of a crow in the pine.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "peep",
+    "pos": "noun",
+    "def": "The tiny, high sound of a chick.",
+    "ex": "There was a peep, and the egg cracked open.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snore",
+    "pos": "verb",
+    "def": "To breathe loudly while you sleep.",
+    "ex": "Grandpa snores in his big chair.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clap",
+    "pos": "verb",
+    "def": "To hit your hands together with a sound.",
+    "ex": "We clap when the song is over.",
+    "themes": [
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snap",
+    "pos": "noun",
+    "def": "A quick, sharp, breaking sound.",
+    "ex": "The twig broke with a snap.",
+    "g": 0
+   },
+   {
+    "w": "click",
+    "pos": "noun",
+    "def": "A small, sharp sound, like a light switch.",
+    "ex": "The box shut with a click.",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crash",
+    "pos": "noun",
+    "def": "A very loud, breaking sound.",
+    "ex": "The blocks fell down with a crash.",
+    "g": 0
+   },
+   {
+    "w": "zoom",
+    "pos": "verb",
+    "def": "To go by very fast with a loud hum.",
+    "ex": "The race cars zoom around the track.",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "vroom",
+    "pos": "noun",
+    "def": "The sound of an engine getting faster.",
+    "ex": "Vroom! The motorcycle raced away.",
+    "themes": [
+     "machines"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ding-dong",
+    "pos": "noun",
+    "def": "The sound of a doorbell or a big bell.",
+    "ex": "Ding-dong! The pizza is here.",
+    "themes": [
+     "bells"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ting-a-ling",
+    "pos": "noun",
+    "def": "The sound of a very small bell.",
+    "ex": "Ting-a-ling! The ice cream cart is coming.",
+    "say": "TING-uh-LING",
+    "themes": [
+     "bells"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shh",
+    "pos": "interjection",
+    "def": "A sound that asks for quiet.",
+    "ex": "Shh! The baby is asleep.",
+    "g": 0
+   },
+   {
+    "w": "brr",
+    "pos": "interjection",
+    "def": "A sound you make when you are cold.",
+    "ex": "Brr! My mittens are wet.",
+    "say": "BUR",
+    "themes": [
+     "winter"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hum",
+    "pos": "verb",
+    "def": "To sing with your lips closed.",
+    "ex": "I hum while I brush the cat.",
+    "themes": [
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "munch",
+    "pos": "verb",
+    "def": "To chew with a crunching sound.",
+    "ex": "Rabbits munch on carrots and clover.",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ring",
+    "pos": "verb",
+    "def": "To make the clear sound of a bell.",
+    "ex": "The school bell rings at nine.",
+    "themes": [
+     "bells"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yap",
+    "pos": "verb",
+    "def": "To bark in a high, quick way.",
+    "ex": "The little dog yaps at every bus.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sniffle",
+    "pos": "verb",
+    "def": "To breathe in with a wet sound because your nose is running.",
+    "ex": "I sniffle when I have a cold.",
+    "say": "SNIF-ul",
+    "g": 0
+   },
+   {
+    "w": "hiccup",
+    "pos": "noun",
+    "def": "A small jump in your chest that makes a funny gulping sound.",
+    "ex": "My hiccup made everyone laugh.",
+    "say": "HIK-up",
+    "note": "Also spelled hiccough, but said the same way.",
+    "g": 0
+   },
+   {
+    "w": "rat-a-tat-tat",
+    "pos": "noun",
+    "def": "The sound of a drum or of quick knocks.",
+    "ex": "Rat-a-tat-tat went the snare drum.",
+    "say": "RAT-uh-tat-TAT",
+    "themes": [
+     "music"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clip-clop",
+    "pos": "noun",
+    "def": "The sound of a horse's hooves on a road.",
+    "ex": "Clip-clop, clip-clop went the pony.",
+    "themes": [
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flump",
+    "pos": "noun",
+    "def": "A soft, heavy sound, like a pillow falling.",
+    "ex": "She dropped onto the bed with a flump.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 1
+   },
+   {
+    "w": "swish",
+    "pos": "noun",
+    "def": "A soft, quick, brushing sound.",
+    "ex": "The cow's tail went swish at the flies.",
+    "g": 1
+   },
+   {
+    "w": "crinkle",
+    "pos": "verb",
+    "def": "To make the light, dry sound of paper being squeezed.",
+    "ex": "The wrapping paper crinkled as I opened my gift.",
+    "say": "KRING-kul",
+    "g": 1
+   },
+   {
+    "w": "jingle",
+    "pos": "verb",
+    "def": "To make the light, ringing sound of small bells or keys.",
+    "ex": "Bells jingle on the horse's collar.",
+    "say": "JING-gul",
+    "themes": [
+     "bells"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bump",
+    "pos": "noun",
+    "def": "A dull sound of one thing hitting another.",
+    "ex": "The boat touched the dock with a bump.",
+    "g": 0
+   },
+   {
+    "w": "tap",
+    "pos": "noun",
+    "def": "A light, quick knock.",
+    "ex": "There was a tap on the window.",
+    "g": 0
+   },
+   {
+    "w": "squeal",
+    "pos": "verb",
+    "def": "To make a long, high cry.",
+    "ex": "We squealed as the water slide began.",
+    "say": "SKWEEL",
+    "g": 1
+   },
+   {
+    "w": "squawk",
+    "pos": "noun",
+    "def": "A loud, harsh cry, like a parrot's.",
+    "ex": "The parrot gave a squawk and flew off.",
+    "say": "SKWAWK",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cackle",
+    "pos": "verb",
+    "def": "To laugh with a loud, sharp, broken sound.",
+    "ex": "The witch in the play cackled over her pot.",
+    "say": "KAK-ul",
+    "note": "It is also what a hen does after laying an egg.",
+    "themes": [
+     "animals",
+     "laughing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "croak",
+    "pos": "verb",
+    "def": "To make a deep, rough sound, like a frog.",
+    "ex": "Frogs croaked all night by the pond.",
+    "say": "KROHK",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "whimper",
+    "pos": "verb",
+    "def": "To make small, weak, crying sounds.",
+    "ex": "The puppy whimpered until we picked him up.",
+    "say": "WIM-per",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "whisper",
+    "pos": "verb",
+    "def": "To talk with your breath, very softly.",
+    "ex": "We whisper in the library.",
+    "say": "WIS-per",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mumble",
+    "pos": "verb",
+    "def": "To talk in a low, unclear way.",
+    "ex": "He mumbled something with his mouth full.",
+    "say": "MUM-bul",
+    "themes": [
+     "talking"
+    ],
+    "g": 1
+   },
+   {
+    "w": "yowl",
+    "pos": "noun",
+    "def": "A long, loud, unhappy cry.",
+    "ex": "The cat let out a yowl when she fell in the tub.",
+    "say": "YOWL",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bleat",
+    "pos": "verb",
+    "def": "To make the shaky cry of a sheep or goat.",
+    "ex": "A lost kid bleated on the hill.",
+    "say": "BLEET",
+    "note": "A kid here is a baby goat.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bray",
+    "pos": "verb",
+    "def": "To make the loud, harsh cry of a donkey.",
+    "ex": "The donkey brayed for its supper.",
+    "say": "BRAY",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "whinny",
+    "pos": "noun",
+    "def": "A soft, happy neigh.",
+    "ex": "The mare gave a whinny when her foal stood up.",
+    "say": "WIN-ee",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "glug",
+    "pos": "noun",
+    "def": "The sound of liquid pouring from a bottle.",
+    "ex": "The juice came out with a glug, glug, glug.",
+    "themes": [
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gulp",
+    "pos": "noun",
+    "def": "The sound of swallowing a big mouthful.",
+    "ex": "He drank his milk in one gulp.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "chomp",
+    "pos": "verb",
+    "def": "To bite and chew noisily.",
+    "ex": "The pony chomped on an apple.",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "splosh",
+    "pos": "noun",
+    "def": "The sound of a lot of water moving at once.",
+    "ex": "The bucket tipped over with a splosh.",
+    "themes": [
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "drip-drop",
+    "pos": "noun",
+    "def": "The sound of falling water drops.",
+    "ex": "Drip-drop went the rain from the roof.",
+    "themes": [
+     "water"
+    ],
+    "g": 0
+   },
+   {
+    "w": "slosh",
+    "pos": "verb",
+    "def": "To move about with a wet, splashing sound.",
+    "ex": "Water sloshed in my boots.",
+    "themes": [
+     "water"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clickety-clack",
+    "pos": "noun",
+    "def": "The steady sound of a train on its rails.",
+    "ex": "Clickety-clack went the train across the prairie.",
+    "say": "KLIK-ih-tee-KLAK",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clonk",
+    "pos": "noun",
+    "def": "A dull, hollow sound of something hard being hit.",
+    "ex": "His head met the low beam with a clonk.",
+    "g": 1
+   },
+   {
+    "w": "clomp",
+    "pos": "verb",
+    "def": "To walk with heavy, noisy steps.",
+    "ex": "She clomped down the hall in Dad's boots.",
+    "themes": [
+     "walking"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kaboom",
+    "pos": "noun",
+    "def": "A huge exploding sound.",
+    "ex": "Kaboom! The thunder shook the windows.",
+    "say": "kuh-BOOM",
+    "themes": [
+     "weather"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pow",
+    "pos": "interjection",
+    "def": "The comic book sound of a hit.",
+    "ex": "Pow! The superhero broke the wall.",
+    "g": 1
+   },
+   {
+    "w": "zap",
+    "pos": "noun",
+    "def": "The sound of a sudden electric spark.",
+    "ex": "The robot shot out a zap of blue light.",
+    "themes": [
+     "machines"
+    ],
+    "g": 1
+   },
+   {
+    "w": "thunk",
+    "pos": "noun",
+    "def": "A dull, hollow thud.",
+    "ex": "The apple hit the roof with a thunk.",
+    "g": 1
+   },
+   {
+    "w": "scrunch",
+    "pos": "noun",
+    "def": "A crunching, squeezing sound.",
+    "ex": "I heard the scrunch of boots on snow.",
+    "themes": [
+     "winter"
+    ],
+    "g": 1
+   },
+   {
+    "w": "clank",
+    "pos": "noun",
+    "def": "A short, hard sound of metal on metal.",
+    "ex": "The chain fell with a clank.",
+    "themes": [
+     "metal"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chime",
+    "pos": "noun",
+    "def": "A clear, musical ringing sound.",
+    "ex": "The clock's chime told us it was noon.",
+    "themes": [
+     "bells"
+    ],
+    "g": 2
+   },
+   {
+    "w": "strum",
+    "pos": "verb",
+    "def": "To brush your fingers across guitar strings.",
+    "ex": "Uncle Joe strums his guitar by the fire.",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "plunk",
+    "pos": "noun",
+    "def": "A short, dull, twanging sound.",
+    "ex": "The banjo gave a plunk when I touched it.",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "oompah",
+    "pos": "noun",
+    "def": "The deep, bouncing sound of a tuba.",
+    "ex": "The oompah of the brass band made us march.",
+    "say": "OOM-pah",
+    "themes": [
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snicker",
+    "pos": "verb",
+    "def": "To laugh in a quiet, sly way.",
+    "ex": "Two boys snickered behind their books.",
+    "say": "SNIK-er",
+    "themes": [
+     "laughing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snuffle",
+    "pos": "verb",
+    "def": "To breathe or sniff noisily through the nose.",
+    "ex": "A hedgehog snuffled in the leaves.",
+    "say": "SNUF-ul",
+    "note": "From Dutch.",
+    "themes": [
+     "animals"
+    ],
+    "g": 2
+   },
+   {
+    "w": "echo",
+    "pos": "noun",
+    "def": "A sound that comes back to you from a wall or a hill.",
+    "ex": "I called hello, and an echo called back.",
+    "say": "EK-oh",
+    "note": "In Greek myth, Echo was a nymph (a nature spirit) who could only repeat others.",
+    "themes": [
+     "nature",
+     "mythology"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bleep",
+    "pos": "noun",
+    "def": "A short, high sound from an electronic machine.",
+    "ex": "The scanner gave a bleep at each tin.",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "yelp",
+    "pos": "noun",
+    "def": "A short, sharp cry of pain or surprise.",
+    "ex": "The dog gave a yelp when I stepped on his tail.",
+    "note": "From Old English, where it meant to boast.",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "mew",
+    "pos": "noun",
+    "def": "The small, high cry of a kitten or a gull.",
+    "ex": "A mew came from inside the box.",
+    "say": "MYOO",
+    "themes": [
+     "animals"
+    ],
+    "g": 1
+   },
+   {
+    "w": "racket",
+    "pos": "noun",
+    "def": "A loud, annoying noise.",
+    "ex": "Who is making that racket in the garage?",
+    "say": "RAK-it",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "thunderclap",
+    "pos": "noun",
+    "def": "One sudden, loud crash of thunder.",
+    "ex": "A thunderclap sent the cat under the sofa.",
+    "say": "THUN-der-klap",
+    "themes": [
+     "weather"
+    ],
+    "g": 2
    }
   ],
   "stretch": [
@@ -257,7 +1049,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "crackle",
@@ -268,7 +1061,8 @@
     "note": "",
     "themes": [
      "fire"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "clang",
@@ -279,7 +1073,8 @@
     "note": "",
     "themes": [
      "metal"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "clatter",
@@ -290,7 +1085,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "thud",
@@ -299,7 +1095,8 @@
     "ex": "The snow slid off the roof with a thud.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "thump",
@@ -308,7 +1105,8 @@
     "ex": "We heard a thump from upstairs.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "whoosh",
@@ -319,7 +1117,8 @@
     "note": "",
     "themes": [
      "wind"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "rustle",
@@ -330,7 +1129,8 @@
     "note": "",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "splat",
@@ -339,7 +1139,8 @@
     "ex": "The snowball hit the wall with a splat.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "squeak",
@@ -350,7 +1151,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "screech",
@@ -359,7 +1161,8 @@
     "ex": "The owl gave a screech in the dark.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "creak",
@@ -368,7 +1171,8 @@
     "ex": "The stairs creaked as I tiptoed down.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "gurgle",
@@ -379,7 +1183,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "rumble",
@@ -390,7 +1195,8 @@
     "note": "",
     "themes": [
      "weather"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "whirr",
@@ -401,7 +1207,8 @@
     "note": "Also spelled whir.",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "plop",
@@ -412,7 +1219,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "clink",
@@ -421,7 +1229,8 @@
     "ex": "The coins landed in the jar with a clink.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "purr",
@@ -432,7 +1241,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "hoot",
@@ -443,7 +1253,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "howl",
@@ -454,7 +1265,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "chirp",
@@ -465,7 +1277,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "slurp",
@@ -476,7 +1289,8 @@
     "note": "",
     "themes": [
      "kitchen"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "squish",
@@ -485,7 +1299,8 @@
     "ex": "Mud squished between my toes.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "knock",
@@ -494,20 +1309,419 @@
     "ex": "There was a knock at the door.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "trill",
+    "pos": "noun",
+    "def": "A sound that shakes quickly between two notes.",
+    "ex": "The canary ended its song with a trill.",
+    "say": "TRIL",
+    "note": "From Italian.",
+    "themes": [
+     "animals",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rasp",
+    "pos": "verb",
+    "def": "To make a rough, scraping sound.",
+    "ex": "The old gate rasped as we pushed it.",
+    "say": "RASP",
+    "note": "A rasp is also a rough file for wood.",
+    "g": 3
+   },
+   {
+    "w": "peal",
+    "pos": "noun",
+    "def": "A loud, long ringing of bells, or a roll of thunder or laughter.",
+    "ex": "A peal of bells rang out after the wedding.",
+    "say": "PEEL",
+    "themes": [
+     "bells"
+    ],
+    "g": 3
+   },
+   {
+    "w": "toll",
+    "pos": "verb",
+    "def": "To ring slowly and steadily, as a big bell does.",
+    "ex": "The bell tolled at sunset.",
+    "say": "TOHL",
+    "themes": [
+     "bells"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blare",
+    "pos": "verb",
+    "def": "To make a loud, harsh, brassy sound.",
+    "ex": "Trumpets blared as the queen came in.",
+    "say": "BLAIR",
+    "themes": [
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fanfare",
+    "pos": "noun",
+    "def": "A short, loud tune on trumpets to welcome somebody or something important.",
+    "ex": "A fanfare opened the games.",
+    "say": "FAN-fair",
+    "note": "From French.",
+    "themes": [
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "titter",
+    "pos": "verb",
+    "def": "To laugh in a small, nervous way.",
+    "ex": "The class tittered when the teacher's chair squeaked.",
+    "say": "TIT-er",
+    "themes": [
+     "laughing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "guffaw",
+    "pos": "noun",
+    "def": "A big, loud laugh.",
+    "ex": "His guffaw could be heard across the street.",
+    "say": "guh-FAW",
+    "note": "From Scots.",
+    "themes": [
+     "laughing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wheeze",
+    "pos": "verb",
+    "def": "To breathe with a whistling sound because it is hard to get air.",
+    "ex": "The old accordion wheezed like a tired horse.",
+    "say": "WEEZ",
+    "themes": [
+     "health"
+    ],
+    "g": 3
+   },
+   {
+    "w": "splutter",
+    "pos": "verb",
+    "def": "To make short spitting or choking sounds.",
+    "ex": "He spluttered when he swallowed lake water.",
+    "say": "SPLUT-er",
+    "themes": [
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fizzle",
+    "pos": "verb",
+    "def": "To make a weak hiss and die out.",
+    "ex": "The wet sparkler fizzled and went dark.",
+    "say": "FIZ-ul",
+    "themes": [
+     "fire"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nicker",
+    "pos": "verb",
+    "def": "To make a soft, low, breathy neigh.",
+    "ex": "The horse nickered when it smelled the apple.",
+    "say": "NIK-er",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chirr",
+    "pos": "verb",
+    "def": "To make a long, trilling sound, like a grasshopper.",
+    "ex": "Grasshoppers chirred in the dry grass.",
+    "say": "CHUR",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "churr",
+    "pos": "noun",
+    "def": "A deep, whirring bird call.",
+    "ex": "The churr of a nightjar (a bird that hunts at night) filled the dusk.",
+    "say": "CHUR",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "low",
+    "pos": "verb",
+    "def": "To make the deep sound of cattle; to moo.",
+    "ex": "The cattle lowed at the gate.",
+    "say": "LOH",
+    "note": "From Old English.",
+    "themes": [
+     "animals",
+     "farm"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bay",
+    "pos": "verb",
+    "def": "To howl in a long, deep voice, as hounds do.",
+    "ex": "The hounds bayed at the moon.",
+    "say": "BAY",
+    "note": "From old French.",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snarl",
+    "pos": "verb",
+    "def": "To growl and show the teeth.",
+    "ex": "The wolf snarled at the bear.",
+    "say": "SNARL",
+    "themes": [
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "throb",
+    "pos": "verb",
+    "def": "To beat hard and steadily.",
+    "ex": "The drums throbbed through the floor.",
+    "themes": [
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "din",
+    "pos": "noun",
+    "def": "A loud noise that goes on and on.",
+    "ex": "We could not talk over the din of the hammers.",
+    "say": "DIN",
+    "note": "From Old English.",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sonic boom",
+    "pos": "noun",
+    "def": "The bang made by something that flies faster than sound.",
+    "ex": "The jet's sonic boom rattled the windows.",
+    "say": "SON-ik",
+    "note": "From Latin sonus, sound.",
+    "themes": [
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caterwaul",
+    "pos": "verb",
+    "def": "To howl and screech like cats in the night.",
+    "ex": "Two toms caterwauled on the fence.",
+    "say": "KAT-er-wawl",
+    "note": "From the Middle Ages: cat plus an old word for howling.",
+    "themes": [
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "borborygmus",
+    "pos": "noun",
+    "def": "The rumble that an empty stomach makes.",
+    "ex": "A long borborygmus broke the silence of the test.",
+    "say": "bor-buh-RIG-mus",
+    "note": "From Greek, where the word itself sounds like the rumble.",
+    "themes": [
+     "body",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zizz",
+    "pos": "noun",
+    "def": "A light buzzing sound; in Britain, also a short nap.",
+    "ex": "We heard the zizz of a bee in the jar.",
+    "say": "ZIZ",
+    "themes": [
+     "sleep"
+    ],
+    "g": 4
+   },
+   {
+    "w": "whicker",
+    "pos": "verb",
+    "def": "To neigh softly.",
+    "ex": "The foal whickered to its mother.",
+    "say": "WIK-er",
+    "themes": [
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mewl",
+    "pos": "verb",
+    "def": "To cry weakly, like a tiny baby.",
+    "ex": "The newborn mewled in the nurse's arms.",
+    "say": "MYOOL",
+    "note": "Shakespeare has a baby mewling in As You Like It.",
+    "g": 5
+   },
+   {
+    "w": "pule",
+    "pos": "verb",
+    "def": "To whine or cry in a weak voice.",
+    "ex": "The sick child puled all night.",
+    "say": "PYOOL",
+    "note": "In Webster (1913).",
+    "g": 6
+   },
+   {
+    "w": "tarantara",
+    "pos": "noun",
+    "def": "The sound of a trumpet or bugle.",
+    "ex": "Tarantara! The castle gates swung open.",
+    "say": "tuh-ran-tuh-RAH",
+    "note": "The policemen in The Pirates of Penzance (1879) sing it to feel brave.",
+    "themes": [
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "psithurism",
+    "pos": "noun",
+    "def": "The sound of wind in the leaves.",
+    "ex": "The psithurism of the maples sent me to sleep.",
+    "say": "SITH-yur-iz-um",
+    "note": "From a Greek word for whispering. The p is silent.",
+    "themes": [
+     "wind",
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "brontide",
+    "pos": "noun",
+    "def": "A low, far-off rumble like thunder.",
+    "ex": "A brontide shook the calm of the lake.",
+    "say": "BRON-tide",
+    "note": "From Greek bronte, thunder.",
+    "themes": [
+     "weather",
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tattoo",
+    "pos": "noun",
+    "def": "A steady beat on a drum.",
+    "ex": "His fingers beat a tattoo on the desk.",
+    "say": "ta-TOO",
+    "note": "From a Dutch call to shut the taps of the inns at night. The picture on skin is a different word, from Polynesia.",
+    "themes": [
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reverberate",
+    "pos": "verb",
+    "def": "To go on sounding as echoes bounce back and forth.",
+    "ex": "The gong reverberated through the hall.",
+    "say": "rih-VUR-buh-rate",
+    "note": "From a Latin word for beating back.",
+    "themes": [
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "resonant",
+    "pos": "adjective",
+    "def": "Deep, clear and long-lasting in sound.",
+    "ex": "The cello has a resonant voice.",
+    "say": "REZ-uh-nunt",
+    "note": "From Latin for sounding again.",
+    "themes": [
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "resound",
+    "pos": "verb",
+    "def": "To fill a place with sound.",
+    "ex": "The rink resounded with cheers.",
+    "say": "rih-ZOWND",
+    "g": 5
+   },
+   {
+    "w": "raucous",
+    "pos": "adjective",
+    "def": "Rough and noisy.",
+    "ex": "Raucous gulls fought over the fries.",
+    "say": "RAW-kus",
+    "note": "From Latin raucus, hoarse.",
+    "themes": [
+     "noise and fuss"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dulcet",
+    "pos": "adjective",
+    "def": "Sweet and soft to hear.",
+    "ex": "The dulcet notes of a harp came through the door.",
+    "say": "DUL-sit",
+    "note": "From Latin dulcis, sweet.",
+    "themes": [
+     "music"
+    ],
+    "g": 6
    }
   ],
   "expert": [
    {
     "w": "onomatopoeia",
     "pos": "noun",
-    "def": "A word that imitates the sound it names, such as buzz or splash.",
+    "def": "A word that copies the sound it names, such as buzz or splash.",
     "ex": "Comic books are full of onomatopoeia like pow and zap.",
     "say": "on-uh-mat-uh-PEE-uh",
     "note": "From Greek words meaning name-making.",
     "themes": [
      "words about words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "babble",
@@ -518,7 +1732,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "burble",
@@ -529,7 +1744,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "thrum",
@@ -541,7 +1757,8 @@
     "themes": [
      "machines",
      "music"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "twang",
@@ -552,7 +1769,8 @@
     "note": "",
     "themes": [
      "music"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "jangle",
@@ -563,7 +1781,8 @@
     "note": "",
     "themes": [
      "metal"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "rattle",
@@ -572,7 +1791,8 @@
     "ex": "Wind rattled the windows all night.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "patter",
@@ -583,7 +1803,8 @@
     "note": "",
     "themes": [
      "weather"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "plink",
@@ -592,7 +1813,8 @@
     "ex": "Drops of melt fell with a plink into the bucket.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "squelch",
@@ -601,7 +1823,8 @@
     "ex": "Our boots squelched through the spring mud.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "sputter",
@@ -612,7 +1835,8 @@
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "fizz",
@@ -621,7 +1845,8 @@
     "ex": "The ginger ale fizzed in the glass.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "chug",
@@ -632,7 +1857,8 @@
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "clack",
@@ -641,7 +1867,8 @@
     "ex": "We heard the clack of skate guards on the floor.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "warble",
@@ -653,7 +1880,8 @@
     "themes": [
      "animals",
      "music"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "whine",
@@ -664,7 +1892,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "kerplunk",
@@ -675,7 +1904,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "clamour",
@@ -684,7 +1914,8 @@
     "ex": "A clamour rose from the crowd at the parade.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "cacophony",
@@ -695,7 +1926,8 @@
     "note": "From Greek for bad sound.",
     "themes": [
      "music"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "drone",
@@ -707,7 +1939,124 @@
     "themes": [
      "machines",
      "animals"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "sonorous",
+    "pos": "adjective",
+    "def": "Having a deep, full, rich sound.",
+    "ex": "The judge read the names in a sonorous voice.",
+    "say": "SON-er-us",
+    "note": "From Latin sonor, sound.",
+    "themes": [
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "strident",
+    "pos": "adjective",
+    "def": "Loud, harsh and unpleasant.",
+    "ex": "The strident alarm woke the whole street.",
+    "say": "STRY-dunt",
+    "note": "From Latin for creaking.",
+    "g": 7
+   },
+   {
+    "w": "euphony",
+    "pos": "noun",
+    "def": "A pleasing sound, above all in words.",
+    "ex": "The poet chose lull and lily for their euphony.",
+    "say": "YOO-fuh-nee",
+    "note": "From Greek for good sound: the opposite of cacophony.",
+    "themes": [
+     "music",
+     "words about words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mellifluous",
+    "pos": "adjective",
+    "def": "Flowing sweetly and smoothly, like honey.",
+    "ex": "Her mellifluous voice is perfect for audiobooks.",
+    "say": "meh-LIF-loo-us",
+    "note": "From Latin words for honey and flowing.",
+    "themes": [
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stentorian",
+    "pos": "adjective",
+    "def": "Very loud and strong, as a voice may be.",
+    "ex": "The coach's stentorian shout needed no microphone.",
+    "say": "sten-TOR-ee-un",
+    "note": "From Stentor, a herald (messenger) in Homer's Iliad who was as loud as fifty men.",
+    "themes": [
+     "talking",
+     "mythology"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stertorous",
+    "pos": "adjective",
+    "def": "Breathing with a heavy, snoring sound.",
+    "ex": "Stertorous breathing came from the hammock.",
+    "say": "STUR-ter-us",
+    "note": "From a Latin word for snoring.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 7
+   },
+   {
+    "w": "plangent",
+    "pos": "adjective",
+    "def": "Loud, ringing and sad.",
+    "ex": "The plangent call of a loon crossed the lake.",
+    "say": "PLAN-junt",
+    "note": "From a Latin word for beating the breast in sorrow.",
+    "themes": [
+     "music"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sibilant",
+    "pos": "adjective",
+    "def": "Making a hissing s or sh sound.",
+    "ex": "The line about silent snow is full of sibilant words.",
+    "say": "SIB-uh-lunt",
+    "note": "From Latin for hissing.",
+    "themes": [
+     "words about words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "knell",
+    "pos": "noun",
+    "def": "The slow ringing of a bell to mark a death or an end.",
+    "ex": "The church bell rang a knell for the old king.",
+    "say": "NEL",
+    "note": "From Old English.",
+    "themes": [
+     "bells"
+    ],
+    "g": 7
+   },
+   {
+    "w": "keen",
+    "pos": "verb",
+    "def": "To wail aloud in grief for someone who has died.",
+    "ex": "The women keened by the grave.",
+    "say": "KEEN",
+    "note": "From an Irish word for weeping.",
+    "g": 8
    }
   ],
   "treasure": [
@@ -720,7 +2069,8 @@
     "note": "From the Latin word for a whisper or hum.",
     "themes": [
      "nature"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "tintinnabulation",
@@ -731,19 +2081,21 @@
     "note": "Made famous by Edgar Allan Poe's poem \"The Bells\" (1849).",
     "themes": [
      "bells"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "stridulate",
     "pos": "verb",
-    "def": "To make a shrill sound by rubbing body parts together, as crickets do.",
+    "def": "To make a shrill (high and sharp) sound by rubbing body parts together, as crickets do.",
     "ex": "Crickets stridulated in the long grass.",
     "say": "STRID-yuh-layt",
     "note": "",
     "themes": [
      "animals",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ululate",
@@ -754,7 +2106,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sough",
@@ -766,18 +2119,20 @@
     "themes": [
      "wind",
      "nature"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "skirl",
     "pos": "noun",
-    "def": "The high, shrill sound of bagpipes.",
+    "def": "The high, shrill (sharp) sound of bagpipes.",
     "ex": "The skirl of the pipes opened the Highland Games.",
     "say": "SKURL",
     "note": "A Scottish word.",
     "themes": [
      "music"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bombinate",
@@ -788,7 +2143,8 @@
     "note": "From Latin bombus, a buzzing sound. Bombus is also the science name for bumblebees.",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cachinnate",
@@ -799,7 +2155,8 @@
     "note": "",
     "themes": [
      "laughing"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "crepitate",
@@ -808,7 +2165,8 @@
     "ex": "The ice crepitated as it began to melt.",
     "say": "KREP-ih-tayt",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "purl",
@@ -819,7 +2177,8 @@
     "note": "Not the same as the purl stitch in knitting.",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "plash",
@@ -830,7 +2189,8 @@
     "note": "",
     "themes": [
      "water"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "thwack",
@@ -839,7 +2199,8 @@
     "ex": "The ball hit the bat with a thwack.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "tirra-lirra",
@@ -851,18 +2212,20 @@
     "themes": [
      "animals",
      "music"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "clangour",
     "pos": "noun",
-    "def": "A loud, ringing, echoing din.",
+    "def": "A loud, ringing din (a long, unpleasant noise).",
     "ex": "The clangour of the church bells filled the square.",
     "say": "KLANG-er",
     "note": "",
     "themes": [
      "bells"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "brouhaha",
@@ -873,7 +2236,8 @@
     "note": "From French.",
     "themes": [
      "noise and fuss"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hubbub",
@@ -884,7 +2248,8 @@
     "note": "",
     "themes": [
      "noise and fuss"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "susurration",
@@ -893,7 +2258,8 @@
     "ex": "The susurration of the crowd stopped when the curtain rose.",
     "say": "soo-suh-RAY-shun",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "whomp",
@@ -904,7 +2270,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 2
    }
   ]
  },
@@ -912,7 +2279,8 @@
   "Merriam-Webster online",
   "Webster's Revised Unabridged Dictionary (1913)",
   "Oxford English Dictionary (online; susurrus, sough, bombinate, tirra-lirra)",
-  "Collins English Dictionary"
+  "Collins English Dictionary",
+  "Wiktionary and Wordnik (new words)"
  ],
- "notes": "No Phrontistery glossary covers sound words, so overlap is 0. Left out as Your call (harmless, but slang for bodily things): tinkle, toot, burp; borborygmus (stomach rumbling) left out as a medical term. Put back in: tinkle, toot, burp. Dave, 17 Dec 2026: put back in."
+ "notes": "27 December 2026: every word has a grade by its meaning (g) and the list was more than doubled. No Phrontistery glossary covers sound words, so the overlap is 0. Dave, 17 December 2026: tinkle, toot and burp are back in. Borborygmus (a rumbling stomach) is in now: a medical word, but harmless and a favourite of children. No word in this list is about sex, drugs or violence; pow, kaboom and zap are comic book sounds. Crump (the sound of a shell in the First World War) was left out."
 }
