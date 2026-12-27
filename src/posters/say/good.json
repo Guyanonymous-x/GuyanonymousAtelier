@@ -1,0 +1,86 @@
+{
+ "id": "good",
+ "word": "good",
+ "title": "Instead of “good”",
+ "ask": "What makes it good?",
+ "why": "“Good” tells us that you are pleased. It does not say whether the thing is tasty, kind, well made, useful or right.",
+ "groups": [
+  {"name": "It tastes or feels good", "words": [
+   {"w": "cozy", "g": 0, "m": "soft, warm and snug"},
+   {"w": "tasty", "g": 0, "m": "good to eat"},
+   {"w": "delicious", "g": 1, "m": "so tasty that you want more"},
+   {"w": "refreshing", "g": 3, "m": "cools you down or wakes you up"},
+   {"w": "soothing", "g": 4, "m": "calms you, or eases an ache"}
+  ]},
+  {"name": "It is well made", "words": [
+   {"w": "neat", "g": 0, "m": "tidy, with nothing out of place"},
+   {"w": "strong", "g": 0, "m": "does not break or give way easily"},
+   {"w": "careful", "g": 1, "m": "done slowly, with few mistakes"},
+   {"w": "sturdy", "g": 3, "m": "strong enough for rough use"},
+   {"w": "convincing", "g": 5, "m": "gives reasons that people can believe"},
+   {"w": "polished", "g": 5, "m": "worked on until the rough spots are gone"},
+   {"w": "thorough", "g": 5, "m": "nothing important was left out"}
+  ]},
+  {"name": "It is good fun", "words": [
+   {"w": "funny", "g": 0, "m": "makes you laugh"},
+   {"w": "exciting", "g": 1, "m": "you can hardly wait for what comes next"},
+   {"w": "entertaining", "g": 3, "m": "keeps you happily busy from start to end"},
+   {"w": "gripping", "g": 4, "m": "holds you so that you cannot stop reading"},
+   {"w": "memorable", "g": 4, "m": "you will still think of it much later"}
+  ]},
+  {"name": "It helps", "words": [
+   {"w": "helpful", "g": 0, "m": "makes a job easier for someone"},
+   {"w": "healthy", "g": 1, "m": "keeps the body and mind well"},
+   {"w": "useful", "g": 1, "m": "you can do something with it"},
+   {"w": "reliable", "g": 3, "m": "works every time; you can count on it"},
+   {"w": "effective", "g": 5, "m": "does just what it was meant to do"},
+   {"w": "beneficial", "g": 6, "m": "does you good, often over a long time"}
+  ]},
+  {"name": "It is right and fair", "words": [
+   {"w": "kind", "g": 0, "m": "thinks of how others feel"},
+   {"w": "fair", "g": 1, "m": "everyone gets a just share or turn"},
+   {"w": "honest", "g": 1, "m": "tells the truth and does not cheat"},
+   {"w": "generous", "g": 2, "m": "gives more than it has to"},
+   {"w": "noble", "g": 5, "m": "does right, even at a cost"},
+   {"w": "ethical", "g": 8, "m": "fits what we believe is right, not only legal"},
+   {"w": "judicious", "g": 9, "m": "shows wise, balanced judgment"}
+  ]},
+  {"name": "It stands out", "words": [
+   {"w": "great", "g": 0, "m": "much better than just all right"},
+   {"w": "excellent", "g": 2, "m": "of the very best quality"},
+   {"w": "outstanding", "g": 3, "m": "so good that it stands apart from the rest"},
+   {"w": "exceptional", "g": 5, "m": "rare, and far above the usual"},
+   {"w": "exemplary", "g": 6, "m": "so good that others should copy it"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“The soup is good.”", "clear": "“The soup is tasty, with all those little noodles!”", "what": "Now the cook knows what to put in again next time."},
+  {"g": 1, "flat": "“That was a good game.”", "clear": "“That was an exciting game. Nobody knew who would win!”", "what": "Now we know how it felt to watch it."},
+  {"g": 2, "flat": "“She is a good friend.”", "clear": "“She is an honest friend. She tells me the truth, kindly.”", "what": "Now we know what makes her a friend worth having."},
+  {"g": 3, "flat": "“It is a good tent.”", "clear": "“It is a sturdy tent. It stood up to the storm.”", "what": "Now we know that we can trust it in bad weather."},
+  {"g": 4, "flat": "“I read a good book.”", "clear": "“I read a gripping book. I finished it in one night.”", "what": "Now we know what the book does to a reader."},
+  {"g": 5, "flat": "“Good essay!”", "clear": "“Your essay is convincing, because every point has an example.”", "what": "Now the writer knows what worked and can do it again."},
+  {"g": 5, "flat": "“It is a good cough syrup.”", "clear": "“It is an effective cough syrup. My cough was gone by the evening.”", "what": "Now we know that it works, not that it tastes nice."},
+  {"g": 8, "flat": "“Was that a good choice?”", "clear": "“Was that an ethical choice, or only a clever one?”", "what": "Now the question is about right and wrong, not about success."}
+ ],
+ "keep": "“Good” is fine in a greeting (“Good morning!”), for a quick answer, or when a thing is simply as it should be. Then more words would only get in the way.",
+ "try": [
+  {"g": 0, "s": "The blanket is soft and warm, and I am tucked in. This feels ___.", "a": "cozy", "also": ["soothing"]},
+  {"g": 0, "s": "Thank you for sitting with me when I was sad. That was ___ of you.", "a": "kind", "also": ["helpful"]},
+  {"g": 1, "s": "We cut the cake so that every piece is the same size. That is ___.", "a": "fair"},
+  {"g": 1, "s": "A flashlight is ___ when the lights go out.", "a": "useful", "also": ["helpful"]},
+  {"g": 2, "s": "He gave away half of his stickers without being asked. He is ___.", "a": "generous", "also": ["kind"]},
+  {"g": 3, "s": "The old bridge is ___. Heavy trucks have crossed it for sixty years.", "a": "sturdy", "also": ["strong", "reliable"]},
+  {"g": 3, "s": "On the hottest day of the year, a jump into the cold lake was ___.", "a": "refreshing"},
+  {"g": 4, "s": "Her soft, ___ voice helped the baby to fall asleep.", "a": "soothing"},
+  {"g": 4, "s": "That school play was so ___ that Grandpa still talks about it.", "a": "memorable", "also": ["great", "funny", "entertaining", "exciting"]},
+  {"g": 5, "s": "The report is ___: it covers every street, and nothing was forgotten.", "a": "thorough", "also": ["careful"]},
+  {"g": 6, "s": "A walk of half an hour each day is ___ to your heart.", "a": "beneficial", "also": ["helpful"]},
+  {"g": 8, "s": "The test was legal, but the scientists still asked whether it was ___.", "a": "ethical", "also": ["fair"]}
+ ],
+ "talk": [
+  "“Good job!” What could you say instead, so that a classmate knows exactly what went well?",
+  "Can one thing be good in one way and not in another? Try it with a snack, a movie and a rule.",
+  "Look at the last thing you wrote. Circle every “good”. Which one hides the most?"
+ ]
+}

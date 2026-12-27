@@ -1,0 +1,86 @@
+{
+ "id": "big",
+ "word": "big",
+ "title": "Instead of “big”",
+ "ask": "Big in what way?",
+ "why": "“Big” could be tall, wide, heavy or important. One reader pictures a dog, and the next one a mountain.",
+ "groups": [
+  {"name": "Very, very big", "words": [
+   {"w": "giant", "g": 0, "m": "as big as something in a fairy tale"},
+   {"w": "huge", "g": 0, "m": "very big"},
+   {"w": "enormous", "g": 2, "m": "far bigger than you would expect"},
+   {"w": "massive", "g": 3, "m": "big, solid and heavy"},
+   {"w": "colossal", "g": 4, "m": "as big as a giant statue"},
+   {"w": "immense", "g": 4, "m": "so big that it is hard to measure"}
+  ]},
+  {"name": "Tall or high", "words": [
+   {"w": "high", "g": 0, "m": "far up from the ground"},
+   {"w": "tall", "g": 0, "m": "long from bottom to top"},
+   {"w": "towering", "g": 3, "m": "so tall that you lean back to see the top"},
+   {"w": "soaring", "g": 4, "m": "rising up and up, like a bird or a price"},
+   {"w": "lofty", "g": 5, "m": "high up; also said of proud aims and ideas"}
+  ]},
+  {"name": "A lot of room", "words": [
+   {"w": "wide", "g": 0, "m": "far from side to side"},
+   {"w": "deep", "g": 1, "m": "far down to the bottom"},
+   {"w": "roomy", "g": 2, "m": "with space to move about in"},
+   {"w": "spacious", "g": 4, "m": "with generous, open space, as in a hall"},
+   {"w": "vast", "g": 4, "m": "reaching farther than you can see"},
+   {"w": "cavernous", "g": 5, "m": "large, hollow and dark, like a cave"},
+   {"w": "sprawling", "g": 5, "m": "spread out in all directions, without a plan"}
+  ]},
+  {"name": "Heavy or thick", "words": [
+   {"w": "heavy", "g": 0, "m": "hard to lift"},
+   {"w": "thick", "g": 1, "m": "far through from front to back"},
+   {"w": "chunky", "g": 2, "m": "short, thick and solid, or full of lumps"},
+   {"w": "bulky", "g": 3, "m": "takes up much room; awkward to carry"},
+   {"w": "hefty", "g": 3, "m": "solid, with a good weight to it"},
+   {"w": "hulking", "g": 4, "m": "big, heavy and a little scary"}
+  ]},
+  {"name": "A big amount", "words": [
+   {"w": "plenty of", "g": 1, "m": "as much as you need, and more"},
+   {"w": "countless", "g": 3, "m": "too many to count"},
+   {"w": "hearty", "g": 3, "m": "of a meal: big, warm and filling"},
+   {"w": "abundant", "g": 5, "m": "more than enough, as fish in a full river"},
+   {"w": "substantial", "g": 5, "m": "enough to make a real difference"}
+  ]},
+  {"name": "It matters a lot", "words": [
+   {"w": "important", "g": 1, "m": "we should not forget it"},
+   {"w": "serious", "g": 2, "m": "not a joke; it needs care"},
+   {"w": "major", "g": 4, "m": "one of the main ones"},
+   {"w": "significant", "g": 5, "m": "big enough to change something"},
+   {"w": "momentous", "g": 7, "m": "so important that history will remember it"},
+   {"w": "grave", "g": 8, "m": "serious, with real danger or harm"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I saw a big tree.”", "clear": "“I saw a tall tree. It was higher than our house!”", "what": "Now we look up in our minds, and we know how far."},
+  {"g": 1, "flat": "“I have a big question.”", "clear": "“I have an important question. Who picks me up today?”", "what": "Now the grown-up knows that it cannot wait."},
+  {"g": 2, "flat": "“We have a big car.”", "clear": "“We have a roomy car. Seven of us fit in it.”", "what": "Now we know about the space inside, not only the outside."},
+  {"g": 3, "flat": "“The box is big.”", "clear": "“The box is bulky. It is light, but I can’t see over it.”", "what": "Now we know what the trouble is: its shape, not its weight."},
+  {"g": 4, "flat": "“The prairie is big.”", "clear": "“The prairie is vast. You can see a storm an hour before it comes.”", "what": "Now we feel how far the land goes on."},
+  {"g": 5, "flat": "“A big number of people voted.”", "clear": "“A substantial number of people voted, nearly seven in ten.”", "what": "Now we know that it is enough to matter, and how much it is."},
+  {"g": 5, "flat": "“Moving away was a big thing for her.”", "clear": "“Moving away was significant for her. She had to learn a new language.”", "what": "Now we know that it changed her life, and how."},
+  {"g": 8, "flat": "“The leaders made a big mistake.”", "clear": "“The leaders made a grave mistake. They ignored the flood warnings.”", "what": "Now we know that people were in danger because of it."}
+ ],
+ "keep": "“Big” is right when size is all that counts (“the big spoon”) and when we talk with small children. “My big brother” only means that he is older.",
+ "try": [
+  {"g": 0, "s": "The giraffe is so ___ that it can eat from the treetops.", "a": "tall", "also": ["huge"]},
+  {"g": 0, "s": "I can’t lift this bag of sand. It is too ___.", "a": "heavy"},
+  {"g": 1, "s": "The river is so ___ that we can hardly see the other side.", "a": "wide", "also": ["vast", "huge"]},
+  {"g": 1, "s": "There is no hurry. We have ___ time.", "a": "plenty of"},
+  {"g": 2, "s": "Always put on your helmet. A head injury is ___.", "a": "serious", "also": ["grave"]},
+  {"g": 3, "s": "We looked up at ___ stars. Nobody could ever number them all.", "a": "countless"},
+  {"g": 3, "s": "After a day on skis we ate a ___ stew with bread.", "a": "hearty", "also": ["chunky", "thick"]},
+  {"g": 4, "s": "The new library is ___: forty people can sit there without bumping elbows.", "a": "spacious", "also": ["roomy", "huge"]},
+  {"g": 4, "s": "The town has sixty small streets but only two ___ roads.", "a": "major", "also": ["wide", "important"]},
+  {"g": 5, "s": "Without any plan, the town grew into a ___ maze of streets and malls.", "a": "sprawling", "also": ["vast", "huge", "giant", "massive"]},
+  {"g": 5, "s": "Their steps echoed in the dark, ___ hall.", "a": "cavernous", "also": ["huge", "vast", "massive", "enormous", "immense", "spacious"]},
+  {"g": 7, "s": "The day women won the vote was a ___ day in history.", "a": "momentous", "also": ["significant", "major"]}
+ ],
+ "talk": [
+  "Line up big, huge and colossal with three more size words, from the smallest to the largest. Does everyone agree?",
+  "You are an ant on your own desk. Describe the ruler, the eraser and the water bottle.",
+  "“A big help”, “a big mistake”, “a big deal”: what does “big” mean each time?"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "happy",
+ "word": "happy",
+ "title": "Instead of “happy”",
+ "ask": "What kind of happy is it?",
+ "why": "“Happy” can be a quiet smile or a jump in the air. The right word shows how strong the feeling is and where it comes from.",
+ "groups": [
+  {"name": "Quietly happy", "words": [
+   {"w": "calm", "g": 0, "m": "still inside, with no worries"},
+   {"w": "cozy", "g": 0, "m": "warm, safe and snug"},
+   {"w": "peaceful", "g": 2, "m": "quiet inside; nothing pulls at me"},
+   {"w": "content", "g": 3, "m": "I have enough, and nothing is missing"},
+   {"w": "satisfied", "g": 3, "m": "pleased that a thing turned out well"},
+   {"w": "serene", "g": 5, "m": "deeply calm, like a still lake"}
+  ]},
+  {"name": "Bright and bubbly", "words": [
+   {"w": "giggly", "g": 0, "m": "laughing at every little thing"},
+   {"w": "glad", "g": 0, "m": "pleased about something"},
+   {"w": "playful", "g": 0, "m": "full of fun and little tricks"},
+   {"w": "cheerful", "g": 1, "m": "happy, and everyone can see it"},
+   {"w": "amused", "g": 3, "m": "something strikes me as funny"},
+   {"w": "lighthearted", "g": 4, "m": "free of worries, and not too serious"},
+   {"w": "jovial", "g": 6, "m": "big-hearted, friendly and full of jokes"}
+  ]},
+  {"name": "Bursting with joy", "words": [
+   {"w": "excited", "g": 0, "m": "so happy about it that I can hardly wait"},
+   {"w": "joyful", "g": 1, "m": "full of joy, inside and out"},
+   {"w": "delighted", "g": 2, "m": "very pleased, often by a surprise"},
+   {"w": "thrilled", "g": 2, "m": "so excited that it tingles"},
+   {"w": "overjoyed", "g": 3, "m": "so happy that it spills over"},
+   {"w": "elated", "g": 5, "m": "lifted up by good news or a success"},
+   {"w": "jubilant", "g": 5, "m": "cheering out loud after a win"},
+   {"w": "euphoric", "g": 7, "m": "in a great rush of joy that soon passes"}
+  ]},
+  {"name": "Happy with myself", "words": [
+   {"w": "proud", "g": 0, "m": "glad about what I did, or what we did"},
+   {"w": "confident", "g": 3, "m": "sure that I can do it"},
+   {"w": "triumphant", "g": 4, "m": "proud after winning or beating a hard task"},
+   {"w": "smug", "g": 5, "m": "too pleased with oneself"},
+   {"w": "fulfilled", "g": 7, "m": "what I do gives my life meaning"},
+   {"w": "vindicated", "g": 8, "m": "proved right after people had doubted me"}
+  ]},
+  {"name": "Happy because of others", "words": [
+   {"w": "loved", "g": 0, "m": "someone cares about me very much"},
+   {"w": "thankful", "g": 1, "m": "glad of what someone did for me"},
+   {"w": "included", "g": 2, "m": "part of the group, not left out"},
+   {"w": "grateful", "g": 3, "m": "deeply thankful; I will not forget it"},
+   {"w": "touched", "g": 4, "m": "moved in the heart by a kind act"}
+  ]},
+  {"name": "When a worry ends", "words": [
+   {"w": "safe", "g": 0, "m": "nothing can hurt me here"},
+   {"w": "comforted", "g": 2, "m": "someone helped me to feel better"},
+   {"w": "hopeful", "g": 3, "m": "I think that it may turn out well"},
+   {"w": "relieved", "g": 3, "m": "the worry is gone, and I can breathe again"},
+   {"w": "reassured", "g": 4, "m": "someone’s words took my doubts away"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I am happy.”", "clear": "“I am proud. I tied my own shoes!”", "what": "Now we know what the smile is about."},
+  {"g": 1, "flat": "“He was happy after school.”", "clear": "“He was cheerful after school and whistled all the way home.”", "what": "Now we can see and hear his good mood."},
+  {"g": 2, "flat": "“She was happy about the gift.”", "clear": "“She was delighted. It was the very book she had wished for!”", "what": "Now we know that it was a great surprise."},
+  {"g": 3, "flat": "“I’m happy that the test is over.”", "clear": "“I’m relieved that the test is over. I hardly slept last night.”", "what": "Now we know that there was a worry first."},
+  {"g": 3, "flat": "“Grandpa is happy in his garden.”", "clear": "“Grandpa is content in his garden. He does not wish to be anywhere else.”", "what": "Now we know that it is a quiet, lasting kind of happy."},
+  {"g": 5, "flat": "“The fans were happy.”", "clear": "“The jubilant fans sang in the streets until midnight.”", "what": "Now we can hear how strong the feeling was."},
+  {"g": 5, "flat": "“He was happy that he was right.”", "clear": "“He was smug about being right, and told everyone twice.”", "what": "Now we know that his happiness was hard on the others."},
+  {"g": 7, "flat": "“She is happy with her work as a nurse.”", "clear": "“She feels fulfilled by her work as a nurse, even after a hard night.”", "what": "Now we know that the work gives her life meaning; it is not always fun."}
+ ],
+ "keep": "“Happy” is just right in a wish (“Happy birthday!”), and when you do not want to say more about a feeling. That choice is yours.",
+ "try": [
+  {"g": 0, "s": "I painted this all by myself, and it is on the wall! I am so ___.", "a": "proud"},
+  {"g": 0, "s": "Tomorrow we go to the zoo! I am so ___ that I can’t sleep.", "a": "excited", "also": ["thrilled"]},
+  {"g": 1, "s": "My neighbour found my lost mitten. I am ___ to her.", "a": "thankful", "also": ["grateful"]},
+  {"g": 2, "s": "On my first day they made room for me in their game. I was not left out. I felt ___.", "a": "included"},
+  {"g": 3, "s": "The doctor says that my arm is not broken after all. I am so ___!", "a": "relieved", "also": ["glad", "thankful", "grateful"]},
+  {"g": 3, "s": "Dad did not laugh out loud at the clown, but his mouth twitched. He was ___.", "a": "amused"},
+  {"g": 3, "s": "I have practised every day, so I am ___ that I can do it.", "a": "confident"},
+  {"g": 4, "s": "The coach had tears in her eyes. She was ___ that the whole team had come to visit her.", "a": "touched", "also": ["grateful", "overjoyed", "thankful"]},
+  {"g": 5, "s": "She floated on her back, watched the clouds and felt ___.", "a": "serene", "also": ["peaceful", "calm", "content"]},
+  {"g": 5, "s": "“I told you so,” he said with a ___ smile. Nobody smiled back.", "a": "smug", "also": ["triumphant", "satisfied"]},
+  {"g": 6, "s": "Our ___ uncle greets everyone with a hug and a joke.", "a": "jovial", "also": ["cheerful", "playful", "lighthearted"]},
+  {"g": 7, "s": "For an hour after the win we were ___. Then we noticed how tired we were.", "a": "euphoric", "also": ["jubilant", "elated", "overjoyed", "thrilled"]}
+ ],
+ "talk": [
+  "Put content, cheerful, delighted and elated in order, from the quietest to the strongest. Would everyone choose the same order?",
+  "Find a happy moment in a story. Which clue tells you what kind of happy it is?",
+  "Can a person be happy and sad at once? Think of an example from a book, a film or life."
+ ]
+}

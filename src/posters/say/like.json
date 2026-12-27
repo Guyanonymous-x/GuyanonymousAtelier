@@ -1,0 +1,88 @@
+{
+ "id": "like",
+ "word": "like",
+ "title": "Instead of “like”",
+ "ask": "What do you really mean?",
+ "why": "“Like” has many jobs. It fills a gap while we think, it compares, it guesses at a number, and it says that we enjoy something. Which one is it this time?",
+ "groups": [
+  {"name": "I enjoy it", "words": [
+   {"w": "love", "g": 0, "m": "I like it very, very much"},
+   {"w": "enjoy", "g": 1, "m": "it gives me a good time"},
+   {"w": "can’t get enough of", "g": 2, "m": "I always want more of it"},
+   {"w": "am a fan of", "g": 2, "m": "I follow it and cheer for it"},
+   {"w": "prefer", "g": 4, "m": "I would choose it over the other one"},
+   {"w": "appreciate", "g": 4, "m": "I see its worth and I am thankful for it"},
+   {"w": "savour", "g": 5, "m": "I enjoy it slowly, to make it last"}
+  ]},
+  {"name": "I care about them", "words": [
+   {"w": "care about", "g": 1, "m": "it matters to me how they are"},
+   {"w": "get along with", "g": 2, "m": "we are easy and friendly together"},
+   {"w": "am fond of", "g": 3, "m": "I have a warm, quiet liking for them"},
+   {"w": "adore", "g": 3, "m": "I love them with my whole heart"},
+   {"w": "admire", "g": 3, "m": "I look up to them for what they do"},
+   {"w": "respect", "g": 3, "m": "I take them seriously, even when we disagree"},
+   {"w": "cherish", "g": 5, "m": "I hold them dear and look after them"}
+  ]},
+  {"name": "They are alike", "words": [
+   {"w": "the same as", "g": 0, "m": "there is no difference"},
+   {"w": "reminds me of", "g": 2, "m": "it brings the other thing to my mind"},
+   {"w": "similar to", "g": 3, "m": "the same in some ways, but not in all"},
+   {"w": "as if", "g": 3, "m": "it seems so, but it is not really so"},
+   {"w": "resembles", "g": 4, "m": "it looks like the other, or nearly"},
+   {"w": "comparable to", "g": 7, "m": "close enough to be judged side by side"},
+   {"w": "analogous to", "g": 9, "m": "alike in how it works, not in how it looks"}
+  ]},
+  {"name": "Here are examples", "words": [
+   {"w": "for example", "g": 2, "m": "here comes one that shows what I mean"},
+   {"w": "such as", "g": 3, "m": "these are some of them, not all"},
+   {"w": "for instance", "g": 4, "m": "here is one case out of many"},
+   {"w": "including", "g": 4, "m": "these belong to it too"},
+   {"w": "especially", "g": 4, "m": "this one more than the rest"}
+  ]},
+  {"name": "About how much", "words": [
+   {"w": "about", "g": 1, "m": "close to that number"},
+   {"w": "almost", "g": 1, "m": "a little less than that"},
+   {"w": "at least", "g": 2, "m": "that many or more"},
+   {"w": "around", "g": 2, "m": "near that number or that time"},
+   {"w": "roughly", "g": 4, "m": "a quick guess, not measured"},
+   {"w": "approximately", "g": 5, "m": "close to the exact number; good for reports"}
+  ]},
+  {"name": "Instead of a filler", "words": [
+   {"w": "said", "g": 0, "m": "for words that someone spoke out loud"},
+   {"w": "thought", "g": 1, "m": "for words that stayed in my head"},
+   {"w": "a pause", "g": 1, "m": "a quiet breath; listeners hardly notice it"},
+   {"w": "let me think", "g": 1, "m": "I need a moment, so please wait"},
+   {"w": "what I mean is", "g": 3, "m": "I am going to say it more clearly"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I like my grandma.”", "clear": "“I love my grandma.”", "what": "Now she knows how big the feeling is."},
+  {"g": 1, "flat": "“It was, like, huge!”", "clear": "“It was huge!”", "what": "Nothing is lost, and the sentence is stronger."},
+  {"g": 2, "flat": "“She was like, ‘Wait for me.’”", "clear": "“She said, ‘Wait for me.’”", "what": "Now we know that she spoke these words and did not only think them."},
+  {"g": 2, "flat": "“There were like twenty geese.”", "clear": "“There were about twenty geese.”", "what": "Now we know that twenty is a careful guess."},
+  {"g": 3, "flat": "“I like her.”", "clear": "“I admire her, because she never gives up.”", "what": "Now we know what kind of liking it is, and the reason for it."},
+  {"g": 4, "flat": "“Bring stuff like water and a hat.”", "clear": "“Bring what you need in the sun, such as water and a hat.”", "what": "Now we can think of more things that belong on the list."},
+  {"g": 4, "flat": "“I like tea.”", "clear": "“I prefer tea to coffee in the evening.”", "what": "Now it is a choice, and we know between what and when."},
+  {"g": 7, "flat": "“The two novels are like each other.”", "clear": "“The first novel resembles the second in its plot, but not in its mood.”", "what": "Now the reader knows where they are alike, and where they are not."}
+ ],
+ "keep": "Keep “like” to compare (“it shone like glass”) or for a simple liking. Among friends a spoken “like” is normal: it holds our turn while we think.",
+ "try": [
+  {"g": 0, "s": "“Good morning, everyone,” the bus driver ___.", "a": "said"},
+  {"g": 1, "s": "It is ___ time for bed. You have five more minutes.", "a": "almost", "also": ["nearly"]},
+  {"g": 1, "s": "Your boots are ___ mine: red, with a white star.", "a": "the same as", "also": ["similar to"]},
+  {"g": 2, "s": "That song ___ last summer. We sang it in the car every day.", "a": "reminds me of"},
+  {"g": 2, "s": "You must be ___ 120 cm tall for this ride. Taller is fine too.", "a": "at least"},
+  {"g": 2, "s": "“___,” said Ravi, and we waited until he had his answer.", "a": "Let me think"},
+  {"g": 3, "s": "We saw many birds, ___ jays, crows and gulls.", "a": "such as", "also": ["including", "for example", "for instance"]},
+  {"g": 3, "s": "I do not agree with our neighbour, but I ___ him: I listen and take his ideas seriously.", "a": "respect"},
+  {"g": 4, "s": "Of the two jackets I ___ the green one, because it has deeper pockets.", "a": "prefer"},
+  {"g": 4, "s": "He tiptoed ___ the floor were made of eggshells.", "a": "as if", "also": ["as though"]},
+  {"g": 5, "s": "Do not gulp that chocolate. Let it melt slowly and ___ it.", "a": "savour", "also": ["enjoy", "appreciate"]},
+  {"g": 9, "s": "A city’s roads are ___ the veins in a body: they look nothing alike, but both carry things where they are needed.", "a": "analogous to", "also": ["comparable to", "similar to"]}
+ ],
+ "talk": [
+  "Tell a partner about your weekend for one minute. When you feel a “like” coming, take one quiet breath instead. How does it sound?",
+  "Name five things or people you like. Find a different word for each: do you enjoy it, admire it, prefer it?",
+  "When is a spoken “like” useful, and when could it get in the way of what you want to say?"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "small",
+ "word": "small",
+ "title": "Instead of “small”",
+ "ask": "Small in what way?",
+ "why": "“Small” may mean short, thin, light, weak or hardly important. A small room, a small child and a small problem are not small in the same way.",
+ "groups": [
+  {"name": "Very, very small", "words": [
+   {"w": "tiny", "g": 0, "m": "very small"},
+   {"w": "wee", "g": 0, "m": "a warm, friendly word for tiny, from Scotland"},
+   {"w": "miniature", "g": 2, "m": "a small copy of something large"},
+   {"w": "microscopic", "g": 4, "m": "too small to see without a microscope"},
+   {"w": "minuscule", "g": 5, "m": "far smaller than you would expect"},
+   {"w": "minute", "g": 5, "m": "(say my-NEWT) so small you must look closely"}
+  ]},
+  {"name": "Short or thin", "words": [
+   {"w": "short", "g": 0, "m": "not long, or not tall"},
+   {"w": "thin", "g": 0, "m": "not thick; little from front to back"},
+   {"w": "narrow", "g": 2, "m": "not wide, so it is hard to pass through"},
+   {"w": "shallow", "g": 3, "m": "not deep"},
+   {"w": "slim", "g": 3, "m": "thin in a graceful way; also: a slim chance"}
+  ]},
+  {"name": "Not much room", "words": [
+   {"w": "pocket-sized", "g": 2, "m": "small enough to carry in a pocket"},
+   {"w": "snug", "g": 2, "m": "small, warm and just right"},
+   {"w": "tight", "g": 2, "m": "with no room left over"},
+   {"w": "compact", "g": 4, "m": "small because everything fits together well"},
+   {"w": "cramped", "g": 4, "m": "too small to move about in"}
+  ]},
+  {"name": "Only a little", "words": [
+   {"w": "a few", "g": 1, "m": "three or four, not many"},
+   {"w": "a pinch of", "g": 2, "m": "as much as two fingers can hold"},
+   {"w": "scarce", "g": 4, "m": "hard to find, because there is so little"},
+   {"w": "meagre", "g": 5, "m": "too little to live on or be glad about"},
+   {"w": "modest", "g": 5, "m": "not large, and not showing off"},
+   {"w": "scant", "g": 6, "m": "hardly any, or less than is needed"},
+   {"w": "nominal", "g": 9, "m": "so low that it only stands for a real price"}
+  ]},
+  {"name": "Young or delicate", "words": [
+   {"w": "light", "g": 0, "m": "easy to lift"},
+   {"w": "little", "g": 0, "m": "small, and often young or dear to us"},
+   {"w": "young", "g": 0, "m": "not old yet; still growing"},
+   {"w": "dainty", "g": 3, "m": "small, pretty and finely made"},
+   {"w": "delicate", "g": 4, "m": "fine and easily broken"},
+   {"w": "frail", "g": 5, "m": "weak and easily hurt, by age or illness"}
+  ]},
+  {"name": "Not a big matter", "words": [
+   {"w": "quick", "g": 0, "m": "takes only a moment"},
+   {"w": "unimportant", "g": 2, "m": "it does not matter much"},
+   {"w": "minor", "g": 4, "m": "not serious; there are bigger ones"},
+   {"w": "petty", "g": 6, "m": "too small to be worth a quarrel"},
+   {"w": "trivial", "g": 6, "m": "hardly worth a thought"},
+   {"w": "negligible", "g": 8, "m": "so small that you can leave it out"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I saw a small bug.”", "clear": "“I saw a tiny bug. It was like a dot!”", "what": "Now we know that it was easy to miss."},
+  {"g": 1, "flat": "“I have a small job for you.”", "clear": "“I have a quick job for you. Please shut the gate.”", "what": "Now we know that it will not take long."},
+  {"g": 2, "flat": "“Add a small amount of salt.”", "clear": "“Add a pinch of salt.”", "what": "Now the cook can measure it with two fingers."},
+  {"g": 4, "flat": "“The tent is small.”", "clear": "“The tent is cramped. We can’t all lie down.”", "what": "Now we hear that its size is a problem."},
+  {"g": 4, "flat": "“The tent is small.”", "clear": "“The tent is compact. It fits into my backpack.”", "what": "It is the same tent, but now its size is good news."},
+  {"g": 4, "flat": "“There was a small accident.”", "clear": "“There was a minor accident. Nobody was hurt.”", "what": "Now we know that we do not have to worry."},
+  {"g": 5, "flat": "“The workers got small pay.”", "clear": "“The workers got meagre pay, too little to feed a family.”", "what": "Now we see what the number means for their lives."},
+  {"g": 8, "flat": "“There is a small difference between the results.”", "clear": "“The difference between the results is negligible: two votes in a million.”", "what": "Now we know that it changes nothing."}
+ ],
+ "keep": "“Small” is best when only size counts, as with shirts or cups. It is also neutral: “a small dog” tells the size and does not make fun of the dog.",
+ "try": [
+  {"g": 0, "s": "A feather is so ___ that I can blow it across the room.", "a": "light", "also": ["tiny"]},
+  {"g": 0, "s": "I have sharpened my pencil so often that it is very ___ now.", "a": "short", "also": ["little", "tiny"]},
+  {"g": 1, "s": "Most of the class is at home with a cold. Only ___ children are here.", "a": "a few"},
+  {"g": 2, "s": "The path is so ___ that we must walk one behind the other.", "a": "narrow", "also": ["tight"]},
+  {"g": 2, "s": "In the dollhouse is a ___ stove. It looks like ours, but it is as big as my thumb.", "a": "miniature", "also": ["tiny", "wee", "little", "minuscule", "minute"]},
+  {"g": 3, "s": "You can stand in this end of the pool. The water is ___.", "a": "shallow"},
+  {"g": 4, "s": "Most germs are ___. You need a strong lens to see them.", "a": "microscopic", "also": ["tiny", "minute", "minuscule"]},
+  {"g": 4, "s": "Water was ___ that summer, so nobody was allowed to wash a car.", "a": "scarce", "also": ["scant"]},
+  {"g": 4, "s": "Do not touch the butterfly’s wings. They are very ___ and tear easily.", "a": "delicate", "also": ["thin", "frail"]},
+  {"g": 5, "s": "She had a ___ wish: a dry room and a bed of her own.", "a": "modest", "also": ["little"]},
+  {"g": 6, "s": "Do not end a friendship over a ___ quarrel about who sat where.", "a": "petty", "also": ["trivial", "minor", "little"]},
+  {"g": 8, "s": "One drop of ink has a ___ effect on a whole lake.", "a": "negligible", "also": ["minuscule", "tiny", "minute", "minor"]}
+ ],
+ "talk": [
+  "The ad for a house says “snug”. The visitor says “cramped”. It is the same house: who is right?",
+  "Look closely at a seed or a crumb. Describe it in three sentences without “small” or “little”.",
+  "When does “only a small mistake” stop being small?"
+ ]
+}

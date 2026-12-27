@@ -1,0 +1,81 @@
+{
+ "id": "scared",
+ "word": "scared",
+ "title": "Instead of “scared”",
+ "ask": "What kind of fear is it?",
+ "why": "“Scared” does not tell us how strong the fear is, or whether something jumped out at you a moment ago or has been on your mind for days.",
+ "groups": [
+  {"name": "A little afraid", "words": [
+   {"w": "jumpy", "g": 2, "m": "you start at every little sound"},
+   {"w": "nervous", "g": 2, "m": "with butterflies in the stomach"},
+   {"w": "timid", "g": 2, "m": "easily frightened, and quiet about it"},
+   {"w": "uneasy", "g": 3, "m": "something does not feel right"},
+   {"w": "hesitant", "g": 4, "m": "not sure, so you wait"},
+   {"w": "wary", "g": 5, "m": "careful, because it could be dangerous"}
+  ]},
+  {"name": "Very afraid", "words": [
+   {"w": "afraid", "g": 0, "m": "thinking that something may hurt you"},
+   {"w": "frightened", "g": 1, "m": "suddenly or strongly afraid"},
+   {"w": "terrified", "g": 2, "m": "as afraid as you can be"},
+   {"w": "panicky", "g": 3, "m": "too afraid to think clearly"},
+   {"w": "horrified", "g": 4, "m": "afraid and shocked by what you see"},
+   {"w": "petrified", "g": 4, "m": "too afraid to move, as if turned to stone"}
+  ]},
+  {"name": "All of a sudden", "words": [
+   {"w": "surprised", "g": 0, "m": "you did not expect it; it may be nice"},
+   {"w": "startled", "g": 2, "m": "one quick jump, and then it is over"},
+   {"w": "alarmed", "g": 3, "m": "suddenly aware of a danger"},
+   {"w": "shocked", "g": 3, "m": "hit by something bad and unexpected"},
+   {"w": "spooked", "g": 3, "m": "scared by something strange, as horses are"},
+   {"w": "aghast", "g": 7, "m": "speechless with shock"}
+  ]},
+  {"name": "Worried about later", "words": [
+   {"w": "unsure", "g": 1, "m": "you do not know what will happen, or what to do"},
+   {"w": "worried", "g": 1, "m": "you keep thinking that it may go wrong"},
+   {"w": "anxious", "g": 3, "m": "worried and tense, often for a long time"},
+   {"w": "concerned", "g": 4, "m": "worried because you care"},
+   {"w": "dreading", "g": 5, "m": "wishing that the day would never come"},
+   {"w": "apprehensive", "g": 6, "m": "uneasy about something that is coming"}
+  ]},
+  {"name": "Because of people", "words": [
+   {"w": "shy", "g": 0, "m": "not ready to talk to new people yet"},
+   {"w": "unsafe", "g": 1, "m": "I need a grown-up I trust, now"},
+   {"w": "embarrassed", "g": 2, "m": "I wish that nobody had seen it"},
+   {"w": "threatened", "g": 4, "m": "someone wants to hurt me"},
+   {"w": "intimidated", "g": 5, "m": "made to feel small by someone strong or loud"},
+   {"w": "self-conscious", "g": 5, "m": "feeling that everyone is looking at me"},
+   {"w": "insecure", "g": 6, "m": "not sure that I am good enough"},
+   {"w": "vulnerable", "g": 7, "m": "open to being hurt"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I’m scared of her.”", "clear": "“I’m shy. I do not know her yet.”", "what": "Now we know that she did nothing wrong. It only takes time."},
+  {"g": 1, "flat": "“I’m scared of those big kids.”", "clear": "“I feel unsafe. Those big kids follow me home.”", "what": "Now a grown-up knows that it is time to act."},
+  {"g": 2, "flat": "“The balloon scared me.”", "clear": "“The balloon startled me when it popped.”", "what": "Now we know that it was one quick jump, not a long fear."},
+  {"g": 2, "flat": "“I’m scared about the play.”", "clear": "“I’m nervous about the play. There are butterflies in my stomach.”", "what": "Now we know that it is the kind of fear that comes before something exciting."},
+  {"g": 4, "flat": "“He was scared on the ladder.”", "clear": "“He was petrified on the ladder and could not move up or down.”", "what": "Now we see how strong it was, and why he needed help."},
+  {"g": 5, "flat": "“I’m scared of Monday.”", "clear": "“I’m dreading Monday. I have to give my speech.”", "what": "Now we know that the fear is about one thing that is still to come."},
+  {"g": 5, "flat": "“The new player was scared of the captain.”", "clear": "“The new player was intimidated by the captain’s sharp voice.”", "what": "Now we know what made him feel small."},
+  {"g": 6, "flat": "“The family was scared about the move.”", "clear": "“The family was apprehensive about the move. They knew nobody in the new town.”", "what": "Now it is a quiet worry about the unknown, not a fright."}
+ ],
+ "keep": "In danger the short word wins: “I’m scared, help me!” Everyone understands it at once. Saying it takes courage, at any age.",
+ "try": [
+  {"g": 0, "s": "The box went pop, and out came a paper frog! I was ___, and then I laughed.", "a": "surprised", "also": ["startled"]},
+  {"g": 1, "s": "There are two doors, and I do not know which one is ours. I am ___.", "a": "unsure"},
+  {"g": 1, "s": "Grandma has to stay in the hospital. We are ___ about her.", "a": "worried", "also": ["anxious", "concerned"]},
+  {"g": 2, "s": "I put my shirt on inside out, and everybody saw it. I was ___.", "a": "embarrassed"},
+  {"g": 2, "s": "The cat was ___ by a loud clap, but a minute later it slept again.", "a": "startled", "also": ["frightened", "spooked", "alarmed", "surprised"]},
+  {"g": 3, "s": "The house was quiet, too quiet. Nothing had happened, but she felt ___.", "a": "uneasy", "also": ["nervous", "anxious", "jumpy", "worried"]},
+  {"g": 3, "s": "A white bag blew across the field, and the ___ horses ran off.", "a": "spooked", "also": ["frightened", "startled", "alarmed", "terrified", "panicky"]},
+  {"g": 4, "s": "She was ___ to answer, because she was not quite sure that she was right.", "a": "hesitant", "also": ["afraid", "nervous"]},
+  {"g": 5, "s": "Since a dog bit him, he has been ___ of every dog, and keeps his distance.", "a": "wary", "also": ["afraid", "frightened", "terrified"]},
+  {"g": 5, "s": "With my new haircut and all eyes on me, I felt ___.", "a": "self-conscious", "also": ["embarrassed", "shy", "nervous", "insecure"]},
+  {"g": 6, "s": "As the day of the operation came closer, he grew more and more ___.", "a": "apprehensive", "also": ["nervous", "anxious", "worried", "uneasy"]},
+  {"g": 7, "s": "The crowd stood ___ as the old library went up in flames.", "a": "aghast", "also": ["horrified", "shocked", "petrified"]}
+ ],
+ "talk": [
+  "Nervous and excited can feel almost the same in the body. How can you tell which one it is?",
+  "There is a noise in the night. Tell it three times: with someone who is startled, someone uneasy and someone terrified.",
+  "Is a brave person never scared? Give an example from life or from a book."
+ ]
+}

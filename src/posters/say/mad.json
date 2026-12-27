@@ -1,0 +1,81 @@
+{
+ "id": "mad",
+ "word": "mad",
+ "title": "Instead of “mad”",
+ "ask": "How angry are you, and why?",
+ "why": "“Mad” tells us that there is a storm. It does not tell us how strong it is or what started it. Often another feeling hides under it.",
+ "groups": [
+  {"name": "A little angry", "words": [
+   {"w": "cross", "g": 0, "m": "a bit angry, but not for long"},
+   {"w": "grumpy", "g": 0, "m": "in a bad mood about everything"},
+   {"w": "bothered", "g": 1, "m": "something will not leave me in peace"},
+   {"w": "annoyed", "g": 2, "m": "a small thing gets on my nerves"},
+   {"w": "impatient", "g": 2, "m": "I do not want to wait any longer"},
+   {"w": "irritated", "g": 3, "m": "annoyed again and again, as by an itch"},
+   {"w": "miffed", "g": 4, "m": "a little cross and a little hurt"}
+  ]},
+  {"name": "Very angry", "words": [
+   {"w": "angry", "g": 0, "m": "strongly against what happened"},
+   {"w": "furious", "g": 2, "m": "so angry that it is hard to think"},
+   {"w": "enraged", "g": 4, "m": "driven into a wild anger"},
+   {"w": "fuming", "g": 4, "m": "boiling inside, with hardly a word outside"},
+   {"w": "irate", "g": 6, "m": "very angry, and letting people know it"},
+   {"w": "livid", "g": 6, "m": "so angry that the face changes colour"}
+  ]},
+  {"name": "It is not fair", "words": [
+   {"w": "picked on", "g": 1, "m": "someone is mean to me again and again"},
+   {"w": "jealous", "g": 2, "m": "I want what someone else has"},
+   {"w": "offended", "g": 4, "m": "someone’s words hurt my pride"},
+   {"w": "betrayed", "g": 5, "m": "hurt by someone I had trusted"},
+   {"w": "indignant", "g": 5, "m": "angry because something is unfair"},
+   {"w": "outraged", "g": 5, "m": "shocked and angry at a great wrong"},
+   {"w": "resentful", "g": 6, "m": "still angry about an old wrong"}
+  ]},
+  {"name": "It does not work", "words": [
+   {"w": "stuck", "g": 0, "m": "I try, and I can’t get any further"},
+   {"w": "fed up", "g": 2, "m": "I have had enough of this"},
+   {"w": "frustrated", "g": 2, "m": "something blocks me each time I try"},
+   {"w": "overwhelmed", "g": 4, "m": "it is more than I can handle"},
+   {"w": "exasperated", "g": 5, "m": "at the very end of my patience"}
+  ]},
+  {"name": "Under the anger", "words": [
+   {"w": "hungry", "g": 0, "m": "my body needs food first"},
+   {"w": "hurt", "g": 0, "m": "someone was unkind to me"},
+   {"w": "scared", "g": 0, "m": "I am afraid, and it comes out loud"},
+   {"w": "tired", "g": 0, "m": "I need rest, not a fight"},
+   {"w": "worried", "g": 1, "m": "I am thinking that something bad may happen"},
+   {"w": "embarrassed", "g": 2, "m": "I wish that nobody had seen it"},
+   {"w": "ashamed", "g": 3, "m": "I think less of myself for what I did"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I’m mad!”", "clear": "“I’m hungry. I need a snack.”", "what": "Now we know how to make it better."},
+  {"g": 1, "flat": "“I’m mad at my brother.”", "clear": "“I’m hurt. My brother laughed at my drawing.”", "what": "Now he can find out what to be sorry for."},
+  {"g": 2, "flat": "“This puzzle makes me mad!”", "clear": "“I’m frustrated. The last piece does not fit anywhere.”", "what": "Now a friend knows that it is about the puzzle, and can help."},
+  {"g": 2, "flat": "“Mom was mad at us.”", "clear": "“Mom was worried. She did not know where we were.”", "what": "Now we see the fear under the loud voice."},
+  {"g": 3, "flat": "“I’m mad because of the tapping.”", "clear": "“I’m irritated by the tapping. Could you please stop?”", "what": "Now the anger has its right size, and there is a way out."},
+  {"g": 5, "flat": "“The women at the factory were mad.”", "clear": "“The women at the factory were indignant. The men got more pay for the same work.”", "what": "Now we know that the anger was about something unfair."},
+  {"g": 6, "flat": "“He is still mad at his old team.”", "clear": "“He is still resentful. His old team never thanked him for ten years of work.”", "what": "Now we know that the anger is old and has never been settled."},
+  {"g": 7, "flat": "“People were mad at the judge.”", "clear": "“People were outraged. The judge had taken bribes (secret payments).”", "what": "Now we know that they were shocked by a great wrong."}
+ ],
+ "keep": "“Mad” is quick and honest. When you are boiling, say “I’m mad, and I need a minute.” The more exact word can come later, when you are calm.",
+ "try": [
+  {"g": 0, "s": "I did not nap, and I keep rubbing my eyes. I am not mad. I am ___.", "a": "tired"},
+  {"g": 1, "s": "Dad is very late and does not answer his phone. I am ___ about him.", "a": "worried"},
+  {"g": 2, "s": "“Is it our turn yet?” he asked for the fifth time. He was getting ___.", "a": "impatient"},
+  {"g": 2, "s": "My cousin got a new bike, and I want one just like it. I am ___.", "a": "jealous"},
+  {"g": 2, "s": "I have tied this knot six times, and it still comes loose. I am ___.", "a": "frustrated", "also": ["fed up", "annoyed", "exasperated", "irritated"]},
+  {"g": 3, "s": "The dripping tap was not loud, but by midnight we were quite ___.", "a": "irritated", "also": ["annoyed", "fed up", "exasperated"]},
+  {"g": 4, "s": "He did not shout. He sat there with his jaw tight, silently ___.", "a": "fuming", "also": ["furious"]},
+  {"g": 4, "s": "Three tests, a game and a sick dog, all in one week! I feel ___.", "a": "overwhelmed", "also": ["tired"]},
+  {"g": 5, "s": "My best friend told my secret to the whole class. I feel ___.", "a": "betrayed", "also": ["hurt", "embarrassed", "angry"]},
+  {"g": 5, "s": "“I never took it, and it is unfair to blame me!” she said in an ___ voice.", "a": "indignant", "also": ["angry", "offended", "outraged", "exasperated"]},
+  {"g": 6, "s": "An ___ customer banged the broken toaster on the counter and demanded her money.", "a": "irate", "also": ["angry", "enraged", "exasperated", "indignant", "outraged"]},
+  {"g": 7, "s": "Years later he was still ___ that others had been praised for his idea.", "a": "resentful", "also": ["angry", "indignant", "hurt"]}
+ ],
+ "talk": [
+  "Anger is often a cover. Think of a time when you were mad. What was under it? You may keep the answer to yourself.",
+  "Draw a thermometer and put annoyed, angry, furious and livid on it. What can help at each height?",
+  "When has anger changed something for the better? Were those people irritated or outraged?"
+ ]
+}

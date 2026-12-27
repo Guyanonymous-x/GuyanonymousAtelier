@@ -1,0 +1,80 @@
+{
+ "id": "tired",
+ "word": "tired",
+ "title": "Instead of “tired”",
+ "ask": "What kind of tired is it?",
+ "why": "“Tired” may need a nap, a quiet hour, a change or someone to talk to. The right word shows which one.",
+ "groups": [
+  {"name": "Ready for bed", "words": [
+   {"w": "sleepy", "g": 0, "m": "my eyes want to close"},
+   {"w": "yawning", "g": 0, "m": "my mouth says that it is bedtime"},
+   {"w": "nodding off", "g": 2, "m": "falling asleep while sitting up"},
+   {"w": "drowsy", "g": 3, "m": "half asleep, with heavy eyes"},
+   {"w": "groggy", "g": 4, "m": "slow and foggy just after waking up"},
+   {"w": "bleary-eyed", "g": 5, "m": "seeing unclearly from too little sleep"}
+  ]},
+  {"name": "After hard work", "words": [
+   {"w": "out of breath", "g": 0, "m": "I need to breathe before I go on"},
+   {"w": "achy", "g": 1, "m": "my arms or legs are sore"},
+   {"w": "worn out", "g": 1, "m": "my strength is used up for today"},
+   {"w": "exhausted", "g": 3, "m": "no strength left at all"},
+   {"w": "weary", "g": 4, "m": "tired for a long time, in body or spirit"},
+   {"w": "spent", "g": 5, "m": "nothing left to give, as after a race"},
+   {"w": "fatigued", "g": 6, "m": "very tired; the word a doctor would write"}
+  ]},
+  {"name": "My head is full", "words": [
+   {"w": "need a break", "g": 0, "m": "I can go on after a short rest"},
+   {"w": "foggy", "g": 3, "m": "my thoughts are slow and unclear"},
+   {"w": "drained", "g": 4, "m": "as if someone had pulled the plug"},
+   {"w": "overwhelmed", "g": 4, "m": "it is more than I can handle"},
+   {"w": "burnt out", "g": 7, "m": "worn down by too much for too long"}
+  ]},
+  {"name": "I have had enough of it", "words": [
+   {"w": "bored", "g": 1, "m": "nothing here holds my interest"},
+   {"w": "fed up", "g": 2, "m": "a bit angry, and I want it to stop"},
+   {"w": "impatient", "g": 2, "m": "I do not want to wait any longer"},
+   {"w": "sick of", "g": 2, "m": "I have had it too many times"},
+   {"w": "restless", "g": 3, "m": "I want to move or do something else"},
+   {"w": "jaded", "g": 8, "m": "seen so much that nothing is exciting"}
+  ]},
+  {"name": "Low on energy", "words": [
+   {"w": "sick", "g": 0, "m": "my body is fighting something"},
+   {"w": "weak", "g": 1, "m": "my arms and legs have no strength"},
+   {"w": "sluggish", "g": 4, "m": "slow, like a slug on a cold day"},
+   {"w": "run-down", "g": 5, "m": "weak from too little rest or care"},
+   {"w": "listless", "g": 6, "m": "with no interest and no energy"},
+   {"w": "lethargic", "g": 7, "m": "heavy and slow, as in great heat"},
+   {"w": "enervated", "g": 10, "m": "robbed of strength; not the same as energized"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I’m tired, Papa.”", "clear": "“I’m sleepy, Papa. Can we read in bed?”", "what": "Now we know that it is time for the pillow."},
+  {"g": 1, "flat": "“I’m too tired to walk.”", "clear": "“I’m out of breath. I can walk again in a minute.”", "what": "Now we know that a short stop is enough."},
+  {"g": 1, "flat": "“I’m tired of this game.”", "clear": "“I’m bored with this game. Let’s build something!”", "what": "Now we know that we need a new idea, not a nap."},
+  {"g": 3, "flat": "“The climbers were tired.”", "clear": "“The climbers were exhausted and fell asleep in their boots.”", "what": "Now we know that they had no strength left."},
+  {"g": 4, "flat": "“I’m tired after all those visitors.”", "clear": "“I feel drained after all those visitors. I need an hour alone.”", "what": "Now we know that quiet will help more than sleep."},
+  {"g": 4, "flat": "“I was tired in the first class.”", "clear": "“I was groggy in the first class, as if my head were full of wool.”", "what": "Now we know that the body was up, but the head was not awake yet."},
+  {"g": 6, "flat": "“Our dog looks tired.”", "clear": "“Our dog is listless. He won’t even sniff at his ball.”", "what": "Now we know that it may be time to call the vet."},
+  {"g": 7, "flat": "“The nurses are tired.”", "clear": "“The nurses are burnt out after a year of double shifts.”", "what": "Now we know that one good night’s sleep will not fix it."}
+ ],
+ "keep": "“Tired” is enough at bedtime, or when you want some peace. Say more when you need something: sleep, quiet, help or a change.",
+ "try": [
+  {"g": 0, "s": "It is late, and my eyes keep closing. I am ___.", "a": "sleepy", "also": ["drowsy", "nodding off"]},
+  {"g": 1, "s": "I ran up the hill, and now I can hardly talk. I am ___.", "a": "out of breath"},
+  {"g": 1, "s": "We raked leaves all day, and today my arms are stiff and ___.", "a": "achy", "also": ["weak"]},
+  {"g": 1, "s": "It has rained all week, and we have played every game twice. I am ___.", "a": "bored", "also": ["fed up", "restless"]},
+  {"g": 2, "s": "Grandpa is ___ in his chair. His book is sliding off his knees.", "a": "nodding off"},
+  {"g": 2, "s": "I have eaten turnip soup five days in a row. I am ___ turnips!", "a": "sick of"},
+  {"g": 3, "s": "After six hours in the car he wriggled and could not sit still. He was ___.", "a": "restless", "also": ["bored", "impatient", "fed up"]},
+  {"g": 4, "s": "I woke up from my nap ___ and did not know what day it was.", "a": "groggy", "also": ["foggy", "bleary-eyed"]},
+  {"g": 4, "s": "After the huge lunch everyone felt ___, and nobody wanted to run.", "a": "sluggish", "also": ["sleepy", "drowsy", "lethargic"]},
+  {"g": 5, "s": "You skip meals and sleep too little. No wonder that you are ___ and catch every cold.", "a": "run-down", "also": ["weak"]},
+  {"g": 7, "s": "In the damp heat the class was ___, as if every arm weighed a ton.", "a": "lethargic", "also": ["drowsy", "sluggish", "listless", "enervated"]},
+  {"g": 8, "s": "After forty years of speeches, the ___ reporter hardly looked up.", "a": "jaded", "also": ["bored", "weary"]}
+ ],
+ "talk": [
+  "Your body is rested, but your head is tired. What helps? What helps the other way round?",
+  "For one week, note when you feel sleepy, bored or drained. Do you see a pattern?",
+  "Why might someone say “I’m just tired” when something else is wrong? How could a friend ask kindly?"
+ ]
+}

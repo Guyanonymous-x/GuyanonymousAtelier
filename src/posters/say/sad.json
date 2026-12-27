@@ -1,0 +1,85 @@
+{
+ "id": "sad",
+ "word": "sad",
+ "title": "Instead of “sad”",
+ "ask": "What kind of sad is it?",
+ "why": "“Sad” covers a small tear and a deep loss. A clearer word helps others to know whether to listen, to help or to give you time.",
+ "groups": [
+  {"name": "A little sad", "words": [
+   {"w": "upset", "g": 1, "m": "troubled, and maybe close to tears"},
+   {"w": "blue", "g": 2, "m": "quietly sad, often for no clear reason"},
+   {"w": "gloomy", "g": 2, "m": "dark and heavy inside, like a rainy day"},
+   {"w": "glum", "g": 3, "m": "silent, with a long face"},
+   {"w": "wistful", "g": 5, "m": "softly sad about something wished for"}
+  ]},
+  {"name": "Very, very sad", "words": [
+   {"w": "tearful", "g": 1, "m": "crying, or close to it"},
+   {"w": "miserable", "g": 2, "m": "sad through and through"},
+   {"w": "heartbroken", "g": 3, "m": "as if my heart were in pieces"},
+   {"w": "sorrowful", "g": 4, "m": "full of a deep, lasting sadness"},
+   {"w": "devastated", "g": 6, "m": "crushed by terrible news"},
+   {"w": "inconsolable", "g": 7, "m": "so sad that nobody can comfort them"},
+   {"w": "despairing", "g": 8, "m": "with no hope left; it is time to get help"}
+  ]},
+  {"name": "Alone", "words": [
+   {"w": "left out", "g": 0, "m": "others play, and nobody asks me"},
+   {"w": "forgotten", "g": 1, "m": "nobody seems to think of me"},
+   {"w": "lonely", "g": 1, "m": "wishing for company"},
+   {"w": "isolated", "g": 6, "m": "cut off from other people"},
+   {"w": "alienated", "g": 9, "m": "among people, but not one of them"}
+  ]},
+  {"name": "It went wrong", "words": [
+   {"w": "hurt", "g": 0, "m": "someone was unkind to me"},
+   {"w": "disappointed", "g": 2, "m": "it was not what I had hoped for"},
+   {"w": "discouraged", "g": 3, "m": "I feel like giving up"},
+   {"w": "let down", "g": 3, "m": "someone did not do what they had promised"},
+   {"w": "rejected", "g": 5, "m": "I asked or offered, and was turned away"},
+   {"w": "disillusioned", "g": 8, "m": "it was never as good as I had believed"}
+  ]},
+  {"name": "I am sorry", "words": [
+   {"w": "sorry", "g": 0, "m": "I wish I had not done it"},
+   {"w": "guilty", "g": 2, "m": "I know that I did something wrong"},
+   {"w": "ashamed", "g": 3, "m": "I think less of myself for what I did"},
+   {"w": "regretful", "g": 5, "m": "I wish that I had chosen differently"},
+   {"w": "remorseful", "g": 7, "m": "pained by the harm I did to someone"}
+  ]},
+  {"name": "Missing someone", "words": [
+   {"w": "missing you", "g": 0, "m": "I want you here with me"},
+   {"w": "homesick", "g": 2, "m": "longing for home and the people there"},
+   {"w": "heavy-hearted", "g": 4, "m": "carrying a sadness, as when we say goodbye"},
+   {"w": "grieving", "g": 5, "m": "living with the pain of a death or a loss"},
+   {"w": "nostalgic", "g": 5, "m": "with a sweet ache for times gone by"},
+   {"w": "mournful", "g": 6, "m": "full of grief; also said of a sound"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I am sad.”", "clear": "“I miss you, Daddy.”", "what": "Now we know what the sadness is about."},
+  {"g": 1, "flat": "“I was sad at recess.”", "clear": "“I was lonely at recess. Nobody played with me.”", "what": "Now a friend or a teacher knows how to help."},
+  {"g": 2, "flat": "“He was sad at camp.”", "clear": "“He was homesick at camp and wrote to his family every night.”", "what": "Now we know that the camp was not the problem."},
+  {"g": 2, "flat": "“I’m sad about my score.”", "clear": "“I’m disappointed with my score. I had practised for weeks.”", "what": "Now we know that there was a hope before it."},
+  {"g": 3, "flat": "“She was sad after the third try.”", "clear": "“She was discouraged after the third try and put her skates away.”", "what": "Now we know that she needs a reason to go on."},
+  {"g": 5, "flat": "“The family was sad.”", "clear": "“The family was grieving. Their grandmother had died in the spring.”", "what": "Now we know how deep it goes, and that it takes time."},
+  {"g": 5, "flat": "“The old song made him sad.”", "clear": "“The old song made him nostalgic. He could almost smell his mother’s kitchen.”", "what": "Now there is something sweet in the sadness."},
+  {"g": 8, "flat": "“The young reporter became sad about her job.”", "clear": "“The young reporter became disillusioned. Nobody wanted the truth she found.”", "what": "Now we know that she lost a belief, not only her good mood."}
+ ],
+ "keep": "“Sad” is an honest, clear word. Use it when you do not know more yet, or when you do not want to explain. You do not owe anyone the details.",
+ "try": [
+  {"g": 0, "s": "I knocked over your tower. I am ___.", "a": "sorry"},
+  {"g": 0, "s": "They all play tag, and nobody asks me. I feel ___.", "a": "left out", "also": ["lonely", "hurt", "forgotten"]},
+  {"g": 2, "s": "Camp is fun, but I want my own bed and my own street. I am ___.", "a": "homesick"},
+  {"g": 2, "s": "It rained, so the fair was called off. We were all ___.", "a": "disappointed", "also": ["upset", "gloomy"]},
+  {"g": 3, "s": "After ten wrong answers he was too ___ to try again.", "a": "discouraged"},
+  {"g": 3, "s": "You promised to come to my play, and you did not. I feel ___.", "a": "let down", "also": ["hurt", "disappointed", "upset", "forgotten"]},
+  {"g": 4, "s": "We waved until the train was gone, and walked home ___.", "a": "heavy-hearted", "also": ["sorrowful", "tearful", "gloomy"]},
+  {"g": 5, "s": "He thinks back to his angry letter and is ___. Today he would write a kinder one.", "a": "regretful", "also": ["sorry", "ashamed", "remorseful"]},
+  {"g": 5, "s": "A little ___, she watched the geese fly south, as if she wanted to go along.", "a": "wistful"},
+  {"g": 6, "s": "The storm left the island ___ for five weeks: no boat, no phone.", "a": "isolated"},
+  {"g": 6, "s": "From the hill came the slow, ___ sound of a single bagpipe.", "a": "mournful", "also": ["sorrowful", "gloomy"]},
+  {"g": 7, "s": "We tried everything, but nothing could comfort him. He was ___.", "a": "inconsolable", "also": ["heartbroken", "devastated", "miserable"]}
+ ],
+ "talk": [
+  "Which of these words tell a friend “please help me”, and which tell “please give me time”?",
+  "Choose a sad moment in a story. Is the person lonely, disappointed or grieving? What in the text shows it?",
+  "Write two lines that show a sad person without naming any feeling. Can your partner guess which kind of sad it is?"
+ ]
+}

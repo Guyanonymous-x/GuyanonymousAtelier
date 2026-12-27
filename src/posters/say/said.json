@@ -1,0 +1,82 @@
+{
+ "id": "said",
+ "word": "said",
+ "title": "Instead of “said”",
+ "ask": "How did they say it?",
+ "why": "“Said” tells us that words came out. It does not tell us how loud they were, what the speaker felt, or what the words were meant to do.",
+ "groups": [
+  {"name": "Quietly", "words": [
+   {"w": "whispered", "g": 0, "m": "used breath and almost no voice"},
+   {"w": "mumbled", "g": 2, "m": "spoke unclearly, with the lips nearly shut"},
+   {"w": "muttered", "g": 3, "m": "spoke low, half to oneself, often crossly"},
+   {"w": "murmured", "g": 4, "m": "spoke in a soft, gentle hum"},
+   {"w": "confided", "g": 6, "m": "told a secret to someone trusted"}
+  ]},
+  {"name": "Loudly", "words": [
+   {"w": "called", "g": 0, "m": "spoke up so that someone far away could hear"},
+   {"w": "shouted", "g": 0, "m": "used a very big voice, in anger or to be heard"},
+   {"w": "cheered", "g": 0, "m": "shouted for joy, or to help a team along"},
+   {"w": "screamed", "g": 1, "m": "gave a high, piercing cry of fear, pain or thrill"},
+   {"w": "announced", "g": 2, "m": "told everybody some news"},
+   {"w": "bellowed", "g": 4, "m": "roared in a deep voice, like a bull"}
+  ]},
+  {"name": "With a feeling", "words": [
+   {"w": "joked", "g": 1, "m": "meant it to be funny"},
+   {"w": "sobbed", "g": 2, "m": "spoke while crying hard"},
+   {"w": "gasped", "g": 2, "m": "caught a quick breath, shocked or out of air"},
+   {"w": "sighed", "g": 2, "m": "let out a long breath, tired, sad or relieved"},
+   {"w": "grumbled", "g": 3, "m": "complained in a low, cross voice"},
+   {"w": "snapped", "g": 3, "m": "spoke fast and sharply, out of patience"},
+   {"w": "lamented", "g": 7, "m": "spoke of a loss with deep sorrow"}
+  ]},
+  {"name": "To ask or answer", "words": [
+   {"w": "asked", "g": 0, "m": "wanted an answer"},
+   {"w": "answered", "g": 0, "m": "spoke back to a question"},
+   {"w": "begged", "g": 1, "m": "asked with all one’s heart"},
+   {"w": "replied", "g": 2, "m": "answered; a little more formal"},
+   {"w": "pleaded", "g": 4, "m": "asked as if a great deal depended on it"},
+   {"w": "inquired", "g": 4, "m": "asked politely, to find something out"},
+   {"w": "retorted", "g": 5, "m": "answered back at once, sharply or wittily"}
+  ]},
+  {"name": "To do something with words", "words": [
+   {"w": "promised", "g": 1, "m": "gave one’s word"},
+   {"w": "warned", "g": 2, "m": "told of a danger ahead"},
+   {"w": "suggested", "g": 3, "m": "offered an idea without pushing"},
+   {"w": "admitted", "g": 3, "m": "owned up to something hard to say"},
+   {"w": "insisted", "g": 3, "m": "said it firmly and would not give in"},
+   {"w": "claimed", "g": 5, "m": "said that it was true, but gave no proof"},
+   {"w": "conceded", "g": 6, "m": "agreed at last that the other side had a point"},
+   {"w": "insinuated", "g": 9, "m": "hinted at something bad without saying it"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“Come here,” said Mom.", "clear": "“Come here,” called Mom from the porch.", "what": "Now we know that she is far away, not angry."},
+  {"g": 1, "flat": "“I’ll feed the cat,” said Omar.", "clear": "“I’ll feed the cat,” promised Omar.", "what": "Now Omar has given his word, and we can count on him."},
+  {"g": 2, "flat": "“The ice is thin,” said the ranger.", "clear": "“The ice is thin,” warned the ranger.", "what": "Now we hear that this is about danger, not about the weather."},
+  {"g": 3, "flat": "“I ate the last cookie,” said Priya.", "clear": "“I ate the last cookie,” admitted Priya.", "what": "Now we know that it was not easy for her to say so."},
+  {"g": 3, "flat": "“Not now,” he said.", "clear": "“Not now,” he snapped.", "what": "Now we hear that he has run out of patience."},
+  {"g": 5, "flat": "“I was at home all evening,” said the man.", "clear": "“I was at home all evening,” claimed the man.", "what": "Now the reader begins to wonder whether it is true."},
+  {"g": 6, "flat": "“Your plan is cheaper,” said the mayor.", "clear": "“Your plan is cheaper,” conceded the mayor.", "what": "Now we know that she had argued against the plan until then."},
+  {"g": 9, "flat": "“Some people here seem to have money all of a sudden,” he said.", "clear": "“Some people here seem to have money all of a sudden,” he insinuated.", "what": "Now the remark is an accusation in disguise."}
+ ],
+ "keep": "“Said” is almost invisible, so the reader hears the speaker and not the writer. Keep it when the spoken words already show the feeling.",
+ "try": [
+  {"g": 0, "s": "“Shh, the baby is sleeping,” Dad ___.", "a": "whispered", "also": ["murmured"]},
+  {"g": 0, "s": "“What is your name?” the teacher ___.", "a": "asked", "also": ["inquired"]},
+  {"g": 1, "s": "“My fish is taking swimming lessons,” Grandpa ___ with a wink.", "a": "joked"},
+  {"g": 2, "s": "“The stove is still hot,” Auntie ___ us.", "a": "warned", "also": ["told", "reminded"]},
+  {"g": 2, "s": "“I miss my dog so much,” she ___, with tears running down her face.", "a": "sobbed"},
+  {"g": 3, "s": "“I broke the window. It was me,” Leo ___ at last.", "a": "admitted", "also": ["confessed", "conceded"]},
+  {"g": 3, "s": "“Maybe we could start with the easy part,” Mei ___.", "a": "suggested"},
+  {"g": 3, "s": "“No, I am paying, and that is final,” Grandma ___ with a smile.", "a": "insisted", "also": ["announced"]},
+  {"g": 4, "s": "“Please, please let him stay with us,” the girl ___.", "a": "pleaded", "also": ["begged"]},
+  {"g": 5, "s": "“You are late again,” said Max. “And you are early for once,” ___ his sister.", "a": "retorted", "also": ["replied", "answered", "joked", "snapped"]},
+  {"g": 6, "s": "“I have never told anyone this,” she ___ to her best friend.", "a": "confided", "also": ["admitted", "whispered", "murmured"]},
+  {"g": 7, "s": "“All those old trees, gone in one morning,” he ___, and wiped his eyes.", "a": "lamented", "also": ["sighed", "sobbed"]}
+ ],
+ "talk": [
+  "Say “I am fine” in four ways: whisper it, snap it, sigh it and cheer it. What does the listener learn each time?",
+  "Look at a page of talk in a book you like. How often is it “said”, and when does the writer choose another word?",
+  "A news report can write “she said” or “she claimed”. What does each one tell the reader about her? Which is fairer, and when?"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "bad",
+ "word": "bad",
+ "title": "Instead of “bad”",
+ "ask": "What is wrong with it?",
+ "why": "“Bad” is a thumbs down without a reason. Is it broken, unkind, dangerous or only boring? Each of these needs something different from us.",
+ "groups": [
+  {"name": "It is unkind or wrong", "words": [
+   {"w": "mean", "g": 0, "m": "hurts someone on purpose"},
+   {"w": "rude", "g": 1, "m": "forgets about manners and feelings"},
+   {"w": "unfair", "g": 1, "m": "one person gets less, or gets the blame"},
+   {"w": "cruel", "g": 3, "m": "causes pain and does not care, or enjoys it"},
+   {"w": "dishonest", "g": 3, "m": "hides or twists the truth"},
+   {"w": "unjust", "g": 6, "m": "takes away what people have a right to"},
+   {"w": "corrupt", "g": 8, "m": "uses power in secret for money or favours"}
+  ]},
+  {"name": "It can hurt you", "words": [
+   {"w": "poisonous", "g": 1, "m": "makes you very sick if it gets into your body"},
+   {"w": "unsafe", "g": 1, "m": "someone could get hurt here"},
+   {"w": "dangerous", "g": 2, "m": "someone could get badly hurt or die"},
+   {"w": "harmful", "g": 3, "m": "does damage, sometimes slowly"},
+   {"w": "hazardous", "g": 5, "m": "full of risks, as a road or a job can be"},
+   {"w": "toxic", "g": 5, "m": "poisonous; also said of a place full of meanness"}
+  ]},
+  {"name": "It is badly made or done", "words": [
+   {"w": "broken", "g": 0, "m": "in pieces, or does not work any more"},
+   {"w": "messy", "g": 0, "m": "not neat, with things all over the place"},
+   {"w": "careless", "g": 2, "m": "done without looking or thinking"},
+   {"w": "faulty", "g": 4, "m": "has something wrong inside, so it fails"},
+   {"w": "flimsy", "g": 4, "m": "so thin or weak that it soon breaks"},
+   {"w": "shoddy", "g": 5, "m": "made fast and cheaply, not to last"},
+   {"w": "inadequate", "g": 6, "m": "not enough for what is needed"}
+  ]},
+  {"name": "It is no fun", "words": [
+   {"w": "boring", "g": 1, "m": "nothing in it holds your interest"},
+   {"w": "annoying", "g": 2, "m": "bothers you again and again"},
+   {"w": "disappointing", "g": 2, "m": "less than you had hoped for"},
+   {"w": "unpleasant", "g": 3, "m": "not nice to live through"},
+   {"w": "tedious", "g": 5, "m": "long, slow and always the same"}
+  ]},
+  {"name": "It tastes or smells bad", "words": [
+   {"w": "stinky", "g": 0, "m": "has a strong, nasty smell"},
+   {"w": "yucky", "g": 0, "m": "you do not want it in your mouth"},
+   {"w": "rotten", "g": 1, "m": "so old that it is soft, brown or smelly"},
+   {"w": "disgusting", "g": 2, "m": "so nasty that it turns your stomach"},
+   {"w": "stale", "g": 2, "m": "not fresh any more; dry or flat"},
+   {"w": "rancid", "g": 5, "m": "of butter or oil: old and sharp-tasting"}
+  ]},
+  {"name": "I feel bad", "words": [
+   {"w": "sick", "g": 0, "m": "something is wrong in my body"},
+   {"w": "sorry", "g": 0, "m": "I wish I had not done it"},
+   {"w": "upset", "g": 1, "m": "troubled, and maybe close to tears"},
+   {"w": "guilty", "g": 2, "m": "I know that I did something wrong"},
+   {"w": "ashamed", "g": 3, "m": "I think less of myself for what I did"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I feel bad.”", "clear": "“I feel sick. My tummy hurts.”", "what": "Now a grown-up knows how to help."},
+  {"g": 1, "flat": "“The pear is bad.”", "clear": "“The pear is rotten. It is brown inside.”", "what": "Now we know that nobody should eat it."},
+  {"g": 1, "flat": "“You are bad!”", "clear": "“That was unfair. You took two turns.”", "what": "Now it is about what happened, and the other child can put it right."},
+  {"g": 2, "flat": "“It was a bad boat trip.”", "clear": "“It was a disappointing boat trip. The whales never came.”", "what": "Now we know that nothing terrible happened; a wish did not come true."},
+  {"g": 4, "flat": "“This is a bad chair.”", "clear": "“This is a flimsy chair. Please do not lean back!”", "what": "Now we know what might happen, and what to do about it."},
+  {"g": 5, "flat": "“The roads are bad today.”", "clear": "“The roads are hazardous today. There is ice under the snow.”", "what": "Now a driver knows why it is better to wait."},
+  {"g": 6, "flat": "“The shelter has a bad supply of food.”", "clear": "“The shelter’s supply of food is inadequate. It will last two days.”", "what": "Now we know the trouble is how much, not how it tastes."},
+  {"g": 8, "flat": "“He was a bad mayor.”", "clear": "“He was a corrupt mayor, who sold city land to his friends for favours.”", "what": "Now it is a claim that people can check, not only an opinion."}
+ ],
+ "keep": "“Bad” is clear enough for small things (“bad luck”, “a bad cold”) and for a quick yes or no. Give the reason when you want something to change.",
+ "try": [
+  {"g": 0, "s": "A wheel came off. My toy truck is ___.", "a": "broken"},
+  {"g": 0, "s": "Pee-yew! These old socks are ___.", "a": "stinky", "also": ["yucky", "disgusting"]},
+  {"g": 1, "s": "I bumped into you by mistake. I am ___.", "a": "sorry"},
+  {"g": 1, "s": "Never eat those berries. They look pretty, but they are ___.", "a": "poisonous", "also": ["toxic", "dangerous", "unsafe", "harmful"]},
+  {"g": 2, "s": "The bread was left out for days. Now it is dry and hard. It is ___.", "a": "stale"},
+  {"g": 2, "s": "My brother got the blame for what I did. Now I feel ___.", "a": "guilty", "also": ["ashamed", "sorry"]},
+  {"g": 3, "s": "The ad says that the toy can fly, but it can’t. The ad is ___.", "a": "dishonest"},
+  {"g": 3, "s": "Too much sun is ___ to your skin, so wear a hat.", "a": "harmful"},
+  {"g": 4, "s": "The shop took the new kettle back, because its switch was ___.", "a": "faulty", "also": ["broken"]},
+  {"g": 5, "s": "We copied numbers from one page to another for four hours. It was ___ work.", "a": "tedious", "also": ["boring"]},
+  {"g": 5, "s": "The ___ repair showed after one month, when the roof leaked again.", "a": "shoddy", "also": ["careless"]},
+  {"g": 6, "s": "They were kept in prison for years without a trial. This was ___.", "a": "unjust", "also": ["unfair", "cruel"]}
+ ],
+ "talk": [
+  "Someone says, “I had a bad day.” Which three questions could you ask to find out what happened?",
+  "What does “bad” mean in “a bad joke”, “a bad storm” and “a bad leader”? Find a clearer word for each.",
+  "Which note helps more: “This is bad” or “This part is careless”? Can you write one that helps even more and is still kind?"
+ ]
+}

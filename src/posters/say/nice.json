@@ -1,0 +1,83 @@
+{
+ "id": "nice",
+ "word": "nice",
+ "title": "Instead of “nice”",
+ "ask": "Nice in what way?",
+ "why": "“Nice” is friendly, but foggy. It can mean kind, pretty, polite, restful or just “not bad”, and the other person has to guess which.",
+ "groups": [
+  {"name": "A person who cares", "words": [
+   {"w": "friendly", "g": 0, "m": "smiles and is glad to talk or play with you"},
+   {"w": "helpful", "g": 0, "m": "sees what is needed and does it"},
+   {"w": "kind", "g": 0, "m": "cares about how you feel"},
+   {"w": "generous", "g": 2, "m": "gives and shares gladly"},
+   {"w": "thoughtful", "g": 2, "m": "thinks ahead about what others would like"},
+   {"w": "considerate", "g": 4, "m": "takes care not to trouble other people"},
+   {"w": "compassionate", "g": 5, "m": "feels another’s pain and wants to ease it"}
+  ]},
+  {"name": "Easy to be with", "words": [
+   {"w": "cheerful", "g": 1, "m": "happy in a way that spreads to others"},
+   {"w": "polite", "g": 1, "m": "uses good manners"},
+   {"w": "easygoing", "g": 3, "m": "does not fuss when plans change"},
+   {"w": "charming", "g": 4, "m": "wins people over quickly"},
+   {"w": "courteous", "g": 4, "m": "polite, with real respect"},
+   {"w": "amiable", "g": 6, "m": "warm and good-natured with everybody"},
+   {"w": "gracious", "g": 6, "m": "kind and polite even when it is hard"},
+   {"w": "ingratiating", "g": 9, "m": "nice on purpose, to win a favour"}
+  ]},
+  {"name": "Nice to look at", "words": [
+   {"w": "colourful", "g": 0, "m": "full of bright colours"},
+   {"w": "pretty", "g": 0, "m": "pleasant to look at, in a light way"},
+   {"w": "beautiful", "g": 1, "m": "so lovely that you stop and look"},
+   {"w": "graceful", "g": 3, "m": "moves or curves smoothly, without effort"},
+   {"w": "elegant", "g": 5, "m": "simple and fine, with nothing too much"},
+   {"w": "picturesque", "g": 5, "m": "like a scene you would want to paint"}
+  ]},
+  {"name": "Nice to feel, hear, smell", "words": [
+   {"w": "cozy", "g": 0, "m": "soft, warm and snug"},
+   {"w": "soft", "g": 0, "m": "gentle to touch, or quiet to hear"},
+   {"w": "gentle", "g": 1, "m": "light and careful, never rough"},
+   {"w": "fragrant", "g": 4, "m": "with a sweet smell, as of flowers or spices"},
+   {"w": "soothing", "g": 4, "m": "calms you, or eases an ache"},
+   {"w": "mellow", "g": 5, "m": "soft and rich, with nothing harsh in it"}
+  ]},
+  {"name": "A nice time", "words": [
+   {"w": "fun", "g": 0, "m": "makes you laugh and play"},
+   {"w": "peaceful", "g": 2, "m": "quiet, with nothing to worry about"},
+   {"w": "relaxing", "g": 2, "m": "lets your body and mind rest"},
+   {"w": "delightful", "g": 3, "m": "gives you a bright little burst of joy"},
+   {"w": "enjoyable", "g": 3, "m": "pleasant from start to end"},
+   {"w": "heartwarming", "g": 4, "m": "makes you feel tender and hopeful"},
+   {"w": "idyllic", "g": 8, "m": "so peaceful and lovely it seems unreal"}
+  ]}
+ ],
+ "swap": [
+  {"g": 0, "flat": "“You are nice.”", "clear": "“You are kind. You helped me up.”", "what": "Now the other child knows what was so good."},
+  {"g": 1, "flat": "“Nice picture!”", "clear": "“What a colourful picture! The orange sky glows!”", "what": "Now the artist knows that you really looked."},
+  {"g": 2, "flat": "“That was a nice card.”", "clear": "“That was a thoughtful card. You remembered my dog’s name!”", "what": "Now we know that somebody took the time to think."},
+  {"g": 3, "flat": "“We had a nice weekend.”", "clear": "“We had a relaxing weekend. We read, napped and baked bread.”", "what": "Now we know that it was slow and restful, not wild."},
+  {"g": 4, "flat": "“The new neighbour is nice.”", "clear": "“The new neighbour is considerate. He turns his music down at nine.”", "what": "Now we know what he does, not only that we like him."},
+  {"g": 5, "flat": "“It is a nice dress.”", "clear": "“It is an elegant dress, plain and beautifully cut.”", "what": "Now we can picture it: no frills and no glitter."},
+  {"g": 6, "flat": "“She was nice when she lost.”", "clear": "“She was gracious when she lost, and praised the winner first.”", "what": "Now we see how hard it was, and how well she did it."},
+  {"g": 8, "flat": "“It is a nice painting of a village.”", "clear": "“The painting makes the village look idyllic, with no sign of hard work.”", "what": "Now we notice what the painter chose to show, and to leave out."}
+ ],
+ "keep": "“Nice” is just right for small, friendly talk: “Nice to meet you!” or “Have a nice day!” It also fits a thing that is pleasant, but not special.",
+ "try": [
+  {"g": 0, "s": "The kitten’s fur is so ___ to touch.", "a": "soft"},
+  {"g": 1, "s": "“Please” and “thank you” are ___ words.", "a": "polite", "also": ["kind", "friendly", "courteous"]},
+  {"g": 1, "s": "Hold the baby chick with ___ hands.", "a": "gentle", "also": ["soft"]},
+  {"g": 2, "s": "No phones, no cars, only the quiet lake. It was a ___ evening.", "a": "peaceful", "also": ["relaxing", "delightful"]},
+  {"g": 3, "s": "Mia is ___. When the plan changes, she just shrugs and goes along.", "a": "easygoing"},
+  {"g": 3, "s": "The swan is clumsy on land, but ___ on the water.", "a": "graceful", "also": ["elegant", "beautiful"]},
+  {"g": 4, "s": "The kitchen was ___ with cinnamon and warm apples.", "a": "fragrant"},
+  {"g": 4, "s": "Please be ___ and keep your voice down. People are working next door.", "a": "considerate", "also": ["thoughtful", "kind", "courteous", "polite"]},
+  {"g": 5, "s": "With its stone bridge and red roofs, the village was so ___ that painters came every summer.", "a": "picturesque", "also": ["idyllic", "pretty", "beautiful", "charming", "colourful"]},
+  {"g": 5, "s": "The ___ nurse sat with the frightened man until his family came.", "a": "compassionate", "also": ["friendly", "kind", "thoughtful", "gentle", "considerate"]},
+  {"g": 6, "s": "Even when a guest complained about the food, the host stayed ___.", "a": "gracious", "also": ["polite", "courteous", "friendly", "amiable"]},
+  {"g": 9, "s": "His ___ smile only appeared when he wanted something from us.", "a": "ingratiating", "also": ["charming"]}
+ ],
+ "talk": [
+  "Give a partner a compliment without the word “nice”. Say what you saw or heard. How does it feel to get it?",
+  "“He is nice, but...” What could “nice” be hiding here?",
+  "Hundreds of years ago, “nice” meant “foolish”. Which words do you use in a way that older people around you do not?"
+ ]
+}
