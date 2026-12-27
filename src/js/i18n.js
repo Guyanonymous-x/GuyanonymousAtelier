@@ -49,6 +49,7 @@
           return l === 'fr' ? `${H}${NBSP}h${NBSP}${mi}` : `${h}:${mi}${NBSP}${pm ? 'p.' : 'a.'}${NBSP}m.`;
         });
         if (ownNumbers) return ownNumbers(s, l);
+        if (l === 'es') return s; // V11.5: Latin American Spanish writes 3.5 and 1,234 on every sheet, as in Mexico
         return s.replace(NUM, (m, pre, int, dec) => {
           const i2 = int.includes(',') ? int.replace(/,/g, NBSP) : (int.length > 4 && !dec ? int : int);
           return pre + i2 + (dec ? ',' + dec.slice(1) : '');
@@ -57,7 +58,7 @@
       // A translation keeps the numbers its translator wrote (1,618 for 1.618, never 1 618). Only a number left as the English has it is turned.
       const TOKEN = /\d+(?:[.,]\d+)+/g;
       function fromTable(s, l) {
-        const v = table(l)[s]; if (!/\d[.,]\d/.test(v) || ownNumbers && l === 'es') return v; const there = new Set(s.match(TOKEN) || []);
+        const v = table(l)[s]; if (!/\d[.,]\d/.test(v) || l === 'es') return v; const there = new Set(s.match(TOKEN) || []);
         return v.replace(TOKEN, (m, at) => (!/\barticle $/.test(v.slice(0, at)) && there.has(m) && (/^\d+\.\d+$/.test(m) || /^\d{1,3}(,\d{3})+(\.\d+)?$/.test(m)) ? localNum(m, l) : m));
       }
       function fill(tr, args, l) {

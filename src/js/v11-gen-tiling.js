@@ -460,7 +460,7 @@
         h.text(text, x, y, size, '#7a2115');
       }));
     }
-    const tilDegrees = deg => { const s = String(+deg.toFixed(1)); return (I18N.lang === 'en' ? s : s.replace('.', ',')) + '°'; };
+    const tilDegrees = deg => { const s = String(+deg.toFixed(1)); return (I18N.lang === 'fr' ? s.replace('.', ',') : s) + '°'; };
     const tilCol = (h, S, cls) => { const k = Math.max(0, S.kinds.indexOf(cls)); return h.pal ? h.fill(S.kinds.length - 1 - k) : TIL_COLS[k % TIL_COLS.length]; };   // of the colours chosen for the page, the strongest goes to the largest shape
     function tilArrow(h, p, q, col) {
       const a = Math.atan2(q[1] - p[1], q[0] - p[0]), k = 2.6;

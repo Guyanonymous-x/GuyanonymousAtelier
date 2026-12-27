@@ -5,10 +5,12 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 ## The LGBTQ+ sheets are normal web pages on screen
 - Sheets 1159 to 1162 now work like 1163 and 1164: read, select and copy right away. They print as before.
 - Web addresses in the text, for example beside the help lines, open in a new browser tab. The number of another sheet opens that sheet.
+- Type in the blanks and tick the boxes right on the page. What you type is printed with the sheet and goes into the PDF. It is never saved: when you close the app, it is gone.
 
 ## Corrected
 - Sheet 1163 on screen: a line in Spanish showed a piece of code after "Kids Help Phone", and the title "Jeunesse, J’écoute" was missing in French and Spanish.
 - French: every page now says *tu* to students and *vous* to teachers, parents and other adults. In stories, letters and dialogues it depends on who is speaking to whom. About 1,350 lines were corrected.
+- Spanish: decimals have a point and thousands a comma on every sheet (3.5 and 1,234), as in Mexico. Older sheets still wrote 3,5.
 - A link with a language in it (`?lang=fr`, `?lang=es`) now opens in that language, also when another one was used at the last visit.
 
 # v11.4

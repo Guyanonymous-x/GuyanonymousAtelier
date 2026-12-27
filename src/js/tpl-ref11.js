@@ -17,6 +17,12 @@
      * A cell is words, a list of words, or { pic: picture, tall: mm }. A picture is (x, y, wide, tall) => svg.
      */
     const REF11 = (() => {
+      // V11.5: what is typed in the blanks of a sheet that is a web page on screen: { sheet: { blank: words } }. It is printed and goes into
+      // the PDF, but it is never saved: some of these sheets hold private notes about a student.
+      const typed = {}, blankOf = (kind, ...names) => [kind, ...names].join('|');
+      function type(id, key, value) { const mine = typed[id] = typed[id] || {}; if (value) mine[key] = value; else delete mine[key]; const M = MODEL10.MODELS[id]; if (M && M.live) M.live.lastKey = ''; }
+      // a column of a table that is empty in every row is there to be written in
+      const toWrite = (rows, column) => rows.every(row => row[column] === '');
       const made = [], LOW = 262, SIZES = { small: 3.7, normal: 4.2, large: 5.3 }, NOTE = '#55627a';
       // i18n-skip-start
       const NONE = 'REF11: no block called ', edge = (svg, wide) => svg.replace('stroke-width=".4"', `stroke-width="${wide}"`);
@@ -27,10 +33,20 @@
       const grades = () => Object.fromEntries(made.filter(m => m.grades).map(m => [m.id, m.grades.split(' ')]));
 
       // every block becomes pieces that stay whole: { tall, draw(y), keep: stays with the next one, heads: drawn again on a new page }
-      function pieces(K, blocks, size) {
+      function pieces(K, blocks, size, mine) {
         const { LEFT, RIGHT, WIDE, INK, GREY, PALE, num, say, line, box, flow, fitSize } = K, out = [], lead = 1.38, step = size * lead;
         const add = (tall, draw, more) => out.push(Object.assign({ tall, draw }, more));
-        const words = (s, x, wide, o) => { o = o || {}; const z = o.size || size, f = flow(s, x, 0, wide, z, o.weight || 400, lead); return { tall: f.rows * z * lead, draw: y => flow(s, x, y + z * 0.98, wide, z, o.weight || 400, lead).body }; };
+        // typed words, cut into rows that fit; a word that is too long is cut
+        const wrap = (text, wide, z) => text.split('\n').flatMap(part => {
+          const rows = ['']; part.split(/\s+/).filter(Boolean).forEach(word => {
+            const last = rows[rows.length - 1], both = last ? last + ' ' + word : word; if (K.wideOf(both, z) <= wide) { rows[rows.length - 1] = both; return; }
+            if (last) rows.push(''); for (const sign of word) { if (rows[rows.length - 1] && K.wideOf(rows[rows.length - 1] + sign, z) > wide) rows.push(''); rows[rows.length - 1] += sign; }
+          }); return rows;
+        });
+        const raw = (text, x, y, z) => (text ? say({ typed: text }, x, y, z) : '');
+        // a gap in a sentence that was filled in
+        const filled = s => { let at = 0, any = false; if (typeof s !== 'string' || !/\{\d+\}/.test(s)) return s; const text = K.inLang(s).replace(/\{\d+\}/g, gap => { const now = mine[blankOf('gap', s, at++)]; if (!now) return gap; any = true; return now.replace(/[*{~]/g, sign => sign + '\u2060'); }); return any ? { typed: text } : s; };
+        const words = (s, x, wide, o) => { s = filled(s); o = o || {}; const z = o.size || size, f = flow(s, x, 0, wide, z, o.weight || 400, lead); return { tall: f.rows * z * lead, draw: y => flow(s, x, y + z * 0.98, wide, z, o.weight || 400, lead).body }; };
         const stack = (list, x, wide, o) => { const parts = [].concat(list).filter(s => s !== '' && s != null).map(s => (typeof s === 'object' ? { tall: s.tall, draw: y => s.pic(x, y, wide, s.tall) } : words(s, x, wide, o))), gap = size * 0.28; return { tall: parts.reduce((t, p) => t + p.tall, 0) + gap * Math.max(0, parts.length - 1), draw: y => parts.map(p => { const b = p.draw(y); y += p.tall + gap; return b; }).join('') }; };
         const listed = (list, columns, mark, room) => {
           columns = columns || 1; const gap = 6, wide = (WIDE - gap * (columns - 1)) / columns;
@@ -49,7 +65,7 @@
           else if (kind === 'rule') add(size, y => line(LEFT, y + size * 0.4, RIGHT, y + size * 0.4, 0.35));
           else if (kind === 'note' || kind === 'warn') { const w = stack(one, LEFT + 4, WIDE - 8, { weight: kind === 'warn' ? 600 : 400 }), tall = w.tall + size * 1.3; add(tall + size * 0.8, y => edge(box(LEFT, y, WIDE, tall, kind === 'warn' ? 'none' : PALE, 2), kind === 'warn' ? 1 : 0.3) + w.draw(y + size * 0.6)); }
           else if (kind === 'dots') listed(one, two, (x, y) => `<circle cx="${num(x + 1.6)}" cy="${num(y + size * 0.66)}" r="${num(size * 0.16)}" fill="${INK}"/>`, size * 1.15);
-          else if (kind === 'ticks') listed(one, two, (x, y) => box(x, y + size * 0.12, size * 0.92, size * 0.92, '#fff', 0.5), size * 1.55);
+          else if (kind === 'ticks') listed(one, two, (x, y, i) => box(x, y + size * 0.12, size * 0.92, size * 0.92, '#fff', 0.5) + (mine[blankOf('tick', one[i])] ? line(x + size * 0.2, y + size * 0.6, x + size * 0.4, y + size * 0.84, 0.6) + line(x + size * 0.4, y + size * 0.84, x + size * 0.76, y + size * 0.3, 0.6) : ''), size * 1.55);
           else if (kind === 'steps') listed(one, 1, (x, y, i) => say(`${i + 1}.`, x, y + size * 0.98, size, 700), size * 1.75);
           else if (kind === 'table') {
             const heads = one, shares = two, rows = three, o = four || {}, z = o.size ? size * o.size : size, total = shares.reduce((t, v) => t + v, 0), at = [LEFT]; shares.forEach(v => at.push(at[at.length - 1] + WIDE * v / total));
@@ -58,7 +74,10 @@
               return { tall, draw: y => (head || shade ? `<rect x="${num(LEFT)}" y="${num(y)}" width="${num(WIDE)}" height="${num(tall)}" fill="${head ? PALE : '#f7f8fb'}"/>` : '') + parts.map(p => p.draw(y + z * 0.3)).join('') + linkArea(address, LEFT, y, WIDE, tall) + at.map(x => line(x, y, x, y + tall, 0.3)).join('') + line(LEFT, y, RIGHT, y, 0.3) + line(LEFT, y + tall, RIGHT, y + tall, 0.3) };
             };
             const top = heads ? rowOf(heads, true) : null; if (top) add(top.tall, top.draw, { keep: true });
-            rows.forEach((r, i) => { const p = rowOf(r, false, o.shade && i % 2, o.links && o.links[i]); add(p.tall, p.draw, { heads: i ? top : null, tight: true }); });
+            const write = shares.map((share, column) => toWrite(rows, column));
+            rows.forEach((r, i) => {
+              const now = r.map((cell, column) => { const text = write[column] && mine[blankOf('cell', r[0], column)]; if (!text) return cell; const list = wrap(text, at[column + 1] - at[column] - 3.8, z); return { tall: list.length * z * lead, pic: (x, y) => list.map((row, k) => raw(row, x, y + z * 0.98 + k * z * lead, z)).join('') }; });
+              const p = rowOf(now, false, o.shade && i % 2, o.links && o.links[i]); add(p.tall, p.draw, { heads: i ? top : null, tight: true }); });
             add(size * 0.9, () => '', { space: true });
           } else if (kind === 'cards') {
             const columns = one, gap = 4, wide = (WIDE - gap * (columns - 1)) / columns;
@@ -75,9 +94,14 @@
             }
           } else if (kind === 'fields') {
             const columns = one, gap = 6, wide = (WIDE - gap * (columns - 1)) / columns, tall = Math.max(9, size * 2.3);
-            for (let i = 0; i < two.length; i += columns) { const row = two.slice(i, i + columns); add(tall, y => row.map((s, c) => { const x = LEFT + c * (wide + gap), z = fitSize(s, size, wide * 0.7, 400), w = K.wideOf(K.inLang(s), z) + 2; return say(s, x, y + tall - 2.4, z) + line(x + w, y + tall - 1.6, x + wide, y + tall - 1.6, 0.35); }).join('')); }
+            for (let i = 0; i < two.length; i += columns) { const row = two.slice(i, i + columns).map(s => {
+                const z = fitSize(s, size, wide * 0.7, 400), w = K.wideOf(K.inLang(s), z) + 2, text = mine[blankOf('field', s)] || ''; let list = wrap(text, wide - w, z), under = false;
+                if (list.length > 1 && wide - w < 60) { list = wrap(text, wide, z); under = true; } // little room beside the words: the answer goes under them
+                return { s, z, w, list, under, more: (list.length - (under ? 0 : 1)) * z * lead };
+              }), most = Math.max(...row.map(r => r.more)), high = tall + most;
+              add(high, y => row.map((r, c) => { const x = LEFT + c * (wide + gap), base = y + tall - 2.4, last = y + high - 1.6; return say(r.s, x, base, r.z) + r.list.map((text, k) => raw(text, r.under ? x : x + r.w, base + (k + (r.under ? 1 : 0)) * r.z * lead, r.z)).join('') + line(r.under ? x : x + r.w, last, x + wide, last, 0.35); }).join('')); }
             add(size * 0.6, () => '', { space: true });
-          } else if (kind === 'lines') { if (two) { const w = words(two, LEFT, WIDE); add(w.tall, w.draw, { keep: true }); } for (let i = 0; i < one; i++) add(9, y => line(LEFT, y + 8, RIGHT, y + 8, 0.3, GREY)); add(size * 0.8, () => '', { space: true }); }
+          } else if (kind === 'lines') { if (two) { const w = words(two, LEFT, WIDE); add(w.tall, w.draw, { keep: true }); } const now = mine[blankOf('lines', two || one)], list = now ? wrap(now, WIDE, size) : []; for (let i = 0; i < Math.max(one, list.length); i++) add(9, y => raw(list[i], LEFT, y + 6.6, size) + line(LEFT, y + 8, RIGHT, y + 8, 0.3, GREY)); add(size * 0.8, () => '', { space: true }); }
           else if (kind === 'draw') add(one + size * 0.6, y => two(LEFT, y, WIDE, one));
           else throw new Error(NONE + kind);
         });
@@ -97,9 +121,9 @@
         return { pages, y };
       }
       // a last page with only a few lines on it: the words of that part are set up to 10% smaller when that saves the page
-      function fitted(K, blocks, size) {
-        const plain = pieces(K, blocks, size), was = falls(plain);
-        if (was.pages > 1 && was.y < 95) for (const less of [0.97, 0.94, 0.9]) { const list = pieces(K, blocks, size * less); if (falls(list).pages < was.pages) return list; }
+      function fitted(K, blocks, size, mine) {
+        const plain = pieces(K, blocks, size, mine), was = falls(plain);
+        if (was.pages > 1 && was.y < 95) for (const less of [0.97, 0.94, 0.9]) { const list = pieces(K, blocks, size * less, mine); if (falls(list).pages < was.pages) return list; }
         return plain;
       }
 
@@ -119,7 +143,7 @@
             const size = SIZES[get('printSize')], all = content(K, get), pages = [];
             parts.forEach(([key]) => {
               if (parts.length > 1 && !get(key) || !all[key]) return;
-              const [title, ...blocks] = all[key], list = fitted(K, blocks, size); let page = new Page(title, { name: false }), y = 33, first = true; pages.push(page);
+              const [title, ...blocks] = all[key], list = fitted(K, blocks, size, typed[id] || {}); let page = new Page(title, { name: false }), y = 33, first = true; pages.push(page);
               const turn = heads => { page = new Page('', { name: false }); pages.push(page); const s = /[?!]$/.test(title) ? TX('{1} (continued)', K.inLang(title)) : TX('{1}, continued', K.inLang(title)); page.add(say(s, LEFT, 22, fitSize(s, 5, WIDE), 700)); y = 27; first = true; if (heads) { page.add(heads.draw(y)); y += heads.tall; } };
               list.forEach((p, i) => {
                 if (p.turn) { if (!first) turn(); return; }
@@ -135,5 +159,5 @@
           return { draw };
         });
       }
-      return { make, items, tagged, grades, made };
+      return { make, items, tagged, grades, made, typed, type, blankOf, toWrite };
     })();

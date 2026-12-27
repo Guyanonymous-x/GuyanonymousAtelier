@@ -347,7 +347,7 @@
         const cw = A.w / 4, ch = Math.min(32, (A.y + A.h - y - 2) / rows.length);
         rows.forEach(([si, pre, sy, mean, ex], i) => {
           const c = M.col(P, si), yy = y + i * ch;
-          [[pre, true], [sy, true], [mean, false], [ex.replace(/\./g, M.lang() === 'en' ? '.' : ','), true]].forEach(([t, free], k) => {
+          [[pre, true], [sy, true], [mean, false], [ex.replace(/\./g, M.lang() === 'fr' ? ',' : '.'), true]].forEach(([t, free], k) => {
             const x = A.x + k * cw; g.rect(x, yy, cw, ch, cutLine, k ? '#ffffff' : M.tint(c, 0.9)); if (!k) g.rect(x + 1.5, yy + 1.5, 3, ch - 3, null, c);
             if (free) fitFree(g, t, x + cw / 2 + 1.5, yy + ch / 2 + 2, cw - 10, { size: k === 1 ? 9 : 5, bold: true, align: 'center', c: P.textCol });
             else fit(g, t, x + cw / 2 + 1.5, yy + ch / 2 + 2, cw - 10, { size: 5, bold: true, align: 'center', c: P.textCol });

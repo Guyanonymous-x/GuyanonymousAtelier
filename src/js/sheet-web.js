@@ -3,38 +3,47 @@
     let sheetWebKey = '';
     function sheetWebOf(tpl) { return state.mode === 'paper' ? REF11.made.find(sheet => sheet.id === tpl.id && sheet.web) : null; }
     function sheetWebBuild(sheet, P) {
-      const scope = '|' + sheet.id, tell = text => { const own = I18N.cur !== 'en' && I18N.has(text + scope) ? TX(text + scope) : ''; return I18N.mark((own && !own.endsWith(scope) ? own : TX(text)).replace(/\u2060/g, '').replace(/\{\d+\}/g, '__________')); }; // a name that is kept as it is comes back with its scope: then the plain text counts
+      const scope = '|' + sheet.id, { blankOf } = REF11, mine = REF11.typed[sheet.id] || {}; let blanks = 0;
+      const tell = text => { const own = I18N.cur !== 'en' && I18N.has(text + scope) ? TX(text + scope) : ''; return I18N.mark((own && !own.endsWith(scope) ? own : TX(text)).replace(/\u2060/g, '')); }; // a name that is kept as it is comes back with its scope: then the plain text counts
       const make = (tag, kids, name) => { const el = document.createElement(tag); if (name) el.className = name; [].concat(kids || []).forEach(kid => el.append(kid)); return el; };
       // **words** in bold, as on the printed sheet
       // i18n-skip-start
-      const NOTE = 'sw-note', WARN = 'sw-note sw-warn', CARDS = 'sw-cards', CARD = 'sw-card', TICKS = 'sw-ticks', BLANKS = 'sw-blanks', JUMP = 'sw-jump';
+      const NOTE = 'sw-note', WARN = 'sw-note sw-warn', CARDS = 'sw-cards', CARD = 'sw-card', TICKS = 'sw-ticks', BLANKS = 'sw-blanks', JUMP = 'sw-jump', GAP = 'sw-gap';
       // a web address in a sentence, and the number of another sheet
       const SPOT = /((?:[A-Za-z0-9-]+\.)+(?:ca|com|org|net|uk|mx|gov|co|scot|wales)(?:\/[\w./?=&-]*[\w/])?(?![\w-]|\.\w)|(?:sheet|feuille|hoja) \d{1,4}(?!\d))/i;
       const link = (kids, address) => { const a = make('a', kids); a.href = address; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; };
       // i18n-skip-end
       const jump = text => { const to = TEMPLATES.find(one => one.n === +/\d+$/.exec(text)[0]); if (!to || to.id === sheet.id) return document.createTextNode(text); const go = make('button', text, JUMP); go.type = 'button'; go.addEventListener('click', () => selectTemplate(to.id)); return go; };
       const plain = text => text.split(SPOT).map((part, at) => (!part ? '' : (I18N.mark(part), at % 2 ? (/ \d+$/.test(part) ? jump(part) : link(part, 'https://' + part.toLowerCase())) : document.createTextNode(part)))).filter(Boolean);
-      const words = (text, inLink) => tell(text).split('**').flatMap((part, at) => { const kids = !part ? [] : inLink ? [document.createTextNode(I18N.mark(part))] : plain(part); return at % 2 && part ? [make('b', kids)] : kids; });
+      // a blank to type in: one row, or as many as the words need. What is typed is drawn on the printed sheet and in the PDF
+      const blank = (key, rows, name, shape) => {
+        blanks++; const el = make(rows ? 'textarea' : 'input', [], shape); if (rows) el.rows = rows; else el.type = 'text'; el.autocomplete = 'off'; el.value = mine[key] || ''; if (name) el.setAttribute('aria-label', name);
+        const grow = () => { if (rows && el.scrollHeight > el.clientHeight + 2) el.style.height = el.scrollHeight + 'px'; };
+        el.addEventListener('input', () => { REF11.type(sheet.id, key, el.value.trim() ? el.value : ''); grow(); }); requestAnimationFrame(grow); return el;
+      };
+      const tick = text => { blanks++; const el = make('input'); el.type = 'checkbox'; el.checked = !!mine[blankOf('tick', text)]; el.addEventListener('change', () => REF11.type(sheet.id, blankOf('tick', text), el.checked)); return make('label', [el, make('div', lines(text))]); };
+      const gaps = (part, text, count) => part.split(/(\{\d+\})/).flatMap(bit => (/^\{\d+\}$/.test(bit) ? [blank(blankOf('gap', text, count.at++), 0, tell(text).replace(/\{\d+\}|\*\*/g, '').trim(), GAP)] : bit ? plain(bit) : []));
+      const words = (text, inLink, count = { at: 0 }) => tell(text).split('**').flatMap((part, at) => { const kids = !part ? [] : inLink ? [document.createTextNode(I18N.mark(part))] : gaps(part, text, count); return at % 2 && part ? [make('b', kids)] : kids; });
       const lines = (cell, address) => [].concat(cell).filter(text => typeof text === 'string' && text).map(text => make('div', address ? link(words(text, true), address) : words(text)));
       const kinds = {
         p: text => make('p', words(text)), small: text => make('p', words(text), 'sw-small'), h: text => make('h3', words(text)), rule: () => make('hr'),
         note: text => make('div', lines(text), NOTE), warn: text => make('div', lines(text), WARN),
-        dots: list => make('ul', list.map(one => make('li', lines(one)))), ticks: list => make('ul', list.map(one => make('li', lines(one))), TICKS), steps: list => make('ol', list.map(one => make('li', lines(one)))),
+        dots: list => make('ul', list.map(one => make('li', lines(one)))), ticks: list => make('ul', list.map(one => make('li', tick(one))), TICKS), steps: list => make('ol', list.map(one => make('li', lines(one)))),
         table: (heads, shares, rows, more) => {
           const total = shares.reduce((sum, one) => sum + one, 0), o = more || {}, table = make('table', make('colgroup', shares.map(one => { const col = make('col'); col.style.width = one / total * 100 + '%'; return col; })));
           if (heads) table.append(make('thead', make('tr', heads.map(head => make('th', words(head))))));
-          table.append(make('tbody', rows.map((row, at) => make('tr', row.map((cell, spot) => make('td', lines(cell, o.links && o.linkAt.includes(spot) ? o.links[at] : ''), o.bold !== false && !spot ? 'sw-first' : ''))))));
+          table.append(make('tbody', rows.map((row, at) => make('tr', row.map((cell, spot) => make('td', REF11.toWrite(rows, spot) ? blank(blankOf('cell', row[0], spot), 2, [tell(String(row[0])), heads && tell(heads[spot])].filter(Boolean).join(' ').replace(/\*\*/g, '')) : lines(cell, o.links && o.linkAt.includes(spot) ? o.links[at] : ''), o.bold !== false && !spot ? 'sw-first' : ''))))));
           return table;
         },
         // cards that are all the same (to cut out) are shown once
         cards: (columns, list) => make('div', list.filter((card, at) => list.findIndex(other => String(other) === String(card)) === at).map(([title, body]) => make('div', [make('h3', words(title)), ...lines(body)], CARD)), CARDS),
-        fields: (columns, list) => make('div', list.map(label => make('div', make('span', words(label)))), BLANKS),
-        lines: (many, label) => make('div', make('div', label ? make('span', words(label)) : []), BLANKS)
+        fields: (columns, list) => make('div', list.map(label => make('label', [make('span', words(label)), blank(blankOf('field', label), 1)])), BLANKS),
+        lines: (many, label) => make('div', make('label', [label ? make('span', words(label)) : '', blank(blankOf('lines', label || many), many, label ? '' : tell('Lines to write on'))]), BLANKS)
       };
       const name = TEMPLATES.find(one => one.id === sheet.id).name, parts = sheet.web(P), named = parts.length && parts[0][0] === name;
       return (named ? [] : [make('h1', words(name))]).concat(parts.flatMap(([title, ...blocks], at) => {
-        const shown = blocks.filter(block => kinds[block[0]]), blank = blocks.some(block => block[0] === 'fields' || block[0] === 'lines');
-        return [make(at || !named ? 'h2' : 'h1', words(title)), ...shown.map(([kind, ...rest]) => kinds[kind](...rest)), ...(blank ? [make('p', words('To write in the blanks, print the sheet. To type in them, save the PDF with “PDF to fill in on screen” (under “Header, footer & printing”).'), 'sw-small')] : [])];
+        const before = blanks, shown = blocks.filter(block => kinds[block[0]]).map(([kind, ...rest]) => kinds[kind](...rest));
+        return [make(at || !named ? 'h2' : 'h1', words(title)), ...shown, ...(!before && blanks ? [make('p', words('You can type in the blanks and tick the boxes here. It is all printed with the sheet and goes into the PDF. It is not saved: when you close the app, it is gone.'), 'sw-small')] : [])];
       }));
     }
     function sheetWebSync() {
@@ -46,7 +55,7 @@
         page = document.createElement('div'); page.id = 'sheet-web'; page.tabIndex = 0; page.dataset.notr = ''; // its text is translated here: the reader of the whole screen would take 911 for the Spanish of "Operator"
          page.append(document.createElement('article')); wrapper.appendChild(page);
         // keys that scroll, copy or select belong to this page, not to the drawing under it
-        page.addEventListener('keydown', e => { if (/^(Arrow|Page|Home|End| |Enter)/.test(e.key) || ((e.ctrlKey || e.metaKey) && /^[ac]$/i.test(e.key))) e.stopPropagation(); });
+        page.addEventListener('keydown', e => { if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName) && !((e.ctrlKey || e.metaKey) && /^[ps]$/i.test(e.key)) || /^(Arrow|Page|Home|End| |Enter)/.test(e.key) || ((e.ctrlKey || e.metaKey) && /^[ac]$/i.test(e.key))) e.stopPropagation(); });
       }
       const P = getPaperParams(tpl), key = [sheet.id, I18N.menu, I18N.cur, JSON.stringify(P)].join('|');
       page.hidden = false; page.style.fontSize = 16 * Math.max(0.6, Math.min(3, state.paper.zoom)) + 'px';

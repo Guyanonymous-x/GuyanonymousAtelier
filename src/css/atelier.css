@@ -338,9 +338,15 @@
     #sheet-web .sw-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17em), 1fr)); gap: 0.8em; margin: 0 0 1em; }
     #sheet-web .sw-card { border: 1px solid #17233b; border-radius: 8px; padding: 0.7em 1em; }
     #sheet-web .sw-card h3 { margin-top: 0; }
-    #sheet-web .sw-ticks { list-style: '☐  '; }
+    #sheet-web .sw-ticks { list-style: none; padding-left: 0; }
+    #sheet-web .sw-ticks label { display: flex; gap: 0.6em; align-items: flex-start; cursor: pointer; font: inherit; color: inherit; margin: 0; }
+    #sheet-web .sw-ticks input { width: 1.15em; height: 1.15em; margin: 0.2em 0 0; flex: none; accent-color: #0b4fb3; }
     #sheet-web .sw-blanks { margin: 0 0 1em; }
-    #sheet-web .sw-blanks > div { border-bottom: 1px solid #17233b; padding: 0.7em 0 0.1em; }
+    #sheet-web .sw-blanks label { display: block; margin: 0 0 0.8em; font: inherit; color: inherit; }
+    #sheet-web textarea, #sheet-web .sw-gap { font: inherit; color: #17233b; background: #f4f7fd; border: 0; border-bottom: 1px solid #17233b; border-radius: 4px 4px 0 0; padding: 0.25em 0.4em; box-sizing: border-box; }
+    #sheet-web textarea { display: block; width: 100%; min-height: 0; resize: vertical; overflow: auto; }
+    #sheet-web .sw-gap { width: 11em; max-width: 100%; }
+    #sheet-web textarea:focus-visible, #sheet-web .sw-gap:focus-visible, #sheet-web .sw-ticks input:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
     #sheet-web .sw-jump { color: #0b4fb3; text-decoration: underline; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
     #sheet-web .sw-jump:focus-visible { outline: 3px solid #0b4fb3; outline-offset: 1px; }
     #sheet-web .sw-first { font-weight: 600; }

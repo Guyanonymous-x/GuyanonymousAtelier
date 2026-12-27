@@ -24,14 +24,14 @@
       function tint(c, k) { const n = parseInt(hex6(c).slice(1), 16); const f = v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0'); return '#' + f(n >> 16) + f((n >> 8) & 255) + f(n & 255); }
 
       // ---- numbers, SI style: no space in a four-digit number, a space between groups of three from five digits on,
-      // a decimal point in English and a decimal comma in French and Spanish ----
+      // a decimal point in English and Spanish and a decimal comma in French ----
       function group(s, frac) { if (s.length < 5) return s; return frac ? s.replace(/(\d{3})(?=\d)/g, '$1' + NB) : s.replace(/\B(?=(\d{3})+(?!\d))/g, NB); }
       function dec(n, e) { // n × 10^e, n a whole number
         let d = String(Math.round(Math.abs(n))), i, f = '';
         if (e >= 0) i = d === '0' ? '0' : d + '0'.repeat(e);
         else { d = d.padStart(-e + 1, '0'); i = d.slice(0, d.length + e); f = d.slice(d.length + e).replace(/0+$/, ''); }
         i = i.replace(/^0+(?=\d)/, '');
-        return (n < 0 ? '-' : '') + group(i) + (f ? (lang() === 'en' ? '.' : ',') + group(f, true) : '');
+        return (n < 0 ? '-' : '') + group(i) + (f ? (lang() === 'fr' ? ',' : '.') + group(f, true) : '');
       }
       function num(x) { const s = (+x).toFixed(9).replace(/\.?0+$/, ''); const [a, b = ''] = s.split('.'); return dec(+(a + b), -b.length); }
       const q = (x, u) => num(x) + NB + u;   // a quantity: number and symbol
@@ -447,7 +447,7 @@
         y += 84;
         panel(g, P, A.x, y, A.w, 52, 'What the prefixes mean', col(P, 3));
         const rows = [[0, 'kilo- means a thousand', '1 km = 1000 m'], [4, 'deci- means a tenth', '1 dm = 0.1 m'], [5, 'centi- means a hundredth', '1 cm = 0.01 m'], [6, 'milli- means a thousandth', '1 mm = 0.001 m']];
-        rows.forEach(([si, t, e], k) => { const yy = y + 15 + k * 9.5; g.rect(A.x + 4, yy - 5, 4, 6.5, null, col(P, si)); g.text(t, A.x + 11, yy, { size: 3.6, bold: true, c: col(P, si) }); g.text(e.replace(/\./g, lang() === 'en' ? '.' : ','), A.x + A.w * 0.62, yy, { size: 3.6, c: P.textCol, free: true }); });
+        rows.forEach(([si, t, e], k) => { const yy = y + 15 + k * 9.5; g.rect(A.x + 4, yy - 5, 4, 6.5, null, col(P, si)); g.text(t, A.x + 11, yy, { size: 3.6, bold: true, c: col(P, si) }); g.text(e.replace(/\./g, lang() === 'fr' ? ',' : '.'), A.x + A.w * 0.62, yy, { size: 3.6, c: P.textCol, free: true }); });
         y += 58;
         const hw = (A.w - 6) / 2;
         stairs(g, P, A.x, y, hw, 50, 'mass', [0, 3], {});
