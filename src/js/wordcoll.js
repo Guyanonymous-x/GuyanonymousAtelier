@@ -4,7 +4,9 @@
      * WORD_COLL_DEFS holds each word's meaning, used as crossword clues and on the back of flash cards. */
     const WORD_COLL = [], WORD_COLL_DEFS = {};
     // in the school lists and dictionary, but never picked for a school puzzle or game: these are not words to play with
+    // i18n-skip-start
     const NOT_TO_PLAY = new Set(['residential school', 'genocide', 'terrorism']);
+    // i18n-skip-end
     (() => {
       const STEPS = [['starter', 'Starter (K to grade 2)', 0, 2], ['stretch', 'Stretch (grades 3 to 6)', 3, 6], ['expert', 'Expert (grades 7 to 12)', 7, 12], ['treasure', 'Treasure (rare and old words)', 0, 12], ['all', 'all tiers', 0, 12]];
       WORDBOOK.forEach(([, id, title, , , rows, rareAt]) => {
