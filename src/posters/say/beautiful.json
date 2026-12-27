@@ -1,0 +1,88 @@
+{
+ "id": "beautiful",
+ "word": "beautiful, pretty",
+ "title": "Instead of “beautiful” and “pretty”",
+ "ask": "What do you see, hear or feel?",
+ "why": "“Beautiful” and “pretty” say that you like it, but they paint no picture. What would we notice if we stood beside you?",
+ "groups": [
+  { "name": "Colour and light", "words": [
+   {"w": "bright", "g": 0, "m": "full of light or strong colour"},
+   {"w": "colourful", "g": 0, "m": "has many different colours"},
+   {"w": "shiny", "g": 1, "m": "smooth, so that it throws back the light"},
+   {"w": "sparkling", "g": 2, "m": "flashes with tiny points of light"},
+   {"w": "glowing", "g": 3, "m": "gives a soft, warm light"},
+   {"w": "vivid", "g": 5, "m": "so strong and clear that it stays in your mind"},
+   {"w": "radiant", "g": 7, "m": "seems to send out light or joy"}
+  ] },
+  { "name": "Small, light or gentle", "words": [
+   {"w": "cute", "g": 0, "m": "small and easy to love"},
+   {"w": "soft", "g": 0, "m": "gentle to touch, hear or look at"},
+   {"w": "dainty", "g": 3, "m": "small, light and neat"},
+   {"w": "delicate", "g": 3, "m": "fine and easy to break"},
+   {"w": "graceful", "g": 4, "m": "moves in a smooth, light way"},
+   {"w": "ethereal", "g": 9, "m": "so light and fine that it hardly seems real"}
+  ] },
+  { "name": "Grand", "words": [
+   {"w": "grand", "g": 2, "m": "big and very special"},
+   {"w": "majestic", "g": 4, "m": "as grand as a king or queen"},
+   {"w": "breathtaking", "g": 4, "m": "makes you stop and hold your breath"},
+   {"w": "magnificent", "g": 5, "m": "very large, rich or splendid"},
+   {"w": "sublime", "g": 10, "m": "so great that it fills you with awe (wonder)"}
+  ] },
+  { "name": "Made with care", "words": [
+   {"w": "neat", "g": 0, "m": "tidy, with everything in its place"},
+   {"w": "fancy", "g": 1, "m": "has lots of extra decoration"},
+   {"w": "elegant", "g": 4, "m": "simple, graceful and well chosen"},
+   {"w": "ornate", "g": 6, "m": "covered all over in decoration"},
+   {"w": "intricate", "g": 6, "m": "made of many small parts that fit together"},
+   {"w": "exquisite", "g": 8, "m": "lovely and perfect in every small detail"}
+  ] },
+  { "name": "Calm and pleasant", "words": [
+   {"w": "peaceful", "g": 1, "m": "quiet, with nothing to worry about"},
+   {"w": "cozy", "g": 2, "m": "warm, small and comfortable"},
+   {"w": "scenic", "g": 4, "m": "has lovely views of nature"},
+   {"w": "charming", "g": 4, "m": "pleasant in a way that makes you smile"},
+   {"w": "melodious", "g": 5, "m": "has a sweet, flowing tune"},
+   {"w": "harmonious", "g": 7, "m": "all the parts go well together"},
+   {"w": "serene", "g": 8, "m": "deeply calm and still"}
+  ] },
+  { "name": "Beautiful inside", "words": [
+   {"w": "kind", "g": 0, "m": "is good to others"},
+   {"w": "friendly", "g": 0, "m": "makes people feel welcome"},
+   {"w": "caring", "g": 1, "m": "looks after others"},
+   {"w": "thoughtful", "g": 2, "m": "thinks of what others need"},
+   {"w": "warm-hearted", "g": 4, "m": "full of kindness and love"},
+   {"w": "gracious", "g": 9, "m": "polite and kind, even when it is not easy"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The flower is pretty.", "clear": "The flower is bright yellow.", "what": "Now we can see the flower in our minds."},
+  {"g": 1, "flat": "The lake was beautiful.", "clear": "The lake was peaceful, with one loon calling far away.", "what": "We can hear how quiet it was."},
+  {"g": 2, "flat": "Grandma is a beautiful person.", "clear": "Grandma is caring: she tucks a note into my lunch bag every day.", "what": "It shows what makes her beautiful to you."},
+  {"g": 3, "flat": "The spider web was pretty.", "clear": "The spider web was delicate, with a drop of rain on every thread.", "what": "The reader sees how fine it is."},
+  {"g": 4, "flat": "The mountains are beautiful.", "clear": "The mountains are majestic: their peaks stand high above the clouds.", "what": "It tells us that their size is what moves you."},
+  {"g": 5, "flat": "The song was beautiful.", "clear": "The song was so melodious that I hummed it all the way home.", "what": "It names what the ear liked: the tune."},
+  {"g": 7, "flat": "The old door is pretty.", "clear": "The old door is ornate, carved with vines, birds and stars.", "what": "We know what kind of beauty it is, and we see the carving."},
+  {"g": 9, "flat": "The poem uses beautiful language.", "clear": "The poem’s language is vivid: I could smell the smoke and hear the ice crack.", "what": "It says what the words do, with proof."}
+ ],
+ "keep": "When something fills you with joy, “It’s beautiful!” can be all you need. “Pretty” also means “quite”, as in “pretty cold”.",
+ "try": [
+  {"g": 0, "s": "The puppy is tiny, with big eyes and floppy ears. It is so ___!", "a": "cute"},
+  {"g": 0, "s": "We painted the wall red, green, blue and orange. Now it is very ___.", "a": "colourful", "also": ["bright"]},
+  {"g": 1, "s": "I rubbed the spoon with a cloth until it was ___.", "a": "shiny", "also": ["sparkling"]},
+  {"g": 2, "s": "With pillows, a blanket and a small lamp, our tent was ___.", "a": "cozy"},
+  {"g": 3, "s": "The butterfly’s wings are so ___ that one touch can tear them.", "a": "delicate", "also": ["dainty"]},
+  {"g": 4, "s": "The dancer moved like a leaf in the wind, light and ___.", "a": "graceful", "also": ["elegant"]},
+  {"g": 4, "s": "They took the ___ road along the cliffs because of the views.", "a": "scenic"},
+  {"g": 6, "s": "Golden leaves, birds and curls covered every bit of the ___ frame.", "a": "ornate", "also": ["fancy"]},
+  {"g": 8, "s": "Hundreds of tiny gears fit together in the ___ clockwork.", "a": "intricate", "also": ["exquisite"]},
+  {"g": 8, "s": "The storm had passed, and not one ripple crossed the lake. It was ___.", "a": "serene", "also": ["peaceful"]},
+  {"g": 9, "s": "She lost the final by one point, yet she was ___ and praised the winner.", "a": "gracious", "also": ["kind", "friendly", "warm-hearted"]},
+  {"g": 11, "s": "Thunder rolled around the huge peaks, and we felt small and full of awe. The sight was ___.", "a": "sublime", "also": ["majestic", "magnificent", "breathtaking"]}
+ ],
+ "talk": [
+  "Look out of the window. Describe one thing without “beautiful” or “pretty”, so that a partner can draw it.",
+  "Can a machine, a proof in math or a kind act be beautiful? What makes it so?",
+  "People are often praised for their looks. What else can you praise? Write one sentence for a classmate."
+ ]
+}

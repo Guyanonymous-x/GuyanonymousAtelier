@@ -1,0 +1,84 @@
+{
+ "id": "cool",
+ "word": "cool, awesome",
+ "title": "Instead of “cool” and “awesome”",
+ "ask": "What is so good about it?",
+ "why": "“Cool” and “awesome” say that you like something, but not why. Is it fun, clever, brave or lovely to look at? We have to guess.",
+ "groups": [
+  { "name": "Fun to do or watch", "words": [
+   {"w": "fun", "g": 0, "m": "makes you smile and want to do it again"},
+   {"w": "exciting", "g": 1, "m": "makes your heart beat faster"},
+   {"w": "thrilling", "g": 3, "m": "so exciting that it gives you a shiver"},
+   {"w": "entertaining", "g": 3, "m": "keeps you happily watching or listening"},
+   {"w": "gripping", "g": 5, "m": "holds your attention so that you cannot stop"},
+   {"w": "exhilarating", "g": 7, "m": "leaves you wide awake and full of life"}
+  ] },
+  { "name": "New or surprising", "words": [
+   {"w": "new", "g": 0, "m": "not seen or done before"},
+   {"w": "surprising", "g": 1, "m": "not what you thought would happen"},
+   {"w": "unusual", "g": 2, "m": "not like most others"},
+   {"w": "original", "g": 4, "m": "a fresh idea, not a copy of another one"},
+   {"w": "innovative", "g": 6, "m": "uses new ideas to do a job better"},
+   {"w": "groundbreaking", "g": 9, "m": "the first of its kind; others will follow"}
+  ] },
+  { "name": "Clever or well made", "words": [
+   {"w": "smart", "g": 1, "m": "shows good thinking"},
+   {"w": "clever", "g": 2, "m": "solves a problem in a quick, neat way"},
+   {"w": "skilful", "g": 3, "m": "done very well after much practice"},
+   {"w": "creative", "g": 3, "m": "full of imagination"},
+   {"w": "ingenious", "g": 6, "m": "so clever that few people would think of it"},
+   {"w": "elegant", "g": 8, "m": "does the job simply, with nothing extra"}
+  ] },
+  { "name": "Lovely to look at", "words": [
+   {"w": "colourful", "g": 0, "m": "has many bright colours"},
+   {"w": "sparkling", "g": 1, "m": "flashes with tiny points of light"},
+   {"w": "stylish", "g": 4, "m": "looks good because it was chosen with care"},
+   {"w": "striking", "g": 4, "m": "you notice it at once"},
+   {"w": "dazzling", "g": 5, "m": "so bright or brilliant that you stop and stare"}
+  ] },
+  { "name": "Brave or good", "words": [
+   {"w": "brave", "g": 0, "m": "does the right thing although it is scary"},
+   {"w": "kind", "g": 0, "m": "is good to others"},
+   {"w": "generous", "g": 2, "m": "gives or shares more than is needed"},
+   {"w": "heroic", "g": 4, "m": "takes a big risk to help others"},
+   {"w": "inspiring", "g": 5, "m": "makes others want to do good things too"},
+   {"w": "admirable", "g": 7, "m": "earns respect, even from people who disagree"}
+  ] },
+  { "name": "Big and full of wonder", "words": [
+   {"w": "huge", "g": 0, "m": "very, very big"},
+   {"w": "amazing", "g": 2, "m": "so good or strange that it is hard to believe"},
+   {"w": "breathtaking", "g": 4, "m": "so beautiful that you almost forget to breathe"},
+   {"w": "magnificent", "g": 5, "m": "very grand and beautiful"},
+   {"w": "awe-inspiring", "g": 7, "m": "fills you with wonder and a little fear"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The slide was cool.", "clear": "The slide was fast and fun.", "what": "Now we know what was good about the slide."},
+  {"g": 1, "flat": "My aunt has a cool job.", "clear": "My aunt has an exciting job: she puts out forest fires.", "what": "We know how the job feels, and why."},
+  {"g": 2, "flat": "That was an awesome trick!", "clear": "That was a clever trick! I still don’t know where the coin went.", "what": "The praise is for the thinking behind the trick."},
+  {"g": 3, "flat": "She is an awesome player.", "clear": "She is a skilful player who can pass with either foot.", "what": "It names her skill, so she knows what you saw."},
+  {"g": 4, "flat": "The view was awesome.", "clear": "The view from the tower was breathtaking.", "what": "It tells what the view did to you."},
+  {"g": 5, "flat": "It was cool that he sat with the new student.", "clear": "It was kind of him to sit with the new student.", "what": "The praise is for what he did for someone else."},
+  {"g": 8, "flat": "The app has a cool design.", "clear": "The app has an elegant design: three buttons do everything.", "what": "The reader learns what makes the design good."},
+  {"g": 10, "flat": "The book is told in a cool way.", "clear": "The book is told in an original way: each chapter is a letter from a different neighbour.", "what": "It makes a claim about the style and backs it up."}
+ ],
+ "keep": "“Cool!” is quick and friendly when you chat. It is also the exact word for air or water that is a little cold, and “cool” can mean calm.",
+ "try": [
+  {"g": 0, "s": "Let’s go down the hill again! That was so ___.", "a": "fun", "also": ["exciting", "thrilling"]},
+  {"g": 0, "s": "The ___ firefighter ran into the burning house.", "a": "brave", "also": ["heroic"]},
+  {"g": 1, "s": "Her ___ scarf is red, blue, yellow and green.", "a": "colourful"},
+  {"g": 2, "s": "Ana gave away half of her lunch. She is very ___.", "a": "generous", "also": ["kind"]},
+  {"g": 3, "s": "After thirty years of practice, the carver is very ___.", "a": "skilful"},
+  {"g": 4, "s": "The judges checked that each story was ___ and not a copy.", "a": "original"},
+  {"g": 5, "s": "The mystery was so ___ that I read until midnight.", "a": "gripping", "also": ["exciting", "thrilling", "entertaining"]},
+  {"g": 6, "s": "She found an ___ way to cook lunch with only a box and sunlight.", "a": "ingenious", "also": ["innovative", "original", "unusual"]},
+  {"g": 7, "s": "The swim in the icy lake was ___: we came out wide awake and laughing.", "a": "exhilarating", "also": ["exciting", "thrilling", "fun"]},
+  {"g": 8, "s": "You may not share her opinion, but her honesty is ___.", "a": "admirable", "also": ["inspiring"]},
+  {"g": 10, "s": "The ___ study was the first to link the two illnesses.", "a": "groundbreaking", "also": ["innovative"]}
+ ],
+ "talk": [
+  "Think of something you called “cool” this week. Which group on the poster does it belong to?",
+  "Can something be thrilling but not admirable, or admirable but not thrilling? Find an example of each.",
+  "“Awesome” once meant “filling people with awe” (wonder mixed with fear). What have you seen or read about that fits the old meaning?"
+ ]
+}

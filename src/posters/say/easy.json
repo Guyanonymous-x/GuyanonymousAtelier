@@ -1,0 +1,80 @@
+{
+ "id": "easy",
+ "word": "easy",
+ "title": "Instead of “easy”",
+ "ask": "What makes it easy?",
+ "why": "“Easy” does not say if a thing is short, clear or something you know well. And what is easy for you may be hard for the person beside you.",
+ "groups": [
+  { "name": "Quick to do", "words": [
+   {"w": "quick", "g": 0, "m": "takes little time"},
+   {"w": "short", "g": 0, "m": "soon finished"},
+   {"w": "in no time", "g": 2, "m": "so fast that you hardly notice"},
+   {"w": "a breeze", "g": 4, "m": "quick and pleasant (said among friends)"},
+   {"w": "effortless", "g": 5, "m": "seems to take no work at all"},
+   {"w": "streamlined", "g": 8, "m": "with every step that is not needed taken out"}
+  ] },
+  { "name": "Clear to understand", "words": [
+   {"w": "clear", "g": 1, "m": "you know at once what it means"},
+   {"w": "simple", "g": 1, "m": "has only a few parts or steps"},
+   {"w": "plain", "g": 3, "m": "uses everyday words and no decoration"},
+   {"w": "obvious", "g": 3, "m": "anyone can see it at once"},
+   {"w": "straightforward", "g": 5, "m": "clear from start to finish, with no tricks"},
+   {"w": "accessible", "g": 6, "m": "made so that everyone can use or reach it"},
+   {"w": "self-explanatory", "g": 8, "m": "needs nobody to explain it"},
+   {"w": "intuitive", "g": 9, "m": "you can guess how it works, and you guess right"}
+  ] },
+  { "name": "I know how", "words": [
+   {"w": "by myself", "g": 0, "m": "with no help"},
+   {"w": "I know how", "g": 1, "m": "I have learned to do it"},
+   {"w": "I practised", "g": 2, "m": "I did it many times, and now it goes well"},
+   {"w": "familiar", "g": 3, "m": "I have seen it or done it before"},
+   {"w": "automatic", "g": 5, "m": "I do it without thinking about it"},
+   {"w": "second nature", "g": 7, "m": "so well learned that it feels natural"}
+  ] },
+  { "name": "Gentle or light", "words": [
+   {"w": "light", "g": 0, "m": "not heavy"},
+   {"w": "gentle", "g": 0, "m": "not steep, not rough, not too fast"},
+   {"w": "comfortable", "g": 1, "m": "nothing hurts and nothing worries you"},
+   {"w": "relaxed", "g": 3, "m": "calm, with no hurry"},
+   {"w": "manageable", "g": 4, "m": "not too much for you to handle"},
+   {"w": "leisurely", "g": 7, "m": "slow and pleasant, with time to spare"}
+  ] },
+  { "name": "Too easy", "words": [
+   {"w": "boring", "g": 1, "m": "does not keep you interested"},
+   {"w": "repetitive", "g": 4, "m": "the same thing again and again"},
+   {"w": "unchallenging", "g": 5, "m": "teaches you nothing new"},
+   {"w": "superficial", "g": 9, "m": "stays on the surface and misses what is below"},
+   {"w": "simplistic", "g": 9, "m": "makes a big problem look simpler than it is"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "This book is easy.", "clear": "I can read this book by myself.", "what": "It shows what you can do. That is something to be proud of!"},
+  {"g": 1, "flat": "It’s easy! Just tie it.", "clear": "I can show you. First, make a loop.", "what": "“Easy” can hurt a person who finds it hard. A first step helps."},
+  {"g": 3, "flat": "The test was easy.", "clear": "The test felt familiar, because we had practised every kind of question.", "what": "It gives the reason: the practice, not luck."},
+  {"g": 4, "flat": "The trail is easy.", "clear": "The trail is gentle: flat, wide and without stairs.", "what": "Now people with a stroller or a wheelchair know what to expect."},
+  {"g": 5, "flat": "The math homework was easy.", "clear": "The math homework was repetitive: thirty questions of the same kind.", "what": "The teacher learns what to change."},
+  {"g": 6, "flat": "The website is easy to use.", "clear": "The website is accessible: it works with a mouse, a keyboard or a screen reader.", "what": "It says who can use it, and how."},
+  {"g": 9, "flat": "The app is easy.", "clear": "The app is intuitive: I guessed what each button did, and I was right.", "what": "It explains why nobody needs a manual."},
+  {"g": 11, "flat": "The essay gives an easy answer.", "clear": "The essay gives a simplistic answer: it blames the whole war on one man.", "what": "It points to the weak spot and gives the proof."}
+ ],
+ "keep": "“Easy” is fine when you speak for yourself: “That was easy for me.” It is also right in “take it easy” and “easy to clean”.",
+ "try": [
+  {"g": 0, "s": "This bag is full of feathers. It is very ___.", "a": "light"},
+  {"g": 0, "s": "The story has only four pages. It is ___.", "a": "short", "also": ["quick"]},
+  {"g": 1, "s": "Nobody helped me. I put my boots on ___!", "a": "by myself"},
+  {"g": 3, "s": "I walk down this street every day, so it is ___ to me.", "a": "familiar"},
+  {"g": 3, "s": "Muddy paw prints led to the sofa, so it was ___ who had been there.", "a": "obvious", "also": ["clear", "plain"]},
+  {"g": 4, "s": "Forty pages in one night is too much, but five pages a day is ___.", "a": "manageable"},
+  {"g": 5, "s": "Putting the same label on a thousand jars is ___ work.", "a": "repetitive", "also": ["boring", "unchallenging"]},
+  {"g": 6, "s": "With a ramp and wide doors, the library is now ___ to people who use wheelchairs.", "a": "accessible"},
+  {"g": 7, "s": "After years of driving, checking the mirror is ___ to her.", "a": "second nature"},
+  {"g": 7, "s": "We had the whole afternoon, so we took a ___ walk along the river.", "a": "leisurely", "also": ["relaxed", "gentle"]},
+  {"g": 8, "s": "The office cut the form from nine pages to one and dropped two signatures. The process is now ___.", "a": "streamlined", "also": ["simple", "straightforward", "quick"]},
+  {"g": 11, "s": "“People are poor because they do not work” is a ___ claim: it ignores wages, illness and luck.", "a": "simplistic", "also": ["superficial"]}
+ ],
+ "talk": [
+  "Has somebody ever said “That’s easy!” when you found it hard? What could the person have said instead?",
+  "Name something that is easy for you now and was hard a year ago. What changed?",
+  "Is an easy task a good task? When would you choose a harder one?"
+ ]
+}

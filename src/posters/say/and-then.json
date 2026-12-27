@@ -1,0 +1,87 @@
+{
+ "id": "and-then",
+ "word": "and then",
+ "title": "Instead of “and then”",
+ "ask": "How do the two events fit together?",
+ "why": "“And then” puts everything in one long row. It hides how much time went by, what caused what and which moment matters most.",
+ "groups": [
+  { "name": "One after the other", "words": [
+   {"w": "first", "g": 0, "m": "this starts it"},
+   {"w": "next", "g": 0, "m": "this follows"},
+   {"w": "after that", "g": 0, "m": "when the thing before was done"},
+   {"w": "finally", "g": 2, "m": "last of all, or after a long wait"},
+   {"w": "(a period)", "g": 2, "m": "end the sentence, and start a new one"},
+   {"w": "afterwards", "g": 4, "m": "when it was all over"},
+   {"w": "subsequently", "g": 9, "m": "later, and after something else; formal"}
+  ] },
+  { "name": "How long it took", "words": [
+   {"w": "soon", "g": 1, "m": "only a little time went by"},
+   {"w": "later", "g": 1, "m": "some time went by"},
+   {"w": "the next day", "g": 1, "m": "one night went by"},
+   {"w": "right away", "g": 3, "m": "no time went by at all"},
+   {"w": "before long", "g": 4, "m": "sooner than you might expect"},
+   {"w": "eventually", "g": 5, "m": "after a long time or many tries"}
+  ] },
+  { "name": "At the same time", "words": [
+   {"w": "while", "g": 0, "m": "two things go on together"},
+   {"w": "when", "g": 0, "m": "one thing happens at the moment of another"},
+   {"w": "at the same time", "g": 3, "m": "together, not one after the other"},
+   {"w": "meanwhile", "g": 4, "m": "somewhere else, during that time"},
+   {"w": "simultaneously", "g": 7, "m": "at exactly the same moment"}
+  ] },
+  { "name": "All of a sudden", "words": [
+   {"w": "suddenly", "g": 1, "m": "fast, and nobody expected it"},
+   {"w": "just then", "g": 2, "m": "at that very moment"},
+   {"w": "all at once", "g": 3, "m": "in one moment, not bit by bit"},
+   {"w": "without warning", "g": 4, "m": "there was no sign that it would happen"},
+   {"w": "instantly", "g": 6, "m": "in less than a second"},
+   {"w": "abruptly", "g": 7, "m": "it stopped or changed in the middle"}
+  ] },
+  { "name": "One caused the other", "words": [
+   {"w": "so", "g": 0, "m": "the first thing made the second happen"},
+   {"w": "because", "g": 1, "m": "tells the reason"},
+   {"w": "that is why", "g": 1, "m": "looks back at the reason"},
+   {"w": "as a result", "g": 4, "m": "starts a sentence about what came of it"},
+   {"w": "which led to", "g": 6, "m": "one event opened the way for the next"},
+   {"w": "consequently", "g": 8, "m": "one event caused the next; formal"}
+  ] },
+  { "name": "It took a turn", "words": [
+   {"w": "but", "g": 0, "m": "something got in the way"},
+   {"w": "until", "g": 1, "m": "it went on up to that moment, and it stopped"},
+   {"w": "instead", "g": 2, "m": "one thing did not happen, and another did"},
+   {"w": "however", "g": 4, "m": "starts a sentence that turns the story"},
+   {"w": "in the end", "g": 5, "m": "after all the ups and downs"},
+   {"w": "only to find", "g": 7, "m": "he hoped for one thing and met another"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I got up and then I ate and then I went to school.", "clear": "First, I got up. Next, I ate. After that, I went to school.", "what": "Every step has a short sentence of its own."},
+  {"g": 1, "flat": "We played and then it rained.", "clear": "We played until it rained.", "what": "One small word tells us that the rain ended the game."},
+  {"g": 2, "flat": "I opened the box and then a frog jumped out.", "clear": "I opened the box. Suddenly, a frog jumped out!", "what": "The short stop makes us wait, and the surprise is bigger."},
+  {"g": 3, "flat": "Mia painted the wall and then Jo was mixing glue.", "clear": "Mia painted the wall while Jo mixed the glue.", "what": "Now we see them at work side by side."},
+  {"g": 4, "flat": "He missed the bus and then he was late.", "clear": "He missed the bus, so he was late.", "what": "It tells the cause, not only the order."},
+  {"g": 5, "flat": "She practised and then she could juggle.", "clear": "She practised every day for months, and eventually she could juggle.", "what": "We feel the time and the work."},
+  {"g": 7, "flat": "He ran to the station and then the train was gone.", "clear": "He ran to the station, only to find that the train was gone.", "what": "We feel his hope and his disappointment."},
+  {"g": 9, "flat": "The factory closed and then people moved away.", "clear": "The factory closed. Consequently, half of the families moved away.", "what": "This claims that one caused the other, so the reader may ask for proof."}
+ ],
+ "keep": "“And then” sounds natural when you tell a story aloud. In writing, save it for one big moment: “And then the lights went out.”",
+ "try": [
+  {"g": 0, "s": "Put your socks on ___. Your boots come after.", "a": "first"},
+  {"g": 0, "s": "Please hold the ladder ___ I climb up.", "a": "while", "also": ["when"]},
+  {"g": 1, "s": "Keep stirring ___ all the sugar is gone.", "a": "until"},
+  {"g": 2, "s": "The house was quiet. ___, a door slammed!", "a": "suddenly", "also": ["just then", "all at once", "without warning"]},
+  {"g": 2, "s": "The ice was too thin for skating, so we went sledding ___.", "a": "instead"},
+  {"g": 4, "s": "The cat slept upstairs. ___, the mice had a party in the kitchen.", "a": "meanwhile", "also": ["at the same time"]},
+  {"g": 5, "s": "The engine would not start. She tried eleven times, and ___ it did.", "a": "eventually", "also": ["finally", "in the end"]},
+  {"g": 6, "s": "The pipes froze and burst, ___ a flood in the basement.", "a": "which led to"},
+  {"g": 7, "s": "The music stopped ___, in the middle of a note.", "a": "abruptly", "also": ["suddenly", "without warning", "all at once", "instantly"]},
+  {"g": 7, "s": "The two runners crossed the line ___, so there were two winners.", "a": "simultaneously", "also": ["at the same time"]},
+  {"g": 8, "s": "She opened the safe, ___ that the papers were gone.", "a": "only to find"},
+  {"g": 10, "s": "The law was passed in 1960 and was ___ changed three times.", "a": "subsequently", "also": ["later", "afterwards", "eventually"]}
+ ],
+ "talk": [
+  "Tell a partner about your morning without “and then”. Your partner listens for it.",
+  "Take two events. Join them with a time word, then with “so”, then with “but”. How does the story change?",
+  "Find a very long sentence in a story of yours. Where could a period do the job?"
+ ]
+}

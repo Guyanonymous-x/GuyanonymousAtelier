@@ -1,0 +1,78 @@
+{
+ "id": "literally",
+ "word": "literally",
+ "title": "Instead of “literally”",
+ "ask": "Did it really happen that way?",
+ "why": "“Literally” means “exactly as the words say”. If it only makes a sentence louder, we cannot tell what happened from what is a joke.",
+ "groups": [
+  { "name": "Yes, it is true", "words": [
+   {"w": "really", "g": 0, "m": "it is so; I am not making it up"},
+   {"w": "for real", "g": 0, "m": "not pretend (said among friends)"},
+   {"w": "actually", "g": 3, "m": "true, although you may not expect it"},
+   {"w": "in fact", "g": 4, "m": "here is the truth, and it may surprise you"},
+   {"w": "truly", "g": 5, "m": "honestly and fully so"}
+  ] },
+  { "name": "Word for word", "words": [
+   {"w": "the same words", "g": 1, "m": "nothing was changed in what was said"},
+   {"w": "exactly", "g": 2, "m": "no more, no less and no different"},
+   {"w": "word for word", "g": 3, "m": "every word is the same, in the same order"},
+   {"w": "precisely", "g": 5, "m": "exact, down to the smallest detail"},
+   {"w": "to the letter", "g": 6, "m": "doing just what the rule or the recipe says"},
+   {"w": "verbatim", "g": 9, "m": "in the very same words; used for records"}
+  ] },
+  { "name": "It is a strong feeling", "words": [
+   {"w": "very", "g": 0, "m": "makes the next word stronger"},
+   {"w": "so", "g": 0, "m": "“so tired”: strong, and you can add “that...”"},
+   {"w": "so much", "g": 1, "m": "a great deal"},
+   {"w": "completely", "g": 3, "m": "in every way, with nothing left over"},
+   {"w": "extremely", "g": 4, "m": "far more than usual"},
+   {"w": "utterly", "g": 7, "m": "completely; often for something bad"}
+  ] },
+  { "name": "It is a picture in words", "words": [
+   {"w": "it felt like", "g": 1, "m": "it was not so, but it seemed so to me"},
+   {"w": "just joking", "g": 2, "m": "I said it for fun"},
+   {"w": "as if", "g": 2, "m": "compares it with something that is not real"},
+   {"w": "in a way", "g": 4, "m": "true if you look at it from one side"},
+   {"w": "so to speak", "g": 7, "m": "I know that these words are only a picture"},
+   {"w": "figuratively", "g": 7, "m": "the words paint a picture and are not fact"},
+   {"w": "metaphorically", "g": 9, "m": "one thing is called another to show a likeness"}
+  ] },
+  { "name": "Give the fact instead", "words": [
+   {"w": "every one", "g": 1, "m": "all of them; nobody and nothing is left out"},
+   {"w": "not one", "g": 2, "m": "none at all"},
+   {"w": "the whole time", "g": 2, "m": "from the first minute to the last"},
+   {"w": "at least", "g": 3, "m": "this many, or more"},
+   {"w": "without a break", "g": 4, "m": "it did not stop, not even for a minute"}
+  ] }
+ ],
+ "swap": [
+  {"g": 1, "flat": "I literally ate a hundred pancakes.", "clear": "I ate six pancakes, and it felt like a hundred!", "what": "We get the true number, and the joke still works."},
+  {"g": 2, "flat": "I was literally frozen.", "clear": "I was so cold that my teeth chattered.", "what": "It says what the cold did to you."},
+  {"g": 3, "flat": "Literally everybody was at the party.", "clear": "Every one of my cousins was at the party.", "what": "Now we know who “everybody” is."},
+  {"g": 4, "flat": "My brother literally never cleans up.", "clear": "My brother has not cleaned up once this week.", "what": "It is true, and it is fairer to your brother."},
+  {"g": 5, "flat": "We literally died laughing.", "clear": "We laughed until our stomachs hurt.", "what": "It really happened, and we can feel it."},
+  {"g": 6, "flat": "She was literally on fire in that game.", "clear": "She scored five goals in ten minutes.", "what": "The fact is stronger than the noise around it."},
+  {"g": 8, "flat": "He literally said that we are hopeless.", "clear": "His words were, “This team is hopeless.”", "what": "The quotation marks promise that these are his own words."},
+  {"g": 9, "flat": "The novel literally opens a door to the past.", "clear": "The novel opens a door to the past.", "what": "The picture is clear and strong without help."}
+ ],
+ "keep": "Keep “literally” for something true that sounds like a joke: “It was so hot that the candles literally melted on the table.”",
+ "try": [
+  {"g": 0, "s": "Is there ___ a bear in the yard? Yes, look, there it is!", "a": "really", "also": ["truly", "actually"]},
+  {"g": 0, "s": "I was ___ tired that I fell asleep in the car.", "a": "so"},
+  {"g": 1, "s": "The bag was small, but ___ a ton of bricks.", "a": "it felt like"},
+  {"g": 1, "s": "There were ten buns, and we ate ___ of them.", "a": "every one"},
+  {"g": 2, "s": "I’m not angry with you! I was ___.", "a": "just joking"},
+  {"g": 3, "s": "She jumped back ___ the floor were hot.", "a": "as if"},
+  {"g": 4, "s": "People say that bats are blind. ___, they can see.", "a": "in fact", "also": ["actually"]},
+  {"g": 5, "s": "The baby cried for three hours ___.", "a": "without a break"},
+  {"g": 6, "s": "We followed the recipe ___ and changed nothing.", "a": "to the letter", "also": ["exactly", "precisely", "word for word"]},
+  {"g": 7, "s": "“It is raining cats and dogs” is meant ___: no animals fall.", "a": "figuratively", "also": ["metaphorically"]},
+  {"g": 8, "s": "The library is the heart of the school, ___.", "a": "so to speak", "also": ["in a way", "figuratively", "metaphorically"]},
+  {"g": 10, "s": "The clerk wrote down the speech ___, with every “um” and every pause.", "a": "verbatim", "also": ["word for word", "exactly"]}
+ ],
+ "talk": [
+  "Draw what this would look like if it were true word for word: “My room is a zoo.”",
+  "Good writers have used “literally” to make a sentence stronger for a very long time, and dictionaries list that use. Is it wrong? Give your reasons.",
+  "Tell a true story that sounds like a joke. Where does “literally” really help?"
+ ]
+}

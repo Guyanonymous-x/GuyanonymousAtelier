@@ -1,0 +1,87 @@
+{
+ "id": "hard",
+ "word": "hard",
+ "title": "Instead of “hard”",
+ "ask": "What makes it hard?",
+ "why": "“Hard” can mean tiring, confusing, strict, sad or solid. When you say which one you mean, other people know how to help.",
+ "groups": [
+  { "name": "Hard to work out", "words": [
+   {"w": "tricky", "g": 0, "m": "looks simple, but it can fool you"},
+   {"w": "puzzling", "g": 2, "m": "makes you wonder what the answer is"},
+   {"w": "confusing", "g": 2, "m": "mixed up or not clear"},
+   {"w": "complicated", "g": 3, "m": "has many parts or steps"},
+   {"w": "challenging", "g": 4, "m": "tests what you can do"},
+   {"w": "complex", "g": 7, "m": "many parts that all affect each other"},
+   {"w": "perplexing", "g": 9, "m": "so puzzling that it troubles you"}
+  ] },
+  { "name": "Hard for the body", "words": [
+   {"w": "heavy", "g": 0, "m": "takes strong arms to lift"},
+   {"w": "tiring", "g": 1, "m": "makes you want to rest"},
+   {"w": "exhausting", "g": 3, "m": "uses up all your energy"},
+   {"w": "strenuous", "g": 6, "m": "needs a lot of strength or effort"},
+   {"w": "gruelling", "g": 7, "m": "very long and very tiring"},
+   {"w": "laborious", "g": 8, "m": "slow, and takes a great deal of work"}
+  ] },
+  { "name": "Hard to the touch", "words": [
+   {"w": "solid", "g": 0, "m": "not soft, not runny and not hollow"},
+   {"w": "stiff", "g": 1, "m": "does not bend easily"},
+   {"w": "firm", "g": 2, "m": "keeps its shape when you press it"},
+   {"w": "tough", "g": 2, "m": "hard to break, tear or chew"},
+   {"w": "rigid", "g": 5, "m": "does not bend at all"}
+  ] },
+  { "name": "Hard on the heart", "words": [
+   {"w": "sad", "g": 0, "m": "makes you want to cry"},
+   {"w": "scary", "g": 0, "m": "makes you afraid"},
+   {"w": "lonely", "g": 1, "m": "you feel alone and wish for company"},
+   {"w": "upsetting", "g": 3, "m": "makes you sad, angry or worried"},
+   {"w": "stressful", "g": 5, "m": "puts a lot of pressure on you"},
+   {"w": "heartbreaking", "g": 6, "m": "causes very deep sadness"}
+  ] },
+  { "name": "Hard on people", "words": [
+   {"w": "mean", "g": 0, "m": "unkind on purpose"},
+   {"w": "strict", "g": 2, "m": "wants every rule to be followed"},
+   {"w": "harsh", "g": 4, "m": "rough or unkind; very unpleasant to live through"},
+   {"w": "demanding", "g": 6, "m": "asks for a lot of time, skill or effort"},
+   {"w": "severe", "g": 7, "m": "very strict or very serious"},
+   {"w": "relentless", "g": 9, "m": "goes on and on and does not ease up"}
+  ] },
+  { "name": "How you worked or pushed", "words": [
+   {"w": "my best", "g": 0, "m": "as well as I can"},
+   {"w": "with all my might", "g": 1, "m": "with all the strength I have"},
+   {"w": "steadily", "g": 3, "m": "at an even pace, without stopping"},
+   {"w": "forcefully", "g": 4, "m": "with great strength"},
+   {"w": "tirelessly", "g": 5, "m": "on and on, without giving up"},
+   {"w": "diligently", "g": 6, "m": "with care and effort, day after day"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The puzzle is hard.", "clear": "The puzzle is tricky, because all the pieces are blue.", "what": "Now we know why it takes so long."},
+  {"g": 1, "flat": "The bread is hard.", "clear": "The bread is as solid as a rock!", "what": "We can almost hear it knock on the table."},
+  {"g": 2, "flat": "The instructions are hard.", "clear": "The instructions are confusing: step 4 comes before step 3.", "what": "It says what is wrong, so somebody can fix it."},
+  {"g": 3, "flat": "Moving away was hard.", "clear": "Moving away was lonely, because I did not know anyone.", "what": "A friend who hears this knows what to do."},
+  {"g": 5, "flat": "He worked hard on the garden.", "clear": "He worked steadily on the garden, one row every evening.", "what": "It shows how he worked, not only that he did."},
+  {"g": 6, "flat": "Our coach is hard.", "clear": "Our coach is demanding: she wants us to practise every pass until it works.", "what": "It is clearer, and it is fairer to the coach."},
+  {"g": 7, "flat": "The hike was hard.", "clear": "The hike was gruelling: nine hours uphill in the rain.", "what": "The reader feels how long it was."},
+  {"g": 10, "flat": "That winter was hard.", "clear": "That winter was severe: snow closed the roads until May, and food ran low.", "what": "The facts let the reader judge how bad it was."}
+ ],
+ "keep": "“Hard” is the exact word for a hard shell. It is also a good first word when you do not know the trouble yet: “This is hard. Let me find out why.”",
+ "try": [
+  {"g": 0, "s": "I can’t lift this bag. It is too ___.", "a": "heavy"},
+  {"g": 1, "s": "All the others were away, and Sam had nobody to talk to. He felt ___.", "a": "lonely", "also": ["sad"]},
+  {"g": 1, "s": "The jam jar was stuck, so I turned the lid ___.", "a": "with all my might", "also": ["forcefully"]},
+  {"g": 2, "s": "One sign says “Go left” and the other says “Go right”. That is ___.", "a": "confusing", "also": ["puzzling"]},
+  {"g": 2, "s": "The librarian is ___ about one rule: no food near the books.", "a": "strict", "also": ["firm"]},
+  {"g": 3, "s": "The plan has forty parts and ninety steps. It is very ___.", "a": "complicated", "also": ["complex", "confusing"]},
+  {"g": 4, "s": "“This is the worst cake I have ever eaten” is a ___ thing to say to a child.", "a": "harsh", "also": ["mean"]},
+  {"g": 6, "s": "Nia studied ___: she read every page, checked every answer and never skipped a day.", "a": "diligently", "also": ["steadily", "tirelessly"]},
+  {"g": 6, "s": "Carrying bricks up the stairs all day is ___ work.", "a": "strenuous", "also": ["exhausting", "tiring", "heavy", "gruelling", "demanding"]},
+  {"g": 8, "s": "Copying the whole book by hand, letter by letter, was a slow and ___ job.", "a": "laborious", "also": ["tiring", "exhausting"]},
+  {"g": 8, "s": "The drought (a long time without rain) was so ___ that the river dried up.", "a": "severe", "also": ["relentless"]},
+  {"g": 10, "s": "The ___ heat went on day and night for a month, without one cool hour.", "a": "relentless", "also": ["severe"]}
+ ],
+ "talk": [
+  "What was the hardest thing you did this month? Say what made it hard: the thinking, the work or the feelings.",
+  "“This is hard” or “I find this hard”: is there a difference?",
+  "A friend says, “School is hard.” Which three questions could you ask to find out what your friend means?"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "shows",
+ "word": "shows",
+ "title": "Instead of “shows”",
+ "ask": "How does it help your idea?",
+ "why": "“This shows that” fits any quote or picture, so it tells us little. Does your example prove the idea, hint at it or explain it?",
+ "groups": [
+  { "name": "It lets us see", "words": [
+   {"w": "we can see", "g": 0, "m": "I point at something that is there"},
+   {"w": "tells us", "g": 0, "m": "gives us the news or the facts"},
+   {"w": "describes", "g": 2, "m": "says in words what something is like"},
+   {"w": "illustrates", "g": 5, "m": "makes an idea clear with an example or picture"},
+   {"w": "demonstrates", "g": 6, "m": "makes it clear by doing it, or step by step"},
+   {"w": "depicts", "g": 7, "m": "paints a picture of it, in art or in words"}
+  ] },
+  { "name": "It makes us sure", "words": [
+   {"w": "we know because", "g": 1, "m": "I say how I found out"},
+   {"w": "proves", "g": 4, "m": "leaves no doubt at all"},
+   {"w": "supports", "g": 5, "m": "helps an idea stand, but does not prove it alone"},
+   {"w": "confirms", "g": 6, "m": "makes us sure of what we already thought"},
+   {"w": "establishes", "g": 9, "m": "makes it a fact that others can build on"},
+   {"w": "corroborates", "g": 11, "m": "backs it up from a second, separate source"}
+  ] },
+  { "name": "It gives a clue", "words": [
+   {"w": "looks like", "g": 0, "m": "my eyes tell me, but I am not sure yet"},
+   {"w": "makes me think", "g": 1, "m": "it gives me an idea"},
+   {"w": "hints at", "g": 3, "m": "gives a small clue, but does not say it"},
+   {"w": "suggests", "g": 5, "m": "makes it seem likely"},
+   {"w": "implies", "g": 7, "m": "says it without using the words"},
+   {"w": "foreshadows", "g": 7, "m": "gives an early sign of what will happen later"},
+   {"w": "indicates", "g": 8, "m": "points to it, as a sign or a measurement does"}
+  ] },
+  { "name": "It uncovers something", "words": [
+   {"w": "lets us find", "g": 1, "m": "helps us see what we could not see before"},
+   {"w": "reveals", "g": 4, "m": "lets us see something that was hidden"},
+   {"w": "uncovers", "g": 4, "m": "brings out what was covered or secret"},
+   {"w": "exposes", "g": 7, "m": "brings something bad or false into the open"},
+   {"w": "betrays", "g": 10, "m": "gives away a feeling that someone tries to hide"}
+  ] },
+  { "name": "It says why or how", "words": [
+   {"w": "tells us why", "g": 1, "m": "gives the reason"},
+   {"w": "helps us understand", "g": 2, "m": "makes a thing clear in our minds"},
+   {"w": "explains", "g": 3, "m": "gives the reasons or the steps"},
+   {"w": "clarifies", "g": 6, "m": "clears up something that was hard to follow"},
+   {"w": "accounts for", "g": 9, "m": "is the reason that something is as it is"}
+  ] },
+  { "name": "It makes us feel or notice", "words": [
+   {"w": "points to", "g": 2, "m": "says “Look here!”"},
+   {"w": "highlights", "g": 5, "m": "makes one part stand out from the rest"},
+   {"w": "emphasizes", "g": 6, "m": "gives extra weight to it"},
+   {"w": "symbolizes", "g": 7, "m": "stands for a bigger idea"},
+   {"w": "conveys", "g": 8, "m": "carries a feeling or an idea to the reader"},
+   {"w": "evokes", "g": 9, "m": "wakes up a feeling or a memory"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "This shows it is cold.", "clear": "We can see mittens and snow, so it is cold.", "what": "First we say what we see. Then we say what it means."},
+  {"g": 1, "flat": "The picture shows that he is sad.", "clear": "He has tears on his cheeks. That makes me think he is sad.", "what": "The tears are in the picture. “Sad” is our own idea."},
+  {"g": 4, "flat": "This shows that Omar is brave.", "clear": "When Omar goes back for the dog, he reveals how brave he is.", "what": "It names the moment, and it says that his courage was hidden until now."},
+  {"g": 5, "flat": "The track shows that a fox was here.", "clear": "The track proves that an animal was here, and its size suggests a fox.", "what": "One part is certain, and the other is a good guess. Now we can tell them apart."},
+  {"g": 7, "flat": "This line shows that she is lonely.", "clear": "This line implies that she is lonely: she sets two plates and eats alone.", "what": "The story never says “lonely”. “Implies” tells us that you read between the lines."},
+  {"g": 7, "flat": "The dark sky shows that something bad will happen.", "clear": "The dark sky foreshadows the accident in the next chapter.", "what": "It names what the writer is doing, and where it leads."},
+  {"g": 9, "flat": "The graph shows that rain gives people colds.", "clear": "The graph indicates that colds are more common in rainy months.", "what": "It claims only what the graph can tell us. Two things happen together; one may not cause the other."},
+  {"g": 10, "flat": "The broken clock shows the theme.", "clear": "The broken clock symbolizes the family’s refusal to move on.", "what": "It says what the clock stands for, so the theme is no longer a mystery."}
+ ],
+ "keep": "“Shows” is the best word when we can truly see it: “The map shows three rivers.” One “shows” in an essay is fine. Ten of them hide your thinking.",
+ "try": [
+  {"g": 0, "s": "The sky is full of dark clouds. It ___ rain.", "a": "looks like"},
+  {"g": 1, "s": "This page ___ the leaves fall: the tree is getting ready for winter.", "a": "tells us why"},
+  {"g": 2, "s": "The first page ___ the house: it is tall, red and very old.", "a": "describes"},
+  {"g": 4, "s": "On the last page, a letter ___ the family’s secret.", "a": "reveals", "also": ["uncovers", "exposes"]},
+  {"g": 5, "s": "The video ___ that the dog ate the cake, for we see every bite.", "a": "proves", "also": ["confirms"]},
+  {"g": 6, "s": "We already thought that the bridge was safe, and the new test ___ it.", "a": "confirms", "also": ["proves", "supports"]},
+  {"g": 7, "s": "In this poem, the white dove ___ peace.", "a": "symbolizes"},
+  {"g": 7, "s": "The storm on page one ___ the disaster at the end.", "a": "foreshadows", "also": ["hints at"]},
+  {"g": 8, "s": "The speaker says “never” three times, which ___ how firm her refusal is.", "a": "emphasizes", "also": ["highlights", "conveys"]},
+  {"g": 9, "s": "The smell of pine and wood smoke ___ a winter from his childhood.", "a": "evokes"},
+  {"g": 11, "s": "His voice is calm, but his shaking hand ___ his fear.", "a": "betrays", "also": ["reveals", "exposes"]},
+  {"g": 12, "s": "A second witness, who never met the first, ___ her story.", "a": "corroborates", "also": ["confirms", "supports"]}
+ ],
+ "talk": [
+  "Look at a picture in a book. Say what you can see. Then say what it makes you think.",
+  "Put these in order, from least sure to most sure: “hints at”, “proves”, “suggests”. When is each one honest?",
+  "Circle every “shows” in your last piece of writing. Change only those that hide a clearer verb."
+ ]
+}

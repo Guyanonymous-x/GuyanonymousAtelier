@@ -1,0 +1,81 @@
+{
+ "id": "weird",
+ "word": "weird",
+ "title": "Instead of “weird”",
+ "ask": "What is different about it?",
+ "why": "“Weird” only says that something is not what you are used to. It hides what is different, and it can hurt when it is said about a person.",
+ "groups": [
+  { "name": "Not seen often", "words": [
+   {"w": "different", "g": 1, "m": "not the same as the others"},
+   {"w": "unusual", "g": 2, "m": "not like most others"},
+   {"w": "rare", "g": 2, "m": "there are only a few, or it hardly ever happens"},
+   {"w": "uncommon", "g": 3, "m": "found now and then, but not often"},
+   {"w": "unfamiliar", "g": 4, "m": "I do not know it yet"},
+   {"w": "unconventional", "g": 7, "m": "not done in the way people usually do it"}
+  ] },
+  { "name": "Not expected", "words": [
+   {"w": "surprising", "g": 0, "m": "not what I thought would happen"},
+   {"w": "unexpected", "g": 3, "m": "nobody saw it coming"},
+   {"w": "astonishing", "g": 5, "m": "so surprising that it is hard to believe"},
+   {"w": "remarkable", "g": 6, "m": "worth noticing and telling others about"}
+  ] },
+  { "name": "Hard to explain", "words": [
+   {"w": "strange", "g": 0, "m": "not like the things I know"},
+   {"w": "mixed up", "g": 1, "m": "in the wrong order or the wrong place"},
+   {"w": "confusing", "g": 2, "m": "I cannot follow it"},
+   {"w": "mysterious", "g": 2, "m": "nobody knows how or why"},
+   {"w": "baffling", "g": 5, "m": "I cannot explain it, however hard I think"},
+   {"w": "inconsistent", "g": 8, "m": "does not agree with what came before"},
+   {"w": "anomalous", "g": 9, "m": "does not fit the pattern of the other facts"}
+  ] },
+  { "name": "A bit scary", "words": [
+   {"w": "scary", "g": 0, "m": "makes me afraid"},
+   {"w": "spooky", "g": 1, "m": "like something in a ghost story"},
+   {"w": "creepy", "g": 2, "m": "gives me a nasty shiver"},
+   {"w": "eerie", "g": 5, "m": "strange, quiet and a little frightening"},
+   {"w": "suspicious", "g": 6, "m": "looks as if something is being hidden"},
+   {"w": "unsettling", "g": 6, "m": "makes me feel uneasy, though I am not in danger"},
+   {"w": "uncanny", "g": 9, "m": "strange in a way that seems almost impossible"}
+  ] },
+  { "name": "Fun and full of fancy", "words": [
+   {"w": "silly", "g": 0, "m": "makes me giggle"},
+   {"w": "funny", "g": 0, "m": "makes me laugh"},
+   {"w": "peculiar", "g": 3, "m": "odd in its own special way"},
+   {"w": "quirky", "g": 5, "m": "odd in a way that people enjoy"},
+   {"w": "eccentric", "g": 6, "m": "happily does things in his or her own way"},
+   {"w": "whimsical", "g": 7, "m": "playful, as if it came out of a daydream"},
+   {"w": "absurd", "g": 8, "m": "so far from good sense that it is almost a joke"},
+   {"w": "surreal", "g": 9, "m": "like a dream in which real things are mixed up"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The soup tastes weird.", "clear": "The soup tastes sour.", "what": "Sour is a taste. Now the cook knows what to change."},
+  {"g": 1, "flat": "His lunch is weird.", "clear": "I have not seen that food before. What is it?", "what": "The first sentence can hurt. The second one is honest and friendly."},
+  {"g": 2, "flat": "There was a weird noise in the attic.", "clear": "There was a spooky noise in the attic, like someone humming.", "what": "We can hear the noise and feel the shiver."},
+  {"g": 3, "flat": "The ending was weird.", "clear": "The ending was confusing, because I did not know who was speaking.", "what": "It tells the writer what to fix."},
+  {"g": 5, "flat": "The empty school felt weird.", "clear": "The empty school felt eerie; even my own footsteps sounded too loud.", "what": "The reader stands in the hallway with you."},
+  {"g": 6, "flat": "My neighbour is weird.", "clear": "My neighbour is eccentric: he waters his roses in a top hat.", "what": "It says what he does, and it sounds fond, not mean."},
+  {"g": 8, "flat": "The results are weird.", "clear": "The results are inconsistent: the same test gave 12 one day and 40 the next.", "what": "Now there is a problem that somebody can look into."},
+  {"g": 9, "flat": "The painting is weird.", "clear": "The painting is surreal: fish swim through the walls of a classroom.", "what": "It names the style and shows a detail."}
+ ],
+ "keep": "“That’s weird!” is fine for a small surprise among friends. Use it for things and events, not for people, their food, their clothes or their names.",
+ "try": [
+  {"g": 0, "s": "The clown wore a shoe on his head. He looked so ___!", "a": "silly", "also": ["funny"]},
+  {"g": 1, "s": "The old house was dark and it creaked, just like in a ghost story. It was ___.", "a": "spooky", "also": ["scary", "creepy", "eerie"]},
+  {"g": 1, "s": "The numbers are ___: 3, 1, 2.", "a": "mixed up"},
+  {"g": 2, "s": "Only a few of these frogs are left. They are very ___.", "a": "rare", "also": ["uncommon"]},
+  {"g": 2, "s": "Nobody knows who leaves flowers on the bench. It is ___.", "a": "mysterious", "also": ["strange", "baffling"]},
+  {"g": 4, "s": "I have never been in this part of town, so the streets are ___ to me.", "a": "unfamiliar", "also": ["strange"]},
+  {"g": 5, "s": "Everyone had planned for sunshine, so the snow was ___.", "a": "unexpected", "also": ["surprising", "astonishing"]},
+  {"g": 6, "s": "The man kept looking over his shoulder and hid the bag. The guard found that ___.", "a": "suspicious", "also": ["strange"]},
+  {"g": 7, "s": "Most choirs practise in a hall, so singing in an empty swimming pool is ___.", "a": "unconventional", "also": ["unusual", "uncommon", "quirky"]},
+  {"g": 8, "s": "The two reports are ___: one says noon, and the other says midnight.", "a": "inconsistent", "also": ["confusing"]},
+  {"g": 10, "s": "The strangers looked so alike that it was ___; even their mothers mixed them up.", "a": "uncanny", "also": ["astonishing", "unsettling", "remarkable"]},
+  {"g": 11, "s": "One reading lay far outside the pattern, so the team checked the ___ result again.", "a": "anomalous", "also": ["unexpected", "unusual", "surprising", "suspicious"]}
+ ],
+ "talk": [
+  "Who decides what is weird? Name a food, a game or a custom that is normal for you and new to someone else.",
+  "Somebody says, “You are weird.” What might the person mean? Find a kinder and clearer way to say it.",
+  "Choose six words from the poster. Sort them: sounds friendly, sounds neutral, sounds unfriendly."
+ ]
+}

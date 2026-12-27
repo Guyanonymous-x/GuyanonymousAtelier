@@ -1,0 +1,84 @@
+{
+ "id": "its-not-fair",
+ "word": "it’s not fair",
+ "title": "Instead of “it’s not fair”",
+ "ask": "What happened, and what do you need?",
+ "why": "“It’s not fair!” tells us that you are upset, but not what went wrong. Say what happened and what would help. Then people can do something about it.",
+ "groups": [
+  { "name": "My turn, my share", "words": [
+   {"w": "it is my turn", "g": 0, "m": "you have had yours, and now I go"},
+   {"w": "can I have some too", "g": 0, "m": "I would like a share"},
+   {"w": "I was next", "g": 1, "m": "I was waiting in line before you"},
+   {"w": "mine is smaller", "g": 1, "m": "we did not get the same amount"},
+   {"w": "you skipped me", "g": 2, "m": "everybody had a turn, but I did not"}
+  ] },
+  { "name": "The rules", "words": [
+   {"w": "that is not the rule", "g": 1, "m": "we said that we would play another way"},
+   {"w": "the rule changed", "g": 3, "m": "it was different when we started"},
+   {"w": "that breaks the rules", "g": 4, "m": "somebody did what is not allowed"},
+   {"w": "a double standard", "g": 8, "m": "one rule for some and another for others"},
+   {"w": "that is arbitrary", "g": 10, "m": "it was decided without a good reason"}
+  ] },
+  { "name": "How I feel", "words": [
+   {"w": "I am sad", "g": 0, "m": "I feel like crying"},
+   {"w": "I really wanted it", "g": 0, "m": "I had hoped for it very much"},
+   {"w": "I feel left out", "g": 2, "m": "the others are together, and I am not"},
+   {"w": "I am jealous", "g": 2, "m": "I wish I had what you have"},
+   {"w": "I am disappointed", "g": 3, "m": "I had hoped for something else"},
+   {"w": "I feel overlooked", "g": 6, "m": "nobody noticed what I did"}
+  ] },
+  { "name": "I got the blame", "words": [
+   {"w": "I didn’t do it", "g": 0, "m": "it was not me"},
+   {"w": "it was an accident", "g": 1, "m": "I did not mean to"},
+   {"w": "please hear my side", "g": 2, "m": "let me tell you what I saw and did"},
+   {"w": "we were all punished", "g": 4, "m": "some did it, but everybody paid for it"},
+   {"w": "I was falsely accused", "g": 6, "m": "people say I did it, and it is not true"}
+  ] },
+  { "name": "Let’s fix it", "words": [
+   {"w": "can we take turns", "g": 0, "m": "first you, then me"},
+   {"w": "can we start over", "g": 1, "m": "let’s try again from the beginning"},
+   {"w": "could we vote", "g": 2, "m": "everybody has a say, and most votes win"},
+   {"w": "can you explain why", "g": 3, "m": "maybe there is a reason I do not know"},
+   {"w": "can we find a compromise", "g": 5, "m": "each of us gives up a little"},
+   {"w": "I would like to appeal", "g": 9, "m": "please have the decision looked at again"}
+  ] },
+  { "name": "It is unfair to people", "words": [
+   {"w": "unequal", "g": 3, "m": "not the same for everybody"},
+   {"w": "unjust", "g": 5, "m": "morally wrong, because it is not fair"},
+   {"w": "favouritism", "g": 6, "m": "being nicer to the ones you like best"},
+   {"w": "biased", "g": 6, "m": "leans to one side before the facts are heard"},
+   {"w": "discrimination", "g": 6, "m": "treating people worse because of who they are"},
+   {"w": "inequitable", "g": 10, "m": "ignores that people need different things"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "“It’s not fair! She has the ball!”", "clear": "“I want the ball too. Can we take turns?”", "what": "It says what you want and how it could work."},
+  {"g": 1, "flat": "“It’s not fair! He pushed in!”", "clear": "“I was next. Please go behind me.”", "what": "It is calm and clear, and he knows what to do."},
+  {"g": 3, "flat": "“It’s not fair that Zoe gets a special chair.”", "clear": "“Can you explain why Zoe has a special chair?” “It helps her back.”", "what": "A question can show that fair does not always mean the same."},
+  {"g": 3, "flat": "“It’s not fair! I always get blamed!”", "clear": "“I didn’t break it. Please hear my side.”", "what": "It speaks about this one time, and it asks for something people can give."},
+  {"g": 4, "flat": "“It’s not fair! We all lost recess!”", "clear": "“We were all punished, but only two people were shouting. Could we talk about it?”", "what": "It gives the facts and asks for a talk."},
+  {"g": 5, "flat": "“The teams aren’t fair!”", "clear": "“Their team has two more players. Could one of them join us?”", "what": "It counts the problem and solves it."},
+  {"g": 8, "flat": "“The dress code isn’t fair.”", "clear": "“The dress code has a double standard: nine rules for girls and one for boys.”", "what": "Now it is an argument that a principal can answer."},
+  {"g": 10, "flat": "The old voting law was not fair.", "clear": "The old voting law was unjust: it kept people from voting because of their race.", "what": "It says why the law was wrong."}
+ ],
+ "keep": "When something is truly wrong, “It’s not fair” is short, clear and right. Then say what happened, so that others can help.",
+ "try": [
+  {"g": 0, "s": "“You had the swing for a long time. Now ___.”", "a": "it is my turn"},
+  {"g": 0, "s": "“Those grapes look good! ___, please?”", "a": "can I have some too"},
+  {"g": 1, "s": "“I bumped the table and the milk fell over. ___!”", "a": "it was an accident"},
+  {"g": 2, "s": "“You have heard his story. Now ___.”", "a": "please hear my side"},
+  {"g": 2, "s": "“Your new skates are so nice that ___! I wish I had some too.”", "a": "I am jealous"},
+  {"g": 3, "s": "“Some of us want tag, and some want soccer. ___? Hands up for tag!”", "a": "could we vote"},
+  {"g": 5, "s": "“You want the window open, and I want it closed. ___? Half open, maybe?”", "a": "can we find a compromise"},
+  {"g": 6, "s": "The coach’s son plays in every game, even when he skips practice. The others call it ___.", "a": "favouritism"},
+  {"g": 7, "s": "The judge of the pie contest was ___, for one of the pies was her sister’s.", "a": "biased"},
+  {"g": 7, "s": "The owner would not rent to them because of their religion. That is ___.", "a": "discrimination", "also": ["unjust"]},
+  {"g": 9, "s": "“Boys who speak up are called leaders, and girls are called bossy. That is ___.”", "a": "a double standard"},
+  {"g": 11, "s": "“Last week you said yes, today you say no, and you give no reason. ___.”", "a": "that is arbitrary"}
+ ],
+ "talk": [
+  "Does fair mean that everybody gets the same, or that everybody gets what they need? Think of glasses, shoes and lunch.",
+  "Act out a quarrel about whose turn it is. Play it once with “It’s not fair!” and once with words from the poster.",
+  "When a rule is really unjust, what can people of your age do about it?"
+ ]
+}

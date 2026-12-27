@@ -1,0 +1,86 @@
+{
+ "id": "kind-of",
+ "word": "kind of, sort of",
+ "title": "Instead of “kind of” and “sort of”",
+ "ask": "How much, or what exactly?",
+ "why": "“Kind of” and “sort of” blur what you say. Do you mean a little, almost or partly? Are you unsure, or do you mean it and feel shy about it?",
+ "groups": [
+  { "name": "Only a little", "words": [
+   {"w": "a little", "g": 0, "m": "not much, but some"},
+   {"w": "a bit", "g": 0, "m": "a small amount"},
+   {"w": "not very", "g": 2, "m": "less than people may think"},
+   {"w": "slightly", "g": 3, "m": "so little that you hardly notice"},
+   {"w": "somewhat", "g": 6, "m": "more than a little, less than a lot"},
+   {"w": "marginally", "g": 9, "m": "by a very small amount, just enough to count"}
+  ] },
+  { "name": "Close, but not there", "words": [
+   {"w": "almost", "g": 0, "m": "only a small step is missing"},
+   {"w": "nearly", "g": 1, "m": "very close to it"},
+   {"w": "not quite", "g": 2, "m": "close, but still no"},
+   {"w": "about", "g": 1, "m": "near this number, a bit more or less"},
+   {"w": "roughly", "g": 5, "m": "a quick guess at a number"},
+   {"w": "approximately", "g": 6, "m": "close to the exact number; formal"}
+  ] },
+  { "name": "In part", "words": [
+   {"w": "half", "g": 1, "m": "one of two equal parts"},
+   {"w": "some of it", "g": 2, "m": "not all, and not none"},
+   {"w": "partly", "g": 3, "m": "one part yes, another part no"},
+   {"w": "in some ways", "g": 4, "m": "yes, if you look at certain things"},
+   {"w": "up to a point", "g": 7, "m": "yes, but only so far"},
+   {"w": "to some extent", "g": 8, "m": "yes, but not fully; formal"}
+  ] },
+  { "name": "Like something else", "words": [
+   {"w": "looks like", "g": 1, "m": "my eyes see something close to it"},
+   {"w": "a mix of", "g": 2, "m": "has something of each"},
+   {"w": "reminds me of", "g": 3, "m": "makes me think of something I know"},
+   {"w": "similar to", "g": 4, "m": "the same in many ways, but not in all"},
+   {"w": "resembles", "g": 6, "m": "looks or acts much like it"},
+   {"w": "akin to", "g": 11, "m": "of the same family of things or feelings"}
+  ] },
+  { "name": "I am not sure", "words": [
+   {"w": "maybe", "g": 0, "m": "it could be so, or not"},
+   {"w": "I am not sure", "g": 1, "m": "I need to know more"},
+   {"w": "I can’t decide", "g": 2, "m": "I like both, or neither"},
+   {"w": "I have mixed feelings", "g": 4, "m": "I like one side of it and not the other"},
+   {"w": "it seems", "g": 6, "m": "it looks that way so far"},
+   {"w": "ambivalent", "g": 9, "m": "pulled two ways at once by your feelings"}
+  ] },
+  { "name": "I do mean it", "words": [
+   {"w": "really", "g": 0, "m": "it is true, and I feel it"},
+   {"w": "a lot", "g": 0, "m": "very much"},
+   {"w": "quite", "g": 3, "m": "more than a little"},
+   {"w": "definitely", "g": 4, "m": "yes, without any doubt"},
+   {"w": "(nothing at all)", "g": 4, "m": "leave the blur out, and say it straight"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I’m kind of hungry.", "clear": "I’m a little hungry. An apple is enough.", "what": "Now we know how much to give you."},
+  {"g": 1, "flat": "I sort of finished.", "clear": "I finished two of the three pages.", "what": "A number is clearer than a blur."},
+  {"g": 2, "flat": "It was sort of a horse.", "clear": "It looked like a small horse with stripes.", "what": "Now we can guess: was it a zebra?"},
+  {"g": 3, "flat": "I’m kind of sad that you’re moving away.", "clear": "I’m really sad that you’re moving away.", "what": "“Kind of” was hiding a big feeling. Your friend should hear it."},
+  {"g": 5, "flat": "The movie was kind of good.", "clear": "I have mixed feelings about the movie: the music was great, but the ending was rushed.", "what": "It says which part was good and which was not."},
+  {"g": 6, "flat": "It takes sort of an hour.", "clear": "It takes approximately fifty minutes.", "what": "People can plan with that."},
+  {"g": 8, "flat": "The plan sort of worked.", "clear": "The plan worked up to a point: there was less traffic, but only on weekends.", "what": "It shows where the success ends."},
+  {"g": 10, "flat": "The narrator is kind of unreliable.", "clear": "The narrator is unreliable: he gives two different dates for the fire.", "what": "The blur is gone, and the proof is there."}
+ ],
+ "keep": "Soft words are normal in talk, and they can be kind. “A kind of” is also exact when it names a type: “A lynx is a kind of cat.”",
+ "try": [
+  {"g": 0, "s": "I am ___ as tall as the door handle. I need one more centimetre!", "a": "almost", "also": ["nearly", "not quite"]},
+  {"g": 0, "s": "Just ___ milk, please. I don’t want a full cup.", "a": "a little"},
+  {"g": 1, "s": "That cloud ___ a sheep. I can see its legs!", "a": "looks like", "also": ["resembles", "reminds me of"]},
+  {"g": 2, "s": "Purple is ___ red and blue.", "a": "a mix of"},
+  {"g": 2, "s": "Soup or salad? They both look good, and ___!", "a": "I can’t decide", "also": ["I am not sure"]},
+  {"g": 3, "s": "The wall is ___ painted: the top is blue, and the bottom is still bare.", "a": "partly", "also": ["half"]},
+  {"g": 4, "s": "This tune ___ a song that my uncle used to whistle.", "a": "reminds me of", "also": ["resembles"]},
+  {"g": 5, "s": "The scale says 4.9 kilograms, so the cat weighs ___ 5 kilograms.", "a": "roughly", "also": ["about", "approximately", "almost", "nearly", "not quite"]},
+  {"g": 7, "s": "Your idea works ___, but after that the costs grow too high.", "a": "up to a point"},
+  {"g": 9, "s": "She wants the job, and she is afraid of it too. She feels ___.", "a": "ambivalent"},
+  {"g": 9, "s": "One jar costs 9.98 and the other costs 9.99, so the second costs only ___ more.", "a": "marginally", "also": ["slightly", "a little", "a bit"]},
+  {"g": 11, "s": "His silence was not anger. It was more ___ grief.", "a": "akin to", "also": ["similar to"]}
+ ],
+ "talk": [
+  "Make a line across the room from “not at all” to “completely”. Where do “slightly”, “quite”, “almost” and “really” stand?",
+  "Do you ever say “kind of” when you mean “very much”? What makes it hard to say the full thing?",
+  "Is it sometimes better to sound unsure? Give an example."
+ ]
+}

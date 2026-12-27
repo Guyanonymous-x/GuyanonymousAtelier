@@ -1,0 +1,86 @@
+{
+ "id": "whatever",
+ "word": "whatever, I don’t care",
+ "title": "Instead of “whatever” and “I don’t care”",
+ "ask": "What do you feel or want?",
+ "why": "These words can mean “You choose”, “I am hurt” or “I am tired”. The other person may hear “Go away”, even if that is not what you mean.",
+ "groups": [
+  { "name": "You choose", "words": [
+   {"w": "you pick", "g": 0, "m": "I am happy to let you choose"},
+   {"w": "I like both", "g": 0, "m": "either one makes me happy"},
+   {"w": "I don’t mind", "g": 2, "m": "it is fine with me, whichever you choose"},
+   {"w": "it’s up to you", "g": 3, "m": "this is for you to decide"},
+   {"w": "I have no preference", "g": 6, "m": "I do not like one more than the other"},
+   {"w": "I’ll defer to you", "g": 10, "m": "you know more about it, so I follow you"}
+  ] },
+  { "name": "I am hurt or upset", "words": [
+   {"w": "I am sad", "g": 0, "m": "I feel like crying"},
+   {"w": "I am mad", "g": 0, "m": "I am angry just now"},
+   {"w": "that hurt me", "g": 1, "m": "what you said or did made me feel bad"},
+   {"w": "I feel left out", "g": 2, "m": "the others are together, and I am not"},
+   {"w": "I am disappointed", "g": 3, "m": "I had hoped for something else"},
+   {"w": "I felt ignored", "g": 4, "m": "nobody seemed to hear or see me"},
+   {"w": "I am frustrated", "g": 5, "m": "I keep trying, and it does not work"},
+   {"w": "I felt dismissed", "g": 9, "m": "my worry was treated as if it were nothing"}
+  ] },
+  { "name": "I need some time", "words": [
+   {"w": "I am tired", "g": 0, "m": "my body or my head needs rest"},
+   {"w": "I need a break", "g": 1, "m": "I will stop for a while and come back"},
+   {"w": "not right now", "g": 1, "m": "maybe later"},
+   {"w": "let me think first", "g": 2, "m": "I will answer, but not this minute"},
+   {"w": "can we talk later", "g": 3, "m": "I do want to talk, only not now"},
+   {"w": "I need some space", "g": 5, "m": "I want to be alone for a while"}
+  ] },
+  { "name": "I do not agree", "words": [
+   {"w": "no, thank you", "g": 0, "m": "a polite no"},
+   {"w": "I don’t like that", "g": 1, "m": "it is not nice for me"},
+   {"w": "I don’t agree", "g": 2, "m": "I think something else"},
+   {"w": "I see it differently", "g": 4, "m": "we look at the same thing in two ways"},
+   {"w": "I’m not convinced", "g": 6, "m": "I would need better reasons"},
+   {"w": "let’s agree to disagree", "g": 7, "m": "we stop arguing, and we stay friends"}
+  ] },
+  { "name": "It matters less to me", "words": [
+   {"w": "it’s okay", "g": 1, "m": "I am not upset"},
+   {"w": "it’s not a big deal", "g": 3, "m": "it is a small thing, so do not worry"},
+   {"w": "I’m not interested", "g": 3, "m": "I would rather do or hear something else"},
+   {"w": "it doesn’t bother me", "g": 4, "m": "I noticed it, and I am fine"},
+   {"w": "it’s not a priority for me", "g": 8, "m": "other things come first"}
+  ] },
+  { "name": "I do care", "words": [
+   {"w": "please listen", "g": 0, "m": "I have something to tell you"},
+   {"w": "I am worried", "g": 1, "m": "I think about what could go wrong"},
+   {"w": "this matters to me", "g": 4, "m": "please take it seriously"},
+   {"w": "I don’t know what to say", "g": 4, "m": "I care, but I cannot find the words"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "“Red or blue?” “I don’t care.”", "clear": "“Red or blue?” “You pick. I like both.”", "what": "It is the same answer, but it sounds friendly."},
+  {"g": 1, "flat": "“Whatever. I didn’t want to play.”", "clear": "“I am sad. I wanted to play too.”", "what": "Now somebody can say, “Come and join us!”"},
+  {"g": 3, "flat": "“Whatever!” said Kai, and he walked off.", "clear": "“I am too mad to talk. Can we talk later?” said Kai.", "what": "He still takes a break, and nobody has to guess why."},
+  {"g": 4, "flat": "“I don’t care where we eat.”", "clear": "“I’m happy with any place that has a ramp.”", "what": "There was one thing that did matter. Now it can be planned."},
+  {"g": 5, "flat": "“Whatever. You never listen.”", "clear": "“I felt ignored when we skipped my idea. Could we go back to it?”", "what": "It says what happened and what would help, without “you never”."},
+  {"g": 6, "flat": "“Whatever you say.”", "clear": "“I see it differently, but I understand your point.”", "what": "You keep your view and show respect."},
+  {"g": 7, "flat": "“Whatever. It’s only a grade.”", "clear": "“I am disappointed with my grade. How can I do better next time?”", "what": "It is honest, and it opens the door to help."},
+  {"g": 9, "flat": "“I don’t care about politics.”", "clear": "“I’m not interested in the campaign ads, but the bus plan matters to me.”", "what": "It says what you leave aside and what you do care about."}
+ ],
+ "keep": "“Whatever” is also a plain, useful word: “Take whatever you need.” And you may keep a feeling to yourself: “I’d rather not talk about it.”",
+ "try": [
+  {"g": 0, "s": "“Soup or rice?” “___! I like both.”", "a": "you pick", "also": ["it’s up to you", "I don’t mind", "I have no preference"]},
+  {"g": 0, "s": "“My fish died, and ___,” said Ben, and he began to cry.", "a": "I am sad"},
+  {"g": 1, "s": "“My legs hurt from running. ___, and then I’ll play again.”", "a": "I need a break"},
+  {"g": 2, "s": "“They all went to the park without me. ___.”", "a": "I feel left out", "also": ["I am sad", "that hurt me", "I am disappointed"]},
+  {"g": 2, "s": "“That is a big question. ___, and then I’ll answer.”", "a": "let me think first"},
+  {"g": 3, "s": "“The trip was cancelled, and I had looked forward to it. ___.”", "a": "I am disappointed", "also": ["I am sad", "I am frustrated"]},
+  {"g": 3, "s": "“I have to catch my bus. ___, maybe at six?”", "a": "can we talk later"},
+  {"g": 4, "s": "“You call the ending happy. ___: she is free, but she is alone.”", "a": "I see it differently", "also": ["I don’t agree", "I’m not convinced"]},
+  {"g": 5, "s": "“I have tried this level nine times, and it still does not work. ___!”", "a": "I am frustrated"},
+  {"g": 7, "s": "“We have argued for an hour, and neither of us will change. ___.”", "a": "let’s agree to disagree"},
+  {"g": 9, "s": "“You changed the subject, as if my worry were silly. ___.”", "a": "I felt dismissed", "also": ["I felt ignored", "that hurt me"]},
+  {"g": 11, "s": "“You have repaired boats for thirty years, so ___ on this one.”", "a": "I’ll defer to you"}
+ ],
+ "talk": [
+  "Say “It’s fine” in a happy, a tired and an angry voice. What does the voice add to the words?",
+  "A friend says “I don’t care”, but looks sad. What could you say or ask?",
+  "You do not have to share every feeling. How can you keep one private and still be polite?"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "i-think",
+ "word": "I think",
+ "title": "Instead of “I think”",
+ "ask": "How sure are you, and why?",
+ "why": "“I think” can mean “I know”, “I guess” or “I wish”. In an essay, we know that the view is yours. Show how sure you are, and give your reason.",
+ "groups": [
+  { "name": "I am sure", "words": [
+   {"w": "I know", "g": 0, "m": "I learned it, or I saw it myself"},
+   {"w": "I am sure", "g": 1, "m": "I have no doubt"},
+   {"w": "the facts show", "g": 5, "m": "it is not only my view; you can check it"},
+   {"w": "(nothing at all)", "g": 5, "m": "leave “I think” out, and just say it"},
+   {"w": "I am convinced", "g": 6, "m": "good reasons have won me over"},
+   {"w": "clearly", "g": 7, "m": "anyone who looks at the facts can see it"}
+  ] },
+  { "name": "I am not sure", "words": [
+   {"w": "maybe", "g": 0, "m": "it could be so, or not"},
+   {"w": "I guess", "g": 0, "m": "I have an idea, but I do not know"},
+   {"w": "perhaps", "g": 2, "m": "the same as maybe, a little more formal"},
+   {"w": "probably", "g": 3, "m": "more likely than not"},
+   {"w": "it seems", "g": 4, "m": "it looks that way so far"},
+   {"w": "as far as I know", "g": 5, "m": "I may have missed something"},
+   {"w": "presumably", "g": 9, "m": "I have no proof, but it makes sense"}
+  ] },
+  { "name": "My taste or belief", "words": [
+   {"w": "I like", "g": 0, "m": "it makes me happy"},
+   {"w": "I feel", "g": 0, "m": "I tell you what goes on inside me"},
+   {"w": "for me", "g": 2, "m": "it may be different for you"},
+   {"w": "I prefer", "g": 3, "m": "of these two, I like this one more"},
+   {"w": "in my opinion", "g": 4, "m": "this is my view, and others may differ"},
+   {"w": "I believe", "g": 6, "m": "I hold it to be true, deep down"}
+  ] },
+  { "name": "I have a reason", "words": [
+   {"w": "I saw that", "g": 1, "m": "my own eyes tell me"},
+   {"w": "I noticed", "g": 2, "m": "I looked with care, and there it was"},
+   {"w": "my reason is", "g": 3, "m": "here is why"},
+   {"w": "the text says", "g": 4, "m": "you can find it on the page"},
+   {"w": "according to", "g": 5, "m": "I tell you who said it"},
+   {"w": "the evidence suggests", "g": 7, "m": "the proof points this way, so far"},
+   {"w": "I infer", "g": 8, "m": "I put the clues together"}
+  ] },
+  { "name": "I have an idea", "words": [
+   {"w": "let’s try", "g": 0, "m": "I want us to do it together"},
+   {"w": "what if", "g": 1, "m": "I have a new idea, and I want to test it"},
+   {"w": "we could", "g": 2, "m": "it is one choice of many"},
+   {"w": "I suggest", "g": 3, "m": "here is my idea; you may say no"},
+   {"w": "my hypothesis is", "g": 6, "m": "my best guess, which a test can prove wrong"},
+   {"w": "I propose", "g": 8, "m": "I put a plan forward for others to discuss"}
+  ] },
+  { "name": "I take a side", "words": [
+   {"w": "I agree because", "g": 2, "m": "I share your view, and here is why"},
+   {"w": "I disagree because", "g": 3, "m": "I see it another way, and here is why"},
+   {"w": "I argue", "g": 7, "m": "I give reasons to win you over"},
+   {"w": "I maintain", "g": 9, "m": "I keep to my view, although others doubt it"},
+   {"w": "I concede", "g": 10, "m": "I admit that the other side has a point"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I think that is a duck.", "clear": "I know that is a duck. It said “quack”!", "what": "You are sure, and you say how you know."},
+  {"g": 1, "flat": "I think we should play tag.", "clear": "What if we play tag first and draw later?", "what": "It is an idea for everybody, and the others can answer."},
+  {"g": 2, "flat": "I think dogs are the best.", "clear": "I like dogs best, because they run with me.", "what": "Now it is your taste, and it has a reason. A cat lover can say so too."},
+  {"g": 4, "flat": "I think it will rain.", "clear": "It will probably rain: the clouds are low and the wind is picking up.", "what": "It says how sure you are, and what you saw."},
+  {"g": 5, "flat": "I think that the wolf is not really bad.", "clear": "The wolf is not really bad: he shares his food in chapter two.", "what": "Without “I think”, the sentence stands on its proof."},
+  {"g": 6, "flat": "I think you’re wrong.", "clear": "I disagree, because the map gives a different distance.", "what": "It is about the map, not about the person."},
+  {"g": 8, "flat": "I think the experiment failed because of the heat.", "clear": "The evidence suggests that heat spoiled the experiment: only the jars near the window went cloudy.", "what": "It is careful and strong at the same time."},
+  {"g": 10, "flat": "I think uniforms are bad, but some people like them.", "clear": "I concede that uniforms save time in the morning, but I maintain that they cost too much.", "what": "It is fair to the other side and still clear about yours."}
+ ],
+ "keep": "“I think” is polite and honest when you talk, and it leaves room for others: “I think so, but what do you think?”",
+ "try": [
+  {"g": 0, "s": "What is in the box? ___ it is a ball, or a melon!", "a": "maybe", "also": ["perhaps", "I guess"]},
+  {"g": 0, "s": "Yes, ___ the way, because I walk there every day.", "a": "I know"},
+  {"g": 1, "s": "The bridge keeps falling down. ___ we use thicker straws?", "a": "what if"},
+  {"g": 2, "s": "When I looked closely, ___ that the snail had eaten tiny holes in the leaf.", "a": "I noticed", "also": ["I saw"]},
+  {"g": 3, "s": "Both hats are fine, but ___ the red one.", "a": "I prefer", "also": ["I like"]},
+  {"g": 4, "s": "Other people may not agree, but ___ olives are the best snack of all.", "a": "in my opinion", "also": ["for me"]},
+  {"g": 5, "s": "The canoe is 200 years old, ___ the sign in the museum.", "a": "according to"},
+  {"g": 6, "s": "Before the test, Nora wrote: “___ that salt water freezes more slowly.”", "a": "my hypothesis is", "also": ["I believe", "I am sure"]},
+  {"g": 7, "s": "At first I had doubts, but after three tests ___ that the bridge is safe.", "a": "I am convinced", "also": ["I am sure", "I believe"]},
+  {"g": 8, "s": "The lights are off and the car is gone, so ___ that nobody is home.", "a": "I infer", "also": ["I guess"]},
+  {"g": 9, "s": "She has the same last name and the same address, so she is ___ his sister.", "a": "presumably", "also": ["probably", "perhaps", "maybe"]},
+  {"g": 11, "s": "Yes, ___ that the plan costs a lot, but I still support it.", "a": "I concede"}
+ ],
+ "talk": [
+  "Say one thing that you know, one that you guess and one that you wish. How do your words change?",
+  "Find a paragraph with two or three “I think”. Read it aloud without them. Is it stronger? Is it still fair?",
+  "When is it wise to say how unsure you are? Think of a doctor, a witness and a weather forecast."
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "because",
+ "word": "because",
+ "title": "Instead of “because”",
+ "ask": "How are the two ideas joined?",
+ "why": "“Because” gives a reason, but what kind? A cause, a plan, a thank-you or a condition? Other joining words say which one it is.",
+ "groups": [
+  { "name": "This made it happen", "words": [
+   {"w": "since", "g": 3, "m": "the reason is something you already know"},
+   {"w": "the reason is", "g": 3, "m": "makes the reason a sentence of its own"},
+   {"w": "caused by", "g": 4, "m": "names what made it happen"},
+   {"w": "due to", "g": 5, "m": "caused by; good for facts and reports"},
+   {"w": "as a result of", "g": 5, "m": "it happened, and this came after it"},
+   {"w": "given that", "g": 9, "m": "I start from a fact that we agree on"}
+  ] },
+  { "name": "This is what came of it", "words": [
+   {"w": "so", "g": 0, "m": "tells what happened next, and the cause comes first"},
+   {"w": "that is why", "g": 1, "m": "looks back at the reason"},
+   {"w": "as a result", "g": 4, "m": "starts a sentence about what came of it"},
+   {"w": "therefore", "g": 6, "m": "I have given reasons; here is my conclusion"},
+   {"w": "thus", "g": 7, "m": "in this way; short and formal"},
+   {"w": "consequently", "g": 8, "m": "one event led to the next; formal"}
+  ] },
+  { "name": "This is what I want", "words": [
+   {"w": "to", "g": 0, "m": "tells what I want to do: “I ran to catch it”"},
+   {"w": "for", "g": 1, "m": "tells who or what it is meant for"},
+   {"w": "so that", "g": 2, "m": "tells what I hope will happen"},
+   {"w": "in case", "g": 3, "m": "to be ready if something happens"},
+   {"w": "in order to", "g": 5, "m": "a longer “to” that makes the plan clear"},
+   {"w": "for fear that", "g": 8, "m": "to stop something bad from happening"}
+  ] },
+  { "name": "Thanks, blame or feelings", "words": [
+   {"w": "my mistake", "g": 1, "m": "I say that I made it go wrong"},
+   {"w": "thanks to", "g": 2, "m": "somebody or something helped"},
+   {"w": "with the help of", "g": 2, "m": "names the helper or the tool"},
+   {"w": "the fault of", "g": 4, "m": "puts the blame on someone, so be fair"},
+   {"w": "out of", "g": 5, "m": "from a feeling: “out of kindness”"},
+   {"w": "for the sake of", "g": 7, "m": "to help or protect someone or something"}
+  ] },
+  { "name": "Only if", "words": [
+   {"w": "if", "g": 0, "m": "it happens only when something else does"},
+   {"w": "when", "g": 0, "m": "it happens at that time"},
+   {"w": "as long as", "g": 3, "m": "it is fine while one thing stays true"},
+   {"w": "unless", "g": 4, "m": "it happens, but not if something else does"},
+   {"w": "provided that", "g": 8, "m": "yes, on this one condition; formal"}
+  ] },
+  { "name": "It did not stop us", "words": [
+   {"w": "but", "g": 0, "m": "turns the sentence around"},
+   {"w": "although", "g": 3, "m": "there was a reason against it, and still..."},
+   {"w": "even though", "g": 3, "m": "a stronger “although”"},
+   {"w": "despite", "g": 5, "m": "something was in the way, and it happened anyway"},
+   {"w": "nevertheless", "g": 8, "m": "starts a sentence: and still, after all that"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I am wet because it rained.", "clear": "It rained, so I am wet.", "what": "Now the story goes in order: first the rain, then the wet clothes."},
+  {"g": 1, "flat": "I am saving my coins because I want a kite.", "clear": "I am saving my coins to buy a kite.", "what": "The short word “to” tells us your plan."},
+  {"g": 2, "flat": "We won because Tess caught the ball.", "clear": "We won thanks to Tess, who caught the ball.", "what": "The reason is now a thank-you too."},
+  {"g": 3, "flat": "I took an umbrella because it might rain.", "clear": "I took an umbrella in case it rained.", "what": "It is not raining yet. You are ready for it."},
+  {"g": 4, "flat": "You can borrow my bike because you will wear a helmet.", "clear": "You can borrow my bike as long as you wear a helmet.", "what": "It is not a reason; it is a condition. No helmet, no bike."},
+  {"g": 5, "flat": "The game was cancelled because there was ice on the field.", "clear": "Ice covered the field. As a result, the game was cancelled.", "what": "Each fact has its own sentence, and the link is still clear."},
+  {"g": 6, "flat": "She stayed because she was loyal.", "clear": "She stayed out of loyalty.", "what": "“Out of” tells us that the reason was a feeling."},
+  {"g": 9, "flat": "We cannot be sure because the survey was small.", "clear": "Given that only nine people answered, we cannot be sure.", "what": "It starts from a fact and builds a careful conclusion on it."}
+ ],
+ "keep": "“Because” is a clear, strong word, and often the best one. It may start a sentence too: “Because the ice was thin, we stayed on shore.”",
+ "try": [
+  {"g": 0, "s": "I was hungry, ___ I ate an apple.", "a": "so"},
+  {"g": 1, "s": "The puppy chewed up one of my boots, and ___ I have only one.", "a": "that is why", "also": ["so"]},
+  {"g": 2, "s": "We found the lake ___ the map.", "a": "with the help of", "also": ["thanks to"]},
+  {"g": 2, "s": "Please speak up ___ Grandpa can hear you.", "a": "so that", "also": ["so"]},
+  {"g": 3, "s": "Pack a sweater ___ it gets cold tonight.", "a": "in case"},
+  {"g": 4, "s": "You cannot go in ___ you have a ticket.", "a": "unless"},
+  {"g": 4, "s": "She went swimming ___ the water was icy.", "a": "although", "also": ["even though", "but"]},
+  {"g": 5, "s": "The picnic went ahead ___ the rain.", "a": "despite"},
+  {"g": 6, "s": "He gave up his seat ___ kindness, not for a reward.", "a": "out of"},
+  {"g": 7, "s": "All squares have four sides. This shape has five; ___, it is not a square.", "a": "therefore", "also": ["thus", "consequently"]},
+  {"g": 9, "s": "You may print the photo ___ you name the photographer.", "a": "provided that", "also": ["as long as", "if", "when"]},
+  {"g": 10, "s": "The critics hated the play. ___, it ran for ten years.", "a": "nevertheless"}
+ ],
+ "talk": [
+  "Make a chain: say a sentence, and your partner asks “Why?” Answer with a new joining word each time.",
+  "“He fell because I ran past” or “I ran past, and he fell”: what is the difference? Who gets the blame?",
+  "Two things can happen together although one does not cause the other. Find an example."
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "i-cant",
+ "word": "I can’t",
+ "title": "Instead of “I can’t”",
+ "ask": "What is in the way?",
+ "why": "“I can’t” can hide what is in the way: a step you have not learned, a tool you need, a worry, or a wish to say no. Name it, and others can help.",
+ "groups": [
+  { "name": "I am still learning", "words": [
+   {"w": "I can’t do it yet", "g": 0, "m": "one day I will"},
+   {"w": "I am still learning", "g": 1, "m": "I know some of it already"},
+   {"w": "I need more practice", "g": 1, "m": "I will do it again and again"},
+   {"w": "I’m getting closer", "g": 3, "m": "it goes better than last time"},
+   {"w": "it’s a work in progress", "g": 5, "m": "it is not finished, and that is all right"}
+  ] },
+  { "name": "I need help", "words": [
+   {"w": "please help me", "g": 0, "m": "I would like someone to do it with me"},
+   {"w": "show me how", "g": 0, "m": "let me watch you first"},
+   {"w": "I need help with", "g": 1, "m": "then name the part: “with the zipper”"},
+   {"w": "I’m stuck on", "g": 2, "m": "then name the step where you stopped"},
+   {"w": "can you say it another way", "g": 3, "m": "I heard you, but I did not understand"},
+   {"w": "where should I start", "g": 3, "m": "I need the first step"},
+   {"w": "can you give me a hint", "g": 4, "m": "a small clue, not the whole answer"}
+  ] },
+  { "name": "Something is missing", "words": [
+   {"w": "I can’t reach", "g": 0, "m": "it is too high or too far away"},
+   {"w": "I can’t hear you", "g": 1, "m": "please speak up, or come closer"},
+   {"w": "I need more time", "g": 2, "m": "I can do it, but not so fast"},
+   {"w": "I don’t have what I need", "g": 2, "m": "a tool or some paper is missing"},
+   {"w": "the print is too small", "g": 3, "m": "a larger copy would help"},
+   {"w": "it isn’t accessible to me", "g": 6, "m": "it was built in a way that shuts me out"}
+  ] },
+  { "name": "I am worried", "words": [
+   {"w": "I am scared", "g": 0, "m": "I feel that something bad could happen"},
+   {"w": "stay with me", "g": 0, "m": "I am braver when you are here"},
+   {"w": "I feel shy", "g": 1, "m": "it is hard for me when people look at me"},
+   {"w": "I’m nervous", "g": 2, "m": "my tummy flutters when I think of it"},
+   {"w": "I’m afraid of mistakes", "g": 4, "m": "I worry about getting it wrong"},
+   {"w": "I feel overwhelmed", "g": 5, "m": "it is too much, all at the same time"}
+  ] },
+  { "name": "I will try another way", "words": [
+   {"w": "I will try", "g": 0, "m": "I do not know if it works, but I start"},
+   {"w": "let me try again", "g": 1, "m": "once more!"},
+   {"w": "I can do this part", "g": 2, "m": "I start with what I know"},
+   {"w": "let me try another way", "g": 3, "m": "this way does not work, so I change it"},
+   {"w": "I’ll break it into steps", "g": 4, "m": "small pieces, one after the other"},
+   {"w": "my strategy isn’t working", "g": 7, "m": "my plan is the problem, not me"}
+  ] },
+  { "name": "I choose not to", "words": [
+   {"w": "no, thank you", "g": 0, "m": "a polite no"},
+   {"w": "I don’t want to", "g": 1, "m": "honest and short"},
+   {"w": "I’m not allowed to", "g": 2, "m": "a rule or a grown-up says no"},
+   {"w": "I’d rather not", "g": 4, "m": "a soft no; you need not say why"},
+   {"w": "I’m not comfortable with that", "g": 5, "m": "it feels wrong to me, so I say no"},
+   {"w": "I must decline", "g": 9, "m": "a formal no, for letters"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "“I can’t put my coat on!”", "clear": "“My arms are in. Please help me with the zipper.”", "what": "You did one part yourself, and we know which part is left."},
+  {"g": 1, "flat": "“I can’t read.”", "clear": "“I can read the short words. I am still learning the long ones.”", "what": "It is true, and it shows how much you can do."},
+  {"g": 2, "flat": "“I can’t draw a horse.”", "clear": "“I can draw the body. Can you show me how to draw the legs?”", "what": "A helper knows where to begin."},
+  {"g": 3, "flat": "“I can’t do math.”", "clear": "“I’m stuck on the last step of this question.”", "what": "All of math becomes one small step."},
+  {"g": 3, "flat": "“I can’t do this page.”", "clear": "“The print is too small. Could I have a larger copy?”", "what": "The trouble was the page, not you."},
+  {"g": 4, "flat": "“I can’t give a talk.”", "clear": "“I’m nervous about the talk. May I practise with one friend first?”", "what": "It names the worry and a way through it."},
+  {"g": 6, "flat": "“I can’t. Stop asking!”", "clear": "“I’d rather not, but thank you for asking.”", "what": "It was a choice. A polite no is enough."},
+  {"g": 8, "flat": "“I can’t write this essay.”", "clear": "“I feel overwhelmed by the essay, so I’ll break it into steps and start with an outline.”", "what": "It turns a wall into stairs."}
+ ],
+ "keep": "“I can’t” is right when it is simply true: “I can’t eat nuts.” “I can’t come on Friday.” Not every “can’t” needs a “yet”.",
+ "try": [
+  {"g": 0, "s": "“The cup is on the top shelf, and ___ it.”", "a": "I can’t reach"},
+  {"g": 0, "s": "“It is very dark in here, and ___. Hold my hand!”", "a": "I am scared"},
+  {"g": 1, "s": "“It is so loud in here that ___. What did you say?”", "a": "I can’t hear you"},
+  {"g": 1, "s": "“Oh, my tower fell down. ___!”", "a": "let me try again", "also": ["I will try", "let me try another way"]},
+  {"g": 2, "s": "“I have two questions left. ___, please.”", "a": "I need more time"},
+  {"g": 2, "s": "“I know how to use the stove, but ___, so I’ll wait for Dad.”", "a": "I’m not allowed to"},
+  {"g": 3, "s": "“I don’t understand those words. ___?”", "a": "can you say it another way"},
+  {"g": 4, "s": "“The project is too big for one day. ___ and do the first one now.”", "a": "I’ll break it into steps"},
+  {"g": 5, "s": "“Three tests, a concert and a move, all in one week: ___!”", "a": "I feel overwhelmed"},
+  {"g": 6, "s": "“I use a wheelchair, and the only way in is up the stairs. ___.”", "a": "it isn’t accessible to me"},
+  {"g": 8, "s": "“I read my notes ten times and still forget it all. ___, so now I’ll quiz myself.”", "a": "my strategy isn’t working"},
+  {"g": 10, "s": "“Dear Ms. Okafor, thank you for the kind invitation. Sadly, ___.”", "a": "I must decline"}
+ ],
+ "talk": [
+  "Say “I can’t swim.” Then say “I can’t swim yet.” What changes? When would “yet” not be true, or not be kind?",
+  "What is the difference between “I can’t” and “I don’t want to”? Is it all right to say the second one?",
+  "Think of one “I can’t” of your own. Is it a skill, a tool, a worry or a choice? You need not tell anyone."
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "important",
+ "word": "important",
+ "title": "Instead of “important”",
+ "ask": "Why does it matter?",
+ "why": "“Important” says that something matters, but not to whom, how much or why. Tell us that, and we will care about it too.",
+ "groups": [
+  { "name": "We need it", "words": [
+   {"w": "needed", "g": 0, "m": "we cannot do the job without it"},
+   {"w": "necessary", "g": 3, "m": "it must be there or it must be done"},
+   {"w": "essential", "g": 4, "m": "without it, the whole thing does not work"},
+   {"w": "vital", "g": 5, "m": "needed for life or for success"},
+   {"w": "fundamental", "g": 7, "m": "the base that all the rest is built on"},
+   {"w": "indispensable", "g": 9, "m": "so useful that nothing can take its place"}
+  ] },
+  { "name": "It comes first", "words": [
+   {"w": "biggest", "g": 0, "m": "larger than all the others"},
+   {"w": "main", "g": 2, "m": "the one that matters most"},
+   {"w": "key", "g": 3, "m": "it opens the way to understanding the rest"},
+   {"w": "major", "g": 5, "m": "large or serious, compared with others"},
+   {"w": "central", "g": 6, "m": "all the other parts connect to it"},
+   {"w": "paramount", "g": 11, "m": "matters more than anything else"}
+  ] },
+  { "name": "It cannot wait", "words": [
+   {"w": "right away", "g": 0, "m": "now, not later"},
+   {"w": "urgent", "g": 3, "m": "must be dealt with very soon"},
+   {"w": "serious", "g": 3, "m": "could turn out badly, so take care"},
+   {"w": "pressing", "g": 6, "m": "needs an answer before other things"},
+   {"w": "critical", "g": 7, "m": "things could go very well or very badly from here"}
+  ] },
+  { "name": "It is dear to me", "words": [
+   {"w": "special", "g": 0, "m": "not like any other, for me"},
+   {"w": "favourite", "g": 0, "m": "the one I like best"},
+   {"w": "dear", "g": 2, "m": "much loved"},
+   {"w": "treasured", "g": 4, "m": "kept with love and care"},
+   {"w": "meaningful", "g": 5, "m": "has a value that you feel inside"},
+   {"w": "sacred", "g": 6, "m": "holy, or treated with deep respect"}
+  ] },
+  { "name": "It changes things", "words": [
+   {"w": "powerful", "g": 3, "m": "has a strong effect"},
+   {"w": "life-changing", "g": 4, "m": "after it, life is not the same"},
+   {"w": "historic", "g": 5, "m": "people will remember it for a long time"},
+   {"w": "influential", "g": 6, "m": "changes how others think or act"},
+   {"w": "significant", "g": 7, "m": "large enough to make a real difference"},
+   {"w": "pivotal", "g": 9, "m": "the point where everything turns"},
+   {"w": "consequential", "g": 11, "m": "has large effects that last"}
+  ] },
+  { "name": "People look up to them", "words": [
+   {"w": "famous", "g": 1, "m": "known by very many people"},
+   {"w": "in charge", "g": 2, "m": "the person who decides"},
+   {"w": "respected", "g": 3, "m": "others trust and admire this person"},
+   {"w": "leading", "g": 5, "m": "among the best or first in the field"},
+   {"w": "prominent", "g": 8, "m": "well known and easy to notice in public life"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "Water is important.", "clear": "We need water to live.", "what": "It says what the water is for."},
+  {"g": 1, "flat": "This rock is important.", "clear": "This rock is special to me, because Dad and I found it together.", "what": "Now nobody will throw it away."},
+  {"g": 3, "flat": "I have an important message.", "clear": "I have an urgent message: your sister is waiting at the bus stop.", "what": "The word “urgent” says “read this now”."},
+  {"g": 4, "flat": "Bees are important.", "clear": "Bees are essential in our garden: without them, we would have no pumpkins.", "what": "It gives the reason in one line."},
+  {"g": 6, "flat": "Viola Desmond was an important person.", "clear": "Viola Desmond was influential: in 1946 she refused to leave her theatre seat, and more people in Canada spoke up against racism.", "what": "It tells what changed because of her."},
+  {"g": 7, "flat": "There was an important change.", "clear": "There was a significant change: twice as many students now walk to school.", "what": "The number shows how large the change is."},
+  {"g": 9, "flat": "It is important to note that only nine people answered.", "clear": "Only nine people answered.", "what": "The fact is strong enough. It needs no drum roll."},
+  {"g": 10, "flat": "This is an important scene.", "clear": "This scene is pivotal: from here on, Amara no longer trusts her brother.", "what": "It says what the scene does in the story."}
+ ],
+ "keep": "“Important” works well at the top of a notice: “Important: the gym is closed today.” It also helps when you add the reason at once.",
+ "try": [
+  {"g": 0, "s": "My grandpa made this drum for me. It is very ___ to me.", "a": "special", "also": ["dear"]},
+  {"g": 0, "s": "The fire bell is ringing. We must go outside ___!", "a": "right away"},
+  {"g": 1, "s": "I like all fruit, but my ___ fruit is mango.", "a": "favourite"},
+  {"g": 2, "s": "When the teacher is out of the room, Mr. Diaz is ___.", "a": "in charge"},
+  {"g": 3, "s": "This letter is ___: it must be answered today.", "a": "urgent"},
+  {"g": 5, "s": "The heart is a ___ organ. We cannot live without it.", "a": "vital"},
+  {"g": 5, "s": "The first walk on the Moon was a ___ moment, and people still talk about it.", "a": "historic", "also": ["major"]},
+  {"g": 6, "s": "Her songs were so ___ that many younger singers copied her style.", "a": "influential", "also": ["powerful"]},
+  {"g": 6, "s": "Friendship is the ___ idea of the book, and every chapter comes back to it.", "a": "central", "also": ["main", "key"]},
+  {"g": 7, "s": "A rise from 50 to 51 is tiny, but a rise from 50 to 90 is ___.", "a": "significant", "also": ["major", "serious"]},
+  {"g": 10, "s": "The goal in the last minute was ___: it turned a losing season around.", "a": "pivotal", "also": ["critical"]},
+  {"g": 11, "s": "On a building site, safety is ___: it comes before speed, cost and comfort.", "a": "paramount", "also": ["essential", "vital"]}
+ ],
+ "talk": [
+  "Name one thing that is important to you. Your partner asks “Why?” until the reason is clear.",
+  "What is the difference between urgent and important? Find something that is one but not the other.",
+  "Look for “it is important to” in a text you wrote. Cross it out. Is anything lost?"
+ ]
+}
