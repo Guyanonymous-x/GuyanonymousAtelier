@@ -103,5 +103,19 @@
       [1163, 1164, 'the guides of SOGI 123', 'links of many organizations'],
       [1160, 1164, 'guides and lesson plans of SOGI 123', 'a classroom that is safe for everyone'],
       [1129, 1165, 'lessons and practice, one mark at a time', 'punctuation and grammar on one page'],
-      [1166, 1167, 'the comma before the last item of a list', 'all the other uses of the comma']
+      [1166, 1167, 'the comma before the last item of a list', 'all the other uses of the comma'],
+      [1451, 1183, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1451, 1306, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1453, 1252, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1453, 1375, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1433, 1207, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1433, 1330, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1434, 1253, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1434, 1376, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1430, 1254, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1430, 1377, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1432, 1255, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1432, 1378, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1452, 1256, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster'],
+      [1452, 1379, 'a long list, each word with its meaning and a sentence', 'the best words, sorted by what you mean, on one poster']
     ];

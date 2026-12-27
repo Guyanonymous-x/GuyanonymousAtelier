@@ -1,0 +1,595 @@
+{
+ "id": "instead-of-good",
+ "title": "More Words for \"Good\"",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "\"Good\" only tells us that you like it. Was it tasty, clever, brave or the best you ever saw? Pick a word that says so.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "great",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Very good.",
+    "ex": "We had a great time at the fair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "super",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Really good.",
+    "ex": "You did a super job on your painting!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "awesome",
+    "pos": "adjective",
+    "g": 0,
+    "def": "So good it amazes you.",
+    "ex": "The fireworks were awesome!",
+    "say": "AW-sum",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "best",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Better than all the others.",
+    "ex": "This is the best sandwich ever.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "cool",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Good in a way that you like and want to show others.",
+    "ex": "That is a cool robot!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "amazing",
+    "pos": "adjective",
+    "g": 1,
+    "def": "So good that it surprises you.",
+    "ex": "The acrobats did an amazing jump.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "perfect",
+    "pos": "adjective",
+    "g": 1,
+    "def": "As good as it can be, with nothing wrong.",
+    "ex": "It was a perfect day for a picnic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "fantastic",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Very, very good.",
+    "ex": "You drew a fantastic dragon!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "excellent",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very, very good.",
+    "ex": "Your science project is excellent.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "wonderful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Full of wonder; very good.",
+    "ex": "We had a wonderful week at camp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "terrific",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Extremely good.",
+    "ex": "That was a terrific save, goalie!",
+    "say": "tuh-RIF-ik",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "outstanding",
+    "pos": "adjective",
+    "g": 3,
+    "def": "So good it stands out from the rest.",
+    "ex": "Raj gave an outstanding speech.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "fabulous",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Wonderful, almost too good to be true.",
+    "ex": "We had a fabulous seat right beside the ice.",
+    "say": "",
+    "note": "From \"fable\": it first meant told of in stories.",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "marvellous",
+    "pos": "adjective",
+    "g": 3,
+    "def": "So good that you wonder at it.",
+    "ex": "It was marvellous to see the whales jump.",
+    "say": "MAR-vuh-lus",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "splendid",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Grand and very good.",
+    "ex": "The queen wore a splendid cloak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "magnificent",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Very grand and beautiful.",
+    "ex": "The view of the Rocky Mountains was magnificent.",
+    "say": "mag-NIF-ih-sunt",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "incredible",
+    "pos": "adjective",
+    "g": 3,
+    "def": "So good or so strange that it is hard to believe.",
+    "ex": "She told an incredible tale about a walking tree.",
+    "say": "in-KRED-ih-bul",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "brilliant",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very clever, or very good.",
+    "ex": "It was a brilliant idea to bring a flashlight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "impressive",
+    "pos": "adjective",
+    "g": 4,
+    "def": "So good that people notice and remember it.",
+    "ex": "Your tower of 200 blocks is impressive.",
+    "say": "im-PRESS-iv",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "top-notch",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Of the very best kind.",
+    "ex": "The bakery sells top-notch bread.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "exemplary",
+    "pos": "adjective",
+    "g": 6,
+    "def": "So good that others should copy it.",
+    "ex": "Her exemplary work earned an award.",
+    "say": "ig-ZEM-pluh-ree",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "superb",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Of the very highest quality.",
+    "ex": "The view from the summit was superb.",
+    "say": "soo-PERB",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "exceptional",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Unusually good; far above normal.",
+    "ex": "He has an exceptional memory for names.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "admirable",
+    "pos": "adjective",
+    "g": 5,
+    "def": "So good that people look up to it.",
+    "ex": "He showed admirable courage.",
+    "say": "AD-mer-uh-bul",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "exquisite",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Very beautiful and finely made.",
+    "ex": "An exquisite glass bird stood on the shelf.",
+    "say": "ek-SKWIZ-it",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "impeccable",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Without a single fault.",
+    "ex": "Her manners were impeccable.",
+    "say": "im-PEK-uh-bul",
+    "note": "From Latin words meaning \"not able to sin\".",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "sublime",
+    "pos": "adjective",
+    "g": 8,
+    "def": "So beautiful or great that it lifts your mind.",
+    "ex": "The last song was so sublime that nobody moved.",
+    "say": "suh-BLIME",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "invaluable",
+    "pos": "adjective",
+    "g": 6,
+    "def": "So useful that no price could be put on it.",
+    "ex": "Your help with the costumes was invaluable.",
+    "say": "in-VAL-yoo-uh-bul",
+    "note": "It does not mean \"without value\", but \"beyond price\".",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "commendable",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Deserving praise.",
+    "ex": "The students made a commendable effort to clean up the creek.",
+    "say": "kuh-MEN-duh-bul",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "stellar",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Outstanding, like a bright star.",
+    "ex": "The goalie gave a stellar performance.",
+    "say": "STEL-er",
+    "note": "From the Latin stella, star.",
+    "themes": [
+     "good"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "splendiferous",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Splendid; marvellous.",
+    "ex": "What a splendiferous costume!",
+    "say": "splen-DIF-er-us",
+    "note": "A very old word for splendid, brought back as a joke in the 1800s.",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "spiffing",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Excellent (old British slang).",
+    "ex": "\"What a spiffing idea!\" said the duke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "nifty",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Clever and handy; very good.",
+    "ex": "That is a nifty way to fold a map.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "capital",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Excellent (old-fashioned).",
+    "ex": "\"Capital!\" cried the captain. \"We sail at dawn.\"",
+    "say": "",
+    "note": "Common in old adventure stories.",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "tickety-boo",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Fine; just as it should be.",
+    "ex": "Everything is tickety-boo, so we can go.",
+    "say": "",
+    "note": "Old British slang.",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "hunky-dory",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Fine, with no problems at all.",
+    "ex": "Mom checked the tires and said they were hunky-dory.",
+    "say": "HUNG-kee DOR-ee",
+    "note": "American slang from the 1860s.",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "peachy",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very good; fine.",
+    "ex": "\"How was camp?\" \"Just peachy!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "groovy",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very good and fashionable (1960s slang).",
+    "ex": "Grandpa still calls a good song groovy.",
+    "say": "GROO-vee",
+    "note": "From the groove in a record (a flat disc that plays music); jazz players said they were \"in the groove\".",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "swell",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very good (old slang).",
+    "ex": "\"Gee, that would be swell!\" said the boy in the old movie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "top-hole",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Excellent (old British slang).",
+    "ex": "\"Top-hole shot, old boy!\" cried the major.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "corking",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Excellent, great fun (old slang).",
+    "ex": "We had a corking time at the seaside.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "ripsnorting",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Loud, lively and wonderful.",
+    "ex": "They put on a ripsnorting show at the rodeo.",
+    "say": "RIP-SNOR-ting",
+    "note": "",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "crackerjack",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Of the very best skill or quality.",
+    "ex": "She is a crackerjack mechanic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "bonzer",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Excellent.",
+    "ex": "\"That was a bonzer catch, mate!\"",
+    "say": "BON-zer",
+    "note": "Old Australian slang.",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "copacetic",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Completely fine.",
+    "ex": "Don't worry, everything is copacetic.",
+    "say": "koh-puh-SET-ik",
+    "note": "American; many people have guessed where it comes from, but nobody knows.",
+    "themes": [
+     "good"
+    ]
+   },
+   {
+    "w": "the bee's knees",
+    "pos": "noun",
+    "g": 2,
+    "def": "The very best.",
+    "ex": "In her new hat, she thought she was the bee's knees.",
+    "say": "",
+    "note": "American slang of the 1920s, when people also said \"the cat's pyjamas\".",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "the cat's pyjamas",
+    "pos": "noun",
+    "g": 2,
+    "def": "Someone or something wonderful.",
+    "ex": "That new playground is the cat's pyjamas!",
+    "say": "",
+    "note": "American slang of the 1920s, like \"the bee's knees\".",
+    "themes": [
+     "good",
+     "fun-to-say"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online and Merriam-Webster Thesaurus (checking only)",
+  "Oxford English Dictionary (online; absquatulate, skedaddle, brobdingnagian, splendiferous)",
+  "Canadian Oxford Dictionary",
+  "Roget's Thesaurus (1911, public domain)",
+  "Wordnik (American Heritage, Century and GNU Webster's dictionaries) and Wiktionary, for the added words"
+ ],
+ "notes": "One word on each sheet (Dave, 27 December 2026: \"each word should be on it's own sheet/poster\"). Taken unchanged from the list that held big, small, good, nice, went together. The first list keeps the old id, so that saved settings still open."
+}

@@ -1,0 +1,651 @@
+{
+ "id": "instead-of-went",
+ "title": "More Words for \"Went\"",
+ "shelf": "C",
+ "inspiredBy": "our own",
+ "intro": "\"Went\" tells us that someone is not here any more, and little else. Pick a word that shows how that person left, travelled or headed somewhere. For going on foot, see the words for \"walked\".",
+ "tiers": {
+  "starter": [
+   {
+    "w": "rode",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went on a bike, a horse or in a car or bus.",
+    "ex": "We rode our bikes to the park.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "drove",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went in a car that you steer.",
+    "ex": "Mom drove us to the arena.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "flew",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went through the air.",
+    "ex": "We flew to Halifax to see Grandpa.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "zoomed",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went very fast.",
+    "ex": "The sled zoomed down the hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "left",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went away from a place.",
+    "ex": "The bus left at eight o'clock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "sailed",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went over the water in a boat.",
+    "ex": "We sailed to a little island.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "hurried",
+    "pos": "verb",
+    "g": 1,
+    "def": "Went quickly.",
+    "ex": "We hurried home before the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "biked",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went on a bicycle.",
+    "ex": "Dad and I biked to the store.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "skated",
+    "pos": "verb",
+    "g": 0,
+    "def": "Went over the ice on skates.",
+    "ex": "We skated all the way down the canal.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "stretch": [
+   {
+    "w": "travelled",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went from one place to another, often far.",
+    "ex": "We travelled across Canada by train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "journeyed",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went on a long trip.",
+    "ex": "The explorers journeyed down the Mackenzie River.",
+    "say": "JUR-need",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "departed",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went away; left.",
+    "ex": "The ferry departed from Tsawwassen at noon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "rushed",
+    "pos": "verb",
+    "g": 1,
+    "def": "Went somewhere in a big hurry.",
+    "ex": "We rushed to catch the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "headed",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went toward a place.",
+    "ex": "After school, we headed to the library.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "visited",
+    "pos": "verb",
+    "g": 1,
+    "def": "Went to see a person or place.",
+    "ex": "We visited Grandma in Moncton.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "explored",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went around a new place to find out about it.",
+    "ex": "We explored the caves with a guide.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "roamed",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went here and there over a large area, with no plan.",
+    "ex": "Bison once roamed the prairies in huge herds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "set off",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went away to start a trip.",
+    "ex": "They set off before sunrise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "escaped",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went free from a place where someone or something was kept.",
+    "ex": "The hamster escaped from its cage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "returned",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went back or came back.",
+    "ex": "We returned to the park to look for my hat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "crossed",
+    "pos": "verb",
+    "g": 1,
+    "def": "Went from one side to the other.",
+    "ex": "We crossed the bridge on foot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "toured",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went around a place to look at it.",
+    "ex": "Our class toured the fire hall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "migrated",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went to live in another place, often with the seasons.",
+    "ex": "The monarch butterflies migrated all the way to Mexico.",
+    "say": "MY-gray-tid",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "expert": [
+   {
+    "w": "proceeded",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went on, especially after stopping.",
+    "ex": "After lunch, the hikers proceeded up the ridge.",
+    "say": "proh-SEE-did",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "embarked",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went on board a ship or plane, or set out on something new.",
+    "ex": "We embarked on the ferry at dawn.",
+    "say": "em-BARKT",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "ventured",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went somewhere new or risky.",
+    "ex": "The cub ventured out of the den.",
+    "say": "VEN-churd",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "ascended",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went up.",
+    "ex": "The climbers ascended the frozen waterfall.",
+    "say": "uh-SEN-did",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "traversed",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went across or through.",
+    "ex": "The sleds traversed the frozen lake.",
+    "say": "truh-VURST",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "commuted",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went to work or school and back, day after day.",
+    "ex": "She commuted from Oshawa to Toronto by train.",
+    "say": "kuh-MYOO-tid",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "retreated",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went back, away from danger or trouble.",
+    "ex": "The turtle retreated into its shell.",
+    "say": "rih-TREE-tid",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "descended",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went down.",
+    "ex": "We descended the stairs in the dark.",
+    "say": "dih-SEN-did",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "relocated",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went to a new place to live or work.",
+    "ex": "The family relocated to Winnipeg.",
+    "say": "ree-LOH-kay-tid",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "fled",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went away fast from danger.",
+    "ex": "The mice fled when the light came on.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "withdrew",
+    "pos": "verb",
+    "g": 6,
+    "def": "Went back or away, often to be quiet or alone.",
+    "ex": "After supper, Grandmother withdrew to her room to read.",
+    "say": "with-DROO",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "dispersed",
+    "pos": "verb",
+    "g": 6,
+    "def": "Went off in different directions.",
+    "ex": "After the concert, the crowd dispersed.",
+    "say": "dih-SPURST",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "converged",
+    "pos": "verb",
+    "g": 6,
+    "def": "Went from different places to the same spot.",
+    "ex": "Gulls converged on the dropped french fry.",
+    "say": "kun-VURJD",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "adjourned",
+    "pos": "verb",
+    "g": 7,
+    "def": "Stopped a meeting and went somewhere else.",
+    "ex": "The guests adjourned to the garden for coffee.",
+    "say": "uh-JURND",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ],
+  "treasure": [
+   {
+    "w": "skedaddled",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went away very quickly.",
+    "ex": "When the dog barked, the raccoons skedaddled.",
+    "say": "skih-DAD-uld",
+    "note": "American slang from the 1860s; where it came from is not known.",
+    "themes": [
+     "went",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "absquatulated",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went off suddenly; ran away (a joke word).",
+    "ex": "The thief absquatulated with the pie.",
+    "say": "ab-SKWOCH-uh-lay-tid",
+    "note": "A made-up, fancy-sounding word from 1830s America.",
+    "themes": [
+     "went",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "vamoosed",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went away in a hurry.",
+    "ex": "The kids vamoosed before chores began.",
+    "say": "vuh-MOOST",
+    "note": "From the Spanish vamos, \"let's go\".",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "peregrinated",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went travelling from place to place.",
+    "ex": "The poet peregrinated across Europe on foot.",
+    "say": "PAIR-uh-grih-nay-tid",
+    "note": "From the Latin peregrinus, a traveller from abroad. The peregrine falcon (a fast hunting bird that travels far) gets its name from the same word.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "sallied",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went out boldly, often with \"forth\".",
+    "ex": "The knights sallied forth from the castle.",
+    "say": "SAL-eed",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "hightailed",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went off as fast as possible.",
+    "ex": "The rabbits hightailed it into the bushes.",
+    "say": "",
+    "note": "From the way some animals lift their tails when they run away.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "hotfooted",
+    "pos": "verb",
+    "g": 3,
+    "def": "Went in a great hurry.",
+    "ex": "We hotfooted it to the station.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "scarpered",
+    "pos": "verb",
+    "g": 3,
+    "def": "Ran away, often to stay out of trouble.",
+    "ex": "The boys scarpered when the window broke.",
+    "say": "SKAR-perd",
+    "note": "British slang, probably from the Italian scappare, to escape.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "made tracks",
+    "pos": "verb",
+    "g": 3,
+    "def": "Left in a hurry.",
+    "ex": "It was getting dark, so we made tracks for home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "made a beeline",
+    "pos": "verb",
+    "g": 2,
+    "def": "Went straight to something.",
+    "ex": "The twins made a beeline for the dessert table.",
+    "say": "",
+    "note": "People thought that a bee flies straight back to its hive.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "lit out",
+    "pos": "verb",
+    "g": 4,
+    "def": "Left suddenly.",
+    "ex": "The coyote lit out across the field.",
+    "say": "",
+    "note": "North American.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "wended",
+    "pos": "verb",
+    "g": 4,
+    "def": "Went slowly along a winding way.",
+    "ex": "The hikers wended their way up the valley.",
+    "say": "WEN-did",
+    "note": "\"Went\" was once the past form of wend; now it belongs to go.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "decamped",
+    "pos": "verb",
+    "g": 5,
+    "def": "Went away suddenly or secretly.",
+    "ex": "By morning the circus had decamped.",
+    "say": "dee-KAMPT",
+    "note": "It first meant to break up a camp.",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "absconded",
+    "pos": "verb",
+    "g": 6,
+    "def": "Went away in secret so as not to be caught.",
+    "ex": "The fox absconded with our picnic.",
+    "say": "ab-SKON-did",
+    "note": "From a Latin word meaning \"to hide\".",
+    "themes": [
+     "went"
+    ]
+   },
+   {
+    "w": "sojourned",
+    "pos": "verb",
+    "g": 6,
+    "def": "Went to a place and stayed for a while.",
+    "ex": "The painter sojourned for a month in Cape Breton.",
+    "say": "SOH-jurnd",
+    "note": "",
+    "themes": [
+     "went"
+    ]
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online and Merriam-Webster Thesaurus (checking only)",
+  "Oxford English Dictionary (online; absquatulate, skedaddle, brobdingnagian, splendiferous)",
+  "Canadian Oxford Dictionary",
+  "Roget's Thesaurus (1911, public domain)",
+  "Wordnik (American Heritage, Century and GNU Webster's dictionaries) and Wiktionary, for the added words"
+ ],
+ "notes": "One word on each sheet (Dave, 27 December 2026: \"each word should be on it's own sheet/poster\"). Taken unchanged from the list that held big, small, good, nice, went together. The first list keeps the old id, so that saved settings still open."
+}
