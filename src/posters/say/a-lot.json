@@ -1,0 +1,89 @@
+{
+ "id": "a-lot",
+ "word": "a lot",
+ "title": "Instead of “a lot”",
+ "ask": "How many, how much or how often?",
+ "why": "“A lot” can be five cookies or five million stars. The reader cannot see how many, how much or how often. Count it, compare it or show it.",
+ "groups": [
+  { "name": "You can count it", "words": [
+   {"w": "many", "g": 0, "m": "a big number, but we do not say which"},
+   {"w": "seven", "g": 0, "m": "the number itself is best, if you can count"},
+   {"w": "hundreds", "g": 2, "m": "between 100 and 1000, more or less"},
+   {"w": "most", "g": 2, "m": "more than half of them"},
+   {"w": "dozens", "g": 3, "m": "a few groups of twelve"},
+   {"w": "several", "g": 3, "m": "more than two, but not very many"},
+   {"w": "countless", "g": 5, "m": "so many that nobody could count them"},
+   {"w": "numerous", "g": 6, "m": "many (a more formal word)"}
+  ] },
+  { "name": "You can’t count it", "words": [
+   {"w": "buckets of", "g": 0, "m": "so much rain or paint that it fills buckets"},
+   {"w": "much", "g": 1, "m": "for what you can’t count: “not much snow”"},
+   {"w": "plenty of", "g": 2, "m": "as much as you need, and more"},
+   {"w": "a great deal of", "g": 4, "m": "a large amount of work, time or money"},
+   {"w": "abundant", "g": 6, "m": "there is more than enough, all around"},
+   {"w": "ample", "g": 7, "m": "enough, with room to spare"},
+   {"w": "copious", "g": 10, "m": "a very large amount (copious notes)"}
+  ] },
+  { "name": "Show it as a picture", "words": [
+   {"w": "a pile of", "g": 0, "m": "one on top of the other, in a heap"},
+   {"w": "a crowd of", "g": 1, "m": "many people close together"},
+   {"w": "a swarm of", "g": 2, "m": "many insects, moving like one cloud"},
+   {"w": "a flood of", "g": 4, "m": "so many at once that it is hard to keep up"},
+   {"w": "a wealth of", "g": 7, "m": "a rich supply of ideas, facts or skills"}
+  ] },
+  { "name": "It happens often", "words": [
+   {"w": "every day", "g": 0, "m": "not one day without it"},
+   {"w": "often", "g": 1, "m": "many times"},
+   {"w": "twice a week", "g": 2, "m": "two times in seven days: now we know"},
+   {"w": "frequently", "g": 4, "m": "often (a more formal word)"},
+   {"w": "regularly", "g": 4, "m": "again and again, at set times"},
+   {"w": "constantly", "g": 5, "m": "it hardly ever stops"},
+   {"w": "incessantly", "g": 9, "m": "it never stops, and it wears you out"}
+  ] },
+  { "name": "A big difference", "words": [
+   {"w": "so much", "g": 0, "m": "with feeling: “so much better!”"},
+   {"w": "twice as", "g": 2, "m": "two times as much"},
+   {"w": "far", "g": 3, "m": "“far bigger”: the difference is easy to see"},
+   {"w": "by far", "g": 4, "m": "nobody and nothing else comes close"},
+   {"w": "considerably", "g": 7, "m": "by an amount that matters"},
+   {"w": "significantly", "g": 9, "m": "by too much to be only chance"}
+  ] },
+  { "name": "Enough or too much", "words": [
+   {"w": "too much", "g": 0, "m": "more than is good, of what you can’t count"},
+   {"w": "enough", "g": 1, "m": "as much as you need, and no more"},
+   {"w": "too many", "g": 1, "m": "more than is good, of what you can count"},
+   {"w": "surplus", "g": 6, "m": "what is left when everyone has enough"},
+   {"w": "excessive", "g": 7, "m": "far more than is fair or healthy"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I have a lot of cousins.", "clear": "I have nineteen cousins.", "what": "One number tells us more than “a lot”."},
+  {"g": 1, "flat": "We read a lot.", "clear": "We read every night before bed.", "what": "Now we know how often, and when."},
+  {"g": 2, "flat": "There were a lot of bees in the tree.", "clear": "There was a swarm of bees in the tree.", "what": "Now we see one big, buzzing cloud."},
+  {"g": 2, "flat": "It snowed a lot.", "clear": "The snow came up to my knees.", "what": "Now we can measure the snow with our own legs."},
+  {"g": 4, "flat": "The new bridge is a lot longer.", "clear": "The new bridge is twice as long as the old one.", "what": "Now we can compare the two."},
+  {"g": 5, "flat": "The dog next door barks a lot.", "clear": "The dog next door barks constantly, even at night.", "what": "Now we know that it is a problem."},
+  {"g": 6, "flat": "A lot of people voted.", "clear": "Two thirds of the town voted.", "what": "A share tells more: now we also know how many stayed home."},
+  {"g": 9, "flat": "This medicine helps a lot of patients.", "clear": "This medicine helps seven patients in ten.", "what": "Now it is a claim that can be checked."}
+ ],
+ "keep": "Keep “a lot” (always two words) in friendly talk: “Thanks a lot!” It is also fine when the number does not matter: “I have a lot to do.”",
+ "try": [
+  {"g": 0, "s": "I brush my teeth ___. I have not missed one day all year!", "a": "every day"},
+  {"g": 0, "s": "I can’t eat all that soup. It is ___ for me!", "a": "too much"},
+  {"g": 1, "s": "There are ___ children and not enough chairs, so some of us must stand.", "a": "too many"},
+  {"g": 1, "s": "After recess there was ___ wet mittens on the floor, as high as my knee.", "a": "a pile of"},
+  {"g": 3, "s": "In our class of 25, 18 children walk to school. That is ___ of us.", "a": "most"},
+  {"g": 3, "s": "Don’t rush. The show starts in an hour, so we have ___ time.", "a": "plenty of", "also": ["enough", "ample", "a great deal of"]},
+  {"g": 4, "s": "She is ___ the fastest runner in the school. Nobody else comes close.", "a": "by far"},
+  {"g": 4, "s": "After the TV story, the shelter got ___ emails, more than it could answer.", "a": "a flood of", "also": ["too many", "countless"]},
+  {"g": 6, "s": "The farm grew more than it could sell and gave the ___ to the food bank.", "a": "surplus"},
+  {"g": 7, "s": "A fine of 500 dollars for one late library book is ___.", "a": "excessive", "also": ["too much"]},
+  {"g": 8, "s": "Sales did not only rise a little. They rose ___, from 200 to 900 a year.", "a": "considerably", "also": ["significantly"]},
+  {"g": 9, "s": "The tap dripped ___ all night, and nobody slept.", "a": "incessantly", "also": ["constantly"]}
+ ],
+ "talk": [
+  "Find “a lot” in something you wrote. Can you put a number, a picture or a “twice as” in its place?",
+  "“A lot of homework”: how much is that for you? Ask three people and compare the answers.",
+  "Why might an advertisement say “a lot of people love it” and not give a number?"
+ ]
+}

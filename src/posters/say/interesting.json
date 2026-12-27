@@ -1,0 +1,81 @@
+{
+ "id": "interesting",
+ "word": "interesting",
+ "title": "Instead of “interesting”",
+ "ask": "What kind of interesting is it?",
+ "why": "“Interesting” says that something caught you, but not what or why. It can even hide a polite “I don’t like it”. Give the reason in its place.",
+ "groups": [
+  { "name": "I did not expect it", "words": [
+   {"w": "new", "g": 0, "m": "I had never seen it before"},
+   {"w": "amazing", "g": 1, "m": "I could hardly believe it"},
+   {"w": "surprising", "g": 1, "m": "I thought that it would be different"},
+   {"w": "unusual", "g": 2, "m": "you do not see this every day"},
+   {"w": "unexpected", "g": 3, "m": "nobody thought that it would happen"},
+   {"w": "remarkable", "g": 5, "m": "so special that people talk about it"}
+  ] },
+  { "name": "I want to know more", "words": [
+   {"w": "magical", "g": 0, "m": "it seems impossible, and it is lovely"},
+   {"w": "puzzling", "g": 2, "m": "I can’t work out how or why"},
+   {"w": "mysterious", "g": 3, "m": "nobody can explain it"},
+   {"w": "fascinating", "g": 4, "m": "I could listen or look for hours"},
+   {"w": "intriguing", "g": 6, "m": "there is a hint of a secret, and I want to know it"},
+   {"w": "enigmatic", "g": 9, "m": "it is like a riddle and gives nothing away"}
+  ] },
+  { "name": "I learned from it", "words": [
+   {"w": "clever", "g": 1, "m": "somebody had a smart idea"},
+   {"w": "important", "g": 1, "m": "it matters, and we need to know it"},
+   {"w": "useful", "g": 1, "m": "I can do something with it"},
+   {"w": "informative", "g": 4, "m": "it is full of facts that I did not know"},
+   {"w": "eye-opening", "g": 5, "m": "it changed how I see something"},
+   {"w": "thought-provoking", "g": 6, "m": "I kept thinking about it afterwards"},
+   {"w": "insightful", "g": 8, "m": "it shows what lies below the surface"}
+  ] },
+  { "name": "It would not let me go", "words": [
+   {"w": "funny", "g": 0, "m": "it made me laugh"},
+   {"w": "exciting", "g": 1, "m": "I had to know what came next"},
+   {"w": "catchy", "g": 2, "m": "the tune stays in my head"},
+   {"w": "gripping", "g": 5, "m": "so exciting that I could not stop"},
+   {"w": "moving", "g": 5, "m": "it touched my heart"},
+   {"w": "captivating", "g": 6, "m": "it held me like a spell"},
+   {"w": "compelling", "g": 9, "m": "so strong that I had to listen or agree"}
+  ] },
+  { "name": "I was only being polite", "words": [
+   {"w": "I have a question.", "g": 0, "m": "I do not understand all of it yet"},
+   {"w": "Tell me more.", "g": 0, "m": "I would like to hear the rest"},
+   {"w": "confusing", "g": 2, "m": "I got lost in it"},
+   {"w": "It’s not for me.", "g": 2, "m": "I don’t like it, but you may"},
+   {"w": "I see it differently.", "g": 4, "m": "I do not agree, and we can talk about it"},
+   {"w": "debatable", "g": 8, "m": "there are good reasons on both sides"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The bug was interesting.", "clear": "The bug was new to me: it had blue legs!", "what": "Now we know what caught your eye."},
+  {"g": 1, "flat": "This tool is interesting.", "clear": "This tool is clever: it peels an apple in five seconds.", "what": "Now we want to try it."},
+  {"g": 2, "flat": "The song is interesting.", "clear": "The song is so catchy that I hum it all day.", "what": "Now we know what the song does to you."},
+  {"g": 3, "flat": "The cave was interesting.", "clear": "The cave was mysterious: nobody knows who painted the hands on its walls.", "what": "Now we have a question in our heads too."},
+  {"g": 4, "flat": "Your idea is interesting.", "clear": "I see it differently, but tell me more.", "what": "This is honest and kind, and the talk can go on."},
+  {"g": 5, "flat": "The film was interesting.", "clear": "The film was so gripping that I forgot my popcorn.", "what": "Now we know that it was exciting to the end."},
+  {"g": 7, "flat": "The speaker made an interesting point.", "clear": "The speaker made a thought-provoking point: nobody owns a language.", "what": "Now we are thinking about it as well."},
+  {"g": 10, "flat": "The writer uses interesting images.", "clear": "The images of locked doors are compelling: the reader feels trapped too.", "what": "It names the images and says what they do. That is real analysis."}
+ ],
+ "keep": "Keep “interesting” to start a thought, not to end it: “That’s interesting, because whales have hip bones but no back legs.”",
+ "try": [
+  {"g": 0, "s": "The goat ate the teacher’s hat! It was so ___ that we all laughed.", "a": "funny"},
+  {"g": 0, "s": "“___ Why can I see the moon in the daytime?”", "a": "I have a question."},
+  {"g": 1, "s": "The map was very ___. Without it, we would still be lost.", "a": "useful", "also": ["important"]},
+  {"g": 2, "s": "A white crow is ___: almost all crows are black.", "a": "unusual", "also": ["surprising", "remarkable"]},
+  {"g": 2, "s": "The rules were so ___ that nobody knew what to do.", "a": "confusing", "also": ["puzzling"]},
+  {"g": 3, "s": "We all thought it was the cook, but it was the cat! What an ___ ending.", "a": "unexpected", "also": ["amazing"]},
+  {"g": 4, "s": "The tour was ___: we learned how the dam works, who built it and why.", "a": "informative"},
+  {"g": 5, "s": "The soldier’s letter to his little girl was so ___ that many of us cried.", "a": "moving"},
+  {"g": 5, "s": "I thought that I knew my town, but a walk with the woman who drives the snowplow was ___.", "a": "eye-opening"},
+  {"g": 6, "s": "His last note was ___: “Look behind the clock.” Now I can’t stop wondering.", "a": "intriguing", "also": ["mysterious", "puzzling"]},
+  {"g": 8, "s": "Whether this film is better than the book is ___; you can make a case for both.", "a": "debatable"},
+  {"g": 9, "s": "The lawyer’s case was so ___ that even the other side had no answer.", "a": "compelling"}
+ ],
+ "talk": [
+  "When someone says “That’s interesting”, what can they mean? Say it in three different voices.",
+  "Name something that caught your attention this week. Which group on the poster does it belong to?",
+  "How can you say kindly that you do not like something? Try it on a drawing, a song and a plan."
+ ]
+}

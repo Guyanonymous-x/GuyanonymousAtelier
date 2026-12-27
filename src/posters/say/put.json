@@ -1,0 +1,90 @@
+{
+ "id": "put",
+ "word": "put",
+ "title": "Instead of “put”",
+ "ask": "How did it get there?",
+ "why": "“Put” says that a thing was here and is now there. It hides the hand that moved it: was it gentle, careless, angry or secret?",
+ "groups": [
+  { "name": "With care", "words": [
+   {"w": "laid", "g": 1, "m": "put it down flat"},
+   {"w": "placed", "g": 1, "m": "put it in one exact spot"},
+   {"w": "set", "g": 1, "m": "put it down so that it stood"},
+   {"w": "tucked", "g": 1, "m": "pushed it in, snug and neat"},
+   {"w": "balanced", "g": 2, "m": "put it so that it would not tip over"}
+  ] },
+  { "name": "In a rush or cross", "words": [
+   {"w": "dropped", "g": 0, "m": "let it fall"},
+   {"w": "plopped", "g": 0, "m": "let it fall with a soft, heavy sound"},
+   {"w": "dumped", "g": 1, "m": "let it all fall in a heap"},
+   {"w": "tossed", "g": 1, "m": "threw it lightly, without much care"},
+   {"w": "slammed", "g": 2, "m": "put it down or shut it with a bang"},
+   {"w": "shoved", "g": 3, "m": "pushed it hard"},
+   {"w": "flung", "g": 4, "m": "threw it with force, not caring where it fell"}
+  ] },
+  { "name": "In order", "words": [
+   {"w": "lined up", "g": 0, "m": "put them in a row"},
+   {"w": "sorted", "g": 0, "m": "put the same kinds together"},
+   {"w": "stacked", "g": 0, "m": "put one on top of the other"},
+   {"w": "returned", "g": 1, "m": "put it back where it belongs"},
+   {"w": "arranged", "g": 3, "m": "moved the things until they looked right"},
+   {"w": "filed", "g": 5, "m": "put papers where they can be found again"}
+  ] },
+  { "name": "Inside or out of sight", "words": [
+   {"w": "hid", "g": 0, "m": "put it where nobody would look"},
+   {"w": "poured", "g": 0, "m": "let it run from one thing into another"},
+   {"w": "buried", "g": 1, "m": "put it under earth, sand or a heap"},
+   {"w": "packed", "g": 1, "m": "filled a bag or a box for a trip"},
+   {"w": "stuffed", "g": 2, "m": "pushed in too much"},
+   {"w": "stored", "g": 3, "m": "put it away for later"},
+   {"w": "inserted", "g": 4, "m": "put it into an opening made for it"},
+   {"w": "concealed", "g": 7, "m": "hid it so that nobody would know it was there"}
+  ] },
+  { "name": "So that it stays", "words": [
+   {"w": "hung", "g": 0, "m": "fixed it at the top and let it fall free below"},
+   {"w": "planted", "g": 0, "m": "put it in soil so that it could grow"},
+   {"w": "taped", "g": 0, "m": "held it in place with sticky tape"},
+   {"w": "pinned", "g": 2, "m": "held it in place with a pin"},
+   {"w": "attached", "g": 3, "m": "joined one thing to another"},
+   {"w": "installed", "g": 5, "m": "set it up, ready to be used"},
+   {"w": "embedded", "g": 7, "m": "fixed it deep inside something else"}
+  ] },
+  { "name": "“Put” with a partner", "words": [
+   {"w": "added", "g": 1, "m": "in place of “put in”: now there is more"},
+   {"w": "joined", "g": 2, "m": "in place of “put together”: now it is one"},
+   {"w": "insulted", "g": 4, "m": "in place of “put down”: said something hurtful"},
+   {"w": "extinguished", "g": 5, "m": "in place of “put out”: stopped a fire"},
+   {"w": "postponed", "g": 5, "m": "in place of “put off”: moved to a later day"},
+   {"w": "tolerated", "g": 7, "m": "in place of “put up with”: did not stop it"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I put the seeds in the ground.", "clear": "I planted the seeds.", "what": "Now we know why: we want them to grow."},
+  {"g": 1, "flat": "Mom put the blanket around me.", "clear": "Mom tucked the blanket around me.", "what": "Now it feels warm and safe."},
+  {"g": 2, "flat": "She put her book on the desk.", "clear": "She slammed her book on the desk.", "what": "Now we hear the bang, and we know that she is angry."},
+  {"g": 2, "flat": "He put all his clothes in the bag.", "clear": "He stuffed all his clothes in the bag.", "what": "Now we know that he was in a hurry and did not fold them."},
+  {"g": 3, "flat": "The waiter put six plates on one arm.", "clear": "The waiter balanced six plates on one arm.", "what": "Now we hold our breath. Will they fall?"},
+  {"g": 5, "flat": "They put the game off until Friday.", "clear": "They postponed the game until Friday.", "what": "One exact word, right for a letter or a notice."},
+  {"g": 7, "flat": "He put the letter under a pile of papers.", "clear": "He concealed the letter under a pile of papers.", "what": "Now we know that he did it on purpose."},
+  {"g": 9, "flat": "The newspaper put the bad news on page nine.", "clear": "The newspaper buried the bad news on page nine.", "what": "Now we suspect that someone hoped we would not read it."}
+ ],
+ "keep": "Keep “put” for everyday moves that need no picture: “Put your boots by the door.” Short and plain is often best when you tell someone what to do.",
+ "try": [
+  {"g": 0, "s": "I ___ milk on my cereal.", "a": "poured"},
+  {"g": 0, "s": "Mom ___ my wet coat on a hook.", "a": "hung"},
+  {"g": 1, "s": "The dog dug a hole and ___ its bone in it.", "a": "buried", "also": ["hid"]},
+  {"g": 1, "s": "We leave tomorrow, so I ___ my toothbrush and pyjamas in my suitcase.", "a": "packed"},
+  {"g": 2, "s": "“You cheated!” he shouted, and he ___ his cards on the table with a bang.", "a": "slammed"},
+  {"g": 3, "s": "Ravi moved the flowers again and again until they were ___ just right.", "a": "arranged", "also": ["placed"]},
+  {"g": 3, "s": "With a ribbon, she ___ a note to the gift.", "a": "attached"},
+  {"g": 4, "s": "The machine started when I ___ a coin into the slot.", "a": "inserted", "also": ["dropped"]},
+  {"g": 5, "s": "It took the firefighters two hours, but at last they ___ the fire.", "a": "extinguished"},
+  {"g": 5, "s": "An electrician ___ new lights in the gym.", "a": "installed"},
+  {"g": 5, "s": "The secretary ___ each form under the student’s last name.", "a": "filed"},
+  {"g": 7, "s": "For years she ___ the noise from the street, because the rent was low.", "a": "tolerated"}
+ ],
+ "talk": [
+  "Move a book from one desk to another in the way of one word. Can the others name the word?",
+  "Write how to set a table without the word “put”. Is it clearer, or only longer?",
+  "“Placed”, “dumped”, “concealed”: what does each word tell us about the person?"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "went",
+ "word": "went",
+ "title": "Instead of “went”",
+ "ask": "How did they go, or why?",
+ "why": "“Went” only says that someone was here and is now there. It hides the best part of the trip: how they moved, how fast, and why.",
+ "groups": [
+  { "name": "With a ride", "words": [
+   {"w": "rode", "g": 0, "m": "sat on a bike or a horse, or in a bus"},
+   {"w": "drove", "g": 0, "m": "steered the car or the truck"},
+   {"w": "flew", "g": 0, "m": "travelled through the air"},
+   {"w": "paddled", "g": 1, "m": "moved a canoe or a kayak with a paddle"},
+   {"w": "sailed", "g": 1, "m": "crossed the water in a boat pushed by the wind"},
+   {"w": "wheeled", "g": 2, "m": "rolled along, in a wheelchair for example"},
+   {"w": "commuted", "g": 5, "m": "made the same trip to work or school every day"}
+  ] },
+  { "name": "In a hurry", "words": [
+   {"w": "ran", "g": 0, "m": "moved fast on foot"},
+   {"w": "zoomed", "g": 0, "m": "moved so fast that you could almost hear it"},
+   {"w": "hurried", "g": 1, "m": "went quickly because there was little time"},
+   {"w": "dashed", "g": 2, "m": "ran a short way, all of a sudden"},
+   {"w": "bolted", "g": 4, "m": "ran off in fright, like a scared horse"},
+   {"w": "hastened", "g": 8, "m": "hurried because it mattered (a formal word)"}
+  ] },
+  { "name": "Without being noticed", "words": [
+   {"w": "tiptoed", "g": 0, "m": "walked on the toes to make no noise"},
+   {"w": "sneaked", "g": 1, "m": "went quietly so that nobody would find out"},
+   {"w": "crept", "g": 2, "m": "moved slowly and softly, close to the ground"},
+   {"w": "slipped", "g": 4, "m": "came or left so smoothly that few people saw it"},
+   {"w": "stole", "g": 8, "m": "moved in secret, like a thief (stole away)"}
+  ] },
+  { "name": "Away from here", "words": [
+   {"w": "left", "g": 0, "m": "went away from a place"},
+   {"w": "escaped", "g": 2, "m": "got free from a cage, a trap or a danger"},
+   {"w": "disappeared", "g": 2, "m": "went where nobody could see them any more"},
+   {"w": "departed", "g": 4, "m": "left at a set time, as a train does"},
+   {"w": "fled", "g": 4, "m": "ran away from danger or fear"},
+   {"w": "retreated", "g": 6, "m": "moved back because the other side was too strong"},
+   {"w": "withdrew", "g": 7, "m": "went away to be alone, or to take no more part"},
+   {"w": "absconded", "g": 10, "m": "left in secret, often with what is not theirs"}
+  ] },
+  { "name": "For a reason", "words": [
+   {"w": "followed", "g": 0, "m": "went behind someone, the same way"},
+   {"w": "visited", "g": 0, "m": "went to see a person or a place for a while"},
+   {"w": "returned", "g": 1, "m": "went back to where they were before"},
+   {"w": "explored", "g": 2, "m": "went to find out what is there"},
+   {"w": "attended", "g": 4, "m": "went to a class, a game or a meeting and stayed for it"},
+   {"w": "migrated", "g": 4, "m": "moved to another region, as many birds do"},
+   {"w": "ventured", "g": 6, "m": "went although there was some risk"}
+  ] },
+  { "name": "The hard way", "words": [
+   {"w": "climbed", "g": 0, "m": "went up with hands and feet"},
+   {"w": "crawled", "g": 0, "m": "went on hands and knees"},
+   {"w": "squeezed", "g": 1, "m": "pushed through a narrow space"},
+   {"w": "waded", "g": 2, "m": "walked through water or deep mud"},
+   {"w": "trekked", "g": 4, "m": "made a long, hard trip on foot"},
+   {"w": "navigated", "g": 6, "m": "found the way with a map, the stars or signs"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "We went to Grandpa’s house.", "clear": "We rode the bus to Grandpa’s house.", "what": "Now we can see the trip."},
+  {"g": 1, "flat": "The cat went under the porch.", "clear": "The cat squeezed under the porch.", "what": "Now we know that the space is small."},
+  {"g": 2, "flat": "Amara went across the creek.", "clear": "Amara waded across the creek.", "what": "Now we feel the water around her legs."},
+  {"g": 2, "flat": "The hamster went out of its cage.", "clear": "The hamster escaped from its cage.", "what": "Now we know that it was not supposed to be out."},
+  {"g": 4, "flat": "The deer went into the trees.", "clear": "The deer bolted into the trees.", "what": "Now we know that something scared it."},
+  {"g": 6, "flat": "The two hikers went into the cave.", "clear": "The two hikers ventured into the cave.", "what": "Now we feel the risk, and their courage."},
+  {"g": 7, "flat": "After the argument, Nadia went to her room.", "clear": "After the argument, Nadia withdrew to her room.", "what": "Nobody sent her there. She needs to be alone."},
+  {"g": 8, "flat": "The army went back across the river at dawn.", "clear": "The army retreated across the river at dawn.", "what": "One word tells us which side was losing."}
+ ],
+ "keep": "Keep “went” when the trip is not the news: “We went to the store and bought rice.” It is also right in “went to sleep” and “went wrong”.",
+ "try": [
+  {"g": 0, "s": "The ducks ___ over our heads and landed on the lake.", "a": "flew"},
+  {"g": 0, "s": "The baby ___ to me on her hands and knees.", "a": "crawled"},
+  {"g": 1, "s": "Shh! Mateo ___ past the sleeping puppy on the ends of his toes.", "a": "tiptoed"},
+  {"g": 1, "s": "Mom ___ all night. She held the wheel while we slept in the back seat.", "a": "drove"},
+  {"g": 2, "s": "With a flashlight, we ___ every corner of the cave to see what was there.", "a": "explored", "also": ["searched"]},
+  {"g": 4, "s": "The train to Winnipeg ___ at 9:05, exactly on time.", "a": "departed", "also": ["left"]},
+  {"g": 4, "s": "Every fall, monarch butterflies ___ south, all the way to Mexico.", "a": "migrated", "also": ["flew"]},
+  {"g": 4, "s": "The villagers took only what they could carry and ___ from the flood.", "a": "fled", "also": ["escaped", "ran"]},
+  {"g": 5, "s": "For ten years my mother ___ by train, one hour to the office and one hour back.", "a": "commuted", "also": ["travelled"]},
+  {"g": 7, "s": "She had already said too much, so she ___ from the conversation.", "a": "withdrew", "also": ["retreated"]},
+  {"g": 8, "s": "“I did not mean you, of course,” he ___ to add when he saw her face.", "a": "hastened", "also": ["hurried"]},
+  {"g": 10, "s": "The treasurer ___ with the club’s money, and nobody has seen him since.", "a": "absconded", "also": ["disappeared", "fled"]}
+ ],
+ "talk": [
+  "Act it out: one person crosses the room, and the others find the best word for it.",
+  "Sort ten words from the poster into two lists: words that tell how, and words that tell why.",
+  "“She left.” “She fled.” “She withdrew.” What story do you imagine behind each one?"
+ ]
+}

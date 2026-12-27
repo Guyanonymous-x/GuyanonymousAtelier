@@ -1,0 +1,90 @@
+{
+ "id": "thing-stuff",
+ "word": "thing, stuff",
+ "title": "Instead of “thing” and “stuff”",
+ "ask": "What is it called?",
+ "why": "“Thing” and “stuff” are closed boxes. You know what is inside, but your reader does not. Open the box and say the name.",
+ "groups": [
+  { "name": "You can hold it", "words": [
+   {"w": "tool", "g": 0, "m": "it helps your hands do a job"},
+   {"w": "toy", "g": 0, "m": "it is for play"},
+   {"w": "part", "g": 1, "m": "one piece of something bigger"},
+   {"w": "object", "g": 3, "m": "you can see it and touch it"},
+   {"w": "artifact", "g": 5, "m": "people made it long ago, and we learn from it"},
+   {"w": "device", "g": 5, "m": "made for one job, often with electricity"}
+  ] },
+  { "name": "What it is made of", "words": [
+   {"w": "crumbs", "g": 0, "m": "tiny bits of bread or cake"},
+   {"w": "goo", "g": 0, "m": "it is thick, wet and sticky"},
+   {"w": "powder", "g": 1, "m": "it is dry and as fine as flour"},
+   {"w": "ingredients", "g": 2, "m": "all that goes into a recipe"},
+   {"w": "liquid", "g": 2, "m": "it flows, and you can pour it"},
+   {"w": "material", "g": 3, "m": "what a thing is made from, like wood or wool"},
+   {"w": "substance", "g": 5, "m": "any one kind of matter, like salt or glue"},
+   {"w": "residue", "g": 7, "m": "what stays behind when the rest is gone"}
+  ] },
+  { "name": "It belongs to someone", "words": [
+   {"w": "clothes", "g": 0, "m": "you wear them"},
+   {"w": "snacks", "g": 0, "m": "small bites between meals"},
+   {"w": "supplies", "g": 2, "m": "what you need for school, art or a trip"},
+   {"w": "belongings", "g": 3, "m": "all that a person owns or carries"},
+   {"w": "equipment", "g": 3, "m": "what a sport or a job needs"},
+   {"w": "clutter", "g": 4, "m": "too many things, in the way"}
+  ] },
+  { "name": "It happened", "words": [
+   {"w": "surprise", "g": 0, "m": "nobody knew that it was coming"},
+   {"w": "accident", "g": 1, "m": "it went wrong, and nobody meant it"},
+   {"w": "event", "g": 3, "m": "it happens at a set time, and people come"},
+   {"w": "experience", "g": 4, "m": "you lived it, and you remember it"},
+   {"w": "incident", "g": 6, "m": "something that happened, often a problem"},
+   {"w": "phenomenon", "g": 8, "m": "a fact of nature or life that we can study"}
+  ] },
+  { "name": "In your mind", "words": [
+   {"w": "idea", "g": 0, "m": "you thought of it"},
+   {"w": "secret", "g": 0, "m": "only a few people may know it"},
+   {"w": "problem", "g": 1, "m": "it is wrong or hard, and needs an answer"},
+   {"w": "reason", "g": 2, "m": "it tells why"},
+   {"w": "opinion", "g": 3, "m": "what you think; others may not agree"},
+   {"w": "concept", "g": 7, "m": "a big, general idea, like freedom or zero"}
+  ] },
+  { "name": "In an essay or a talk", "words": [
+   {"w": "step", "g": 1, "m": "one part of doing something, in order"},
+   {"w": "example", "g": 2, "m": "one case that shows what you mean"},
+   {"w": "detail", "g": 3, "m": "a small fact that helps us see it"},
+   {"w": "topic", "g": 3, "m": "what it is all about"},
+   {"w": "argument", "g": 6, "m": "a reason that supports what you claim"},
+   {"w": "aspect", "g": 8, "m": "one side of a bigger question"},
+   {"w": "factor", "g": 8, "m": "one of several causes"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "Please pass me that thing.", "clear": "Please pass me the scissors.", "what": "Now I know what to give you."},
+  {"g": 1, "flat": "Put your stuff in your bag.", "clear": "Put your snack and your library book in your bag.", "what": "Now nothing gets left behind."},
+  {"g": 2, "flat": "There is stuff on the floor.", "clear": "There is spilled milk on the floor.", "what": "Now I will watch my step and bring a cloth."},
+  {"g": 3, "flat": "We need some stuff for the science project.", "clear": "For the science project, we need a jar, some soil and six seeds.", "what": "Now it is a list, and we can go and find it all."},
+  {"g": 4, "flat": "There is a lot of stuff in my room.", "clear": "There is so much clutter in my room that I can’t find my desk.", "what": "“Clutter” says that it is too much and in the way."},
+  {"g": 6, "flat": "The first thing is that buses cost less.", "clear": "My first argument is that buses cost less.", "what": "Now the reader knows that you are giving a reason."},
+  {"g": 7, "flat": "The thing I like about the poem is how it sounds.", "clear": "I like the rhythm of the poem.", "what": "Name the exact part, and “thing” can simply go."},
+  {"g": 9, "flat": "Many things led to the strike.", "clear": "Three factors led to the strike: low pay, long hours and unsafe machines.", "what": "“Factors” promises causes, and then the sentence names them."}
+ ],
+ "keep": "Keep “thing” when you do not know the name yet (“What is that thing?”) or when you mean anything at all: “One thing at a time.” In talk, everyone does it.",
+ "try": [
+  {"g": 0, "s": "Shh, don’t tell anyone! It is a ___.", "a": "secret", "also": ["surprise"]},
+  {"g": 0, "s": "My fingers stick together because there is green ___ on them.", "a": "goo"},
+  {"g": 1, "s": "A hammer is a ___.", "a": "tool"},
+  {"g": 1, "s": "I did not mean to break the cup. It was an ___.", "a": "accident"},
+  {"g": 2, "s": "Flour, eggs and milk are the ___ of pancakes.", "a": "ingredients"},
+  {"g": 3, "s": "Helmets, sticks and skates are hockey ___.", "a": "equipment"},
+  {"g": 4, "s": "“Winter is the best season” is an ___, not a fact.", "a": "opinion"},
+  {"g": 5, "s": "The clay pot in the museum is an ___ from 900 years ago.", "a": "artifact", "also": ["object"]},
+  {"g": 6, "s": "The police wrote a report about the ___ at the station.", "a": "incident", "also": ["accident", "event"]},
+  {"g": 7, "s": "Zero looks easy, but as a ___ it took people many centuries to develop.", "a": "concept", "also": ["idea"]},
+  {"g": 8, "s": "The northern lights are a natural ___ that begins with particles from the sun.", "a": "phenomenon", "also": ["event"]},
+  {"g": 9, "s": "Cost was only one ___ in our choice; time and safety mattered too.", "a": "factor", "also": ["aspect"]}
+ ],
+ "talk": [
+  "Talk to a partner about your room for one minute without “thing” or “stuff”.",
+  "One person describes an object without its name. The others name it. Which detail helped the most?",
+  "What can you do when you forget a word, or know it only in another language?"
+ ]
+}

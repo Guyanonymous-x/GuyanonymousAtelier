@@ -1,0 +1,89 @@
+{
+ "id": "very",
+ "word": "very",
+ "title": "Instead of “very”",
+ "ask": "Is there one strong word for it?",
+ "why": "“Very” asks a weak word to shout. Often one strong word already has the “very” inside it: very cold is freezing, and very big is huge.",
+ "groups": [
+  { "name": "Hot, cold, wet, dry", "words": [
+   {"w": "freezing", "g": 0, "m": "very cold: as cold as ice"},
+   {"w": "boiling", "g": 1, "m": "very hot: like water that bubbles in a pot"},
+   {"w": "soaked", "g": 1, "m": "very wet: the water went right through"},
+   {"w": "scorching", "g": 4, "m": "very hot: it could almost burn you"},
+   {"w": "parched", "g": 6, "m": "very dry: badly in need of water"}
+  ] },
+  { "name": "Big and small", "words": [
+   {"w": "huge", "g": 0, "m": "very big"},
+   {"w": "tiny", "g": 0, "m": "very small"},
+   {"w": "towering", "g": 4, "m": "very tall: you must bend your neck to see the top"},
+   {"w": "microscopic", "g": 5, "m": "very small: the eye alone cannot see it"},
+   {"w": "vast", "g": 5, "m": "very wide: you cannot see where it ends"}
+  ] },
+  { "name": "How someone feels", "words": [
+   {"w": "furious", "g": 2, "m": "very angry: ready to shout"},
+   {"w": "miserable", "g": 2, "m": "very sad: nothing seems good"},
+   {"w": "terrified", "g": 2, "m": "very scared: too scared to move"},
+   {"w": "exhausted", "g": 3, "m": "very tired: no strength is left"},
+   {"w": "thrilled", "g": 3, "m": "very happy about something that happened"},
+   {"w": "famished", "g": 4, "m": "very hungry (people often say it with a smile)"},
+   {"w": "ecstatic", "g": 6, "m": "very happy: almost too happy to stand still"},
+   {"w": "devastated", "g": 7, "m": "very sad: it feels as if life has fallen apart"}
+  ] },
+  { "name": "What we see and hear", "words": [
+   {"w": "silent", "g": 1, "m": "very quiet: not one sound"},
+   {"w": "filthy", "g": 2, "m": "very dirty"},
+   {"w": "spotless", "g": 2, "m": "very clean: not one mark"},
+   {"w": "gorgeous", "g": 3, "m": "very beautiful"},
+   {"w": "dazzling", "g": 4, "m": "very bright: you have to look away"},
+   {"w": "deafening", "g": 4, "m": "very loud: you can hear nothing else"}
+  ] },
+  { "name": "What someone is like", "words": [
+   {"w": "adorable", "g": 1, "m": "very cute"},
+   {"w": "fearless", "g": 2, "m": "very brave: not afraid at all"},
+   {"w": "generous", "g": 2, "m": "very ready to give and to share"},
+   {"w": "brilliant", "g": 3, "m": "very smart"},
+   {"w": "hilarious", "g": 3, "m": "very funny"},
+   {"w": "eloquent", "g": 8, "m": "very good at saying things well"},
+   {"w": "ruthless", "g": 8, "m": "very hard on others: no pity at all"}
+  ] },
+  { "name": "Things and ideas", "words": [
+   {"w": "delicious", "g": 0, "m": "very good to eat"},
+   {"w": "ancient", "g": 3, "m": "very old: from thousands of years ago"},
+   {"w": "rare", "g": 3, "m": "very hard to find: there are only a few"},
+   {"w": "obvious", "g": 4, "m": "very clear: anyone can see it"},
+   {"w": "essential", "g": 5, "m": "very important: you cannot do without it"},
+   {"w": "meticulous", "g": 8, "m": "very careful about every small detail"},
+   {"w": "negligible", "g": 9, "m": "very small: too small to matter"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The baby mouse is very small.", "clear": "The baby mouse is tiny.", "what": "One small word does it all."},
+  {"g": 1, "flat": "My socks are very wet.", "clear": "My socks are soaked.", "what": "Now we can almost hear them squish."},
+  {"g": 2, "flat": "Dad was very angry about the broken window.", "clear": "Dad was furious about the broken window.", "what": "Now we would stay out of his way for a while."},
+  {"g": 3, "flat": "We were very tired after the hike.", "clear": "We were exhausted after the hike.", "what": "Now we know that nobody could take one more step."},
+  {"g": 4, "flat": "The drums were very loud.", "clear": "The drums were deafening.", "what": "Now we want to cover our ears."},
+  {"g": 5, "flat": "In a boat, a life jacket is very important.", "clear": "In a boat, a life jacket is essential.", "what": "“Very important” leaves room for “maybe”. “Essential” does not."},
+  {"g": 7, "flat": "The news made him very sad.", "clear": "The news devastated him.", "what": "Now we know that this sadness will not be gone tomorrow."},
+  {"g": 9, "flat": "The difference between the two tests is very small.", "clear": "The difference between the two tests is negligible.", "what": "It is not only small. It is too small to change the answer."}
+ ],
+ "keep": "Keep “very” when no single word fits, or when a strong word would say too much: “I am very sorry.” In “the very last page” it means exactly that one.",
+ "try": [
+  {"g": 0, "s": "Mmm! This soup is more than good. It is ___!", "a": "delicious"},
+  {"g": 0, "s": "Put on your hat and your mittens. It is ___ outside!", "a": "freezing"},
+  {"g": 1, "s": "Nobody speaks and nothing moves. The library is ___.", "a": "silent"},
+  {"g": 2, "s": "Not one crumb, not one footprint: the kitchen floor was ___.", "a": "spotless"},
+  {"g": 2, "s": "At the first crash of thunder, the ___ puppy hid under the bed.", "a": "terrified"},
+  {"g": 3, "s": "We laughed until we cried. The play was ___.", "a": "hilarious"},
+  {"g": 3, "s": "People built these pyramids more than 4000 years ago. They are ___.", "a": "ancient"},
+  {"g": 4, "s": "The answer was so ___ that all of us saw it at once.", "a": "obvious"},
+  {"g": 5, "s": "These animals are ___, so we need a strong lens to see them.", "a": "microscopic", "also": ["tiny"]},
+  {"g": 6, "s": "It had not rained for months, and the ___ fields began to crack.", "a": "parched"},
+  {"g": 8, "s": "He is so ___ that he checks every stitch twice.", "a": "meticulous"},
+  {"g": 8, "s": "She is an ___ speaker: a hall full of people forgot to look at the clock.", "a": "eloquent"}
+ ],
+ "talk": [
+  "Take turns: one says “very” and a plain word, the other finds one strong word. Go on until you are stuck.",
+  "Put these in order, from weakest to strongest: cold, freezing, cool, chilly. Do you all agree?",
+  "When is a strong word too strong? Is a small mistake a “disaster”?"
+ ]
+}

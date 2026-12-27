@@ -1,0 +1,89 @@
+{
+ "id": "walked",
+ "word": "walked",
+ "title": "Instead of “walked”",
+ "ask": "What did the walk look like?",
+ "why": "“Walked” tells us that someone was on foot. It does not tell us if they were happy, tired, angry or trying not to be heard.",
+ "groups": [
+  { "name": "With no hurry", "words": [
+   {"w": "strolled", "g": 1, "m": "walked slowly, just because it was pleasant"},
+   {"w": "wandered", "g": 1, "m": "walked here and there with no plan"},
+   {"w": "dawdled", "g": 3, "m": "walked too slowly and wasted time"},
+   {"w": "ambled", "g": 5, "m": "walked at an easy, comfortable pace"},
+   {"w": "sauntered", "g": 6, "m": "walked slowly, as if nothing could worry them"},
+   {"w": "meandered", "g": 7, "m": "walked in bends and curves, like a slow river"}
+  ] },
+  { "name": "Full of energy", "words": [
+   {"w": "marched", "g": 0, "m": "walked with strong, even steps"},
+   {"w": "skipped", "g": 0, "m": "went along with a little hop in every step"},
+   {"w": "bounced", "g": 1, "m": "walked as if the ground were a trampoline"},
+   {"w": "hurried", "g": 1, "m": "walked quickly because there was little time"},
+   {"w": "trotted", "g": 2, "m": "took short, quick steps, almost running"},
+   {"w": "strode", "g": 5, "m": "walked with long, sure steps"}
+  ] },
+  { "name": "Without a sound", "words": [
+   {"w": "tiptoed", "g": 0, "m": "walked on the toes to make no noise"},
+   {"w": "sneaked", "g": 1, "m": "walked quietly so that nobody would find out"},
+   {"w": "crept", "g": 2, "m": "walked slowly and softly, close to the ground"},
+   {"w": "padded", "g": 3, "m": "walked softly, like a cat or with bare feet"},
+   {"w": "prowled", "g": 4, "m": "walked quietly, looking for something to catch"},
+   {"w": "slunk", "g": 7, "m": "walked away low and quiet, ashamed or afraid"}
+  ] },
+  { "name": "Tired or hurt", "words": [
+   {"w": "wobbled", "g": 0, "m": "leaned from side to side and nearly fell"},
+   {"w": "shuffled", "g": 1, "m": "slid the feet and hardly lifted them"},
+   {"w": "limped", "g": 2, "m": "took uneven steps because one leg hurt"},
+   {"w": "stumbled", "g": 2, "m": "tripped, but did not fall"},
+   {"w": "trudged", "g": 3, "m": "took heavy, tired steps, as if through snow"},
+   {"w": "hobbled", "g": 4, "m": "took short, stiff steps because it hurt"},
+   {"w": "staggered", "g": 4, "m": "could not walk straight and almost fell"},
+   {"w": "plodded", "g": 5, "m": "kept going, slowly, one heavy step after another"}
+  ] },
+  { "name": "With a strong feeling", "words": [
+   {"w": "danced", "g": 0, "m": "was too happy to walk in a plain way"},
+   {"w": "stomped", "g": 0, "m": "hit the ground hard with each step, cross"},
+   {"w": "paced", "g": 3, "m": "walked back and forth, worried or thinking"},
+   {"w": "stormed", "g": 3, "m": "left (or came in) angry and loud"},
+   {"w": "strutted", "g": 3, "m": "walked to be looked at, very proud"},
+   {"w": "swaggered", "g": 7, "m": "walked as if they were better than the rest"}
+  ] },
+  { "name": "Far or all around", "words": [
+   {"w": "crossed", "g": 0, "m": "walked from one side to the other"},
+   {"w": "hiked", "g": 1, "m": "walked far, in the hills or the woods"},
+   {"w": "roamed", "g": 3, "m": "walked over a wide area, free to go anywhere"},
+   {"w": "patrolled", "g": 4, "m": "walked the same round again to keep a place safe"},
+   {"w": "trekked", "g": 4, "m": "walked for days, or over hard ground"},
+   {"w": "traipsed", "g": 7, "m": "walked a long way, tired and not pleased about it"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "My little brother walked out of the room.", "clear": "My little brother stomped out of the room.", "what": "Now we know that he is cross."},
+  {"g": 1, "flat": "Zoé walked down the hall.", "clear": "Zoé skipped down the hall.", "what": "Now we can see that she is happy."},
+  {"g": 2, "flat": "The player walked off the field.", "clear": "The player limped off the field.", "what": "Now we know that the player is hurt."},
+  {"g": 3, "flat": "We walked home through the snow.", "clear": "We trudged home through the snow.", "what": "Now we feel the deep snow and our tired legs."},
+  {"g": 4, "flat": "Dad walked up and down the hospital hallway.", "clear": "Dad paced up and down the hospital hallway.", "what": "Now we know that he is worried and cannot sit still."},
+  {"g": 5, "flat": "The mayor walked to the microphone.", "clear": "The mayor strode to the microphone.", "what": "Long, sure steps: this speaker is not nervous."},
+  {"g": 7, "flat": "When the plate broke, the dog walked out of the kitchen.", "clear": "When the plate broke, the dog slunk out of the kitchen.", "what": "The dog looks guilty, and nobody had to say it."},
+  {"g": 9, "flat": "The winner walked past our bench.", "clear": "The winner swaggered past our bench.", "what": "Now we also know what the storyteller thinks of the winner."}
+ ],
+ "keep": "Keep “walked” when you only mean “not by car or by bus”: “I walked to school today.” Here the plain word is the exact word.",
+ "try": [
+  {"g": 0, "s": "Left, right, left, right! The band ___ in the parade.", "a": "marched"},
+  {"g": 0, "s": "Shh! We ___ past the baby. Only our toes touched the floor.", "a": "tiptoed"},
+  {"g": 1, "s": "On Saturday we ___ up the mountain with boots, a map and a big lunch.", "a": "hiked", "also": ["climbed", "trekked"]},
+  {"g": 2, "s": "Omar had hurt his left knee, so he ___ to the bench.", "a": "limped", "also": ["hobbled"]},
+  {"g": 3, "s": "“It’s not fair!” Priya shouted, and she ___ out of the room.", "a": "stormed", "also": ["stomped", "marched"]},
+  {"g": 3, "s": "You ___ all the way to the bus stop, and now the bus is gone.", "a": "dawdled", "also": ["ambled", "strolled"]},
+  {"g": 4, "s": "The hungry lion ___ through the tall grass without a sound, looking for its dinner.", "a": "prowled", "also": ["crept", "padded"]},
+  {"g": 4, "s": "A guard ___ the museum every hour to make sure that all was well.", "a": "patrolled"},
+  {"g": 5, "s": "She had not slept for two days, but she ___ on, one heavy step after another.", "a": "plodded", "also": ["trudged"]},
+  {"g": 6, "s": "Luc was ten minutes late, but he ___ in with a smile, as if he had all day.", "a": "sauntered", "also": ["strolled", "ambled"]},
+  {"g": 7, "s": "We ___ from shop to shop all afternoon, and nobody had the right shoes.", "a": "traipsed", "also": ["trudged"]},
+  {"g": 9, "s": "Caught in a lie, he ___ away without looking at anyone.", "a": "slunk", "also": ["crept", "sneaked"]}
+ ],
+ "talk": [
+  "Walk across the room in the way of one word. Can the others name it?",
+  "Which words also work for someone who uses a wheelchair? Which ones need feet?",
+  "Write one sentence about a person who walks to a door. Change only the verb, three times. Who is it each time?"
+ ]
+}

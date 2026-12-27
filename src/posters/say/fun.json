@@ -1,0 +1,81 @@
+{
+ "id": "fun",
+ "word": "fun",
+ "title": "Instead of “fun”",
+ "ask": "What made it fun?",
+ "why": "A fast ride, a good joke and a quiet day of fishing can all be “fun”. The word says that you liked it. It does not say what it was like.",
+ "groups": [
+  { "name": "It made us laugh", "words": [
+   {"w": "funny", "g": 0, "m": "it made us laugh"},
+   {"w": "silly", "g": 0, "m": "it made no sense, and that was the joke"},
+   {"w": "goofy", "g": 1, "m": "silly in a sweet, clumsy way"},
+   {"w": "hilarious", "g": 3, "m": "so funny that we could not stop laughing"},
+   {"w": "comical", "g": 4, "m": "funny to look at"},
+   {"w": "witty", "g": 6, "m": "funny in a quick and clever way, with words"}
+  ] },
+  { "name": "My heart beat faster", "words": [
+   {"w": "fast", "g": 0, "m": "the wind was in my face"},
+   {"w": "exciting", "g": 1, "m": "I could not wait to see what came next"},
+   {"w": "wild", "g": 1, "m": "loud and fast, with no rules"},
+   {"w": "adventurous", "g": 3, "m": "full of new places and a little danger"},
+   {"w": "thrilling", "g": 3, "m": "exciting and a bit scary, all at once"},
+   {"w": "exhilarating", "g": 7, "m": "it made me feel wide awake and alive"}
+  ] },
+  { "name": "We were together", "words": [
+   {"w": "friendly", "g": 0, "m": "everyone was kind to everyone"},
+   {"w": "cheerful", "g": 2, "m": "full of smiles and bright voices"},
+   {"w": "welcoming", "g": 2, "m": "they were glad that I came"},
+   {"w": "lively", "g": 3, "m": "full of talk, music and movement"},
+   {"w": "festive", "g": 4, "m": "it felt like a holiday"},
+   {"w": "convivial", "g": 10, "m": "warm and merry, with good food and good talk"}
+  ] },
+  { "name": "It kept me busy", "words": [
+   {"w": "messy", "g": 0, "m": "paint, mud or flour all over, and nobody minded"},
+   {"w": "playful", "g": 1, "m": "it felt like a game"},
+   {"w": "creative", "g": 2, "m": "I made something that was all my own"},
+   {"w": "challenging", "g": 3, "m": "hard, but in a good way"},
+   {"w": "satisfying", "g": 4, "m": "it felt good to get it done well"},
+   {"w": "absorbing", "g": 6, "m": "I forgot the time and the world around me"},
+   {"w": "rewarding", "g": 6, "m": "it took work, and it was worth it"}
+  ] },
+  { "name": "It was calm and easy", "words": [
+   {"w": "cozy", "g": 0, "m": "warm, soft and safe"},
+   {"w": "peaceful", "g": 1, "m": "quiet, with nobody in a hurry"},
+   {"w": "relaxing", "g": 2, "m": "it let my body and my mind rest"},
+   {"w": "pleasant", "g": 3, "m": "nice in a quiet way"},
+   {"w": "refreshing", "g": 4, "m": "it gave me new energy"},
+   {"w": "carefree", "g": 5, "m": "there was nothing to worry about"},
+   {"w": "leisurely", "g": 7, "m": "slow, because we had all the time we wanted"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "The clown was fun.", "clear": "The clown was silly: he wore a shoe on his head!", "what": "Now we can laugh too."},
+  {"g": 1, "flat": "Painting is fun.", "clear": "Painting is messy, and I love it.", "what": "Now we can see the paint on your hands."},
+  {"g": 2, "flat": "The new club was fun.", "clear": "The new club was welcoming: three people saved me a seat.", "what": "Now we know what felt so good."},
+  {"g": 3, "flat": "The puzzle was fun.", "clear": "The puzzle was challenging, and I solved it on my third try.", "what": "Now we know that you worked for it and are proud."},
+  {"g": 4, "flat": "The ride was fun.", "clear": "The ride was thrilling: my stomach jumped on every hill.", "what": "Now we feel the ride in our own stomachs."},
+  {"g": 6, "flat": "The book was fun.", "clear": "The book was so absorbing that I missed my bus stop.", "what": "Now we want to read it too."},
+  {"g": 7, "flat": "Coaching the little kids was fun.", "clear": "Coaching the little kids was rewarding: by June, they could all swim.", "what": "The best part was not play. It was seeing them learn."},
+  {"g": 10, "flat": "Dinner with the neighbours was fun.", "clear": "Dinner with the neighbours was convivial.", "what": "One word holds the food, the talk and the good company."}
+ ],
+ "keep": "Keep “fun” for a quick, happy answer: “Was it fun?” “Yes!” When you write about it, tell us what happened, so that we can enjoy it too.",
+ "try": [
+  {"g": 0, "s": "I have a banana on my head! I look ___.", "a": "silly", "also": ["funny", "goofy"]},
+  {"g": 0, "s": "We sat under a warm blanket and read stories. It was so ___.", "a": "cozy", "also": ["peaceful", "relaxing"]},
+  {"g": 1, "s": "Everybody jumped, yelled and threw pillows. The party was ___!", "a": "wild", "also": ["exciting", "lively"]},
+  {"g": 2, "s": "They asked my name and made room for me. The team was ___.", "a": "welcoming", "also": ["friendly"]},
+  {"g": 2, "s": "“I did not copy the picture on the box. I made up my own.” “How ___!”", "a": "creative"},
+  {"g": 3, "s": "The maze was ___: I took ten wrong turns, but I got out.", "a": "challenging"},
+  {"g": 4, "s": "On a hot day, a swim in a cold lake is ___.", "a": "refreshing", "also": ["exhilarating"]},
+  {"g": 4, "s": "With a lamp in every window and sweets on every table, our street felt ___ at Diwali.", "a": "festive", "also": ["cheerful", "lively"]},
+  {"g": 5, "s": "No homework, no clock and no plans: it was a ___ summer.", "a": "carefree", "also": ["leisurely", "relaxing"]},
+  {"g": 6, "s": "Her ___ answers made us laugh, and then they made us think.", "a": "witty", "also": ["funny"]},
+  {"g": 6, "s": "The job was hard, but teaching my grandfather to read was the most ___ thing I have done.", "a": "rewarding", "also": ["satisfying"]},
+  {"g": 8, "s": "On the cliff, with the wind in her face, she felt fully alive. The climb was ___.", "a": "exhilarating", "also": ["thrilling"]}
+ ],
+ "talk": [
+  "What is fun for you: fast, funny, calm, creative or with friends? Compare with a partner.",
+  "Tell about a good day without the word “fun”. Can the others feel what it was like?",
+  "Can something be hard and fun at the same time? Find a word that says both."
+ ]
+}

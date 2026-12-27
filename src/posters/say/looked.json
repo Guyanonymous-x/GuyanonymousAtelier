@@ -1,0 +1,86 @@
+{
+ "id": "looked",
+ "word": "looked",
+ "title": "Instead of “looked”",
+ "ask": "What kind of look was it?",
+ "why": "“Looked” hides how long, how closely and with what feeling. It can even mean “seemed”, as in “He looked tired”, and that is a guess, not a look.",
+ "groups": [
+  { "name": "Quick as a blink", "words": [
+   {"w": "spotted", "g": 1, "m": "suddenly saw what was hard to find"},
+   {"w": "noticed", "g": 2, "m": "saw a small thing that others may miss"},
+   {"w": "glanced", "g": 3, "m": "looked for a second, then looked away"},
+   {"w": "glimpsed", "g": 4, "m": "saw it for a moment only, and not all of it"},
+   {"w": "skimmed", "g": 4, "m": "read fast, only for the main ideas"}
+  ] },
+  { "name": "For a long time", "words": [
+   {"w": "watched", "g": 0, "m": "kept looking to see what would happen"},
+   {"w": "stared", "g": 1, "m": "looked and looked with wide open eyes"},
+   {"w": "gazed", "g": 3, "m": "looked long at something lovely, or while dreaming"},
+   {"w": "gaped", "g": 4, "m": "looked with an open mouth, amazed"},
+   {"w": "observed", "g": 4, "m": "watched with care, to learn from it"},
+   {"w": "contemplated", "g": 8, "m": "looked long while thinking deep thoughts"}
+  ] },
+  { "name": "To find or to learn", "words": [
+   {"w": "checked", "g": 1, "m": "looked to make sure that it was right"},
+   {"w": "searched", "g": 1, "m": "looked in many places for one thing"},
+   {"w": "examined", "g": 3, "m": "looked closely at every part"},
+   {"w": "inspected", "g": 4, "m": "looked for mistakes, dirt or damage"},
+   {"w": "scanned", "g": 5, "m": "moved the eyes over all of it to find one thing"},
+   {"w": "surveyed", "g": 6, "m": "looked over the whole area from one spot"},
+   {"w": "scrutinized", "g": 8, "m": "looked at every tiny detail, with some distrust"}
+  ] },
+  { "name": "With a feeling", "words": [
+   {"w": "frowned", "g": 0, "m": "pulled the eyebrows down, cross or puzzled"},
+   {"w": "winked", "g": 0, "m": "closed one eye to share a joke or a secret"},
+   {"w": "admired", "g": 2, "m": "looked with pleasure at something well done"},
+   {"w": "glared", "g": 2, "m": "looked with hot anger"},
+   {"w": "gawked", "g": 5, "m": "stared in a rude or silly way"},
+   {"w": "eyed", "g": 6, "m": "looked with doubt, or with a wish to have it"}
+  ] },
+  { "name": "Hidden, dark or far", "words": [
+   {"w": "peeked", "g": 0, "m": "took a quick look from behind or under something"},
+   {"w": "spied", "g": 1, "m": "watched in secret (spied on)"},
+   {"w": "squinted", "g": 2, "m": "half closed the eyes to see better"},
+   {"w": "peered", "g": 4, "m": "looked hard at something dim or far away"},
+   {"w": "made out", "g": 5, "m": "could just see what it was, with effort"},
+   {"w": "discerned", "g": 9, "m": "slowly saw what was not clear at first"}
+  ] },
+  { "name": "When it means “seemed”", "words": [
+   {"w": "pretended to be", "g": 0, "m": "looked like it on purpose, but it was not so"},
+   {"w": "seemed", "g": 1, "m": "we think so, but we are not sure"},
+   {"w": "reminded me of", "g": 2, "m": "made me think of someone or something else"},
+   {"w": "resembled", "g": 4, "m": "looked very much like someone or something"},
+   {"w": "appeared", "g": 5, "m": "seemed (a more formal word)"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I looked at the presents.", "clear": "I peeked at the presents.", "what": "Now we know that it was a secret look."},
+  {"g": 1, "flat": "We looked for the lost mitten.", "clear": "We searched every room for the lost mitten.", "what": "Now we know how hard we tried."},
+  {"g": 2, "flat": "The goalie looked at the referee.", "clear": "The goalie glared at the referee.", "what": "Now we know that the goalie is angry."},
+  {"g": 3, "flat": "Ana looked at the clock.", "clear": "Ana glanced at the clock.", "what": "One quick look: maybe she is in a hurry, or bored."},
+  {"g": 3, "flat": "The dog looked sick.", "clear": "The dog seemed sick: it did not touch its food.", "what": "“Seemed” says that we are guessing, and the detail says why."},
+  {"g": 4, "flat": "The mechanic looked at the brakes.", "clear": "The mechanic inspected the brakes.", "what": "This is a careful check of every part, not just a look."},
+  {"g": 6, "flat": "The shopkeeper looked at the old coin.", "clear": "The shopkeeper eyed the old coin.", "what": "Does the shopkeeper want it, or doubt it? Now we read on."},
+  {"g": 9, "flat": "The committee looked at every receipt.", "clear": "The committee scrutinized every receipt.", "what": "No detail was too small. They may have expected trouble."}
+ ],
+ "keep": "Keep “looked” when the direction is the news: “She looked left, then right.” A plain word is also best when the next words show the rest: “He looked at me and smiled.”",
+ "try": [
+  {"g": 0, "s": "Grandma closed one eye and ___ at me, so I knew it was a joke.", "a": "winked"},
+  {"g": 0, "s": "I put my hands over my eyes, but I ___ through my fingers.", "a": "peeked"},
+  {"g": 1, "s": "We sat on the bench and ___ the whole game.", "a": "watched"},
+  {"g": 2, "s": "The sun was so bright that I ___ at the ball.", "a": "squinted"},
+  {"g": 2, "s": "“Who ate my sandwich?” Dad ___ at us. He was not joking.", "a": "glared", "also": ["frowned"]},
+  {"g": 3, "s": "I only ___ at the sign as we drove by, so I can’t tell you what it said.", "a": "glanced"},
+  {"g": 4, "s": "For an hour the scientist ___ the ants and wrote down all that they did.", "a": "observed", "also": ["watched"]},
+  {"g": 4, "s": "From the train we ___ a moose for one second, and then the trees hid it.", "a": "glimpsed", "also": ["spotted", "noticed"]},
+  {"g": 5, "s": "I had two minutes, so I ___ the chapter for its main ideas.", "a": "skimmed", "also": ["scanned"]},
+  {"g": 6, "s": "From the top of the tower, the captain ___ the whole valley.", "a": "surveyed", "also": ["scanned"]},
+  {"g": 8, "s": "She sat before the painting for an hour and ___ it, thinking of her own life.", "a": "contemplated"},
+  {"g": 9, "s": "Little by little, through the fog, the sailor ___ the shape of a ship.", "a": "discerned", "also": ["made out"]}
+ ],
+ "talk": [
+  "Look at a partner in the way of one word. Can your partner guess the word?",
+  "“Seemed”, “appeared” and “was”: which one would you choose in a science report, and why?",
+  "Look out of the window for one minute. Write three sentences with three different words for “looked”."
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "made",
+ "word": "made",
+ "title": "Instead of “made”",
+ "ask": "How was it made?",
+ "why": "A cake, a law, a noise and a mistake can all be “made”. The word hides the work: was it done with hands, with tools, with heat or with an idea?",
+ "groups": [
+  { "name": "Built from parts", "words": [
+   {"w": "built", "g": 0, "m": "put parts together until it stood"},
+   {"w": "stacked", "g": 0, "m": "put one on top of the other"},
+   {"w": "assembled", "g": 4, "m": "fitted ready-made parts together"},
+   {"w": "constructed", "g": 4, "m": "built something big, with a plan"},
+   {"w": "manufactured", "g": 5, "m": "made in a factory, many at a time"}
+  ] },
+  { "name": "Shaped by hand", "words": [
+   {"w": "drew", "g": 0, "m": "made it with lines on paper"},
+   {"w": "folded", "g": 0, "m": "bent paper or cloth into a shape"},
+   {"w": "sewed", "g": 1, "m": "joined cloth with a needle and thread"},
+   {"w": "carved", "g": 3, "m": "cut it out of wood, stone or soap"},
+   {"w": "moulded", "g": 3, "m": "pressed something soft into a shape"},
+   {"w": "wove", "g": 3, "m": "crossed threads or strips over and under"},
+   {"w": "crafted", "g": 5, "m": "made with skill and great care"}
+  ] },
+  { "name": "In the kitchen", "words": [
+   {"w": "baked", "g": 0, "m": "cooked in the oven"},
+   {"w": "cooked", "g": 0, "m": "made food ready with heat"},
+   {"w": "mixed", "g": 0, "m": "stirred different things together"},
+   {"w": "brewed", "g": 3, "m": "made tea or coffee with hot water"},
+   {"w": "prepared", "g": 3, "m": "did all the work before the meal"},
+   {"w": "whipped up", "g": 4, "m": "made it fast from what was there"}
+  ] },
+  { "name": "First in the mind", "words": [
+   {"w": "made up", "g": 0, "m": "it came from their own imagination"},
+   {"w": "wrote", "g": 0, "m": "made it with words"},
+   {"w": "invented", "g": 2, "m": "thought of it first; nobody had one before"},
+   {"w": "designed", "g": 3, "m": "planned how it looks and how it works"},
+   {"w": "composed", "g": 5, "m": "wrote music, or chose words with great care"},
+   {"w": "founded", "g": 5, "m": "started a town, a club or a school"},
+   {"w": "devised", "g": 7, "m": "thought out a clever plan or method"}
+  ] },
+  { "name": "Made it happen", "words": [
+   {"w": "turned into", "g": 1, "m": "changed one thing into another"},
+   {"w": "forced", "g": 2, "m": "gave someone no choice"},
+   {"w": "caused", "g": 3, "m": "was the reason that it happened"},
+   {"w": "led to", "g": 4, "m": "one thing came after another, because of it"},
+   {"w": "inspired", "g": 5, "m": "gave someone the wish to do it"},
+   {"w": "provoked", "g": 8, "m": "made someone angry, often on purpose"},
+   {"w": "compelled", "g": 9, "m": "gave a reason too strong to refuse"}
+  ] },
+  { "name": "One word for three", "words": [
+   {"w": "guessed", "g": 0, "m": "in place of “made a guess”"},
+   {"w": "chose", "g": 1, "m": "in place of “made a choice”"},
+   {"w": "promised", "g": 1, "m": "in place of “made a promise”"},
+   {"w": "decided", "g": 2, "m": "in place of “made a decision”"},
+   {"w": "suggested", "g": 3, "m": "in place of “made a suggestion”"},
+   {"w": "attempted", "g": 5, "m": "in place of “made an attempt” (tried)"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "We made muffins.", "clear": "We baked muffins.", "what": "Now we can almost smell the warm oven."},
+  {"g": 1, "flat": "Grandpa made a boat out of paper.", "clear": "Grandpa folded a boat out of paper.", "what": "Now we can see what his hands did."},
+  {"g": 3, "flat": "We made a decision to share the prize.", "clear": "We decided to share the prize.", "what": "One strong word does the work of three."},
+  {"g": 3, "flat": "My uncle made this spoon.", "clear": "My uncle carved this spoon from birch.", "what": "Now we see the knife, the wood and the hours of work."},
+  {"g": 4, "flat": "The storm made a flood.", "clear": "The storm caused a flood.", "what": "Nobody builds a flood. “Caused” tells us why it came."},
+  {"g": 5, "flat": "Her speech made me join the club.", "clear": "Her speech inspired me to join the club.", "what": "“Made” sounds like force. “Inspired” says that I wanted to."},
+  {"g": 7, "flat": "These bikes were made in Ontario.", "clear": "These bikes were assembled in Ontario.", "what": "An honest detail: the parts may come from somewhere else."},
+  {"g": 9, "flat": "His joke made the crowd angry.", "clear": "His joke provoked the crowd.", "what": "It puts the blame on the joke, and hints that he meant it."}
+ ],
+ "keep": "Keep “made” when the how is clear or does not matter: “I made my bed.” “She made us laugh.” “Homemade” is a fine word too.",
+ "try": [
+  {"g": 0, "s": "Dad put the bread in the hot oven and ___ it for an hour.", "a": "baked", "also": ["cooked"]},
+  {"g": 0, "s": "We ___ the blocks, one on top of the other, until they fell.", "a": "stacked"},
+  {"g": 1, "s": "With a needle and blue thread, Grandma ___ a dress.", "a": "sewed"},
+  {"g": 2, "s": "Before that day, nobody had ever seen a telephone. Who ___ it?", "a": "invented", "also": ["designed", "built"]},
+  {"g": 3, "s": "With a small knife, the artist ___ a bear out of soapstone.", "a": "carved"},
+  {"g": 3, "s": "“What if we take turns?” Noor ___.", "a": "suggested"},
+  {"g": 4, "s": "The shelf came in a flat box, and we ___ it with six screws.", "a": "assembled", "also": ["built"]},
+  {"g": 4, "s": "Three days of heavy rain ___ the landslide.", "a": "caused", "also": ["led to"]},
+  {"g": 5, "s": "Mozart was only five when he ___ his first pieces of music.", "a": "composed", "also": ["wrote"]},
+  {"g": 5, "s": "Two teachers ___ this school in 1952, with only nine students.", "a": "founded"},
+  {"g": 7, "s": "The prisoners watched, waited and thought for three years until they had ___ a plan of escape.", "a": "devised", "also": ["designed"]},
+  {"g": 9, "s": "Nobody ordered me to speak, but my conscience ___ me to do it.", "a": "compelled", "also": ["forced"]}
+ ],
+ "talk": [
+  "Pick five things in the room. How was each one made? Use five different words.",
+  "“She made me do it.” Was she forcing, asking or inspiring? How would you find out?",
+  "Find “made a …” in something you wrote. Can one word do the work of three?"
+ ]
+}

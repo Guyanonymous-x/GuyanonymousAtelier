@@ -1,0 +1,81 @@
+{
+ "id": "really",
+ "word": "really",
+ "title": "Instead of “really”",
+ "ask": "Does it add anything?",
+ "why": "“Really” wants to make a sentence stronger, but often it only makes it longer. Take it out and read again. If something is lost, say what it was.",
+ "groups": [
+  { "name": "It is true", "words": [
+   {"w": "real", "g": 0, "m": "it is not a toy, a trick or a dream"},
+   {"w": "true", "g": 0, "m": "it is so; nobody made it up"},
+   {"w": "actually", "g": 2, "m": "what you thought is not quite so; here is the truth"},
+   {"w": "in fact", "g": 3, "m": "here comes a truth that says even more"},
+   {"w": "authentic", "g": 5, "m": "the original, not a copy"},
+   {"w": "genuinely", "g": 6, "m": "not only in words, but deep down"},
+   {"w": "literally", "g": 6, "m": "word for word, not as a picture in words"}
+  ] },
+  { "name": "I am this sure", "words": [
+   {"w": "I know", "g": 0, "m": "I am sure, and I can tell you why"},
+   {"w": "for sure", "g": 1, "m": "there is no maybe about it"},
+   {"w": "definitely", "g": 3, "m": "yes, with no doubt at all"},
+   {"w": "probably", "g": 3, "m": "I think so, but I may be wrong"},
+   {"w": "clearly", "g": 4, "m": "the signs are there for all to see"},
+   {"w": "undoubtedly", "g": 7, "m": "nobody could doubt it (a formal word)"}
+  ] },
+  { "name": "A strong feeling", "words": [
+   {"w": "so much", "g": 0, "m": "“I miss you so much.”"},
+   {"w": "with all my heart", "g": 1, "m": "with all the love I have"},
+   {"w": "badly", "g": 3, "m": "I want or need it so much that it almost hurts"},
+   {"w": "deeply", "g": 4, "m": "the feeling goes far down and stays"},
+   {"w": "desperately", "g": 5, "m": "there is almost no hope left"},
+   {"w": "sincerely", "g": 5, "m": "I mean it, with nothing hidden"},
+   {"w": "profoundly", "g": 9, "m": "so deeply that it changes a person"}
+  ] },
+  { "name": "How much, then?", "words": [
+   {"w": "as … as", "g": 1, "m": "compare: “as tall as a door”"},
+   {"w": "so … that", "g": 1, "m": "say what happened: “so cold that I shook”"},
+   {"w": "too … to", "g": 1, "m": "say what cannot be done: “too heavy to lift”"},
+   {"w": "twice as", "g": 2, "m": "two times as much"},
+   {"w": "more than", "g": 2, "m": "give a number: “more than 50 people”"},
+   {"w": "extremely", "g": 4, "m": "far above what is normal"},
+   {"w": "exceptionally", "g": 7, "m": "as only very few are"}
+  ] },
+  { "name": "In place of “Really?”", "words": [
+   {"w": "Tell me more!", "g": 0, "m": "I like this, please go on"},
+   {"w": "Wow!", "g": 0, "m": "I am surprised, and glad for you"},
+   {"w": "Are you sure?", "g": 1, "m": "I think that there may be a mistake"},
+   {"w": "How do you know?", "g": 2, "m": "I would like to hear the reason"},
+   {"w": "I have my doubts.", "g": 5, "m": "I do not believe it yet, and I say so kindly"}
+  ] }
+ ],
+ "swap": [
+  {"g": 0, "flat": "I really love my dog.", "clear": "I love my dog with all my heart.", "what": "Now we can feel how big the love is."},
+  {"g": 1, "flat": "It was a really good day.", "clear": "It was a good day: we saw a seal!", "what": "“Really” does not tell us why. The seal does."},
+  {"g": 2, "flat": "It is really cold.", "clear": "It is so cold that my eyelashes are white.", "what": "Now we can see the cold."},
+  {"g": 3, "flat": "The lake is really far.", "clear": "The lake is a two-hour walk from here.", "what": "Now we can choose: do we go, or not?"},
+  {"g": 4, "flat": "I really want to win.", "clear": "I want to win so badly that I can’t sleep.", "what": "Now we know what the wish does to you."},
+  {"g": 5, "flat": "I’m really sorry.", "clear": "I’m sorry that I read your message out loud.", "what": "A good apology does not need a louder word. It says what it is for."},
+  {"g": 6, "flat": "She really cares about the new students.", "clear": "She genuinely cares about the new students: she knows all their names.", "what": "“Genuinely” says that it is not for show, and the names prove it."},
+  {"g": 9, "flat": "The results are really significant.", "clear": "The results are significant.", "what": "“Significant” is strong already. The extra word makes it sound less sure."}
+ ],
+ "keep": "Keep “really” when it asks for the truth: “Did that really happen?” And when you talk, “I really like it!” in a warm voice is just fine.",
+ "try": [
+  {"g": 0, "s": "Don’t touch it! That is not a toy snake. It is ___.", "a": "real"},
+  {"g": 0, "s": "“My hamster had eight babies last night!” “___ That is a lot of babies.”", "a": "Wow!"},
+  {"g": 1, "s": "“The bus comes at nine.” “___ The sign says ten.”", "a": "Are you sure?", "also": ["How do you know?"]},
+  {"g": 2, "s": "My tower has ten blocks and yours has five, so mine is ___ high.", "a": "twice as"},
+  {"g": 3, "s": "I am not sure, but I think it will ___ rain.", "a": "probably"},
+  {"g": 3, "s": "Eli is not mean. ___, he is the kindest boy I know.", "a": "In fact", "also": ["Actually"]},
+  {"g": 4, "s": "There is jam on his nose. He has ___ been at the jam.", "a": "clearly", "also": ["definitely", "undoubtedly"]},
+  {"g": 5, "s": "Lost for three days in the desert, they ___ needed water.", "a": "desperately", "also": ["badly"]},
+  {"g": 5, "s": "The museum tested the vase: it is ___, not a copy.", "a": "authentic", "also": ["real", "genuine"]},
+  {"g": 6, "s": "“It’s raining cats and dogs” does not ___ mean that animals are falling.", "a": "literally", "also": ["actually"]},
+  {"g": 7, "s": "Most people need a year to learn this. She did it in a month, which is ___ fast.", "a": "exceptionally", "also": ["extremely"]},
+  {"g": 9, "s": "Losing his sight changed him ___: he became a different artist.", "a": "profoundly", "also": ["deeply"]}
+ ],
+ "talk": [
+  "Find “really” in something you wrote. Read it with the word and without it. Keep, cut or change?",
+  "Say “Really?” in four ways: glad, surprised, bored, not believing. What could you say in its place?",
+  "“I literally died laughing.” Why do people say this? When would it be a problem?"
+ ]
+}
