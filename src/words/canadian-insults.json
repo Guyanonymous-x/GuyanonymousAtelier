@@ -1,0 +1,666 @@
+{
+ "id": "canadian-insults",
+ "title": "Canadian Insults",
+ "shelf": "H",
+ "fullOnly": true,
+ "inspiredBy": "our own",
+ "intro": "These are teasing names and insults that Canadians really use, or really used. Each one tells you who says it and where, and whether it is old, local, hockey talk or mostly a joke. Many are said with a grin between friends, but some of them hurt, so read the note before you try one.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "suck",
+    "pos": "noun",
+    "def": "Somebody who whines, sulks or will not join in.",
+    "ex": "\"Don't be a suck,\" said Priya. \"It is only a little rain, and we are winning.\"",
+    "say": "",
+    "note": "A playground word in much of Canada. In the East many people say sook.",
+    "themes": [
+     "insults",
+     "school"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sook",
+    "pos": "noun",
+    "def": "A crybaby, or somebody who sulks over small things.",
+    "ex": "My brother is a big sook when he has a cold.",
+    "say": "",
+    "note": "Heard in Atlantic Canada, and also in Australia and New Zealand. It is often said with a smile, even to a pet. A person like that is sooky.",
+    "themes": [
+     "insults",
+     "Atlantic Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "keener",
+    "pos": "noun",
+    "def": "Somebody who is very eager, most of all at school or at work.",
+    "ex": "Only a keener starts the science project on the day it is handed out.",
+    "say": "KEE-ner",
+    "note": "From keen, which means eager. Said all over Canada, and more a tease than an insult. Some keeners are proud of it.",
+    "themes": [
+     "insults",
+     "school"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crooked",
+    "pos": "adjective",
+    "def": "In Newfoundland and Labrador: grumpy and cross.",
+    "ex": "Nan is some crooked before her first cup of tea.",
+    "say": "KROOK-id",
+    "note": "Still used today. Elsewhere, a crooked person is a dishonest one, so visitors can get the wrong idea.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mainlander",
+    "pos": "noun",
+    "def": "To an islander, somebody from the rest of Canada.",
+    "ex": "You could tell the mainlander by the umbrella, which lasted one minute in the St. John's wind.",
+    "say": "",
+    "note": "Used in Newfoundland, Prince Edward Island and Cape Breton, and on Vancouver Island too. It can be a plain fact, a tease or a small insult; listen to the voice.",
+    "themes": [
+     "insults",
+     "places",
+     "Atlantic Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lily dipper",
+    "pos": "noun",
+    "def": "Somebody in a canoe who hardly paddles while the others do the work.",
+    "ex": "We went in circles because we had a lily dipper in the front.",
+    "say": "",
+    "note": "Heard at summer camps and on canoe trips. Paddlers and rafters in the United States say it too.",
+    "themes": [
+     "insults",
+     "canoeing"
+    ],
+    "g": 4
+   }
+  ],
+  "stretch": [
+   {
+    "w": "hoser",
+    "pos": "noun",
+    "def": "A joking word for a silly or clumsy person, known mostly from television comedy.",
+    "ex": "In the old comedy show, each brother calls the other a hoser.",
+    "say": "HOH-zer",
+    "note": "The comedy brothers Bob and Doug McKenzie made it famous in the 1980s. It is more a joke about Canadians than a word that they use every day. Nobody is sure where it came from.",
+    "themes": [
+     "insults",
+     "television"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hosehead",
+    "pos": "noun",
+    "def": "A silly person; a longer way to say hoser.",
+    "ex": "Dad found his old videotapes and called everybody a hosehead for a week.",
+    "say": "HOHZ-hed",
+    "note": "Another one from Bob and Doug McKenzie on television in the 1980s. Today it is a quotation from the show, not everyday talk.",
+    "themes": [
+     "insults",
+     "television"
+    ],
+    "g": 5
+   },
+   {
+    "w": "browner",
+    "pos": "noun",
+    "def": "A student who tries too hard to please the teacher.",
+    "ex": "They called Sam a browner for offering to clean the board again.",
+    "say": "BROW-ner",
+    "note": "Ontario school slang, written down since the 1970s. It is less kind than keener. A keener likes the work; a browner wants the marks.",
+    "themes": [
+     "insults",
+     "school"
+    ],
+    "g": 5
+   },
+   {
+    "w": "townie",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: somebody from St. John's.",
+    "ex": "The townie had never cleaned a fish and did not plan to start.",
+    "say": "TOW-nee",
+    "note": "Mostly a friendly tease, but it can have an edge. A townie answers back with bayman. In other countries it means somebody who lives in a university town but does not study there.",
+    "themes": [
+     "insults",
+     "places",
+     "Newfoundland and Labrador"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bayman",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: somebody from a small place along the coast, not from St. John's.",
+    "ex": "Ask a bayman about the weather, not your phone.",
+    "say": "BAY-mun",
+    "note": "It was used to laugh at people for country ways, but many say it of themselves with pride. More than one are baymen.",
+    "themes": [
+     "insults",
+     "places",
+     "Newfoundland and Labrador"
+    ],
+    "g": 4
+   },
+   {
+    "w": "stunned",
+    "pos": "adjective",
+    "def": "In Newfoundland and Cape Breton: foolish, not thinking.",
+    "ex": "I was stunned enough to leave my boots out in the snow.",
+    "say": "",
+    "note": "It often comes after a silly mistake. In the rest of the country it only means shocked.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nish",
+    "pos": "adjective",
+    "def": "In Newfoundland and Labrador: tender, too soft for cold or hard work.",
+    "ex": "You are too nish for winter camping if that breeze bothers you.",
+    "say": "",
+    "note": "An old word from the west of England. It is also said of sore skin and of thin ice.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pylon",
+    "pos": "noun",
+    "def": "In hockey: a slow player whom everybody skates around.",
+    "ex": "I am such a pylon that the other team waves when they go by.",
+    "say": "PY-lon",
+    "note": "A pylon is the orange cone that players skate around in practice. Players in the United States say it too.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "duster",
+    "pos": "noun",
+    "def": "In hockey: a player who is not good and seldom gets off the bench.",
+    "ex": "He called me a duster, but he sat beside me the whole game.",
+    "say": "",
+    "note": "The joke is that you sit there so long that you gather dust.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "plug",
+    "pos": "noun",
+    "def": "In hockey: a player who is not much use.",
+    "ex": "Nobody wanted the old plug on their line until he scored twice.",
+    "say": "",
+    "note": "Some players say it comes from the plug that is pushed into the end of a stick to make it longer. That may be only a story.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "grocery stick",
+    "pos": "noun",
+    "def": "In hockey: a player who only sits on the bench, between the forwards and the defence.",
+    "ex": "Coach, I have been the grocery stick for two periods. May I play?",
+    "say": "",
+    "note": "Named for the bar that keeps your food apart from the next person's at the checkout. Players in the United States know it too.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "goal suck",
+    "pos": "noun",
+    "def": "A player who hangs around the other team's net and waits for an easy goal.",
+    "ex": "The goal suck got three goals and did not skate once.",
+    "say": "",
+    "note": "Mostly Canadian, from street hockey and rinks, and written down since the 1970s. It is used in soccer now too.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chirp",
+    "pos": "verb",
+    "def": "To tease or insult a player on the other team.",
+    "ex": "If you chirp the goalie, you had better score.",
+    "say": "",
+    "note": "Hockey talk that has spread to everyday life. The insult itself is called a chirp too. A good one is quick and funny, and leaves out how people look and where they come from.",
+    "themes": [
+     "insults",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gong show",
+    "pos": "noun",
+    "def": "Something so badly run that it is almost funny.",
+    "ex": "The bake sale was a gong show: two cakes, no change and a loose dog.",
+    "say": "",
+    "note": "From an American television contest of the 1970s, where a gong stopped the bad acts. Canadians took the name for any big mess. It is common in hockey and in politics.",
+    "themes": [
+     "insults",
+     "television",
+     "hockey"
+    ],
+    "g": 5
+   },
+   {
+    "w": "give your head a shake",
+    "pos": "phrase",
+    "def": "Stop and think, because what you said or did makes no sense.",
+    "ex": "Forty dollars for parking? Give your head a shake!",
+    "say": "",
+    "note": "Heard across Canada today, in kitchens and in newspapers.",
+    "themes": [
+     "insults",
+     "sayings"
+    ],
+    "g": 5
+   }
+  ],
+  "expert": [
+   {
+    "w": "citiot",
+    "pos": "noun",
+    "def": "A rude name for a visitor from the city who does not know how things work in the country.",
+    "ex": "Some citiot parked across the boat launch again.",
+    "say": "SIT-ee-ut",
+    "note": "City and idiot pushed together; also spelled cidiot. Heard in Ontario cottage country, and in parts of the United States as well.",
+    "themes": [
+     "insults",
+     "places"
+    ],
+    "g": 7
+   },
+   {
+    "w": "centre of the universe",
+    "pos": "phrase",
+    "def": "A mocking name for Toronto, from people who live anywhere else in Canada.",
+    "ex": "The storm made the national news because it hit the centre of the universe.",
+    "say": "",
+    "note": "The joke is that Toronto thinks the whole country turns around it. New York was teased with the name first.",
+    "themes": [
+     "insults",
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Hogtown",
+    "pos": "noun",
+    "def": "An old nickname for Toronto, first used to insult it.",
+    "ex": "Grandpa left Hogtown in 1970 and still complains about the traffic.",
+    "say": "",
+    "note": "The city had big pork factories in the 1800s. People in smaller places also said that Toronto hogged everything, which means that it kept it all for itself.",
+    "themes": [
+     "insults",
+     "places",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Cowtown",
+    "pos": "noun",
+    "def": "A nickname for Calgary, kind or unkind; it depends on who says it.",
+    "ex": "My cousin from Edmonton says Cowtown only to annoy us.",
+    "say": "",
+    "note": "From the city's cattle yards and meat packing.",
+    "themes": [
+     "insults",
+     "places"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Lotusland",
+    "pos": "noun",
+    "def": "A teasing name for Vancouver or all of British Columbia, as a place where life is easy and nobody hurries.",
+    "ex": "It was minus thirty in Regina, and my sister in Lotusland sent a picture of her tulips.",
+    "say": "",
+    "note": "In an old Greek story, people who ate the lotus plant forgot all their duties. With today's rents, people in Vancouver find the name a little sour.",
+    "themes": [
+     "insults",
+     "places"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Big Owe",
+    "pos": "noun",
+    "def": "A mocking name for the Olympic Stadium in Montreal.",
+    "ex": "The roof of the Big Owe tore again.",
+    "say": "",
+    "note": "Its real nickname is the Big O. It was built for the Olympic Games of 1976, and it took until 2006 to pay for it.",
+    "themes": [
+     "insults",
+     "places",
+     "money"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ten-ply",
+    "pos": "adjective",
+    "def": "Very soft; too easily upset.",
+    "ex": "You cried at a tire advertisement? You are ten-ply, bud.",
+    "say": "",
+    "note": "Ply means layer, as in toilet paper. A joke from Letterkenny, a Canadian television comedy that began in 2016; people who say it are mostly quoting the show.",
+    "themes": [
+     "insults",
+     "television"
+    ],
+    "g": 7
+   },
+   {
+    "w": "skid",
+    "pos": "noun",
+    "def": "A rough-looking teenager or young adult who hangs around and does not fit in.",
+    "ex": "In our school the skid with the ripped jacket was also the best guitar player.",
+    "say": "",
+    "note": "School slang from several parts of Canada; the television comedy Letterkenny has a whole group of them. It is unkind, because it judges people by their clothes and their money.",
+    "themes": [
+     "insults",
+     "school"
+    ],
+    "g": 8
+   },
+   {
+    "w": "skeet",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: a rude name for a rough, loud young person who is thought to be up to no good.",
+    "ex": "They called him a skeet because of his ball cap, and he turned out to be the new nurse.",
+    "say": "",
+    "note": "A common word there, but it stings: it looks down on people with little money or schooling. Nobody is sure where it came from. In other places the word has other meanings, one of them sexual.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador"
+    ],
+    "g": 9
+   },
+   {
+    "w": "rig pig",
+    "pos": "noun",
+    "def": "A rude name for somebody who works on an oil or gas rig (a tower with a drill).",
+    "ex": "After twenty years as a rig pig, she could fix anything with a motor.",
+    "say": "",
+    "note": "From Alberta and the rest of the West, since the oil boom of the 1970s. It is usually an insult, so do not try it on somebody you have just met.",
+    "themes": [
+     "insults",
+     "work",
+     "the West"
+    ],
+    "g": 8
+   },
+   {
+    "w": "waste yute",
+    "pos": "noun",
+    "def": "Toronto slang for a young person who wastes their time and their chances.",
+    "ex": "\"You slept through the exam? You are such a waste yute,\" said Jess.",
+    "say": "WAYST yoot",
+    "note": "Yute is youth, said the Jamaican way. The word came to Toronto with Jamaican families, and other young people picked it up. A grown man is a wasteman, which is heard in London, England, too.",
+    "themes": [
+     "insults",
+     "places"
+    ],
+    "g": 9
+   },
+   {
+    "w": "goof",
+    "pos": "noun",
+    "def": "Mostly a silly person; but in Canadian prisons, and on some streets, one of the worst insults there is.",
+    "ex": "He called the wrong man a goof, and the whole room went quiet.",
+    "say": "",
+    "note": "Friends and families still say it kindly. Among people who have been in prison it can start a fight, so do not use it with strangers.",
+    "themes": [
+     "insults",
+     "prison"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "shit disturber",
+    "pos": "noun",
+    "def": "Somebody who likes to stir up trouble. (A rude word.)",
+    "ex": "Every council needs one shit disturber who reads the whole budget.",
+    "say": "",
+    "note": "Much more common in Canada than anywhere else. It can be praise: some people wear it proudly, because they ask the questions that nobody wants to hear.",
+    "themes": [
+     "insults",
+     "swear words"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "Molson muscle",
+    "pos": "noun",
+    "def": "A joking name for a beer belly.",
+    "ex": "He patted his Molson muscle and said that it had taken him years of training.",
+    "say": "MOHL-sun MUS-ul",
+    "note": "Molson is a beer company that began in Montreal in 1786. The joke has been in print since 1967.",
+    "themes": [
+     "insults",
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ],
+  "treasure": [
+   {
+    "w": "high muckamuck",
+    "pos": "noun",
+    "def": "A person in charge who feels very important.",
+    "ex": "Some high muckamuck from head office came to tell us how to shovel.",
+    "say": "hy MUK-uh-muk",
+    "note": "Dictionaries say that it comes from Chinook Jargon (an old trade language of the West Coast), from words for plenty to eat. One expert on that language doubts it. It is used in the United States too.",
+    "themes": [
+     "insults",
+     "the West"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sleeveen",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: a sly rascal who tricks people.",
+    "ex": "That sleeveen sold me my own ladder!",
+    "say": "slee-VEEN",
+    "note": "From Irish. It can be said fondly to a child who is up to something.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador",
+     "from Irish"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hangashore",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: a lazy, useless person.",
+    "ex": "Get up, you hangashore, the boat left an hour ago!",
+    "say": "HANG-uh-shor",
+    "note": "It began as the Irish word angishore, a poor soul to feel sorry for. English speakers heard hang ashore, and it became somebody too lazy to go fishing.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador",
+     "from Irish"
+    ],
+    "g": 6
+   },
+   {
+    "w": "omadhaun",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: a fool, or a lazy good-for-nothing.",
+    "ex": "What omadhaun put the kettle on with no water in it?",
+    "say": "OM-uh-dawn",
+    "note": "From the Irish word for a fool. It is an old word, and it is known in Ireland too.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador",
+     "from Irish"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gommel",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: a foolish person.",
+    "ex": "I stood there like a gommel with my zipper stuck.",
+    "say": "GOM-ul",
+    "note": "Probably from Irish. It is not common today. In the Maritimes there is a cousin, gommie.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador",
+     "from Irish"
+    ],
+    "g": 6
+   },
+   {
+    "w": "streel",
+    "pos": "noun",
+    "def": "In Newfoundland and Labrador: somebody whose hair and clothes are a mess.",
+    "ex": "I looked like a streel after an hour on the ferry deck.",
+    "say": "",
+    "note": "From Irish, and rare now. It was said mostly about women, and not kindly. To streel is to let something drag on the ground.",
+    "themes": [
+     "insults",
+     "Newfoundland and Labrador",
+     "from Irish"
+    ],
+    "g": 7
+   },
+   {
+    "w": "stubble jumper",
+    "pos": "noun",
+    "def": "A teasing name for a Prairie farmer.",
+    "ex": "The old stubble jumper retired to Victoria and complained that the trees blocked the view.",
+    "say": "",
+    "note": "Stubble is the short, stiff stalks that are left in a field after the harvest. It once looked down on farmers who were poor.",
+    "themes": [
+     "insults",
+     "places",
+     "the West"
+    ],
+    "g": 6
+   },
+   {
+    "w": "herring choker",
+    "pos": "noun",
+    "def": "An old teasing name for somebody from the Maritimes, most of all New Brunswick.",
+    "ex": "Uncle Leo, a herring choker from Shediac, ate fish six days a week.",
+    "say": "",
+    "note": "In print since the 1890s, and mostly found in older books. The herring is a small sea fish.",
+    "themes": [
+     "insults",
+     "places",
+     "Atlantic Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Spud Islander",
+    "pos": "noun",
+    "def": "A joking name for somebody from Prince Edward Island.",
+    "ex": "Never tell a Spud Islander that potatoes are boring.",
+    "say": "",
+    "note": "A spud is a potato, and the island grows a great many of them.",
+    "themes": [
+     "insults",
+     "places",
+     "Atlantic Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "remittance man",
+    "pos": "noun",
+    "def": "Long ago in the West: a man from a rich British family that paid him to stay far away.",
+    "ex": "The remittance man owned a tennis racket, three good hats and no plow.",
+    "say": "ree-MIT-uns man",
+    "note": "A remittance is money sent from far away. Settlers used the name, often with a laugh, from about 1880 until the First World War. Some of these men worked hard and helped to build towns.",
+    "themes": [
+     "insults",
+     "history",
+     "the West"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Salmon Arm salute",
+    "pos": "noun",
+    "def": "A joking name for the middle finger held up at somebody, which is a very rude sign.",
+    "ex": "The driver behind us gave a Salmon Arm salute and turned left.",
+    "say": "SAM-un ARM suh-LOOT",
+    "note": "In August 1982 Prime Minister Pierre Trudeau made the sign from his train at people who were protesting in Salmon Arm, British Columbia. It is also called the Trudeau salute.",
+    "themes": [
+     "insults",
+     "politics",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "eastern bastards",
+    "pos": "phrase",
+    "def": "An angry name in Alberta for the people and leaders of Central Canada. (Bastard is a swear word.)",
+    "ex": "The old truck still had a sticker about eastern bastards on its bumper.",
+    "say": "",
+    "note": "From a bumper sticker that said to let them freeze in the dark. It was popular around 1980, when Alberta was angry with Ottawa about oil. Nobody is sure who wrote it.",
+    "themes": [
+     "insults",
+     "politics",
+     "history",
+     "the West"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Dictionary of Canadianisms on Historical Principles, third edition (DCHP-3, UBC): entries as quoted in search results; the site itself refused our script",
+  "Dictionary of Newfoundland English and its word cards at Memorial University: as quoted in search results and by other sources",
+  "The Canadian Encyclopedia",
+  "Strathy Language Unit, Queen's University",
+  "U of T Magazine",
+  "Merriam-Webster",
+  "Green's Dictionary of Slang",
+  "Wiktionary, with its Glossary of Canadian English",
+  "Wikipedia (Newfoundland English)",
+  "CBC, Toronto Life, Global News, Montreal Gazette, Reader's Digest Canada, TSN Bardown, ESPN, Law360 Canada, StrategyCorp, C2C Journal, Defector"
+ ],
+ "notes": "New collection, 27 December 2026, only in the full version. Hoser was moved here from canadian-words. Left out on purpose: names that hurt a people, a language group, a religion, a disability, or gay, lesbian, bisexual or transgender people; also mangiacake (about a people), puck bunny (called misogynist by DCHP-3), gorby and cake-eater (not backed up as Canadian insults) and joe job (Canadian, but not an insult)."
+}
