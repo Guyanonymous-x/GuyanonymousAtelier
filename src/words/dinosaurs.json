@@ -3,12 +3,13 @@
  "title": "Dinosaurs and What Their Names Mean",
  "shelf": "B",
  "inspiredBy": "our own",
- "intro": "Every dinosaur name is a tiny story. Most are made from Greek or Latin words: \"saurus\" means lizard, \"ceratops\" means horned face, and \"raptor\" means thief. Find out what each name means, and meet some of the dinosaurs found right here in Canada.",
+ "intro": "Every dinosaur name is a tiny story. Most are made from Greek or Latin words: \"saurus\" means lizard, \"ceratops\" means horned face, and \"raptor\" means thief. Find out what each name means, meet dinosaurs found right here in Canada, and learn the words that fossil hunters use at work.",
  "tiers": {
   "starter": [
    {
     "w": "dinosaur",
     "pos": "noun",
+    "g": 0,
     "def": "An animal that lived long, long ago. Some were giant.",
     "ex": "My favourite dinosaur had a long neck.",
     "say": "DY-nuh-sor",
@@ -20,6 +21,7 @@
    {
     "w": "bone",
     "pos": "noun",
+    "g": 0,
     "def": "One of the hard parts inside a body.",
     "ex": "The dinosaur bone was as big as me!",
     "say": "",
@@ -31,6 +33,7 @@
    {
     "w": "egg",
     "pos": "noun",
+    "g": 0,
     "def": "A round shell that a baby animal grows inside.",
     "ex": "Dinosaur babies hatched from eggs.",
     "say": "",
@@ -42,6 +45,7 @@
    {
     "w": "nest",
     "pos": "noun",
+    "g": 0,
     "def": "A home an animal makes for its eggs.",
     "ex": "The mother dinosaur sat by her nest.",
     "say": "",
@@ -53,6 +57,7 @@
    {
     "w": "claw",
     "pos": "noun",
+    "g": 0,
     "def": "A sharp, curved nail on an animal's foot.",
     "ex": "The claw was long and curved.",
     "say": "",
@@ -64,6 +69,7 @@
    {
     "w": "tooth",
     "pos": "noun",
+    "g": 0,
     "def": "A hard, white part in the mouth used for biting.",
     "ex": "We found a dinosaur tooth in the rock.",
     "say": "",
@@ -75,6 +81,7 @@
    {
     "w": "tail",
     "pos": "noun",
+    "g": 0,
     "def": "The part at the back end of an animal.",
     "ex": "The dinosaur swung its long tail.",
     "say": "",
@@ -86,6 +93,7 @@
    {
     "w": "horn",
     "pos": "noun",
+    "g": 0,
     "def": "A hard, pointed part that grows on an animal's head.",
     "ex": "Triceratops had three horns.",
     "say": "",
@@ -97,6 +105,7 @@
    {
     "w": "spike",
     "pos": "noun",
+    "g": 0,
     "def": "A sharp point sticking out.",
     "ex": "Stegosaurus had spikes on its tail.",
     "say": "",
@@ -108,6 +117,7 @@
    {
     "w": "crest",
     "pos": "noun",
+    "g": 1,
     "def": "A bump or fan on top of an animal's head.",
     "ex": "This dinosaur had a crest like a helmet.",
     "say": "",
@@ -119,6 +129,7 @@
    {
     "w": "skeleton",
     "pos": "noun",
+    "g": 1,
     "def": "All the bones of a body, put together.",
     "ex": "The museum has a giant dinosaur skeleton.",
     "say": "SKEL-uh-tun",
@@ -131,6 +142,7 @@
    {
     "w": "fossil",
     "pos": "noun",
+    "g": 1,
     "def": "A very old bone, shell or print saved in rock.",
     "ex": "Mia found a fossil on our trip.",
     "say": "FOSS-ul",
@@ -143,6 +155,7 @@
    {
     "w": "hatchling",
     "pos": "noun",
+    "g": 1,
     "def": "A baby animal that has just come out of its egg.",
     "ex": "The tiny hatchling cracked open its shell.",
     "say": "",
@@ -155,6 +168,7 @@
    {
     "w": "herd",
     "pos": "noun",
+    "g": 1,
     "def": "A big group of animals that live and move together.",
     "ex": "A herd of dinosaurs walked to the river.",
     "say": "",
@@ -166,10 +180,11 @@
    {
     "w": "Tyrannosaurus rex",
     "pos": "noun",
+    "g": 0,
     "def": "A huge meat-eating dinosaur with big teeth and tiny arms.",
     "ex": "Tyrannosaurus rex had arms too short to scratch its nose.",
     "say": "tie-RAN-uh-SOR-us REX",
-    "note": "The name means \"tyrant lizard king\". People often call it T. rex.",
+    "note": "The name means \"tyrant (a cruel ruler) lizard king\". People often call it T. rex.",
     "themes": [
      "names"
     ]
@@ -177,7 +192,8 @@
    {
     "w": "Triceratops",
     "pos": "noun",
-    "def": "A plant-eating dinosaur with three horns and a big frill.",
+    "g": 0,
+    "def": "A plant-eating dinosaur with three horns and a big frill (a wide collar of bone).",
     "ex": "Triceratops munched on ferns.",
     "say": "try-SAIR-uh-tops",
     "note": "The name means \"three-horned face\".",
@@ -188,10 +204,11 @@
    {
     "w": "Stegosaurus",
     "pos": "noun",
+    "g": 0,
     "def": "A plant-eater with big plates on its back and a spiky tail.",
     "ex": "Stegosaurus had a small brain for such a big body.",
     "say": "STEG-uh-SOR-us",
-    "note": "The name means \"roof lizard\". Scientists first thought its plates lay flat like roof tiles.",
+    "note": "The name means \"roof lizard\". Scientists first thought its plates lay flat like the tiles on a roof.",
     "themes": [
      "names"
     ]
@@ -199,6 +216,7 @@
    {
     "w": "Brachiosaurus",
     "pos": "noun",
+    "g": 0,
     "def": "A giant long-necked dinosaur with front legs longer than its back legs.",
     "ex": "Brachiosaurus could eat leaves from the tops of trees.",
     "say": "BRAK-ee-uh-SOR-us",
@@ -210,10 +228,11 @@
    {
     "w": "Velociraptor",
     "pos": "noun",
+    "g": 1,
     "def": "A fast, feathered dinosaur about the size of a turkey.",
     "ex": "Velociraptor was small, quick and covered in feathers.",
     "say": "veh-LOSS-ih-rap-ter",
-    "note": "The name means \"swift thief\".",
+    "note": "The name means \"swift (fast) thief\".",
     "themes": [
      "names"
     ]
@@ -221,10 +240,242 @@
    {
     "w": "Ankylosaurus",
     "pos": "noun",
-    "def": "A plant-eater covered in bony armour, with a club on its tail.",
+    "g": 1,
+    "def": "A plant-eater covered in bony armour (hard plates that kept it safe), with a club on its tail.",
     "ex": "Ankylosaurus swung its tail club like a hammer.",
     "say": "an-KY-luh-SOR-us",
-    "note": "The name means \"fused lizard\", because many of its bones were joined together.",
+    "note": "The name means \"fused (joined together) lizard\", because many of its bones had grown into one.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "footprint",
+    "pos": "noun",
+    "g": 0,
+    "def": "A mark left by a foot.",
+    "ex": "We put our hands inside a dinosaur footprint.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "feather",
+    "pos": "noun",
+    "g": 0,
+    "def": "One of the light, soft parts that cover a bird.",
+    "ex": "Some dinosaurs had a feather coat to keep warm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "birds"
+    ]
+   },
+   {
+    "w": "beak",
+    "pos": "noun",
+    "g": 0,
+    "def": "The hard, pointed mouth of a bird.",
+    "ex": "The dinosaur snapped off leaves with its beak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "scale",
+    "pos": "noun",
+    "g": 0,
+    "def": "One of the small, hard, flat bits that cover the skin of a lizard or a fish.",
+    "ex": "Each scale on the dinosaur's skin was like a little pebble.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "roar",
+    "pos": "noun",
+    "g": 0,
+    "def": "A big, deep, loud sound.",
+    "ex": "We played dinosaurs and gave a giant roar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "sound"
+    ]
+   },
+   {
+    "w": "lizard",
+    "pos": "noun",
+    "g": 0,
+    "def": "A small animal with dry skin, four legs and a long tail.",
+    "ex": "A lizard looks like a tiny dinosaur, but it is not one.",
+    "say": "LIZ-urd",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "meat-eater",
+    "pos": "noun",
+    "g": 0,
+    "def": "An animal that eats other animals.",
+    "ex": "You can tell a meat-eater by its sharp teeth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "plant-eater",
+    "pos": "noun",
+    "g": 0,
+    "def": "An animal that eats leaves, grass and other plants.",
+    "ex": "The plant-eater munched leaves all day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "dig",
+    "pos": "noun",
+    "g": 1,
+    "def": "A place where people carefully take old things out of the ground.",
+    "ex": "At the dig, we found a bone as long as my arm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "museum",
+    "pos": "noun",
+    "g": 0,
+    "def": "A place where you can go to see old or special things.",
+    "ex": "We saw a real dinosaur skull at the museum.",
+    "say": "myoo-ZEE-um",
+    "note": "",
+    "themes": [
+     "museum"
+    ]
+   },
+   {
+    "w": "skull",
+    "pos": "noun",
+    "g": 1,
+    "def": "The bones of the head.",
+    "ex": "The skull of a Triceratops is bigger than a bathtub.",
+    "say": "SKUL",
+    "note": "",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "jaw",
+    "pos": "noun",
+    "g": 1,
+    "def": "The bones that hold the teeth and open and close the mouth.",
+    "ex": "T. rex could crush a bone in its huge jaw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "armour",
+    "pos": "noun",
+    "g": 1,
+    "def": "A hard cover that keeps a body safe.",
+    "ex": "The dinosaur's armour was made of bony plates.",
+    "say": "AR-mer",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "frill",
+    "pos": "noun",
+    "g": 1,
+    "def": "A wide collar of bone or skin around the neck.",
+    "ex": "The frill made the dinosaur look even bigger.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "plate",
+    "pos": "noun",
+    "g": 1,
+    "def": "A flat piece of bone on a dinosaur's back or skin.",
+    "ex": "Stegosaurus had one tall plate after another down its back.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "reptile",
+    "pos": "noun",
+    "g": 1,
+    "def": "An animal with scales, such as a snake, a lizard or a turtle.",
+    "ex": "A crocodile is a reptile that lived beside the dinosaurs.",
+    "say": "REP-tile",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "fern",
+    "pos": "noun",
+    "g": 1,
+    "def": "A green plant with leaves like feathers.",
+    "ex": "Dinosaurs ate fern leaves long before there was grass to nibble.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "volcano",
+    "pos": "noun",
+    "g": 1,
+    "def": "A mountain that can shoot out hot, melted rock.",
+    "ex": "In my picture, a volcano smokes behind the dinosaurs.",
+    "say": "vol-KAY-noh",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "pterodactyl",
+    "pos": "noun",
+    "g": 0,
+    "def": "A flying animal from the time of the dinosaurs, with wings of skin.",
+    "ex": "The pterodactyl flapped over the sea.",
+    "say": "tair-uh-DAK-til",
+    "note": "From Greek words meaning \"winged finger\". It was not a dinosaur. The P is silent.",
     "themes": [
      "names"
     ]
@@ -234,6 +485,7 @@
    {
     "w": "paleontologist",
     "pos": "noun",
+    "g": 2,
     "def": "A scientist who studies fossils to learn about life long ago.",
     "ex": "The paleontologist brushed the dust off the bone.",
     "say": "pay-lee-un-TOL-uh-jist",
@@ -246,9 +498,10 @@
    {
     "w": "extinct",
     "pos": "adjective",
+    "g": 2,
     "def": "No longer living anywhere on Earth.",
     "ex": "Dinosaurs became extinct about 66 million years ago, except for the birds.",
-    "say": "ex-TINKT",
+    "say": "ek-STINKT",
     "note": "",
     "themes": [
      "science"
@@ -257,6 +510,7 @@
    {
     "w": "herbivore",
     "pos": "noun",
+    "g": 2,
     "def": "An animal that eats only plants.",
     "ex": "Triceratops was a herbivore.",
     "say": "HER-bih-vor",
@@ -269,6 +523,7 @@
    {
     "w": "carnivore",
     "pos": "noun",
+    "g": 2,
     "def": "An animal that eats meat.",
     "ex": "Albertosaurus was a fast carnivore.",
     "say": "KAR-nih-vor",
@@ -281,10 +536,11 @@
    {
     "w": "Apatosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A huge plant-eating dinosaur with a long neck and a whip-like tail.",
     "ex": "Apatosaurus was longer than a school bus.",
     "say": "uh-PAT-uh-SOR-us",
-    "note": "The name means \"deceptive lizard\", because some of its tail bones looked like those of a sea reptile.",
+    "note": "The name means \"deceptive (tricky) lizard\", because some of its tail bones looked like those of a sea reptile.",
     "themes": [
      "names"
     ]
@@ -292,10 +548,11 @@
    {
     "w": "Diplodocus",
     "pos": "noun",
+    "g": 1,
     "def": "A very long, thin plant-eater with a long neck and tail.",
     "ex": "Diplodocus was one of the longest animals that ever lived.",
     "say": "dih-PLOD-uh-kus",
-    "note": "The name means \"double beam\", after pairs of bones under its tail.",
+    "note": "The name means \"double beam (a long, strong bar)\", after pairs of bones under its tail.",
     "themes": [
      "names"
     ]
@@ -303,10 +560,11 @@
    {
     "w": "Spinosaurus",
     "pos": "noun",
-    "def": "A large meat-eater with a tall sail on its back that hunted fish.",
+    "g": 1,
+    "def": "A large meat-eater that hunted fish. It had a tall sail (a thin sheet of skin held up by bones) on its back.",
     "ex": "Spinosaurus waded in rivers to catch giant fish.",
     "say": "SPY-nuh-SOR-us",
-    "note": "The name means \"spine lizard\".",
+    "note": "The name means \"spine (backbone) lizard\".",
     "themes": [
      "names"
     ]
@@ -314,6 +572,7 @@
    {
     "w": "Iguanodon",
     "pos": "noun",
+    "g": 2,
     "def": "A big plant-eater with a sharp spike on each thumb.",
     "ex": "Iguanodon may have used its thumb spikes to defend itself.",
     "say": "ih-GWAN-uh-don",
@@ -325,6 +584,7 @@
    {
     "w": "Parasaurolophus",
     "pos": "noun",
+    "g": 1,
     "def": "A duck-billed dinosaur with a long, hollow tube on its head.",
     "ex": "Parasaurolophus may have honked through its head crest.",
     "say": "PAIR-uh-sor-OL-uh-fus",
@@ -337,6 +597,7 @@
    {
     "w": "Pachycephalosaurus",
     "pos": "noun",
+    "g": 1,
     "def": "A dinosaur with a thick, round dome of bone on its head.",
     "ex": "Pachycephalosaurus had a head like a bony helmet.",
     "say": "PAK-ee-SEF-uh-luh-SOR-us",
@@ -348,6 +609,7 @@
    {
     "w": "Allosaurus",
     "pos": "noun",
+    "g": 1,
     "def": "A big meat-eating dinosaur that lived before T. rex.",
     "ex": "Allosaurus had three fingers on each hand.",
     "say": "AL-uh-SOR-us",
@@ -359,6 +621,7 @@
    {
     "w": "Oviraptor",
     "pos": "noun",
+    "g": 2,
     "def": "A toothless, bird-like dinosaur with a crest and a beak.",
     "ex": "Oviraptor sat on its nest like a hen.",
     "say": "OH-vih-rap-ter",
@@ -370,6 +633,7 @@
    {
     "w": "Maiasaura",
     "pos": "noun",
+    "g": 1,
     "def": "A duck-billed dinosaur that cared for its babies in big nesting grounds.",
     "ex": "Maiasaura brought food to its young in the nest.",
     "say": "MY-uh-SOR-uh",
@@ -381,10 +645,11 @@
    {
     "w": "Pteranodon",
     "pos": "noun",
-    "def": "A flying reptile with huge wings and a long, toothless beak.",
+    "g": 1,
+    "def": "A flying reptile (the group of animals with lizards and turtles) with huge wings and a long, toothless beak.",
     "ex": "Pteranodon glided over the ancient sea.",
     "say": "teh-RAN-uh-don",
-    "note": "The name means \"toothless wing\". It was not a dinosaur but a pterosaur. The P is silent.",
+    "note": "The name means \"toothless wing\". It was not a dinosaur but a pterosaur (a cousin of the dinosaurs that could fly). The P is silent.",
     "themes": [
      "names"
     ]
@@ -392,6 +657,7 @@
    {
     "w": "Megalosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A large meat-eater; the first dinosaur ever named by scientists.",
     "ex": "Megalosaurus was named in England in 1824.",
     "say": "MEG-uh-luh-SOR-us",
@@ -404,6 +670,7 @@
    {
     "w": "Compsognathus",
     "pos": "noun",
+    "g": 1,
     "def": "A meat-eating dinosaur about the size of a chicken.",
     "ex": "Compsognathus chased lizards through the ferns.",
     "say": "komp-SOG-nuh-thus",
@@ -415,10 +682,11 @@
    {
     "w": "Gallimimus",
     "pos": "noun",
+    "g": 1,
     "def": "A fast, long-legged dinosaur with a beak, a bit like an ostrich.",
     "ex": "Gallimimus sprinted across the plain.",
     "say": "GAL-ih-MY-mus",
-    "note": "The name means \"chicken mimic\".",
+    "note": "The name means \"chicken mimic (one that copies)\".",
     "themes": [
      "names"
     ]
@@ -426,6 +694,7 @@
    {
     "w": "Deinonychus",
     "pos": "noun",
+    "g": 2,
     "def": "A quick, feathered hunter with one big curved claw on each foot.",
     "ex": "Deinonychus helped scientists see that dinosaurs were related to birds.",
     "say": "dy-NON-ih-kus",
@@ -437,6 +706,7 @@
    {
     "w": "Archaeopteryx",
     "pos": "noun",
+    "g": 3,
     "def": "A crow-sized animal with feathers, wings, teeth and a bony tail.",
     "ex": "Archaeopteryx was part dinosaur and part bird.",
     "say": "ar-kee-OP-ter-ix",
@@ -449,13 +719,490 @@
    {
     "w": "Plesiosaurus",
     "pos": "noun",
-    "def": "A sea reptile with a long neck and four flippers.",
+    "g": 1,
+    "def": "A sea reptile (the group of animals with lizards and turtles) with a long neck and four flippers.",
     "ex": "Plesiosaurus paddled through the ancient ocean.",
     "say": "PLEE-zee-uh-SOR-us",
-    "note": "The name means \"near lizard\". It was not a dinosaur but a sea reptile.",
+    "note": "The name means \"near lizard\". It lived at the time of the dinosaurs but was not one of them.",
     "themes": [
      "names",
      "sea"
+    ]
+   },
+   {
+    "w": "palaeontology",
+    "pos": "noun",
+    "g": 3,
+    "def": "The study of life long ago, by looking at fossils.",
+    "ex": "You can study palaeontology in Alberta, close to where the dinosaurs lie.",
+    "say": "pay-lee-un-TOL-uh-jee",
+    "note": "Also spelled paleontology.",
+    "themes": [
+     "science",
+     "canada"
+    ]
+   },
+   {
+    "w": "omnivore",
+    "pos": "noun",
+    "g": 2,
+    "def": "An animal that eats both plants and meat.",
+    "ex": "A bear is an omnivore, and so were some dinosaurs.",
+    "say": "OM-nih-vor",
+    "note": "From Latin words meaning \"eats everything\".",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "predator",
+    "pos": "noun",
+    "g": 3,
+    "def": "An animal that hunts other animals for food.",
+    "ex": "A predator needs sharp eyes.",
+    "say": "PRED-uh-ter",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "prey",
+    "pos": "noun",
+    "g": 3,
+    "def": "An animal that is hunted for food by another animal.",
+    "ex": "The small dinosaur ran fast so it would not become prey.",
+    "say": "PRAY",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "pterosaur",
+    "pos": "noun",
+    "g": 2,
+    "def": "One of a group of flying reptiles from the time of the dinosaurs.",
+    "ex": "The biggest pterosaur had wings as wide as a small plane.",
+    "say": "TAIR-uh-sor",
+    "note": "From Greek words meaning \"wing lizard\".",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "amber",
+    "pos": "noun",
+    "g": 3,
+    "def": "Tree sap that has turned hard and golden over millions of years.",
+    "ex": "A mosquito was trapped in the amber.",
+    "say": "AM-ber",
+    "note": "",
+    "themes": [
+     "rocks",
+     "science"
+    ]
+   },
+   {
+    "w": "asteroid",
+    "pos": "noun",
+    "g": 3,
+    "def": "A big rock that travels around the sun.",
+    "ex": "An asteroid hit the Earth at the end of the age of dinosaurs.",
+    "say": "AS-tuh-royd",
+    "note": "",
+    "themes": [
+     "space",
+     "science"
+    ]
+   },
+   {
+    "w": "gastrolith",
+    "pos": "noun",
+    "g": 3,
+    "def": "A stone that some animals swallow to grind up the food in their stomach.",
+    "ex": "The smooth gastrolith once rattled in a dinosaur's belly.",
+    "say": "GAS-truh-lith",
+    "note": "From Greek words meaning \"stomach stone\". Chickens still swallow grit for the same reason.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "trackway",
+    "pos": "noun",
+    "g": 3,
+    "def": "A line of footprints left by an animal that walked by.",
+    "ex": "The trackway shows that the dinosaur was in no hurry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "bonebed",
+    "pos": "noun",
+    "g": 3,
+    "def": "A layer of rock with the bones of many animals in it.",
+    "ex": "Scientists found hundreds of horned dinosaurs in one bonebed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science",
+     "canada"
+    ]
+   },
+   {
+    "w": "badlands",
+    "pos": "noun",
+    "g": 3,
+    "def": "Dry land that wind and water have carved into bare hills and gullies (deep cuts).",
+    "ex": "Fossils poke out of the badlands near Drumheller.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places",
+     "canada"
+    ]
+   },
+   {
+    "w": "hoodoo",
+    "pos": "noun",
+    "g": 3,
+    "def": "A tall, thin pillar of soft rock with a hard rock on top like a hat.",
+    "ex": "A hoodoo in the badlands looks like a giant mushroom.",
+    "say": "HOO-doo",
+    "note": "",
+    "themes": [
+     "rocks",
+     "canada"
+    ]
+   },
+   {
+    "w": "camouflage",
+    "pos": "noun",
+    "g": 3,
+    "def": "Colours or patterns that help an animal hide.",
+    "ex": "A striped tail may have been good camouflage in the forest.",
+    "say": "KAM-uh-flazh",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "ginkgo",
+    "pos": "noun",
+    "g": 3,
+    "def": "A tree with leaves like little fans. It already grew in the time of the dinosaurs.",
+    "ex": "A ginkgo on our street turns bright yellow in the fall.",
+    "say": "GING-koh",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "excavate",
+    "pos": "verb",
+    "g": 4,
+    "def": "To dig something out of the ground with care.",
+    "ex": "It took the team two summers to excavate the skeleton.",
+    "say": "EKS-kuh-vate",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "serrated",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Having an edge with many small points, like a bread knife.",
+    "ex": "The serrated teeth of a T. rex could saw through meat.",
+    "say": "suh-RAY-tid",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Carnotaurus",
+    "pos": "noun",
+    "g": 1,
+    "def": "A meat-eating dinosaur with a horn over each eye.",
+    "ex": "Carnotaurus had arms even shorter than those of T. rex.",
+    "say": "KAR-nuh-TOR-us",
+    "note": "The name means \"meat-eating bull\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Giganotosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A giant meat-eater from Argentina, about as big as T. rex.",
+    "ex": "Giganotosaurus had teeth like steak knives.",
+    "say": "jy-GAN-uh-tuh-SOR-us",
+    "note": "The name means \"giant southern lizard\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Utahraptor",
+    "pos": "noun",
+    "g": 2,
+    "def": "A big, feathered hunter with a curved claw on each foot.",
+    "ex": "Utahraptor was like a Velociraptor the size of a bear.",
+    "say": "YOO-taw-RAP-ter",
+    "note": "The name means \"thief from Utah\", the place in the United States where it was found.",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Baryonyx",
+    "pos": "noun",
+    "g": 2,
+    "def": "A fish-eating dinosaur with a huge claw on each thumb.",
+    "ex": "Baryonyx may have used its big claws to catch fish in the river.",
+    "say": "BAIR-ee-ON-iks",
+    "note": "The name means \"heavy claw\". It was found in a clay pit in England in 1983.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Dilophosaurus",
+    "pos": "noun",
+    "g": 1,
+    "def": "A meat-eating dinosaur with two thin crests on its head.",
+    "ex": "Dilophosaurus spits poison in a movie, but nobody has found a sign that it really did.",
+    "say": "dy-LOH-fuh-SOR-us",
+    "note": "The name means \"two-crested lizard\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Kentrosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A cousin of Stegosaurus from Tanzania, with plates in front and long spikes behind.",
+    "ex": "Kentrosaurus may have had a pair of spikes on its shoulders too.",
+    "say": "KEN-truh-SOR-us",
+    "note": "The name means \"prickle lizard\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Protoceratops",
+    "pos": "noun",
+    "g": 2,
+    "def": "A plant-eater the size of a sheep, with a frill (a bony collar) but no big horns.",
+    "ex": "Many Protoceratops were found in the Gobi Desert.",
+    "say": "PROH-toh-SAIR-uh-tops",
+    "note": "The name means \"first horned face\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Psittacosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A small plant-eater with a beak like a parrot's and bristles on its tail.",
+    "ex": "Psittacosaurus could nip twigs and crack seeds with its beak.",
+    "say": "SIT-uh-kuh-SOR-us",
+    "note": "The name means \"parrot lizard\". The P is silent.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Argentinosaurus",
+    "pos": "noun",
+    "g": 1,
+    "def": "One of the biggest animals that ever walked on land.",
+    "ex": "Argentinosaurus was as long as three buses in a row.",
+    "say": "AR-jen-TEE-nuh-SOR-us",
+    "note": "The name means \"lizard from Argentina\".",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Troodon",
+    "pos": "noun",
+    "g": 3,
+    "def": "A small, clever, feathered dinosaur with big eyes.",
+    "ex": "Troodon had a large brain for its size.",
+    "say": "TROH-uh-don",
+    "note": "The name means \"wounding (hurting) tooth\", for its sharp, notched teeth.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Microraptor",
+    "pos": "noun",
+    "g": 2,
+    "def": "A crow-sized dinosaur with four wings: two on its arms and two on its legs.",
+    "ex": "Microraptor had shiny black feathers.",
+    "say": "MY-kroh-RAP-ter",
+    "note": "The name means \"small thief\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Dimetrodon",
+    "pos": "noun",
+    "g": 2,
+    "def": "An animal with a tall sail on its back that lived long before the dinosaurs.",
+    "ex": "Dimetrodon looks like a dinosaur, but it is closer to us.",
+    "say": "dy-MEE-truh-don",
+    "note": "The name means \"two sizes of teeth\". It was not a dinosaur.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Mosasaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A giant swimming reptile with flippers and a mouth full of teeth.",
+    "ex": "Mosasaurus was longer than a bus.",
+    "say": "MOH-zuh-SOR-us",
+    "note": "Named after the Meuse River, in the Netherlands, where it was found. It was not a dinosaur.",
+    "themes": [
+     "names",
+     "sea"
+    ]
+   },
+   {
+    "w": "Elasmosaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A sea reptile with a very long neck and four flippers.",
+    "ex": "The first scientist to build an Elasmosaurus put its head on the end of its tail!",
+    "say": "ee-LAZ-muh-SOR-us",
+    "note": "The name means \"thin-plate lizard\", for flat bones in its body. It was not a dinosaur.",
+    "themes": [
+     "names",
+     "sea"
+    ]
+   },
+   {
+    "w": "Ichthyosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A sea reptile shaped like a dolphin.",
+    "ex": "Mary Anning and her brother dug up an animal like Ichthyosaurus when she was about twelve.",
+    "say": "IK-thee-uh-SOR-us",
+    "note": "The name means \"fish lizard\". It was not a dinosaur.",
+    "themes": [
+     "names",
+     "sea"
+    ]
+   },
+   {
+    "w": "Coelophysis",
+    "pos": "noun",
+    "g": 3,
+    "def": "A slim, fast meat-eater, one of the early dinosaurs.",
+    "ex": "Hundreds of Coelophysis were found together in New Mexico.",
+    "say": "see-luh-FY-sis",
+    "note": "The name means \"hollow form\", because its bones were hollow like a bird's.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Eoraptor",
+    "pos": "noun",
+    "g": 3,
+    "def": "One of the first dinosaurs, about as big as a fox.",
+    "ex": "Eoraptor lived when dinosaurs were new and small.",
+    "say": "EE-oh-RAP-ter",
+    "note": "The name means \"dawn thief\", because it lived at the start of the age of dinosaurs.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Plateosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "An early long-necked dinosaur that walked on its back legs.",
+    "ex": "Whole groups of Plateosaurus were dug up in Germany.",
+    "say": "PLAT-ee-uh-SOR-us",
+    "note": "The name probably means \"broad (wide) lizard\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Gorgosaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A slim cousin of T. rex that lived in Alberta.",
+    "ex": "Gorgosaurus was much lighter than T. rex, so it may have run faster.",
+    "say": "GOR-guh-SOR-us",
+    "note": "The name means \"dreadful lizard\".",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Struthiomimus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A long-legged, toothless dinosaur from Alberta that ran like an ostrich.",
+    "ex": "Struthiomimus could race away from danger.",
+    "say": "STROO-thee-uh-MY-mus",
+    "note": "The name means \"ostrich mimic (one that copies)\".",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Nigersaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A plant-eater with a wide, flat mouth like a vacuum cleaner.",
+    "ex": "Nigersaurus had more than 500 teeth.",
+    "say": "nee-ZHAIR-SOR-us",
+    "note": "Named after Niger, the country in Africa where it was found.",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Scotty",
+    "pos": "noun",
+    "g": 2,
+    "def": "The nickname of a giant T. rex found in Saskatchewan in 1991.",
+    "ex": "Scotty is one of the heaviest T. rex ever found.",
+    "say": "",
+    "note": "It took more than twenty years to free all the bones from the hard rock.",
+    "themes": [
+     "names",
+     "canada"
     ]
    }
   ],
@@ -463,7 +1210,8 @@
    {
     "w": "Mesozoic",
     "pos": "noun",
-    "def": "The era of the dinosaurs, from about 252 to 66 million years ago.",
+    "g": 4,
+    "def": "The era (a very long stretch of time) of the dinosaurs, from about 252 to 66 million years ago.",
     "ex": "The Mesozoic is often called the Age of Reptiles.",
     "say": "mez-uh-ZOH-ik",
     "note": "From Greek words meaning \"middle life\".",
@@ -475,7 +1223,8 @@
    {
     "w": "Triassic",
     "pos": "noun",
-    "def": "The first period of the Mesozoic, when the first dinosaurs appeared.",
+    "g": 4,
+    "def": "The first part of the Mesozoic (the age of the dinosaurs), when the first dinosaurs appeared.",
     "ex": "The first dinosaurs were small Triassic animals.",
     "say": "try-ASS-ik",
     "note": "Named for a group of three rock layers in Germany.",
@@ -487,7 +1236,8 @@
    {
     "w": "Jurassic",
     "pos": "noun",
-    "def": "The middle period of the Mesozoic, when giant long-necked dinosaurs lived.",
+    "g": 4,
+    "def": "The middle part of the Mesozoic (the age of the dinosaurs), when giant long-necked dinosaurs lived.",
     "ex": "Stegosaurus lived in the Jurassic.",
     "say": "joo-RASS-ik",
     "note": "Named after the Jura Mountains of France and Switzerland.",
@@ -500,7 +1250,8 @@
    {
     "w": "Cretaceous",
     "pos": "noun",
-    "def": "The last period of the Mesozoic, which ended with the great extinction.",
+    "g": 4,
+    "def": "The last part of the Mesozoic (the age of the dinosaurs), which ended when most dinosaurs died out.",
     "ex": "Most of Alberta's dinosaurs lived in the Cretaceous.",
     "say": "kreh-TAY-shus",
     "note": "From the Latin creta, chalk, for the chalk rocks of that time.",
@@ -512,6 +1263,7 @@
    {
     "w": "theropod",
     "pos": "noun",
+    "g": 4,
     "def": "A member of the group of two-legged dinosaurs that includes T. rex and the birds.",
     "ex": "Every bird is a living theropod.",
     "say": "THAIR-uh-pod",
@@ -523,6 +1275,7 @@
    {
     "w": "sauropod",
     "pos": "noun",
+    "g": 3,
     "def": "A member of the group of huge, long-necked plant-eating dinosaurs.",
     "ex": "Sauropods were the largest animals ever to walk on land.",
     "say": "SOR-uh-pod",
@@ -534,7 +1287,8 @@
    {
     "w": "ceratopsian",
     "pos": "noun",
-    "def": "A horned dinosaur with a bony frill, such as Triceratops.",
+    "g": 3,
+    "def": "A horned dinosaur with a bony frill (a wide collar behind the head), such as Triceratops.",
     "ex": "Alberta has more kinds of ceratopsian than almost anywhere.",
     "say": "sair-uh-TOP-see-un",
     "note": "From Greek words meaning \"horned face\".",
@@ -546,6 +1300,7 @@
    {
     "w": "hadrosaur",
     "pos": "noun",
+    "g": 3,
     "def": "A duck-billed dinosaur.",
     "ex": "Herds of hadrosaurs once roamed what is now Alberta.",
     "say": "HAD-ruh-sor",
@@ -557,8 +1312,9 @@
    {
     "w": "Albertosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A large meat-eater, a smaller cousin of T. rex, found in Alberta.",
-    "ex": "Bones from many Albertosaurus were found together in one quarry.",
+    "ex": "Bones from many Albertosaurus were found together in one place beside the Red Deer River.",
     "say": "al-BER-tuh-SOR-us",
     "note": "The name means \"Alberta lizard\". It was named in 1905.",
     "themes": [
@@ -569,6 +1325,7 @@
    {
     "w": "Edmontosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A large duck-billed dinosaur with hundreds of grinding teeth.",
     "ex": "Edmontosaurus chewed tough plants with its rows of teeth.",
     "say": "ed-MON-tuh-SOR-us",
@@ -581,8 +1338,9 @@
    {
     "w": "Centrosaurus",
     "pos": "noun",
-    "def": "A horned dinosaur with one big nose horn and hooks on its frill.",
-    "ex": "A huge bonebed of Centrosaurus lies in Dinosaur Provincial Park.",
+    "g": 2,
+    "def": "A horned dinosaur with one big nose horn and hooks on its frill (the collar of bone behind its head).",
+    "ex": "A huge bonebed (a layer of rock full of bones) of Centrosaurus lies in Dinosaur Provincial Park.",
     "say": "SEN-truh-SOR-us",
     "note": "The name means \"pointed lizard\".",
     "themes": [
@@ -593,7 +1351,8 @@
    {
     "w": "Styracosaurus",
     "pos": "noun",
-    "def": "A horned dinosaur with long spikes around the edge of its frill.",
+    "g": 1,
+    "def": "A horned dinosaur with long spikes around the edge of its frill (the collar of bone behind its head).",
     "ex": "Styracosaurus wore a crown of spikes.",
     "say": "sty-RAK-uh-SOR-us",
     "note": "The name means \"spiked lizard\".",
@@ -605,10 +1364,11 @@
    {
     "w": "Lambeosaurus",
     "pos": "noun",
-    "def": "A duck-billed dinosaur with a crest shaped like a hatchet.",
+    "g": 2,
+    "def": "A duck-billed dinosaur with a crest shaped like a hatchet (a small axe).",
     "ex": "Lambeosaurus was found in Alberta.",
     "say": "LAM-bee-uh-SOR-us",
-    "note": "Named after Lawrence Lambe of the Geological Survey of Canada.",
+    "note": "Named after Lawrence Lambe of the Geological Survey of Canada (the people who map the country's rocks).",
     "themes": [
      "names",
      "canada",
@@ -618,6 +1378,7 @@
    {
     "w": "Corythosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A duck-billed dinosaur with a round crest like a helmet.",
     "ex": "Corythosaurus may have called through its hollow crest.",
     "say": "kor-ITH-uh-SOR-us",
@@ -630,8 +1391,9 @@
    {
     "w": "Chasmosaurus",
     "pos": "noun",
-    "def": "A horned dinosaur with a very long frill with two large openings.",
-    "ex": "Chasmosaurus had a frill almost as long as its body was tall.",
+    "g": 2,
+    "def": "A horned dinosaur with a very long frill (the collar of bone behind its head) that had two large openings.",
+    "ex": "The wide frill of Chasmosaurus may have been a way to show off.",
     "say": "KAZ-muh-SOR-us",
     "note": "The name means \"opening lizard\", for the holes in its frill.",
     "themes": [
@@ -642,6 +1404,7 @@
    {
     "w": "Daspletosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A big, heavy meat-eater related to T. rex.",
     "ex": "Daspletosaurus was the top hunter in its world.",
     "say": "das-PLEE-tuh-SOR-us",
@@ -654,6 +1417,7 @@
    {
     "w": "Ornithomimus",
     "pos": "noun",
+    "g": 2,
     "def": "A fast, feathered dinosaur with a toothless beak.",
     "ex": "Ornithomimus fossils from Alberta show traces of feathers.",
     "say": "or-NITH-uh-MY-mus",
@@ -666,8 +1430,9 @@
    {
     "w": "Pachyrhinosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A horned dinosaur with a thick, bony pad on its nose instead of a horn.",
-    "ex": "A whole herd of Pachyrhinosaurus was found near Grande Prairie.",
+    "ex": "A whole herd of Pachyrhinosaurus was found near Grande Prairie, Alberta.",
     "say": "PAK-ee-RY-nuh-SOR-us",
     "note": "The name means \"thick-nosed lizard\".",
     "themes": [
@@ -678,6 +1443,7 @@
    {
     "w": "Euoplocephalus",
     "pos": "noun",
+    "g": 2,
     "def": "An armoured dinosaur with a bony tail club.",
     "ex": "Even the eyelids of Euoplocephalus were covered in bone.",
     "say": "yoo-OP-luh-SEF-uh-lus",
@@ -690,7 +1456,8 @@
    {
     "w": "Borealopelta",
     "pos": "noun",
-    "def": "An armoured dinosaur found so well preserved that it looks like a statue.",
+    "g": 3,
+    "def": "An armoured dinosaur whose fossil is so well preserved (kept from rotting) that it looks like a statue.",
     "ex": "A mine worker near Fort McMurray found Borealopelta in 2011.",
     "say": "bor-ee-AL-oh-PEL-tuh",
     "note": "The name means \"northern shield\". It is on show at the Royal Tyrrell Museum.",
@@ -702,7 +1469,8 @@
    {
     "w": "Wendiceratops",
     "pos": "noun",
-    "def": "A horned dinosaur with curled hooks on its frill, found in southern Alberta.",
+    "g": 2,
+    "def": "A horned dinosaur from southern Alberta with curled hooks on its frill (the collar of bone behind its head).",
     "ex": "Wendiceratops was named in 2015.",
     "say": "WEN-dee-SAIR-uh-tops",
     "note": "Named after Wendy Sloboda, the fossil hunter who found the site.",
@@ -715,12 +1483,312 @@
    {
     "w": "coprolite",
     "pos": "noun",
-    "def": "Fossilized dung, which shows scientists what an animal ate.",
+    "g": 3,
+    "def": "Dung (animal droppings) that has turned to stone and shows scientists what an animal ate.",
     "ex": "The coprolite was full of crushed bone, so its maker ate meat.",
     "say": "KOP-ruh-lite",
-    "note": "Coined by the fossil hunter William Buckland in 1829, from Greek kopros, dung, and lithos, stone.",
+    "note": "The fossil hunter William Buckland made up the word in 1829, from Greek kopros, dung, and lithos, stone.",
     "themes": [
      "fossils"
+    ]
+   },
+   {
+    "w": "Pangaea",
+    "pos": "noun",
+    "g": 5,
+    "def": "The one huge continent that held nearly all the land on Earth when the first dinosaurs lived.",
+    "ex": "On Pangaea, a dinosaur could have walked from Canada to Africa.",
+    "say": "pan-JEE-uh",
+    "note": "From Greek words meaning \"all the Earth\".",
+    "themes": [
+     "places",
+     "science"
+    ]
+   },
+   {
+    "w": "Chicxulub",
+    "pos": "noun",
+    "g": 6,
+    "def": "The place in Mexico where a giant rock from space hit the Earth 66 million years ago.",
+    "ex": "The crater (a huge round hole) at Chicxulub lies hidden under land and sea.",
+    "say": "CHEEK-shoo-loob",
+    "note": "Named after a small town that stands near the middle of it.",
+    "themes": [
+     "places",
+     "science"
+    ]
+   },
+   {
+    "w": "mass extinction",
+    "pos": "noun",
+    "g": 6,
+    "def": "A time when a great many kinds of living things die out at once.",
+    "ex": "The dinosaurs, except for the birds, were lost in a mass extinction.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "bipedal",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Walking on two legs.",
+    "ex": "T. rex was bipedal, and so are we.",
+    "say": "by-PED-ul",
+    "note": "From Latin words for \"two\" and \"foot\".",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "quadrupedal",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Walking on four legs.",
+    "ex": "Triceratops was quadrupedal, like a horse or a cow.",
+    "say": "kwod-ROO-pih-dul",
+    "note": "From Latin words for \"four\" and \"foot\".",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "osteoderm",
+    "pos": "noun",
+    "g": 5,
+    "def": "A piece of bone that grows inside the skin.",
+    "ex": "Every bump on a crocodile's back is an osteoderm.",
+    "say": "OSS-tee-uh-durm",
+    "note": "From Greek words for \"bone\" and \"skin\".",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "furcula",
+    "pos": "noun",
+    "g": 5,
+    "def": "The wishbone, a forked bone in the chest of a bird.",
+    "ex": "T. rex had a furcula, one more sign that birds are dinosaurs.",
+    "say": "FUR-kyoo-luh",
+    "note": "From the Latin for \"little fork\".",
+    "themes": [
+     "science",
+     "birds"
+    ]
+   },
+   {
+    "w": "trace fossil",
+    "pos": "noun",
+    "g": 5,
+    "def": "A sign that a living thing left behind in rock, such as a footprint, a burrow or a bite mark.",
+    "ex": "A trace fossil tells us what an animal did, not what it looked like.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "stratum",
+    "pos": "noun",
+    "g": 6,
+    "def": "One layer of rock among many. The word for more than one is strata.",
+    "ex": "The deepest stratum is usually the oldest.",
+    "say": "STRAT-um",
+    "note": "From the Latin for something spread out.",
+    "themes": [
+     "rocks",
+     "science"
+    ]
+   },
+   {
+    "w": "genus",
+    "pos": "noun",
+    "g": 6,
+    "def": "A group of living things that are close relatives. It is the first part of a scientific name.",
+    "ex": "In the name Tyrannosaurus rex, the genus is Tyrannosaurus.",
+    "say": "JEE-nus",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "holotype",
+    "pos": "noun",
+    "g": 8,
+    "def": "The one specimen (example) that scientists use to fix what a species name means.",
+    "ex": "The holotype is kept safe in a museum drawer.",
+    "say": "HOL-uh-type",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "taphonomy",
+    "pos": "noun",
+    "g": 9,
+    "def": "The study of what happens to a plant or an animal after it dies, until it becomes a fossil.",
+    "ex": "Taphonomy explains why some skeletons are whole and others are scattered.",
+    "say": "tuh-FON-uh-mee",
+    "note": "A Russian scientist, Ivan Efremov, made it up in 1940 from Greek words for \"burial\" and \"law\".",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "saurischian",
+    "pos": "noun",
+    "g": 7,
+    "def": "A member of the \"lizard-hipped\" half of the dinosaurs, with T. rex and the long-necked giants.",
+    "ex": "Every saurischian had hip bones shaped a bit like a lizard's.",
+    "say": "saw-RISS-kee-un",
+    "note": "From Greek words for \"lizard\" and \"hip joint\".",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "ornithischian",
+    "pos": "noun",
+    "g": 7,
+    "def": "A member of the \"bird-hipped\" half of the dinosaurs, all of them plant-eaters or nearly so.",
+    "ex": "Triceratops was an ornithischian.",
+    "say": "or-nih-THISS-kee-un",
+    "note": "From Greek words for \"bird\" and \"hip joint\". Oddly, birds come from the other half.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "plaster jacket",
+    "pos": "noun",
+    "g": 4,
+    "def": "A hard shell of plaster (a white paste that sets hard) and cloth put around a fossil to protect it on the road.",
+    "ex": "The bone rode to the museum in a plaster jacket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science",
+     "museum"
+    ]
+   },
+   {
+    "w": "palaeoart",
+    "pos": "noun",
+    "g": 5,
+    "def": "Pictures and models that show what life looked like long ago, based on fossils.",
+    "ex": "Good palaeoart starts with careful study of the bones.",
+    "say": "PAY-lee-oh-art",
+    "note": "",
+    "themes": [
+     "art",
+     "science"
+    ]
+   },
+   {
+    "w": "cycad",
+    "pos": "noun",
+    "g": 4,
+    "def": "A plant like a short palm tree, common when the dinosaurs lived.",
+    "ex": "You can see a cycad in many greenhouses.",
+    "say": "SY-kad",
+    "note": "",
+    "themes": [
+     "plants",
+     "science"
+    ]
+   },
+   {
+    "w": "living fossil",
+    "pos": "noun",
+    "g": 5,
+    "def": "A living thing that looks almost the same as its relatives of millions of years ago.",
+    "ex": "The horseshoe crab is often called a living fossil.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "Regaliceratops",
+    "pos": "noun",
+    "g": 2,
+    "def": "A horned dinosaur from Alberta with a frill (a bony collar) like a crown.",
+    "ex": "Regaliceratops was found sticking out of a cliff by a river.",
+    "say": "ree-GAL-ih-SAIR-uh-tops",
+    "note": "The name means \"royal horned face\".",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Gryposaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A duck-billed dinosaur with a big arched nose.",
+    "ex": "Gryposaurus may have used its bumpy nose to push and shove.",
+    "say": "GRIP-uh-SOR-us",
+    "note": "The name means \"hook-nosed lizard\".",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Cryolophosaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A meat-eating dinosaur with a curled crest, found in Antarctica.",
+    "ex": "Cryolophosaurus lived in Antarctica when it was much warmer than now.",
+    "say": "KRY-oh-LOH-fuh-SOR-us",
+    "note": "The name means \"cold crest lizard\". Its crest looks like Elvis Presley's hair, so people also call it Elvisaurus.",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Kosmoceratops",
+    "pos": "noun",
+    "g": 2,
+    "def": "A horned dinosaur from Utah with fifteen horns on its head.",
+    "ex": "Kosmoceratops had a fringe of horns folded over its frill like bangs.",
+    "say": "KOZ-moh-SAIR-uh-tops",
+    "note": "The name means \"decorated horned face\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Dreadnoughtus",
+    "pos": "noun",
+    "g": 4,
+    "def": "A huge long-necked dinosaur from Argentina.",
+    "ex": "An adult Dreadnoughtus was so big that no hunter could trouble it.",
+    "say": "dred-NAW-tus",
+    "note": "The name means \"fears nothing\". Dreadnought was also a name for very large warships.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Sinosauropteryx",
+    "pos": "noun",
+    "g": 4,
+    "def": "A small Chinese dinosaur, the first one outside the bird family found with a coat of fuzz.",
+    "ex": "Sinosauropteryx had a long tail with light and dark stripes.",
+    "say": "SY-noh-sor-OP-ter-iks",
+    "note": "The name means \"Chinese lizard wing\".",
+    "themes": [
+     "names"
     ]
    }
   ],
@@ -728,6 +1796,7 @@
    {
     "w": "ichnite",
     "pos": "noun",
+    "g": 4,
     "def": "A fossil footprint.",
     "ex": "The ichnites showed that a herd had walked along the shore.",
     "say": "IK-nite",
@@ -740,7 +1809,8 @@
    {
     "w": "Bone Wars",
     "pos": "noun",
-    "def": "A bitter race between two American scientists, Cope and Marsh, to find and name the most dinosaurs.",
+    "g": 6,
+    "def": "A bitter race in the 1800s between two American scientists, Cope and Marsh, to find and name the most dinosaurs.",
     "ex": "During the Bone Wars, the rivals even spied on each other's digs.",
     "say": "",
     "note": "It lasted from about the 1870s to the 1890s and gave us many famous names.",
@@ -751,8 +1821,9 @@
    {
     "w": "Micropachycephalosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A tiny plant-eating dinosaur from China with one of the longest names of all.",
-    "ex": "Micropachycephalosaurus was smaller than its name!",
+    "ex": "The word Micropachycephalosaurus has 23 letters, but the animal was only about as long as a dog.",
     "say": "MY-kro-PAK-ee-SEF-uh-luh-SOR-us",
     "note": "The name means \"tiny thick-headed lizard\".",
     "themes": [
@@ -763,8 +1834,9 @@
    {
     "w": "Yi qi",
     "pos": "noun",
+    "g": 2,
     "def": "A small dinosaur from China with wings of skin, like a bat.",
-    "ex": "Yi qi glided from tree to tree.",
+    "ex": "Yi qi may have glided from tree to tree.",
     "say": "YEE-chee",
     "note": "The name means \"strange wing\" in Mandarin. It is one of the shortest dinosaur names.",
     "themes": [
@@ -774,6 +1846,7 @@
    {
     "w": "Mei long",
     "pos": "noun",
+    "g": 2,
     "def": "A small, duck-sized dinosaur found curled up as if asleep.",
     "ex": "Mei long was tucked in like a sleeping bird.",
     "say": "MAY-LONG",
@@ -785,6 +1858,7 @@
    {
     "w": "Minmi",
     "pos": "noun",
+    "g": 2,
     "def": "A small armoured dinosaur from Australia.",
     "ex": "Minmi had bony plates even on its belly.",
     "say": "MIN-mee",
@@ -797,10 +1871,11 @@
    {
     "w": "Irritator",
     "pos": "noun",
+    "g": 3,
     "def": "A fish-eating dinosaur from Brazil with a long, narrow snout.",
     "ex": "Irritator is a funny name for a fierce dinosaur.",
     "say": "IR-ih-tay-ter",
-    "note": "Scientists named it this because fossil sellers had added plaster to the skull, which irritated them.",
+    "note": "Fossil sellers had added plaster to the skull to make it look longer, and that irritated (annoyed) the scientists who had to clean it.",
     "themes": [
      "names"
     ]
@@ -808,8 +1883,9 @@
    {
     "w": "Gasosaurus",
     "pos": "noun",
+    "g": 3,
     "def": "A meat-eating dinosaur found in China.",
-    "ex": "Gasosaurus was found by workers building a gas site.",
+    "ex": "Gasosaurus came to light when workers were building a gas plant.",
     "say": "GAS-uh-SOR-us",
     "note": "Named after the gas company whose workers found it.",
     "themes": [
@@ -819,6 +1895,7 @@
    {
     "w": "Atlascopcosaurus",
     "pos": "noun",
+    "g": 3,
     "def": "A small plant-eating dinosaur from Australia.",
     "ex": "Atlascopcosaurus is named after a company!",
     "say": "AT-lus-KOP-kuh-SOR-us",
@@ -830,10 +1907,11 @@
    {
     "w": "Dracorex",
     "pos": "noun",
+    "g": 2,
     "def": "A dome-headed dinosaur with spikes and bumps on its head.",
     "ex": "Dracorex hogwartsia looks like a storybook dragon.",
     "say": "DRAY-ko-rex",
-    "note": "Its full name, Dracorex hogwartsia, means \"dragon king of Hogwarts\". Children at a museum helped choose it.",
+    "note": "Its full name, Dracorex hogwartsia, means \"dragon king of Hogwarts\". Children at a museum helped choose it. Some scientists think it was a young Pachycephalosaurus.",
     "themes": [
      "names"
     ]
@@ -841,10 +1919,11 @@
    {
     "w": "Therizinosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A huge, pot-bellied, plant-eating dinosaur with giant claws.",
-    "ex": "Therizinosaurus had claws about as long as a baseball bat.",
+    "ex": "Each claw bone of Therizinosaurus was about half a metre long.",
     "say": "THAIR-ih-ZEE-nuh-SOR-us",
-    "note": "The name means \"scythe lizard\", for its long claws.",
+    "note": "The name means \"scythe (a long curved blade for cutting grass) lizard\".",
     "themes": [
      "names"
     ]
@@ -852,10 +1931,11 @@
    {
     "w": "Quetzalcoatlus",
     "pos": "noun",
+    "g": 2,
     "def": "A giant flying reptile, about as tall as a giraffe.",
     "ex": "Quetzalcoatlus had wings as wide as a small plane.",
     "say": "KET-sul-koh-AT-lus",
-    "note": "Named after Quetzalcoatl, the feathered serpent of the Aztecs. It was a pterosaur, not a dinosaur.",
+    "note": "Named after Quetzalcoatl, the feathered serpent (snake) god of the Aztecs. It was a pterosaur (a flying cousin of the dinosaurs), not a dinosaur.",
     "themes": [
      "names"
     ]
@@ -863,6 +1943,7 @@
    {
     "w": "Leaellynasaura",
     "pos": "noun",
+    "g": 2,
     "def": "A small plant-eating dinosaur with big eyes that lived near the South Pole.",
     "ex": "Leaellynasaura lived through long, dark polar winters.",
     "say": "lee-EL-in-uh-SOR-uh",
@@ -875,7 +1956,8 @@
    {
     "w": "Bambiraptor",
     "pos": "noun",
-    "def": "A small, feathered hunter from Montana.",
+    "g": 2,
+    "def": "A small, feathered hunter from Montana, in the United States.",
     "ex": "A 14-year-old boy found Bambiraptor.",
     "say": "BAM-bee-rap-ter",
     "note": "Named after the small deer Bambi, because the fossil was a young one.",
@@ -886,10 +1968,11 @@
    {
     "w": "Nothronychus",
     "pos": "noun",
+    "g": 2,
     "def": "A plant-eating dinosaur with long claws and a pot belly.",
     "ex": "Nothronychus pulled branches down with its claws.",
     "say": "noh-THRON-ih-kus",
-    "note": "The name means \"sloth claw\".",
+    "note": "The name means \"sloth (a slow animal with long claws) claw\".",
     "themes": [
      "names"
     ]
@@ -897,6 +1980,7 @@
    {
     "w": "Epidexipteryx",
     "pos": "noun",
+    "g": 2,
     "def": "A pigeon-sized dinosaur with four long ribbon feathers on its tail.",
     "ex": "Epidexipteryx may have shown off its tail feathers.",
     "say": "EP-ih-dex-IP-ter-ix",
@@ -908,6 +1992,7 @@
    {
     "w": "Masiakasaurus",
     "pos": "noun",
+    "g": 4,
     "def": "A small meat-eater from Madagascar with front teeth that stuck forward.",
     "ex": "Masiakasaurus had teeth that pointed out of its mouth.",
     "say": "mah-SHEE-ah-kuh-SOR-us",
@@ -920,12 +2005,200 @@
    {
     "w": "Brontosaurus",
     "pos": "noun",
+    "g": 2,
     "def": "A giant long-necked dinosaur, close cousin of Apatosaurus.",
     "ex": "For years, people said there was no such thing as Brontosaurus.",
     "say": "BRON-tuh-SOR-us",
     "note": "The name means \"thunder lizard\". Scientists dropped it in 1903, but a 2015 study argued it was its own kind after all.",
     "themes": [
      "names"
+    ]
+   },
+   {
+    "w": "thagomizer",
+    "pos": "noun",
+    "g": 3,
+    "def": "The group of spikes on the tail of a Stegosaurus.",
+    "ex": "One swing of the thagomizer could scare off a big hunter.",
+    "say": "THAG-uh-my-zer",
+    "note": "The cartoonist Gary Larson made it up as a joke in 1982. Scientists liked it so much that they began to use it.",
+    "themes": [
+     "science",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "dragon bone",
+    "pos": "noun",
+    "g": 4,
+    "def": "An old Chinese name for a fossil bone.",
+    "ex": "The farmer sold the dragon bone to a shop that ground it up as medicine.",
+    "say": "",
+    "note": "Fossils may have helped to start stories about dragons.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "Zuul",
+    "pos": "noun",
+    "g": 4,
+    "def": "An armoured dinosaur with a strong tail club.",
+    "ex": "Zuul had a tail as long as a small car, with a club at the end.",
+    "say": "ZOOL",
+    "note": "Named after a monster in the movie Ghostbusters, because its face looked like it. It is kept at the Royal Ontario Museum in Toronto.",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Stygimoloch",
+    "pos": "noun",
+    "g": 5,
+    "def": "A dome-headed dinosaur with long spikes at the back of its skull.",
+    "ex": "Stygimoloch may be a half-grown Pachycephalosaurus.",
+    "say": "STIJ-ih-MOL-uk",
+    "note": "Named after the Styx (a river of the dead in Greek stories) and Moloch, a god in old texts, because it looks so strange. It was found at Hell Creek.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Thanatotheristes",
+    "pos": "noun",
+    "g": 7,
+    "def": "A meat-eater from Alberta, one of the oldest cousins of T. rex in Canada.",
+    "ex": "A farm couple found the jaw of Thanatotheristes on a riverbank.",
+    "say": "THAN-uh-toh-thair-ISS-teez",
+    "note": "The name means \"reaper (one who cuts down the harvest) of death\". It was named in 2020.",
+    "themes": [
+     "names",
+     "canada"
+    ]
+   },
+   {
+    "w": "Deinocheirus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A humped dinosaur with a duck-like beak and enormous arms.",
+    "ex": "For almost fifty years, all we knew of Deinocheirus was its arms.",
+    "say": "DY-noh-KY-rus",
+    "note": "The name means \"horrible hand\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Citipati",
+    "pos": "noun",
+    "g": 5,
+    "def": "A feathered dinosaur from Mongolia with a tall crest and a beak.",
+    "ex": "One Citipati was found sitting on its nest with its arms spread over the eggs.",
+    "say": "CHIT-ih-PUH-tee",
+    "note": "Named after a pair of dancing skeletons in Buddhist stories.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Muttaburrasaurus",
+    "pos": "noun",
+    "g": 2,
+    "def": "A plant-eating dinosaur from Australia with a bump on its nose.",
+    "ex": "Muttaburrasaurus may have made loud calls with its hollow nose.",
+    "say": "MUT-uh-BUR-uh-SOR-us",
+    "note": "Named after the town of Muttaburra, where it was found.",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Qantassaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A small, quick plant-eater that lived in Australia when it was near the South Pole.",
+    "ex": "Qantassaurus had a short, stubby face.",
+    "say": "KWON-tuh-SOR-us",
+    "note": "Named after Qantas, the Australian airline.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Thescelosaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A plant-eater about as long as a car, with a small head and a long tail.",
+    "ex": "Thescelosaurus lay in a museum crate for over twenty years before anyone studied it.",
+    "say": "THESS-uh-luh-SOR-us",
+    "note": "The name means \"marvellous lizard\". Its full name ends in neglectus, because it had been neglected (forgotten).",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Sauroposeidon",
+    "pos": "noun",
+    "g": 3,
+    "def": "A long-necked dinosaur that could lift its head as high as a six-storey building.",
+    "ex": "The neck bones of Sauroposeidon were first taken for tree trunks.",
+    "say": "SOR-uh-puh-SY-dun",
+    "note": "Named after Poseidon, the Greek god of the sea and of earthquakes.",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Halszkaraptor",
+    "pos": "noun",
+    "g": 3,
+    "def": "A little dinosaur with a neck like a swan and flat arms, which may have swum.",
+    "ex": "Halszkaraptor looks like a duck with teeth.",
+    "say": "HAL-shkuh-RAP-ter",
+    "note": "Named after Halszka Osmólska, a Polish scientist who studied the dinosaurs of Mongolia.",
+    "themes": [
+     "names",
+     "eponyms"
+    ]
+   },
+   {
+    "w": "Nanuqsaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A cousin of T. rex that lived in the far north of Alaska.",
+    "ex": "Nanuqsaurus hunted through long, dark winters.",
+    "say": "nah-NOOK-SOR-us",
+    "note": "The name means \"polar bear lizard\"; nanuq is the word for polar bear in the Iñupiaq language of Alaska.",
+    "themes": [
+     "names",
+     "places"
+    ]
+   },
+   {
+    "w": "Supersaurus",
+    "pos": "noun",
+    "g": 1,
+    "def": "A very long plant-eater, longer than two city buses.",
+    "ex": "Supersaurus had a neck as long as a bus.",
+    "say": "SOO-per-SOR-us",
+    "note": "The name means \"super lizard\".",
+    "themes": [
+     "names"
+    ]
+   },
+   {
+    "w": "Tsintaosaurus",
+    "pos": "noun",
+    "g": 3,
+    "def": "A duck-billed dinosaur from China with a bony crest on its head.",
+    "ex": "Scientists once drew Tsintaosaurus with a horn like a unicorn's.",
+    "say": "ching-DOW-SOR-us",
+    "note": "Named after the city of Qingdao, once spelled Tsingtao.",
+    "themes": [
+     "names",
+     "places"
     ]
    }
   ]
@@ -937,7 +2210,9 @@
   "Canadian Museum of Nature pages",
   "Natural History Museum (London) Dino Directory",
   "Encyclopaedia Britannica online",
-  "Original naming papers as summarized by the Paleobiology Database (facts only)"
+  "Original naming papers as summarized by the Paleobiology Database (facts only)",
+  "Wikipedia (each animal's own article: where it was found and what its name means)",
+  "Wiktionary; Wordnik (American Heritage, Century and GNU Webster's dictionaries), for the science words"
  ],
- "notes": "Each name meaning was checked in at least two sources. Pteranodon, Plesiosaurus and Quetzalcoatlus are not dinosaurs (two flying reptiles and a sea reptile); they are kept because children meet them in every dinosaur book, and their entries say so. Spelling: Canadian writers use both paleontology and palaeontology; we use paleontologist, as Canadian Press style does, while the Royal Tyrrell Museum spells it palaeontology. Name stories in the Treasure tier (Irritator, Gasosaurus, Dracorex, Masiakasaurus knopfleri) come from the scientists' own naming papers, not legend. Left out and logged: coprolite (B, Removed: fossil dung); Stygimoloch (Your call: named after a god linked in old texts with child sacrifice); Zuul crurivastator (G, Your call: the second word means \"shin destroyer\"); Troodon (Your call: means \"wounding tooth\"; harmless, dropped only for room). Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: coprolite."
+ "notes": "Each name meaning was checked in at least two sources. Pteranodon, Plesiosaurus and Quetzalcoatlus are not dinosaurs (two flying reptiles and a sea reptile); they are kept because children meet them in every dinosaur book, and their entries say so. Spelling: Canadian writers use both paleontology and palaeontology; we use paleontologist, as Canadian Press style does, while the Royal Tyrrell Museum spells it palaeontology. Name stories in the Treasure tier (Irritator, Gasosaurus, Dracorex, Masiakasaurus knopfleri) come from the scientists' own naming papers, not legend. Left out and logged: coprolite (B, Removed: fossil dung); Stygimoloch (Your call: named after a god linked in old texts with child sacrifice); Zuul crurivastator (G, Your call: the second word means \"shin destroyer\"); Troodon (Your call: means \"wounding tooth\"; harmless, dropped only for room). Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: coprolite. December 2026: every word now has the grade its meaning suits, and the list was doubled. Dimetrodon, Pterodactylus, Mosasaurus, Elasmosaurus and Ichthyosaurus are not dinosaurs either, and their entries say so. Troodon, Stygimoloch and Zuul came back in with calm notes."
 }

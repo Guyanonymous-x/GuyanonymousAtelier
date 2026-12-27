@@ -9,6 +9,7 @@
    {
     "w": "happy",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling good and glad.",
     "ex": "I feel happy when we play outside.",
     "say": "",
@@ -20,6 +21,7 @@
    {
     "w": "sad",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling unhappy, maybe like crying.",
     "ex": "Ben felt sad when his friend moved away.",
     "say": "",
@@ -31,6 +33,7 @@
    {
     "w": "glad",
     "pos": "adjective",
+    "g": 0,
     "def": "Pleased about something.",
     "ex": "I am glad you came to my party.",
     "say": "",
@@ -42,6 +45,7 @@
    {
     "w": "mad",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling angry.",
     "ex": "Zoe was mad when her tower fell.",
     "say": "",
@@ -53,6 +57,7 @@
    {
     "w": "angry",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling very upset at someone or something.",
     "ex": "The angry goose honked at us.",
     "say": "",
@@ -64,6 +69,7 @@
    {
     "w": "scared",
     "pos": "adjective",
+    "g": 0,
     "def": "Afraid that something bad will happen.",
     "ex": "The thunder made the puppy scared.",
     "say": "",
@@ -75,6 +81,7 @@
    {
     "w": "excited",
     "pos": "adjective",
+    "g": 0,
     "def": "Very happy and eager about something.",
     "ex": "We were so excited for the first snow.",
     "say": "",
@@ -86,6 +93,7 @@
    {
     "w": "tired",
     "pos": "adjective",
+    "g": 0,
     "def": "Needing rest or sleep.",
     "ex": "After the long hike, I felt tired.",
     "say": "",
@@ -97,6 +105,7 @@
    {
     "w": "silly",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling goofy and playful.",
     "ex": "We felt silly and made funny faces.",
     "say": "",
@@ -108,6 +117,7 @@
    {
     "w": "proud",
     "pos": "adjective",
+    "g": 0,
     "def": "Pleased with something you did well.",
     "ex": "I felt proud when I tied my skates.",
     "say": "",
@@ -119,6 +129,7 @@
    {
     "w": "shy",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling a little afraid to talk to new people.",
     "ex": "Leo felt shy on the first day of school.",
     "say": "",
@@ -130,6 +141,7 @@
    {
     "w": "worried",
     "pos": "adjective",
+    "g": 1,
     "def": "Thinking that something bad might happen.",
     "ex": "Mom was worried when the storm began.",
     "say": "",
@@ -141,6 +153,7 @@
    {
     "w": "lonely",
     "pos": "adjective",
+    "g": 1,
     "def": "Sad because you are alone.",
     "ex": "The new girl looked lonely, so we asked her to play.",
     "say": "",
@@ -152,7 +165,8 @@
    {
     "w": "surprised",
     "pos": "adjective",
-    "def": "Feeling something you did not expect.",
+    "g": 0,
+    "def": "Feeling the way you do when something happens that you did not expect.",
     "ex": "I was surprised to see a fox in the yard.",
     "say": "",
     "note": "",
@@ -163,6 +177,7 @@
    {
     "w": "calm",
     "pos": "adjective",
+    "g": 0,
     "def": "Quiet and peaceful inside.",
     "ex": "Deep breaths help me feel calm.",
     "say": "KAHM",
@@ -174,6 +189,7 @@
    {
     "w": "bored",
     "pos": "adjective",
+    "g": 1,
     "def": "Tired of having nothing fun to do.",
     "ex": "On the long drive, I felt bored.",
     "say": "",
@@ -185,6 +201,7 @@
    {
     "w": "upset",
     "pos": "adjective",
+    "g": 1,
     "def": "Unhappy and bothered about something.",
     "ex": "Sam was upset when his picture tore.",
     "say": "",
@@ -197,6 +214,7 @@
    {
     "w": "grumpy",
     "pos": "adjective",
+    "g": 0,
     "def": "In a bad, cross mood.",
     "ex": "Dad is grumpy before his coffee.",
     "say": "",
@@ -208,6 +226,7 @@
    {
     "w": "loved",
     "pos": "adjective",
+    "g": 0,
     "def": "Feeling that people care about you.",
     "ex": "Grandpa's hugs make me feel loved.",
     "say": "",
@@ -215,12 +234,253 @@
     "themes": [
      "joy"
     ]
+   },
+   {
+    "w": "cross",
+    "pos": "adjective",
+    "g": 0,
+    "def": "A little bit angry.",
+    "ex": "Mom was cross when we left mud on the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "afraid",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Feeling fear; scared.",
+    "ex": "The puppy is afraid of the vacuum cleaner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "sorry",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Sad because you did something wrong or because someone is hurt.",
+    "ex": "I was sorry that I broke her crayon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "safe",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Feeling that nothing bad will happen to you.",
+    "ex": "I feel safe when Dad holds my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "peace"
+    ]
+   },
+   {
+    "w": "sleepy",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Ready to fall asleep.",
+    "ex": "The sleepy kitten curled up in my lap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "cozy",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Warm, snug and comfortable.",
+    "ex": "We were cozy under the big blanket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "peace"
+    ]
+   },
+   {
+    "w": "jolly",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Happy and full of laughs.",
+    "ex": "The jolly baker sang while he worked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "merry",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Happy and full of fun.",
+    "ex": "We had a merry time at the winter party.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "hurt",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Sad because someone was unkind to you.",
+    "ex": "Lily felt hurt when nobody saved her a seat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "giggly",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Not able to stop laughing in little bursts.",
+    "ex": "We were too giggly to fall asleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "playful",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Wanting to play and have fun.",
+    "ex": "The playful otters slid down the bank.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "frightened",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Feeling sudden or strong fear.",
+    "ex": "The frightened bird flew up into the tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "thankful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Glad about something good and wanting to say thank you.",
+    "ex": "I am thankful for my warm bed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "puzzled",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Not sure what something means.",
+    "ex": "Dad looked puzzled when he found a spoon in his boot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "lonesome",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Sad because nobody is with you.",
+    "ex": "The dog was lonesome while we were at school.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "peaceful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Quiet and calm, with nothing to bother you.",
+    "ex": "I feel peaceful when I watch the snow fall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "peace"
+    ]
+   },
+   {
+    "w": "homesick",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Sad because you are away from home.",
+    "ex": "Ravi was homesick on his first night at camp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "jumpy",
+    "pos": "adjective",
+    "g": 2,
+    "def": "So nervous that every little noise makes you jump.",
+    "ex": "The ghost story made us all jumpy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "blue",
+    "pos": "adjective",
+    "g": 2,
+    "def": "A little bit sad.",
+    "ex": "I felt blue after my cousins went home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "fed up",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Tired of something and wanting it to stop.",
+    "ex": "We were fed up with the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
    }
   ],
   "stretch": [
    {
     "w": "anxious",
     "pos": "adjective",
+    "g": 3,
     "def": "Worried and uneasy about what might happen.",
     "ex": "Maya felt anxious before her piano recital.",
     "say": "ANK-shus",
@@ -232,6 +492,7 @@
    {
     "w": "nervous",
     "pos": "adjective",
+    "g": 2,
     "def": "Jittery and a bit afraid about something coming up.",
     "ex": "My hands shook because I was nervous.",
     "say": "",
@@ -243,6 +504,7 @@
    {
     "w": "cheerful",
     "pos": "adjective",
+    "g": 1,
     "def": "Happy and bright, in a way others can see.",
     "ex": "The cheerful crossing guard waved at every car.",
     "say": "",
@@ -254,6 +516,7 @@
    {
     "w": "confused",
     "pos": "adjective",
+    "g": 1,
     "def": "Not able to understand or think clearly about something.",
     "ex": "The map left us confused.",
     "say": "",
@@ -265,6 +528,7 @@
    {
     "w": "curious",
     "pos": "adjective",
+    "g": 1,
     "def": "Wanting to know or find out more.",
     "ex": "The curious raccoon peeked into the tent.",
     "say": "KYOOR-ee-us",
@@ -276,7 +540,8 @@
    {
     "w": "delighted",
     "pos": "adjective",
-    "def": "Very pleased.",
+    "g": 2,
+    "def": "Very, very pleased.",
     "ex": "Grandma was delighted with her card.",
     "say": "",
     "note": "",
@@ -287,6 +552,7 @@
    {
     "w": "disappointed",
     "pos": "adjective",
+    "g": 2,
     "def": "Sad because something did not turn out as you hoped.",
     "ex": "We were disappointed when the game was cancelled.",
     "say": "",
@@ -298,6 +564,7 @@
    {
     "w": "embarrassed",
     "pos": "adjective",
+    "g": 2,
     "def": "Feeling awkward and silly in front of others.",
     "ex": "I felt embarrassed when I tripped on stage.",
     "say": "",
@@ -309,6 +576,7 @@
    {
     "w": "frustrated",
     "pos": "adjective",
+    "g": 2,
     "def": "Upset because you cannot do what you are trying to do.",
     "ex": "Raj got frustrated with the tangled kite string.",
     "say": "",
@@ -320,6 +588,7 @@
    {
     "w": "furious",
     "pos": "adjective",
+    "g": 2,
     "def": "Very, very angry.",
     "ex": "The cat was furious about her bath.",
     "say": "FYOOR-ee-us",
@@ -331,6 +600,7 @@
    {
     "w": "grateful",
     "pos": "adjective",
+    "g": 2,
     "def": "Thankful for something kind.",
     "ex": "We were grateful for the hot cocoa after skating.",
     "say": "",
@@ -342,7 +612,8 @@
    {
     "w": "jealous",
     "pos": "adjective",
-    "def": "Unhappy because someone has something you want.",
+    "g": 2,
+    "def": "Unhappy because someone else has something you want.",
     "ex": "Owen felt jealous of his sister's new bike.",
     "say": "JEL-us",
     "note": "",
@@ -353,6 +624,7 @@
    {
     "w": "relieved",
     "pos": "adjective",
+    "g": 3,
     "def": "Glad that something worrying is over.",
     "ex": "I was relieved to find my lost mitten.",
     "say": "",
@@ -364,6 +636,7 @@
    {
     "w": "thrilled",
     "pos": "adjective",
+    "g": 2,
     "def": "Extremely happy and excited.",
     "ex": "Ella was thrilled to see the northern lights.",
     "say": "",
@@ -375,6 +648,7 @@
    {
     "w": "terrified",
     "pos": "adjective",
+    "g": 2,
     "def": "Very, very scared.",
     "ex": "The mouse was terrified of the owl.",
     "say": "",
@@ -386,10 +660,11 @@
    {
     "w": "content",
     "pos": "adjective",
+    "g": 3,
     "def": "Quietly happy with how things are.",
     "ex": "The cat lay content in the sunbeam.",
     "say": "kun-TENT",
-    "note": "Say it with the stress at the end: con-TENT.",
+    "note": "The content of a box, with the stress at the start, is a different word.",
     "themes": [
      "peace"
     ]
@@ -397,6 +672,7 @@
    {
     "w": "hopeful",
     "pos": "adjective",
+    "g": 3,
     "def": "Expecting that something good may happen.",
     "ex": "We stayed hopeful that the rain would stop.",
     "say": "",
@@ -408,6 +684,7 @@
    {
     "w": "gloomy",
     "pos": "adjective",
+    "g": 2,
     "def": "Sad and low, like a grey day.",
     "ex": "He felt gloomy all through the rainy week.",
     "say": "",
@@ -419,6 +696,7 @@
    {
     "w": "miserable",
     "pos": "adjective",
+    "g": 2,
     "def": "Very unhappy and uncomfortable.",
     "ex": "Wet socks made me miserable.",
     "say": "MIZ-er-uh-bul",
@@ -430,8 +708,322 @@
    {
     "w": "confident",
     "pos": "adjective",
+    "g": 3,
     "def": "Sure that you can do something.",
     "ex": "After practising, Ava felt confident about her speech.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "joyful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Full of great happiness.",
+    "ex": "It was a joyful day when our baby sister came home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "eager",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Wanting very much to do something or to have it start.",
+    "ex": "The eager puppy pulled me out the door.",
+    "say": "EE-ger",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "annoyed",
+    "pos": "adjective",
+    "g": 2,
+    "def": "A little angry because something keeps bothering you.",
+    "ex": "Grandpa was annoyed by the fly in his room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "amazed",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very surprised, and full of wonder.",
+    "ex": "We were amazed that a spider could make such a big web.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "surprise"
+    ]
+   },
+   {
+    "w": "guilty",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Feeling bad because you know you did something wrong.",
+    "ex": "I felt guilty about eating the last cookie.",
+    "say": "GIL-tee",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "ashamed",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Feeling bad about yourself because of something you did.",
+    "ex": "He was ashamed that he had told a lie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "startled",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Surprised and a little scared for a moment.",
+    "ex": "The startled deer ran into the woods.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "surprise",
+     "fear"
+    ]
+   },
+   {
+    "w": "alarmed",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Suddenly afraid because there may be danger.",
+    "ex": "We were alarmed when we smelled smoke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "amused",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Finding something funny.",
+    "ex": "The teacher was amused by our silly play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "relaxed",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Calm and loose, not worried or in a hurry.",
+    "ex": "I felt relaxed after a warm bath.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "peace"
+    ]
+   },
+   {
+    "w": "restless",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Not able to keep still or settle down.",
+    "ex": "We grew restless on the long bus ride.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "left out",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Sad because others did not include you.",
+    "ex": "Ask everyone to play, so that nobody feels left out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "heartbroken",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very, very sad, as if your heart had broken.",
+    "ex": "Nadia was heartbroken when her old dog died.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "gleeful",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Full of loud, merry joy.",
+    "ex": "The gleeful children jumped into the pile of leaves.",
+    "say": "",
+    "note": "\"Glee\" is an old word for joy, fun and music.",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "inspired",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Filled with a wish to do or make something.",
+    "ex": "After the concert, I was inspired to learn the drums.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "discouraged",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Losing hope that you can do something.",
+    "ex": "She was discouraged after her third try, but then it worked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "uneasy",
+    "pos": "adjective",
+    "g": 3,
+    "def": "A bit worried, without knowing just why.",
+    "ex": "The silence in the woods made us uneasy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "weary",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very tired after hard work or a long time.",
+    "ex": "The weary hikers dropped their packs.",
+    "say": "WEER-ee",
+    "note": "",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "suspicious",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Feeling that something is wrong or that someone is not telling the truth.",
+    "ex": "I was suspicious when my brother offered to do my chores.",
+    "say": "suh-SPISH-us",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "tense",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Tight and worried, not able to relax.",
+    "ex": "Everyone was tense in the last minute of the game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "satisfied",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Pleased because you got or did what you wanted.",
+    "ex": "Kofi gave a satisfied smile and put down his fork.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "enthusiastic",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very interested, and showing it with lots of energy.",
+    "ex": "Our enthusiastic class sang so loudly that the windows shook.",
+    "say": "en-thoo-zee-AS-tik",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "irritated",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Bothered and a bit angry.",
+    "ex": "The librarian grew irritated with all the whispering.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "sympathetic",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Sorry for someone in trouble, and kind to them.",
+    "ex": "The nurse was sympathetic when I cried.",
+    "say": "sim-puh-THET-ik",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "determined",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Sure that you will not give up.",
+    "ex": "I was determined to learn how to whistle.",
+    "say": "dih-TUR-mind",
+    "note": "",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "touched",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Feeling warm inside because someone was kind.",
+    "ex": "Our coach was touched by the card we made.",
     "say": "",
     "note": "",
     "themes": [
@@ -443,6 +1035,7 @@
    {
     "w": "apprehensive",
     "pos": "adjective",
+    "g": 5,
     "def": "Uneasy that something unpleasant may happen.",
     "ex": "She was apprehensive about the job interview.",
     "say": "ap-rih-HEN-siv",
@@ -454,6 +1047,7 @@
    {
     "w": "ambivalent",
     "pos": "adjective",
+    "g": 7,
     "def": "Having mixed feelings, pulled two ways at once.",
     "ex": "He felt ambivalent about moving: sad to leave, glad for a fresh start.",
     "say": "am-BIV-uh-lunt",
@@ -465,6 +1059,7 @@
    {
     "w": "elated",
     "pos": "adjective",
+    "g": 4,
     "def": "Lifted up with great happiness.",
     "ex": "The team was elated after the final buzzer.",
     "say": "ee-LAY-tid",
@@ -476,7 +1071,8 @@
    {
     "w": "euphoric",
     "pos": "adjective",
-    "def": "Feeling an intense, almost floating joy.",
+    "g": 6,
+    "def": "Feeling a joy so strong that you almost seem to float.",
     "ex": "The crowd was euphoric when Canada won gold.",
     "say": "yoo-FOR-ik",
     "note": "",
@@ -487,6 +1083,7 @@
    {
     "w": "exasperated",
     "pos": "adjective",
+    "g": 5,
     "def": "Annoyed past the point of patience.",
     "ex": "The exasperated coach blew her whistle again.",
     "say": "ig-ZAS-per-ay-tid",
@@ -498,6 +1095,7 @@
    {
     "w": "indignant",
     "pos": "adjective",
+    "g": 5,
     "def": "Angry about something that seems unfair.",
     "ex": "Mira was indignant when she was blamed for her brother's mess.",
     "say": "in-DIG-nunt",
@@ -509,10 +1107,11 @@
    {
     "w": "melancholy",
     "pos": "adjective",
+    "g": 6,
     "def": "Thoughtfully sad, in a quiet and lasting way.",
     "ex": "The empty beach in October made him melancholy.",
     "say": "MEL-un-kol-ee",
-    "note": "Old doctors thought sadness came from too much \"black bile\"; the name comes from Greek words for that.",
+    "note": "From Greek words for \"black bile\" (a dark fluid). Old doctors thought that too much of it in the body made people sad.",
     "themes": [
      "sadness"
     ]
@@ -520,7 +1119,8 @@
    {
     "w": "nostalgic",
     "pos": "adjective",
-    "def": "Fondly longing for times past.",
+    "g": 5,
+    "def": "Fondly longing for (missing and wanting back) times past.",
     "ex": "Old photos make Grandpa nostalgic.",
     "say": "nos-TAL-jik",
     "note": "From Greek words for \"return home\" and \"pain\".",
@@ -532,6 +1132,7 @@
    {
     "w": "resentful",
     "pos": "adjective",
+    "g": 6,
     "def": "Bitter about being treated unfairly, and holding on to it.",
     "ex": "He stayed resentful long after the argument.",
     "say": "rih-ZENT-ful",
@@ -543,7 +1144,8 @@
    {
     "w": "serene",
     "pos": "adjective",
-    "def": "Deeply calm and untroubled.",
+    "g": 4,
+    "def": "Deeply calm, with nothing to worry you.",
     "ex": "The lake was still, and she felt serene.",
     "say": "suh-REEN",
     "note": "",
@@ -554,6 +1156,7 @@
    {
     "w": "wistful",
     "pos": "adjective",
+    "g": 5,
     "def": "Gently sad and longing for something.",
     "ex": "She gave a wistful look at the last day of summer.",
     "say": "WIST-ful",
@@ -565,6 +1168,7 @@
    {
     "w": "despondent",
     "pos": "adjective",
+    "g": 7,
     "def": "Without hope, very low in spirits.",
     "ex": "After weeks of losses, the team grew despondent.",
     "say": "dih-SPON-dunt",
@@ -576,6 +1180,7 @@
    {
     "w": "bewildered",
     "pos": "adjective",
+    "g": 4,
     "def": "Completely puzzled and lost.",
     "ex": "The tourists looked bewildered by the subway map.",
     "say": "bih-WIL-derd",
@@ -587,6 +1192,7 @@
    {
     "w": "mortified",
     "pos": "adjective",
+    "g": 5,
     "def": "Deeply embarrassed or ashamed.",
     "ex": "He was mortified when his phone rang during the play.",
     "say": "MOR-tih-fyd",
@@ -598,6 +1204,7 @@
    {
     "w": "envious",
     "pos": "adjective",
+    "g": 4,
     "def": "Wishing you had what someone else has.",
     "ex": "I was envious of her front-row seats.",
     "say": "EN-vee-us",
@@ -609,6 +1216,7 @@
    {
     "w": "overwhelmed",
     "pos": "adjective",
+    "g": 4,
     "def": "Feeling there is too much to handle at once.",
     "ex": "With three tests in one week, Noah felt overwhelmed.",
     "say": "",
@@ -620,6 +1228,7 @@
    {
     "w": "jubilant",
     "pos": "adjective",
+    "g": 4,
     "def": "Joyful and celebrating out loud.",
     "ex": "Jubilant fans poured into the streets.",
     "say": "JOO-bih-lunt",
@@ -631,6 +1240,7 @@
    {
     "w": "sheepish",
     "pos": "adjective",
+    "g": 4,
     "def": "Embarrassed about a small mistake.",
     "ex": "He gave a sheepish grin after forgetting her name.",
     "say": "",
@@ -642,6 +1252,7 @@
    {
     "w": "vulnerable",
     "pos": "adjective",
+    "g": 6,
     "def": "Feeling open to being hurt.",
     "ex": "Sharing her poem made her feel vulnerable.",
     "say": "VUL-ner-uh-bul",
@@ -653,6 +1264,7 @@
    {
     "w": "smug",
     "pos": "adjective",
+    "g": 4,
     "def": "Too pleased with yourself.",
     "ex": "He wore a smug smile after winning the bet.",
     "say": "",
@@ -660,16 +1272,366 @@
     "themes": [
      "other"
     ]
+   },
+   {
+    "w": "ecstatic",
+    "pos": "adjective",
+    "g": 4,
+    "def": "So happy that you can hardly hold it in.",
+    "ex": "Sofia was ecstatic when she heard that she got the part.",
+    "say": "ek-STAT-ik",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "exhilarated",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Thrilled and full of life.",
+    "ex": "We were exhilarated after our first ride down the big hill.",
+    "say": "ig-ZIL-uh-ray-tid",
+    "note": "From the Latin hilaris, cheerful, which also gave us \"hilarious\".",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "awestruck",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Filled with wonder at something very great or beautiful.",
+    "ex": "We stood awestruck at the edge of the glacier (a huge river of ice).",
+    "say": "AW-struk",
+    "note": "",
+    "themes": [
+     "surprise"
+    ]
+   },
+   {
+    "w": "tranquil",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Very calm and quiet.",
+    "ex": "She felt tranquil as the canoe slid over the lake.",
+    "say": "TRANG-kwil",
+    "note": "",
+    "themes": [
+     "peace"
+    ]
+   },
+   {
+    "w": "blissful",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Perfectly happy.",
+    "ex": "We spent one blissful week by the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "disgruntled",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Cross and unhappy about the way things are going.",
+    "ex": "Disgruntled passengers waited three hours for the ferry.",
+    "say": "dis-GRUN-tuld",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "dejected",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Sad and low after something went badly.",
+    "ex": "The dejected players walked off the ice.",
+    "say": "dih-JEK-tid",
+    "note": "From Latin words meaning \"thrown down\".",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "self-conscious",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Uneasy because you think that others are looking at you.",
+    "ex": "Amir felt self-conscious about his new braces.",
+    "say": "self-KON-shus",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "perturbed",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Worried and unsettled by something.",
+    "ex": "The pilot did not seem perturbed by the bumps.",
+    "say": "per-TURBD",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "humiliated",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Made to feel small and foolish in front of others.",
+    "ex": "He felt humiliated when the others laughed at his mistake.",
+    "say": "hyoo-MIL-ee-ay-tid",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "livid",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Extremely angry.",
+    "ex": "Dad was livid when he saw the dent in the car.",
+    "say": "LIV-id",
+    "note": "From a Latin word for a bluish colour, like that of a bruise.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "grief",
+    "pos": "noun",
+    "g": 5,
+    "def": "The deep sadness that comes when someone you love dies or when you lose something dear.",
+    "ex": "Friends brought food to the family in their grief.",
+    "say": "GREEF",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "remorseful",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Truly sorry for something wrong you did.",
+    "ex": "The remorseful boy offered to pay for the window.",
+    "say": "rih-MORSS-ful",
+    "note": "From a Latin word meaning \"to bite again\", as guilt seems to do.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "insecure",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Not sure that you are good enough.",
+    "ex": "New students can feel insecure for the first few weeks.",
+    "say": "in-sih-KYOOR",
+    "note": "",
+    "themes": [
+     "fear"
+    ]
+   },
+   {
+    "w": "conflicted",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Pulled between two feelings or choices that do not fit together.",
+    "ex": "I was conflicted: my two best friends wanted me on different teams.",
+    "say": "kun-FLIK-tid",
+    "note": "",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "numb",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Not able to feel much at all, often after a shock.",
+    "ex": "When she heard the bad news, she felt numb.",
+    "say": "NUM",
+    "note": "The B is silent.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "listless",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Without energy or interest.",
+    "ex": "The heat made everyone listless.",
+    "say": "",
+    "note": "\"List\" is an old word for a wish or a liking.",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "aghast",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Shocked and horrified.",
+    "ex": "We were aghast at the garbage on the beach.",
+    "say": "uh-GAST",
+    "note": "",
+    "themes": [
+     "surprise",
+     "fear"
+    ]
+   },
+   {
+    "w": "disillusioned",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Let down after finding out that something is not as good as you believed.",
+    "ex": "He was disillusioned to learn that his hero had cheated.",
+    "say": "dis-ih-LOO-zhund",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "alienated",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Feeling cut off from others, as if you do not belong.",
+    "ex": "After the move, she felt alienated at her new school.",
+    "say": "AY-lee-uh-nay-tid",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "apathetic",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Not caring about something, one way or the other.",
+    "ex": "Voters who grow apathetic stay home on election day.",
+    "say": "ap-uh-THET-ik",
+    "note": "From Greek words meaning \"without feeling\".",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "contemptuous",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Feeling that someone or something is not worth any respect.",
+    "ex": "The duke gave a contemptuous sniff at the chipped cups.",
+    "say": "kun-TEMP-choo-us",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "vindicated",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Proved right after others doubted or blamed you.",
+    "ex": "When the lost letter turned up, the clerk felt vindicated.",
+    "say": "VIN-dih-kay-tid",
+    "note": "",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "complacent",
+    "pos": "adjective",
+    "g": 7,
+    "def": "So pleased with how things are that you stop trying or stop being careful.",
+    "ex": "After five easy wins, the team grew complacent.",
+    "say": "kum-PLAY-sunt",
+    "note": "",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "jaded",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Bored because you have had too much of something.",
+    "ex": "The jaded critic yawned through the fireworks.",
+    "say": "JAY-did",
+    "note": "A \"jade\" was once a worn-out horse.",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "desolate",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Sad and utterly (completely) alone.",
+    "ex": "He felt desolate in the empty house.",
+    "say": "DESS-uh-lit",
+    "note": "From a Latin word meaning \"left all alone\".",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "bereft",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Feeling a great loss, as if something has been taken from you.",
+    "ex": "She was bereft when her sister moved across the ocean.",
+    "say": "bih-REFT",
+    "note": "From the old verb bereave, \"to rob\".",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "contrite",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Deeply sorry for what you did, and wanting to put it right.",
+    "ex": "A contrite note came with the flowers.",
+    "say": "kun-TRITE",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "infatuated",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Filled with a strong, foolish love that often does not last.",
+    "ex": "Romeo is infatuated with Rosaline until he sees Juliet.",
+    "say": "in-FACH-oo-ay-tid",
+    "note": "From the Latin fatuus, foolish.",
+    "themes": [
+     "joy"
+    ]
    }
   ],
   "treasure": [
    {
     "w": "crestfallen",
     "pos": "adjective",
+    "g": 4,
     "def": "Suddenly sad and let down.",
     "ex": "The crestfallen puppy watched the ball roll away.",
     "say": "KREST-faw-lun",
-    "note": "Pictures a bird or rooster whose crest has drooped.",
+    "note": "Pictures a rooster whose crest (the red comb on its head) has drooped.",
     "themes": [
      "sadness"
     ]
@@ -677,6 +1639,7 @@
    {
     "w": "discombobulated",
     "pos": "adjective",
+    "g": 3,
     "def": "Muddled and thrown off balance.",
     "ex": "The spinning ride left me discombobulated.",
     "say": "dis-kum-BOB-yoo-lay-tid",
@@ -688,6 +1651,7 @@
    {
     "w": "flabbergasted",
     "pos": "adjective",
+    "g": 3,
     "def": "So amazed you hardly know what to say.",
     "ex": "We were flabbergasted by the size of the pumpkin.",
     "say": "FLAB-er-gas-tid",
@@ -700,7 +1664,8 @@
    {
     "w": "gobsmacked",
     "pos": "adjective",
-    "def": "Utterly astonished.",
+    "g": 3,
+    "def": "Utterly (completely) amazed.",
     "ex": "I was gobsmacked when the moose walked into town.",
     "say": "GOB-smakt",
     "note": "British slang; \"gob\" is an old word for mouth.",
@@ -711,6 +1676,7 @@
    {
     "w": "chuffed",
     "pos": "adjective",
+    "g": 2,
     "def": "Very pleased.",
     "ex": "Gran was chuffed with her birthday scarf.",
     "say": "CHUFT",
@@ -722,6 +1688,7 @@
    {
     "w": "forlorn",
     "pos": "adjective",
+    "g": 4,
     "def": "Sad and lonely, as if left behind.",
     "ex": "A forlorn mitten lay in the snow.",
     "say": "for-LORN",
@@ -733,7 +1700,8 @@
    {
     "w": "woebegone",
     "pos": "adjective",
-    "def": "Looking full of sorrow.",
+    "g": 4,
+    "def": "Looking very, very sad.",
     "ex": "The woebegone dog sat in the rain.",
     "say": "WOH-bih-gon",
     "note": "\"Woe\" is an old word for deep sadness.",
@@ -744,7 +1712,8 @@
    {
     "w": "lugubrious",
     "pos": "adjective",
-    "def": "Sad and gloomy, often too much so.",
+    "g": 6,
+    "def": "Very sad and gloomy, often so much that it is almost funny.",
     "ex": "The donkey spoke in a lugubrious voice.",
     "say": "luh-GOO-bree-us",
     "note": "",
@@ -756,6 +1725,7 @@
    {
     "w": "flummoxed",
     "pos": "adjective",
+    "g": 3,
     "def": "Completely puzzled.",
     "ex": "The riddle left the whole class flummoxed.",
     "say": "FLUM-ukst",
@@ -768,7 +1738,8 @@
    {
     "w": "gruntled",
     "pos": "adjective",
-    "def": "Pleased and satisfied; the joking opposite of disgruntled.",
+    "g": 3,
+    "def": "Pleased and satisfied; the joking opposite of disgruntled (cross and unhappy).",
     "ex": "After a good lunch, Dad was quite gruntled.",
     "say": "GRUN-tuld",
     "note": "P. G. Wodehouse made the joke popular in 1938.",
@@ -779,6 +1750,7 @@
    {
     "w": "sanguine",
     "pos": "adjective",
+    "g": 6,
     "def": "Cheerfully hopeful, even when things look bad.",
     "ex": "Despite the storm, the captain stayed sanguine.",
     "say": "SANG-gwin",
@@ -790,7 +1762,8 @@
    {
     "w": "ebullient",
     "pos": "adjective",
-    "def": "Bubbling over with cheer and energy.",
+    "g": 5,
+    "def": "Bubbling over with good cheer and energy.",
     "ex": "Our ebullient guide made the tour fun.",
     "say": "ih-BULL-yunt",
     "note": "From a Latin word meaning \"boiling out\".",
@@ -801,7 +1774,8 @@
    {
     "w": "ennui",
     "pos": "noun",
-    "def": "A tired, listless boredom.",
+    "g": 7,
+    "def": "A tired boredom, when nothing seems worth doing.",
     "ex": "Rainy Sunday ennui settled over the house.",
     "say": "on-WEE",
     "note": "Borrowed from French.",
@@ -812,6 +1786,7 @@
    {
     "w": "hygge",
     "pos": "noun",
+    "g": 3,
     "def": "A cozy, warm feeling of comfort and togetherness.",
     "ex": "Candles, blankets and cocoa gave the cabin hygge.",
     "say": "HOO-guh",
@@ -823,6 +1798,7 @@
    {
     "w": "schadenfreude",
     "pos": "noun",
+    "g": 7,
     "def": "A sneaky pleasure at someone else's bad luck.",
     "ex": "He felt a flash of schadenfreude when the bully slipped, then felt bad.",
     "say": "SHAH-dun-froy-duh",
@@ -834,6 +1810,7 @@
    {
     "w": "saudade",
     "pos": "noun",
+    "g": 6,
     "def": "A deep longing for someone or something that is gone.",
     "ex": "The old song filled her with saudade.",
     "say": "sow-DAH-duh",
@@ -845,6 +1822,7 @@
    {
     "w": "hiraeth",
     "pos": "noun",
+    "g": 6,
     "def": "A homesick longing for a home or place you cannot return to.",
     "ex": "The smell of the sea gave him hiraeth.",
     "say": "HEER-eyeth",
@@ -856,12 +1834,491 @@
    {
     "w": "verklempt",
     "pos": "adjective",
-    "def": "So moved that you can hardly speak.",
+    "g": 5,
+    "def": "So full of feeling that you can hardly speak.",
     "ex": "Grandma got verklempt at the wedding.",
     "say": "fer-KLEMPT",
     "note": "Borrowed from Yiddish.",
     "themes": [
      "other"
+    ]
+   },
+   {
+    "w": "giddy",
+    "pos": "adjective",
+    "g": 3,
+    "def": "So happy and excited that your head spins.",
+    "ex": "We were giddy with joy on the last day of school.",
+    "say": "GID-ee",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "peeved",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Annoyed.",
+    "ex": "My sister was peeved that I had borrowed her bike.",
+    "say": "PEEVD",
+    "note": "It comes from peevish (easily annoyed), which is much older.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "miffed",
+    "pos": "adjective",
+    "g": 3,
+    "def": "A little hurt and cross.",
+    "ex": "Aunt Rosa was miffed that nobody praised her pie.",
+    "say": "MIFT",
+    "note": "",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "hangry",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Cross because you are hungry.",
+    "ex": "Pack a snack, or I will be hangry by noon.",
+    "say": "HANG-gree",
+    "note": "A blend of hungry and angry.",
+    "themes": [
+     "anger",
+     "blends"
+    ]
+   },
+   {
+    "w": "tickled pink",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Very pleased.",
+    "ex": "Grandma was tickled pink when we all came to visit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "over the moon",
+    "pos": "adjective",
+    "g": 2,
+    "def": "As happy as can be.",
+    "ex": "Jun was over the moon about his new puppy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "on cloud nine",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Wonderfully happy.",
+    "ex": "She was on cloud nine after her first goal.",
+    "say": "",
+    "note": "Nobody is sure why it is cloud nine and not another number.",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "down in the dumps",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Sad and gloomy.",
+    "ex": "He was down in the dumps because he had missed the trip.",
+    "say": "",
+    "note": "\"The dumps\" is an old name for low spirits; it has nothing to do with garbage.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "tizzy",
+    "pos": "noun",
+    "g": 3,
+    "def": "A nervous, worked-up state about something small.",
+    "ex": "Dad got into a tizzy when he could not find his keys.",
+    "say": "TIZ-ee",
+    "note": "",
+    "themes": [
+     "fear",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "heebie-jeebies",
+    "pos": "noun",
+    "g": 3,
+    "def": "A creepy, shivery feeling.",
+    "ex": "That dark cellar gives me the heebie-jeebies.",
+    "say": "HEE-bee JEE-beez",
+    "note": "The American cartoonist Billy De Beck made up the word in the 1920s.",
+    "themes": [
+     "fear",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "collywobbles",
+    "pos": "noun",
+    "g": 3,
+    "def": "A nervous feeling in your stomach.",
+    "ex": "I had the collywobbles before my turn on the high board.",
+    "say": "KOL-ee-wob-ulz",
+    "note": "",
+    "themes": [
+     "fear",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "mulligrubs",
+    "pos": "noun",
+    "g": 4,
+    "def": "A fit of low spirits or bad temper; also an old word for a stomach ache.",
+    "ex": "Uncle Joe has the mulligrubs and will not come out of his room.",
+    "say": "MUL-ih-grubz",
+    "note": "",
+    "themes": [
+     "sadness",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "doldrums",
+    "pos": "noun",
+    "g": 5,
+    "def": "A time when you feel dull and low and nothing seems to happen.",
+    "ex": "A new hobby pulled her out of the February doldrums.",
+    "say": "DOLE-drumz",
+    "note": "It is also the name for a calm part of the ocean near the equator, where sailing ships could wait for weeks for wind.",
+    "themes": [
+     "sadness",
+     "sea"
+    ]
+   },
+   {
+    "w": "mardy",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Sulky and easily upset.",
+    "ex": "Don't be mardy just because you lost the game.",
+    "say": "MAR-dee",
+    "note": "From the north and middle of England.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "crabbit",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Bad-tempered and grumpy.",
+    "ex": "Grandad is crabbit until he has had his porridge.",
+    "say": "KRAB-it",
+    "note": "A Scots word.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "stroppy",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Bad-tempered and ready to argue.",
+    "ex": "My brother gets stroppy when it is his turn to wash up.",
+    "say": "STROP-ee",
+    "note": "British slang.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "scunnered",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Fed up with something, even sick of it.",
+    "ex": "After a week of turnip soup, we were all scunnered.",
+    "say": "SKUN-erd",
+    "note": "A Scots word.",
+    "themes": [
+     "anger"
+    ]
+   },
+   {
+    "w": "wabbit",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Tired out and a bit unwell.",
+    "ex": "I felt too wabbit to go for a walk.",
+    "say": "WAB-it",
+    "note": "A Scots word; it has nothing to do with rabbits.",
+    "themes": [
+     "body"
+    ]
+   },
+   {
+    "w": "swither",
+    "pos": "verb",
+    "g": 4,
+    "def": "To be unsure which of two things to choose.",
+    "ex": "I always swither between the soup and the salad.",
+    "say": "SWITH-er",
+    "note": "A Scots word.",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "doleful",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Very sad to see or hear.",
+    "ex": "The hound gave a long, doleful howl.",
+    "say": "DOLE-ful",
+    "note": "\"Dole\" is an old word for sorrow.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "disconsolate",
+    "pos": "adjective",
+    "g": 6,
+    "def": "So sad that nobody can comfort you.",
+    "ex": "The disconsolate toddler would not even look at the toys.",
+    "say": "dis-KON-suh-lit",
+    "note": "",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "lachrymose",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Tearful, or likely to cry.",
+    "ex": "He grew lachrymose at the end of every movie.",
+    "say": "LAK-rih-mohss",
+    "note": "From the Latin lacrima, a tear.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "dolorous",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Full of sorrow or pain.",
+    "ex": "A dolorous tune floated up from the cello.",
+    "say": "DOH-luh-rus",
+    "note": "From the Latin dolor, pain.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "blithe",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Happy and free of care.",
+    "ex": "Her blithe laugh rang through the garden.",
+    "say": "BLYTHE",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "jocund",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Cheerful and merry.",
+    "ex": "A jocund crowd danced around the maypole (a tall pole with ribbons).",
+    "say": "JOK-und",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "gladsome",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Full of gladness; giving joy.",
+    "ex": "The bells rang out the gladsome news.",
+    "say": "GLAD-sum",
+    "note": "",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "frabjous",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Wonderful and full of joy.",
+    "ex": "\"What a frabjous day!\" she cried when school was closed for snow.",
+    "say": "FRAB-jus",
+    "note": "Lewis Carroll made it up for his poem \"Jabberwocky\" in 1871.",
+    "themes": [
+     "joy",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "wanderlust",
+    "pos": "noun",
+    "g": 5,
+    "def": "A strong wish to travel and see the world.",
+    "ex": "Old maps fill me with wanderlust.",
+    "say": "WON-der-lust",
+    "note": "Borrowed from German: \"wander\" means to hike, and \"lust\" means pleasure.",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "frisson",
+    "pos": "noun",
+    "g": 6,
+    "def": "A quick, sudden shiver of excitement or fear.",
+    "ex": "A frisson ran through the crowd as the lights went out.",
+    "say": "free-SOHN",
+    "note": "Borrowed from French, where it means a shiver.",
+    "themes": [
+     "fear",
+     "surprise"
+    ]
+   },
+   {
+    "w": "sisu",
+    "pos": "noun",
+    "g": 4,
+    "def": "A stubborn inner strength that keeps you going when things are very hard.",
+    "ex": "It took real sisu to finish the ski race in that storm.",
+    "say": "SEE-soo",
+    "note": "Borrowed from Finnish.",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "gigil",
+    "pos": "noun",
+    "g": 3,
+    "def": "The feeling when something is so cute that you want to squeeze it.",
+    "ex": "The baby's cheeks gave me such gigil that I had to clench my fists.",
+    "say": "GHEE-gil",
+    "note": "Borrowed from Tagalog, a language of the Philippines.",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "mudita",
+    "pos": "noun",
+    "g": 5,
+    "def": "Joy at someone else's good luck.",
+    "ex": "With real mudita, she cheered when her friend won the prize.",
+    "say": "moo-DEE-tah",
+    "note": "From Pali and Sanskrit, old languages of India. It is an important idea in Buddhism.",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "compunction",
+    "pos": "noun",
+    "g": 8,
+    "def": "A sting of guilt about something you did or are going to do.",
+    "ex": "He ate his sister's chocolate without the least compunction.",
+    "say": "kum-PUNGK-shun",
+    "note": "From a Latin word meaning \"to prick hard\".",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "weltschmerz",
+    "pos": "noun",
+    "g": 9,
+    "def": "A sad weariness about how the real world falls short of what it could be.",
+    "ex": "Reading the news all night left him full of weltschmerz.",
+    "say": "VELT-shmairts",
+    "note": "Borrowed from German: \"world pain\".",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "sehnsucht",
+    "pos": "noun",
+    "g": 8,
+    "def": "A deep longing for something far off that you may never reach.",
+    "ex": "The poem is full of sehnsucht for a place the poet never saw.",
+    "say": "ZAYN-zookht",
+    "note": "Borrowed from German.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "acedia",
+    "pos": "noun",
+    "g": 9,
+    "def": "A weary state of not caring, about your work or even about your own life.",
+    "ex": "Monks wrote of acedia, which made the day seem fifty hours long.",
+    "say": "uh-SEE-dee-uh",
+    "note": "From a Greek word meaning \"lack of care\".",
+    "themes": [
+     "other"
+    ]
+   },
+   {
+    "w": "anhedonia",
+    "pos": "noun",
+    "g": 10,
+    "def": "Not being able to feel pleasure in things you once enjoyed.",
+    "ex": "The doctor asked about anhedonia, a common sign of depression.",
+    "say": "an-hee-DOH-nee-uh",
+    "note": "From Greek words meaning \"without pleasure\". If it lasts, it is a good reason to talk to a doctor.",
+    "themes": [
+     "sadness"
+    ]
+   },
+   {
+    "w": "limerence",
+    "pos": "noun",
+    "g": 9,
+    "def": "The state of being wildly in love and thinking of the other person all the time.",
+    "ex": "In her limerence, she checked her phone every two minutes.",
+    "say": "LIM-er-unss",
+    "note": "The American psychologist Dorothy Tennov made up the word in the 1970s.",
+    "themes": [
+     "joy"
+    ]
+   },
+   {
+    "w": "respair",
+    "pos": "noun",
+    "g": 7,
+    "def": "Fresh hope after a time of despair (having no hope).",
+    "ex": "The first crocus filled the village with respair.",
+    "say": "rih-SPAIR",
+    "note": "A very old and very rare word that some people would like to bring back.",
+    "themes": [
+     "joy",
+     "lost"
     ]
    }
   ]

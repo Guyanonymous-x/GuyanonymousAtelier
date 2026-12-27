@@ -3,7 +3,7 @@
  "title": "Aboard the Pirate Ship",
  "shelf": "A",
  "inspiredBy": "Phrontistery: Nautical Terms (for the Expert and Treasure ship words only)",
- "intro": "Ahoy! Climb aboard and learn the words that sailors and story pirates used on the high seas.",
+ "intro": "Ahoy! Climb aboard and learn the words that sailors and story pirates used on the high seas, from the parts of the ship to the food in the galley.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "boats"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sail",
@@ -24,7 +25,8 @@
     "ex": "The wind filled the white sail.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "mast",
@@ -33,7 +35,8 @@
     "ex": "A flag flew from the top of the mast.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "deck",
@@ -42,7 +45,8 @@
     "ex": "The crew danced on the deck.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "flag",
@@ -51,7 +55,8 @@
     "ex": "The pirate flag had a skull on it.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "captain",
@@ -62,7 +67,8 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "crew",
@@ -71,7 +77,8 @@
     "ex": "The crew pulled the ropes together.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "map",
@@ -82,7 +89,8 @@
     "note": "",
     "themes": [
      "maps"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "treasure",
@@ -91,7 +99,8 @@
     "ex": "They dug up the treasure on the beach.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "chest",
@@ -100,7 +109,8 @@
     "ex": "The chest was full of shiny coins.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "coin",
@@ -111,7 +121,8 @@
     "note": "",
     "themes": [
      "money"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "gold",
@@ -120,7 +131,8 @@
     "ex": "The pirates loved gold.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "parrot",
@@ -131,7 +143,8 @@
     "note": "",
     "themes": [
      "animals"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "anchor",
@@ -140,7 +153,8 @@
     "ex": "Drop the anchor here!",
     "say": "ANG-ker",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "rope",
@@ -149,7 +163,8 @@
     "ex": "Tie the boat with a rope.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "island",
@@ -160,7 +175,8 @@
     "note": "",
     "themes": [
      "landforms"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "wave",
@@ -171,7 +187,8 @@
     "note": "",
     "themes": [
      "sea"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sea",
@@ -182,7 +199,8 @@
     "note": "",
     "themes": [
      "sea"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "plank",
@@ -191,7 +209,8 @@
     "ex": "We walked up a plank onto the boat.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "sand",
@@ -202,18 +221,300 @@
     "note": "",
     "themes": [
      "beach"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "pirate",
+    "pos": "noun",
+    "def": "A robber on the sea. In stories, pirates look for treasure.",
+    "ex": "The pirate in my book has a pet monkey.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "boat",
+    "pos": "noun",
+    "def": "A small ship that floats on water.",
+    "ex": "We rowed the boat across the lake.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "dig",
+    "pos": "verb",
+    "def": "To make a hole in the ground.",
+    "ex": "Dig here! The treasure is under the sand.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "shark",
+    "pos": "noun",
+    "def": "A big fish with sharp teeth.",
+    "ex": "A shark swam past the ship.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "whale",
+    "pos": "noun",
+    "def": "A huge animal that lives in the sea and breathes air.",
+    "ex": "The whale blew water high into the air.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "float",
+    "pos": "verb",
+    "def": "To stay on top of the water.",
+    "ex": "The bottle will float to the beach.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "sink",
+    "pos": "verb",
+    "def": "To go down under the water.",
+    "ex": "A stone will sink, but a cork will not.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "splash",
+    "pos": "noun",
+    "def": "The sound and spray when something hits water.",
+    "ex": "The anchor went in with a splash.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "key",
+    "pos": "noun",
+    "def": "A small metal thing that opens a lock.",
+    "ex": "The captain hid the key in her boot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "oar",
+    "pos": "noun",
+    "def": "A long pole with a flat end for rowing a boat.",
+    "ex": "Pull hard on your oar!",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "row",
+    "pos": "verb",
+    "def": "To move a boat with oars.",
+    "ex": "We had to row to the island because there was no wind.",
+    "say": "ROH",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "hook",
+    "pos": "noun",
+    "def": "A bent piece of metal that catches or holds things.",
+    "ex": "The captain in the story had a hook for a hand.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cave",
+    "pos": "noun",
+    "def": "A big hole in a cliff or hill.",
+    "ex": "They hid the gold in a cave.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "shovel",
+    "pos": "noun",
+    "def": "A tool for digging.",
+    "ex": "Bring a shovel to the beach.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "lantern",
+    "pos": "noun",
+    "def": "A lamp with a handle that you can carry.",
+    "ex": "The lantern swung as the ship rolled.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "bandana",
+    "pos": "noun",
+    "def": "A square cloth tied around the head or neck.",
+    "ex": "She wore a red bandana to keep the sun off.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "shore",
+    "pos": "noun",
+    "def": "The land at the edge of the sea.",
+    "ex": "The waves pushed the boat to the shore.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "jewel",
+    "pos": "noun",
+    "def": "A shiny stone that is worth a lot.",
+    "ex": "A green jewel glittered in the ring.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "palm tree",
+    "pos": "noun",
+    "def": "A tall tree with big leaves only at the top. It grows in warm places.",
+    "ex": "There was one palm tree on the whole island.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "X marks the spot",
+    "pos": "phrase",
+    "def": "This is the exact place to look, as on a treasure map.",
+    "ex": "\"X marks the spot!\" said Dara, and she began to dig.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "raft",
+    "pos": "noun",
+    "def": "A flat boat made of logs tied together.",
+    "ex": "They built a raft from driftwood.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "dock",
+    "pos": "noun",
+    "def": "The place where a ship is tied up so people can get on and off.",
+    "ex": "The ship reached the dock at noon.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "steer",
+    "pos": "verb",
+    "def": "To make a ship or car go the way you want.",
+    "ex": "Steer around that rock!",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "pearl",
+    "pos": "noun",
+    "def": "A small, round, shiny ball that grows inside an oyster.",
+    "ex": "One white pearl lay in the shell.",
+    "say": "PURL",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "lighthouse",
+    "pos": "noun",
+    "def": "A tower with a bright light that warns ships about rocks.",
+    "ex": "The lighthouse at Peggy's Cove blinked in the fog.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "sea chest",
+    "pos": "noun",
+    "def": "A strong box where a sailor kept his clothes and things.",
+    "ex": "Everything he owned fit in one sea chest.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "mermaid",
+    "pos": "noun",
+    "def": "In stories, a sea person who is a woman above and a fish below.",
+    "ex": "The sailor said a mermaid had waved at him.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "message in a bottle",
+    "pos": "noun",
+    "def": "A note put in a bottle and thrown into the sea for someone to find.",
+    "ex": "A message in a bottle washed up in our bay.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
    }
   ],
   "stretch": [
    {
     "w": "crow's nest",
     "pos": "noun",
-    "def": "A lookout platform high up on the mast.",
+    "def": "A small platform high up on the mast where a sailor watches the sea.",
     "ex": "From the crow's nest, Ana spotted land.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "lookout",
@@ -224,18 +525,20 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cannon",
     "pos": "noun",
-    "def": "A big, heavy gun on wheels that fires iron balls.",
-    "ex": "Old cannons still sit on the walls of the fort in Halifax.",
+    "def": "A big, heavy gun on wheels that once fired iron balls.",
+    "ex": "An old cannon still sits on the wall of the fort in Halifax.",
     "say": "",
     "note": "",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cutlass",
@@ -246,7 +549,8 @@
     "note": "",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "compass",
@@ -258,7 +562,8 @@
     "themes": [
      "maps",
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "telescope",
@@ -269,18 +574,20 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cabin",
     "pos": "noun",
-    "def": "A small room on a ship.",
+    "def": "A small room on a ship where someone sleeps.",
     "ex": "The captain's cabin had a big window.",
     "say": "",
     "note": "",
     "themes": [
      "rooms"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "galley",
@@ -292,16 +599,18 @@
     "themes": [
      "kitchen",
      "rooms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hull",
     "pos": "noun",
-    "def": "The main body of a ship.",
+    "def": "The main body of a ship, the part that sits in the water.",
     "ex": "Barnacles grew on the ship's hull.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "bow",
@@ -312,7 +621,8 @@
     "note": "",
     "themes": [
      "directions"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "stern",
@@ -323,7 +633,8 @@
     "note": "",
     "themes": [
      "directions"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "port",
@@ -334,7 +645,8 @@
     "note": "",
     "themes": [
      "directions"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "starboard",
@@ -345,7 +657,8 @@
     "note": "",
     "themes": [
      "directions"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "rigging",
@@ -354,18 +667,20 @@
     "ex": "The sailors climbed up the rigging.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "first mate",
     "pos": "noun",
-    "def": "The officer just below the captain.",
+    "def": "The person on a ship just below the captain.",
     "ex": "The first mate steered while the captain slept.",
     "say": "",
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "voyage",
@@ -374,7 +689,8 @@
     "ex": "The voyage to the island took a month.",
     "say": "VOY-ij",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "harbour",
@@ -385,29 +701,32 @@
     "note": "",
     "themes": [
      "places"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cove",
     "pos": "noun",
-    "def": "A small, sheltered bay.",
+    "def": "A small bay where the water is calm.",
     "ex": "They hid the boat in a quiet cove.",
     "say": "",
     "note": "",
     "themes": [
      "landforms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lagoon",
     "pos": "noun",
-    "def": "A shallow pool of seawater cut off by sand or a reef.",
+    "def": "A shallow pool of seawater cut off by sand or a reef (a ridge of rock or coral).",
     "ex": "The lagoon was warm and clear.",
     "say": "luh-GOON",
     "note": "",
     "themes": [
      "landforms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "Jolly Roger",
@@ -418,7 +737,8 @@
     "note": "",
     "themes": [
      "flags"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "eye patch",
@@ -427,47 +747,522 @@
     "ex": "Leo wore an eye patch for his pirate costume.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "hammock",
     "pos": "noun",
     "def": "A hanging bed made of cloth or net.",
-    "ex": "Sailors slept in hammocks below deck.",
+    "ex": "The sailor slept in a hammock below deck.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "barrel",
     "pos": "noun",
     "def": "A big wooden container with curved sides.",
-    "ex": "Fresh water was stored in barrels.",
+    "ex": "Fresh water was kept in a barrel.",
     "say": "",
     "note": "",
     "themes": [
      "old jobs"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "loot",
     "pos": "noun",
-    "def": "Stolen treasure.",
+    "def": "Treasure that somebody stole.",
     "ex": "The pirates counted their loot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "shipwreck",
+    "pos": "noun",
+    "def": "A ship that has sunk or been broken on rocks.",
+    "ex": "Divers found old plates in the shipwreck.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "cargo",
+    "pos": "noun",
+    "def": "The goods that a ship carries.",
+    "ex": "The cargo was tea, sugar and cloth.",
+    "say": "KAR-goh",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "buoy",
+    "pos": "noun",
+    "def": "A float tied to the sea floor to mark a safe or dangerous place.",
+    "ex": "A red buoy bobbed near the rocks.",
+    "say": "BOO-ee or BOY",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "sword",
+    "pos": "noun",
+    "def": "A weapon with a long metal blade.",
+    "ex": "Actors fight with a wooden sword.",
+    "say": "SORD",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "hourglass",
+    "pos": "noun",
+    "def": "A glass with sand running through it to measure time.",
+    "ex": "The cook turned the hourglass to time the soup.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "haul",
+    "pos": "verb",
+    "def": "To pull something heavy.",
+    "ex": "Ten sailors had to haul on the rope.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "shipmate",
+    "pos": "noun",
+    "def": "A person who sails on the same ship as you.",
+    "ex": "He shared his last biscuit with a shipmate.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "crossbones",
+    "pos": "noun",
+    "def": "Two crossed bones, drawn under a skull on a pirate flag.",
+    "ex": "The flag had a skull and crossbones on it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "dinghy",
+    "pos": "noun",
+    "def": "A small open boat, often carried on a bigger one.",
+    "ex": "We took the dinghy to the beach.",
+    "say": "DING-ee",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "tide",
+    "pos": "noun",
+    "def": "The way the sea rises and falls twice a day.",
+    "ex": "The ship had to wait for the tide to come in.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "reef",
+    "pos": "noun",
+    "def": "A ridge of rock or coral just under the water.",
+    "ex": "The captain kept well away from the reef.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "horizon",
+    "pos": "noun",
+    "def": "The line where the sea and the sky seem to meet.",
+    "ex": "A tiny sail appeared on the horizon.",
+    "say": "huh-RY-zun",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "navigate",
+    "pos": "verb",
+    "def": "To plan and follow the way across the sea.",
+    "ex": "Long ago, sailors could navigate by the stars.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "hoist",
+    "pos": "verb",
+    "def": "To pull something up with ropes.",
+    "ex": "Hoist the sails! We leave at dawn.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "bail",
+    "pos": "verb",
+    "def": "To scoop water out of a boat.",
+    "ex": "Bail faster, or we will sink!",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "stowaway",
+    "pos": "noun",
+    "def": "A person who hides on a ship to travel without paying.",
+    "ex": "They found a stowaway asleep behind the barrels.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "castaway",
+    "pos": "noun",
+    "def": "A person left alone on an island after a shipwreck.",
+    "ex": "The castaway lived on fish and coconuts.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "deserted",
+    "pos": "adjective",
+    "def": "With no people there.",
+    "ex": "They landed on a deserted island.",
+    "say": "dih-ZER-tid",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "mainsail",
+    "pos": "noun",
+    "def": "The biggest and most important sail on a ship.",
+    "ex": "The wind filled the mainsail.",
+    "say": "MAYN-sul",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "main mast",
+    "pos": "noun",
+    "def": "The tallest mast on a ship.",
+    "ex": "Lightning struck the main mast.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "block and tackle",
+    "pos": "noun",
+    "def": "A set of wheels and ropes that makes it easier to lift heavy things.",
+    "ex": "They lifted the cannon with a block and tackle.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "junk",
+    "pos": "noun",
+    "def": "A Chinese sailing ship with stiff, ribbed sails.",
+    "ex": "A junk with red sails crossed Hong Kong harbour.",
+    "say": "",
+    "note": "The same spelling as junk that you throw away, but a different word.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "dhow",
+    "pos": "noun",
+    "def": "A sailing boat with three-cornered sails, from Arabia, East Africa and India.",
+    "ex": "The dhow carried dates and spices to Zanzibar.",
+    "say": "DOW (rhymes with cow)",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "mutiny",
+    "pos": "noun",
+    "def": "When a crew turns against its captain and takes over the ship.",
+    "ex": "Bad food and no pay led to a mutiny.",
+    "say": "MYOO-tih-nee",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "plunder",
+    "pos": "verb",
+    "def": "To rob a place or a ship by force.",
+    "ex": "The pirates planned to plunder the harbour town.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "ration",
+    "pos": "noun",
+    "def": "A fixed share of food or water when there is not much.",
+    "ex": "Each sailor got a ration of one cup of water.",
+    "say": "RASH-un",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "logbook",
+    "pos": "noun",
+    "def": "The book in which a captain writes down what happens each day.",
+    "ex": "The logbook said, \"Fog all day. Saw two whales.\"",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "tiller",
+    "pos": "noun",
+    "def": "A long handle joined to the rudder (the steering blade) of a small boat.",
+    "ex": "Push the tiller left and the boat turns right.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "hatch",
+    "pos": "noun",
+    "def": "An opening in a deck with a cover.",
+    "ex": "Close the hatch before the rain gets in.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "lead line",
+    "pos": "noun",
+    "def": "A rope with a heavy weight, dropped over the side to find out how deep the water is.",
+    "ex": "The lead line showed that the water was only two metres deep.",
+    "say": "LED lyne",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "latitude",
+    "pos": "noun",
+    "def": "How far north or south of the equator a place is.",
+    "ex": "The captain worked out the ship's latitude from the sun.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "longitude",
+    "pos": "noun",
+    "def": "How far east or west a place is on the globe.",
+    "ex": "Finding longitude at sea was hard until good ship's clocks were made.",
+    "say": "LON-jih-tood",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "becalmed",
+    "pos": "adjective",
+    "def": "Stuck at sea because there is no wind.",
+    "ex": "The ship was becalmed for nine days.",
+    "say": "bih-KAHMD",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "caravel",
+    "pos": "noun",
+    "def": "A small, fast sailing ship used by Portuguese and Spanish explorers.",
+    "ex": "A caravel could sail close to the coast.",
+    "say": "KAIR-uh-vel",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "smuggler",
+    "pos": "noun",
+    "def": "A person who secretly brings goods into a country without paying tax.",
+    "ex": "The smuggler hid lace under a load of fish.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "gunwale",
+    "pos": "noun",
+    "def": "The top edge of a boat's side.",
+    "ex": "Keep your hands off the gunwale when we reach the dock.",
+    "say": "GUN-ul",
+    "note": "Ships' guns once rested on it.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "cleat",
+    "pos": "noun",
+    "def": "A metal or wooden piece with two arms, used for tying a rope on a boat.",
+    "ex": "Wind the rope around the cleat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "spar",
+    "pos": "noun",
+    "def": "A strong pole on a ship that holds a sail.",
+    "ex": "The storm snapped a spar in two.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "bulkhead",
+    "pos": "noun",
+    "def": "A wall inside a ship that divides it into parts.",
+    "ex": "A strong bulkhead kept the water out of the next room.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "tack",
+    "pos": "verb",
+    "def": "To sail in a zigzag so as to move against the wind.",
+    "ex": "We had to tack all afternoon to get home.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "trade winds",
+    "pos": "noun",
+    "def": "Steady winds near the equator that blow mostly from the east.",
+    "ex": "The trade winds carried the ship to the Caribbean.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "doldrums",
+    "pos": "noun",
+    "def": "A part of the ocean near the equator where the wind often stops.",
+    "ex": "The ship sat still in the doldrums.",
+    "say": "DOHL-drumz",
+    "note": "To be in the doldrums also means to feel dull and sad.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "astrolabe",
+    "pos": "noun",
+    "def": "A round metal tool for measuring the height of the sun or stars.",
+    "ex": "The navigator held up his astrolabe at noon.",
+    "say": "AS-truh-layb",
+    "note": "Scholars in the Islamic world made it better and used it to find times and directions.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "pirate articles",
+    "pos": "noun",
+    "def": "The written rules that a pirate crew agreed to and signed.",
+    "ex": "The pirate articles said that every man had one vote.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "brigantine",
+    "pos": "noun",
+    "def": "A ship with two masts, square sails on the front one and a long sail on the other.",
+    "ex": "The brigantine slipped out of the harbour at night.",
+    "say": "BRIG-un-teen",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "frigate",
+    "pos": "noun",
+    "def": "A fast warship, smaller than the biggest battleships.",
+    "ex": "A navy frigate chased the pirates for three days.",
+    "say": "FRIG-it",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "flintlock",
+    "pos": "noun",
+    "def": "An old kind of gun, set off by a spark from a stone called flint.",
+    "ex": "The museum keeps a flintlock in a glass case.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
    }
   ],
   "expert": [
    {
     "w": "bowsprit",
     "pos": "noun",
-    "def": "A pole sticking out forward from a ship's bow, holding ropes for the front sails.",
+    "def": "A pole that sticks out from the front of a ship and holds ropes for the front sails.",
     "ex": "A gull perched on the end of the bowsprit.",
     "say": "BOW-sprit",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "figurehead",
@@ -476,43 +1271,48 @@
     "ex": "The ship's figurehead was a carved mermaid.",
     "say": "",
     "note": "Today it also means a leader who has a title but little real power.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "helm",
     "pos": "noun",
-    "def": "The wheel or tiller used to steer a ship.",
+    "def": "The wheel or tiller (a long handle) used to steer a ship.",
     "ex": "The captain took the helm in the storm.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "rudder",
     "pos": "noun",
-    "def": "A flat blade at the stern that turns to steer the ship.",
+    "def": "A flat blade at the back of a ship that turns to steer it.",
     "ex": "A rock bent the rudder, so the ship could not steer.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "keel",
     "pos": "noun",
-    "def": "The long beam along the bottom of a ship, its backbone.",
+    "def": "The long beam along the bottom of a ship, like its backbone.",
     "ex": "The builders laid the keel first.",
     "say": "",
     "note": "To stay on an even keel means to stay steady and calm.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "quarterdeck",
     "pos": "noun",
-    "def": "The raised deck at the stern, where officers stood.",
+    "def": "The raised deck near the back of a ship, where the officers stood.",
     "ex": "The captain paced the quarterdeck.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "poop deck",
@@ -521,7 +1321,8 @@
     "ex": "The lantern hung above the poop deck.",
     "say": "",
     "note": "From the Latin word puppis, the stern of a ship.",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "forecastle",
@@ -530,16 +1331,18 @@
     "ex": "The sailors slept in the forecastle.",
     "say": "FOHK-sul",
     "note": "Often spelled fo'c'sle, the way sailors say it.",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "hold",
     "pos": "noun",
-    "def": "The space inside a ship's hull where cargo is stored.",
+    "def": "The space inside a ship where its cargo (the goods it carries) is kept.",
     "ex": "The hold was packed with barrels of salt cod.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "porthole",
@@ -548,27 +1351,30 @@
     "ex": "She watched the waves through the porthole.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "gangplank",
     "pos": "noun",
-    "def": "A movable board for walking between a ship and the shore.",
+    "def": "A board you walk along to get between a ship and the shore.",
     "ex": "Passengers came down the gangplank.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "capstan",
     "pos": "noun",
-    "def": "A large turning drum that sailors pushed around to haul in the anchor rope.",
+    "def": "A large turning drum that sailors pushed around to pull up the anchor rope.",
     "ex": "Six sailors leaned on the capstan bars.",
     "say": "KAP-stun",
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "mizzenmast",
@@ -577,7 +1383,8 @@
     "ex": "A small sail flapped on the mizzenmast.",
     "say": "MIZ-un-mast",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "galleon",
@@ -589,7 +1396,8 @@
     "themes": [
      "boats",
      "history"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "schooner",
@@ -601,7 +1409,8 @@
     "themes": [
      "boats",
      "Canadian words"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sloop",
@@ -612,7 +1421,8 @@
     "note": "",
     "themes": [
      "boats"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "buccaneer",
@@ -620,22 +1430,24 @@
     "def": "A pirate of the Caribbean Sea in the 1600s.",
     "ex": "The buccaneer hid his ship behind the reef.",
     "say": "buk-uh-NEER",
-    "note": "",
+    "note": "The first buccaneers were hunters who smoked their meat over a slow fire in a place the French called a boucan.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "privateer",
     "pos": "noun",
-    "def": "A privately owned ship, or its captain, given permission by a government to capture enemy ships.",
-    "ex": "Privateers sailed from Liverpool, Nova Scotia, during the War of 1812.",
+    "def": "A private ship, or its captain, with a government's permission to capture enemy ships in wartime.",
+    "ex": "The privateer sailed from Liverpool, Nova Scotia, in the War of 1812.",
     "say": "pry-vuh-TEER",
     "note": "",
     "themes": [
      "history",
      "Canadian words"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "boatswain",
@@ -646,7 +1458,8 @@
     "note": "Often spelled bosun.",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "quartermaster",
@@ -657,41 +1470,155 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "sextant",
     "pos": "noun",
-    "def": "An instrument that measures the angle of the sun or a star above the horizon, to find a ship's position.",
+    "def": "A tool that measures how high the sun or a star stands above the horizon, to find a ship's position.",
     "ex": "The navigator used a sextant at noon.",
     "say": "SEKS-tunt",
     "note": "",
     "themes": [
      "tools",
      "measurement"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "knot",
     "pos": "noun",
     "def": "A unit of speed at sea: one nautical mile per hour.",
-    "ex": "The ship was making eight knots.",
+    "ex": "At a speed of one knot, the ship hardly seemed to move.",
     "say": "",
     "note": "Sailors once measured speed by counting knots on a rope as it ran out behind the ship.",
     "themes": [
      "measurement"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "fathom",
     "pos": "noun",
     "def": "A unit for measuring water depth, equal to six feet (about 1.8 metres).",
-    "ex": "The water here is ten fathoms deep.",
+    "ex": "The water here is only one fathom deep, so a tall sailor could stand in it.",
     "say": "FATH-um",
     "note": "",
     "themes": [
      "measurement"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "leeward",
+    "pos": "adjective",
+    "def": "On the side away from the wind.",
+    "ex": "We sheltered on the leeward side of the island.",
+    "say": "LEE-werd or LOO-erd",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "windward",
+    "pos": "adjective",
+    "def": "On the side the wind comes from.",
+    "ex": "The windward beach had the biggest waves.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "halyard",
+    "pos": "noun",
+    "def": "A rope for raising or lowering a sail or flag.",
+    "ex": "Pull the halyard and the flag goes up.",
+    "say": "HAL-yerd",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "bilge",
+    "pos": "noun",
+    "def": "The lowest part inside a ship, where dirty water collects.",
+    "ex": "They pumped the bilge every morning.",
+    "say": "BILJ",
+    "note": "It is also a word for silly talk.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "yardarm",
+    "pos": "noun",
+    "def": "The outer end of the long pole that a square sail hangs from.",
+    "ex": "A gull sat on the yardarm.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "ratlines",
+    "pos": "noun",
+    "def": "Thin ropes tied across the mast's side ropes to make a ladder.",
+    "ex": "She climbed the ratlines to the crow's nest.",
+    "say": "RAT-linz",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "list",
+    "pos": "verb",
+    "def": "Of a ship, to lean over to one side.",
+    "ex": "The ship began to list when the barrels rolled.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "man-of-war",
+    "pos": "noun",
+    "def": "A big armed ship of a navy, in the days of sail.",
+    "ex": "The man-of-war had seventy-four guns.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "contraband",
+    "pos": "noun",
+    "def": "Goods that are against the law to bring in or take out.",
+    "ex": "The officers searched the ship for contraband.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "dead reckoning",
+    "pos": "noun",
+    "def": "Working out where you are from your speed, your direction and the time you have travelled.",
+    "ex": "In thick fog the captain sailed by dead reckoning.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "letter of marque",
+    "pos": "noun",
+    "def": "A government paper that let a private ship attack enemy ships.",
+    "ex": "With a letter of marque, the captain was no longer a pirate in the eyes of the king.",
+    "say": "MARK",
+    "note": "",
+    "themes": [],
+    "g": 8
    }
   ],
   "treasure": [
@@ -704,7 +1631,8 @@
     "note": "",
     "themes": [
      "greetings"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "avast",
@@ -715,16 +1643,18 @@
     "note": "Probably from Dutch words meaning hold fast.",
     "themes": [
      "exclamations"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "belay",
     "pos": "verb",
-    "def": "To tie a rope around a pin or cleat to hold it; also a sailor's word for stop.",
+    "def": "To tie a rope around a pin to hold it. Also a sailor's word for stop.",
     "ex": "Belay that order!",
     "say": "bih-LAY",
     "note": "Rock climbers also belay, holding the rope for a partner.",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "landlubber",
@@ -735,7 +1665,8 @@
     "note": "",
     "themes": [
      "polite insults"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "scallywag",
@@ -746,7 +1677,8 @@
     "note": "",
     "themes": [
      "polite insults"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "swab",
@@ -755,7 +1687,8 @@
     "ex": "Swab the deck before the captain sees it!",
     "say": "",
     "note": "A swabbie was a sailor who did the mopping.",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "doubloon",
@@ -763,21 +1696,23 @@
     "def": "An old Spanish gold coin.",
     "ex": "One doubloon glittered in the sand.",
     "say": "duh-BLOON",
-    "note": "From the Spanish word for double.",
+    "note": "From a Spanish word linked to double.",
     "themes": [
      "money"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "piece of eight",
     "pos": "noun",
     "def": "An old Spanish silver coin worth eight smaller coins called reales.",
-    "ex": "\"Pieces of eight!\" squawked the parrot.",
+    "ex": "The parrot squawked every time it saw a piece of eight.",
     "say": "",
     "note": "Spanish silver dollars were used as money in many countries, including early Canada.",
     "themes": [
      "money"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "spyglass",
@@ -788,16 +1723,18 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "maroon",
     "pos": "verb",
     "def": "To leave someone alone on a lonely island or shore.",
-    "ex": "The crew marooned the grumpy cook on a sandbar.",
+    "ex": "The crew voted to maroon the grumpy cook on a sandbar.",
     "say": "muh-ROON",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "parley",
@@ -806,27 +1743,30 @@
     "ex": "The two captains met for a parley on the beach.",
     "say": "PAR-lee",
     "note": "From French parler, to speak.",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "careen",
     "pos": "verb",
     "def": "To tip a ship on its side on a beach to clean or fix its bottom.",
-    "ex": "They careened the ship to scrape off the barnacles.",
+    "ex": "They had to careen the ship to scrape off the barnacles.",
     "say": "kuh-REEN",
     "note": "Today it also means to rush along, swaying wildly.",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "corsair",
     "pos": "noun",
-    "def": "A pirate, especially one from the coast of North Africa long ago.",
+    "def": "A pirate, above all one from the coast of North Africa long ago.",
     "ex": "The corsair's ship had red sails.",
     "say": "KOR-sair",
     "note": "",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sea dog",
@@ -835,30 +1775,33 @@
     "ex": "The old sea dog told stories of storms at sea.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "hardtack",
     "pos": "noun",
-    "def": "A very hard, dry biscuit eaten on long voyages.",
+    "def": "A very hard, dry biscuit eaten on long voyages (sea trips).",
     "ex": "Hardtack lasted for months but was tough to chew.",
     "say": "",
-    "note": "In Newfoundland, hard bread is still used in a dish called fish and brewis.",
+    "note": "In Newfoundland, hard bread is still used in fish and brewis (a dish of cod and soaked bread).",
     "themes": [
      "food"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "scurvy",
     "pos": "noun",
-    "def": "An illness sailors got from eating no fresh fruit or vegetables.",
+    "def": "An illness sailors got when they had no fresh fruit or vegetables for months.",
     "ex": "Lime juice kept the crew safe from scurvy.",
     "say": "",
     "note": "It is caused by too little vitamin C.",
     "themes": [
      "history",
      "health"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "shanty",
@@ -869,7 +1812,8 @@
     "note": "Also spelled chantey.",
     "themes": [
      "music"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "binnacle",
@@ -878,16 +1822,18 @@
     "ex": "A lamp glowed in the binnacle.",
     "say": "BIN-uh-kul",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "taffrail",
     "pos": "noun",
     "def": "The rail around the very back of a ship.",
-    "ex": "He leaned on the taffrail and watched the wake.",
+    "ex": "He leaned on the taffrail and watched the foam behind the ship.",
     "say": "TAF-rayl",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "ballast",
@@ -896,7 +1842,8 @@
     "ex": "The ship carried stones as ballast.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "matey",
@@ -907,7 +1854,433 @@
     "note": "",
     "themes": [
      "greetings"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "shiver my timbers",
+    "pos": "phrase",
+    "def": "What story pirates say when they are surprised.",
+    "ex": "Shiver my timbers! That parrot can count!",
+    "say": "",
+    "note": "Timbers are the wooden beams of a ship. A big wave could make them shiver, or shake.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "land ho",
+    "pos": "interjection",
+    "def": "The shout of a sailor who sees land.",
+    "ex": "\"Land ho!\" cried the boy in the crow's nest.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "sea legs",
+    "pos": "noun",
+    "def": "The skill of walking steadily on a rolling ship.",
+    "ex": "It took me two days to get my sea legs.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "peg leg",
+    "pos": "noun",
+    "def": "A simple wooden leg for someone who has lost a real one.",
+    "ex": "The cook's peg leg went tap, tap on the deck.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "jolly boat",
+    "pos": "noun",
+    "def": "A small boat that carried people between a ship and the shore.",
+    "ex": "Six of us climbed into the jolly boat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "cackle fruit",
+    "pos": "noun",
+    "def": "A funny old sailors' name for a hen's egg.",
+    "ex": "We had cackle fruit and toast for breakfast.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "Jack Tar",
+    "pos": "noun",
+    "def": "An old nickname for a sailor.",
+    "ex": "Jack Tar was home from the sea with stories to tell.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "lobscouse",
+    "pos": "noun",
+    "def": "A sailors' stew of salt meat, vegetables and broken ship's biscuit.",
+    "ex": "The cook stirred a big pot of lobscouse.",
+    "say": "LOB-skowss",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "burgoo",
+    "pos": "noun",
+    "def": "A thick oatmeal porridge that sailors ate.",
+    "ex": "It was burgoo for breakfast again, with a little sugar.",
+    "say": "bur-GOO",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "ditty bag",
+    "pos": "noun",
+    "def": "A small bag for a sailor's needles, thread and other little things.",
+    "ex": "He kept a letter from home in his ditty bag.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "bumboat",
+    "pos": "noun",
+    "def": "A small boat that sold fruit and other goods to ships in a harbour.",
+    "ex": "We bought oranges from the bumboat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "dead man's chest",
+    "pos": "noun",
+    "def": "Words from a pirate song in the book Treasure Island.",
+    "ex": "The old sailor sang about a dead man's chest.",
+    "say": "",
+    "note": "Robert Louis Stevenson wrote the song for his book of 1883.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "black spot",
+    "pos": "noun",
+    "def": "In the book Treasure Island, a round black mark on paper that tells a pirate his crew has turned against him.",
+    "ex": "Billy Bones was handed the black spot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "swashbuckler",
+    "pos": "noun",
+    "def": "A daring hero or pirate who loves showy sword fights.",
+    "ex": "In the film, a swashbuckler swings from ship to ship.",
+    "say": "",
+    "note": "To swash was to clash or strike noisily, and a buckler was a small round shield.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "scuttlebutt",
+    "pos": "noun",
+    "def": "Gossip, or once a barrel of drinking water on a ship.",
+    "ex": "What is the scuttlebutt about the new captain?",
+    "say": "",
+    "note": "Sailors stood around the water barrel to chat, so the word came to mean gossip.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "holystone",
+    "pos": "noun",
+    "def": "A soft, sandy stone for scrubbing a wooden deck clean.",
+    "ex": "They knelt and rubbed the deck white with a holystone.",
+    "say": "HOH-lee-stohn",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "oakum",
+    "pos": "noun",
+    "def": "Bits of old rope pulled apart and pushed between a ship's planks to keep the water out.",
+    "ex": "He sat picking oakum until his fingers were sore.",
+    "say": "OH-kum",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "marlinspike",
+    "pos": "noun",
+    "def": "A pointed metal tool for opening the strands of a rope when tying or joining it.",
+    "ex": "She worked the knot loose with a marlinspike.",
+    "say": "MAR-lin-spyke",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "flotsam",
+    "pos": "noun",
+    "def": "Things floating in the sea after a shipwreck.",
+    "ex": "Barrels and other flotsam drifted onto the beach.",
+    "say": "FLOT-sum",
+    "note": "From an old French word for floating.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "jetsam",
+    "pos": "noun",
+    "def": "Things thrown off a ship in danger to make it lighter.",
+    "ex": "The crates on the sand were jetsam from the storm.",
+    "say": "JET-sum",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "scupper",
+    "pos": "noun",
+    "def": "A hole at the edge of a deck that lets water run off.",
+    "ex": "The wave drained away through the scupper.",
+    "say": "SKUP-er",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "ducat",
+    "pos": "noun",
+    "def": "A gold coin once used in Venice and many other parts of Europe.",
+    "ex": "He paid one ducat for the horse.",
+    "say": "DUK-ut",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "lateen",
+    "pos": "noun",
+    "def": "A three-cornered sail on a long, slanted pole.",
+    "ex": "The boat turned easily under its lateen sail.",
+    "say": "luh-TEEN",
+    "note": "From the French for Latin, because it was common on the Mediterranean Sea.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "dogwatch",
+    "pos": "noun",
+    "def": "A short turn of duty on a ship, two hours long, between four and eight in the evening.",
+    "ex": "The sailors sang during the dogwatch.",
+    "say": "",
+    "note": "The short turns changed the order, so nobody had the same hours every day.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "slops",
+    "pos": "noun",
+    "def": "Ready-made clothes and bedding sold to sailors on board.",
+    "ex": "His shirt was torn, so he bought new slops.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "blunderbuss",
+    "pos": "noun",
+    "def": "An old short gun with a wide mouth like a trumpet.",
+    "ex": "A rusty blunderbuss hung above the museum door.",
+    "say": "BLUN-der-bus",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "powder monkey",
+    "pos": "noun",
+    "def": "A boy on an old warship who carried gunpowder to the cannons.",
+    "ex": "The powder monkey ran up and down the ladders all day.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "picaroon",
+    "pos": "noun",
+    "def": "A pirate or a rogue (a dishonest person).",
+    "ex": "The picaroon sold the same stolen horse three times.",
+    "say": "pik-uh-ROON",
+    "note": "From Spanish.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "moidore",
+    "pos": "noun",
+    "def": "An old gold coin from Portugal.",
+    "ex": "A single gold moidore lay in the leather bag.",
+    "say": "MOY-dor",
+    "note": "From the Portuguese words for coin of gold.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "bitter end",
+    "pos": "noun",
+    "def": "The last bit of a rope or chain, the part that stays on the ship.",
+    "ex": "They let the anchor rope run out to the bitter end.",
+    "say": "",
+    "note": "Today it also means the very end of something hard. The rope was tied to posts called bitts.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "kedge",
+    "pos": "noun",
+    "def": "A small anchor used to pull a ship along: drop it ahead, then pull on the rope.",
+    "ex": "With no wind, they moved the ship by kedge.",
+    "say": "KEJ",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "salmagundi",
+    "pos": "noun",
+    "def": "A big mixed dish of chopped meat, fish, eggs and onions.",
+    "ex": "The cook put all he had into a salmagundi.",
+    "say": "sal-muh-GUN-dee",
+    "note": "It also means any odd mixture.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "lagan",
+    "pos": "noun",
+    "def": "Goods sunk in the sea with a float tied on, so that the owner can find them again.",
+    "ex": "The float marked a chest of lagan.",
+    "say": "LAG-un",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "loblolly boy",
+    "pos": "noun",
+    "def": "A helper to the doctor on an old warship.",
+    "ex": "The loblolly boy carried the soup and the bandages.",
+    "say": "",
+    "note": "Loblolly was a thick porridge that he fed to the sick.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "Davy Jones's locker",
+    "pos": "noun",
+    "def": "The bottom of the sea, where sunken ships and lost sailors rest.",
+    "ex": "The gold went down to Davy Jones's locker.",
+    "say": "",
+    "note": "Nobody knows who Davy Jones was.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "walk the plank",
+    "pos": "phrase",
+    "def": "To be made to step off a board into the sea, a punishment known mostly from pirate stories.",
+    "ex": "In the play, Captain Hook wants everyone to walk the plank.",
+    "say": "",
+    "note": "It is much more common in books than in real records.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "keelhaul",
+    "pos": "verb",
+    "def": "To punish a sailor by dragging him under the ship on a rope, which often killed him.",
+    "ex": "The captain threatened to keelhaul the thief.",
+    "say": "KEEL-hawl",
+    "note": "From Dutch. Today it can also mean to scold very harshly.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cat-o'-nine-tails",
+    "pos": "noun",
+    "def": "A whip with nine knotted cords, once used to punish sailors.",
+    "ex": "The cat-o'-nine-tails hung where the whole crew could see it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "gibbet",
+    "pos": "noun",
+    "def": "A post from which the bodies of executed criminals were hung as a warning.",
+    "ex": "Captain Kidd's body was left on a gibbet beside the Thames.",
+    "say": "JIB-it",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "cutthroat",
+    "pos": "noun",
+    "def": "A murderer or a very violent criminal.",
+    "ex": "Every cutthroat and thief in the port knew the inn.",
+    "say": "",
+    "note": "As an adjective, it now also describes very harsh competition.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "grog",
+    "pos": "noun",
+    "def": "Rum mixed with water, once served to sailors in the British navy.",
+    "ex": "The crew lined up for grog at noon.",
+    "say": "",
+    "note": "Named after Admiral Vernon, called Old Grog because of his grogram coat (a coat of rough cloth).",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "rum",
+    "pos": "noun",
+    "def": "A strong alcoholic drink made from sugar cane.",
+    "ex": "The barrels in the hold were full of rum.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 12,
+    "adult": true
    }
   ]
  },
@@ -916,7 +2289,9 @@
   "Merriam-Webster online",
   "Oxford English Dictionary (online, etymologies of avast, doubloon, poop, parley)",
   "Royal Museums Greenwich glossary",
-  "Bank of Canada (Bluenose on the dime)"
+  "Bank of Canada (Bluenose on the dime)",
+  "American Heritage Dictionary, Century Dictionary and GNU version of Webster 1913 (all read on Wordnik)",
+  "Wikipedia (fact checks: pirate code, walking the plank, keelhauling, Davy Jones' locker, Jack Tar, lobscouse, scuttlebutt, astrolabe, Black Spot, blunderbuss, flintlock)"
  ],
- "notes": "Starter and Stretch are our own everyday words. Expert and Treasure share some words with the Phrontistery Nautical glossary (likely: bowsprit, capstan, careen, binnacle, taffrail, belay, avast, forecastle, mizzenmast, ballast, fathom: about 11 of 88 words, roughly 13% of the list, about 25% of the two upper tiers). Violence kept to cannon and cutlass as museum objects. Left out and logged: walk the plank, keelhaul, cat-o'-nine-tails, gibbet, cutthroat (G); grog, rum (D); booty (R); blunderbuss, flintlock, pistol, Davy Jones's locker (Your call)."
+ "notes": "The everyday words are our own. About 30 of the ship words are also in the Phrontistery Nautical glossary, under a quarter of this list; all meanings are in our own words. 27 December 2026: every word has a grade (g) by its meaning, and the list was doubled. Cannon, cutlass, flintlock and blunderbuss are kept as museum objects. Back as Probably Not for the Classroom: walk the plank, keelhaul, cat-o'-nine-tails, gibbet, cutthroat, grog and rum. Still left out: booty (rude in modern use)."
 }

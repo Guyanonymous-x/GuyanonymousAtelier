@@ -9,6 +9,7 @@
    {
     "w": "kind",
     "pos": "adjective",
+    "g": 0,
     "def": "Nice and caring to others.",
     "ex": "A kind boy helped me pick up my crayons.",
     "say": "",
@@ -20,6 +21,7 @@
    {
     "w": "brave",
     "pos": "adjective",
+    "g": 0,
     "def": "Ready to do something even when you are scared.",
     "ex": "The brave girl climbed down to save the kitten.",
     "say": "",
@@ -31,6 +33,7 @@
    {
     "w": "funny",
     "pos": "adjective",
+    "g": 0,
     "def": "Able to make people laugh.",
     "ex": "My funny uncle tells the best jokes.",
     "say": "",
@@ -42,6 +45,7 @@
    {
     "w": "friendly",
     "pos": "adjective",
+    "g": 0,
     "def": "Nice to others and easy to get to know.",
     "ex": "The friendly bus driver says hi every day.",
     "say": "",
@@ -53,6 +57,7 @@
    {
     "w": "helpful",
     "pos": "adjective",
+    "g": 0,
     "def": "Glad to help others.",
     "ex": "Sam is helpful when we clean up.",
     "say": "",
@@ -64,6 +69,7 @@
    {
     "w": "honest",
     "pos": "adjective",
+    "g": 1,
     "def": "Always telling the truth.",
     "ex": "Mia was honest and said she broke the vase.",
     "say": "ON-ist",
@@ -75,6 +81,7 @@
    {
     "w": "smart",
     "pos": "adjective",
+    "g": 0,
     "def": "Quick to learn and understand.",
     "ex": "The smart crow figured out the puzzle.",
     "say": "",
@@ -86,6 +93,7 @@
    {
     "w": "gentle",
     "pos": "adjective",
+    "g": 0,
     "def": "Soft and careful, not rough.",
     "ex": "Be gentle with the baby bunny.",
     "say": "",
@@ -97,6 +105,7 @@
    {
     "w": "caring",
     "pos": "adjective",
+    "g": 0,
     "def": "Showing that you want others to be okay.",
     "ex": "Our caring nurse gave me a sticker.",
     "say": "",
@@ -108,6 +117,7 @@
    {
     "w": "careful",
     "pos": "adjective",
+    "g": 0,
     "def": "Taking care not to make mistakes or get hurt.",
     "ex": "Ava is careful when she crosses the street.",
     "say": "",
@@ -119,6 +129,7 @@
    {
     "w": "polite",
     "pos": "adjective",
+    "g": 0,
     "def": "Using good manners, like saying please and thank you.",
     "ex": "The polite boy held the door open.",
     "say": "puh-LITE",
@@ -130,7 +141,8 @@
    {
     "w": "fair",
     "pos": "adjective",
-    "def": "Treating everyone the same way.",
+    "g": 1,
+    "def": "Giving everyone the same chance and playing by the rules.",
     "ex": "Our coach is fair and lets everyone play.",
     "say": "",
     "note": "",
@@ -141,6 +153,7 @@
    {
     "w": "neat",
     "pos": "adjective",
+    "g": 0,
     "def": "Keeping things tidy and in order.",
     "ex": "Leo is neat and always puts his toys away.",
     "say": "",
@@ -152,6 +165,7 @@
    {
     "w": "quiet",
     "pos": "adjective",
+    "g": 0,
     "def": "Not talking very much.",
     "ex": "My quiet friend likes to read.",
     "say": "",
@@ -163,6 +177,7 @@
    {
     "w": "loud",
     "pos": "adjective",
+    "g": 0,
     "def": "Making lots of noise.",
     "ex": "My loud cousin sings everywhere he goes.",
     "say": "",
@@ -174,6 +189,7 @@
    {
     "w": "messy",
     "pos": "adjective",
+    "g": 0,
     "def": "Not keeping things tidy.",
     "ex": "My messy brother leaves socks everywhere.",
     "say": "",
@@ -185,6 +201,7 @@
    {
     "w": "bossy",
     "pos": "adjective",
+    "g": 1,
     "def": "Always telling others what to do.",
     "ex": "The bossy hen told every chick where to stand.",
     "say": "",
@@ -196,6 +213,7 @@
    {
     "w": "lazy",
     "pos": "adjective",
+    "g": 1,
     "def": "Not wanting to work or try.",
     "ex": "The lazy cat would not chase the mouse.",
     "say": "",
@@ -207,6 +225,7 @@
    {
     "w": "rude",
     "pos": "adjective",
+    "g": 1,
     "def": "Not polite; using bad manners.",
     "ex": "It is rude to interrupt.",
     "say": "",
@@ -218,6 +237,7 @@
    {
     "w": "mean",
     "pos": "adjective",
+    "g": 0,
     "def": "Not kind; hurting others on purpose.",
     "ex": "The troll was mean to everyone who crossed his bridge.",
     "say": "",
@@ -225,12 +245,229 @@
     "themes": [
      "negative"
     ]
+   },
+   {
+    "w": "clever",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Good at learning things and finding smart ways to do them.",
+    "ex": "The clever fox found a way into the garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "loving",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Showing lots of love.",
+    "ex": "My loving grandma gives the best hugs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "truthful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Telling what really happened.",
+    "ex": "A truthful girl does not make up excuses.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "hard-working",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Trying hard and doing a lot of work.",
+    "ex": "The hard-working ants carried crumbs all day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "clumsy",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Often bumping into things or dropping them.",
+    "ex": "The clumsy puppy tripped over his own ears.",
+    "say": "KLUM-zee",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "greedy",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Wanting more than your share.",
+    "ex": "The greedy gull tried to grab every french fry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "naughty",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Not behaving well.",
+    "ex": "The naughty kitten climbed up the curtains.",
+    "say": "NAW-tee",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "picky",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Liking only a few things and saying no to the rest.",
+    "ex": "My picky brother eats only white cheese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "chatty",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Liking to talk a lot.",
+    "ex": "My chatty friend told me about her whole weekend.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "bold",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Not afraid to try things or to speak up.",
+    "ex": "The bold chickadee took a seed from my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "wise",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Knowing a lot about life and making good choices.",
+    "ex": "The wise old woman knew just what to do.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "grouchy",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Often cross and complaining.",
+    "ex": "Our grouchy neighbour never smiles before noon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "sunny",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Happy and warm most of the time.",
+    "ex": "Everyone likes to sit beside sunny little Amira.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "nosy",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Too interested in what other people are doing.",
+    "ex": "My nosy sister read my diary.",
+    "say": "NOH-zee",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "forgetful",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Often not remembering things.",
+    "ex": "My forgetful uncle lost his glasses on top of his head.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "handy",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Good at making and fixing things.",
+    "ex": "Aunt Bea is handy and fixed our swing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "sporty",
+    "pos": "adjective",
+    "g": 0,
+    "def": "Liking sports and good at them.",
+    "ex": "My sporty cousin plays soccer and hockey.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "tough",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Strong and not easily hurt or stopped.",
+    "ex": "The tough little plant grew right through the sidewalk.",
+    "say": "TUF",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
    }
   ],
   "stretch": [
    {
     "w": "generous",
     "pos": "adjective",
+    "g": 2,
     "def": "Happy to give and share.",
     "ex": "Our generous neighbour shovels everyone's driveway.",
     "say": "JEN-er-us",
@@ -242,6 +479,7 @@
    {
     "w": "selfish",
     "pos": "adjective",
+    "g": 2,
     "def": "Caring only about yourself.",
     "ex": "The selfish giant kept the garden to himself.",
     "say": "",
@@ -253,6 +491,7 @@
    {
     "w": "patient",
     "pos": "adjective",
+    "g": 2,
     "def": "Able to wait calmly without getting upset.",
     "ex": "Our patient teacher explained it a third time.",
     "say": "PAY-shunt",
@@ -264,6 +503,7 @@
    {
     "w": "stubborn",
     "pos": "adjective",
+    "g": 2,
     "def": "Refusing to change your mind.",
     "ex": "The stubborn goat would not move off the path.",
     "say": "",
@@ -275,6 +515,7 @@
    {
     "w": "loyal",
     "pos": "adjective",
+    "g": 3,
     "def": "Sticking by your friends no matter what.",
     "ex": "A loyal friend stands up for you.",
     "say": "",
@@ -286,6 +527,7 @@
    {
     "w": "responsible",
     "pos": "adjective",
+    "g": 3,
     "def": "Able to be trusted to do what you should.",
     "ex": "Raj is responsible for feeding the class fish.",
     "say": "",
@@ -297,6 +539,7 @@
    {
     "w": "cautious",
     "pos": "adjective",
+    "g": 3,
     "def": "Very careful to avoid danger or mistakes.",
     "ex": "The cautious deer stepped slowly onto the road.",
     "say": "KAW-shus",
@@ -308,6 +551,7 @@
    {
     "w": "creative",
     "pos": "adjective",
+    "g": 2,
     "def": "Full of new ideas and good at making things.",
     "ex": "Zoe is so creative; she made a castle from boxes.",
     "say": "",
@@ -319,8 +563,9 @@
    {
     "w": "daring",
     "pos": "adjective",
+    "g": 3,
     "def": "Bold and willing to take risks.",
-    "ex": "The daring pilot flew through the storm.",
+    "ex": "The daring climber went up the wall of ice.",
     "say": "",
     "note": "",
     "themes": [
@@ -330,6 +575,7 @@
    {
     "w": "determined",
     "pos": "adjective",
+    "g": 3,
     "def": "Not giving up until you reach your goal.",
     "ex": "Determined to finish, she skied the last kilometre.",
     "say": "",
@@ -341,6 +587,7 @@
    {
     "w": "thoughtful",
     "pos": "adjective",
+    "g": 2,
     "def": "Thinking about what others need or feel.",
     "ex": "It was thoughtful of you to bring me soup.",
     "say": "",
@@ -352,6 +599,7 @@
    {
     "w": "reliable",
     "pos": "adjective",
+    "g": 3,
     "def": "Someone others can always count on.",
     "ex": "Our reliable goalie never misses practice.",
     "say": "rih-LY-uh-bul",
@@ -363,6 +611,7 @@
    {
     "w": "sneaky",
     "pos": "adjective",
+    "g": 2,
     "def": "Doing things in a secret, tricky way.",
     "ex": "The sneaky fox crept into the henhouse.",
     "say": "",
@@ -374,8 +623,9 @@
    {
     "w": "arrogant",
     "pos": "adjective",
+    "g": 4,
     "def": "Acting as if you are better than everyone else.",
-    "ex": "The arrogant knight laughed at the squire.",
+    "ex": "The arrogant knight laughed at everyone who could not beat him.",
     "say": "AIR-uh-gunt",
     "note": "",
     "themes": [
@@ -385,6 +635,7 @@
    {
     "w": "humble",
     "pos": "adjective",
+    "g": 4,
     "def": "Not boasting, even when you do well.",
     "ex": "The humble champion thanked her team first.",
     "say": "",
@@ -396,6 +647,7 @@
    {
     "w": "cooperative",
     "pos": "adjective",
+    "g": 3,
     "def": "Willing to work well with others.",
     "ex": "Our group was cooperative and finished early.",
     "say": "koh-OP-er-uh-tiv",
@@ -407,10 +659,11 @@
    {
     "w": "mischievous",
     "pos": "adjective",
+    "g": 3,
     "def": "Playfully fond of causing a little trouble.",
     "ex": "The mischievous squirrel stole our sandwich crusts.",
     "say": "MIS-chuh-vus",
-    "note": "Say it with three syllables, not four.",
+    "note": "Say it with three syllables (beats), not four.",
     "themes": [
      "neutral"
     ]
@@ -418,6 +671,7 @@
    {
     "w": "timid",
     "pos": "adjective",
+    "g": 2,
     "def": "Easily frightened and not very bold.",
     "ex": "The timid rabbit hid in the long grass.",
     "say": "TIM-id",
@@ -429,6 +683,7 @@
    {
     "w": "trustworthy",
     "pos": "adjective",
+    "g": 3,
     "def": "Able to be trusted with secrets and jobs.",
     "ex": "She is trustworthy, so I told her my secret.",
     "say": "",
@@ -440,6 +695,7 @@
    {
     "w": "impatient",
     "pos": "adjective",
+    "g": 2,
     "def": "Not able to wait calmly.",
     "ex": "The impatient driver honked at the geese.",
     "say": "im-PAY-shunt",
@@ -447,12 +703,421 @@
     "themes": [
      "negative"
     ]
+   },
+   {
+    "w": "adventurous",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Liking to try new and exciting things.",
+    "ex": "My adventurous aunt slept in a snow house.",
+    "say": "ad-VEN-chur-us",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "boastful",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Always telling others how great you are.",
+    "ex": "The boastful hare lost the race to the turtle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "carefree",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Without a worry in the world.",
+    "ex": "The carefree kids splashed in the creek all afternoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "considerate",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Thinking of how others will feel before you act.",
+    "ex": "Our considerate neighbours turned the music down at nine.",
+    "say": "kun-SID-er-it",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "courageous",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Brave when something is hard or scary.",
+    "ex": "The courageous girl told the teacher about the bullying.",
+    "say": "kuh-RAY-jus",
+    "note": "From an old French word for heart.",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "courteous",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very polite and thoughtful.",
+    "ex": "The courteous driver waited for the ducks to cross.",
+    "say": "KUR-tee-us",
+    "note": "From \"court\": it first meant having manners fit for a king's court.",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "crafty",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Clever at tricking others.",
+    "ex": "The crafty raccoon learned to open the green bin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "decisive",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Able to make up your mind quickly and firmly.",
+    "ex": "A decisive captain picks a plan and sticks to it.",
+    "say": "dih-SY-siv",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "disciplined",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Able to stick to a plan, even when you do not feel like it.",
+    "ex": "The disciplined swimmer trained at six every morning.",
+    "say": "DISS-uh-plind",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "energetic",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Full of energy and always on the move.",
+    "ex": "Our energetic dog needs three walks a day.",
+    "say": "en-er-JET-ik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "forgiving",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Ready to stop being angry when someone is sorry.",
+    "ex": "My forgiving sister still let me use her paints.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "heroic",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Very brave, like a hero.",
+    "ex": "The heroic firefighter carried two people out of the smoke.",
+    "say": "hih-ROH-ik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "hospitable",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Happy to welcome guests and take good care of them.",
+    "ex": "The hospitable family set one more place at the table.",
+    "say": "hoss-PIT-uh-bul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "imaginative",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Good at thinking up new things.",
+    "ex": "An imaginative child can turn a box into a rocket.",
+    "say": "ih-MAJ-ih-nuh-tiv",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "independent",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Able to do things without help.",
+    "ex": "Now that she is independent, Leila walks to school alone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "inquisitive",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Always asking questions and wanting to find out.",
+    "ex": "The inquisitive boy took the old clock apart.",
+    "say": "in-KWIZ-ih-tiv",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "inventive",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Good at thinking up new ways to do things.",
+    "ex": "The inventive cook made soup from what was left in the fridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "modest",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Not showing off about what you can do.",
+    "ex": "Modest about her medal, she kept it in a drawer.",
+    "say": "MOD-ist",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "moody",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Often changing from happy to cross.",
+    "ex": "My moody cousin was all smiles in the morning and all frowns by lunch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "organized",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Good at planning and at keeping things in order.",
+    "ex": "The organized boy packed his bag the night before.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "outgoing",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Friendly and at ease with new people.",
+    "ex": "Outgoing Malik had five new friends by recess.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "persistent",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Trying again and again.",
+    "ex": "The persistent spider rebuilt her web every morning.",
+    "say": "per-SISS-tunt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "practical",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Good at finding simple ways that work.",
+    "ex": "My practical mother tied the broken bumper on with rope.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "reckless",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Doing dangerous things without thinking about what could happen.",
+    "ex": "The reckless skier ignored every warning sign.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "resourceful",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Good at solving problems with whatever you have.",
+    "ex": "The resourceful campers made a tent from a tarp and two paddles.",
+    "say": "rih-ZORSS-ful",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "respectful",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Treating people, places and things with care.",
+    "ex": "Be respectful and listen when an Elder is speaking.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "sensible",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Making good, careful choices.",
+    "ex": "A sensible hiker takes water and a map.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "sincere",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Really meaning what you say.",
+    "ex": "Her apology was sincere, so I forgave her.",
+    "say": "sin-SEER",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "spiteful",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Wanting to hurt or annoy someone on purpose.",
+    "ex": "The spiteful stepsisters tore the dress.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "stingy",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Not willing to share or spend.",
+    "ex": "The stingy king gave one crumb to each guest.",
+    "say": "STIN-jee",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "strict",
+    "pos": "adjective",
+    "g": 2,
+    "def": "Making sure that rules are followed.",
+    "ex": "Our strict lifeguard lets nobody run by the pool.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "tactful",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Careful to say things in a way that does not hurt.",
+    "ex": "\"It is a very brave hat,\" said my tactful aunt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "vain",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Too proud of how you look.",
+    "ex": "The vain peacock stared at himself in the pond.",
+    "say": "VAYN",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "witty",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Quick and clever at saying funny things.",
+    "ex": "My witty grandfather has an answer for everything.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
    }
   ],
   "expert": [
    {
     "w": "conscientious",
     "pos": "adjective",
+    "g": 6,
     "def": "Careful to do your work well and do the right thing.",
     "ex": "A conscientious student checks her answers twice.",
     "say": "kon-shee-EN-shus",
@@ -464,6 +1129,7 @@
    {
     "w": "empathetic",
     "pos": "adjective",
+    "g": 5,
     "def": "Able to understand and share another person's feelings.",
     "ex": "An empathetic friend notices when you are down.",
     "say": "em-puh-THET-ik",
@@ -475,6 +1141,7 @@
    {
     "w": "diligent",
     "pos": "adjective",
+    "g": 5,
     "def": "Hard-working and steady.",
     "ex": "The diligent volunteer sorted every can at the food bank.",
     "say": "DIL-ih-junt",
@@ -486,6 +1153,7 @@
    {
     "w": "gregarious",
     "pos": "adjective",
+    "g": 5,
     "def": "Loving to be with other people.",
     "ex": "Gregarious Aunt Lucy knows everyone on her street.",
     "say": "grih-GAIR-ee-us",
@@ -497,7 +1165,8 @@
    {
     "w": "introverted",
     "pos": "adjective",
-    "def": "Recharged by quiet time alone more than by crowds.",
+    "g": 6,
+    "def": "Getting energy from quiet time alone more than from crowds.",
     "ex": "Being introverted, he enjoyed a book after the party.",
     "say": "IN-truh-ver-tid",
     "note": "",
@@ -508,7 +1177,8 @@
    {
     "w": "extroverted",
     "pos": "adjective",
-    "def": "Recharged by being around other people.",
+    "g": 6,
+    "def": "Getting energy from being around other people.",
     "ex": "My extroverted sister makes friends everywhere.",
     "say": "EK-struh-ver-tid",
     "note": "",
@@ -519,6 +1189,7 @@
    {
     "w": "meticulous",
     "pos": "adjective",
+    "g": 5,
     "def": "Paying very close attention to every detail.",
     "ex": "The meticulous painter cleaned each brush.",
     "say": "meh-TIK-yoo-lus",
@@ -530,6 +1201,7 @@
    {
     "w": "resilient",
     "pos": "adjective",
+    "g": 5,
     "def": "Able to recover and keep going after hard times.",
     "ex": "The resilient town rebuilt after the flood.",
     "say": "rih-ZIL-yunt",
@@ -541,6 +1213,7 @@
    {
     "w": "tenacious",
     "pos": "adjective",
+    "g": 5,
     "def": "Holding on firmly and refusing to quit.",
     "ex": "The tenacious terrier would not let go of the rope.",
     "say": "tuh-NAY-shus",
@@ -552,6 +1225,7 @@
    {
     "w": "impulsive",
     "pos": "adjective",
+    "g": 4,
     "def": "Acting quickly without thinking first.",
     "ex": "In an impulsive moment, he jumped into the cold lake.",
     "say": "im-PUL-siv",
@@ -563,6 +1237,7 @@
    {
     "w": "optimistic",
     "pos": "adjective",
+    "g": 4,
     "def": "Expecting good things to happen.",
     "ex": "The optimistic farmer planted early.",
     "say": "op-tih-MIS-tik",
@@ -574,6 +1249,7 @@
    {
     "w": "pessimistic",
     "pos": "adjective",
+    "g": 4,
     "def": "Expecting bad things to happen.",
     "ex": "The pessimistic camper packed three raincoats.",
     "say": "pes-ih-MIS-tik",
@@ -585,6 +1261,7 @@
    {
     "w": "candid",
     "pos": "adjective",
+    "g": 6,
     "def": "Honest and open, even when it is hard to hear.",
     "ex": "My coach gave me candid advice.",
     "say": "KAN-did",
@@ -596,6 +1273,7 @@
    {
     "w": "compassionate",
     "pos": "adjective",
+    "g": 5,
     "def": "Feeling for others who suffer and wanting to help.",
     "ex": "The compassionate vet stayed late with the injured owl.",
     "say": "kum-PASH-uh-nit",
@@ -607,6 +1285,7 @@
    {
     "w": "belligerent",
     "pos": "adjective",
+    "g": 5,
     "def": "Ready to argue or fight.",
     "ex": "The belligerent goose chased everyone off the dock.",
     "say": "buh-LIJ-er-unt",
@@ -618,7 +1297,8 @@
    {
     "w": "magnanimous",
     "pos": "adjective",
-    "def": "Generous and forgiving, especially to a rival.",
+    "g": 7,
+    "def": "Generous and forgiving, especially to a rival (someone you compete with).",
     "ex": "The magnanimous winner shook hands with every player.",
     "say": "mag-NAN-ih-mus",
     "note": "From Latin words meaning \"great soul\".",
@@ -629,6 +1309,7 @@
    {
     "w": "pragmatic",
     "pos": "adjective",
+    "g": 7,
     "def": "Practical; dealing with things in a sensible way.",
     "ex": "A pragmatic leader packs extra paddles.",
     "say": "prag-MAT-ik",
@@ -640,7 +1321,8 @@
    {
     "w": "eccentric",
     "pos": "adjective",
-    "def": "Odd in a harmless, interesting way.",
+    "g": 5,
+    "def": "Odd or unusual in a harmless, interesting way.",
     "ex": "The eccentric inventor wore two hats at once.",
     "say": "ek-SEN-trik",
     "note": "From Greek words meaning \"off centre\".",
@@ -651,6 +1333,7 @@
    {
     "w": "aloof",
     "pos": "adjective",
+    "g": 5,
     "def": "Cool and distant; keeping apart from others.",
     "ex": "The aloof cat watched us from the top shelf.",
     "say": "uh-LOOF",
@@ -662,10 +1345,419 @@
    {
     "w": "gullible",
     "pos": "adjective",
+    "g": 4,
     "def": "Easily tricked into believing things.",
     "ex": "The gullible prince bought a \"magic\" bean.",
     "say": "GUL-ih-bul",
     "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "ambitious",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Wanting very much to do great things or to be a success.",
+    "ex": "The ambitious young baker dreamed of owning ten shops.",
+    "say": "am-BISH-us",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "assertive",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Able to say what you think or need in a calm, firm way.",
+    "ex": "Be assertive and tell them that the joke is not funny.",
+    "say": "uh-SUR-tiv",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "perceptive",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Quick to notice and understand things that others miss.",
+    "ex": "My perceptive teacher saw that I was sad before I said a word.",
+    "say": "per-SEP-tiv",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "open-minded",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Willing to listen to new ideas.",
+    "ex": "An open-minded eater tries a dish before saying no.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "self-reliant",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Able to look after yourself.",
+    "ex": "Life on the farm had made them self-reliant.",
+    "say": "self-rih-LY-unt",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "versatile",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Good at many different things.",
+    "ex": "Our versatile goalie also plays the violin and bakes bread.",
+    "say": "VUR-suh-tile",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "frugal",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Careful not to waste money or things.",
+    "ex": "My frugal grandparents washed and used their jam jars again.",
+    "say": "FROO-gul",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "headstrong",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Set on having your own way.",
+    "ex": "The headstrong pony went left when I pulled right.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "conceited",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Having much too high an opinion of yourself.",
+    "ex": "The conceited actor hung only pictures of himself.",
+    "say": "kun-SEE-tid",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "devious",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Using hidden, dishonest ways to get what you want.",
+    "ex": "The devious prince hid the real letter and wrote a false one.",
+    "say": "DEE-vee-us",
+    "note": "From Latin words meaning \"off the road\".",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "naive",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Too trusting because you do not know much of the world yet.",
+    "ex": "It was naive to think that a stranger would sell a gold watch for five dollars.",
+    "say": "nah-EEV",
+    "note": "From French, where it once meant natural or inborn.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "sarcastic",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Saying the opposite of what you mean, to mock or hurt.",
+    "ex": "\"Oh, well done,\" said my sarcastic cousin when I dropped the tray.",
+    "say": "sar-KAS-tik",
+    "note": "From a Greek word that first meant \"to tear flesh\", as sharp words can.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "skeptical",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Slow to believe things without proof.",
+    "ex": "The skeptical shopper asked to see the machine work.",
+    "say": "SKEP-tih-kul",
+    "note": "Also spelled sceptical.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "shrewd",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Quick to see how things really are and to use it well.",
+    "ex": "A shrewd trader, she bought umbrellas in July and sold them in November.",
+    "say": "SHROOD",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "methodical",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Doing things step by step, in a careful order.",
+    "ex": "The methodical detective wrote every clue on its own card.",
+    "say": "muh-THOD-ih-kul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "idealistic",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Believing that the world can be made much better.",
+    "ex": "The idealistic students wanted to end hunger in a year.",
+    "say": "eye-dee-uh-LISS-tik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "principled",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Living by clear ideas of right and wrong.",
+    "ex": "The principled player told the referee that the goal should not count.",
+    "say": "PRIN-sih-puld",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "altruistic",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Caring more about the good of others than about your own.",
+    "ex": "It was altruistic of her to give a kidney (an organ that cleans the blood) to a stranger.",
+    "say": "al-troo-ISS-tik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "charismatic",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Having a charm that draws people and makes them want to follow.",
+    "ex": "The charismatic speaker soon had the whole hall cheering.",
+    "say": "kair-iz-MAT-ik",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "condescending",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Speaking as if others are less clever or less important than you.",
+    "ex": "In a condescending voice, he explained to the pilot how planes fly.",
+    "say": "kon-dih-SEN-ding",
+    "note": "From Latin words meaning \"to come down\".",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "cynical",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Believing that people only do things for selfish reasons.",
+    "ex": "A cynical reader might say the star gave money just to get his name in the news.",
+    "say": "SIN-ih-kul",
+    "note": "From the Cynics, thinkers of ancient Greece who scorned (looked down on) wealth and comfort.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "discreet",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Careful not to give away secrets or to embarrass anyone.",
+    "ex": "The discreet waiter whispered that my shirt was inside out.",
+    "say": "dih-SKREET",
+    "note": "Discrete, which sounds the same, means separate.",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "domineering",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Trying to control everyone around you.",
+    "ex": "The domineering uncle even chose what others could order.",
+    "say": "dom-ih-NEER-ing",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "enterprising",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Quick to spot a chance and to make something of it.",
+    "ex": "Two enterprising girls sold lemonade beside the parade.",
+    "say": "EN-ter-pry-zing",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "fickle",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Often changing your mind about what or whom you like.",
+    "ex": "The fickle fans cheered for whichever team was winning.",
+    "say": "FIK-ul",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "flippant",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Joking about something that should be taken seriously.",
+    "ex": "His flippant answer about the accident upset everyone.",
+    "say": "FLIP-unt",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "manipulative",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Getting what you want by playing on other people's feelings.",
+    "ex": "A manipulative friend may say, \"If you really liked me, you would do it.\"",
+    "say": "muh-NIP-yuh-luh-tiv",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "judicious",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Showing good, careful judgment.",
+    "ex": "A judicious editor cuts what is weak and keeps what is good.",
+    "say": "joo-DISH-us",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "stoic",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Bearing pain or trouble without complaint.",
+    "ex": "The stoic farmer looked at the ruined crop, nodded and began to plan for spring.",
+    "say": "STOH-ik",
+    "note": "From the Stoics, thinkers of ancient Greece who met in a painted porch, called a stoa.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "callous",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Not caring at all that others are suffering.",
+    "ex": "The callous landlord put the family out in January.",
+    "say": "KAL-us",
+    "note": "From the Latin for hard skin.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "ruthless",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Willing to hurt anyone who stands in your way.",
+    "ex": "The ruthless queen locked up all her rivals.",
+    "say": "",
+    "note": "\"Ruth\" is an old word for pity.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "vindictive",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Set on getting back at anyone who has hurt you.",
+    "ex": "The vindictive clerk lost his enemy's papers on purpose.",
+    "say": "vin-DIK-tiv",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "unscrupulous",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Willing to do wrong things to get what you want.",
+    "ex": "An unscrupulous seller hid the cracks with paint.",
+    "say": "un-SKROO-pyuh-lus",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "obsequious",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Much too eager to please someone important.",
+    "ex": "The obsequious helper laughed at all the boss's jokes.",
+    "say": "ub-SEE-kwee-us",
+    "note": "From the Latin for \"to follow after\".",
     "themes": [
      "negative"
     ]
@@ -675,6 +1767,7 @@
    {
     "w": "intrepid",
     "pos": "adjective",
+    "g": 4,
     "def": "Fearless and adventurous.",
     "ex": "The intrepid explorers crossed the Arctic ice.",
     "say": "in-TREP-id",
@@ -686,8 +1779,9 @@
    {
     "w": "dauntless",
     "pos": "adjective",
+    "g": 4,
     "def": "Not put off by danger or difficulty.",
-    "ex": "The dauntless sailor steered into the gale.",
+    "ex": "The dauntless sailor steered straight into the storm.",
     "say": "DAWNT-lis",
     "note": "",
     "themes": [
@@ -697,6 +1791,7 @@
    {
     "w": "sagacious",
     "pos": "adjective",
+    "g": 5,
     "def": "Wise and good at judging.",
     "ex": "The sagacious owl gave the forest animals advice.",
     "say": "suh-GAY-shus",
@@ -708,6 +1803,7 @@
    {
     "w": "garrulous",
     "pos": "adjective",
+    "g": 4,
     "def": "Talking a great deal, often about small things.",
     "ex": "The garrulous parrot never stopped chattering.",
     "say": "GAIR-uh-lus",
@@ -719,6 +1815,7 @@
    {
     "w": "taciturn",
     "pos": "adjective",
+    "g": 5,
     "def": "Saying very little; quiet by habit.",
     "ex": "The taciturn lighthouse keeper nodded but said nothing.",
     "say": "TASS-ih-turn",
@@ -730,6 +1827,7 @@
    {
     "w": "obstreperous",
     "pos": "adjective",
+    "g": 4,
     "def": "Noisy and hard to control.",
     "ex": "The obstreperous puppy knocked over the chairs.",
     "say": "ub-STREP-er-us",
@@ -742,6 +1840,7 @@
    {
     "w": "pusillanimous",
     "pos": "adjective",
+    "g": 5,
     "def": "Lacking courage; timid.",
     "ex": "The pusillanimous lion hid behind the scarecrow.",
     "say": "pyoo-sih-LAN-ih-mus",
@@ -754,6 +1853,7 @@
    {
     "w": "indefatigable",
     "pos": "adjective",
+    "g": 4,
     "def": "Never seeming to get tired.",
     "ex": "The indefatigable beaver worked all night on the dam.",
     "say": "in-dih-FAT-ih-guh-bul",
@@ -765,6 +1865,7 @@
    {
     "w": "punctilious",
     "pos": "adjective",
+    "g": 6,
     "def": "Very careful about rules and small details of behaviour.",
     "ex": "The punctilious butler set every fork exactly straight.",
     "say": "punk-TIL-ee-us",
@@ -776,8 +1877,9 @@
    {
     "w": "fastidious",
     "pos": "adjective",
+    "g": 5,
     "def": "Very fussy about getting things clean and just right.",
-    "ex": "The fastidious cat licked each paw ten times.",
+    "ex": "The fastidious cat licked each paw ten times and then began again.",
     "say": "fa-STID-ee-us",
     "note": "",
     "themes": [
@@ -787,6 +1889,7 @@
    {
     "w": "munificent",
     "pos": "adjective",
+    "g": 6,
     "def": "Splendidly generous.",
     "ex": "A munificent donor paid for the new library.",
     "say": "myoo-NIF-ih-sunt",
@@ -798,7 +1901,8 @@
    {
     "w": "quixotic",
     "pos": "adjective",
-    "def": "Full of grand, dreamy ideals that are hard to carry out.",
+    "g": 7,
+    "def": "Full of grand, noble dreams that are hard to carry out.",
     "ex": "His quixotic plan was to plant a tree for every person in Canada.",
     "say": "kwik-SOT-ik",
     "note": "From Don Quixote, a hero in a Spanish novel who fought windmills he thought were giants.",
@@ -810,6 +1914,7 @@
    {
     "w": "mercurial",
     "pos": "adjective",
+    "g": 6,
     "def": "Changing mood quickly and often.",
     "ex": "The mercurial king laughed one moment and shouted the next.",
     "say": "mer-KYOOR-ee-ul",
@@ -821,10 +1926,11 @@
    {
     "w": "phlegmatic",
     "pos": "adjective",
+    "g": 6,
     "def": "Calm and hard to excite.",
     "ex": "The phlegmatic cow kept chewing through the storm.",
     "say": "fleg-MAT-ik",
-    "note": "Old doctors thought a calm nature came from one of the body's four \"humours\".",
+    "note": "Old doctors thought a calm nature came from too much phlegm, one of the four \"humours\" (fluids in the body).",
     "themes": [
      "neutral"
     ]
@@ -832,6 +1938,7 @@
    {
     "w": "persnickety",
     "pos": "adjective",
+    "g": 4,
     "def": "Fussy about small details.",
     "ex": "The persnickety baker measured every sprinkle.",
     "say": "per-SNIK-uh-tee",
@@ -844,6 +1951,7 @@
    {
     "w": "cantankerous",
     "pos": "adjective",
+    "g": 4,
     "def": "Grumpy and quick to argue.",
     "ex": "The cantankerous old moose glared at the hikers.",
     "say": "kan-TANK-er-us",
@@ -856,8 +1964,9 @@
    {
     "w": "feckless",
     "pos": "adjective",
-    "def": "Lacking purpose or the drive to get things done.",
-    "ex": "The feckless squire forgot to feed the horses again.",
+    "g": 6,
+    "def": "Careless and weak, and not able to get things done.",
+    "ex": "The feckless stable boy forgot to feed the horses again.",
     "say": "FEK-lis",
     "note": "From the Scots word feck, meaning effect or strength.",
     "themes": [
@@ -867,12 +1976,427 @@
    {
     "w": "curmudgeonly",
     "pos": "adjective",
-    "def": "Bad-tempered and full of complaints, especially in old age.",
+    "g": 4,
+    "def": "Bad-tempered and full of complaints.",
     "ex": "The curmudgeonly troll grumbled at every goat.",
     "say": "ker-MUJ-un-lee",
     "note": "A curmudgeon is a grumpy person; nobody knows where the word came from.",
     "themes": [
      "negative"
+    ]
+   },
+   {
+    "w": "plucky",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Brave and cheerful when the odds are against you.",
+    "ex": "The plucky little tugboat pulled the huge ship.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "canny",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Careful and clever, above all with money.",
+    "ex": "The canny old shopkeeper never paid full price.",
+    "say": "KAN-ee",
+    "note": "A Scots word; in the north of England it can also mean nice.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "wily",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Full of clever tricks.",
+    "ex": "The wily coyote slipped past the trap.",
+    "say": "WY-lee",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "spry",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Quick and lively, though old.",
+    "ex": "My spry great-grandmother still climbs apple trees.",
+    "say": "SPRY",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "bookish",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Loving books and reading.",
+    "ex": "The bookish boy took three novels to the beach.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "happy-go-lucky",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Cheerful and never worried about tomorrow.",
+    "ex": "My happy-go-lucky brother left for camp without a sleeping bag.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "neutral",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "unflappable",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Always calm, no matter what goes wrong.",
+    "ex": "The unflappable pilot joked while she landed in the storm.",
+    "say": "un-FLAP-uh-bul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "ham-fisted",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Clumsy with your hands.",
+    "ex": "My ham-fisted uncle broke two eggs before he got one into the pan.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "crotchety",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Easily annoyed and full of odd complaints.",
+    "ex": "The crotchety wizard shook his staff at the birds.",
+    "say": "KROCH-ih-tee",
+    "note": "A crotchet once meant an odd idea.",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "ornery",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Cross, stubborn and hard to get along with.",
+    "ex": "The ornery mule sat down in the middle of the road.",
+    "say": "OR-nuh-ree",
+    "note": "It began as a North American way of saying \"ordinary\".",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "lackadaisical",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Dreamy and lazy, without much effort.",
+    "ex": "His lackadaisical raking left half the leaves on the lawn.",
+    "say": "lak-uh-DAY-zih-kul",
+    "note": "From the old sigh \"lackaday!\", short for \"alack the day\".",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "gormless",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Slow to understand and lacking sense.",
+    "ex": "The gormless giant tried to put out the sun with a bucket.",
+    "say": "GORM-lis",
+    "note": "British; \"gaum\" was an old northern word for sense or attention.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "doughty",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Brave and strong.",
+    "ex": "The doughty knight faced three dragons before lunch.",
+    "say": "DOW-tee",
+    "note": "It rhymes with \"outie\", not with \"doughy\".",
+    "themes": [
+     "positive",
+     "lost"
+    ]
+   },
+   {
+    "w": "stalwart",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Loyal, strong and always there when needed.",
+    "ex": "A few stalwart fans stayed in the rain until the end.",
+    "say": "STAWL-wert",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "debonair",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Charming, well dressed and at ease.",
+    "ex": "The debonair gentleman bowed and offered his umbrella.",
+    "say": "deb-uh-NAIR",
+    "note": "From an old French phrase meaning \"of good family\".",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "waggish",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Fond of playing jokes.",
+    "ex": "Some waggish student had put a hat on the statue.",
+    "say": "WAG-ish",
+    "note": "A wag is an old word for a joker.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "pawky",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Funny in a dry, sly (quietly clever) way.",
+    "ex": "With a pawky smile, she asked if the soup was meant to be crunchy.",
+    "say": "PAW-kee",
+    "note": "A Scots word, from \"pawk\", a trick.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "dour",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Stern and gloomy, never smiling.",
+    "ex": "The dour guard had not laughed since 1974.",
+    "say": "DOW-er",
+    "note": "A Scots word; many people say it to rhyme with \"tour\".",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "thrawn",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Stubborn, and likely to do the opposite of what you are told.",
+    "ex": "Tell that thrawn lad to stay in, and out he goes.",
+    "say": "THRAWN",
+    "note": "A Scots word that first meant twisted.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "sleekit",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Sly and smooth-talking.",
+    "ex": "The sleekit salesman swore that the old horse was only four.",
+    "say": "SLEE-kit",
+    "note": "A Scots word that first meant smooth; Robert Burns used it of a mouse's shiny coat.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "bumptious",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Loudly and annoyingly full of yourself.",
+    "ex": "A bumptious young clerk told the queen how to run the country.",
+    "say": "BUMP-shus",
+    "note": "",
+    "themes": [
+     "negative",
+     "fun-to-say"
+    ]
+   },
+   {
+    "w": "loquacious",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Very fond of talking.",
+    "ex": "Our loquacious guide talked all the way up the mountain and all the way down.",
+    "say": "loh-KWAY-shus",
+    "note": "From the Latin loqui, to speak.",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "irascible",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Quick to become angry.",
+    "ex": "The irascible chef threw the ladle across the kitchen.",
+    "say": "ih-RASS-ih-bul",
+    "note": "From the Latin ira, anger.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "truculent",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Rough, rude and ready for a fight.",
+    "ex": "The truculent customer banged on the counter.",
+    "say": "TRUK-yuh-lunt",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "querulous",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Always complaining in a whining voice.",
+    "ex": "A querulous voice asked for the fifth time when supper would be.",
+    "say": "KWAIR-uh-lus",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "parsimonious",
+    "pos": "adjective",
+    "g": 7,
+    "def": "So careful with money that you are mean with it.",
+    "ex": "The parsimonious boss counted the paper clips every night.",
+    "say": "par-sih-MOH-nee-us",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "supercilious",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Acting as if others are beneath you.",
+    "ex": "The supercilious cat looked down from the piano.",
+    "say": "soo-per-SIL-ee-us",
+    "note": "From the Latin for eyebrow, because proud people raise theirs.",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "recalcitrant",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Stubbornly refusing to obey.",
+    "ex": "The recalcitrant donkey would not cross the bridge.",
+    "say": "rih-KAL-sih-trunt",
+    "note": "From a Latin word meaning \"to kick back with the heels\".",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "sedulous",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Working with steady, constant care.",
+    "ex": "With sedulous care, she copied the whole map by hand.",
+    "say": "SEJ-uh-lus",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "perspicacious",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Quick to see and understand what is really going on.",
+    "ex": "The perspicacious reader guessed the ending on page nine.",
+    "say": "per-spih-KAY-shus",
+    "note": "From a Latin word meaning \"to look through\".",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "pertinacious",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Holding on to an aim or an opinion and never letting go.",
+    "ex": "A pertinacious reporter called the mayor every day for a month.",
+    "say": "per-tih-NAY-shus",
+    "note": "",
+    "themes": [
+     "neutral"
+    ]
+   },
+   {
+    "w": "redoubtable",
+    "pos": "adjective",
+    "g": 7,
+    "def": "So strong or skilled that others feel both fear and respect.",
+    "ex": "Nobody dared to argue with my redoubtable great-aunt.",
+    "say": "rih-DOW-tuh-bul",
+    "note": "",
+    "themes": [
+     "positive"
+    ]
+   },
+   {
+    "w": "contumacious",
+    "pos": "adjective",
+    "g": 9,
+    "def": "Stubbornly refusing to obey those in charge, above all a court of law.",
+    "ex": "The contumacious witness would not answer the judge.",
+    "say": "kon-tuh-MAY-shus",
+    "note": "",
+    "themes": [
+     "negative"
+    ]
+   },
+   {
+    "w": "ultracrepidarian",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Giving opinions on things you know nothing about.",
+    "ex": "My ultracrepidarian cousin told the pilot, the baker and the plumber how to do their jobs.",
+    "say": "ul-truh-krep-ih-DAIR-ee-un",
+    "note": "From an old Latin saying that a shoemaker should not judge above the sandal.",
+    "themes": [
+     "negative",
+     "long-words"
     ]
    }
   ]
@@ -881,7 +2405,8 @@
   "Merriam-Webster online",
   "Oxford English Dictionary (online; quixotic, phlegmatic, mercurial, curmudgeonly)",
   "Canadian Oxford Dictionary",
-  "Webster's Revised Unabridged Dictionary (1913)"
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Wordnik (American Heritage, Century and GNU Webster's dictionaries) and Wiktionary, for the added words"
  ],
- "notes": "Each tier mixes good and not-so-good traits, so writers can build both heroes and villains; the themes field marks each word as positive, negative or neutral. A few words also appear on the Feelings list in other forms (curious, shy), so they were kept off this one. Left out and logged: none needed for safety. Considered and dropped: two-faced and spineless (Your call: fine, but name-calling in tone); ninnyhammer (kept for a word-play list instead)."
+ "notes": "Each tier mixes good and not-so-good traits, so writers can build both heroes and villains; the themes field marks each word as positive, negative or neutral. A few words also appear on the Feelings list in other forms (curious, shy), so they were kept off this one. Left out and logged: none needed for safety. Considered and dropped: two-faced and spineless (Your call: fine, but name-calling in tone); ninnyhammer (kept for a word-play list instead). December 2026: every word now has the grade its meaning suits, and the list was doubled. Two-faced and spineless stay out, since they are more name-calling than description."
 }

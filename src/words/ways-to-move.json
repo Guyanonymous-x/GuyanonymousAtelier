@@ -9,6 +9,7 @@
    {
     "w": "walk",
     "pos": "verb",
+    "g": 0,
     "def": "To move on your feet, one step at a time.",
     "ex": "We walk to school together.",
     "say": "",
@@ -20,6 +21,7 @@
    {
     "w": "run",
     "pos": "verb",
+    "g": 0,
     "def": "To move fast on your feet.",
     "ex": "Dogs love to run on the beach.",
     "say": "",
@@ -32,6 +34,7 @@
    {
     "w": "jump",
     "pos": "verb",
+    "g": 0,
     "def": "To push off the ground into the air.",
     "ex": "Can you jump over the puddle?",
     "say": "",
@@ -44,6 +47,7 @@
    {
     "w": "hop",
     "pos": "verb",
+    "g": 0,
     "def": "To jump on one foot, or like a bunny.",
     "ex": "The rabbit hops across the lawn.",
     "say": "",
@@ -56,6 +60,7 @@
    {
     "w": "skip",
     "pos": "verb",
+    "g": 0,
     "def": "To move with little hops and steps.",
     "ex": "Let's skip to the swings!",
     "say": "",
@@ -67,6 +72,7 @@
    {
     "w": "crawl",
     "pos": "verb",
+    "g": 0,
     "def": "To move on hands and knees, or close to the ground.",
     "ex": "The baby can crawl very fast.",
     "say": "",
@@ -79,6 +85,7 @@
    {
     "w": "climb",
     "pos": "verb",
+    "g": 0,
     "def": "To go up using hands and feet.",
     "ex": "We climb the big tree in the park.",
     "say": "KLIME",
@@ -91,6 +98,7 @@
    {
     "w": "swim",
     "pos": "verb",
+    "g": 0,
     "def": "To move through water using arms, legs or fins.",
     "ex": "Fish swim in the pond.",
     "say": "",
@@ -103,6 +111,7 @@
    {
     "w": "fly",
     "pos": "verb",
+    "g": 0,
     "def": "To move through the air.",
     "ex": "Geese fly south in the fall.",
     "say": "",
@@ -115,6 +124,7 @@
    {
     "w": "roll",
     "pos": "verb",
+    "g": 0,
     "def": "To move by turning over and over.",
     "ex": "The ball will roll down the hill.",
     "say": "",
@@ -126,6 +136,7 @@
    {
     "w": "spin",
     "pos": "verb",
+    "g": 0,
     "def": "To turn around and around fast.",
     "ex": "Watch the top spin on the table.",
     "say": "",
@@ -138,6 +149,7 @@
    {
     "w": "slide",
     "pos": "verb",
+    "g": 0,
     "def": "To move smoothly over something.",
     "ex": "We slide down the snowy hill.",
     "say": "",
@@ -150,6 +162,7 @@
    {
     "w": "dance",
     "pos": "verb",
+    "g": 0,
     "def": "To move your body to music.",
     "ex": "We dance in the kitchen on Fridays.",
     "say": "",
@@ -161,6 +174,7 @@
    {
     "w": "wiggle",
     "pos": "verb",
+    "g": 0,
     "def": "To move with little twists from side to side.",
     "ex": "Wiggle your toes in the sand.",
     "say": "",
@@ -173,6 +187,7 @@
    {
     "w": "wobble",
     "pos": "verb",
+    "g": 0,
     "def": "To shake from side to side, almost falling.",
     "ex": "My loose tooth starts to wobble.",
     "say": "",
@@ -184,6 +199,7 @@
    {
     "w": "bounce",
     "pos": "verb",
+    "g": 0,
     "def": "To spring back up after hitting something.",
     "ex": "The ball will bounce off the wall.",
     "say": "",
@@ -195,6 +211,7 @@
    {
     "w": "swing",
     "pos": "verb",
+    "g": 0,
     "def": "To move back and forth while hanging.",
     "ex": "Monkeys swing from branch to branch.",
     "say": "",
@@ -207,6 +224,7 @@
    {
     "w": "slither",
     "pos": "verb",
+    "g": 1,
     "def": "To slide along like a snake.",
     "ex": "The garter snake can slither into the grass.",
     "say": "",
@@ -218,6 +236,7 @@
    {
     "w": "gallop",
     "pos": "verb",
+    "g": 0,
     "def": "To run fast, like a horse.",
     "ex": "The ponies gallop across the field.",
     "say": "",
@@ -229,8 +248,254 @@
    {
     "w": "march",
     "pos": "verb",
+    "g": 0,
     "def": "To walk with big, even steps.",
     "ex": "We march in the Canada Day parade.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "stomp",
+    "pos": "verb",
+    "g": 0,
+    "def": "To walk with loud, heavy steps.",
+    "ex": "Let's stomp like dinosaurs!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "tiptoe",
+    "pos": "verb",
+    "g": 0,
+    "def": "To walk quietly on your toes.",
+    "ex": "We tiptoe past the baby's room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "leap",
+    "pos": "verb",
+    "g": 0,
+    "def": "To make a big, long jump.",
+    "ex": "Frogs leap from rock to rock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "race",
+    "pos": "verb",
+    "g": 0,
+    "def": "To run fast to see who gets there first.",
+    "ex": "Let's race to the big tree!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "shake",
+    "pos": "verb",
+    "g": 0,
+    "def": "To move quickly up and down or from side to side.",
+    "ex": "Wet dogs shake off the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "twirl",
+    "pos": "verb",
+    "g": 0,
+    "def": "To spin around lightly.",
+    "ex": "I twirl until my skirt flies out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "float",
+    "pos": "verb",
+    "g": 0,
+    "def": "To stay on top of water or in the air.",
+    "ex": "My toy boats float in the tub.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "air",
+     "things"
+    ]
+   },
+   {
+    "w": "sink",
+    "pos": "verb",
+    "g": 0,
+    "def": "To go down under the water.",
+    "ex": "Stones sink to the bottom of the pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "things"
+    ]
+   },
+   {
+    "w": "flap",
+    "pos": "verb",
+    "g": 0,
+    "def": "To move up and down like wings.",
+    "ex": "Geese flap their big wings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "air"
+    ]
+   },
+   {
+    "w": "dive",
+    "pos": "verb",
+    "g": 0,
+    "def": "To jump into water with your head first.",
+    "ex": "Penguins dive into the icy sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "splash",
+    "pos": "verb",
+    "g": 0,
+    "def": "To make water fly all around.",
+    "ex": "We splash in every puddle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water",
+     "people"
+    ]
+   },
+   {
+    "w": "sneak",
+    "pos": "verb",
+    "g": 0,
+    "def": "To go quietly so that nobody sees or hears you.",
+    "ex": "The cat tried to sneak up to the butter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "chase",
+    "pos": "verb",
+    "g": 0,
+    "def": "To run after someone or something.",
+    "ex": "Puppies love to chase a ball.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "trot",
+    "pos": "verb",
+    "g": 1,
+    "def": "To run slowly with short, bouncy steps, as a horse does.",
+    "ex": "The ponies trot around the ring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "rock",
+    "pos": "verb",
+    "g": 0,
+    "def": "To move gently back and forth or from side to side.",
+    "ex": "I rock my doll to sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "sway",
+    "pos": "verb",
+    "g": 1,
+    "def": "To lean slowly from side to side.",
+    "ex": "The trees sway in the wind.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "things",
+     "people"
+    ]
+   },
+   {
+    "w": "bend",
+    "pos": "verb",
+    "g": 0,
+    "def": "To make a curve in your body or in a thing.",
+    "ex": "Bend down and touch your toes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "stretch",
+    "pos": "verb",
+    "g": 0,
+    "def": "To reach out and make yourself longer.",
+    "ex": "Cats stretch when they wake up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "tag along",
+    "pos": "verb",
+    "g": 1,
+    "def": "To go with someone who did not really ask you.",
+    "ex": "My little brother likes to tag along with us.",
     "say": "",
     "note": "",
     "themes": [
@@ -242,6 +507,7 @@
    {
     "w": "scurry",
     "pos": "verb",
+    "g": 1,
     "def": "To move quickly with short, hurried steps.",
     "ex": "Mice scurry into the wall when the light goes on.",
     "say": "",
@@ -253,6 +519,7 @@
    {
     "w": "dart",
     "pos": "verb",
+    "g": 2,
     "def": "To move suddenly and quickly.",
     "ex": "Minnows dart through the shallow water.",
     "say": "",
@@ -265,6 +532,7 @@
    {
     "w": "waddle",
     "pos": "verb",
+    "g": 1,
     "def": "To walk with short steps, rocking from side to side.",
     "ex": "The ducks waddle down to the pond.",
     "say": "",
@@ -276,6 +544,7 @@
    {
     "w": "scamper",
     "pos": "verb",
+    "g": 1,
     "def": "To run with quick, light, playful steps.",
     "ex": "Chipmunks scamper along the fence.",
     "say": "",
@@ -287,6 +556,7 @@
    {
     "w": "glide",
     "pos": "verb",
+    "g": 2,
     "def": "To move smoothly and quietly.",
     "ex": "The skaters glide around the rink.",
     "say": "",
@@ -299,6 +569,7 @@
    {
     "w": "soar",
     "pos": "verb",
+    "g": 2,
     "def": "To fly high in the sky.",
     "ex": "Eagles soar above the cliffs.",
     "say": "",
@@ -311,6 +582,7 @@
    {
     "w": "flutter",
     "pos": "verb",
+    "g": 1,
     "def": "To flap wings quickly and lightly.",
     "ex": "Butterflies flutter over the garden.",
     "say": "",
@@ -323,6 +595,7 @@
    {
     "w": "hover",
     "pos": "verb",
+    "g": 2,
     "def": "To stay in one place in the air.",
     "ex": "A hummingbird can hover by the feeder.",
     "say": "HUV-er",
@@ -335,6 +608,7 @@
    {
     "w": "plod",
     "pos": "verb",
+    "g": 2,
     "def": "To walk slowly and heavily.",
     "ex": "The tired horses plod back to the barn.",
     "say": "",
@@ -347,6 +621,7 @@
    {
     "w": "trudge",
     "pos": "verb",
+    "g": 2,
     "def": "To walk slowly with effort, as through deep snow.",
     "ex": "We trudge home through the slush.",
     "say": "",
@@ -358,6 +633,7 @@
    {
     "w": "stride",
     "pos": "verb",
+    "g": 3,
     "def": "To walk with long, sure steps.",
     "ex": "The captain strides onto the ice.",
     "say": "",
@@ -369,6 +645,7 @@
    {
     "w": "sprint",
     "pos": "verb",
+    "g": 2,
     "def": "To run as fast as you can for a short way.",
     "ex": "The runners sprint for the finish line.",
     "say": "",
@@ -380,6 +657,7 @@
    {
     "w": "pounce",
     "pos": "verb",
+    "g": 1,
     "def": "To jump on something suddenly to catch it.",
     "ex": "The kitten pounces on the string.",
     "say": "",
@@ -391,6 +669,7 @@
    {
     "w": "prowl",
     "pos": "verb",
+    "g": 2,
     "def": "To move quietly while hunting or searching.",
     "ex": "A lynx prowls through the forest at night.",
     "say": "",
@@ -402,6 +681,7 @@
    {
     "w": "creep",
     "pos": "verb",
+    "g": 1,
     "def": "To move slowly and quietly so no one notices.",
     "ex": "We creep past the sleeping dog.",
     "say": "",
@@ -414,6 +694,7 @@
    {
     "w": "stagger",
     "pos": "verb",
+    "g": 3,
     "def": "To walk unsteadily, almost falling.",
     "ex": "Dizzy from the ride, I staggered off.",
     "say": "",
@@ -425,6 +706,7 @@
    {
     "w": "drift",
     "pos": "verb",
+    "g": 3,
     "def": "To be carried slowly by wind or water.",
     "ex": "The canoe drifts toward the shore.",
     "say": "",
@@ -437,6 +719,7 @@
    {
     "w": "tumble",
     "pos": "verb",
+    "g": 1,
     "def": "To fall or roll over and over.",
     "ex": "The puppies tumble down the hill.",
     "say": "",
@@ -450,6 +733,7 @@
    {
     "w": "paddle",
     "pos": "verb",
+    "g": 1,
     "def": "To move through water using a paddle, hands or feet.",
     "ex": "We paddle across the lake to the island.",
     "say": "",
@@ -462,6 +746,7 @@
    {
     "w": "scramble",
     "pos": "verb",
+    "g": 2,
     "def": "To climb or move quickly using hands and feet.",
     "ex": "The kids scramble up the rocky slope.",
     "say": "",
@@ -469,12 +754,418 @@
     "themes": [
      "people"
     ]
+   },
+   {
+    "w": "bound",
+    "pos": "verb",
+    "g": 3,
+    "def": "To run with long, high jumps.",
+    "ex": "The deer bound over the fence and away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "hobble",
+    "pos": "verb",
+    "g": 2,
+    "def": "To walk with small, painful steps.",
+    "ex": "With a stone in my shoe, I had to hobble home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "limp",
+    "pos": "verb",
+    "g": 2,
+    "def": "To walk unevenly because one leg or foot hurts.",
+    "ex": "The dog began to limp after it cut its paw.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "stumble",
+    "pos": "verb",
+    "g": 2,
+    "def": "To trip and almost fall.",
+    "ex": "It is easy to stumble on these roots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "shuffle",
+    "pos": "verb",
+    "g": 2,
+    "def": "To walk without lifting your feet.",
+    "ex": "We shuffle across the floor in our slippers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "jog",
+    "pos": "verb",
+    "g": 1,
+    "def": "To run slowly for exercise.",
+    "ex": "My parents jog around the lake on Sundays.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "lunge",
+    "pos": "verb",
+    "g": 4,
+    "def": "To move forward suddenly, as if to grab something.",
+    "ex": "I saw the goalie lunge for the puck.",
+    "say": "LUNJ",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "plunge",
+    "pos": "verb",
+    "g": 3,
+    "def": "To drop or dive quickly into something.",
+    "ex": "The otters plunge into the river.",
+    "say": "PLUNJ",
+    "note": "",
+    "themes": [
+     "water",
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "spiral",
+    "pos": "verb",
+    "g": 3,
+    "def": "To move in circles that go up or down.",
+    "ex": "Maple keys spiral to the ground.",
+    "say": "SPY-rul",
+    "note": "",
+    "themes": [
+     "air",
+     "things"
+    ]
+   },
+   {
+    "w": "squirm",
+    "pos": "verb",
+    "g": 1,
+    "def": "To twist about because you cannot keep still.",
+    "ex": "Worms squirm in my hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "wriggle",
+    "pos": "verb",
+    "g": 1,
+    "def": "To twist quickly from side to side to get along or to get free.",
+    "ex": "Can you wriggle under the bed?",
+    "say": "RIG-ul",
+    "note": "The W is silent.",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "whirl",
+    "pos": "verb",
+    "g": 2,
+    "def": "To turn around and around very fast.",
+    "ex": "Dry leaves whirl across the yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "things",
+     "people"
+    ]
+   },
+   {
+    "w": "zigzag",
+    "pos": "verb",
+    "g": 1,
+    "def": "To go first one way and then the other, with sharp turns.",
+    "ex": "Rabbits zigzag to get away from a fox.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "twitch",
+    "pos": "verb",
+    "g": 2,
+    "def": "To make a tiny, quick movement.",
+    "ex": "I saw the rabbit's nose twitch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "tremble",
+    "pos": "verb",
+    "g": 2,
+    "def": "To shake a little from cold, fear or excitement.",
+    "ex": "The kitten began to tremble when it heard the thunder.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "shiver",
+    "pos": "verb",
+    "g": 1,
+    "def": "To shake because you are cold.",
+    "ex": "We shiver at the bus stop in January.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "strut",
+    "pos": "verb",
+    "g": 3,
+    "def": "To walk proudly with your chest out.",
+    "ex": "Roosters strut around the yard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "leapfrog",
+    "pos": "verb",
+    "g": 1,
+    "def": "To jump over someone who is bending down.",
+    "ex": "Let's leapfrog all the way across the gym.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "somersault",
+    "pos": "verb",
+    "g": 1,
+    "def": "To roll your body over, heels over head.",
+    "ex": "I can somersault down the hill.",
+    "say": "SUM-er-sawlt",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "cartwheel",
+    "pos": "verb",
+    "g": 2,
+    "def": "To turn over sideways on your hands, with arms and legs like the spokes of a wheel.",
+    "ex": "My sister can cartwheel across the whole lawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "swerve",
+    "pos": "verb",
+    "g": 3,
+    "def": "To turn suddenly to one side.",
+    "ex": "The cyclist had to swerve around a pothole.",
+    "say": "SWURV",
+    "note": "",
+    "themes": [
+     "things",
+     "people"
+    ]
+   },
+   {
+    "w": "skid",
+    "pos": "verb",
+    "g": 3,
+    "def": "To slide out of control.",
+    "ex": "Cars can skid on icy roads.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "things"
+    ]
+   },
+   {
+    "w": "topple",
+    "pos": "verb",
+    "g": 2,
+    "def": "To fall over because of being too tall or too heavy at the top.",
+    "ex": "One more block and the tower will topple.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "things"
+    ]
+   },
+   {
+    "w": "burrow",
+    "pos": "verb",
+    "g": 2,
+    "def": "To dig a way through or under something.",
+    "ex": "Moles burrow under the garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "flit",
+    "pos": "verb",
+    "g": 3,
+    "def": "To fly or move lightly and quickly from place to place.",
+    "ex": "Small birds flit among the branches.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "air",
+     "animals"
+    ]
+   },
+   {
+    "w": "coast",
+    "pos": "verb",
+    "g": 3,
+    "def": "To keep moving without pedalling or using an engine.",
+    "ex": "We coast down the hill with our feet up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "crouch",
+    "pos": "verb",
+    "g": 2,
+    "def": "To bend your knees and get down low.",
+    "ex": "Crouch behind the bush so they can't see you.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "dangle",
+    "pos": "verb",
+    "g": 2,
+    "def": "To hang and swing loosely.",
+    "ex": "We dangle our feet in the water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "charge",
+    "pos": "verb",
+    "g": 3,
+    "def": "To rush straight at someone or something.",
+    "ex": "If a moose lays back its ears, it may charge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "canter",
+    "pos": "verb",
+    "g": 3,
+    "def": "To run as a horse does, faster than a trot but slower than a gallop.",
+    "ex": "The horses canter across the field.",
+    "say": "",
+    "note": "Short for \"Canterbury trot\", the easy pace of travellers riding to Canterbury in England.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "flip",
+    "pos": "verb",
+    "g": 1,
+    "def": "To turn over quickly.",
+    "ex": "The pancakes flip over in the pan.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "things",
+     "people"
+    ]
+   },
+   {
+    "w": "surge",
+    "pos": "verb",
+    "g": 4,
+    "def": "To move forward suddenly in a strong wave.",
+    "ex": "When the doors opened, we felt the crowd surge ahead.",
+    "say": "SURJ",
+    "note": "",
+    "themes": [
+     "people",
+     "water"
+    ]
    }
   ],
   "expert": [
    {
     "w": "amble",
     "pos": "verb",
+    "g": 3,
     "def": "To walk at a slow, relaxed pace.",
     "ex": "We amble along the boardwalk after supper.",
     "say": "AM-bul",
@@ -486,7 +1177,8 @@
    {
     "w": "saunter",
     "pos": "verb",
-    "def": "To walk in a slow, carefree, confident way.",
+    "g": 4,
+    "def": "To walk slowly and easily, as if you had no cares.",
     "ex": "The cat sauntered past the barking dog.",
     "say": "SAWN-ter",
     "note": "",
@@ -498,6 +1190,7 @@
    {
     "w": "lumber",
     "pos": "verb",
+    "g": 3,
     "def": "To move in a slow, heavy, clumsy way.",
     "ex": "A black bear lumbers across the clearing.",
     "say": "",
@@ -509,7 +1202,8 @@
    {
     "w": "lurch",
     "pos": "verb",
-    "def": "To make a sudden, jerky movement.",
+    "g": 4,
+    "def": "To make a sudden, jerky move to one side or forward.",
     "ex": "The bus lurched forward at the green light.",
     "say": "",
     "note": "",
@@ -521,6 +1215,7 @@
    {
     "w": "careen",
     "pos": "verb",
+    "g": 4,
     "def": "To rush along wildly, swerving out of control.",
     "ex": "The runaway cart careened down the hill.",
     "say": "kuh-REEN",
@@ -532,6 +1227,7 @@
    {
     "w": "hurtle",
     "pos": "verb",
+    "g": 4,
     "def": "To move at great speed, often dangerously.",
     "ex": "The toboggan hurtled toward the snowbank.",
     "say": "HUR-tul",
@@ -543,6 +1239,7 @@
    {
     "w": "meander",
     "pos": "verb",
+    "g": 4,
     "def": "To wander slowly along a winding path.",
     "ex": "The river meanders across the prairie.",
     "say": "mee-AN-der",
@@ -556,6 +1253,7 @@
    {
     "w": "slink",
     "pos": "verb",
+    "g": 3,
     "def": "To move quietly and secretly, as if ashamed.",
     "ex": "The fox slinks back into the bushes.",
     "say": "",
@@ -567,7 +1265,8 @@
    {
     "w": "sidle",
     "pos": "verb",
-    "def": "To move sideways, slowly or shyly.",
+    "g": 4,
+    "def": "To move sideways or bit by bit, hoping that nobody will notice.",
     "ex": "Owen sidled up to the snack table.",
     "say": "SY-dul",
     "note": "",
@@ -578,8 +1277,9 @@
    {
     "w": "undulate",
     "pos": "verb",
+    "g": 5,
     "def": "To move in smooth, wave-like curves.",
-    "ex": "Kelp undulates in the ocean current.",
+    "ex": "Long ribbons of seaweed undulate in the ocean current.",
     "say": "UN-juh-late",
     "note": "",
     "themes": [
@@ -590,6 +1290,7 @@
    {
     "w": "oscillate",
     "pos": "verb",
+    "g": 5,
     "def": "To swing back and forth in a steady rhythm.",
     "ex": "The fan oscillates from side to side.",
     "say": "OSS-ih-late",
@@ -601,6 +1302,7 @@
    {
     "w": "ricochet",
     "pos": "verb",
+    "g": 4,
     "def": "To bounce off a surface at an angle.",
     "ex": "The puck ricocheted off the post.",
     "say": "RIK-uh-shay",
@@ -612,6 +1314,7 @@
    {
     "w": "swagger",
     "pos": "verb",
+    "g": 4,
     "def": "To walk in a proud, show-off way.",
     "ex": "The pirate swaggered across the deck.",
     "say": "",
@@ -623,6 +1326,7 @@
    {
     "w": "vault",
     "pos": "verb",
+    "g": 3,
     "def": "To leap over something, often using hands or a pole.",
     "ex": "She vaulted over the fence.",
     "say": "VAWLT",
@@ -634,6 +1338,7 @@
    {
     "w": "plummet",
     "pos": "verb",
+    "g": 4,
     "def": "To fall straight down very fast.",
     "ex": "The osprey plummeted into the lake.",
     "say": "PLUM-it",
@@ -646,6 +1351,7 @@
    {
     "w": "swoop",
     "pos": "verb",
+    "g": 2,
     "def": "To dive down through the air in a sweeping curve.",
     "ex": "Swallows swoop low over the field.",
     "say": "",
@@ -658,6 +1364,7 @@
    {
     "w": "clamber",
     "pos": "verb",
+    "g": 3,
     "def": "To climb awkwardly using hands and feet.",
     "ex": "We clambered over the slippery rocks.",
     "say": "KLAM-ber",
@@ -669,6 +1376,7 @@
    {
     "w": "teeter",
     "pos": "verb",
+    "g": 3,
     "def": "To wobble as if about to fall.",
     "ex": "The stack of books teetered on the edge.",
     "say": "",
@@ -680,6 +1388,7 @@
    {
     "w": "trundle",
     "pos": "verb",
+    "g": 3,
     "def": "To move slowly on wheels, or heavily.",
     "ex": "The old tractor trundled down the lane.",
     "say": "TRUN-dul",
@@ -691,6 +1400,7 @@
    {
     "w": "cascade",
     "pos": "verb",
+    "g": 4,
     "def": "To pour or fall down in a rush, like a waterfall.",
     "ex": "Water cascades down the rocks.",
     "say": "kas-KADE",
@@ -698,16 +1408,358 @@
     "themes": [
      "water"
     ]
+   },
+   {
+    "w": "rotate",
+    "pos": "verb",
+    "g": 4,
+    "def": "To turn around a middle point.",
+    "ex": "The Earth takes one day to rotate once.",
+    "say": "ROH-tate",
+    "note": "From the Latin rota, wheel.",
+    "themes": [
+     "things",
+     "science"
+    ]
+   },
+   {
+    "w": "orbit",
+    "pos": "verb",
+    "g": 4,
+    "def": "To go around a star, a planet or a moon in space.",
+    "ex": "It takes the Moon about a month to orbit the Earth.",
+    "say": "OR-bit",
+    "note": "",
+    "themes": [
+     "things",
+     "science"
+    ]
+   },
+   {
+    "w": "revolve",
+    "pos": "verb",
+    "g": 4,
+    "def": "To move in a circle around something.",
+    "ex": "The planets revolve around the sun.",
+    "say": "rih-VOLV",
+    "note": "",
+    "themes": [
+     "things",
+     "science"
+    ]
+   },
+   {
+    "w": "pivot",
+    "pos": "verb",
+    "g": 4,
+    "def": "To turn on one spot, as a door turns on its hinge.",
+    "ex": "In basketball, you may pivot on one foot.",
+    "say": "PIV-ut",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "accelerate",
+    "pos": "verb",
+    "g": 5,
+    "def": "To go faster and faster.",
+    "ex": "We felt the plane accelerate down the runway.",
+    "say": "ak-SEL-uh-rate",
+    "note": "From the Latin celer, swift.",
+    "themes": [
+     "things",
+     "science"
+    ]
+   },
+   {
+    "w": "vibrate",
+    "pos": "verb",
+    "g": 4,
+    "def": "To shake very fast with tiny movements.",
+    "ex": "Guitar strings vibrate when you pluck them.",
+    "say": "VY-brate",
+    "note": "",
+    "themes": [
+     "things",
+     "science"
+    ]
+   },
+   {
+    "w": "gyrate",
+    "pos": "verb",
+    "g": 6,
+    "def": "To move quickly in circles.",
+    "ex": "The skater began to gyrate like a top.",
+    "say": "JY-rate",
+    "note": "From the Greek gyros, a ring or circle.",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "weave",
+    "pos": "verb",
+    "g": 4,
+    "def": "To go in and out between things.",
+    "ex": "Cyclists weave through the traffic.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "wallow",
+    "pos": "verb",
+    "g": 4,
+    "def": "To roll about in mud or water.",
+    "ex": "Pigs wallow in mud to keep cool.",
+    "say": "WOL-oh",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "skulk",
+    "pos": "verb",
+    "g": 5,
+    "def": "To hide or move about in a secret way, as if up to no good.",
+    "ex": "I saw someone skulk behind the shed.",
+    "say": "SKULK",
+    "note": "",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "prance",
+    "pos": "verb",
+    "g": 3,
+    "def": "To move with high, springy steps.",
+    "ex": "The show horses prance into the ring.",
+    "say": "PRANSS",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "lope",
+    "pos": "verb",
+    "g": 4,
+    "def": "To run with long, easy steps.",
+    "ex": "Wolves can lope along for hours.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "scuttle",
+    "pos": "verb",
+    "g": 3,
+    "def": "To run with quick little steps, as a crab does.",
+    "ex": "Crabs scuttle sideways over the sand.",
+    "say": "SKUT-ul",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "billow",
+    "pos": "verb",
+    "g": 5,
+    "def": "To swell out and roll like a wave or a cloud.",
+    "ex": "The sheets billow on the clothesline.",
+    "say": "BIL-oh",
+    "note": "A billow is an old word for a big wave.",
+    "themes": [
+     "things",
+     "air"
+    ]
+   },
+   {
+    "w": "flail",
+    "pos": "verb",
+    "g": 5,
+    "def": "To swing your arms or legs about wildly.",
+    "ex": "He began to flail his arms when the wasp came near.",
+    "say": "FLALE",
+    "note": "A flail is an old farm tool that was swung to beat the grain out of its husks (dry outer skins).",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "writhe",
+    "pos": "verb",
+    "g": 5,
+    "def": "To twist and turn, often from pain or shame.",
+    "ex": "The caught eel started to writhe in the net.",
+    "say": "RYTHE",
+    "note": "The W is silent.",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "thrash",
+    "pos": "verb",
+    "g": 4,
+    "def": "To move or beat about wildly.",
+    "ex": "The big fish began to thrash in the shallow water.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "contort",
+    "pos": "verb",
+    "g": 6,
+    "def": "To twist into an odd shape.",
+    "ex": "An acrobat can contort her body to fit inside a box.",
+    "say": "kun-TORT",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "recoil",
+    "pos": "verb",
+    "g": 6,
+    "def": "To jump or spring back suddenly.",
+    "ex": "The smell made us recoil from the fridge.",
+    "say": "rih-KOYL",
+    "note": "",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "levitate",
+    "pos": "verb",
+    "g": 5,
+    "def": "To rise and hang in the air, as if by magic.",
+    "ex": "The magician made the table levitate.",
+    "say": "LEV-ih-tate",
+    "note": "From the Latin levis, light.",
+    "themes": [
+     "things",
+     "air"
+    ]
+   },
+   {
+    "w": "capsize",
+    "pos": "verb",
+    "g": 5,
+    "def": "To turn over in the water.",
+    "ex": "Sit still, or the canoe may capsize.",
+    "say": "KAP-size",
+    "note": "",
+    "themes": [
+     "water",
+     "things"
+    ]
+   },
+   {
+    "w": "ebb",
+    "pos": "verb",
+    "g": 5,
+    "def": "To flow back or away, as the sea does when the tide goes out.",
+    "ex": "We watched the tide ebb from the bay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "rappel",
+    "pos": "verb",
+    "g": 5,
+    "def": "To go down a cliff by sliding along a rope.",
+    "ex": "The climbers rappel down the rock face.",
+    "say": "ruh-PEL",
+    "note": "From the French for \"recall\": the rope can be pulled back down.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "portage",
+    "pos": "verb",
+    "g": 4,
+    "def": "To carry a canoe and its load over land from one stretch of water to the next.",
+    "ex": "We had to portage around the rapids.",
+    "say": "POR-tij",
+    "note": "From the French porter, to carry. Voyageurs (canoe workers of the fur trade) did this all across Canada.",
+    "themes": [
+     "people",
+     "water",
+     "canada"
+    ]
+   },
+   {
+    "w": "pirouette",
+    "pos": "verb",
+    "g": 4,
+    "def": "To spin on one foot or on the tips of the toes.",
+    "ex": "The dancer can pirouette six times without stopping.",
+    "say": "peer-oo-ET",
+    "note": "From French, where it once meant a spinning top.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "slalom",
+    "pos": "verb",
+    "g": 4,
+    "def": "To ski or paddle in a winding line between poles.",
+    "ex": "The skiers slalom down the course.",
+    "say": "SLAH-lum",
+    "note": "From a Norwegian word for a ski track on a slope.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "migrate",
+    "pos": "verb",
+    "g": 3,
+    "def": "To travel from one part of the world to another when the seasons change.",
+    "ex": "Grey whales migrate past Vancouver Island each spring.",
+    "say": "MY-grate",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
    }
   ],
   "treasure": [
    {
     "w": "gambol",
     "pos": "verb",
+    "g": 3,
     "def": "To run and jump about playfully.",
     "ex": "Lambs gambol in the spring meadow.",
     "say": "GAM-bul",
-    "note": "Sounds like gamble, but means to frolic.",
+    "note": "It sounds like gamble, but it has nothing to do with games of chance.",
     "themes": [
      "animals"
     ]
@@ -715,6 +1767,7 @@
    {
     "w": "caper",
     "pos": "verb",
+    "g": 3,
     "def": "To skip and leap about happily.",
     "ex": "The children capered around the bonfire.",
     "say": "KAY-per",
@@ -727,7 +1780,8 @@
    {
     "w": "galumph",
     "pos": "verb",
-    "def": "To move in a loud, clumsy, bouncing way.",
+    "g": 3,
+    "def": "To move in a heavy, clumsy, bouncing way.",
     "ex": "The big puppy galumphed through the house.",
     "say": "guh-LUMF",
     "note": "Lewis Carroll made it up in \"Jabberwocky\" (1871), probably from gallop and triumph.",
@@ -740,6 +1794,7 @@
    {
     "w": "lollop",
     "pos": "verb",
+    "g": 2,
     "def": "To move in a loose, floppy, bounding way.",
     "ex": "The rabbit lolloped across the garden.",
     "say": "LOL-up",
@@ -751,6 +1806,7 @@
    {
     "w": "mosey",
     "pos": "verb",
+    "g": 3,
     "def": "To walk along slowly with no hurry.",
     "ex": "Let's mosey over to the general store.",
     "say": "MOH-zee",
@@ -762,6 +1818,7 @@
    {
     "w": "sashay",
     "pos": "verb",
+    "g": 4,
     "def": "To walk in a showy, gliding way.",
     "ex": "The peacock sashayed past the hens.",
     "say": "sa-SHAY",
@@ -774,6 +1831,7 @@
    {
     "w": "flounce",
     "pos": "verb",
+    "g": 4,
     "def": "To move in an annoyed, showy way.",
     "ex": "She flounced out of the room.",
     "say": "FLOWNSS",
@@ -785,6 +1843,7 @@
    {
     "w": "gallivant",
     "pos": "verb",
+    "g": 4,
     "def": "To go from place to place having fun.",
     "ex": "They spent the summer gallivanting around the Maritimes.",
     "say": "GAL-ih-vant",
@@ -796,6 +1855,7 @@
    {
     "w": "hirple",
     "pos": "verb",
+    "g": 3,
     "def": "To limp or hobble along.",
     "ex": "The old shepherd hirpled down the lane.",
     "say": "HUR-pul",
@@ -807,8 +1867,9 @@
    {
     "w": "brachiate",
     "pos": "verb",
+    "g": 4,
     "def": "To swing from branch to branch by the arms.",
-    "ex": "Gibbons brachiate through the treetops.",
+    "ex": "Gibbons (small apes with very long arms) brachiate through the treetops.",
     "say": "BRAY-kee-ate",
     "note": "From the Latin bracchium, arm.",
     "themes": [
@@ -818,8 +1879,9 @@
    {
     "w": "pronk",
     "pos": "verb",
-    "def": "To leap straight up with all four legs stiff.",
-    "ex": "The young springbok pronked across the plain.",
+    "g": 3,
+    "def": "To leap straight up with all four legs stiff, as some antelopes do.",
+    "ex": "The young springbok (a small African antelope) pronked across the plain.",
     "say": "",
     "note": "From an Afrikaans word meaning \"to show off\".",
     "themes": [
@@ -829,6 +1891,7 @@
    {
     "w": "scud",
     "pos": "verb",
+    "g": 4,
     "def": "To race along fast, as clouds blown by wind.",
     "ex": "Grey clouds scudded across the moon.",
     "say": "SKUD",
@@ -841,10 +1904,11 @@
    {
     "w": "yomp",
     "pos": "verb",
+    "g": 4,
     "def": "To march a long way over rough ground carrying a heavy pack.",
-    "ex": "The cadets yomped across the moor.",
+    "ex": "The marines yomped across the wet hills for three days.",
     "say": "",
-    "note": "British army slang.",
+    "note": "Slang of the British marines (soldiers who fight on land and sea).",
     "themes": [
      "people"
     ]
@@ -852,6 +1916,7 @@
    {
     "w": "skitter",
     "pos": "verb",
+    "g": 3,
     "def": "To move lightly and quickly, skimming the surface.",
     "ex": "Water bugs skittered across the pond.",
     "say": "",
@@ -864,6 +1929,7 @@
    {
     "w": "bimble",
     "pos": "verb",
+    "g": 3,
     "def": "To wander along in a relaxed way.",
     "ex": "We bimbled through the market all afternoon.",
     "say": "BIM-bul",
@@ -875,6 +1941,7 @@
    {
     "w": "perambulate",
     "pos": "verb",
+    "g": 4,
     "def": "To walk about, often for pleasure.",
     "ex": "The Victorians liked to perambulate in the park.",
     "say": "per-AM-byoo-late",
@@ -886,6 +1953,7 @@
    {
     "w": "circumambulate",
     "pos": "verb",
+    "g": 5,
     "def": "To walk all the way around something.",
     "ex": "We circumambulated the lake before supper.",
     "say": "sur-kum-AM-byoo-late",
@@ -897,13 +1965,340 @@
    {
     "w": "volplane",
     "pos": "verb",
-    "def": "To glide down in an aircraft with the engine off.",
+    "g": 5,
+    "def": "To glide down in an airplane with the engine off.",
     "ex": "The little plane volplaned onto the frozen lake.",
     "say": "VOL-plane",
     "note": "From French words meaning \"flight\" and \"glide\"; used since the early days of flying.",
     "themes": [
      "air",
      "things"
+    ]
+   },
+   {
+    "w": "frolic",
+    "pos": "verb",
+    "g": 2,
+    "def": "To play and run about happily.",
+    "ex": "The puppies frolic in the first snow.",
+    "say": "FROL-ik",
+    "note": "From a Dutch word for \"happy\".",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "cavort",
+    "pos": "verb",
+    "g": 4,
+    "def": "To jump and dance about in high spirits.",
+    "ex": "Dolphins cavort in front of the ferry.",
+    "say": "kuh-VORT",
+    "note": "",
+    "themes": [
+     "animals",
+     "people"
+    ]
+   },
+   {
+    "w": "frisk",
+    "pos": "verb",
+    "g": 3,
+    "def": "To skip and leap about in a lively way.",
+    "ex": "Foals (young horses) frisk in the field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "scoot",
+    "pos": "verb",
+    "g": 1,
+    "def": "To go quickly; also, to slide along while you sit.",
+    "ex": "Scoot over so that I can sit down too.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "shimmy",
+    "pos": "verb",
+    "g": 3,
+    "def": "To shake your shoulders or your whole body from side to side.",
+    "ex": "She had to shimmy to get into the tight wetsuit.",
+    "say": "SHIM-ee",
+    "note": "Also a lively dance of the 1910s and 1920s.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "moonwalk",
+    "pos": "verb",
+    "g": 2,
+    "def": "To slide backwards while your legs look as if they are walking forward.",
+    "ex": "My uncle tries to moonwalk in his socks.",
+    "say": "",
+    "note": "Michael Jackson made the step famous in 1983, but others had danced it before him.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "pussyfoot",
+    "pos": "verb",
+    "g": 4,
+    "def": "To walk softly like a cat; also, to avoid saying what you think.",
+    "ex": "Don't pussyfoot around the question; just tell me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "wamble",
+    "pos": "verb",
+    "g": 4,
+    "def": "To move unsteadily; also, of a stomach, to turn and rumble.",
+    "ex": "After three spins, he could only wamble to the bench.",
+    "say": "WOM-bul",
+    "note": "",
+    "themes": [
+     "people",
+     "lost"
+    ]
+   },
+   {
+    "w": "judder",
+    "pos": "verb",
+    "g": 4,
+    "def": "To shake hard and noisily.",
+    "ex": "The old bus would judder at every stop.",
+    "say": "JUD-er",
+    "note": "British.",
+    "themes": [
+     "things"
+    ]
+   },
+   {
+    "w": "yaw",
+    "pos": "verb",
+    "g": 6,
+    "def": "To swing off a straight course to the left or right, as a ship or a plane may do.",
+    "ex": "A strong side wind made the plane yaw.",
+    "say": "YAW",
+    "note": "",
+    "themes": [
+     "things",
+     "air",
+     "water"
+    ]
+   },
+   {
+    "w": "hare",
+    "pos": "verb",
+    "g": 3,
+    "def": "To run very fast, like a hare (a cousin of the rabbit).",
+    "ex": "I had to hare down the road after the bus.",
+    "say": "",
+    "note": "British.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "beetle",
+    "pos": "verb",
+    "g": 3,
+    "def": "To hurry along like a busy insect.",
+    "ex": "Little cars beetle up and down the street.",
+    "say": "",
+    "note": "British.",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "pootle",
+    "pos": "verb",
+    "g": 3,
+    "def": "To travel along slowly and happily.",
+    "ex": "We like to pootle down country lanes on our bikes.",
+    "say": "POO-tul",
+    "note": "British slang.",
+    "themes": [
+     "people",
+     "things"
+    ]
+   },
+   {
+    "w": "toddle",
+    "pos": "verb",
+    "g": 1,
+    "def": "To walk with short, shaky steps, as a very young child does.",
+    "ex": "Babies toddle before they can run.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "stravaig",
+    "pos": "verb",
+    "g": 5,
+    "def": "To wander about with no plan.",
+    "ex": "On summer evenings, they stravaig all over the hills.",
+    "say": "struh-VAYG",
+    "note": "A Scots and Irish word.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "dander",
+    "pos": "verb",
+    "g": 4,
+    "def": "To stroll in no hurry.",
+    "ex": "Shall we dander down to the harbour?",
+    "say": "DAN-der",
+    "note": "From Scotland and Northern Ireland.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "shoogle",
+    "pos": "verb",
+    "g": 2,
+    "def": "To shake or wobble.",
+    "ex": "If you shoogle the table, the tower will fall.",
+    "say": "SHOO-gul",
+    "note": "A Scots word.",
+    "themes": [
+     "things",
+     "people"
+    ]
+   },
+   {
+    "w": "jouk",
+    "pos": "verb",
+    "g": 5,
+    "def": "To duck or dodge quickly.",
+    "ex": "She had to jouk behind the door to miss the snowball.",
+    "say": "JOOK",
+    "note": "A Scots word.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "stot",
+    "pos": "verb",
+    "g": 5,
+    "def": "To bounce, or to leap with stiff legs as a gazelle does.",
+    "ex": "Gazelles (small, fast antelopes) stot to show how fit they are.",
+    "say": "STOT",
+    "note": "A Scots word that scientists borrowed.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "skirr",
+    "pos": "verb",
+    "g": 6,
+    "def": "To move or fly off fast with a whirring sound.",
+    "ex": "Partridges skirr out of the wheat when we come near.",
+    "say": "SKUR",
+    "note": "Shakespeare used it in Macbeth.",
+    "themes": [
+     "animals",
+     "air",
+     "lost"
+    ]
+   },
+   {
+    "w": "gyre",
+    "pos": "verb",
+    "g": 6,
+    "def": "To whirl in a circle.",
+    "ex": "Hawks gyre slowly above the canyon.",
+    "say": "JIRE",
+    "note": "Lewis Carroll's \"slithy toves\" did \"gyre and gimble in the wabe\".",
+    "themes": [
+     "air",
+     "animals"
+    ]
+   },
+   {
+    "w": "curvet",
+    "pos": "verb",
+    "g": 6,
+    "def": "To leap in a graceful way, as a trained horse does with its front legs raised.",
+    "ex": "The white stallion can curvet on command.",
+    "say": "kur-VET",
+    "note": "From an Italian word for a little curve.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "capriole",
+    "pos": "verb",
+    "g": 6,
+    "def": "To leap straight up and kick out the back legs, as a trained horse does.",
+    "ex": "The white horses of Vienna learn to capriole.",
+    "say": "KAP-ree-ohl",
+    "note": "From the Italian for the leap of a goat.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "caracole",
+    "pos": "verb",
+    "g": 6,
+    "def": "To turn in half circles to the left and right on horseback.",
+    "ex": "The riders caracole across the courtyard.",
+    "say": "KAIR-uh-kohl",
+    "note": "From the Spanish for a snail's shell.",
+    "themes": [
+     "people",
+     "animals"
+    ]
+   },
+   {
+    "w": "knuckle-walk",
+    "pos": "verb",
+    "g": 4,
+    "def": "To walk on the feet and the backs of the bent fingers.",
+    "ex": "Gorillas knuckle-walk through the forest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "saltate",
+    "pos": "verb",
+    "g": 7,
+    "def": "To move by leaping, as grains of sand do in the wind.",
+    "ex": "On a windy day, sand grains saltate across the dune.",
+    "say": "SAL-tate",
+    "note": "From the Latin saltare, to dance or leap.",
+    "themes": [
+     "things",
+     "science"
     ]
    }
   ]
@@ -913,7 +2308,8 @@
   "Oxford English Dictionary (online; galumph, lollop, hirple, pronk, yomp, bimble, volplane)",
   "Canadian Oxford Dictionary",
   "Chambers Dictionary (hirple, bimble)",
-  "Collins English Dictionary online (yomp)"
+  "Collins English Dictionary online (yomp)",
+  "Wordnik (American Heritage, Century and GNU Webster's dictionaries) and Wiktionary, for the added words"
  ],
- "notes": "Words are given in their base form (walk, not walked) so writers can change the ending to fit their sentence. The themes field says who usually moves this way: people, animals, things, water or air. The Instead of Said and Walked list has more walking verbs; repeats were avoided where possible. Left out and logged: none needed for safety. Considered and dropped: writhe and thrash (Your call: they suit scenes of pain, which is fine for older writers but not needed here)."
+ "notes": "Words are given in their base form (walk, not walked) so writers can change the ending to fit their sentence. The themes field says who usually moves this way: people, animals, things, water or air. The Instead of Said and Walked list has more walking verbs; repeats were avoided where possible. Left out and logged: none needed for safety. Considered and dropped: writhe and thrash (Your call: they suit scenes of pain, which is fine for older writers but not needed here). December 2026: every word now has the grade its meaning suits, and the list was doubled. Writhe and thrash came in with calm sentences."
 }

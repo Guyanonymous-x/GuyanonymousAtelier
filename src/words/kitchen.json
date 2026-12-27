@@ -3,7 +3,7 @@
  "title": "In the Kitchen",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "The kitchen is where food is kept, cooked and shared. Here are words for the things you find there and the jobs you do there.",
+ "intro": "The kitchen is where food is kept, cooked and shared. Here are words for the things you find there, the jobs you do there, and kitchens of long ago and around the world.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "fork",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cup",
@@ -35,7 +37,8 @@
     "ex": "Dad filled my cup with milk.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "mug",
@@ -44,7 +47,8 @@
     "ex": "Grandma drinks hot chocolate from a red mug.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "plate",
@@ -53,7 +57,8 @@
     "ex": "Put two pancakes on each plate.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "bowl",
@@ -62,7 +67,8 @@
     "ex": "My bowl of oatmeal is too hot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "pot",
@@ -71,7 +77,8 @@
     "ex": "The corn is boiling in a big pot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "pan",
@@ -80,7 +87,8 @@
     "ex": "Mom fried an egg in the pan.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "lid",
@@ -89,7 +97,8 @@
     "ex": "Put the lid on the pot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "oven",
@@ -98,7 +107,8 @@
     "ex": "The bread is baking in the oven.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "stove",
@@ -107,16 +117,18 @@
     "ex": "Never touch the stove when it is on.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "sink",
     "pos": "noun",
-    "def": "A basin with taps for washing dishes.",
+    "def": "A big bowl with taps for washing dishes.",
     "ex": "We wash the dishes in the sink.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "tap",
@@ -125,7 +137,8 @@
     "ex": "Turn off the tap when you are done.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "fridge",
@@ -134,7 +147,8 @@
     "ex": "The milk goes back in the fridge.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "kettle",
@@ -143,7 +157,8 @@
     "ex": "The kettle whistled when the water was hot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "toaster",
@@ -154,7 +169,8 @@
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "jar",
@@ -163,18 +179,20 @@
     "ex": "The jam is in a jar.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "apron",
     "pos": "noun",
-    "def": "Cloth you wear to keep your clothes clean.",
+    "def": "Something you wear to keep your clothes clean.",
     "ex": "I wear an apron when I bake cookies.",
     "say": "",
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "mitt",
@@ -183,7 +201,8 @@
     "ex": "Use an oven mitt to take out the tray.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "napkin",
@@ -192,7 +211,8 @@
     "ex": "Wipe your face with a napkin.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "stir",
@@ -203,7 +223,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "bake",
@@ -214,7 +235,388 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "snack",
+    "pos": "noun",
+    "def": "A little bit of food between meals.",
+    "ex": "I had an apple for my snack.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "crumb",
+    "pos": "noun",
+    "def": "A tiny bit of bread or cake.",
+    "ex": "The mouse ate a crumb off the floor.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "sponge",
+    "pos": "noun",
+    "def": "A soft thing that soaks up water, for washing up.",
+    "ex": "Wipe the table with a wet sponge.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "mix",
+    "pos": "verb",
+    "def": "To stir things together.",
+    "ex": "Mix the flour and the eggs.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "pour",
+    "pos": "verb",
+    "def": "To make a drink run out of a jug or bottle.",
+    "ex": "Can you pour the juice?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "teapot",
+    "pos": "noun",
+    "def": "A pot with a spout for making tea.",
+    "ex": "Nana filled the teapot with hot water.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "bib",
+    "pos": "noun",
+    "def": "A cloth that keeps a baby's clothes clean at mealtime.",
+    "ex": "The baby got carrots all over his bib.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "tray",
+    "pos": "noun",
+    "def": "A flat thing for carrying cups and plates.",
+    "ex": "Dad carried breakfast upstairs on a tray.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "taste",
+    "pos": "verb",
+    "def": "To try a little food in your mouth.",
+    "ex": "Taste the soup and tell me if it is too hot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "cookie jar",
+    "pos": "noun",
+    "def": "A jar where cookies are kept.",
+    "ex": "Who took the last one from the cookie jar?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "knife",
+    "pos": "noun",
+    "def": "A tool with a sharp edge for cutting.",
+    "ex": "A grown-up cut the melon with a big knife.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "teaspoon",
+    "pos": "noun",
+    "def": "A small spoon, also used for measuring.",
+    "ex": "Add one teaspoon of salt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "pitcher",
+    "pos": "noun",
+    "def": "A big jug with a handle and a lip for pouring.",
+    "ex": "We put a pitcher of lemonade on the picnic table.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "chopsticks",
+    "pos": "noun",
+    "def": "Two thin sticks held in one hand to pick up food.",
+    "ex": "Mei ate her noodles with chopsticks.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dough",
+    "pos": "noun",
+    "def": "A soft mix of flour and water that you shape and bake.",
+    "ex": "We rolled the dough into little balls.",
+    "say": "DOH",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "batter",
+    "pos": "noun",
+    "def": "A runny mix of flour, eggs and milk for pancakes or cakes.",
+    "ex": "The pancake batter dripped off the spoon.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "spread",
+    "pos": "verb",
+    "def": "To cover something with a soft layer.",
+    "ex": "Spread the jam on your toast.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "slice",
+    "pos": "verb",
+    "def": "To cut into thin, flat pieces.",
+    "ex": "Please slice the bread.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "boil",
+    "pos": "verb",
+    "def": "To get so hot that it bubbles.",
+    "ex": "Wait for the water to boil before you add the noodles.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "melt",
+    "pos": "verb",
+    "def": "To turn soft and runny when it gets warm.",
+    "ex": "The butter began to melt in the pan.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "fry",
+    "pos": "verb",
+    "def": "To cook in a hot pan with butter or oil.",
+    "ex": "We fry eggs on Sunday morning.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "mash",
+    "pos": "verb",
+    "def": "To crush food until it is soft.",
+    "ex": "Help me mash the potatoes.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "freeze",
+    "pos": "verb",
+    "def": "To make so cold that it turns hard.",
+    "ex": "We freeze juice to make popsicles.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cookie cutter",
+    "pos": "noun",
+    "def": "A shape with thin edges for cutting out cookies.",
+    "ex": "Use the star cookie cutter on the dough.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "tea towel",
+    "pos": "noun",
+    "def": "A thin cloth for drying dishes.",
+    "ex": "I dried the cups with a tea towel.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "freezer",
+    "pos": "noun",
+    "def": "A very cold box that keeps food frozen.",
+    "ex": "The ice cream is in the freezer.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "microwave",
+    "pos": "noun",
+    "def": "A small oven that heats food very fast.",
+    "ex": "Warm the milk in the microwave.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dishwasher",
+    "pos": "noun",
+    "def": "A machine that washes the dishes.",
+    "ex": "Put your dirty plate in the dishwasher.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dustpan",
+    "pos": "noun",
+    "def": "A flat scoop for picking up what you sweep.",
+    "ex": "Sweep the crumbs into the dustpan.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "funnel",
+    "pos": "noun",
+    "def": "A cone with a hole at the bottom, for pouring into a small opening.",
+    "ex": "We used a funnel to fill the bottle.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "timer",
+    "pos": "noun",
+    "def": "A clock that rings when the food is ready.",
+    "ex": "The timer rang, so we took out the muffins.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "sprinkle",
+    "pos": "verb",
+    "def": "To drop tiny bits all over something.",
+    "ex": "Sprinkle cinnamon on the apples.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "thaw",
+    "pos": "verb",
+    "def": "To warm up until it is no longer frozen.",
+    "ex": "Let the berries thaw on the counter.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "wok",
+    "pos": "noun",
+    "def": "A big pan with a round bottom, used in Chinese and other Asian cooking.",
+    "ex": "Uncle Wei tossed the vegetables in a hot wok.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "spork",
+    "pos": "noun",
+    "def": "A spoon with short fork points at the end.",
+    "ex": "I ate both my soup and my salad with a spork.",
+    "say": "",
+    "note": "Spoon and fork, squeezed into one word.",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "stale",
+    "pos": "adjective",
+    "def": "Old, dry and not fresh any more.",
+    "ex": "The crackers were stale because nobody closed the box.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "tea cosy",
+    "pos": "noun",
+    "def": "A warm cover, often knitted, that keeps a teapot hot.",
+    "ex": "Grandma knitted a tea cosy that looks like a hen.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "nutcracker",
+    "pos": "noun",
+    "def": "A tool for breaking open nut shells.",
+    "ex": "Crack the walnut with the nutcracker.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
    }
   ],
   "stretch": [
@@ -227,7 +629,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "ladle",
@@ -238,7 +641,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "whisk",
@@ -249,7 +653,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "spatula",
@@ -260,7 +665,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "tongs",
@@ -271,18 +677,20 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "grater",
     "pos": "noun",
-    "def": "A metal tool with sharp holes for shredding food.",
+    "def": "A metal tool with small sharp holes. You rub food on it to make thin bits.",
     "ex": "Grandpa shredded the cheese with a grater.",
     "say": "",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "peeler",
@@ -293,18 +701,20 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "sieve",
     "pos": "noun",
-    "def": "A fine mesh tool for sifting flour or straining liquid.",
+    "def": "A tool with a very fine net for shaking out lumps or draining liquid.",
     "ex": "Shake the flour through a sieve.",
     "say": "SIV",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "rolling pin",
@@ -315,7 +725,8 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "cutting board",
@@ -324,38 +735,42 @@
     "ex": "Chop the onions on the cutting board.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "blender",
     "pos": "noun",
-    "def": "A machine with spinning blades that mixes food into a smooth liquid.",
+    "def": "A machine with spinning blades that turns food into a smooth liquid.",
     "ex": "We made a blueberry smoothie in the blender.",
     "say": "",
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "pantry",
     "pos": "noun",
-    "def": "A small room or cupboard for storing food.",
+    "def": "A small room or cupboard where food is kept.",
     "ex": "The cans of soup are in the pantry.",
     "say": "",
     "note": "",
     "themes": [
      "rooms"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "cupboard",
     "pos": "noun",
-    "def": "A cabinet with doors and shelves.",
+    "def": "A box on the wall or floor with doors and shelves.",
     "ex": "The plates are in the top cupboard.",
     "say": "KUB-erd",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "counter",
@@ -364,7 +779,8 @@
     "ex": "Leave the cookies on the counter to cool.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "recipe",
@@ -373,7 +789,8 @@
     "ex": "Grandma's recipe for tourtière is on a card.",
     "say": "RES-uh-pee",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "ingredient",
@@ -382,7 +799,8 @@
     "ex": "Maple syrup is the secret ingredient.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "simmer",
@@ -393,18 +811,20 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "knead",
     "pos": "verb",
-    "def": "To press and fold dough with your hands.",
+    "def": "To press and fold dough (a soft mix of flour and water) with your hands.",
     "ex": "Knead the bannock dough for two minutes.",
     "say": "NEED",
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "chop",
@@ -415,7 +835,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "measure",
@@ -427,7 +848,8 @@
     "themes": [
      "cooking verbs",
      "measurement"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "roast",
@@ -438,7 +860,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "leftovers",
@@ -447,29 +870,482 @@
     "ex": "We had leftovers for lunch on Monday.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "casserole",
+    "pos": "noun",
+    "def": "Food baked slowly in a deep dish, or the dish itself.",
+    "ex": "We brought a tuna casserole to our new neighbours.",
+    "say": "KASS-uh-rohl",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "griddle",
+    "pos": "noun",
+    "def": "A flat, heavy metal plate for cooking pancakes and flatbreads.",
+    "ex": "She flipped four pancakes at once on the griddle.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "preheat",
+    "pos": "verb",
+    "def": "To let the oven get hot before the food goes in.",
+    "ex": "Preheat the oven to 180 degrees.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "dice",
+    "pos": "verb",
+    "def": "To cut food into tiny cubes.",
+    "ex": "Dice the carrots so they cook quickly.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "drizzle",
+    "pos": "verb",
+    "def": "To pour a thin stream over food.",
+    "ex": "Drizzle honey over the warm biscuits.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "utensil",
+    "pos": "noun",
+    "def": "Any tool used for cooking or eating, such as a spoon.",
+    "ex": "A whisk is a handy utensil for making pancakes.",
+    "say": "yoo-TEN-sul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "cutlery",
+    "pos": "noun",
+    "def": "Knives, forks and spoons.",
+    "ex": "Could you put the clean cutlery in the drawer?",
+    "say": "KUT-luh-ree",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "kitchen scale",
+    "pos": "noun",
+    "def": "A tool that shows how heavy food is.",
+    "ex": "The kitchen scale says we have 500 grams of flour.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "potluck",
+    "pos": "noun",
+    "def": "A meal where every guest brings a dish to share.",
+    "ex": "We tried food from nine countries at the school potluck.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "lazy Susan",
+    "pos": "noun",
+    "def": "A round tray that turns, so everyone can reach the food.",
+    "ex": "Spin the lazy Susan and pass me the mustard.",
+    "say": "",
+    "note": "Nobody knows which Susan it was. The name is more than a hundred years old.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "crockery",
+    "pos": "noun",
+    "def": "Plates, cups and bowls made of baked clay.",
+    "ex": "We wrapped the crockery in newspaper before the move.",
+    "say": "KROK-uh-ree",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "appliance",
+    "pos": "noun",
+    "def": "A machine for a home job, such as a stove or a toaster.",
+    "ex": "The fridge is the only appliance that runs all day and night.",
+    "say": "uh-PLY-unss",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "mince",
+    "pos": "verb",
+    "def": "To chop into very tiny bits.",
+    "ex": "Mince the garlic so nobody gets a big bite of it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "season",
+    "pos": "verb",
+    "def": "To add salt, pepper, herbs or spices for flavour.",
+    "ex": "Season the soup, then taste it again.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "broil",
+    "pos": "verb",
+    "def": "To cook under strong heat from above.",
+    "ex": "Broil the cheese toast for two minutes, and do not walk away.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "fold",
+    "pos": "verb",
+    "def": "To mix very gently, turning the food over, so the air stays in.",
+    "ex": "Fold the whipped cream into the pudding.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "savoury",
+    "pos": "adjective",
+    "def": "Salty or spicy rather than sweet.",
+    "ex": "Do you want a sweet pancake or a savoury one with cheese?",
+    "say": "SAY-vuh-ree",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "tandoor",
+    "pos": "noun",
+    "def": "A tall clay oven, very hot, used in India and nearby countries for flatbread and meat.",
+    "ex": "The baker slapped the flat dough onto the hot wall of the tandoor.",
+    "say": "tan-DOOR",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "tawa",
+    "pos": "noun",
+    "def": "A flat or slightly curved pan from South Asia for making flatbreads.",
+    "ex": "Auntie puffed up a roti on the tawa.",
+    "say": "TAH-wuh",
+    "note": "From the Hindi word for the pan.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "cauldron",
+    "pos": "noun",
+    "def": "A very big, round metal pot for cooking over a fire.",
+    "ex": "A cauldron of stew hung over the campfire.",
+    "say": "KAWL-drun",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "dumbwaiter",
+    "pos": "noun",
+    "def": "A tiny elevator that carries food and dishes between floors.",
+    "ex": "The cook sent the soup up in the dumbwaiter.",
+    "say": "",
+    "note": "Dumb here is an old word for silent: a waiter that never speaks.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "yeast",
+    "pos": "noun",
+    "def": "Tiny living things that make bread dough puff up.",
+    "ex": "Warm water wakes up the yeast.",
+    "say": "YEEST",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "garnish",
+    "pos": "noun",
+    "def": "A small extra, such as a leaf or a lemon slice, that makes a dish look good.",
+    "ex": "A leaf of mint was the only garnish on the cake.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "allergen",
+    "pos": "noun",
+    "def": "Something that can make some people sick when they eat or touch it, such as nuts.",
+    "ex": "Peanut is an allergen, so the label must name it.",
+    "say": "AL-er-jen",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "expiry date",
+    "pos": "noun",
+    "def": "The last day a food is meant to be used.",
+    "ex": "Check the expiry date before you open the yogurt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "hygiene",
+    "pos": "noun",
+    "def": "Keeping yourself and your kitchen clean so that people stay healthy.",
+    "ex": "Washing your hands is the first rule of kitchen hygiene.",
+    "say": "HY-jeen",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "pressure cooker",
+    "pos": "noun",
+    "def": "A pot that locks shut and traps steam, so food cooks fast.",
+    "ex": "Dry beans are soft in half an hour in a pressure cooker.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "Dutch oven",
+    "pos": "noun",
+    "def": "A heavy pot with a tight lid, for stews, bread and campfire cooking.",
+    "ex": "We baked biscuits in a Dutch oven set in the hot coals.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "tajine",
+    "pos": "noun",
+    "def": "A clay pot from North Africa with a tall, pointed lid, or the stew made in it.",
+    "ex": "Steam rose when Amina lifted the lid of the tajine.",
+    "say": "tuh-ZHEEN",
+    "note": "Also spelled tagine.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "suribachi",
+    "pos": "noun",
+    "def": "A Japanese clay bowl with ridges inside, for grinding seeds.",
+    "ex": "He crushed sesame seeds in a suribachi.",
+    "say": "soo-ree-BAH-chee",
+    "note": "The Japanese name means grinding bowl.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "samovar",
+    "pos": "noun",
+    "def": "A metal urn (a tall pot with a tap) that heats water for tea, used in Russia and nearby lands.",
+    "ex": "The samovar hummed all evening while the family drank tea.",
+    "say": "SAM-uh-var",
+    "note": "From Russian words that mean self boiler.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "bombilla",
+    "pos": "noun",
+    "def": "A metal straw with a strainer at the end, for drinking a South American tea called mate.",
+    "ex": "Lucia sipped her mate through a bombilla.",
+    "say": "bom-BEE-yuh",
+    "note": "Spanish for little pump.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "mezzaluna",
+    "pos": "noun",
+    "def": "A curved blade with one or two handles that you rock back and forth to chop herbs.",
+    "ex": "She rocked the mezzaluna over a heap of parsley.",
+    "say": "met-suh-LOO-nuh",
+    "note": "Italian for half moon, because of its shape.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "couscoussier",
+    "pos": "noun",
+    "def": "A double pot from North Africa: stew cooks below while its steam cooks the couscous (tiny balls of wheat) above.",
+    "ex": "The smell of lamb and carrots rose through the couscoussier.",
+    "say": "koos-koos-YAY",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "bouquet garni",
+    "pos": "noun",
+    "def": "A small bundle of herbs tied with string, cooked in a soup and then taken out.",
+    "ex": "Fish out the bouquet garni before you serve the stew.",
+    "say": "boo-KAY gar-NEE",
+    "note": "French for garnished bouquet.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "al dente",
+    "pos": "adjective",
+    "def": "Cooked until just done, still a little firm when you bite it.",
+    "ex": "Take the pasta off the heat while it is al dente.",
+    "say": "al DEN-tay",
+    "note": "Italian for to the tooth.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "caramelize",
+    "pos": "verb",
+    "def": "To heat sugar, or the sugar inside a food, until it turns brown and tastes rich.",
+    "ex": "Cook the onions slowly so that they caramelize.",
+    "say": "KAIR-uh-muh-lyze",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "reduce",
+    "pos": "verb",
+    "def": "To boil a liquid until some of it steams away and it gets thicker.",
+    "ex": "Reduce the sauce until it coats the spoon.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "proof",
+    "pos": "verb",
+    "def": "To leave bread dough in a warm place to rise before it is baked.",
+    "ex": "Proof the loaves for an hour under a towel.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "umami",
+    "pos": "noun",
+    "def": "A deep, savoury taste, one of the five basic tastes, found in mushrooms, cheese and soy sauce.",
+    "ex": "Dried mushrooms give the broth a lot of umami.",
+    "say": "oo-MAH-mee",
+    "note": "From Japanese.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "perishable",
+    "pos": "adjective",
+    "def": "Likely to spoil soon if it is not kept cold.",
+    "ex": "Milk is perishable, but dry rice is not.",
+    "say": "PAIR-ish-uh-bul",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "cross-contamination",
+    "pos": "noun",
+    "def": "When germs move from one food to another, such as from raw chicken to salad.",
+    "ex": "Use two cutting boards to avoid cross-contamination.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "dredge",
+    "pos": "verb",
+    "def": "To coat food in flour or crumbs before frying it.",
+    "ex": "Dredge the fish in flour and shake off the extra.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "score",
+    "pos": "verb",
+    "def": "To make shallow cuts in the top of food before cooking it.",
+    "ex": "Score the loaf with a sharp knife so it can open up in the oven.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "coddle",
+    "pos": "verb",
+    "def": "To cook an egg slowly in water that is almost boiling.",
+    "ex": "He likes to coddle an egg and eat it with toast.",
+    "say": "",
+    "note": "It also means to treat someone with too much care.",
+    "themes": [],
+    "g": 6
    }
   ],
   "expert": [
    {
     "w": "mandoline",
     "pos": "noun",
-    "def": "A flat slicer with an adjustable blade for cutting very thin, even slices.",
+    "def": "A flat slicer with a blade you can move, for cutting very thin, even slices.",
     "ex": "The chef sliced the potatoes paper-thin on a mandoline.",
     "say": "MAN-duh-lin",
     "note": "Spelled with an e at the end, unlike the musical instrument (mandolin).",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "ramekin",
     "pos": "noun",
     "def": "A small, round baking dish for one serving.",
-    "ex": "Each guest got a custard baked in its own ramekin.",
+    "ex": "Each guest got a small pudding baked in its own ramekin.",
     "say": "RAM-uh-kin",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "skillet",
@@ -478,7 +1354,8 @@
     "ex": "We cooked bannock in a cast-iron skillet over the campfire.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "cleaver",
@@ -489,18 +1366,20 @@
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "pestle",
     "pos": "noun",
-    "def": "A club-shaped tool used to crush spices in a bowl called a mortar.",
+    "def": "A tool shaped like a small club, used to crush spices in a bowl called a mortar.",
     "ex": "She ground the peppercorns with a mortar and pestle.",
     "say": "PES-ul",
     "note": "",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "julienne",
@@ -511,7 +1390,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "chiffonade",
@@ -522,7 +1402,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "braise",
@@ -533,7 +1414,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "sauté",
@@ -544,7 +1426,8 @@
     "note": "From a French word meaning jumped, because the food jumps in the pan.",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "blanch",
@@ -555,18 +1438,20 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "poach",
     "pos": "verb",
     "def": "To cook gently in liquid that is barely bubbling.",
-    "ex": "He poached the salmon in a pan of simmering water.",
+    "ex": "Poach the salmon in water that is barely moving.",
     "say": "",
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "deglaze",
@@ -577,7 +1462,8 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "baste",
@@ -588,27 +1474,30 @@
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "marinate",
     "pos": "verb",
-    "def": "To soak food in a flavoured liquid before cooking it.",
+    "def": "To soak food in a liquid full of flavour before cooking it.",
     "ex": "We marinate the chicken overnight in lemon and garlic.",
     "say": "",
     "note": "",
     "themes": [
      "cooking verbs"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "zest",
     "pos": "noun",
-    "def": "The thin, coloured outer peel of a citrus fruit, grated for flavour.",
+    "def": "The thin, coloured outer peel of a citrus fruit (such as a lemon or an orange), grated for flavour.",
     "ex": "Add the zest of one orange to the muffin batter.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "roux",
@@ -617,7 +1506,8 @@
     "ex": "Start the cheese sauce by making a roux.",
     "say": "ROO",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "emulsify",
@@ -628,7 +1518,8 @@
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 7
    },
    {
     "w": "mise en place",
@@ -637,7 +1528,8 @@
     "ex": "Good mise en place makes a busy dinner much calmer.",
     "say": "meez-ahn-PLAHS",
     "note": "French for put in place.",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "bain-marie",
@@ -646,7 +1538,8 @@
     "ex": "The cheesecake baked in a bain-marie so it would not crack.",
     "say": "ban-muh-REE",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 6
    },
    {
     "w": "sous-chef",
@@ -657,18 +1550,160 @@
     "note": "From French sous, under.",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "convection",
     "pos": "noun",
-    "def": "Heat carried by moving air or liquid; a convection oven uses a fan to cook evenly.",
+    "def": "Heat carried by moving air or liquid. A convection oven uses a fan to cook evenly.",
     "ex": "Cookies bake faster in a convection oven.",
     "say": "",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 7
+   },
+   {
+    "w": "gluten",
+    "pos": "noun",
+    "def": "The stretchy protein in wheat, rye and barley that holds bread together.",
+    "ex": "People with celiac disease get sick from gluten.",
+    "say": "GLOO-tun",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "ferment",
+    "pos": "verb",
+    "def": "To let helpful bacteria or yeast slowly change a food, as in yogurt, kimchi and pickles.",
+    "ex": "Let the cabbage ferment for two weeks to make sauerkraut.",
+    "say": "fer-MENT",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "pasteurize",
+    "pos": "verb",
+    "def": "To heat milk or juice for a short time to kill germs.",
+    "ex": "Dairies pasteurize milk so that it is safe to drink.",
+    "say": "PASS-chuh-ryze",
+    "note": "Named for Louis Pasteur, the French scientist who worked out the method.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "temper",
+    "pos": "verb",
+    "def": "To warm eggs slowly so that they do not turn lumpy, or to heat and cool chocolate so that it sets shiny.",
+    "ex": "Temper the eggs with a spoonful of hot milk first.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "mirepoix",
+    "pos": "noun",
+    "def": "Chopped onion, carrot and celery cooked gently as the start of soups and stews.",
+    "ex": "Every good stew here begins with a mirepoix.",
+    "say": "meer-PWAH",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "brunoise",
+    "pos": "noun",
+    "def": "Vegetables cut into tiny cubes about two millimetres wide, or the cut itself.",
+    "ex": "A brunoise of carrot floated in the clear soup.",
+    "say": "broon-WAHZ",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "macerate",
+    "pos": "verb",
+    "def": "To soak fruit in sugar or liquid until it is soft and juicy.",
+    "ex": "Macerate the strawberries in sugar for an hour.",
+    "say": "MASS-uh-rayt",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "commis",
+    "pos": "noun",
+    "def": "A beginner cook in a restaurant who helps a chef and learns the trade.",
+    "ex": "The new commis peeled potatoes for a week.",
+    "say": "KOM-ee",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "garde manger",
+    "pos": "noun",
+    "def": "The cook who makes the cold dishes, such as salads.",
+    "ex": "The garde manger built a tower of beets and goat cheese.",
+    "say": "gard mahn-ZHAY",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "spatchcock",
+    "pos": "verb",
+    "def": "To split a chicken along the back and flatten it so that it cooks fast and evenly.",
+    "ex": "Spatchcock the chicken and it will roast in 45 minutes.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "render",
+    "pos": "verb",
+    "def": "To melt solid fat slowly so that it turns liquid and separates from the meat.",
+    "ex": "Render the bacon fat over low heat.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "sous-vide",
+    "pos": "noun",
+    "def": "Cooking food in a sealed bag in water held at one low, exact temperature.",
+    "ex": "The salmon was cooked by sous-vide, so it was soft all the way through.",
+    "say": "soo-VEED",
+    "note": "French for under vacuum.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "gastronomy",
+    "pos": "noun",
+    "def": "The art and study of good food and how it fits into a culture.",
+    "ex": "Lyon is known around the world for its gastronomy.",
+    "say": "gas-TRON-uh-mee",
+    "note": "The first part is Greek for stomach.",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "Maillard reaction",
+    "pos": "noun",
+    "def": "The chemical change that browns food and gives toast, roasts and coffee their flavour, when proteins and sugars meet heat.",
+    "ex": "The crust of a loaf gets its colour from the Maillard reaction.",
+    "say": "my-YAR",
+    "note": "Named for Louis Camille Maillard, the French chemist who described it in 1912.",
+    "themes": [],
+    "g": 10
    }
   ],
   "treasure": [
@@ -676,30 +1711,33 @@
     "w": "trivet",
     "pos": "noun",
     "def": "A small stand that keeps a hot pot off the table.",
-    "ex": "Set the hot casserole on the trivet.",
+    "ex": "Set the hot soup pot on the trivet.",
     "say": "TRIV-it",
     "note": "Old trivets had three legs, and the word is linked to the Latin for three feet.",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "spurtle",
     "pos": "noun",
-    "def": "A wooden stick from Scotland for stirring porridge.",
+    "def": "A wooden stick from Scotland for stirring porridge (hot oatmeal).",
     "ex": "Grandpa stirs his oatmeal with a spurtle.",
     "say": "SPUR-tul",
     "note": "The top prize at the World Porridge Making Championship, held in the Scottish Highlands, is a trophy called the Golden Spurtle.",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "porringer",
     "pos": "noun",
     "def": "A small, shallow bowl with a flat handle, used for porridge or soup.",
-    "ex": "The museum showed a pewter porringer from colonial days.",
+    "ex": "The museum showed a metal porringer that children ate from 300 years ago.",
     "say": "POR-in-jer",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "scullery",
@@ -711,7 +1749,8 @@
     "themes": [
      "rooms",
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "larder",
@@ -723,7 +1762,8 @@
     "themes": [
      "rooms",
      "old household things"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "salamander",
@@ -731,10 +1771,11 @@
     "def": "A hot iron plate held over food to brown the top; today, a very hot overhead grill.",
     "ex": "The cook browned the pudding with a salamander.",
     "say": "",
-    "note": "Named after the salamander, which people once believed could live in fire.",
+    "note": "Named after the salamander (a small animal like a lizard), which people once believed could live in fire.",
     "themes": [
      "tools"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "trencher",
@@ -745,7 +1786,8 @@
     "note": "A big eater was once called a good trencherman.",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "spider",
@@ -756,18 +1798,20 @@
     "note": "",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "pipkin",
     "pos": "noun",
     "def": "A small clay cooking pot with a handle.",
-    "ex": "Beans bubbled in a little pipkin by the hearth.",
+    "ex": "Beans bubbled in a little pipkin beside the fire.",
     "say": "PIP-kin",
     "note": "",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "pothook",
@@ -778,30 +1822,33 @@
     "note": "Children learning to write once practised curvy strokes called pothooks.",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "turnspit",
     "pos": "noun",
-    "def": "A person, machine or small dog that turned meat on a spit over a fire.",
+    "def": "A person, machine or small dog that turned meat on a spit (a long metal rod) over a fire.",
     "ex": "The turnspit kept the roast turning all morning.",
     "say": "",
     "note": "Small dogs once ran in wheels to turn the spit; the breed has died out.",
     "themes": [
      "old jobs"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "quern",
     "pos": "noun",
-    "def": "A simple hand mill of two round stones for grinding grain.",
+    "def": "A simple hand mill of two round stones for grinding grain (seeds such as wheat) into flour.",
     "ex": "They ground the barley into flour with a quern.",
     "say": "KWERN",
     "note": "",
     "themes": [
      "tools",
      "old household things"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "churn",
@@ -812,16 +1859,18 @@
     "note": "",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tureen",
     "pos": "noun",
     "def": "A large, deep serving dish with a lid, for soup.",
-    "ex": "The pea soup was served from a china tureen.",
+    "ex": "The pea soup was served from a white tureen.",
     "say": "tuh-REEN",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "cruet",
@@ -830,7 +1879,8 @@
     "ex": "Pass me the vinegar cruet, please.",
     "say": "KROO-it",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "caddy",
@@ -838,8 +1888,9 @@
     "def": "A small box or tin for keeping tea.",
     "ex": "Grandma keeps her tea in a painted caddy.",
     "say": "",
-    "note": "From a Malay word for a measure of weight used in the tea trade.",
-    "themes": []
+    "note": "From a Malay word for a weight used in the tea trade. Malay is a language of Southeast Asia.",
+    "themes": [],
+    "g": 3
    },
    {
     "w": "dresser",
@@ -850,7 +1901,8 @@
     "note": "",
     "themes": [
      "old household things"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "galley",
@@ -862,7 +1914,8 @@
     "themes": [
      "ships",
      "rooms"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "victuals",
@@ -871,7 +1924,288 @@
     "ex": "The voyageurs packed victuals for the long trip.",
     "say": "VIT-ulz",
     "note": "Spelled with a c but said without it.",
-    "themes": []
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "runcible spoon",
+    "pos": "noun",
+    "def": "A spoon with a few fork points and a cutting edge. The poet Edward Lear made up the word for fun.",
+    "ex": "The owl and the pussycat ate with a runcible spoon.",
+    "say": "RUN-sih-bul",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "icebox",
+    "pos": "noun",
+    "def": "A cupboard cooled by a big block of ice, used before electric fridges.",
+    "ex": "Great-grandma kept her milk in an icebox.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "meat safe",
+    "pos": "noun",
+    "def": "A cupboard with tiny holes that let air in but kept flies out, for storing meat before fridges.",
+    "ex": "The ham hung in the meat safe on the porch.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "hob",
+    "pos": "noun",
+    "def": "A shelf beside a fireplace where a kettle stays warm. In Britain today, the top of a stove.",
+    "ex": "The kettle sang on the hob.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "peel",
+    "pos": "noun",
+    "def": "A baker's flat shovel with a long handle, for sliding bread or pizza in and out of a hot oven.",
+    "ex": "She slid the pizza off the peel onto the hot stone.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "hearth",
+    "pos": "noun",
+    "def": "The floor of a fireplace, where families once cooked and kept warm.",
+    "ex": "Everyone sat near the hearth while the stew cooked.",
+    "say": "HARTH",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "elevenses",
+    "pos": "noun",
+    "def": "In Britain, a drink and a snack at about eleven in the morning.",
+    "ex": "We stopped for tea and biscuits at elevenses.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "sippet",
+    "pos": "noun",
+    "def": "A small piece of toast for dipping in soup or gravy.",
+    "ex": "He dipped a sippet into his tomato soup.",
+    "say": "",
+    "note": "It comes from sop, an old word for bread soaked in something.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "Scotch hands",
+    "pos": "noun",
+    "def": "A pair of ridged wooden paddles for pressing and shaping fresh butter.",
+    "ex": "She patted the butter into a block with Scotch hands.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "kickshaw",
+    "pos": "noun",
+    "def": "A fancy little treat to eat.",
+    "ex": "The table was covered with jellies, tarts and every other kickshaw.",
+    "say": "KIK-shaw",
+    "note": "English speakers made it from the French quelque chose, which means something.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "muffineer",
+    "pos": "noun",
+    "def": "A small shaker with holes in the top, for dusting sugar or salt over muffins.",
+    "ex": "Shake some sugar from the muffineer.",
+    "say": "muf-ih-NEER",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "zarf",
+    "pos": "noun",
+    "def": "A fancy holder for a hot coffee cup that has no handle.",
+    "ex": "The silver zarf kept her fingers cool.",
+    "say": "",
+    "note": "From Turkish and Arabic.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "salver",
+    "pos": "noun",
+    "def": "A tray, often silver, for carrying food, drinks or letters to people.",
+    "ex": "The butler brought the letter in on a salver.",
+    "say": "SAL-ver",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "ewer",
+    "pos": "noun",
+    "def": "A tall jug with a wide spout, once used for washing water.",
+    "ex": "A ewer and a bowl stood beside the bed.",
+    "say": "YOO-er",
+    "note": "From the Latin word for water, aqua, just like aquarium.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "inglenook",
+    "pos": "noun",
+    "def": "A cosy corner beside a big open fireplace.",
+    "ex": "Grandfather told stories from his seat in the inglenook.",
+    "say": "ING-gul-nook",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "mazer",
+    "pos": "noun",
+    "def": "A large wooden drinking bowl from the Middle Ages, often trimmed with silver.",
+    "ex": "The mazer went around the table, and everyone took a sip.",
+    "say": "MAY-zer",
+    "note": "It was made from maple wood, and the name is an old word for that wood.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "manchet",
+    "pos": "noun",
+    "def": "A small loaf of the finest white bread, eaten by rich people long ago.",
+    "ex": "The queen had manchet; the servants had brown bread.",
+    "say": "MAN-chit",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "scullion",
+    "pos": "noun",
+    "def": "The lowest kitchen servant, who scrubbed the pots and did the dirtiest jobs.",
+    "ex": "The scullion was up to his elbows in greasy water.",
+    "say": "SKUL-yun",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "spence",
+    "pos": "noun",
+    "def": "An old word for a pantry, still known in parts of Britain.",
+    "ex": "There was a whole cheese in the spence.",
+    "say": "",
+    "note": "From the same Latin root as dispense, which means to hand out.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "nuncheon",
+    "pos": "noun",
+    "def": "A light snack in the afternoon.",
+    "ex": "The workers put down their tools for a nuncheon of bread and cheese.",
+    "say": "NUN-chun",
+    "note": "The first part is an old form of noon.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "jentacular",
+    "pos": "adjective",
+    "def": "About breakfast, above all one eaten early.",
+    "ex": "Porridge is my favourite jentacular food.",
+    "say": "jen-TAK-yuh-ler",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "smokejack",
+    "pos": "noun",
+    "def": "A fan inside a chimney, turned by the rising hot air, that kept meat turning over the fire.",
+    "ex": "The smokejack turned the roast all by itself.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "buttery",
+    "pos": "noun",
+    "def": "In a big house long ago, the storeroom for barrels and bottles.",
+    "ex": "The steward kept the key to the buttery.",
+    "say": "",
+    "note": "It did not start with butter. It comes from a Latin word for a cask (a wooden barrel).",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "kitchen midden",
+    "pos": "noun",
+    "def": "A heap of shells, bones and other food scraps left by people long ago.",
+    "ex": "The kitchen midden showed that the villagers ate a lot of oysters.",
+    "say": "",
+    "note": "Archaeologists (scientists who dig up the past) love to find one.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "gallipot",
+    "pos": "noun",
+    "def": "A small glazed (shiny and waterproof) clay jar in which medicines and creams were once sold.",
+    "ex": "A gallipot of skin cream stood on the shelf.",
+    "say": "GAL-ih-pot",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "epergne",
+    "pos": "noun",
+    "def": "A tall table ornament with arms that hold dishes of fruit, candy or flowers.",
+    "ex": "The silver epergne was so tall that the guests could not see each other.",
+    "say": "ih-PURN",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "posset",
+    "pos": "noun",
+    "def": "An old drink of hot milk curdled (made lumpy) with wine or ale, often given to people with a cold.",
+    "ex": "The nurse brought him a posset for his cough.",
+    "say": "POS-it",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "decanter",
+    "pos": "noun",
+    "def": "A glass bottle with a stopper, for serving wine or other strong drinks.",
+    "ex": "A crystal decanter of port wine stood on the side table.",
+    "say": "dih-KAN-ter",
+    "note": "",
+    "themes": [],
+    "g": 7
    }
   ]
  },
@@ -880,7 +2214,9 @@
   "Merriam-Webster online",
   "Oxford Learner's / Lexico-style current definitions",
   "Canadian Oxford Dictionary (spelling)",
-  "Wiktionary (fact checks only)"
+  "Wiktionary (fact checks only)",
+  "American Heritage Dictionary, Century Dictionary and GNU version of Webster 1913 (all read on Wordnik)",
+  "Wikipedia (fact checks: dumbwaiter, icebox, meat safe, couscoussier, suribachi, Scotch hands, zarf)"
  ],
- "notes": "No Phrontistery glossary covers kitchens, so overlap is 0. Left out: posset (a drink of milk curdled with wine or ale) and decanter (mainly for wine), logged as D. Recipe example uses 250 millilitres to tie in with the metric sheets."
+ "notes": "No Phrontistery glossary covers kitchens, so overlap is 0. 27 December 2026: every word has a grade (g) by its meaning, and the list was doubled. Posset and decanter are back as Probably Not for the Classroom, because they are about wine and ale. Recipe examples use grams and millilitres to tie in with the metric sheets."
 }

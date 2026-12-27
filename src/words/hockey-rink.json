@@ -3,7 +3,7 @@
  "title": "At the Hockey Rink",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "Lace up your skates! These are words for the rink, the players and the game Canadians love.",
+ "intro": "Lace up your skates! These are words for the rink, the players and the game many Canadians love, from a first wobbly glide to the talk of the dressing room.",
  "tiers": {
   "starter": [
    {
@@ -15,7 +15,8 @@
     "note": "",
     "themes": [
      "places"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ice",
@@ -26,7 +27,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "puck",
@@ -35,7 +37,8 @@
     "ex": "She shot the puck into the net.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "stick",
@@ -44,7 +47,8 @@
     "ex": "My hockey stick has blue tape.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "skates",
@@ -55,16 +59,18 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "net",
     "pos": "noun",
-    "def": "The frame with mesh where goals go in.",
+    "def": "The frame with mesh (thin rope with holes) where goals go in.",
     "ex": "The puck hit the back of the net.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "goal",
@@ -73,7 +79,8 @@
     "ex": "Sam scored his first goal!",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "helmet",
@@ -84,7 +91,8 @@
     "note": "",
     "themes": [
      "safety"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "gloves",
@@ -95,18 +103,20 @@
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "jersey",
     "pos": "noun",
-    "def": "The team shirt with a number.",
+    "def": "The shirt with a number that shows your team.",
     "ex": "My jersey has the number 9.",
     "say": "",
     "note": "",
     "themes": [
      "clothing"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "team",
@@ -115,7 +125,8 @@
     "ex": "Our team is called the Otters.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "coach",
@@ -126,7 +137,8 @@
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "bench",
@@ -135,7 +147,8 @@
     "ex": "We sat on the bench and cheered.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "whistle",
@@ -146,7 +159,8 @@
     "note": "",
     "themes": [
      "sounds"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "score",
@@ -155,7 +169,8 @@
     "ex": "Can you score from here?",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "pass",
@@ -164,7 +179,8 @@
     "ex": "Pass the puck to Mia!",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "shoot",
@@ -173,7 +189,8 @@
     "ex": "Shoot it now!",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "glide",
@@ -184,7 +201,8 @@
     "note": "",
     "themes": [
      "movement"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "cheer",
@@ -193,7 +211,8 @@
     "ex": "The fans cheer when we score.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
    },
    {
     "w": "win",
@@ -202,7 +221,308 @@
     "ex": "We win some and lose some.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "skate",
+    "pos": "verb",
+    "def": "To move over ice on blades.",
+    "ex": "I can skate all by myself!",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "fall",
+    "pos": "verb",
+    "def": "To drop down by accident.",
+    "ex": "It is okay to fall. Just get up again.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "fan",
+    "pos": "noun",
+    "def": "A person who loves a team and cheers for it.",
+    "ex": "My grandpa is the loudest fan in the rink.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "game",
+    "pos": "noun",
+    "def": "Something you play with rules.",
+    "ex": "Our game starts at nine o'clock.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "push",
+    "pos": "verb",
+    "def": "To press with your foot or hand to make something move.",
+    "ex": "Push with one skate, then the other.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "number",
+    "pos": "noun",
+    "def": "The big sign on a player's back, such as 7.",
+    "ex": "What number is on your shirt?",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "hot chocolate",
+    "pos": "noun",
+    "def": "A warm, sweet drink.",
+    "ex": "We drink hot chocolate after skating.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "laces",
+    "pos": "noun",
+    "def": "The strings that tie your skates.",
+    "ex": "Pull your laces tight so your ankles do not wobble.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "blade",
+    "pos": "noun",
+    "def": "The thin metal part under a skate, or the flat end of a stick.",
+    "ex": "The blade on her skate was shiny and sharp.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "hockey bag",
+    "pos": "noun",
+    "def": "A huge bag for all your gear.",
+    "ex": "My hockey bag is bigger than my little brother.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "practice",
+    "pos": "noun",
+    "def": "A time to work on your skills.",
+    "ex": "At practice we skated around orange cones.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "goalpost",
+    "pos": "noun",
+    "def": "One of the two side poles of the net.",
+    "ex": "The puck went ping on the goalpost.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "high five",
+    "pos": "noun",
+    "def": "A slap of raised hands that means good job.",
+    "ex": "Everyone gave Noor a high five.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "teammate",
+    "pos": "noun",
+    "def": "A person on the same team as you.",
+    "ex": "I passed to my teammate.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "lose",
+    "pos": "verb",
+    "def": "To finish with fewer points than the other team.",
+    "ex": "We lose sometimes, and we still have fun.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "tie",
+    "pos": "noun",
+    "def": "A game where both teams have the same score.",
+    "ex": "The game ended in a tie, two to two.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "crowd",
+    "pos": "noun",
+    "def": "A lot of people together in one place.",
+    "ex": "The crowd clapped and stamped their feet.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "snack bar",
+    "pos": "noun",
+    "def": "A counter that sells food at the rink.",
+    "ex": "We bought fries at the snack bar.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "mask",
+    "pos": "noun",
+    "def": "A cover that keeps the goalie's face safe.",
+    "ex": "The goalie painted a dragon on her mask.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dressing room",
+    "pos": "noun",
+    "def": "The room where players put on their gear.",
+    "ex": "Music was playing in the dressing room.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "shin pads",
+    "pos": "noun",
+    "def": "Hard covers that protect the front of your legs.",
+    "ex": "The puck hit my shin pads and did not hurt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "mouthguard",
+    "pos": "noun",
+    "def": "A soft piece of plastic you bite on to protect your teeth.",
+    "ex": "Rinse your mouthguard after the game.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "hockey tape",
+    "pos": "noun",
+    "def": "Sticky cloth wrapped around the blade and handle of a stick.",
+    "ex": "Put new hockey tape on your stick before the game.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "scoreboard",
+    "pos": "noun",
+    "def": "A big sign that shows the score and the time.",
+    "ex": "The scoreboard said there were ten seconds left.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "buzzer",
+    "pos": "noun",
+    "def": "A loud sound that ends a period.",
+    "ex": "She scored just before the buzzer.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "save",
+    "pos": "noun",
+    "def": "When the goalie stops a shot.",
+    "ex": "What a save! She caught it behind her back.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "snowplough stop",
+    "pos": "noun",
+    "def": "A way to stop by turning your toes in and pushing out.",
+    "ex": "New skaters learn the snowplough stop first.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "captain",
+    "pos": "noun",
+    "def": "The player who leads the team and wears a C.",
+    "ex": "Our captain talked to the referee.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "trophy",
+    "pos": "noun",
+    "def": "A cup or statue given to the winner.",
+    "ex": "We each held the trophy for a photo.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "sweater",
+    "pos": "noun",
+    "def": "What many Canadians call a hockey jersey.",
+    "ex": "He wore his mother's old hockey sweater.",
+    "say": "",
+    "note": "Early players really did wear knitted wool sweaters. Roch Carrier's famous story is called The Hockey Sweater.",
+    "themes": [],
+    "g": 2
    }
   ],
   "stretch": [
@@ -213,38 +533,42 @@
     "ex": "The goalie made a great glove save.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 1
    },
    {
     "w": "referee",
     "pos": "noun",
-    "def": "The official who enforces the rules and calls penalties.",
+    "def": "The person on the ice who makes sure everyone follows the rules.",
     "ex": "The referee raised her arm to call a penalty.",
     "say": "ref-uh-REE",
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "linesman",
     "pos": "noun",
-    "def": "An official who calls offside and icing and drops the puck for faceoffs.",
+    "def": "An official who helps the referee, watches the lines and drops the puck for faceoffs. Also called a linesperson.",
     "ex": "The linesman dropped the puck at centre ice.",
     "say": "",
     "note": "",
     "themes": [
      "jobs"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "faceoff",
     "pos": "noun",
-    "def": "The way play starts: the puck is dropped between two players.",
+    "def": "The way play starts. The puck is dropped between two players.",
     "ex": "Our centre won the faceoff.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "centre ice",
@@ -253,7 +577,8 @@
     "ex": "The game began with a faceoff at centre ice.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "blue line",
@@ -262,43 +587,48 @@
     "ex": "Stay behind the blue line until the puck crosses it.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "crease",
     "pos": "noun",
-    "def": "The painted blue area in front of the net, the goalie's space.",
+    "def": "The painted blue space in front of the net where the goalie stands.",
     "ex": "Players may not bump the goalie in the crease.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "boards",
     "pos": "noun",
-    "def": "The low walls around the edge of the rink.",
+    "def": "The low walls around the ice.",
     "ex": "The puck bounced off the boards.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "penalty box",
     "pos": "noun",
-    "def": "The bench where a player sits after breaking a rule.",
+    "def": "The place where a player sits after breaking a rule.",
     "ex": "He spent two minutes in the penalty box for tripping.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "power play",
     "pos": "noun",
-    "def": "When one team has more skaters because the other team has a penalty.",
+    "def": "A time when one team has more players on the ice because the other team has a penalty.",
     "ex": "We scored on the power play.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "period",
@@ -307,7 +637,8 @@
     "ex": "The score was tied after the second period.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "intermission",
@@ -316,7 +647,8 @@
     "ex": "We bought hot chocolate at intermission.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "overtime",
@@ -325,16 +657,18 @@
     "ex": "She scored the winner in overtime.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "shutout",
     "pos": "noun",
-    "def": "A game where a goalie lets in no goals.",
+    "def": "A game where the other team does not score at all.",
     "ex": "Our goalie got her first shutout.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "hat trick",
@@ -342,8 +676,9 @@
     "def": "Three goals by one player in one game.",
     "ex": "Fans threw their caps on the ice after his hat trick.",
     "say": "",
-    "note": "The phrase began in cricket before hockey borrowed it.",
-    "themes": []
+    "note": "People said it in cricket (a game with a bat and ball) before they said it in hockey.",
+    "themes": [],
+    "g": 2
    },
    {
     "w": "assist",
@@ -352,7 +687,8 @@
     "ex": "Liam got an assist on the first goal.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "defence",
@@ -361,7 +697,8 @@
     "ex": "She plays defence for the Tigers.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 2
    },
    {
     "w": "slap shot",
@@ -370,7 +707,8 @@
     "ex": "His slap shot rang off the post.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "wrist shot",
@@ -379,7 +717,8 @@
     "ex": "A wrist shot is harder for the goalie to see coming.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "rebound",
@@ -388,18 +727,20 @@
     "ex": "Ali scored on the rebound.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "ice resurfacer",
     "pos": "noun",
-    "def": "A machine that shaves the ice and lays down a thin layer of water.",
+    "def": "A big machine that shaves the ice and spreads fresh water to make it smooth.",
     "ex": "The ice resurfacer made the ice shine again.",
     "say": "",
     "note": "",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "arena",
@@ -410,69 +751,576 @@
     "note": "",
     "themes": [
      "places"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "hockey stop",
+    "pos": "noun",
+    "def": "A fast stop made by turning both skates sideways, which sprays snow.",
+    "ex": "His hockey stop showered us with snow.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "forward",
+    "pos": "noun",
+    "def": "A player whose main job is to attack and score.",
+    "ex": "She moved from defence to forward this year.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "winger",
+    "pos": "noun",
+    "def": "A forward who plays along the left or right side.",
+    "ex": "The winger raced down the boards.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "centre",
+    "pos": "noun",
+    "def": "The forward in the middle, who takes the faceoffs.",
+    "ex": "Our centre won almost every faceoff.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "red line",
+    "pos": "noun",
+    "def": "The thick line across the middle of the rink.",
+    "ex": "He dumped the puck in from the red line.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "visor",
+    "pos": "noun",
+    "def": "A clear shield on the helmet that covers the eyes.",
+    "ex": "Her visor was fogged up after the first shift.",
+    "say": "VY-zer",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "shift",
+    "pos": "noun",
+    "def": "The short time a player is on the ice before resting.",
+    "ex": "A good shift lasts less than a minute.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "tournament",
+    "pos": "noun",
+    "def": "A set of games between many teams to find one winner.",
+    "ex": "Twelve teams came to the tournament in Moncton.",
+    "say": "TOOR-nuh-ment",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "tripping",
+    "pos": "noun",
+    "def": "A penalty for making another player fall with your stick or leg.",
+    "ex": "The referee called tripping, so he had to sit for two minutes.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "handshake line",
+    "pos": "noun",
+    "def": "The line both teams make after a game to shake hands.",
+    "ex": "In the handshake line, the other goalie told me I played well.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "road hockey",
+    "pos": "noun",
+    "def": "Hockey played with a ball on a street or driveway.",
+    "ex": "Car! Move the net! That is the rule in road hockey.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "ringette",
+    "pos": "noun",
+    "def": "A fast ice sport like hockey, played with a straight stick and a rubber ring.",
+    "ex": "In ringette you put your stick inside the ring to carry it.",
+    "say": "ring-ET",
+    "note": "Invented in Northern Ontario in 1963, first of all for girls.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "broomball",
+    "pos": "noun",
+    "def": "A game like hockey played in shoes, with a ball and a stick shaped like a broom.",
+    "ex": "We slipped all over the ice playing broomball.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "para hockey",
+    "pos": "noun",
+    "def": "Hockey for players who cannot use their legs fully. They sit on a sledge (a low seat on blades) and push with two short sticks.",
+    "ex": "Canada won a medal in para hockey.",
+    "say": "",
+    "note": "Also called sledge hockey.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "stickhandle",
+    "pos": "verb",
+    "def": "To move the puck from side to side with your stick while you skate.",
+    "ex": "Sofia can stickhandle without looking down.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "crossover",
+    "pos": "noun",
+    "def": "A step in which one skate crosses over the other to go around a turn faster.",
+    "ex": "Lean into the circle and try a crossover.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "blocker",
+    "pos": "noun",
+    "def": "The flat, hard pad on the goalie's stick hand.",
+    "ex": "She knocked the puck away with her blocker.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "trapper",
+    "pos": "noun",
+    "def": "The goalie's big catching glove.",
+    "ex": "The puck smacked into his trapper.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "backhand",
+    "pos": "noun",
+    "def": "A shot or pass made with the back of the stick blade.",
+    "ex": "He lifted a backhand over the goalie.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "playoffs",
+    "pos": "noun",
+    "def": "The extra games at the end of a season that decide the champion.",
+    "ex": "We made the playoffs by one point.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "rookie",
+    "pos": "noun",
+    "def": "A player in the first year on a team or in a league.",
+    "ex": "The rookie was so nervous that he forgot his gloves.",
+    "say": "RUUK-ee",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "lineup",
+    "pos": "noun",
+    "def": "The list of players who will play in a game.",
+    "ex": "Coach taped the lineup to the door.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "hooking",
+    "pos": "noun",
+    "def": "A penalty for slowing a player down with the curved part of your stick.",
+    "ex": "He got two minutes for hooking.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "high-sticking",
+    "pos": "noun",
+    "def": "A penalty for hitting someone with your stick held up high.",
+    "ex": "High-sticking is called because faces get hurt.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "penalty shot",
+    "pos": "noun",
+    "def": "A free try at a goal, one skater against the goalie, given after a foul on a breakaway.",
+    "ex": "Everyone stood up to watch the penalty shot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "sportsmanship",
+    "pos": "noun",
+    "def": "Being fair and kind whether you win or lose.",
+    "ex": "Helping the other player up was good sportsmanship.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "fair play",
+    "pos": "noun",
+    "def": "Following the rules and treating everyone with respect.",
+    "ex": "Our league gives a ribbon for fair play.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "minor hockey",
+    "pos": "noun",
+    "def": "Organized hockey for children and teenagers in Canada.",
+    "ex": "Both of my sisters play minor hockey.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "play-by-play",
+    "pos": "noun",
+    "def": "A live report that tells listeners everything as it happens.",
+    "ex": "Grandpa turned down the TV and did his own play-by-play.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "natural ice",
+    "pos": "noun",
+    "def": "Rink ice made by cold weather, with no machines to freeze it.",
+    "ex": "A warm week ruined the natural ice in the old rink.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "body check",
+    "pos": "noun",
+    "def": "Bumping a player who has the puck with your shoulder or hip to win it.",
+    "ex": "A body check is not allowed until players are older.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "poke check",
+    "pos": "noun",
+    "def": "A quick jab with the stick to knock the puck away.",
+    "ex": "The goalie slid out with a poke check.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "roster",
+    "pos": "noun",
+    "def": "The full list of players on a team.",
+    "ex": "There are seventeen names on our roster.",
+    "say": "ROS-ter",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "saucer pass",
+    "pos": "noun",
+    "def": "A pass that flies just over a stick and lands flat like a tiny flying saucer.",
+    "ex": "Her saucer pass floated over two sticks.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "drop pass",
+    "pos": "noun",
+    "def": "Leaving the puck behind you for a teammate to pick up.",
+    "ex": "He made a drop pass and skated on as if he still had it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "snap shot",
+    "pos": "noun",
+    "def": "A fast shot made with a short snap of the wrists and almost no backswing.",
+    "ex": "Her snap shot was in the net before anyone moved.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "turnover",
+    "pos": "noun",
+    "def": "Losing the puck to the other team by mistake.",
+    "ex": "One turnover cost us the game.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "tip-in",
+    "pos": "noun",
+    "def": "A goal made by touching a teammate's shot so that it changes direction.",
+    "ex": "She stood by the net and scored on a tip-in.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "interference",
+    "pos": "noun",
+    "def": "A penalty for getting in the way of a player who does not have the puck.",
+    "ex": "You cannot block him there. That is interference.",
+    "say": "in-ter-FEER-uns",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "slashing",
+    "pos": "noun",
+    "def": "A penalty for swinging your stick at another player.",
+    "ex": "He chopped at her gloves and was called for slashing.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "shootout",
+    "pos": "noun",
+    "def": "A way to end a tied game: players take turns shooting alone at the goalie.",
+    "ex": "We lost the shootout on the very last try.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "pull the goalie",
+    "pos": "phrase",
+    "def": "To take the goalie off near the end so that an extra attacker can play.",
+    "ex": "Down by one goal, the coach decided to pull the goalie.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "scout",
+    "pos": "noun",
+    "def": "A person who watches games to find good young players.",
+    "ex": "A scout with a notebook sat in the top row.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "concussion",
+    "pos": "noun",
+    "def": "A brain injury from a hard hit or fall that needs rest to heal.",
+    "ex": "She sat out for a month after her concussion.",
+    "say": "kun-KUSH-un",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "toe drag",
+    "pos": "noun",
+    "def": "A move that pulls the puck back with the tip of the blade, around a defender.",
+    "ex": "One toe drag and he was past her.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "give-and-go",
+    "pos": "noun",
+    "def": "A play in which you pass to a teammate, skate ahead and get the puck back.",
+    "ex": "They scored on a perfect give-and-go.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "deflection",
+    "pos": "noun",
+    "def": "A puck that changes direction after touching something.",
+    "ex": "The goalie had no chance on the deflection.",
+    "say": "dih-FLEK-shun",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "boarding",
+    "pos": "noun",
+    "def": "A penalty for pushing a player hard into the boards (the walls of the rink).",
+    "ex": "Boarding is dangerous, so it can mean five minutes in the box.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "hash marks",
+    "pos": "noun",
+    "def": "The short lines beside the faceoff circles that show where players must stand.",
+    "ex": "Keep your skates behind the hash marks.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "trap",
+    "pos": "noun",
+    "def": "A way to defend by crowding the middle of the rink so that the other team loses the puck.",
+    "ex": "Fans found the trap dull to watch, but it worked.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
    }
   ],
   "expert": [
    {
     "w": "offside",
     "pos": "adjective",
-    "def": "Entering the attacking zone ahead of the puck, which stops play.",
-    "ex": "The goal did not count because a winger was offside.",
+    "def": "Over the other team's blue line before the puck gets there, which stops play.",
+    "ex": "The goal did not count because one skater was offside.",
     "say": "",
     "note": "",
     "themes": [
      "rules"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "icing",
     "pos": "noun",
-    "def": "Shooting the puck from your own half past the other team's goal line untouched.",
+    "def": "Shooting the puck from your own half all the way past the other team's goal line with nobody touching it.",
     "ex": "Icing was called, so the faceoff went back to our end.",
     "say": "",
     "note": "",
     "themes": [
      "rules"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "deke",
     "pos": "verb",
-    "def": "To fake a move so an opponent goes the wrong way.",
-    "ex": "She deked the defender and walked in alone.",
+    "def": "To fake a move so that the other player goes the wrong way.",
+    "ex": "One quick deke and she was past the defender.",
     "say": "DEEK",
     "note": "A Canadian word, short for decoy.",
     "themes": [
      "Canadian words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "backcheck",
     "pos": "verb",
-    "def": "To skate back hard to defend your own zone.",
+    "def": "To skate back hard to defend your own end of the rink.",
     "ex": "The coach told the forwards to backcheck.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "forecheck",
     "pos": "verb",
-    "def": "To pressure the other team in its own zone to win the puck back.",
-    "ex": "We forechecked hard and forced a turnover.",
+    "def": "To press the other team in its own end of the rink to win the puck back.",
+    "ex": "If we forecheck hard, they will lose the puck.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "breakaway",
     "pos": "noun",
-    "def": "A rush where one attacker skates in alone on the goalie.",
+    "def": "A rush where one player skates in alone on the goalie.",
     "ex": "The goalie stopped the breakaway with his pad.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "one-timer",
@@ -481,16 +1329,18 @@
     "ex": "He buried a one-timer from the faceoff circle.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "wraparound",
     "pos": "noun",
-    "def": "A goal attempt made by carrying the puck around the back of the net.",
+    "def": "A try for a goal made by carrying the puck around the back of the net.",
     "ex": "She tucked in a wraparound before the goalie could slide over.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "five-hole",
@@ -499,16 +1349,18 @@
     "ex": "The shot slipped through the five-hole.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "butterfly",
     "pos": "noun",
-    "def": "A goalie style of dropping to the knees with pads flared out to each side.",
+    "def": "A way goalies drop to their knees with their leg pads spread out to each side.",
     "ex": "Most young goalies learn the butterfly.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "slot",
@@ -517,7 +1369,8 @@
     "ex": "Get to the slot for a better shot.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "neutral zone",
@@ -526,16 +1379,18 @@
     "ex": "They clogged the neutral zone to slow us down.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "short-handed",
     "pos": "adjective",
-    "def": "Playing with fewer skaters because of a penalty.",
+    "def": "Playing with fewer skaters because someone on your team has a penalty.",
     "ex": "We scored a short-handed goal.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "penalty kill",
@@ -544,16 +1399,18 @@
     "ex": "Our penalty kill has not given up a goal in five games.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "odd-man rush",
     "pos": "noun",
-    "def": "An attack where the attackers outnumber the defenders.",
+    "def": "An attack where there are more attackers than defenders.",
     "ex": "A quick pass started a three-on-two odd-man rush.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "line change",
@@ -562,25 +1419,28 @@
     "ex": "They scored during a sloppy line change.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "pinch",
     "pos": "verb",
     "def": "Of a defender, to move in from the blue line to keep the puck in the zone.",
-    "ex": "The defenceman pinched and kept the play alive.",
+    "ex": "The defender decided to pinch and kept the play alive.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 5
    },
    {
     "w": "top shelf",
     "pos": "noun",
-    "def": "The upper part of the net, just under the crossbar.",
+    "def": "The upper part of the net, just under the crossbar (the top bar).",
     "ex": "He snapped the puck top shelf.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "crossbar",
@@ -589,16 +1449,18 @@
     "ex": "Her shot clanged off the crossbar.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "dangle",
     "pos": "verb",
     "def": "To handle the puck with quick, tricky stickwork.",
-    "ex": "He dangled through two defenders.",
+    "ex": "He can dangle through two defenders at once.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
    },
    {
     "w": "empty-netter",
@@ -607,7 +1469,108 @@
     "ex": "An empty-netter sealed the win.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "farm team",
+    "pos": "noun",
+    "def": "A lower team where a club trains players who may move up later.",
+    "ex": "He spent two years on the farm team before he got his chance.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "expansion team",
+    "pos": "noun",
+    "def": "A brand-new team added to a league.",
+    "ex": "The expansion team lost most of its games in the first year.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "sudden death",
+    "pos": "noun",
+    "def": "Extra time in which the first goal ends the game.",
+    "ex": "The game went to sudden death, and one shot decided it.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "cycle",
+    "pos": "verb",
+    "def": "To keep passing the puck around in the corners to tire out the defenders.",
+    "ex": "We cycle the puck until their legs give out.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "draft",
+    "pos": "noun",
+    "def": "The yearly event at which teams take turns choosing young players.",
+    "ex": "She was picked fourth in the draft.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "plus-minus",
+    "pos": "noun",
+    "def": "A number that shows whether a team scored more or fewer goals than it let in while a player was on the ice.",
+    "ex": "His plus-minus was the best on the team, though he hardly ever scored.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "free agent",
+    "pos": "noun",
+    "def": "A player with no contract, who may sign with any team.",
+    "ex": "In July he became a free agent and moved to Winnipeg.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "arbitration",
+    "pos": "noun",
+    "def": "A way to settle a pay quarrel: a neutral person hears both sides and decides.",
+    "ex": "The club and the goalie went to arbitration over his salary.",
+    "say": "ar-bih-TRAY-shun",
+    "note": "",
+    "themes": [],
+    "g": 9
+   },
+   {
+    "w": "salary cap",
+    "pos": "noun",
+    "def": "A limit on how much a team may spend on its players' pay.",
+    "ex": "They had to trade a star to stay under the salary cap.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 10
+   },
+   {
+    "w": "lockout",
+    "pos": "noun",
+    "def": "A stop in work that owners force during a fight over a contract.",
+    "ex": "A lockout wiped out the whole season of 2004-05.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 10
    }
   ],
   "treasure": [
@@ -621,7 +1584,8 @@
     "themes": [
      "Canadian words",
      "games"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "rover",
@@ -632,7 +1596,8 @@
     "note": "Early hockey was seven-a-side; the rover position was later dropped.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "bandy",
@@ -644,52 +1609,57 @@
     "themes": [
      "games",
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Stanley Cup",
     "pos": "noun",
-    "def": "The trophy won by the top team in professional hockey.",
+    "def": "The big silver trophy won by the best team in the National Hockey League.",
     "ex": "The whole city cheered when their team lifted the Stanley Cup.",
     "say": "",
-    "note": "Lord Stanley, Governor General of Canada, bought the cup in 1892 for Canada's best amateur team.",
+    "note": "Lord Stanley, who stood in for the Queen as Governor General of Canada, bought the cup in 1892.",
     "themes": [
      "Canadian words",
      "history"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Original Six",
     "pos": "noun",
-    "def": "The six teams that made up the NHL from 1942 to 1967.",
+    "def": "The six teams that made up the National Hockey League from 1942 to 1967.",
     "ex": "Montreal and Toronto were two of the Original Six.",
     "say": "",
     "note": "The six were Montreal, Toronto, Boston, Chicago, Detroit and New York.",
     "themes": [
      "history"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "Zamboni",
     "pos": "noun",
-    "def": "A brand of ice resurfacer, often used for any such machine.",
+    "def": "The best-known make of ice resurfacer (a machine that makes the ice smooth). Many people call every such machine a Zamboni.",
     "ex": "Kids waved at the Zamboni driver between periods.",
     "say": "zam-BOH-nee",
     "note": "Named for Frank Zamboni, who built the first one in California in 1949.",
     "themes": [
      "machines"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "rink rat",
     "pos": "noun",
-    "def": "A young person who helps out at a rink, often in return for free ice time.",
+    "def": "A young person who helps out at a rink, often to get free ice time.",
     "ex": "As a rink rat, Jamie shovelled snow off the outdoor ice.",
     "say": "",
     "note": "",
     "themes": [
      "Canadian words"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "barn",
@@ -698,7 +1668,8 @@
     "ex": "The old barn was cold, but the fans were loud.",
     "say": "",
     "note": "",
-    "themes": []
+    "themes": [],
+    "g": 3
    },
    {
     "w": "biscuit",
@@ -709,7 +1680,8 @@
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sin bin",
@@ -720,29 +1692,32 @@
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "light the lamp",
     "pos": "phrase",
     "def": "To score a goal, which turns on the red goal light.",
-    "ex": "She lit the lamp twice in the first period.",
+    "ex": "She can light the lamp from almost anywhere on the ice.",
     "say": "",
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "apple",
     "pos": "noun",
     "def": "A slang word for an assist.",
-    "ex": "He picked up two apples tonight.",
+    "ex": "His pass for the last goal gave him another apple.",
     "say": "",
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "tape-to-tape",
@@ -753,19 +1728,21 @@
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chirp",
     "pos": "verb",
-    "def": "To tease an opponent with words during a game.",
-    "ex": "The players chirped each other but shook hands after.",
+    "def": "To tease a player on the other team with words during a game.",
+    "ex": "They chirp each other all game but shake hands after.",
     "say": "",
     "note": "",
     "themes": [
      "slang",
      "Canadian words"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "celly",
@@ -776,7 +1753,8 @@
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gongshow",
@@ -788,7 +1766,8 @@
     "themes": [
      "slang",
      "Canadian words"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "pond hockey",
@@ -800,7 +1779,8 @@
     "themes": [
      "Canadian words",
      "winter"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "coast to coast",
@@ -811,18 +1791,220 @@
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bar down",
     "pos": "phrase",
-    "def": "A shot that hits the underside of the crossbar and drops into the net.",
+    "def": "A shot that hits the underside of the crossbar (the top bar of the net) and drops in.",
     "ex": "Bar down! Did you hear that ping?",
     "say": "",
     "note": "",
     "themes": [
      "slang"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "Clarkson Cup",
+    "pos": "noun",
+    "def": "A trophy that Canada's best women's team won from 2006 to 2019.",
+    "ex": "The team danced on the ice with the Clarkson Cup.",
+    "say": "",
+    "note": "Named for Adrienne Clarkson, who was Governor General of Canada.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "Walter Cup",
+    "pos": "noun",
+    "def": "The trophy for the best team in the Professional Women's Hockey League.",
+    "ex": "She dreams of lifting the Walter Cup one day.",
+    "say": "",
+    "note": "First won in 2024.",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "playoff beard",
+    "pos": "noun",
+    "def": "A beard that a player does not shave until the team is out of the playoffs.",
+    "ex": "His playoff beard was so bushy that his baby did not know him.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "twig",
+    "pos": "noun",
+    "def": "A slang word for a hockey stick.",
+    "ex": "I snapped my twig on that last shot.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "bucket",
+    "pos": "noun",
+    "def": "A slang word for a helmet.",
+    "ex": "Buckle up your bucket before you go on.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "he shoots, he scores",
+    "pos": "phrase",
+    "def": "The famous call of an announcer when a goal goes in.",
+    "ex": "\"He shoots, he scores!\" shouted the voice on the radio.",
+    "say": "",
+    "note": "Made famous by Foster Hewitt, who described hockey games on Canadian radio for many years.",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "spin-o-rama",
+    "pos": "noun",
+    "def": "A full, fast turn with the puck to get away from a defender.",
+    "ex": "His spin-o-rama left the defender facing the wrong way.",
+    "say": "spin-uh-RAM-uh",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "garbage goal",
+    "pos": "noun",
+    "def": "An untidy goal from close in, often off a rebound or a scramble.",
+    "ex": "A garbage goal counts just as much as a pretty one.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "stand on your head",
+    "pos": "phrase",
+    "def": "Of a goalie, to play so well that almost nothing gets in.",
+    "ex": "\"You will have to stand on your head tonight,\" the coach told the goalie.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "octopus toss",
+    "pos": "noun",
+    "def": "The habit of Detroit fans of throwing an octopus onto the ice during the playoffs.",
+    "ex": "The octopus toss made a slippery mess at the blue line.",
+    "say": "",
+    "note": "It began in 1952. An octopus has eight arms, and a team then needed eight wins to take the Stanley Cup.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "Habs",
+    "pos": "noun",
+    "def": "A nickname for the Montreal Canadiens.",
+    "ex": "My uncle has cheered for the Habs for fifty years.",
+    "say": "",
+    "note": "Short for habitants, the French word for the early farmers of Quebec.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "barnburner",
+    "pos": "noun",
+    "def": "A very exciting game, often with many goals.",
+    "ex": "The final was a barnburner that ended seven to six.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "snipe",
+    "pos": "verb",
+    "def": "To score with a hard shot aimed at a small gap.",
+    "ex": "She can snipe from anywhere near the circles.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "hot stove",
+    "pos": "noun",
+    "def": "Friendly talk about hockey, away from the ice.",
+    "ex": "After supper the uncles began their hot stove about next year's team.",
+    "say": "",
+    "note": "From fans who sat around the stove in winter to talk about sports.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "rag the puck",
+    "pos": "phrase",
+    "def": "To hold on to the puck just to use up time.",
+    "ex": "We were ahead by a goal, so we tried to rag the puck.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "grinder",
+    "pos": "noun",
+    "def": "A player who scores little but works very hard along the boards.",
+    "ex": "Every winning team needs a grinder or two.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "enforcer",
+    "pos": "noun",
+    "def": "A hockey player whose main job is to fight and to protect teammates.",
+    "ex": "The enforcer spent more time in the penalty box than on the ice.",
+    "say": "en-FOR-ser",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "goon",
+    "pos": "noun",
+    "def": "A scornful name for a player who is there only to fight or hurt others.",
+    "ex": "Fans called him a goon, but he hated that part of the job.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "donnybrook",
+    "pos": "noun",
+    "def": "A wild fight in which almost everybody joins in.",
+    "ex": "One late hit turned the game into a donnybrook.",
+    "say": "DON-ee-bruuk",
+    "note": "From Donnybrook Fair in Dublin, which was famous for its brawls.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "Gordie Howe hat trick",
+    "pos": "noun",
+    "def": "A goal, an assist and a fight by one player in one game.",
+    "ex": "He finished the night with a Gordie Howe hat trick and a black eye.",
+    "say": "",
+    "note": "Named for Gordie Howe, though he did it only twice himself.",
+    "themes": [],
+    "g": 6
    }
   ]
  },
@@ -832,7 +2014,10 @@
   "Dictionary of Canadianisms on Historical Principles (DCHP-2)",
   "Hockey Canada rule book glossary",
   "Hockey Hall of Fame (Stanley Cup history)",
-  "Wikipedia (fact checks: Zamboni, Original Six, rover, bandy)"
+  "Wikipedia (fact checks: Zamboni, Original Six, rover, bandy)",
+  "American Heritage Dictionary (read on Wordnik: poke check, spin-o-rama, stickhandle, broomball, donnybrook)",
+  "Wikipedia (fact checks: ringette, para ice hockey, broomball, playoff beard, Legend of the Octopus, Foster Hewitt, Gordie Howe hat trick, Clarkson Cup, Walter Cup, enforcer, checking, neutral zone trap)",
+  "Several hockey glossaries (Chicago Wolves, Hockey Answered, Hockey Finder) for slang"
  ],
- "notes": "No Phrontistery glossary covers hockey, so overlap is 0. Fighting words left out and logged (enforcer, goon, Gordie Howe hat trick, donnybrook); bender and butt-ending logged as R. Treasure tier here is hockey slang and history rather than old dictionary words: slang terms are confirmed in current dictionaries and hockey glossaries, not Webster 1913."
+ "notes": "No Phrontistery glossary covers hockey, so overlap is 0. Treasure tier here is hockey slang and history rather than old dictionary words. 27 December 2026: every word has a grade (g) by its meaning, and the list was doubled. The words about fighting (enforcer, goon, donnybrook, Gordie Howe hat trick) are back as Probably Not for the Classroom. Still left out: bender and butt-ending (rude in modern use)."
 }
