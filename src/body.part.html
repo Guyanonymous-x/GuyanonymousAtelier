@@ -29,7 +29,7 @@
       <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the buttons for saving, colouring, making and undoing, and the language">
         <span aria-hidden="true">🛠</span> <span>Tools</span>
       </button>
-      <button id="store-btn" type="button" class="brass-btn door-btn" title="What the atelier keeps in this browser, and clearing it">
+      <button id="store-btn" type="button" class="brass-btn door-btn" title="What the app keeps, saving to a folder, and clearing">
         <span aria-hidden="true">🗄</span> <span>Stored here</span>
       </button>
       <button id="screen-btn" type="button" class="brass-btn door-btn" aria-pressed="false" title="Open what is on screen in a window of its own, with nothing else in it, to drag to a projector or a second screen (it follows this window live)">
@@ -48,7 +48,7 @@
             <input id="fav-import-file" type="file" accept=".json,application/json" class="hidden" aria-label="Favourites file to import">
           </div>
           <div id="fav-list" class="fav-list"></div>
-          <p class="fav-note">Favourites are kept in this browser. Export them to keep a copy or to move them to another computer.</p>
+          <p class="fav-note">The app forgets favourites when you close it, unless you choose otherwise under “Stored here”. Export them to keep a copy or to move them to another computer.</p>
         </div>
       </div>
       <button id="door-btn" type="button" class="brass-btn door-btn" title="Choose a door: I teach, I make art, Paper, Templates, and more, or Everything">
@@ -664,17 +664,40 @@
     </div>
     <button id="notice-ok" type="button" class="brass-btn notice-ok">I have read this, and I understand and agree</button>
   </div>
+  <!-- V11.5: the second notice: what the app forgets, and why (notice.js) -->
+  <div id="notice-store" class="door-home-card notice-card hidden">
+    <h2 id="notice-store-title">Your privacy: what this app forgets</h2>
+    <div id="notice-store-text" class="notice-text">
+      <p>You may type private details here: names of students, medicines, addresses, notes. So that nobody else can read them later, <b>this app forgets everything when you close or reload it.</b></p>
+      <ul>
+        <li><b>To keep your work,</b> <span>save it to a file, or choose a folder on your computer. Each page has boxes to tick: save this page, or save its whole section. Anyone who can open the folder can read what is in it.</span></li>
+        <li><b>You can turn this off.</b> <span>Then this browser saves some of what you type automatically, and finds it again next time. That is a privacy risk: everyone who uses this browser on this computer can read it. Do it only on a computer that nobody else uses.</span></li>
+        <li><b>What the app cannot control:</b> <span>files, PDFs and printouts that you make, and traces that the browser or the computer may keep.</span></li>
+      </ul>
+      <label id="notice-forget-row" class="store-forget notice-forget"><input id="notice-forget" type="checkbox" checked> <span><b>Forget everything when I close the app</b></span></label>
+      <div id="notice-folder"></div>
+      <p>What you type, what you save and who can read it are your decision and your responsibility.</p>
+    </div>
+    <button id="notice-store-ok" type="button" class="brass-btn notice-ok">I have read this, and I understand and agree</button>
+    <div id="notice-old" class="notice-old hidden">
+      <p>This browser still has things saved from an earlier visit. What should happen to them?</p>
+      <button id="notice-old-forget" type="button" class="brass-btn notice-ok">I understand and agree. Delete them from this browser</button>
+      <button id="notice-old-keep" type="button" class="brass-btn notice-ok">I understand the risk and agree. Keep them, and go on saving</button>
+      <p class="door-home-note">If you delete them, they stay open until you close the app. You can still save them to a file until then.</p>
+    </div>
+  </div>
 </div>
 
 <!-- V8: the home page with the four doors (v80.js) -->
 <div id="store-home" class="door-home hidden" role="dialog" aria-modal="true" aria-labelledby="store-home-title">
   <div class="door-home-card store-card">
     <button id="store-close" type="button" class="brass-btn door-home-close" aria-label="Close">✕</button>
-    <h2 id="store-home-title">Stored in this browser</h2>
-    <p class="door-home-intro">The atelier keeps these in this browser only, on this computer. Nothing is sent anywhere. Files you saved are never touched.</p>
+    <h2 id="store-home-title">Stored here</h2>
+    <p class="door-home-intro">This is what the app holds now, on this computer only. Nothing is sent anywhere. Files you saved are never touched.</p>
     <div id="store-list" class="store-list"></div>
-    <label class="store-forget"><input id="store-forget" type="checkbox"> <span><b>Forget everything when I close the window</b><br><span id="store-forget-state" class="store-forget-state"></span></span></label>
-    <p class="door-home-note">Good for a shared classroom computer: everything works while the window is open, and the browser forgets it all when the window closes.</p>
+    <label class="store-forget"><input id="store-forget" type="checkbox"> <span><b>Forget everything when I close the app</b><br><span id="store-forget-state" class="store-forget-state"></span></span></label>
+    <p class="door-home-note">Switched on, what you type is only in the computer’s memory while the app is open. Files, PDFs and printouts that you make are not forgotten.</p>
+    <div id="store-folder" class="store-folder"></div>
     <div class="store-foot"><button id="store-clear-all" type="button" class="brass-btn store-clear-all">Clear everything</button></div>
   </div>
 </div>

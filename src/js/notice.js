@@ -1,6 +1,8 @@
     /* V10 (Dave, 22 December 2026): each time the atelier opens, the person using it accepts a notice first: there may be mistakes,
      * check every page, above all health and the French and Spanish words. The window is in body.part.html, on screen from the start.
-     * It cannot be closed in any other way, and nothing behind it can be reached until then. It is not remembered. */
+     * It cannot be closed in any other way, and nothing behind it can be reached until then. It is not remembered.
+     * V11.5 (Dave: "like the waver they have to check on opening, this should be another waver/instruction about that feature and why"):
+     * a second one says that the app forgets everything when it closes, and what it means to turn that off. */
     (() => {
       const box = document.getElementById('notice'), ok = document.getElementById('notice-ok'), langs = document.getElementById('notice-lang');
       if (!box || !ok || !document.body || !document.body.children) return;
@@ -18,11 +20,23 @@
         });
       };
       chips();
+      const by = id => document.getElementById(id), second = by('notice-store');
       ok.addEventListener('click', () => {
+        if (!second) return leave();
+        ok.closest('.notice-card').remove(); second.classList.remove('hidden'); second.prepend(langs);
+        box.setAttribute('aria-labelledby', 'notice-store-title'); box.setAttribute('aria-describedby', 'notice-store-text'); box.scrollTop = 0;
+        by('notice-forget').checked = STORE_FORGET; by('notice-forget-row').classList.toggle('hidden', STORE_OLD); by('notice-store-ok').classList.toggle('hidden', STORE_OLD); by('notice-old').classList.toggle('hidden', !STORE_OLD);
+        const choose = on => { storeSetForget(on); leave(); };
+        by('notice-store-ok').addEventListener('click', () => choose(by('notice-forget').checked));
+        by('notice-old-forget').addEventListener('click', () => choose(true)); by('notice-old-keep').addEventListener('click', () => choose(false));
+        if (FOLDER) FOLDER.showNotice(by('notice-folder'));
+        by('notice-store-title').tabIndex = -1; by('notice-store-title').focus({ preventScroll: true });
+      });
+      const leave = () => {
         keys.forEach(k => window.removeEventListener(k, hush, true));
         behind.forEach(x => { x.inert = false; });
         box.remove();
         (document.querySelector('#door-home:not(.hidden) .door-card') || document.getElementById('lib-search') || document.getElementById('door-btn'))?.focus?.({ preventScroll: true });
-      });
+      };
       ok.focus({ preventScroll: true });
     })();

@@ -127,6 +127,9 @@ if (!only || only === 'library') {
   const notice = (/<div id="notice"[\s\S]*?<button id="notice-ok"[^>]*>([^<]*)</.exec(html) || [])[0] || '';
   need('notice', /role="dialog" aria-modal="true"/.test(notice) && !/class="[^"]*\bhidden\b/.test(notice.slice(0, 120)), 'the opening notice is missing or hidden');
   ['mistakes', 'medical advice', 'emergency', 'French and Spanish', 'no warranty', 'not responsible'].forEach(word => need('notice', notice.includes(word), `the opening notice no longer says “${word}”`));
+  const second = (/<div id="notice-store"[\s\S]*?<\/div>\s*<button id="notice-store-ok"/.exec(html) || [])[0] || '';
+  ['forgets everything', 'privacy risk', 'choose a folder', 'your responsibility', 'cannot control'].forEach(word => need('second notice', second.includes(word), `the second notice no longer says “${word}”`));
+  need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
   need('shelves', count.shelves === 4 && count.sections === 17, `${count.shelves} shelves and ${count.sections} sections`);

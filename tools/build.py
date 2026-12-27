@@ -125,6 +125,7 @@ JS_ORDER = [
     'screen.js', 'notes.js',
     'paper-ui.js', 'sheet-web.js',
     'library-ui.js',
+    'folder.js',  # V11.5: saving by itself to a folder the person chooses, page by page or section by section
     'notice.js',  # V10: the notice to accept at each opening
     'loop.js',
     'ui.js',

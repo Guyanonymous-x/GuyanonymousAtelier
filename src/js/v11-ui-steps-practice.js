@@ -420,7 +420,7 @@
             if (open) row.append(button('Save changes', 'Writes what is on screen over the one that is open', () => { const one = praSave(name.value || open.name, open.id); showToast(one ? I18N.T('Kept as “{1}”.', one.name) : full); show(); }));
             body.append(el('p', 'text-amber-100/85', 'Keep the strokes on screen under a name, to go on with them later.'), row);
           } else body.append(el('p', 'text-amber-100/85', 'Draw something with the compass and the ruler first. Then you can keep it here under a name.'));
-          if (list.length) body.append(el('p', 'text-xs text-amber-100/70', 'Kept in this browser, on this computer only. Opening one replaces the strokes on screen.'));
+          if (list.length) body.append(el('p', 'text-xs text-amber-100/70', 'The app forgets these when you close it, unless you choose otherwise under “Stored here”. Opening one replaces the strokes on screen.'));
           const rows = el('div', 'pra-list'); body.append(rows);
           list.slice().reverse().forEach(one => {
             const item = el('div', 'pra-item'), cv = el('canvas'), words = el('div', 'flex-1 min-w-0'), title = el('b', '', one.name), strokes = praUnpack(one.strokes); title.dataset.notr = '';

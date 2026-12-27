@@ -147,7 +147,7 @@
             row.innerHTML = radioRow('mku-paper', [['a4', 'A4'], ['letter', 'US Letter']], ctx.paper().key); row.insertBefore(head, row.firstChild);
             row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Paper');
             row.addEventListener('change', e => { MAKE_UI.paper = e.target.value; try { localStorage.setItem('atelier-paper-size', MAKE_UI.paper); } catch (err) { /* ignore */ } if (paperFn) paperFn(ctx.paper()); });
-            ctlTip(row, 'The paper in your printer. It is remembered for the next time.', head);
+            ctlTip(row, 'The paper in your printer.', head);
             side.appendChild(row);
           };
           return ctx;

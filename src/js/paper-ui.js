@@ -197,6 +197,7 @@
         host.appendChild(b);
       }
       host.appendChild(favPanelRow(tpl));
+      if (FOLDER) host.appendChild(FOLDER.pageRow(tpl));
       group(`No. ${tpl.n}: ${tpl.name}`, tpl.params, true, I18N.mark(TX('No. {1}: {2}', tpl.n, TX(tpl.name))));
       COMMON_GROUPS.forEach(([title, keys]) => group(title, keys.map(k => COMMON_PARAMS.find(p => p.k === k)).filter(Boolean), false));
       const twins = twinPanel(tpl); if (twins) host.appendChild(twins);

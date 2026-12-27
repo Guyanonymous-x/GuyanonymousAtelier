@@ -147,7 +147,7 @@
         if (p.dyn) {
           const b = document.createElement('button'); b.type = 'button'; b.className = 'brass-btn px-2 py-0.5 rounded text-[11px] mt-1';
           b.textContent = p.dyn === 'names' ? 'My class lists…' : 'My word lists…';
-          b.title = p.dyn === 'names' ? 'Type, save, load and choose class lists. They stay in this browser.' : 'Type, save, load and choose your own word and spelling lists.';
+          b.title = p.dyn === 'names' ? 'Type, save, load and choose class lists. They stay on this computer.' : 'Type, save, load and choose your own word and spelling lists.';
           b.addEventListener('click', () => openListsDialog(p.dyn, { kind: p.dyn, k: p.k }));
           w.appendChild(b);
         }

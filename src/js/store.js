@@ -1,31 +1,54 @@
     /**
-     * V8.1: what the atelier keeps in this browser (Dave: "Is there a button in the app ... to clear your settings etc?
-     * or a switch to never store in the browser after you close the window?"). This file comes first in the build, so
-     * that with "Forget everything when I close the window" switched on, every later file that keeps something in
-     * localStorage keeps it in sessionStorage instead: it lasts while the window is open (and through a reload) and
-     * the browser forgets it when the window closes. Only the switch itself stays in localStorage.
+     * What the atelier keeps in this browser.
+     * V8.1 (Dave: "Is there a button in the app ... to clear your settings etc? or a switch to never store in the browser after you
+     * close the window?"). V11.5 (Dave: "it should be a switch that's on by default"): the atelier forgets everything when it is closed,
+     * unless the switch is off. This file comes first in the build: every later file that uses localStorage gets the store made here.
+     * Switch on: a store in the computer's memory only. (Not sessionStorage: the browser writes that to its files, and what was typed
+     * could still be read there after closing.) Switch off: the browser's own store. Only the switch itself is always kept there.
      */
     const STORE_FORGET_KEY = 'atelier-forget-on-close';
     const REAL_STORE = (() => { try { return window.localStorage; } catch (e) { return null; } })();
-    const STORE_FORGET = (() => { try { return !!REAL_STORE && REAL_STORE.getItem(STORE_FORGET_KEY) === '1'; } catch (e) { return false; } })();
+    const STORE_CHOICE = (() => { try { return REAL_STORE ? REAL_STORE.getItem(STORE_FORGET_KEY) : null; } catch (e) { return null; } })();
+    let STORE_FORGET = STORE_CHOICE !== '0';
     // the atelier's own keys in a store (the switch left out)
     function storeKeys(st) {
       const out = [];
       try { for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && k.indexOf('atelier-') === 0 && k !== STORE_FORGET_KEY) out.push(k); } } catch (e) { /* blocked */ }
       return out;
     }
+    const MEM_STORE = (() => {
+      const kept = new Map();
+      return { get length() { return kept.size; }, key: i => [...kept.keys()][i] ?? null, getItem: k => (kept.has(String(k)) ? kept.get(String(k)) : null), setItem(k, v) { kept.set(String(k), String(v)); }, removeItem(k) { kept.delete(String(k)); }, clear() { kept.clear(); } };
+    })();
+    function storeMove(from, to) { storeKeys(from).forEach(k => to.setItem(k, from.getItem(k))); storeWipe(from); }
+    function storeWipe(st) { storeKeys(st).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } }); }
+    // Kept by an earlier version, and the person has not chosen yet: it is open in this visit, and stays in the browser until they choose (notice.js)
+    let STORE_OLD = false;
+    let FOLDER = null;           // the folder the person chose for saving, made in folder.js
+    let STORE_CHANGED = false;   // something the person made was changed in this visit (lists, notes, favourites...)
     let STORE_SHIMMED = false;
-    if (STORE_FORGET) {
-      try {
-        const ss = window.sessionStorage;
-        Object.defineProperty(window, 'localStorage', { configurable: true, get: () => ss });
-        STORE_SHIMMED = window.localStorage === ss;
-      } catch (e) { /* the browser would not let the store be swapped */ }
-      // where it could not be swapped, what was kept is wiped when the window closes
-      if (!STORE_SHIMMED && REAL_STORE) window.addEventListener('pagehide', ev => { if (!ev.persisted) storeKeys(REAL_STORE).forEach(k => { try { REAL_STORE.removeItem(k); } catch (e) { /* ignore */ } }); });
+    try {
+      const now = () => (STORE_FORGET || !REAL_STORE ? MEM_STORE : REAL_STORE);
+      const store = {
+        get length() { return now().length; }, key: i => now().key(i), getItem: k => now().getItem(k), clear() { now().clear(); },
+        setItem(k, v) { const was = now().getItem(k); now().setItem(k, v); if (was !== String(v)) storeTouched(String(k)); },
+        removeItem(k) { const was = now().getItem(k); now().removeItem(k); if (was !== null) storeTouched(String(k)); }
+      };
+      Object.defineProperty(window, 'localStorage', { configurable: true, get: () => store });
+      STORE_SHIMMED = window.localStorage === store;
+    } catch (e) { /* the browser would not let the store be swapped */ }
+    if (STORE_FORGET && REAL_STORE) {
+      // earlier versions put it in the session store when the switch was on
+      try { if (STORE_SHIMMED && STORE_CHOICE === '1') storeMove(window.sessionStorage, MEM_STORE); } catch (e) { /* ignore */ }
+      if (STORE_CHOICE === null) STORE_OLD = storeKeys(REAL_STORE).length > 0;
+      if (STORE_OLD && STORE_SHIMMED) storeKeys(REAL_STORE).forEach(k => MEM_STORE.setItem(k, REAL_STORE.getItem(k)));
     }
+    // where the store could not be swapped, what was kept is wiped when the window closes
+    if (!STORE_SHIMMED && REAL_STORE) window.addEventListener('pagehide', ev => { if (!ev.persisted && STORE_FORGET && !STORE_OLD) storeWipe(REAL_STORE); });
+    const STORE_MADE = /^atelier-(lists-v1|favourites|notes|notes-saved|palettes|constructions)$/;
+    function storeTouched(k) { if (STORE_MADE.test(k)) STORE_CHANGED = true; if (FOLDER) FOLDER.touch(); }
 
-    /* ---------------- the "Stored in this browser" window ---------------- */
+    /* ---------------- the "Stored here" window ---------------- */
     const STORE_KINDS = [
       { id: 'settings', name: 'Settings', desc: 'The settings of every template, plate, lesson and generator, the page you were on, and the paper size', keys: k => k === 'atelier-v3-autosave' || k === 'atelier-paper-size' },
       { id: 'lists', name: 'Class and word lists', desc: 'The lists you typed: they can hold students’ names', keys: k => k === 'atelier-lists-v1' },
@@ -33,7 +56,7 @@
       { id: 'notes', name: 'Notes', desc: 'The notes written and drawn on templates, and the notes saved under a name', keys: k => k === 'atelier-notes' || k === 'atelier-notes-saved' },
       { id: 'choices', name: 'Choices', desc: 'Your door, the grade and language chips, the menu language, large text, high contrast and where the notes toolbar sits', keys: k => /^atelier-(door|grades|teach-langs|lang|a11y-|notes-ui)/.test(k) }
     ];
-    function storeStores() { const out = []; try { if (window.localStorage) out.push(window.localStorage); } catch (e) { /* ignore */ } if (REAL_STORE && !out.includes(REAL_STORE)) out.push(REAL_STORE); return out; }
+    function storeStores() { return [STORE_SHIMMED && STORE_FORGET ? MEM_STORE : REAL_STORE].filter(Boolean); }
     function storeSize(kind) {
       let n = 0;
       storeStores().forEach(st => storeKeys(st).filter(kind.keys).forEach(k => { try { n += (k.length + (st.getItem(k) || '').length) * 2; } catch (e) { /* ignore */ } }));
@@ -42,22 +65,16 @@
     function storeSizeText(n) { return n ? (n < 1024 ? `${n} B` : (n < 1048576 ? `${I18N.num(Math.round(n / 102.4) / 10)} KB` : `${I18N.num(Math.round(n / 104857.6) / 10)} MB`)) : TX('nothing'); }
     function storeClear(test) { storeStores().forEach(st => storeKeys(st).filter(test).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } })); }
     // starts the atelier afresh after a clear, so nothing still in memory is written back
-    function storeRestart() { try { window.onbeforeunload = null; } catch (e) { /* ignore */ } location.reload(); }
+    function storeRestart() { STORE_CHANGED = false; if (FOLDER) FOLDER.leave(); location.reload(); }
+    // The switch, at once and without starting again: what is kept moves from the browser to the computer's memory, or back
     function storeSetForget(on) {
-      const ss = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
-      if (!REAL_STORE) { showToast('This browser keeps nothing for the atelier.'); return; }
       try {
-        if (on) {
-          // what is kept now moves to this window's memory: this visit goes on as it was, and it is gone when the window closes
-          if (ss) storeKeys(REAL_STORE).forEach(k => ss.setItem(k, REAL_STORE.getItem(k)));
-          storeKeys(REAL_STORE).forEach(k => REAL_STORE.removeItem(k));
-          REAL_STORE.setItem(STORE_FORGET_KEY, '1');
-        } else {
-          if (ss) storeKeys(ss).forEach(k => REAL_STORE.setItem(k, ss.getItem(k)));
-          REAL_STORE.removeItem(STORE_FORGET_KEY);
-        }
-      } catch (e) { showToast('The browser would not let the atelier change what it keeps.'); return; }
-      storeRestart();
+        if (STORE_SHIMMED && REAL_STORE && on !== STORE_FORGET) { if (on) { storeWipe(MEM_STORE); storeMove(REAL_STORE, MEM_STORE); } else { storeWipe(REAL_STORE); storeKeys(MEM_STORE).forEach(k => REAL_STORE.setItem(k, MEM_STORE.getItem(k))); } }
+        if (on && STORE_OLD && STORE_SHIMMED) storeWipe(REAL_STORE);
+        if (REAL_STORE) REAL_STORE.setItem(STORE_FORGET_KEY, on ? '1' : '0');
+      } catch (e) { showToast('The browser would not let the atelier change what it keeps.'); if (!on) return false; }
+      STORE_FORGET = on; STORE_OLD = false; if (!on) storeWipe(MEM_STORE);
+      renderStoreWindow(); return true;
     }
     function renderStoreWindow() {
       const list = document.getElementById('store-list'); if (!list) return;
@@ -70,16 +87,20 @@
         const p = document.createElement('p'); p.textContent = TX(kind.desc);
         txt.append(h, sz, p);
         const b = document.createElement('button'); b.type = 'button'; b.className = 'brass-btn store-clear'; b.textContent = TX('Clear');
-        b.disabled = !storeSize(kind);
+        b.disabled = !storeSize(kind); b.hidden = STORE_FORGET;   // with the switch on, clearing starts everything afresh: one button for all
         b.addEventListener('click', () => {
           if (!window.confirm(TX('Clear “{1}” from this browser? This cannot be undone. Files you saved are not touched. The atelier then starts afresh.', TX(kind.name)))) return;
           storeClear(kind.keys); storeRestart();
         });
+        const tick = FOLDER && FOLDER.kindTick(kind.id); if (tick) txt.append(tick);
         row.append(txt, b); list.appendChild(row);
       });
       const sw = document.getElementById('store-forget'); if (sw) sw.checked = STORE_FORGET;
       const st = document.getElementById('store-forget-state');
-      if (st) st.textContent = STORE_FORGET ? TX('On: this window keeps everything only until it is closed.') : TX('Off: the atelier remembers everything in this browser until you clear it.');
+      if (st) st.textContent = STORE_FORGET ? TX('On: everything is forgotten when you close or reload the app.') : TX('Off: this browser saves what you type automatically. Everyone who uses it on this computer can read it.');
+      const b = document.getElementById('store-btn');
+      if (b) { b.classList.toggle('active', !STORE_FORGET); b.title = TX(STORE_FORGET ? 'What the app keeps, saving to a folder, and clearing' : 'This browser saves what you type automatically. Click to see it, clear it or stop it.'); }
+      if (FOLDER) FOLDER.showWindow();
     }
     function openStoreWindow() {
       const box = document.getElementById('store-home'); if (!box) return;
@@ -94,8 +115,8 @@
       document.getElementById('store-home')?.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); closeStoreWindow(); } });
       document.getElementById('store-forget')?.addEventListener('change', e => {
         const on = e.target.checked;
-        const msg = on ? 'Forget everything when this window closes? What the atelier keeps now stays for this visit only. The atelier then starts again, as it is now.'
-          : 'Remember again in this browser? What you have done in this visit is kept from now on. The atelier then starts again, as it is now.';
+        const msg = on ? 'Forget everything when you close the app? What this browser saved is deleted from it now. It stays open until you close the app.'
+          : 'Let this browser save what you type automatically? Everyone who uses this browser on this computer can then read it.';
         if (!window.confirm(TX(msg))) { e.target.checked = !on; return; }
         storeSetForget(on);
       });
@@ -103,6 +124,5 @@
         if (!window.confirm(TX('Clear everything the atelier keeps in this browser: settings, lists, favourites, notes and choices? This cannot be undone. Files you saved are not touched. The atelier then starts afresh.'))) return;
         storeClear(() => true); storeRestart();
       });
-      const b = document.getElementById('store-btn');
-      if (b && STORE_FORGET) { b.classList.add('active'); b.title = TX('This window forgets everything when it closes. Click to see what is kept.'); }
+      renderStoreWindow(); I18N.onChange(renderStoreWindow);
     }

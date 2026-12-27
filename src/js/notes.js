@@ -28,9 +28,12 @@
     ];
     let NOTES = {};          // { templateId: { pageIndex: [item, ...] } }
     let NOTES_SAVED = [];    // [{ id, tpl, name, saved, pages }]
-    try { const v = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}'); if (v && typeof v === 'object') NOTES = v; } catch (e) { NOTES = {}; }
-    try { const v = JSON.parse(localStorage.getItem(NOTES_SAVED_KEY) || '[]'); if (Array.isArray(v)) NOTES_SAVED = v; } catch (e) { NOTES_SAVED = []; }
-    if (upgradeNotes(NOTES, NOTES_SAVED)) { try { localStorage.setItem(NOTES_SAVED_KEY, JSON.stringify(NOTES_SAVED)); localStorage.setItem(NOTES_KEY, JSON.stringify(NOTES)); } catch (e) { /* kept for this visit */ } }
+    function loadNotes() {
+      try { const v = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}'); if (v && typeof v === 'object') NOTES = v; } catch (e) { NOTES = {}; }
+      try { const v = JSON.parse(localStorage.getItem(NOTES_SAVED_KEY) || '[]'); if (Array.isArray(v)) NOTES_SAVED = v; } catch (e) { NOTES_SAVED = []; }
+      if (upgradeNotes(NOTES, NOTES_SAVED)) { try { localStorage.setItem(NOTES_SAVED_KEY, JSON.stringify(NOTES_SAVED)); localStorage.setItem(NOTES_KEY, JSON.stringify(NOTES)); } catch (e) { /* kept for this visit */ } }
+    }
+    loadNotes();
     const NOTE_UI = { open: false, tool: 'pen', colour: 0, size: 1, fill: false, show: true, inSaves: true, editing: null, space: false, mini: false, pos: null, spos: null };
     // the toolbar's size and where it was dragged to (Dave: "they should be able to drag the notes tool widget around anywhere on
     // their screens too. and there should be a minimalist small version too ... so as to not block their view")

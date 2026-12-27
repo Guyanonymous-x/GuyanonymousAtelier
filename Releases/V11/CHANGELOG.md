@@ -2,10 +2,18 @@
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
+## Your privacy: the app now forgets what you type
+- The switch "Forget everything when I close the app" is now on from the start. Lists, notes, favourites, settings and your language are gone when you close or reload the app. Until now a browser kept them, and everyone who used it could read them.
+- With the switch on, what you type is only in the computer's memory. Earlier versions of this switch used a store that the browser wrote to its files.
+- A second notice at each opening says what the app forgets, why, how to keep your work, and what the risk is if you turn the switch off.
+- Did an earlier version save things in your browser? The notice asks once whether to delete them or keep them. Nothing is deleted before you choose.
+- New: save to a folder that you choose, automatically. Every sheet has two boxes: save this page, or save every page in its section. Under "Stored here" there is a box for lists, notes, favourites, palettes, constructions and settings. All boxes start empty. This works in Chrome and Edge on a computer. In other browsers, use "Save settings".
+- The browser asks before you close the app with typed work that is saved nowhere.
+
 ## The LGBTQ+ sheets are normal web pages on screen
 - Sheets 1159 to 1162 now work like 1163 and 1164: read, select and copy right away. They print as before.
 - Web addresses in the text, for example beside the help lines, open in a new browser tab. The number of another sheet opens that sheet.
-- Type in the blanks and tick the boxes right on the page. What you type is printed with the sheet and goes into the PDF. The app never saves it: when you close the app, it is gone. A note above the blanks says what a browser, a PDF or a printout may keep.
+- Type in the blanks and tick the boxes right on the page. What you type is printed with the sheet and goes into the PDF. When you close the app, it is gone, unless you choose to save the page to a folder. A note above the blanks says so.
 
 ## Corrected
 - Sheet 1163 on screen: a line in Spanish showed a piece of code after "Kids Help Phone", and the title "Jeunesse, J’écoute" was missing in French and Spanish.
