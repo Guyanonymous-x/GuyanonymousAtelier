@@ -3,7 +3,7 @@
  "title": "Mythical Creatures of the World",
  "shelf": "D",
  "inspiredBy": "our own",
- "intro": "Dragons, unicorns, mermaids and trolls are only the beginning! People all over the world have told stories about amazing creatures: a Japanese water imp who loves cucumbers, a Persian bird as big as a mountain, and a goblin from Quebec who braids horses' manes at night. Use them in your own stories.",
+ "intro": "Dragons, unicorns, mermaids and trolls are only the beginning! People all over the world have told stories about amazing creatures: a Japanese water imp who loves cucumbers, a Persian bird as big as a mountain, a squirrel who carries insults up and down a giant tree, and a goblin from Quebec who braids horses' manes at night. Use them in your own stories. Some of these beings belong to faiths and traditions that are alive today; their notes tell you so, and they deserve respect.",
  "tiers": {
   "starter": [
    {
@@ -16,7 +16,8 @@
     "themes": [
      "mythical creatures",
      "castles"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "unicorn",
@@ -28,7 +29,8 @@
     "themes": [
      "mythical creatures",
      "horses"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "mermaid",
@@ -40,7 +42,8 @@
     "themes": [
      "mythical creatures",
      "ocean"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "fairy",
@@ -51,7 +54,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "giant",
@@ -63,7 +67,8 @@
     "themes": [
      "mythical creatures",
      "big and small"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "troll",
@@ -74,7 +79,8 @@
     "note": "From Norse folklore.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "elf",
@@ -85,7 +91,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "goblin",
@@ -96,7 +103,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "ogre",
@@ -107,7 +115,8 @@
     "note": "From French.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "gnome",
@@ -119,7 +128,8 @@
     "themes": [
      "mythical creatures",
      "silent letters"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "pixie",
@@ -130,7 +140,8 @@
     "note": "From southwest England.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "monster",
@@ -141,7 +152,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sea serpent",
@@ -153,7 +165,8 @@
     "themes": [
      "mythical creatures",
      "ocean"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "leprechaun",
@@ -164,7 +177,8 @@
     "note": "From Irish folklore; often shown as a shoemaker.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "genie",
@@ -175,7 +189,8 @@
     "note": "From the Arabian Nights stories, translated into French in the early 1700s.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "Nessie",
@@ -187,7 +202,8 @@
     "themes": [
      "mythical creatures",
      "lakes"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "yeti",
@@ -199,7 +215,8 @@
     "themes": [
      "mythical creatures",
      "mountains"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "Pegasus",
@@ -212,7 +229,8 @@
      "mythical creatures",
      "horses",
      "Greek myths"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "phoenix",
@@ -224,7 +242,8 @@
     "themes": [
      "mythical creatures",
      "birds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "brownie",
@@ -236,7 +255,219 @@
     "themes": [
      "mythical creatures",
      "Canadian"
-    ]
+    ],
+    "g": 1
+   },
+   {
+    "w": "wizard",
+    "pos": "noun",
+    "def": "A man in stories who can do magic.",
+    "ex": "The wizard turned the frog into a cat.",
+    "say": "WIZ-erd",
+    "note": "From an old word for wise.",
+    "themes": [
+     "mythical creatures",
+     "magic"
+    ],
+    "g": 0
+   },
+   {
+    "w": "witch",
+    "pos": "noun",
+    "def": "A person in stories who can do magic, often shown with a pointed hat and a broom.",
+    "ex": "The kind witch gave the children soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "magic"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ghost",
+    "pos": "noun",
+    "def": "In stories, the spirit of a dead person, often shown as a white shape.",
+    "ex": "The ghost in the play was my brother in a sheet.",
+    "say": "GOHST",
+    "note": "The h was added by early printers who were used to Dutch spelling.",
+    "themes": [
+     "mythical creatures",
+     "silent letters"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tooth fairy",
+    "pos": "noun",
+    "def": "A fairy who takes the tooth from under your pillow and leaves a coin.",
+    "ex": "The tooth fairy came last night!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Sandman",
+    "pos": "noun",
+    "def": "A make-believe man who sprinkles sand in your eyes to help you sleep.",
+    "ex": "Close your eyes; the Sandman is coming.",
+    "say": "",
+    "note": "The sand is the dry crumbs in your eyes in the morning.",
+    "themes": [
+     "mythical creatures",
+     "night"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dwarf",
+    "pos": "noun",
+    "def": "In stories, a small, strong person with a beard who digs for gold and gems.",
+    "ex": "The dwarf hammered a crown out of gold.",
+    "say": "DWORF",
+    "note": "",
+    "themes": [
+     "mythical creatures"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Bigfoot",
+    "pos": "noun",
+    "def": "A huge, hairy creature that some people say walks in the forests of North America.",
+    "ex": "We made giant footprints and told Dad that Bigfoot had been there.",
+    "say": "",
+    "note": "Newspapers in California first used the name in 1958, for big tracks beside a road.",
+    "themes": [
+     "mythical creatures",
+     "forests"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Anansi",
+    "pos": "noun",
+    "def": "A clever spider who tricks bigger animals in stories from Ghana and the Caribbean.",
+    "ex": "Anansi tied up the snake by saying it was too short.",
+    "say": "uh-NAHN-see",
+    "note": "Anansi means spider in the Akan language. People taken from West Africa as slaves carried the stories across the sea.",
+    "themes": [
+     "mythical creatures",
+     "Africa",
+     "Caribbean"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Ratatoskr",
+    "pos": "noun",
+    "def": "A squirrel in Norse myths who runs up and down the world tree carrying insults.",
+    "ex": "Ratatoskr told the eagle what the dragon had said about him.",
+    "say": "RAH-tuh-tos-kur",
+    "note": "Norse means of the Vikings and their lands.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Heinzelmännchen",
+    "pos": "noun",
+    "def": "Little house elves of Cologne, Germany, who did everyone's work at night.",
+    "ex": "The Heinzelmännchen baked the bread while the baker slept.",
+    "say": "HYN-tsul-men-shen",
+    "note": "In the story they left for good when someone tried to see them.",
+    "themes": [
+     "mythical creatures",
+     "Germany"
+    ],
+    "g": 2
+   },
+   {
+    "w": "baku",
+    "pos": "noun",
+    "def": "A creature in Japanese stories that eats bad dreams.",
+    "ex": "She asked the baku to come and eat her nightmare.",
+    "say": "BAH-koo",
+    "note": "It has an elephant's trunk and a tiger's paws. Baku is also the Japanese word for tapir (a pig-like animal with a short trunk).",
+    "themes": [
+     "mythical creatures",
+     "Japan",
+     "night"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Nian",
+    "pos": "noun",
+    "def": "A beast in Chinese stories that is afraid of loud noise, fire and the colour red.",
+    "ex": "At New Year the children banged drums to scare away the Nian.",
+    "say": "nee-EN",
+    "note": "Nian also means year.",
+    "themes": [
+     "mythical creatures",
+     "China",
+     "New Year"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tanuki",
+    "pos": "noun",
+    "def": "A round-bellied, playful animal in Japanese stories that can change its shape.",
+    "ex": "The tanuki turned itself into a teapot.",
+    "say": "tah-NOO-kee",
+    "note": "A tanuki is also a real animal, the raccoon dog.",
+    "themes": [
+     "mythical creatures",
+     "Japan"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gremlin",
+    "pos": "noun",
+    "def": "A naughty little creature that is blamed when a machine will not work.",
+    "ex": "There must be a gremlin in our washing machine.",
+    "say": "GREM-lin",
+    "note": "Pilots of the British air force made up gremlins in the 1920s or so.",
+    "themes": [
+     "mythical creatures",
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bogeyman",
+    "pos": "noun",
+    "def": "A make-believe monster that adults once used to scare children into being good.",
+    "ex": "There is no bogeyman in the closet; it is only your coat.",
+    "say": "BOH-gee-man",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "night"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wild haggis",
+    "pos": "noun",
+    "def": "A joke animal of Scotland with legs longer on one side, for running around hills.",
+    "ex": "Our guide said that a wild haggis can only run in one direction.",
+    "say": "HAG-iss",
+    "note": "Real haggis is a Scottish dish of meat and oats.",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "Scotland"
+    ],
+    "g": 2
    }
   ],
   "stretch": [
@@ -250,7 +481,8 @@
     "themes": [
      "mythical creatures",
      "heraldry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "centaur",
@@ -262,7 +494,8 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "minotaur",
@@ -274,7 +507,8 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "cyclops",
@@ -286,19 +520,21 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hydra",
     "pos": "noun",
     "def": "A many-headed water serpent that grew new heads when one was cut off.",
-    "ex": "Defeating the hydra was one of Hercules's labours.",
+    "ex": "Defeating the hydra was one of the twelve hard jobs of Hercules.",
     "say": "HY-druh",
     "note": "Today a hydra problem is one that keeps coming back.",
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "kraken",
@@ -310,7 +546,8 @@
     "themes": [
      "mythical creatures",
      "ocean"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sphinx",
@@ -322,7 +559,8 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "selkie",
@@ -334,7 +572,8 @@
     "themes": [
      "mythical creatures",
      "ocean"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "kelpie",
@@ -346,7 +585,8 @@
     "themes": [
      "mythical creatures",
      "horses"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gargoyle",
@@ -358,7 +598,8 @@
     "themes": [
      "mythical creatures",
      "buildings"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hobgoblin",
@@ -369,7 +610,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "imp",
@@ -380,7 +622,8 @@
     "note": "Also used for a mischievous child.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "sprite",
@@ -391,7 +634,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "faun",
@@ -403,7 +647,8 @@
     "themes": [
      "mythical creatures",
      "Roman myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "gorgon",
@@ -415,24 +660,26 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "harpy",
     "pos": "noun",
     "def": "A monster with a woman's face and a bird's body and claws.",
-    "ex": "The harpies swooped down and snatched the food.",
+    "ex": "A harpy swooped down and snatched the food.",
     "say": "HAR-pee",
     "note": "From Greek for snatcher.",
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "Cerberus",
     "pos": "noun",
-    "def": "A three-headed dog that guarded the underworld in Greek myths.",
+    "def": "A three-headed dog that guarded the underworld (the land of the dead) in Greek myths.",
     "ex": "Orpheus played music to put Cerberus to sleep.",
     "say": "SER-ber-us",
     "note": "",
@@ -440,7 +687,8 @@
      "mythical creatures",
      "Greek myths",
      "dogs"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "roc",
@@ -452,7 +700,8 @@
     "themes": [
      "mythical creatures",
      "birds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "dryad",
@@ -464,7 +713,8 @@
     "themes": [
      "mythical creatures",
      "trees"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "will-o'-the-wisp",
@@ -476,7 +726,8 @@
     "themes": [
      "mythical creatures",
      "light"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "thunderbird",
@@ -487,7 +738,8 @@
     "note": "Sacred to many Indigenous peoples of the Pacific Coast, the Plains and the Great Lakes; tell its stories with respect.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "sasquatch",
@@ -498,7 +750,8 @@
     "note": "From sasq'ets in the Halq'emeylem language of the Sts'ailes people of British Columbia, for whom it is part of a living tradition.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "Ogopogo",
@@ -509,7 +762,8 @@
     "note": "The legend grew from stories of N'ha-a-itk, a lake being of the Syilx (Okanagan) people.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "werewolf",
@@ -520,7 +774,8 @@
     "note": "From Old English wer, man, and wolf.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "bunyip",
@@ -531,7 +786,8 @@
     "note": "The word comes from the Wemba-wemba language of Victoria, Australia.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "banshee",
@@ -542,21 +798,719 @@
     "note": "From Irish bean sí, woman of the fairy mound.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 5
+   },
+   {
+    "w": "alicorn",
+    "pos": "noun",
+    "def": "A unicorn's horn; today, also a unicorn with wings.",
+    "ex": "The alicorn glowed at the tip.",
+    "say": "AL-ih-korn",
+    "note": "From Italian. People once paid huge sums for alicorns that were really narwhal tusks (a narwhal is an Arctic whale).",
+    "themes": [
+     "mythical creatures",
+     "horses"
+    ],
+    "g": 2
+   },
+   {
+    "w": "merman",
+    "pos": "noun",
+    "def": "A sea creature that is half man and half fish.",
+    "ex": "The merman blew a horn made from a shell.",
+    "say": "MUR-man",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "ocean"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nymph",
+    "pos": "noun",
+    "def": "A nature spirit in Greek myths who looks like a young woman and lives in a stream, tree or hill.",
+    "ex": "The nymph of the spring filled his cup.",
+    "say": "NIMF",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "naiad",
+    "pos": "noun",
+    "def": "A water spirit of rivers and springs in Greek myths.",
+    "ex": "A naiad lived in every stream.",
+    "say": "NY-ad",
+    "note": "From Greek for to flow.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nereid",
+    "pos": "noun",
+    "def": "One of fifty sea spirits in Greek myths, all sisters, who helped sailors.",
+    "ex": "A nereid rode past on a dolphin.",
+    "say": "NEER-ee-id",
+    "note": "They are the daughters of Nereus, the old man of the sea.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "oread",
+    "pos": "noun",
+    "def": "A mountain spirit in Greek myths.",
+    "ex": "Echo was an oread who could only repeat what others said.",
+    "say": "OR-ee-ad",
+    "note": "Greek oros, mountain.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "mountains"
+    ],
+    "g": 3
+   },
+   {
+    "w": "triton",
+    "pos": "noun",
+    "def": "A sea being in Greek myths with a man's body and a fish's tail, who blows a shell like a trumpet.",
+    "ex": "A stone triton spouted water in the middle of the fountain.",
+    "say": "TRY-tun",
+    "note": "The first Triton was the son of the sea god Poseidon.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "titan",
+    "pos": "noun",
+    "def": "One of the giant gods who ruled before Zeus in Greek myths; now, anyone very big or powerful.",
+    "ex": "The titan Atlas had to hold up the sky.",
+    "say": "TY-tun",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "big and small"
+    ],
+    "g": 4
+   },
+   {
+    "w": "muse",
+    "pos": "noun",
+    "def": "One of nine sister goddesses in Greek myths who help people make songs, poems and other arts.",
+    "ex": "The poet asked the muse to help him begin.",
+    "say": "MYOOZ",
+    "note": "Music and museum both come from muse.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "siren",
+    "pos": "noun",
+    "def": "A creature in Greek myths, part woman and part bird, whose song drew sailors onto the rocks.",
+    "ex": "Odysseus had himself tied to the mast so he could hear the siren safely.",
+    "say": "SY-run",
+    "note": "That is why a loud warning horn is called a siren.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "ocean"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Argus",
+    "pos": "noun",
+    "def": "A giant in Greek myths with a hundred eyes.",
+    "ex": "Argus slept with only a few of his eyes closed.",
+    "say": "AR-gus",
+    "note": "In the story his eyes were put on the peacock's tail.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Talos",
+    "pos": "noun",
+    "def": "A man made of bronze who guarded the island of Crete in Greek myths.",
+    "ex": "Talos walked around the island three times a day.",
+    "say": "TAY-loss",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Sleipnir",
+    "pos": "noun",
+    "def": "The eight-legged horse of the god Odin in Norse myths.",
+    "ex": "Sleipnir galloped over land and sea.",
+    "say": "SLAYP-neer",
+    "note": "Norse means of the Vikings and their lands.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths",
+     "horses"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Jormungandr",
+    "pos": "noun",
+    "def": "A sea serpent in Norse myths so long that it circles the whole world and bites its own tail.",
+    "ex": "Thor went fishing and hooked Jormungandr.",
+    "say": "YOR-mun-gan-der",
+    "note": "Norse means of the Vikings and their lands.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths",
+     "ocean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Fenrir",
+    "pos": "noun",
+    "def": "A giant wolf in Norse myths whom the gods tied up with a magic ribbon.",
+    "ex": "Only the brave god Tyr dared to put his hand in the mouth of Fenrir.",
+    "say": "FEN-reer",
+    "note": "The ribbon was made of impossible things, such as the sound of a cat's footsteps.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths",
+     "wolves"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jotunn",
+    "pos": "noun",
+    "def": "A giant in Norse myths.",
+    "ex": "A jotunn in disguise built a wall for the gods.",
+    "say": "YOH-tun",
+    "note": "Norse means of the Vikings and their lands.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kobold",
+    "pos": "noun",
+    "def": "A house or mine spirit of German stories who helps or plays tricks.",
+    "ex": "The kobold hid the farmer's boots when he forgot to leave milk.",
+    "say": "KOH-bold",
+    "note": "The metal cobalt was named after this spirit by miners.",
+    "themes": [
+     "mythical creatures",
+     "Germany"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nix",
+    "pos": "noun",
+    "def": "A shape-changing water spirit in German stories.",
+    "ex": "The nix played a golden harp beside the mill pond.",
+    "say": "NIKS",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Germany",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tatzelwurm",
+    "pos": "noun",
+    "def": "A lizard-like creature with a cat's face, said to live in the Alps.",
+    "ex": "The hiker swore that a tatzelwurm hissed at him from a cave.",
+    "say": "TAHT-sul-voorm",
+    "note": "German for worm with paws.",
+    "themes": [
+     "mythical creatures",
+     "mountains"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dahu",
+    "pos": "noun",
+    "def": "A joke goat of the Alps with legs shorter on one side, for walking on steep slopes.",
+    "ex": "The campers were sent out at night to catch a dahu.",
+    "say": "DAH-oo",
+    "note": "From France and Switzerland.",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "mountains"
+    ],
+    "g": 2
+   },
+   {
+    "w": "skvader",
+    "pos": "noun",
+    "def": "A Swedish joke creature: a hare with the back, wings and tail of a grouse (a plump wild bird).",
+    "ex": "The museum in Sundsvall shows a stuffed skvader.",
+    "say": "SKVAH-der",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "Sweden"
+    ],
+    "g": 3
+   },
+   {
+    "w": "drop bear",
+    "pos": "noun",
+    "def": "A joke animal of Australia, like a big, fierce koala that drops out of trees onto tourists.",
+    "ex": "The guide told us to watch for a drop bear, and then she laughed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "Australia"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hoop snake",
+    "pos": "noun",
+    "def": "A tall-tale snake that bites its tail and rolls like a wheel.",
+    "ex": "The hoop snake rolled down the hill after the cowboy.",
+    "say": "",
+    "note": "A tall tale is a funny story that goes much too far.",
+    "themes": [
+     "mythical creatures",
+     "tall tales"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sidehill gouger",
+    "pos": "noun",
+    "def": "A tall-tale animal with legs longer on one side, so that it can only walk around a hill one way.",
+    "ex": "If a sidehill gouger turns around, it falls over.",
+    "say": "GOW-jer",
+    "note": "Told by lumberjacks in Canada and the United States.",
+    "themes": [
+     "mythical creatures",
+     "tall tales"
+    ],
+    "g": 3
+   },
+   {
+    "w": "axehandle hound",
+    "pos": "noun",
+    "def": "A tall-tale dog shaped like an axe that eats nothing but wooden handles.",
+    "ex": "An axehandle hound ate every tool in the camp.",
+    "say": "",
+    "note": "Lumberjacks in Minnesota and Wisconsin told of it.",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "dogs"
+    ],
+    "g": 2
+   },
+   {
+    "w": "splintercat",
+    "pos": "noun",
+    "def": "A tall-tale cat that smashes trees with its head to find honey.",
+    "ex": "That broken pine must be the work of a splintercat.",
+    "say": "",
+    "note": "It was a joke way to explain trees split by storms.",
+    "themes": [
+     "mythical creatures",
+     "tall tales",
+     "trees"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hidebehind",
+    "pos": "noun",
+    "def": "A tall-tale beast that is always behind you, so nobody has ever seen it.",
+    "ex": "He turned around fast, but the hidebehind was faster.",
+    "say": "",
+    "note": "Told by lumberjacks in North America.",
+    "themes": [
+     "mythical creatures",
+     "tall tales"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Champ",
+    "pos": "noun",
+    "def": "A lake monster said to live in Lake Champlain, between Quebec, New York and Vermont.",
+    "ex": "We watched for Champ from the ferry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "lakes",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Jersey Devil",
+    "pos": "noun",
+    "def": "A creature with wings and hooves said to live in the pine woods of New Jersey.",
+    "ex": "A hockey team is named after the Jersey Devil.",
+    "say": "",
+    "note": "In one week of 1909, hundreds of people said they had seen it.",
+    "themes": [
+     "mythical creatures",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Mothman",
+    "pos": "noun",
+    "def": "A winged creature with glowing red eyes that people in West Virginia said they saw in the 1960s.",
+    "ex": "The town of Point Pleasant has a shiny statue of Mothman.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hobbit",
+    "pos": "noun",
+    "def": "A small person with furry feet who loves food and a quiet life, in the books of J. R. R. Tolkien.",
+    "ex": "The hobbit had a second breakfast.",
+    "say": "HOB-it",
+    "note": "Tolkien thought of the word while marking exams, and wrote The Hobbit (1937).",
+    "themes": [
+     "mythical creatures",
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ent",
+    "pos": "noun",
+    "def": "A giant who looks like a tree and cares for the forest, in the books of J. R. R. Tolkien.",
+    "ex": "The ent took a whole day to say good morning.",
+    "say": "",
+    "note": "From an Old English word for giant.",
+    "themes": [
+     "mythical creatures",
+     "stories",
+     "trees"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Jabberwock",
+    "pos": "noun",
+    "def": "A monster with flaming eyes in a nonsense poem by Lewis Carroll.",
+    "ex": "The hero of the poem fights the Jabberwock with a sword.",
+    "say": "JAB-er-wok",
+    "note": "From the poem Jabberwocky (1871).",
+    "themes": [
+     "mythical creatures",
+     "stories",
+     "nonsense"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Snark",
+    "pos": "noun",
+    "def": "A creature nobody can describe, hunted by a silly crew in a poem by Lewis Carroll.",
+    "ex": "They looked for the Snark with a map that was completely blank.",
+    "say": "",
+    "note": "From The Hunting of the Snark (1876).",
+    "themes": [
+     "mythical creatures",
+     "stories",
+     "nonsense"
+    ],
+    "g": 3
+   },
+   {
+    "w": "boggart",
+    "pos": "noun",
+    "def": "A house spirit of northern England that makes trouble.",
+    "ex": "The boggart pulled off the blankets and soured the milk.",
+    "say": "BOG-ert",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "England"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pooka",
+    "pos": "noun",
+    "def": "A shape-changing spirit of Ireland, often seen as a black horse with golden eyes.",
+    "ex": "The pooka gave him a wild ride and dropped him in a ditch.",
+    "say": "POO-kuh",
+    "note": "From Irish púca.",
+    "themes": [
+     "mythical creatures",
+     "Ireland",
+     "horses"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hob",
+    "pos": "noun",
+    "def": "A small, hairy helper in old English stories who does farm work at night.",
+    "ex": "Never give a hob new clothes, or he will leave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "England",
+     "farm"
+    ],
+    "g": 2
+   },
+   {
+    "w": "green man",
+    "pos": "noun",
+    "def": "A face made of leaves, carved in many old churches.",
+    "ex": "A green man looked down from the stone arch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "buildings",
+     "plants"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wulver",
+    "pos": "noun",
+    "def": "A kind creature of the Shetland Islands with a man's body and a wolf's head.",
+    "ex": "The wulver left fish on the windowsill of a poor family.",
+    "say": "WUL-ver",
+    "note": "The Shetland writer Jessie Saxby made it known; experts are not sure how old the story is.",
+    "themes": [
+     "mythical creatures",
+     "Scotland",
+     "wolves"
+    ],
+    "g": 3
+   },
+   {
+    "w": "merlion",
+    "pos": "noun",
+    "def": "A creature with a lion's head and a fish's tail, the symbol of Singapore.",
+    "ex": "The merlion statue spouts water into the bay.",
+    "say": "MUR-ly-un",
+    "note": "Made up in 1964 as a badge for visitors to Singapore.",
+    "themes": [
+     "mythical creatures",
+     "Singapore",
+     "blended words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dokkaebi",
+    "pos": "noun",
+    "def": "A goblin of Korean stories who loves wrestling, jokes and buckwheat jelly.",
+    "ex": "The dokkaebi lost the wrestling match and paid in gold.",
+    "say": "toh-KEB-ee",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Korea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "haetae",
+    "pos": "noun",
+    "def": "A lion-like guardian in Korean stories that keeps away fire and can tell right from wrong.",
+    "ex": "A stone haetae guards the palace gate in Seoul.",
+    "say": "HEH-teh",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Korea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "yokai",
+    "pos": "noun",
+    "def": "Any of the strange spirits and monsters of Japanese stories.",
+    "ex": "An old umbrella can become a yokai with one eye.",
+    "say": "YOH-ky",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Japan"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tsukumogami",
+    "pos": "noun",
+    "def": "In Japanese stories, a tool or household thing that comes alive when it is a hundred years old.",
+    "ex": "Be kind to the old kettle, or it may become a tsukumogami.",
+    "say": "tsoo-koo-moh-GAH-mee",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Japan",
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "oni",
+    "pos": "noun",
+    "def": "A big, horned ogre of Japanese stories.",
+    "ex": "At the spring festival we threw beans to chase away the oni.",
+    "say": "OH-nee",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Japan"
+    ],
+    "g": 4
+   },
+   {
+    "w": "namazu",
+    "pos": "noun",
+    "def": "A giant catfish under Japan who shakes the ground when it moves.",
+    "ex": "When the namazu wiggled, the whole village shook.",
+    "say": "nah-MAH-zoo",
+    "note": "It was a way to explain earthquakes.",
+    "themes": [
+     "mythical creatures",
+     "Japan",
+     "fish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "duende",
+    "pos": "noun",
+    "def": "A small, elf-like being in stories from Spain and Latin America.",
+    "ex": "Grandma says a duende hides her sewing needles.",
+    "say": "doo-EN-day",
+    "note": "From Spanish words for master of the house.",
+    "themes": [
+     "mythical creatures",
+     "Spain",
+     "Latin America"
+    ],
+    "g": 3
+   },
+   {
+    "w": "alebrije",
+    "pos": "noun",
+    "def": "A bright, make-believe animal of Mexican folk art, such as a lizard with wings.",
+    "ex": "My alebrije has rabbit ears and a dragon's tail.",
+    "say": "ah-leh-BREE-heh",
+    "note": "The artist Pedro Linares made the first ones of paper in the 1930s, after a dream.",
+    "themes": [
+     "mythical creatures",
+     "Mexico",
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Papa Bois",
+    "pos": "noun",
+    "def": "An old man of the forest in stories from Trinidad who protects the animals.",
+    "ex": "Papa Bois blew his horn to warn the deer that hunters were near.",
+    "say": "PAH-pah BWAH",
+    "note": "French Creole for father of the woods.",
+    "themes": [
+     "mythical creatures",
+     "Caribbean",
+     "forests"
+    ],
+    "g": 3
+   },
+   {
+    "w": "duppy",
+    "pos": "noun",
+    "def": "A ghost or spirit in stories from Jamaica and other Caribbean islands.",
+    "ex": "Granny sang loudly on the dark road so no duppy would follow her.",
+    "say": "DUP-ee",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Caribbean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bonhomme Sept-Heures",
+    "pos": "noun",
+    "def": "A bogeyman of Quebec who comes at seven o'clock for children who are not in bed.",
+    "ex": "Hurry into your pyjamas before the bonhomme Sept-Heures comes!",
+    "say": "buh-NUM set-UR",
+    "note": "French for the Seven O'Clock Man.",
+    "themes": [
+     "mythical creatures",
+     "Canadian",
+     "French",
+     "night"
+    ],
+    "g": 2
    }
   ],
   "expert": [
    {
     "w": "hippogriff",
     "pos": "noun",
-    "def": "A creature that is half griffin and half horse.",
+    "def": "A creature that is half griffin (part eagle, part lion) and half horse.",
     "ex": "The hippogriff bowed before letting her ride it.",
     "say": "HIP-uh-grif",
     "note": "First described by the Italian poet Ariosto in 1516.",
     "themes": [
      "mythical creatures",
      "horses"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "basilisk",
@@ -567,7 +1521,8 @@
     "note": "From Greek basiliskos, little king. A real lizard that runs on water is named after it.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "chimera",
@@ -579,7 +1534,8 @@
     "themes": [
      "mythical creatures",
      "Greek myths"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "cockatrice",
@@ -591,7 +1547,8 @@
     "themes": [
      "mythical creatures",
      "heraldry"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "manticore",
@@ -602,7 +1559,8 @@
     "note": "From an old Persian word.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "salamander",
@@ -610,11 +1568,12 @@
     "def": "A spirit said to live in fire.",
     "ex": "Old books claimed a salamander could walk through flames.",
     "say": "SAL-uh-man-der",
-    "note": "Also a real amphibian, which may have crawled out of logs thrown on fires.",
+    "note": "Also a real animal, a smooth-skinned cousin of the frog, which may have crawled out of logs thrown on fires.",
     "themes": [
      "mythical creatures",
      "fire"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "leviathan",
@@ -627,7 +1586,8 @@
      "mythical creatures",
      "ocean",
      "big and small"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "behemoth",
@@ -639,18 +1599,20 @@
     "themes": [
      "mythical creatures",
      "big and small"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "golem",
     "pos": "noun",
-    "def": "A clay figure brought to life by magic in Jewish folklore.",
+    "def": "A clay figure brought to life by magic in old Jewish stories.",
     "ex": "The golem of Prague protected the town.",
     "say": "GOH-lum",
     "note": "The most famous tale is set in Prague in the 1500s.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "kappa",
@@ -662,7 +1624,8 @@
     "themes": [
      "mythical creatures",
      "Japan"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "tengu",
@@ -674,7 +1637,8 @@
     "themes": [
      "mythical creatures",
      "Japan"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "kitsune",
@@ -686,7 +1650,8 @@
     "themes": [
      "mythical creatures",
      "Japan"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "qilin",
@@ -698,7 +1663,8 @@
     "themes": [
      "mythical creatures",
      "China"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fenghuang",
@@ -711,23 +1677,25 @@
      "mythical creatures",
      "China",
      "birds"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "domovoi",
     "pos": "noun",
-    "def": "A Slavic house spirit that lives behind the stove.",
+    "def": "A small house spirit of Russia and nearby lands that lives behind the stove.",
     "ex": "Grandma left bread for the domovoi.",
     "say": "doh-moh-VOY",
     "note": "From Russian dom, house.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "firebird",
     "pos": "noun",
-    "def": "A glowing bird of Slavic fairy tales whose feathers shine like flame.",
+    "def": "A glowing bird of Russian fairy tales whose feathers shine like flame.",
     "ex": "The prince chased the firebird through the garden.",
     "say": "",
     "note": "Stravinsky wrote a famous ballet, The Firebird, in 1910.",
@@ -735,7 +1703,8 @@
      "mythical creatures",
      "birds",
      "music"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "tomte",
@@ -746,7 +1715,8 @@
     "note": "Called nisse in Norway and Denmark.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "lutin",
@@ -759,7 +1729,8 @@
      "mythical creatures",
      "Canadian",
      "French"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "simurgh",
@@ -771,7 +1742,8 @@
     "themes": [
      "mythical creatures",
      "birds"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "wendigo",
@@ -782,7 +1754,8 @@
     "note": "From Algonquian languages (Ojibwe wiindigoo). It is a sacred story to many Cree, Ojibwe and Innu people today, so tell it with respect.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "taniwha",
@@ -793,7 +1766,8 @@
     "note": "From the Maori language of New Zealand (Aotearoa).",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "naga",
@@ -804,7 +1778,8 @@
     "note": "From Sanskrit for snake; sacred in Hindu and Buddhist traditions.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "garuda",
@@ -815,7 +1790,8 @@
     "note": "Sacred in Hindu and Buddhist traditions.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "djinn",
@@ -826,7 +1802,343 @@
     "note": "Also spelled jinn. Many Muslims believe jinn are real beings, so they belong to a living faith as well as to stories.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 5
+   },
+   {
+    "w": "sylph",
+    "pos": "noun",
+    "def": "A light, graceful spirit of the air.",
+    "ex": "The dancer moved like a sylph.",
+    "say": "SILF",
+    "note": "Named in the 1500s by the Swiss doctor Paracelsus.",
+    "themes": [
+     "mythical creatures",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "undine",
+    "pos": "noun",
+    "def": "A water spirit in old European stories.",
+    "ex": "The undine rose out of the lake at midnight.",
+    "say": "un-DEEN",
+    "note": "Latin unda, wave.",
+    "themes": [
+     "mythical creatures",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "changeling",
+    "pos": "noun",
+    "def": "In old stories, a fairy child left in place of a human baby.",
+    "ex": "The old woman was sure that the crying baby was a changeling.",
+    "say": "CHAYNJ-ling",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "babies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "poltergeist",
+    "pos": "noun",
+    "def": "A noisy ghost that throws things and slams doors.",
+    "ex": "They blamed a poltergeist, but it was the cat.",
+    "say": "POHL-ter-gyst",
+    "note": "German for a ghost that makes a racket.",
+    "themes": [
+     "mythical creatures",
+     "Germany"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bugbear",
+    "pos": "noun",
+    "def": "An old goblin shaped like a bear, once used to scare children; now, a thing that annoys or worries you.",
+    "ex": "Spelling is my bugbear.",
+    "say": "BUG-bair",
+    "note": "Bug was an old word for a scary thing.",
+    "themes": [
+     "mythical creatures"
+    ],
+    "g": 5
+   },
+   {
+    "w": "valkyrie",
+    "pos": "noun",
+    "def": "In Norse myths, one of the women who ride over battles and lead brave dead warriors to Odin's hall.",
+    "ex": "A valkyrie rode across the stormy sky.",
+    "say": "VAL-kih-ree",
+    "note": "Old Norse for chooser of the slain (those who died in battle).",
+    "themes": [
+     "mythical creatures",
+     "Norse myths"
+    ],
+    "g": 6
+   },
+   {
+    "w": "norn",
+    "pos": "noun",
+    "def": "One of three women in Norse myths who decide what will happen in each person's life.",
+    "ex": "Each norn carved signs into the wood of the great tree.",
+    "say": "NORN",
+    "note": "Norse means of the Vikings and their lands.",
+    "themes": [
+     "mythical creatures",
+     "Norse myths"
+    ],
+    "g": 5
+   },
+   {
+    "w": "huldra",
+    "pos": "noun",
+    "def": "A forest woman of Norwegian stories who hides a cow's tail under her skirt.",
+    "ex": "The farmer saw the tail and knew she was a huldra.",
+    "say": "HUL-druh",
+    "note": "From a word for hidden.",
+    "themes": [
+     "mythical creatures",
+     "Norway",
+     "forests"
+    ],
+    "g": 4
+   },
+   {
+    "w": "doppelgänger",
+    "pos": "noun",
+    "def": "A ghostly double of a living person; now, someone who looks just like someone else.",
+    "ex": "I saw your doppelgänger at the bus stop today.",
+    "say": "DOP-ul-gang-er",
+    "note": "German for double-goer.",
+    "themes": [
+     "mythical creatures",
+     "Germany"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Krampus",
+    "pos": "noun",
+    "def": "A horned, hairy beast of the Alps who scares naughty children in December.",
+    "ex": "People dressed as Krampus rattled chains in the parade.",
+    "say": "KRAM-pus",
+    "note": "He walks beside Saint Nicholas, who brings the gifts.",
+    "themes": [
+     "mythical creatures",
+     "winter"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Lorelei",
+    "pos": "noun",
+    "def": "A woman of German legend who sings on a cliff above the Rhine and makes sailors forget to steer.",
+    "ex": "The boat hit the rocks as the crew listened to the Lorelei.",
+    "say": "LOR-uh-ly",
+    "note": "Lorelei is also the name of the real cliff.",
+    "themes": [
+     "mythical creatures",
+     "Germany",
+     "rivers"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Melusine",
+    "pos": "noun",
+    "def": "A water fairy of French legend who turns into a serpent from the waist down every Saturday.",
+    "ex": "Melusine asked her husband never to visit her on a Saturday.",
+    "say": "MEL-yoo-seen",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "France",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Baba Yaga",
+    "pos": "noun",
+    "def": "A witch of Russian fairy tales whose hut stands on chicken legs.",
+    "ex": "Baba Yaga flew through the trees in a giant bowl.",
+    "say": "BAH-buh yuh-GAH",
+    "note": "Baba means grandmother or old woman.",
+    "themes": [
+     "mythical creatures",
+     "Russia",
+     "magic"
+    ],
+    "g": 3
+   },
+   {
+    "w": "leshy",
+    "pos": "noun",
+    "def": "A Russian forest spirit who can be as tall as a tree or as small as a blade of grass.",
+    "ex": "The leshy led the woodcutter in circles all day.",
+    "say": "LYESH-ee",
+    "note": "From Russian les, forest.",
+    "themes": [
+     "mythical creatures",
+     "Russia",
+     "forests"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kikimora",
+    "pos": "noun",
+    "def": "A house spirit of Russian stories who spins thread at night and tangles it if the house is messy.",
+    "ex": "She swept the floor so the kikimora would not be cross.",
+    "say": "kih-KEE-muh-ruh",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Russia",
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Turul",
+    "pos": "noun",
+    "def": "A giant falcon of Hungarian legend.",
+    "ex": "A bronze Turul spreads its wings above the city.",
+    "say": "TOO-rool",
+    "note": "In the legend it helped to lead the Hungarians to their homeland.",
+    "themes": [
+     "mythical creatures",
+     "Hungary",
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peri",
+    "pos": "noun",
+    "def": "A beautiful winged spirit of Persian stories.",
+    "ex": "The peri flew down from the mountain.",
+    "say": "PEER-ee",
+    "note": "Persia is an old name for Iran.",
+    "themes": [
+     "mythical creatures",
+     "Persia"
+    ],
+    "g": 3
+   },
+   {
+    "w": "huma",
+    "pos": "noun",
+    "def": "A bird of Persian legend that never lands.",
+    "ex": "If the shadow of the huma falls on you, you will be lucky all your life.",
+    "say": "HOO-muh",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Persia",
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lamassu",
+    "pos": "noun",
+    "def": "A guardian with a human head, a bull's or lion's body and wings, carved beside gates in ancient Assyria (now northern Iraq).",
+    "ex": "The stone lamassu has five legs, so it looks right from the front and from the side.",
+    "say": "luh-MAH-soo",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "ancient world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ifrit",
+    "pos": "noun",
+    "def": "A powerful, dangerous fire spirit in Arabian stories.",
+    "ex": "The fisherman tricked the ifrit into climbing back into the jar.",
+    "say": "IF-reet",
+    "note": "Also spelled afreet. It is a kind of jinn, and many Muslims believe that jinn are real beings.",
+    "themes": [
+     "mythical creatures",
+     "Arabian stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "makara",
+    "pos": "noun",
+    "def": "A sea creature of South Asian art, part crocodile or elephant and part fish.",
+    "ex": "A stone makara guards the temple steps.",
+    "say": "MUH-kuh-ruh",
+    "note": "From Sanskrit, an old language of India. It is part of Hindu and Buddhist tradition today.",
+    "themes": [
+     "mythical creatures",
+     "India",
+     "ocean"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pixiu",
+    "pos": "noun",
+    "def": "A winged lion of Chinese stories that is said to bring wealth.",
+    "ex": "The shop owner put a small jade pixiu by the door.",
+    "say": "PEE-shyoh",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "China"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Scylla",
+    "pos": "noun",
+    "def": "A six-headed sea monster in Greek myths that lived in a cliff.",
+    "ex": "Odysseus sailed close to Scylla to keep away from the whirlpool.",
+    "say": "SIL-uh",
+    "note": "Between Scylla and Charybdis means between two dangers.",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "ocean"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Charybdis",
+    "pos": "noun",
+    "def": "A monster in Greek myths that swallowed the sea and made a giant whirlpool.",
+    "ex": "The ship was nearly sucked down by Charybdis.",
+    "say": "kuh-RIB-diss",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths",
+     "ocean"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Typhon",
+    "pos": "noun",
+    "def": "A giant in Greek myths with serpents for legs, who fought Zeus.",
+    "ex": "Zeus trapped Typhon under a volcano.",
+    "say": "TY-fon",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths"
+    ],
+    "g": 6
    }
   ],
   "treasure": [
@@ -836,11 +2148,12 @@
     "def": "A dragon with two legs and wings.",
     "ex": "A red wyvern decorated the knight's shield.",
     "say": "WY-vern",
-    "note": "Common in heraldry.",
+    "note": "Common in heraldry (the art of designing coats of arms).",
     "themes": [
      "mythical creatures",
      "heraldry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "amphisbaena",
@@ -851,7 +2164,8 @@
     "note": "Greek for going both ways.",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ouroboros",
@@ -864,7 +2178,8 @@
      "mythical creatures",
      "patterns",
      "symbols"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "jackalope",
@@ -876,7 +2191,8 @@
     "themes": [
      "mythical creatures",
      "blended words"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "hodag",
@@ -884,11 +2200,12 @@
     "def": "A horned, fanged tall-tale beast of the Wisconsin woods.",
     "ex": "Lumberjacks told the hodag story around the fire.",
     "say": "HOH-dag",
-    "note": "A hoax by Eugene Shepard in 1893.",
+    "note": "A hoax (a trick that fools people) by Eugene Shepard in 1893.",
     "themes": [
      "mythical creatures",
      "tall tales"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "squonk",
@@ -900,18 +2217,20 @@
     "themes": [
      "mythical creatures",
      "tall tales"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "wolpertinger",
     "pos": "noun",
-    "def": "A Bavarian joke creature with a rabbit's body, antlers and wings.",
+    "def": "A joke creature from Bavaria, in southern Germany, with a rabbit's body, antlers and wings.",
     "ex": "The museum's wolpertinger was a clever fake.",
     "say": "VOL-per-ting-er",
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "Cadborosaurus",
@@ -924,12 +2243,13 @@
      "mythical creatures",
      "Canadian",
      "ocean"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "feu follet",
     "pos": "noun",
-    "def": "The will-o'-the-wisp of French Canadian folklore.",
+    "def": "A flickering light over swamps at night in French Canadian stories; in English, a will-o'-the-wisp.",
     "ex": "Grandpère warned us about the feu follet in the swamp.",
     "say": "fuh-foh-LAY",
     "note": "French for foolish fire.",
@@ -937,31 +2257,34 @@
      "mythical creatures",
      "Canadian",
      "French"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "yale",
     "pos": "noun",
-    "def": "A heraldic beast with horns that can swivel in any direction.",
+    "def": "A beast shown on coats of arms (family or school badges), with horns that can swivel in any direction.",
     "ex": "A yale stands on the gate of a Cambridge college.",
     "say": "YALE",
     "note": "",
     "themes": [
      "mythical creatures",
      "heraldry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "enfield",
     "pos": "noun",
-    "def": "A heraldic beast with a fox's head, eagle's front legs, greyhound's body, lion's back legs and wolf's tail.",
+    "def": "A beast shown on coats of arms (family or town badges), with a fox's head, an eagle's front legs, a greyhound's body, a lion's back legs and a wolf's tail.",
     "ex": "The enfield appears on Irish coats of arms.",
     "say": "EN-feeld",
     "note": "",
     "themes": [
      "mythical creatures",
      "heraldry"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "vegetable lamb of Tartary",
@@ -973,20 +2296,22 @@
     "themes": [
      "mythical creatures",
      "plants"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "hippocampus",
     "pos": "noun",
     "def": "A sea creature that is a horse in front and a fish behind.",
-    "ex": "Hippocampi pulled the sea god's chariot.",
+    "ex": "A hippocampus pulled the sea god's chariot.",
     "say": "hip-uh-KAM-pus",
     "note": "Greek for horse sea-monster. Part of your brain is named after it because of its seahorse shape.",
     "themes": [
      "mythical creatures",
      "ocean",
      "horses"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "tarasque",
@@ -998,7 +2323,8 @@
     "themes": [
      "mythical creatures",
      "France"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "lindworm",
@@ -1009,7 +2335,8 @@
     "note": "",
     "themes": [
      "mythical creatures"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "snallygaster",
@@ -1021,7 +2348,8 @@
     "themes": [
      "mythical creatures",
      "tall tales"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "fur-bearing trout",
@@ -1034,7 +2362,8 @@
      "mythical creatures",
      "tall tales",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "Qalupalik",
@@ -1045,7 +2374,8 @@
     "note": "Inuit families tell it to keep children safe near the water.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "loup-garou",
@@ -1056,7 +2386,404 @@
     "note": "Old Quebec tales said a person who skipped Easter duties for seven years could become one.",
     "themes": [
      "myths"
-    ]
+    ],
+    "g": 5
+   },
+   {
+    "w": "firedrake",
+    "pos": "noun",
+    "def": "An old word for a dragon that breathes fire.",
+    "ex": "The firedrake lit up the night sky.",
+    "say": "FYR-drayk",
+    "note": "Drake here comes from Latin draco, dragon.",
+    "themes": [
+     "mythical creatures",
+     "fire"
+    ],
+    "g": 2
+   },
+   {
+    "w": "barghest",
+    "pos": "noun",
+    "def": "A huge black ghost dog of northern England.",
+    "ex": "The barghest ran beside the road without a sound.",
+    "say": "BAR-gest",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "England",
+     "dogs"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tommyknocker",
+    "pos": "noun",
+    "def": "A tiny spirit who lives in mines and knocks on the walls.",
+    "ex": "Miners left a bit of crust for each tommyknocker.",
+    "say": "TOM-ee-nok-er",
+    "note": "Miners from Cornwall, England, took the stories to North America.",
+    "themes": [
+     "mythical creatures",
+     "mines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "merrow",
+    "pos": "noun",
+    "def": "An Irish mermaid or merman who wears a magic red cap for swimming.",
+    "ex": "Without her cap, the merrow could not go home.",
+    "say": "MAIR-oh",
+    "note": "From Irish for sea and maid.",
+    "themes": [
+     "mythical creatures",
+     "Ireland",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "grindylow",
+    "pos": "noun",
+    "def": "A water goblin of northern England with long arms.",
+    "ex": "Stay back from the pond, or the grindylow will grab you!",
+    "say": "GRIN-dih-loh",
+    "note": "Parents told of it to keep children away from deep water.",
+    "themes": [
+     "mythical creatures",
+     "England",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spriggan",
+    "pos": "noun",
+    "def": "An ugly little guard of buried treasure in stories from Cornwall, England.",
+    "ex": "The spriggan swelled up as big as a giant.",
+    "say": "SPRIJ-un",
+    "note": "From a Cornish word for spirits.",
+    "themes": [
+     "mythical creatures",
+     "England"
+    ],
+    "g": 3
+   },
+   {
+    "w": "buggane",
+    "pos": "noun",
+    "def": "A big, hairy ogre of the Isle of Man, an island between England and Ireland.",
+    "ex": "The buggane tore the roof off the church because the bells were too loud.",
+    "say": "buh-GAYN",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Isle of Man"
+    ],
+    "g": 3
+   },
+   {
+    "w": "afanc",
+    "pos": "noun",
+    "def": "A lake monster of Wales, sometimes like a giant beaver or crocodile.",
+    "ex": "Two oxen pulled the afanc out of the lake.",
+    "say": "AV-ank",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Wales",
+     "lakes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cat sith",
+    "pos": "noun",
+    "def": "A fairy cat of the Scottish Highlands, black with a white spot on its chest.",
+    "ex": "On Halloween they left a saucer of milk for the cat sith.",
+    "say": "kaht SHEE",
+    "note": "From Scottish Gaelic. Sith is said shee.",
+    "themes": [
+     "mythical creatures",
+     "Scotland",
+     "cats"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nuckelavee",
+    "pos": "noun",
+    "def": "A sea demon of the Orkney Islands in Scotland that looks like a horse and rider joined together.",
+    "ex": "The nuckelavee cannot cross fresh water, so the man jumped over the stream.",
+    "say": "nuk-uh-luh-VEE",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Scotland",
+     "ocean"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lubber fiend",
+    "pos": "noun",
+    "def": "A big, hairy, lazy-looking helper in English stories who does farm work at night for a bowl of cream.",
+    "ex": "The lubber fiend stretched out by the fire when the corn was threshed.",
+    "say": "LUB-er feend",
+    "note": "The poet John Milton wrote about him.",
+    "themes": [
+     "mythical creatures",
+     "England",
+     "farm"
+    ],
+    "g": 3
+   },
+   {
+    "w": "korrigan",
+    "pos": "noun",
+    "def": "A fairy of Brittany, in the west of France, who dances around springs at night.",
+    "ex": "The korrigan asked the traveller to join the dance.",
+    "say": "KOR-ih-gun",
+    "note": "From Breton, the old language of Brittany.",
+    "themes": [
+     "mythical creatures",
+     "France"
+    ],
+    "g": 3
+   },
+   {
+    "w": "alkonost",
+    "pos": "noun",
+    "def": "A bird of Russian legend with a woman's face and a lovely voice.",
+    "ex": "When the alkonost lays her eggs, the sea grows calm.",
+    "say": "AL-kuh-nost",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Russia",
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "vodyanoy",
+    "pos": "noun",
+    "def": "A grumpy water spirit of Russian stories with a green beard, who breaks mills and dams.",
+    "ex": "The miller shared his bread with the vodyanoy to keep the peace.",
+    "say": "vuh-dee-NOY",
+    "note": "From Russian voda, water.",
+    "themes": [
+     "mythical creatures",
+     "Russia",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "karkadann",
+    "pos": "noun",
+    "def": "A fierce, one-horned beast of Persian and Arabian stories.",
+    "ex": "Only the song of the ring dove could calm the karkadann.",
+    "say": "kar-kuh-DAHN",
+    "note": "It was partly based on the rhinoceros.",
+    "themes": [
+     "mythical creatures",
+     "Persia"
+    ],
+    "g": 4
+   },
+   {
+    "w": "catoblepas",
+    "pos": "noun",
+    "def": "A bull-like beast whose head is so heavy that it always looks down.",
+    "ex": "It was lucky that the catoblepas looked down, for its stare was deadly.",
+    "say": "kuh-TOB-luh-pus",
+    "note": "Greek for looking downward. The tale may have grown from the gnu, a real African antelope.",
+    "themes": [
+     "mythical creatures",
+     "ancient world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bonnacon",
+    "pos": "noun",
+    "def": "A beast like a bull with curled horns, which fought off hunters by spraying them with burning dung.",
+    "ex": "The painter showed the knights holding up shields against the bonnacon.",
+    "say": "BON-uh-kon",
+    "note": "From books about animals made in the Middle Ages.",
+    "themes": [
+     "mythical creatures",
+     "castles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "peryton",
+    "pos": "noun",
+    "def": "A deer with a bird's wings that casts the shadow of a person.",
+    "ex": "The shadow on the wall was human, but the peryton had antlers.",
+    "say": "PAIR-ih-ton",
+    "note": "It first appeared in a book by the Argentine writer Jorge Luis Borges in 1957.",
+    "themes": [
+     "mythical creatures",
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "boojum",
+    "pos": "noun",
+    "def": "The most dangerous kind of Snark (a creature in a nonsense poem by Lewis Carroll).",
+    "ex": "If your Snark is a boojum, you will softly and suddenly vanish away.",
+    "say": "BOO-jum",
+    "note": "A strange, tall desert plant in Mexico was named after it.",
+    "themes": [
+     "mythical creatures",
+     "stories",
+     "nonsense"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chasse-galerie",
+    "pos": "noun",
+    "def": "A flying canoe in a French Canadian legend that carries lumberjacks home for one night.",
+    "ex": "The men in the chasse-galerie must not touch a church steeple or say a swear word.",
+    "say": "shass-gal-REE",
+    "note": "In the story the men make a bargain with the devil. Honore Beaugrand wrote it down in the 1890s.",
+    "themes": [
+     "mythical creatures",
+     "Canadian",
+     "French",
+     "boats"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vampire",
+    "pos": "noun",
+    "def": "In stories, a dead person who rises at night to drink the blood of the living.",
+    "ex": "In the old film, the vampire has no reflection in the mirror.",
+    "say": "VAM-pyr",
+    "note": "From stories told in eastern Europe. Bram Stoker's Dracula (1897) is the best known.",
+    "themes": [
+     "mythical creatures",
+     "horror"
+    ],
+    "g": 4
+   },
+   {
+    "w": "zombie",
+    "pos": "noun",
+    "def": "In stories, a dead body that walks; in films, one that hunts people.",
+    "ex": "The film was about a town with one zombie in every house.",
+    "say": "ZOM-bee",
+    "note": "The word comes from Haiti, where it belongs to the living Vodou religion and to the memory of slavery. Film zombies are a later invention.",
+    "themes": [
+     "mythical creatures",
+     "horror"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ghoul",
+    "pos": "noun",
+    "def": "In old Arabian stories, an evil spirit that robs graves and eats the dead.",
+    "ex": "The ghoul waited by the desert road for a lost traveller.",
+    "say": "GOOL",
+    "note": "From Arabic ghul.",
+    "themes": [
+     "mythical creatures",
+     "horror"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "chupacabra",
+    "pos": "noun",
+    "def": "A creature of Latin American tales said to kill goats and drink their blood.",
+    "ex": "The farmer blamed a chupacabra, but it was a sick coyote.",
+    "say": "choo-puh-KAH-bruh",
+    "note": "Spanish for goat-sucker. The stories began in Puerto Rico in 1995.",
+    "themes": [
+     "mythical creatures",
+     "horror"
+    ],
+    "g": 5
+   },
+   {
+    "w": "satyr",
+    "pos": "noun",
+    "def": "A wild man of Greek myths with a goat's or horse's ears and tail, known for drinking and chasing women.",
+    "ex": "On the vase, a satyr dances behind the god of wine.",
+    "say": "SAY-ter",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "Greek myths"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "succubus",
+    "pos": "noun",
+    "def": "In beliefs of the Middle Ages, a female demon who has sex with men while they sleep.",
+    "ex": "People once blamed a succubus for a frightening dream.",
+    "say": "SUK-yuh-bus",
+    "note": "Latin for one who lies under.",
+    "themes": [
+     "mythical creatures",
+     "night"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "incubus",
+    "pos": "noun",
+    "def": "In beliefs of the Middle Ages, a male demon who has sex with women while they sleep; also, a nightmare.",
+    "ex": "The painter showed the incubus as a small goblin sitting on a sleeper's chest.",
+    "say": "ING-kyuh-bus",
+    "note": "Latin for one who lies on top.",
+    "themes": [
+     "mythical creatures",
+     "night"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "redcap",
+    "pos": "noun",
+    "def": "A murderous goblin of castles on the border of Scotland, who colours his cap with the blood of travellers.",
+    "ex": "The ruined tower was said to have a redcap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mythical creatures",
+     "castles",
+     "Scotland"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "clurichaun",
+    "pos": "noun",
+    "def": "An Irish fairy who is nearly always drunk and lives in a wine cellar.",
+    "ex": "The clurichaun sang all night among the barrels.",
+    "say": "KLUR-ih-kawn",
+    "note": "A rough cousin of the leprechaun.",
+    "themes": [
+     "mythical creatures",
+     "Ireland",
+     "drinks"
+    ],
+    "g": 7
    }
   ]
  },
@@ -1068,7 +2795,9 @@
   "Carol Rose, Giants, Monsters and Dragons (2000)",
   "William T. Cox, Fearsome Creatures of the Lumberwoods (1910; squonk, hodag)",
   "The Canadian Encyclopedia (lutin, feu follet, Cadborosaurus)",
-  "A. C. Fox-Davies, A Complete Guide to Heraldry (1909; yale, enfield, wyvern)"
+  "A. C. Fox-Davies, A Complete Guide to Heraldry (1909; yale, enfield, wyvern)",
+  "Wordnik (American Heritage Dictionary, Century Dictionary, Webster 1913 and Wiktionary entries side by side)",
+  "Wikipedia (creatures that dictionaries do not have)"
  ],
- "notes": "Sacred beings of living Indigenous traditions are left out out of respect, as the plan asks: wendigo, thunderbird, Qalupalik (Inuit), bunyip (Aboriginal Australian), taniwha (Maori). Also left out for the same reason: naga and garuda (sacred in Hindu and Buddhist traditions). Sasquatch is in lists 12 and 42 as a Halq'emeylem word; it is not repeated here (Your call, since the Sts'ailes people see the sasq'ets as part of a living tradition). Ogopogo is left out (Your call): it grew from N'ha-a-itk, a being of the Syilx people. Genie is kept as the storybook figure of the Arabian Nights; djinn is not listed (Your call), because many Muslims believe jinn are real. Left out and logged: vampire, ghoul, chupacabra (G, Removed); zombie (G, Removed; it also comes from Haitian Vodou, a living religion); werewolf, loup-garou, banshee (G, Your call); satyr, succubus (S, Removed); bonnacon (B, Your call: a medieval beast famous for its fiery dung). Several Greek monsters (minotaur, hydra, gorgon) are defined without the gory parts of their stories. Dave (17 Dec 2026): \"put those sacred beings back in. werewolf, ogopogo, sasquatch are all fine.\" So these came back: thunderbird, sasquatch, Ogopogo, werewolf, bunyip, wendigo, taniwha, naga, garuda, Qalupalik, loup-garou. Each sacred being's note says whose tradition it belongs to. Dave (17 Dec 2026): \"djinn and banshee are fine\", so both came back; the djinn note says it belongs to a living faith."
+ "notes": "Sacred beings of living Indigenous traditions are left out out of respect, as the plan asks: wendigo, thunderbird, Qalupalik (Inuit), bunyip (Aboriginal Australian), taniwha (Maori). Also left out for the same reason: naga and garuda (sacred in Hindu and Buddhist traditions). Sasquatch is in lists 12 and 42 as a Halq'emeylem word; it is not repeated here (Your call, since the Sts'ailes people see the sasq'ets as part of a living tradition). Ogopogo is left out (Your call): it grew from N'ha-a-itk, a being of the Syilx people. Genie is kept as the storybook figure of the Arabian Nights; djinn is not listed (Your call), because many Muslims believe jinn are real. Left out and logged: vampire, ghoul, chupacabra (G, Removed); zombie (G, Removed; it also comes from Haitian Vodou, a living religion); werewolf, loup-garou, banshee (G, Your call); satyr, succubus (S, Removed); bonnacon (B, Your call: a medieval beast famous for its fiery dung). Several Greek monsters (minotaur, hydra, gorgon) are defined without the gory parts of their stories. Dave (17 Dec 2026): \"put those sacred beings back in. werewolf, ogopogo, sasquatch are all fine.\" So these came back: thunderbird, sasquatch, Ogopogo, werewolf, bunyip, wendigo, taniwha, naga, garuda, Qalupalik, loup-garou. Each sacred being's note says whose tradition it belongs to. Dave (17 Dec 2026): \"djinn and banshee are fine\", so both came back; the djinn note says it belongs to a living faith. December 2026: every word has a grade by its meaning, and the list was about doubled with new words, each rare one checked in ordinary sources. Nothing was added from living Indigenous traditions, and the entries for such beings were not changed. Back in, marked as probably not for the classroom: chupacabra, ghoul, satyr, succubus, vampire, zombie, and new ones of the same kind: clurichaun, incubus, redcap. Back in as an ordinary word: bonnacon."
 }

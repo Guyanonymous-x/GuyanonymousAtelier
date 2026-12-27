@@ -32,7 +32,9 @@ def main():
     only = sys.argv[2:] if '--check' in sys.argv else None
     order, faults, books, total = read('order.json'), [], [], 0
     files = {name[:-5]: name for name in os.listdir(WORDS) if name.endswith('.json') and name != 'order.json'}
-    for ident in sorted(set(files) ^ set(order)):
+    if only:  # a check of the named files only; a new collection gets its number when it is finished
+        order = {ident: order.get(ident, -at) for at, ident in enumerate(only)}
+    for ident in sorted(set(files) ^ set(order)) if not only else sorted(set(only) - set(files)):
         faults.append('%s: in order.json or in the folder, but not in both' % ident)
     if len(set(order.values())) != len(order):
         faults.append('order.json: a sheet number is used twice')

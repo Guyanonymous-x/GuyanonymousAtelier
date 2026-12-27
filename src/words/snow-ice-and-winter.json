@@ -3,7 +3,7 @@
  "title": "Snow, Ice and Winter",
  "shelf": "H",
  "inspiredBy": "our own",
- "intro": "Canadians know winter! But did you know there are words for snow that rolls itself into logs, ice that tinkles like wind chimes, and the hidden world under the snow where voles live all winter? Bundle up and explore.",
+ "intro": "Canadians know winter! But did you know there are words for snow that rolls itself into logs, ice that tinkles like wind chimes, and the hidden world under the snow where voles (small mouse-like animals) live all winter? Here are winter games and clothes, storms and ice, animals and mountains, and some lovely old words for the cold. Bundle up and explore.",
  "tiers": {
   "starter": [
    {
@@ -16,7 +16,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ice",
@@ -27,7 +28,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowflake",
@@ -35,11 +37,12 @@
     "def": "One flake of snow; most have six points.",
     "ex": "A snowflake landed on my mitten.",
     "say": "",
-    "note": "No two snowflakes look exactly alike.",
+    "note": "Scientists think no two big snowflakes are exactly alike.",
     "themes": [
      "winter",
      "patterns"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowball",
@@ -51,7 +54,8 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowman",
@@ -63,7 +67,8 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snow fort",
@@ -75,7 +80,8 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snow angel",
@@ -87,18 +93,20 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "icicle",
     "pos": "noun",
     "def": "A pointed stick of ice hanging from a roof.",
-    "ex": "A long icicle hung from the eavestrough.",
+    "ex": "A long icicle hung from the edge of the roof.",
     "say": "EYE-sih-kul",
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "frost",
@@ -110,7 +118,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "slush",
@@ -121,7 +130,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "freeze",
@@ -133,7 +143,8 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "melt",
@@ -145,7 +156,8 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "slippery",
@@ -156,7 +168,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "sled",
@@ -168,7 +181,8 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "skate",
@@ -180,7 +194,8 @@
     "themes": [
      "winter",
      "sports"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "rink",
@@ -193,7 +208,8 @@
      "winter",
      "sports",
      "Canadian"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "shovel",
@@ -205,7 +221,8 @@
     "themes": [
      "winter",
      "tools"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "mitten",
@@ -217,7 +234,8 @@
     "themes": [
      "winter",
      "clothing"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snowplow",
@@ -229,7 +247,8 @@
     "themes": [
      "winter",
      "vehicles"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "winter",
@@ -241,7 +260,405 @@
     "themes": [
      "winter",
      "seasons"
-    ]
+    ],
+    "g": 0
+   },
+   {
+    "w": "cold",
+    "pos": "adjective",
+    "def": "Having very little heat, like ice.",
+    "ex": "My nose is cold!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "icy",
+    "pos": "adjective",
+    "def": "Covered with ice, or as cold as ice.",
+    "ex": "Hold my hand on the icy steps.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snowy",
+    "pos": "adjective",
+    "def": "Covered with snow, or full of falling snow.",
+    "ex": "We walked home on a snowy day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chilly",
+    "pos": "adjective",
+    "def": "A little bit cold.",
+    "ex": "It is chilly, so put on a sweater.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shiver",
+    "pos": "verb",
+    "def": "To shake a little because you are cold.",
+    "ex": "I shiver when I get out of the bath.",
+    "say": "SHIV-er",
+    "note": "",
+    "themes": [
+     "winter",
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "boot",
+    "pos": "noun",
+    "def": "A tall, strong shoe that keeps your foot dry and warm.",
+    "ex": "There is snow in my boot!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scarf",
+    "pos": "noun",
+    "def": "A long piece of cloth you wrap around your neck.",
+    "ex": "Grandma knitted me a red scarf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snowsuit",
+    "pos": "noun",
+    "def": "A warm suit that covers you from neck to feet for playing in snow.",
+    "ex": "It takes a long time to zip up my snowsuit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "earmuffs",
+    "pos": "noun",
+    "def": "Two warm, fuzzy pads that cover your ears.",
+    "ex": "My earmuffs look like little bears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tuque",
+    "pos": "noun",
+    "def": "A warm knitted winter hat.",
+    "ex": "Pull your tuque down over your ears.",
+    "say": "TOOK",
+    "note": "From Canadian French. Also spelled toque.",
+    "themes": [
+     "winter",
+     "clothing",
+     "Canadian"
+    ],
+    "g": 0
+   },
+   {
+    "w": "long johns",
+    "pos": "noun",
+    "def": "Warm underwear with long legs.",
+    "ex": "I wear long johns under my snow pants.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "goosebumps",
+    "pos": "noun",
+    "def": "Little bumps on your skin when you are cold or scared.",
+    "ex": "The wind gave me goosebumps.",
+    "say": "",
+    "note": "They look like the skin of a goose without its feathers.",
+    "themes": [
+     "winter",
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ice cube",
+    "pos": "noun",
+    "def": "A small block of ice for a cold drink.",
+    "ex": "The ice cube clinked in my glass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hot chocolate",
+    "pos": "noun",
+    "def": "A warm, sweet, brown milk drink.",
+    "ex": "We had hot chocolate after we went sliding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "maple taffy",
+    "pos": "noun",
+    "def": "Sticky candy made by pouring hot maple syrup onto clean snow.",
+    "ex": "We rolled the maple taffy onto a stick.",
+    "say": "",
+    "note": "In Quebec it is called tire sur la neige, taffy on the snow.",
+    "themes": [
+     "winter",
+     "food",
+     "Canadian"
+    ],
+    "g": 1
+   },
+   {
+    "w": "brain freeze",
+    "pos": "noun",
+    "def": "A short, sharp pain in your head from eating something very cold too fast.",
+    "ex": "The slush drink gave me brain freeze.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "cold",
+     "food",
+     "body"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ski",
+    "pos": "verb",
+    "def": "To slide over snow on two long, thin boards.",
+    "ex": "I can ski down the small hill all by myself.",
+    "say": "SKEE",
+    "note": "From Norwegian.",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleigh",
+    "pos": "noun",
+    "def": "A big sled pulled by horses or reindeer.",
+    "ex": "The sleigh jingled down the lane.",
+    "say": "SLAY",
+    "note": "From Dutch slee.",
+    "themes": [
+     "winter",
+     "vehicles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snow globe",
+    "pos": "noun",
+    "def": "A glass ball with a little scene inside and snow that falls when you shake it.",
+    "ex": "There is a tiny castle in my snow globe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "toys"
+    ],
+    "g": 0
+   },
+   {
+    "w": "polar bear",
+    "pos": "noun",
+    "def": "A big white bear that lives in the far North.",
+    "ex": "A polar bear is a strong swimmer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "animals",
+     "Arctic"
+    ],
+    "g": 0
+   },
+   {
+    "w": "penguin",
+    "pos": "noun",
+    "def": "A black and white bird that swims but cannot fly.",
+    "ex": "The penguin slid on its tummy.",
+    "say": "PENG-gwin",
+    "note": "Wild penguins live in the southern half of the world, so they never meet polar bears.",
+    "themes": [
+     "winter",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "reindeer",
+    "pos": "noun",
+    "def": "A deer of the North; both boys and girls grow antlers.",
+    "ex": "A reindeer dug through the snow to find food.",
+    "say": "RAYN-deer",
+    "note": "From Old Norse, the language of the Vikings.",
+    "themes": [
+     "winter",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snowy owl",
+    "pos": "noun",
+    "def": "A big white owl with yellow eyes.",
+    "ex": "The snowy owl sat still on the fence post.",
+    "say": "",
+    "note": "It is the provincial bird of Quebec.",
+    "themes": [
+     "winter",
+     "birds",
+     "Canadian"
+    ],
+    "g": 0
+   },
+   {
+    "w": "Arctic fox",
+    "pos": "noun",
+    "def": "A small fox whose fur turns white in winter.",
+    "ex": "The Arctic fox curled its tail over its nose.",
+    "say": "ARK-tik fox",
+    "note": "",
+    "themes": [
+     "winter",
+     "animals",
+     "Arctic"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snowdrop",
+    "pos": "noun",
+    "def": "A small white flower that blooms while there is still snow.",
+    "ex": "The first snowdrop came up beside the step.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "spring",
+     "flowers"
+    ],
+    "g": 1
+   },
+   {
+    "w": "Jack Frost",
+    "pos": "noun",
+    "def": "A make-believe fellow who paints frost on windows in winter.",
+    "ex": "Jack Frost drew ferns on my window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "stories"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snowstorm",
+    "pos": "noun",
+    "def": "A storm with a lot of falling snow.",
+    "ex": "The bus was late because of the snowstorm.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snowfall",
+    "pos": "noun",
+    "def": "Snow coming down, or how much of it came down.",
+    "ex": "Last night's snowfall hid the garden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 1
+   },
+   {
+    "w": "North Pole",
+    "pos": "noun",
+    "def": "The most northern place on Earth, in the middle of a frozen sea.",
+    "ex": "At the North Pole, every way you walk is south.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "geography"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crazy carpet",
+    "pos": "noun",
+    "def": "A thin plastic sheet you sit on to slide down a snowy hill.",
+    "ex": "I went backwards on my crazy carpet!",
+    "say": "",
+    "note": "A brand name that many Canadians use for any sled of this kind.",
+    "themes": [
+     "winter",
+     "play",
+     "Canadian"
+    ],
+    "g": 1
    }
   ],
   "stretch": [
@@ -255,7 +672,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "flurries",
@@ -267,7 +685,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "snowdrift",
@@ -278,7 +697,8 @@
     "note": "",
     "themes": [
      "winter"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "snowbank",
@@ -290,7 +710,8 @@
     "themes": [
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "sleet",
@@ -302,7 +723,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "freezing rain",
@@ -314,7 +736,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "black ice",
@@ -326,7 +749,8 @@
     "themes": [
      "winter",
      "safety"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ice storm",
@@ -339,7 +763,8 @@
      "winter",
      "weather",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "frostbite",
@@ -352,7 +777,8 @@
      "winter",
      "safety",
      "health"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "thaw",
@@ -364,7 +790,8 @@
     "themes": [
      "winter",
      "seasons"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "avalanche",
@@ -376,7 +803,8 @@
     "themes": [
      "winter",
      "mountains"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "glacier",
@@ -388,12 +816,13 @@
     "themes": [
      "ice",
      "geography"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "iceberg",
     "pos": "noun",
-    "def": "A huge piece of floating ice broken off a glacier.",
+    "def": "A huge piece of floating ice broken off a glacier (a huge, slow river of ice).",
     "ex": "We saw an iceberg off Newfoundland.",
     "say": "",
     "note": "Most of an iceberg is hidden under the water.",
@@ -401,7 +830,8 @@
      "ice",
      "ocean",
      "Canadian"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "snowshoe",
@@ -413,7 +843,8 @@
     "themes": [
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "powder",
@@ -425,7 +856,8 @@
     "themes": [
      "winter",
      "sports"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "packing snow",
@@ -437,7 +869,8 @@
     "themes": [
      "winter",
      "play"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "snow day",
@@ -449,7 +882,8 @@
     "themes": [
      "winter",
      "school"
-    ]
+    ],
+    "g": 0
    },
    {
     "w": "ice fishing",
@@ -461,7 +895,8 @@
     "themes": [
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "hibernate",
@@ -473,7 +908,8 @@
     "themes": [
      "winter",
      "animals"
-    ]
+    ],
+    "g": 1
    },
    {
     "w": "crystal",
@@ -485,7 +921,503 @@
     "themes": [
      "science",
      "patterns"
-    ]
+    ],
+    "g": 2
+   },
+   {
+    "w": "snowmobile",
+    "pos": "noun",
+    "def": "A machine with skis in front that drives over snow.",
+    "ex": "They rode a snowmobile across the frozen lake.",
+    "say": "SNOH-muh-beel",
+    "note": "Joseph-Armand Bombardier of Quebec built early ones in the 1930s.",
+    "themes": [
+     "winter",
+     "vehicles",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "Zamboni",
+    "pos": "noun",
+    "def": "A big machine that drives around a rink to make the ice smooth.",
+    "ex": "Everyone waved at the driver of the Zamboni.",
+    "say": "zam-BOH-nee",
+    "note": "A brand name. Frank Zamboni of California built the first one in 1949.",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "snowboard",
+    "pos": "noun",
+    "def": "A wide board that you stand on sideways to slide down a snowy hill.",
+    "ex": "She jumped over the bump on her snowboard.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 1
+   },
+   {
+    "w": "curling",
+    "pos": "noun",
+    "def": "A team game in which players slide heavy stones over ice toward a target.",
+    "ex": "In curling, sweepers rub the ice so the stone goes farther.",
+    "say": "KUR-ling",
+    "note": "From Scotland.",
+    "themes": [
+     "winter",
+     "sports",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bobsled",
+    "pos": "noun",
+    "def": "A fast sled with a steering wheel or ropes that teams race down an icy track.",
+    "ex": "Four people jumped into the bobsled.",
+    "say": "BOB-sled",
+    "note": "",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "luge",
+    "pos": "noun",
+    "def": "A small racing sled that you ride lying on your back, feet first.",
+    "ex": "She steered the luge with her legs.",
+    "say": "LOOZH",
+    "note": "From French.",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "biathlon",
+    "pos": "noun",
+    "def": "A winter race that joins cross-country skiing and shooting at targets.",
+    "ex": "In the biathlon you must ski hard and then hold very still.",
+    "say": "by-ATH-lon",
+    "note": "From bi-, two, plus Greek athlon, contest.",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "slalom",
+    "pos": "noun",
+    "def": "A ski race down a twisting path between poles.",
+    "ex": "He knocked over one pole in the slalom.",
+    "say": "SLAH-lum",
+    "note": "From Norwegian for a sloping track.",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mogul",
+    "pos": "noun",
+    "def": "A bump of hard snow on a ski hill.",
+    "ex": "My knees went up and down over every mogul.",
+    "say": "MOH-gul",
+    "note": "",
+    "themes": [
+     "winter",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "skijoring",
+    "pos": "noun",
+    "def": "Being pulled over the snow on skis by a dog or a horse.",
+    "ex": "For skijoring, you need strong legs and a dog who listens.",
+    "say": "SKEE-jor-ing",
+    "note": "From Norwegian for ski driving.",
+    "themes": [
+     "winter",
+     "sports",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mush",
+    "pos": "verb",
+    "def": "To travel over snow with a dog sled; also, the driver's shout to the dogs.",
+    "ex": "They mush across the frozen river each morning.",
+    "say": "",
+    "note": "Probably from French marchons, let us go.",
+    "themes": [
+     "winter",
+     "travel"
+    ],
+    "g": 2
+   },
+   {
+    "w": "icebreaker",
+    "pos": "noun",
+    "def": "A strong ship that can break a path through ice.",
+    "ex": "The icebreaker opened the way for the other ships.",
+    "say": "",
+    "note": "It is also a game that helps strangers start talking.",
+    "themes": [
+     "ice",
+     "boats"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snow cave",
+    "pos": "noun",
+    "def": "A shelter dug into deep, hard snow.",
+    "ex": "It was quiet and warm inside the snow cave.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "camping"
+    ],
+    "g": 2
+   },
+   {
+    "w": "crampon",
+    "pos": "noun",
+    "def": "A metal plate with spikes that you strap to a boot for walking on ice.",
+    "ex": "Each crampon bit into the ice as she climbed.",
+    "say": "KRAM-pon",
+    "note": "From French.",
+    "themes": [
+     "ice",
+     "mountains",
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gaiter",
+    "pos": "noun",
+    "def": "A cloth cover for your lower leg that keeps snow out of your boot.",
+    "ex": "One gaiter came loose and my sock got wet.",
+    "say": "GAY-ter",
+    "note": "From French.",
+    "themes": [
+     "winter",
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "balaclava",
+    "pos": "noun",
+    "def": "A knitted hat that covers your head and neck and leaves only your face or eyes showing.",
+    "ex": "In the wind he pulled on his balaclava.",
+    "say": "bal-uh-KLAH-vuh",
+    "note": "Named after Balaklava in Crimea, where British soldiers were freezing in the 1850s.",
+    "themes": [
+     "winter",
+     "clothing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snowshoe hare",
+    "pos": "noun",
+    "def": "A wild rabbit-like animal with big furry feet whose coat turns white in winter.",
+    "ex": "A snowshoe hare hopped across the top of the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "animals",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ptarmigan",
+    "pos": "noun",
+    "def": "A plump northern bird that turns white in winter and has feathers even on its toes.",
+    "ex": "The ptarmigan slept under the snow.",
+    "say": "TAR-mih-gun",
+    "note": "From Scottish Gaelic; the p was added later by mistake.",
+    "themes": [
+     "winter",
+     "birds",
+     "silent letters"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ermine",
+    "pos": "noun",
+    "def": "A small, quick hunting animal, also called a stoat, in its white winter coat.",
+    "ex": "Only the black tip of the ermine's tail showed against the snow.",
+    "say": "UR-min",
+    "note": "Kings and queens once wore robes trimmed with its fur.",
+    "themes": [
+     "winter",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snowbird",
+    "pos": "noun",
+    "def": "A Canadian who spends the winter somewhere warm.",
+    "ex": "My grandpa is a snowbird who drives to Florida each fall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "travel",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wind chill",
+    "pos": "noun",
+    "def": "How cold it feels when the wind blows on your skin.",
+    "ex": "It was minus 20, but minus 32 with the wind chill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather",
+     "safety"
+    ],
+    "g": 3
+   },
+   {
+    "w": "whiteout",
+    "pos": "noun",
+    "def": "A time when blowing snow is so thick that you cannot see where you are.",
+    "ex": "The driver stopped at a gas station during the whiteout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather",
+     "safety"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cold snap",
+    "pos": "noun",
+    "def": "A few days of sudden, very cold weather.",
+    "ex": "The pond froze during the cold snap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 2
+   },
+   {
+    "w": "squall",
+    "pos": "noun",
+    "def": "A sudden, short burst of strong wind, often with snow.",
+    "ex": "One squall hid the whole street for ten minutes.",
+    "say": "SKWAWL",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nor'easter",
+    "pos": "noun",
+    "def": "A big storm on the Atlantic coast with strong winds from the northeast.",
+    "ex": "The nor'easter buried cars in Halifax.",
+    "say": "nor-EE-ster",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather",
+     "Canadian"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thundersnow",
+    "pos": "noun",
+    "def": "A snowstorm with thunder and lightning.",
+    "ex": "A flash lit up the falling flakes: thundersnow!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snow devil",
+    "pos": "noun",
+    "def": "A small, spinning column of snow lifted by the wind.",
+    "ex": "A snow devil danced across the parking lot.",
+    "say": "",
+    "note": "A dust devil is the same thing made of dust.",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ice fog",
+    "pos": "noun",
+    "def": "Fog made of tiny bits of ice, seen when it is very cold.",
+    "ex": "Ice fog hung over the town at minus 40.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ice pellets",
+    "pos": "noun",
+    "def": "Small, hard balls of ice that fall and bounce.",
+    "ex": "Ice pellets rattled on my hood.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snow blindness",
+    "pos": "noun",
+    "def": "Sore eyes that cannot see well, caused by bright sun on snow.",
+    "ex": "Wear dark glasses to prevent snow blindness.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "safety",
+     "health"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cabin fever",
+    "pos": "noun",
+    "def": "A bored, restless feeling from being stuck inside too long.",
+    "ex": "After three snow days we all had cabin fever.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "midwinter",
+    "pos": "noun",
+    "def": "The middle of winter.",
+    "ex": "In midwinter it is dark before supper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "seasons"
+    ],
+    "g": 3
+   },
+   {
+    "w": "winter solstice",
+    "pos": "noun",
+    "def": "The day of the year with the fewest hours of daylight.",
+    "ex": "In Canada the winter solstice comes around December 21.",
+    "say": "SOL-stiss",
+    "note": "From Latin for the Sun standing still.",
+    "themes": [
+     "winter",
+     "seasons",
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tundra",
+    "pos": "noun",
+    "def": "Cold, flat land in the far North where no trees grow.",
+    "ex": "Tiny flowers cover the tundra in July.",
+    "say": "TUN-druh",
+    "note": "From Russian, which took it from Sami, a language of northern Europe.",
+    "themes": [
+     "Arctic",
+     "geography"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ice age",
+    "pos": "noun",
+    "def": "A long time in the past when ice covered much of the Earth.",
+    "ex": "Woolly mammoths lived during the last ice age.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "history",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "meltwater",
+    "pos": "noun",
+    "def": "Water that comes from melting snow or ice.",
+    "ex": "Cold meltwater filled the creek in April.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "spring",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snowbound",
+    "pos": "adjective",
+    "def": "Stuck in one place because of deep snow.",
+    "ex": "We were snowbound at the cottage for two days.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 3
    }
   ],
   "expert": [
@@ -499,7 +1431,8 @@
     "themes": [
      "ice",
      "Canadian"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "pancake ice",
@@ -511,7 +1444,8 @@
     "themes": [
      "ice",
      "ocean"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "ice floe",
@@ -523,7 +1457,8 @@
     "themes": [
      "ice",
      "ocean"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pack ice",
@@ -535,12 +1470,13 @@
     "themes": [
      "ice",
      "ocean"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "ice shelf",
     "pos": "noun",
-    "def": "A thick sheet of glacier ice floating on the sea but joined to land.",
+    "def": "A thick sheet of glacier ice (ice from old, pressed snow) floating on the sea but joined to land.",
     "ex": "The Ward Hunt Ice Shelf lies off Ellesmere Island.",
     "say": "",
     "note": "",
@@ -548,12 +1484,13 @@
      "ice",
      "geography",
      "Canadian"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "permafrost",
     "pos": "noun",
-    "def": "Ground that stays frozen all year for at least two years.",
+    "def": "Ground that stays frozen for two years or more, even in summer.",
     "ex": "Houses in Inuvik are built on stilts above the permafrost.",
     "say": "PER-muh-frost",
     "note": "The word was coined in 1943.",
@@ -561,7 +1498,8 @@
      "ice",
      "geography",
      "Canadian"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "frost heave",
@@ -573,7 +1511,8 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "freeze-up",
@@ -585,7 +1524,8 @@
     "themes": [
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "breakup",
@@ -597,12 +1537,13 @@
     "themes": [
      "spring",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "cornice",
     "pos": "noun",
-    "def": "An overhanging ledge of snow on a ridge.",
+    "def": "A ledge of snow that sticks out over empty air at the top of a mountain ridge.",
     "ex": "Never stand on a snow cornice.",
     "say": "KOR-nis",
     "note": "",
@@ -610,31 +1551,34 @@
      "winter",
      "mountains",
      "safety"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "firn",
     "pos": "noun",
-    "def": "Old, grainy snow that is slowly turning into glacier ice.",
+    "def": "Old, grainy snow that is slowly turning into the ice of a glacier (a huge, slow river of ice).",
     "ex": "Layers of firn lay deep beneath the snow.",
     "say": "FERN",
-    "note": "German for last year's.",
+    "note": "German for last year's snow.",
     "themes": [
      "ice",
      "mountains"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "névé",
     "pos": "noun",
-    "def": "Young, grainy snow on the upper part of a glacier.",
+    "def": "Young, grainy snow on the upper part of a glacier (a huge, slow river of ice).",
     "ex": "The climbers crossed the névé at dawn.",
     "say": "nay-VAY",
-    "note": "Swiss French.",
+    "note": "From the French spoken in Switzerland.",
     "themes": [
      "ice",
      "mountains"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "verglas",
@@ -646,7 +1590,8 @@
     "themes": [
      "ice",
      "French"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "snowpack",
@@ -658,18 +1603,20 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "sublimation",
     "pos": "noun",
-    "def": "When ice turns straight into vapour without melting first.",
+    "def": "When ice turns straight into vapour (water as a gas in the air) without melting first.",
     "ex": "Sublimation shrank the snowbank on cold, sunny days.",
     "say": "sub-lih-MAY-shun",
     "note": "",
     "themes": [
      "science"
-    ]
+    ],
+    "g": 6
    },
    {
     "w": "polynya",
@@ -682,7 +1629,8 @@
      "ice",
      "ocean",
      "Canadian"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "ice road",
@@ -694,7 +1642,8 @@
     "themes": [
      "winter",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "pingo",
@@ -707,32 +1656,361 @@
      "ice",
      "geography",
      "Canadian"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "crevasse",
     "pos": "noun",
-    "def": "A deep crack in a glacier.",
+    "def": "A deep crack in a glacier (a huge, slow river of ice).",
     "ex": "The guide roped us together near the crevasse.",
     "say": "kruh-VAS",
     "note": "From French.",
     "themes": [
      "ice",
      "mountains"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "subnivean",
     "pos": "adjective",
     "def": "Under the snow.",
-    "ex": "Voles live in the subnivean zone all winter.",
+    "ex": "Voles, which look like small mice, live in the subnivean world all winter.",
     "say": "sub-NIV-ee-un",
     "note": "Latin sub, under, plus nix, snow.",
     "themes": [
      "winter",
      "animals",
      "science"
-    ]
+    ],
+    "g": 4
+   },
+   {
+    "w": "freezing point",
+    "pos": "noun",
+    "def": "The temperature at which a liquid turns solid.",
+    "ex": "The freezing point of water is 0 degrees Celsius.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science",
+     "ice"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ice jam",
+    "pos": "noun",
+    "def": "A pile of broken ice that blocks a river.",
+    "ex": "The ice jam made the river spill over the road.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "spring",
+     "Canadian"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ice sheet",
+    "pos": "noun",
+    "def": "A huge layer of ice that covers a whole region.",
+    "ex": "The Greenland ice sheet is three kilometres thick in places.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "geography"
+    ],
+    "g": 5
+   },
+   {
+    "w": "snow line",
+    "pos": "noun",
+    "def": "The height on a mountain above which there is always snow.",
+    "ex": "The climbers put on more clothes at the snow line.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mountains",
+     "geography"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hypothermia",
+    "pos": "noun",
+    "def": "A dangerous drop in the heat of the body.",
+    "ex": "The rescuers wrapped him in blankets to treat his hypothermia.",
+    "say": "hy-puh-THUR-mee-uh",
+    "note": "Greek hypo, under, plus therme, heat.",
+    "themes": [
+     "winter",
+     "safety",
+     "health"
+    ],
+    "g": 5
+   },
+   {
+    "w": "torpor",
+    "pos": "noun",
+    "def": "A state in which an animal slows down its body to save energy.",
+    "ex": "On cold nights a chickadee goes into torpor.",
+    "say": "TOR-per",
+    "note": "Latin for numbness.",
+    "themes": [
+     "winter",
+     "animals",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "overwinter",
+    "pos": "verb",
+    "def": "To stay in a place all winter and live through it.",
+    "ex": "Ladybugs overwinter in cracks in our wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "calving",
+    "pos": "noun",
+    "def": "The breaking off of a piece of a glacier (a huge, slow river of ice) into the water.",
+    "ex": "We heard the boom of a calving a minute after we saw it fall.",
+    "say": "KAV-ing",
+    "note": "The same word is used when a cow has a calf.",
+    "themes": [
+     "ice",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "serac",
+    "pos": "noun",
+    "def": "A tall block of ice on a glacier (a huge, slow river of ice), between deep cracks.",
+    "ex": "The guide led us quickly past the leaning serac.",
+    "say": "suh-RAK",
+    "note": "From Swiss French: it was first the name of a crumbly white cheese.",
+    "themes": [
+     "ice",
+     "mountains",
+     "French"
+    ],
+    "g": 5
+   },
+   {
+    "w": "moraine",
+    "pos": "noun",
+    "def": "A ridge of rocks and earth pushed up and left behind by a glacier (a huge, slow river of ice).",
+    "ex": "Moraine Lake in Alberta is named for a moraine.",
+    "say": "muh-RAYN",
+    "note": "From French.",
+    "themes": [
+     "ice",
+     "geography",
+     "Canadian"
+    ],
+    "g": 6
+   },
+   {
+    "w": "esker",
+    "pos": "noun",
+    "def": "A long, winding ridge of sand and gravel left by a river that ran under the ice.",
+    "ex": "The caribou walked along the top of the esker.",
+    "say": "ESS-ker",
+    "note": "From Irish eiscir.",
+    "themes": [
+     "ice",
+     "geography",
+     "Canadian"
+    ],
+    "g": 6
+   },
+   {
+    "w": "drumlin",
+    "pos": "noun",
+    "def": "A smooth hill shaped like half an egg, made by moving ice long ago.",
+    "ex": "From the boat, the drumlin looked like the back of a whale.",
+    "say": "DRUM-lin",
+    "note": "From Irish druim, a ridge.",
+    "themes": [
+     "ice",
+     "geography"
+    ],
+    "g": 6
+   },
+   {
+    "w": "kettle",
+    "pos": "noun",
+    "def": "A round hollow left where a buried block of ice melted long ago, often filled by a lake.",
+    "ex": "We swam in a kettle left from the last ice age.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "geography"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cirque",
+    "pos": "noun",
+    "def": "A bowl-shaped hollow with steep sides, scooped out of a mountain by ice.",
+    "ex": "A small green lake lay in the cirque.",
+    "say": "SURK",
+    "note": "French for circus, because it is round like a circus ring.",
+    "themes": [
+     "ice",
+     "mountains",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "arête",
+    "pos": "noun",
+    "def": "A sharp mountain ridge left between two valleys that ice has carved.",
+    "ex": "They crossed the arête one at a time.",
+    "say": "uh-RET",
+    "note": "French, first meaning a fish bone.",
+    "themes": [
+     "ice",
+     "mountains",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cryosphere",
+    "pos": "noun",
+    "def": "All the frozen water on Earth: snow, ice and frozen ground.",
+    "ex": "The cryosphere is shrinking as the world warms.",
+    "say": "KRY-uh-sfeer",
+    "note": "Greek kryos, icy cold.",
+    "themes": [
+     "ice",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "albedo",
+    "pos": "noun",
+    "def": "How much light a surface sends back; fresh snow sends back most of it.",
+    "ex": "Snow has a high albedo, so it stays cool in the sun.",
+    "say": "al-BEE-doh",
+    "note": "Latin for whiteness.",
+    "themes": [
+     "science",
+     "ice"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dendrite",
+    "pos": "noun",
+    "def": "A crystal that grows in branches, like the classic six-armed snowflake.",
+    "ex": "Each dendrite on my sleeve had arms like tiny ferns.",
+    "say": "DEN-dryt",
+    "note": "Greek dendron, tree.",
+    "themes": [
+     "science",
+     "patterns"
+    ],
+    "g": 6
+   },
+   {
+    "w": "depth hoar",
+    "pos": "noun",
+    "def": "Large, loose, sugary crystals that form deep in the snow and can let the top layers slide.",
+    "ex": "The guide found depth hoar and turned back.",
+    "say": "",
+    "note": "Hoar is an old word for white or grey with age.",
+    "themes": [
+     "winter",
+     "mountains",
+     "safety"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ice wedge",
+    "pos": "noun",
+    "def": "A crack in frozen ground filled with ice that grows a little every year.",
+    "ex": "Each ice wedge pushed the ground into a giant honeycomb.",
+    "say": "",
+    "note": "From the air, such ground looks like a tiled floor.",
+    "themes": [
+     "ice",
+     "geography",
+     "patterns"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polar night",
+    "pos": "noun",
+    "def": "The time in winter near the poles when the Sun does not come up for days or weeks.",
+    "ex": "During the polar night, the school lights stay on all day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "Arctic",
+     "space"
+    ],
+    "g": 4
+   },
+   {
+    "w": "polar vortex",
+    "pos": "noun",
+    "def": "A huge ring of cold wind high above each pole; when it wobbles, icy air spills south.",
+    "ex": "The polar vortex brought minus 45 to the Prairies.",
+    "say": "VOR-teks",
+    "note": "Latin vortex, whirlpool.",
+    "themes": [
+     "winter",
+     "weather",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lake-effect snow",
+    "pos": "noun",
+    "def": "Heavy snow that falls when cold wind crosses a warmer lake.",
+    "ex": "Lake-effect snow covers towns on the shore of Lake Huron.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather",
+     "Canadian"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Snowball Earth",
+    "pos": "noun",
+    "def": "An idea that the whole planet, or nearly all of it, was frozen over about 700 million years ago.",
+    "ex": "Rocks in Yukon hold clues to Snowball Earth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "science",
+     "history"
+    ],
+    "g": 7
    }
   ],
   "treasure": [
@@ -746,7 +2024,8 @@
     "themes": [
      "winter",
      "Arctic"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "penitentes",
@@ -754,11 +2033,12 @@
     "def": "Tall, thin spikes of snow formed by sunlight high in the mountains.",
     "ex": "Fields of penitentes looked like crowds of hooded people.",
     "say": "pen-ih-TEN-tays",
-    "note": "Spanish for penitents. Charles Darwin described them in the Andes in 1835.",
+    "note": "Spanish for penitents (people who show they are sorry for doing wrong), who walked in tall pointed hoods. Charles Darwin saw such ice in the Andes in 1835.",
     "themes": [
      "ice",
      "mountains"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "suncups",
@@ -770,7 +2050,8 @@
     "themes": [
      "winter",
      "mountains"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "graupel",
@@ -782,7 +2063,8 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "rime",
@@ -794,19 +2076,21 @@
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "snow roller",
     "pos": "noun",
     "def": "A log of snow rolled up by the wind all on its own.",
-    "ex": "Snow rollers dotted the field like jelly rolls.",
+    "ex": "One snow roller after another dotted the field like jelly rolls.",
     "say": "",
     "note": "Rare: they need wet snow, a strong wind and just the right ground.",
     "themes": [
      "winter",
      "weather"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "frost flowers",
@@ -818,7 +2102,8 @@
     "themes": [
      "winter",
      "patterns"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "frost quake",
@@ -830,7 +2115,8 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "needle ice",
@@ -842,7 +2128,8 @@
     "themes": [
      "winter",
      "science"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "candle ice",
@@ -855,7 +2142,8 @@
      "ice",
      "spring",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "anchor ice",
@@ -866,7 +2154,8 @@
     "note": "",
     "themes": [
      "ice"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "brash ice",
@@ -878,7 +2167,8 @@
     "themes": [
      "ice",
      "ocean"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "growler",
@@ -891,7 +2181,8 @@
      "ice",
      "ocean",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "bergy bit",
@@ -904,7 +2195,8 @@
      "ice",
      "ocean",
      "Canadian"
-    ]
+    ],
+    "g": 3
    },
    {
     "w": "nilas",
@@ -916,7 +2208,8 @@
     "themes": [
      "ice",
      "ocean"
-    ]
+    ],
+    "g": 4
    },
    {
     "w": "snirt",
@@ -929,7 +2222,8 @@
      "winter",
      "blended words",
      "Canadian"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "qanik",
@@ -942,7 +2236,8 @@
      "winter",
      "from Indigenous languages",
      "Canadian"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "aput",
@@ -955,7 +2250,8 @@
      "winter",
      "from Indigenous languages",
      "Canadian"
-    ]
+    ],
+    "g": 2
    },
    {
     "w": "pukak",
@@ -968,7 +2264,8 @@
      "winter",
      "science",
      "from Indigenous languages"
-    ]
+    ],
+    "g": 5
    },
    {
     "w": "qali",
@@ -981,7 +2278,388 @@
      "winter",
      "trees",
      "from Indigenous languages"
-    ]
+    ],
+    "g": 3
+   },
+   {
+    "w": "apricity",
+    "pos": "noun",
+    "def": "The warmth of the sun in winter.",
+    "ex": "The cat lay in the apricity by the window.",
+    "say": "uh-PRIS-ih-tee",
+    "note": "Latin apricus, sunny. Henry Cockeram put it in his dictionary in 1623, and hardly anyone has used it since.",
+    "themes": [
+     "winter",
+     "sun"
+    ],
+    "g": 2
+   },
+   {
+    "w": "conkerbell",
+    "pos": "noun",
+    "def": "An old word for an icicle.",
+    "ex": "A row of conkerbells hung from the barn roof.",
+    "say": "KON-ker-bel",
+    "note": "From the southwest of England; people took it to Newfoundland.",
+    "themes": [
+     "winter",
+     "ice",
+     "Canadian"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hoarfrost",
+    "pos": "noun",
+    "def": "White, feathery frost that covers grass and trees on cold, clear nights.",
+    "ex": "Hoarfrost made every twig look like lace.",
+    "say": "HOR-frost",
+    "note": "Hoar is an old word for white or grey with age.",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "diamond dust",
+    "pos": "noun",
+    "def": "Tiny ice crystals that float and glitter in very cold, clear air.",
+    "ex": "Diamond dust sparkled around the street lamp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "silver thaw",
+    "pos": "noun",
+    "def": "A coat of clear ice on trees and wires after freezing rain.",
+    "ex": "After the silver thaw, the whole forest shone like glass.",
+    "say": "",
+    "note": "Used in Atlantic Canada and on the west coast.",
+    "themes": [
+     "winter",
+     "weather",
+     "Canadian"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spindrift",
+    "pos": "noun",
+    "def": "Fine snow or sea spray blown along by the wind.",
+    "ex": "Spindrift stung our faces at the top of the ridge.",
+    "say": "SPIN-drift",
+    "note": "From an old Scottish way to say spoondrift; to spoon was to sail before the wind.",
+    "themes": [
+     "winter",
+     "weather",
+     "ocean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "skiff",
+    "pos": "noun",
+    "def": "A very light layer of snow on the ground.",
+    "ex": "There was only a skiff of snow, not enough to slide on.",
+    "say": "",
+    "note": "An old Scottish word, still used in western Canada. A skiff is also a small boat.",
+    "themes": [
+     "winter",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "corn snow",
+    "pos": "noun",
+    "def": "Spring snow made of small, round, icy grains.",
+    "ex": "Corn snow crunched under our skis in April.",
+    "say": "",
+    "note": "Corn here means grain.",
+    "themes": [
+     "winter",
+     "spring",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sugar snow",
+    "pos": "noun",
+    "def": "Late spring snow that keeps the maple sap running.",
+    "ex": "Grandpa was glad of the sugar snow, for it meant more syrup.",
+    "say": "",
+    "note": "Sap is the sweet juice inside a tree.",
+    "themes": [
+     "spring",
+     "trees",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "snow-broth",
+    "pos": "noun",
+    "def": "Melted snow, or snow and water mixed.",
+    "ex": "By noon the path was all snow-broth.",
+    "say": "",
+    "note": "Shakespeare wrote of a man whose blood was as cold as snow-broth.",
+    "themes": [
+     "winter",
+     "Shakespeare"
+    ],
+    "g": 2
+   },
+   {
+    "w": "frore",
+    "pos": "adjective",
+    "def": "An old, poetic word for frozen or very cold.",
+    "ex": "The frore branches creaked in the dark.",
+    "say": "FROR",
+    "note": "An old form of frozen.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gelid",
+    "pos": "adjective",
+    "def": "Very cold, like ice.",
+    "ex": "She dipped one toe into the gelid lake.",
+    "say": "JEL-id",
+    "note": "Latin gelu, frost.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "algid",
+    "pos": "adjective",
+    "def": "Cold and chilly.",
+    "ex": "The algid wind blew through the cracks in the wall.",
+    "say": "AL-jid",
+    "note": "Latin algere, to be cold.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "brumal",
+    "pos": "adjective",
+    "def": "Having to do with winter.",
+    "ex": "A brumal silence lay over the garden.",
+    "say": "BROO-mul",
+    "note": "Latin bruma, the shortest day of the year.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hiemal",
+    "pos": "adjective",
+    "def": "Having to do with winter.",
+    "ex": "Bare trees are part of the hiemal landscape.",
+    "say": "HY-uh-mul",
+    "note": "Latin hiems, winter.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hibernal",
+    "pos": "adjective",
+    "def": "Having to do with winter; wintry.",
+    "ex": "The birds had gone, and the woods had a hibernal look.",
+    "say": "hy-BUR-nul",
+    "note": "From the same Latin word as hibernate.",
+    "themes": [
+     "winter",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "niveous",
+    "pos": "adjective",
+    "def": "Like snow; snowy white.",
+    "ex": "The swan spread its niveous wings.",
+    "say": "NIV-ee-us",
+    "note": "Latin nix, snow.",
+    "themes": [
+     "winter",
+     "colours",
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "snell",
+    "pos": "adjective",
+    "def": "Bitterly cold and sharp, as a wind can be.",
+    "ex": "A snell wind came off the sea.",
+    "say": "",
+    "note": "An old Scottish word; it first meant quick.",
+    "themes": [
+     "winter",
+     "weather",
+     "Scotland"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ballicatter",
+    "pos": "noun",
+    "def": "A band of ice along the shore, made by waves and spray.",
+    "ex": "We jumped from the ballicatter to the beach.",
+    "say": "BAL-ih-kat-er",
+    "note": "A Newfoundland word, perhaps from barricade (a blocking wall).",
+    "themes": [
+     "ice",
+     "ocean",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clumper",
+    "pos": "noun",
+    "def": "A small, floating chunk of ice.",
+    "ex": "A clumper bumped against the side of the boat.",
+    "say": "KLUM-per",
+    "note": "A Newfoundland word.",
+    "themes": [
+     "ice",
+     "ocean",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sish",
+    "pos": "noun",
+    "def": "Fine, crunchy bits of ice floating on the sea.",
+    "ex": "The boat hissed as it moved through the sish.",
+    "say": "",
+    "note": "A Newfoundland word that sounds like the ice.",
+    "themes": [
+     "ice",
+     "ocean",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "slob ice",
+    "pos": "noun",
+    "def": "Thick, slushy sea ice.",
+    "ex": "The fishing boats could not get through the slob ice.",
+    "say": "",
+    "note": "A Newfoundland word; slob is from Irish slab, mud.",
+    "themes": [
+     "ice",
+     "ocean",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ice pan",
+    "pos": "noun",
+    "def": "A flat piece of floating ice.",
+    "ex": "A seal pup slept on an ice pan.",
+    "say": "",
+    "note": "A Newfoundland and Labrador word.",
+    "themes": [
+     "ice",
+     "ocean",
+     "Canadian"
+    ],
+    "g": 2
+   },
+   {
+    "w": "grease ice",
+    "pos": "noun",
+    "def": "A thin, soupy layer of new ice that makes the sea look oily.",
+    "ex": "Grease ice made the waves smooth and dull.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ice",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sea smoke",
+    "pos": "noun",
+    "def": "Fog that rises like steam when very cold air blows over warmer water.",
+    "ex": "The harbour vanished in sea smoke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "winter",
+     "weather",
+     "ocean"
+    ],
+    "g": 4
+   },
+   {
+    "w": "feefle",
+    "pos": "verb",
+    "def": "To swirl, as snow does around a corner.",
+    "ex": "Watch the snow feefle around the chimney.",
+    "say": "FEE-ful",
+    "note": "An old Scottish word.",
+    "themes": [
+     "winter",
+     "weather",
+     "Scotland"
+    ],
+    "g": 2
+   },
+   {
+    "w": "flindrikin",
+    "pos": "noun",
+    "def": "A light snow shower.",
+    "ex": "It was only a flindrikin, and the sun soon came back.",
+    "say": "FLIN-drih-kin",
+    "note": "An old Scottish word.",
+    "themes": [
+     "winter",
+     "weather",
+     "Scotland"
+    ],
+    "g": 2
+   },
+   {
+    "w": "icewine",
+    "pos": "noun",
+    "def": "A sweet wine pressed from grapes that froze on the vine.",
+    "ex": "Workers pick the grapes for icewine at night, in the deep cold.",
+    "say": "",
+    "note": "First made in Germany; Canada is now one of the biggest makers.",
+    "themes": [
+     "winter",
+     "drinks",
+     "Canadian"
+    ],
+    "g": 6
    }
   ]
  },
@@ -994,7 +2672,9 @@
   "Dictionary of Canadianisms on Historical Principles, 2nd ed. (DCHP-2)",
   "Parks Canada (Pingo National Landmark)",
   "William O. Pruitt, Wild Harmony (1967; Inupiaq snow terms used by scientists)",
-  "Inuit Tapiriit Kanatami (Inuktitut terms)"
+  "Inuit Tapiriit Kanatami (Inuktitut terms)",
+  "Wordnik (American Heritage Dictionary, Century Dictionary, Webster 1913 and Wiktionary entries side by side)",
+  "Dictionary of Newfoundland English and Dictionary of Canadianisms (ballicatter, clumper, conkerbell, sish, slob ice)"
  ],
- "notes": "Our own Canadian list from the plan's section 4b (snow and ice). Pilot list 04 (Weather) already has some winter words; to avoid repeats, wind chill, whiteout, hoarfrost, diamond dust and silver thaw are not used here, but graupel and rime are kept because the plan names them for this list. Indigenous snow words are credited to Inuktitut or Inupiaq; it would be good to have them checked by an Inuit language educator. Left out: nothing for the work-safe rule. Frostbite is kept as a safety word."
+ "notes": "Our own Canadian list from the plan's section 4b (snow and ice). Pilot list 04 (Weather) already has some winter words; to avoid repeats, wind chill, whiteout, hoarfrost, diamond dust and silver thaw are not used here, but graupel and rime are kept because the plan names them for this list. Indigenous snow words are credited to Inuktitut or Inupiaq; it would be good to have them checked by an Inuit language educator. Left out: nothing for the work-safe rule. Frostbite is kept as a safety word. December 2026: every word has a grade by its meaning, and the list was about doubled with new words, each rare one checked in at least two dictionaries. No words from Indigenous languages were added. Wind chill, whiteout, hoarfrost, diamond dust and silver thaw are now here too, because each list stands alone. Marked as probably not for the classroom: icewine (an alcoholic drink)."
 }
