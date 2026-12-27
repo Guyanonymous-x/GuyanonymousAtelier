@@ -12,7 +12,7 @@
     "def": "A warm knitted winter hat.",
     "ex": "Put on your toque; it's cold!",
     "say": "TOOK",
-    "note": "Also spelled tuque.",
+    "note": "Also spelled tuque. It rhymes with duke.",
     "themes": [
      "Canadianisms",
      "clothing",
@@ -156,7 +156,7 @@
     "def": "A long, light boat with pointed ends.",
     "ex": "We paddled the canoe to the island.",
     "say": "kuh-NOO",
-    "note": "From Taíno, a language of the Caribbean, through Spanish.",
+    "note": "From canoa, a word of the Taíno people of the Caribbean, through Spanish.",
     "themes": [
      "from Indigenous languages",
      "boats"
@@ -221,7 +221,7 @@
     "def": "A long, flat sled with a curled front.",
     "ex": "We raced down the hill on a toboggan.",
     "say": "tuh-BOG-un",
-    "note": "From Mi'kmaq, through Canadian French.",
+    "note": "By way of Canadian French, from the Mi'kmaq or Maliseet word for a sled.",
     "themes": [
      "from Indigenous languages",
      "winter"
@@ -652,7 +652,7 @@
     "def": "A simple flat bread, often cooked in a pan or over a fire.",
     "ex": "We cooked bannock on sticks over the campfire.",
     "say": "BAN-uk",
-    "note": "The word is Scottish Gaelic; bannock is now an important food in many First Nations and Métis communities.",
+    "note": "The word is very old and came to Canada with people from Scotland. Bannock is now an important food in many First Nations and Métis communities.",
     "themes": [
      "food"
     ],
@@ -664,7 +664,7 @@
     "def": "A small purple berry that grows on bushes on the Prairies.",
     "ex": "We picked saskatoons for a pie.",
     "say": "sas-kuh-TOON",
-    "note": "From Cree misâskwatômina. The city of Saskatoon is named after it.",
+    "note": "From Cree misâskwatômina. The city of Saskatoon is usually said to be named after the berry.",
     "themes": [
      "from Indigenous languages",
      "food",
@@ -701,7 +701,7 @@
    {
     "w": "pemmican",
     "pos": "noun",
-    "def": "Dried meat pounded with fat and berries, a long-lasting travel food.",
+    "def": "Dried meat pounded with fat and sometimes berries, a long-lasting travel food.",
     "ex": "Fur traders carried pemmican on long canoe trips.",
     "say": "PEM-ih-kun",
     "note": "From Cree pimîhkân.",
@@ -1016,7 +1016,7 @@
     "def": "A game in which players flick small wooden discs toward the middle of a round board.",
     "ex": "Grandpa always beats me at crokinole.",
     "say": "KROH-kuh-nohl",
-    "note": "From a French word for a flick of the finger. The oldest known board was made in Ontario around 1875.",
+    "note": "From a French word for a flick of the finger. The oldest known board was made in Ontario around 1876.",
     "themes": [
      "Canadianisms"
     ],
@@ -1339,10 +1339,10 @@
    {
     "w": "inuksuk",
     "pos": "noun",
-    "def": "A stone figure built by the Inuit as a landmark (something that shows people where they are) or guide.",
+    "def": "A stone landmark (something that shows people where they are) built by Inuit to guide travellers or mark a place.",
     "ex": "An inuksuk stood on the hilltop pointing the way.",
     "say": "ih-NOOK-sook",
-    "note": "Inuktitut. A stone figure shaped like a person is called an inunnguaq.",
+    "note": "From Inuktitut. Two or more are called inuksuit. A stone figure shaped like a person is called an inunnguaq.",
     "themes": [
      "from Indigenous languages"
     ],
@@ -1380,7 +1380,7 @@
     "def": "A large, hairy, ape-like creature said to live in the forests of the West Coast.",
     "ex": "Campers swapped stories about the sasquatch.",
     "say": "SAS-kwach",
-    "note": "From sásq'ets in Halq'eméylem, a Coast Salish language.",
+    "note": "From sásq'ets in Halq'eméylem, the language of the Sts'ailes and their neighbours in southern British Columbia.",
     "themes": [
      "from Indigenous languages",
      "mythical creatures"
@@ -1393,7 +1393,7 @@
     "def": "A ceremony (special gathering with old customs) of the Pacific Northwest First Nations in which hosts give gifts, share food and mark important events.",
     "ex": "The family hosted a potlatch to celebrate the new totem pole.",
     "say": "POT-lach",
-    "note": "From Chinook Jargon, which took it from Nuu-chah-nulth. The Canadian government banned potlatches from 1885 to 1951.",
+    "note": "From Chinook Jargon, which took it from a Nuu-chah-nulth word for giving. The Canadian government banned potlatches from 1885 to 1951.",
     "themes": [
      "from Indigenous languages",
      "Canadian history"
@@ -1697,7 +1697,7 @@
     "def": "A dike (a long wall of earth that holds back water) with a one-way gate that lets river water out but keeps the tide off the fields.",
     "ex": "The Acadian farmers built an aboiteau to turn the salt marsh into farmland.",
     "say": "ab-wah-TOH",
-    "note": "The Acadians (French settlers of the Maritimes) built them in the 1600s, and some still stand.",
+    "note": "The Acadians (French settlers of the Maritimes) built them in the 1600s, and dikes still protect some of that farmland today.",
     "themes": [
      "French Canadian",
      "Canadian history"
@@ -1965,7 +1965,7 @@
     "def": "The capital city of Canada.",
     "ex": "Parliament meets in Ottawa.",
     "say": "",
-    "note": "Named after the Odawa people. Their name comes from an Anishinaabe word meaning to trade.",
+    "note": "Probably from an Anishinaabe word to do with trading. The name of the Odawa, a First Nation, is often traced to the same word.",
     "themes": [
      "from Indigenous languages",
      "place names"
@@ -2030,7 +2030,7 @@
     "def": "A territory in Canada's northwest, named after its great river.",
     "ex": "The Yukon River flows all the way to the Bering Sea.",
     "say": "YOO-kon",
-    "note": "From a Gwich'in name for the river, meaning great river.",
+    "note": "From a Gwich'in name for the river. It has long been explained as great river, but it may really mean white water river, for the pale mud in the water.",
     "themes": [
      "from Indigenous languages",
      "place names"
@@ -2043,7 +2043,7 @@
     "def": "A self-important person in charge.",
     "ex": "All the high muckamucks sat at the head table.",
     "say": "MUK-uh-muk",
-    "note": "From Chinook Jargon, words that meant plenty to eat.",
+    "note": "Probably from Chinook Jargon words that meant plenty to eat.",
     "themes": [
      "from Indigenous languages",
      "Chinook Jargon"
@@ -2271,7 +2271,7 @@
     "pos": "noun",
     "def": "An old slang word for money from the government for people who have no work.",
     "ex": "When the mill closed, half the town was on pogey.",
-    "say": "POH-gee",
+    "say": "POH-ghee",
     "note": "Common in the Great Depression (the hard years of the 1930s). It can sound rude today.",
     "themes": [
      "Canadianisms",

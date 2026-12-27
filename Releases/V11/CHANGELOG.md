@@ -1,6 +1,34 @@
-# Guy's Atelier v11.5: changes
+# Guy's Atelier v11.6: changes
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## New: Words, a section of its own
+- "Words" stands at the top of the library, next to School, Art & craft, Patterns, and Paper & everyday. It is in English.
+- A dictionary of lost, old and less used words, and 72 word collections: from castles, clouds and hockey to dances, old money, phobias and words for telling the future. Together they hold about 11,900 different words, each with its meaning, a sentence, how to say it and, where it is known, where it comes from. Type a word to find it, or choose a letter.
+- Every word has a grade: the lowest grade that it suits, by what it means and not by how long it is. The grades are a guide. Read a list before you hand it out.
+- The full version is for everyone (sheets 1300 to 1372). Words about sex, drugs and violence are marked "Probably Not for the Classroom", and one box takes them off the page.
+- The K to 12 version is in School (sheets 1177 to 1247). The marked words are not in it, it is sorted by grade, you can stop at a grade, and each collection has a practice page with answers. Two collections, on killing and on drinks and parties, are only in the full version.
+- The word puzzles, word games and word makers are in Words too. For any of them you can tick collections and letters of the dictionary, in any mix, and say for which grades and how many words.
+
+## New: say what you really mean (sheets 1430 to 1468)
+- 39 posters for tired words and phrases, such as "said", "nice", "good" and "very": clearer words sorted by what you mean, sentences before and after, and a practice page.
+
+## New: English idioms (sheets 1480 to 1491)
+- Twelve posters with 192 sayings, from animals and food to the sea, the stage and Canada. Each has a picture, what it really means, a sentence, a grade and, where it is known, how it began. Where nobody knows, the poster says so.
+
+## New: punctuation, from the period to marks that nobody uses any more (sheets 1165 to 1176)
+- Twelve sets that together cover kindergarten to grade 12, each with how to use the marks and practice pages with answers: end marks, the comma, the Oxford comma, the apostrophe, quotation marks, colon and semicolon, hyphen and dashes, brackets, how marks change your voice, rare marks, marks of the past, and modern attempts such as the interrobang. In English, French and Spanish, each by its own rules.
+
+## Better
+- Output types that cannot work with the open page are grey, and say why.
+- On a phone, each row of a table on a web page sheet is a card with its headings.
+- Blanks to write in are as wide as their answer needs.
+- A sheet with every part switched off says "Choose at least one part."
+
+## Corrected
+- Under "Stored here", each of the two boxes about forgetting now works on its own. One of them used to grey out both.
+
+# v11.5
 
 ## Your privacy: the app now forgets what you type
 - The switch "Forget everything when I close the app" is now on from the start. Lists, notes, favourites and settings are gone when you close or reload the app. Until now a browser kept them, and everyone who used it could read them.

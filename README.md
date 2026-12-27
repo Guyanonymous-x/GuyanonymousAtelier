@@ -8,7 +8,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 ## What's inside
 
-- **One library:** every sheet, plate, lesson and pattern generator has one place on one of four shelves: **School**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 17 sections. One search box looks through all of it, by word or by number.
+- **One library:** every sheet, plate, lesson and pattern generator has one place on one of five shelves: **School**, **Words**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 21 sections. One search box looks through all of it, by word or by number.
 - **Tags:** narrow the list by kind (worksheet, blank paper, something to make), by grade (K–3, 4–6, 7–9, 10–12), by use (to colour, to cut out, has answers) or by season and theme. Each tag shows how many items it has, and one button clears them all.
 - **See also:** each group links to related groups elsewhere in the library.
 - **Four doors:** **I teach**, **I make art**, **Paper, Templates, and more**, and **Everything**. A door shows the part of the library that suits you; the search still looks through everything.
@@ -21,6 +21,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Pattern generators:** 62 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. They include your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
 - **Effects for any drawing:** colours and palettes, click to colour, textures, bands that go over and under, layers, mixing two designs, bending, changing across the page, filling a shape, and a proportion overlay.
 - **Make real things:** a repeat tile without a seam, large prints over several pages, stained glass, laser cutting, quilt, cross-stitch and mosaic patterns, paper models, and a labyrinth to lay out on the ground.
+- **Words (new in v11.6, in English):** a dictionary of lost, old and less used words and 72 word collections, about 11,900 different words, each with its meaning, a sentence, how to say it and a grade. There is a full version for everyone and a K to 12 version for school, and any mix of them can fill the word puzzles.
+- **Posters about words (new in v11.6, in English):** 39 on saying what you really mean, and twelve with 192 idioms, each with a picture and its meaning.
+- **Punctuation (new in v11.6):** twelve sets that together cover kindergarten to grade 12, from the period to marks that nobody uses any more, with practice pages and answers.
 - **The sheets on supporting LGBTQ+ students (new in v11.5):** normal web pages on screen, with links to click and blanks to type in. What you type is printed and goes into the PDF.
 - **Private by default (new in v11.5):** the app forgets everything you type when you close it. You can choose a folder on your computer and tick which pages, sections or lists it saves there, or turn forgetting off.
 - **SOGI 123 (new in v11.4):** one sheet with direct links to its website, guides, lesson plans and pages for parents. Each opens in a new browser tab.
