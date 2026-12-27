@@ -3,12 +3,13 @@
  "title": "In Space",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "Space begins about 100 kilometres above our heads and goes on farther than anyone can imagine. Here are words for the planets, rockets and the space station, and a few old sky words that stargazers have used for centuries.",
+ "intro": "Space begins about 100 kilometres above our heads and goes on farther than anyone can imagine. Here are words for the planets, the moon and the stars, for rockets and the people who fly in them, for the big questions of astronomy, and for old sky words that stargazers have used for centuries.",
  "tiers": {
   "starter": [
    {
     "w": "sun",
     "pos": "noun",
+    "g": 0,
     "def": "The star in the middle of our solar system that gives us light.",
     "ex": "The sun rose over the lake.",
     "say": "",
@@ -21,7 +22,8 @@
    {
     "w": "moon",
     "pos": "noun",
-    "def": "The big round rock that goes around Earth and shines at night.",
+    "g": 0,
+    "def": "The big round ball of rock that goes around Earth and shines at night.",
     "ex": "The moon was full and bright tonight.",
     "say": "",
     "note": "",
@@ -32,7 +34,8 @@
    {
     "w": "star",
     "pos": "noun",
-    "def": "A huge ball of hot gas that shines in the night sky.",
+    "g": 0,
+    "def": "A huge ball of hot, glowing gas far away in space.",
     "ex": "I wished on the first star I saw.",
     "say": "",
     "note": "",
@@ -44,6 +47,7 @@
    {
     "w": "planet",
     "pos": "noun",
+    "g": 0,
     "def": "A big round world that travels around a star.",
     "ex": "Earth is the planet we live on.",
     "say": "",
@@ -53,6 +57,7 @@
    {
     "w": "Earth",
     "pos": "noun",
+    "g": 0,
     "def": "The planet we live on.",
     "ex": "From space, Earth looks blue and white.",
     "say": "",
@@ -62,6 +67,7 @@
    {
     "w": "rocket",
     "pos": "noun",
+    "g": 0,
     "def": "A tall machine that blasts off into space.",
     "ex": "The rocket roared into the sky.",
     "say": "",
@@ -74,6 +80,7 @@
    {
     "w": "astronaut",
     "pos": "noun",
+    "g": 0,
     "def": "A person who travels into space.",
     "ex": "The astronaut floated inside the station.",
     "say": "AS-truh-not",
@@ -85,6 +92,7 @@
    {
     "w": "space suit",
     "pos": "noun",
+    "g": 0,
     "def": "A special suit that keeps an astronaut safe in space.",
     "ex": "Her space suit had a big round helmet.",
     "say": "",
@@ -96,6 +104,7 @@
    {
     "w": "sky",
     "pos": "noun",
+    "g": 0,
     "def": "The space above us where we see clouds and stars.",
     "ex": "The night sky was full of stars.",
     "say": "",
@@ -107,6 +116,7 @@
    {
     "w": "Mars",
     "pos": "noun",
+    "g": 1,
     "def": "The red planet, next to Earth.",
     "ex": "Robots drive across the dusty ground on Mars.",
     "say": "",
@@ -119,6 +129,7 @@
    {
     "w": "Jupiter",
     "pos": "noun",
+    "g": 1,
     "def": "The biggest planet, with stripes and a giant red spot.",
     "ex": "Jupiter is bigger than all the other planets put together.",
     "say": "JOO-pih-ter",
@@ -130,6 +141,7 @@
    {
     "w": "Saturn",
     "pos": "noun",
+    "g": 1,
     "def": "The planet with wide, bright rings around it.",
     "ex": "I drew Saturn with yellow rings.",
     "say": "SAT-ern",
@@ -141,6 +153,7 @@
    {
     "w": "blast off",
     "pos": "verb",
+    "g": 0,
     "def": "To leave the ground very fast, like a rocket.",
     "ex": "Five, four, three, two, one, blast off!",
     "say": "",
@@ -150,6 +163,7 @@
    {
     "w": "float",
     "pos": "verb",
+    "g": 0,
     "def": "To hang or drift gently without falling.",
     "ex": "Astronauts float in the space station.",
     "say": "",
@@ -161,6 +175,7 @@
    {
     "w": "alien",
     "pos": "noun",
+    "g": 0,
     "def": "A make-believe creature from another planet.",
     "ex": "My story has a friendly green alien.",
     "say": "AY-lee-un",
@@ -172,7 +187,8 @@
    {
     "w": "crater",
     "pos": "noun",
-    "def": "A big round hole made when a rock hits the ground.",
+    "g": 2,
+    "def": "A big round hole made when a rock from space hits the ground.",
     "ex": "The moon is covered with craters.",
     "say": "KRAY-ter",
     "note": "",
@@ -183,7 +199,8 @@
    {
     "w": "comet",
     "pos": "noun",
-    "def": "A ball of ice and dust with a long glowing tail.",
+    "g": 2,
+    "def": "A ball of ice and dust with a long glowing tail that flies around the sun.",
     "ex": "We saw a comet through the telescope.",
     "say": "KOM-it",
     "note": "",
@@ -194,7 +211,8 @@
    {
     "w": "telescope",
     "pos": "noun",
-    "def": "A tube with lenses that makes faraway things look closer.",
+    "g": 1,
+    "def": "A tube with special glass that makes faraway things look closer.",
     "ex": "Through the telescope, I saw Saturn's rings.",
     "say": "",
     "note": "",
@@ -206,6 +224,7 @@
    {
     "w": "orbit",
     "pos": "verb",
+    "g": 2,
     "def": "To travel around and around something in space.",
     "ex": "The moon orbits Earth.",
     "say": "",
@@ -215,6 +234,7 @@
    {
     "w": "spaceship",
     "pos": "noun",
+    "g": 0,
     "def": "A vehicle that carries people or things through space.",
     "ex": "We built a spaceship out of a big box.",
     "say": "",
@@ -222,12 +242,153 @@
     "themes": [
      "vehicles"
     ]
+   },
+   {
+    "w": "night",
+    "pos": "noun",
+    "g": 0,
+    "def": "The dark time when the sun is on the other side of Earth.",
+    "ex": "At night we can see the stars.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "times of day"
+    ]
+   },
+   {
+    "w": "sunlight",
+    "pos": "noun",
+    "g": 0,
+    "def": "The light that comes from the sun.",
+    "ex": "Sunlight warmed my face.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "moonlight",
+    "pos": "noun",
+    "g": 0,
+    "def": "The soft light we see from the moon.",
+    "ex": "The snow looked blue in the moonlight.",
+    "say": "",
+    "note": "The moon does not make light. It bounces the sun's light to us.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "twinkle",
+    "pos": "verb",
+    "g": 0,
+    "def": "To shine with a light that seems to flicker.",
+    "ex": "Stars twinkle in the night sky.",
+    "say": "TWINK-ul",
+    "note": "Moving air bends the starlight, and that makes it flicker.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "full moon",
+    "pos": "noun",
+    "g": 0,
+    "def": "The moon when we see all of its round face.",
+    "ex": "The full moon looked like a big silver plate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "robot",
+    "pos": "noun",
+    "g": 0,
+    "def": "A machine that can move and do jobs by itself.",
+    "ex": "A robot picks up rocks on Mars.",
+    "say": "ROH-bot",
+    "note": "From a Czech word for forced work, first used in a play written in 1920.",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "spin",
+    "pos": "verb",
+    "g": 0,
+    "def": "To turn round and round.",
+    "ex": "Earth spins like a top.",
+    "say": "",
+    "note": "One full spin of Earth takes one day.",
+    "themes": [
+     "ways to move"
+    ]
+   },
+   {
+    "w": "flying saucer",
+    "pos": "noun",
+    "g": 1,
+    "def": "A round, flat spaceship in stories about aliens.",
+    "ex": "A flying saucer landed on the roof in my comic.",
+    "say": "SAW-ser",
+    "note": "",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "shooting star",
+    "pos": "noun",
+    "g": 1,
+    "def": "A streak of light in the night sky, made by a bit of space rock burning up.",
+    "ex": "We made a wish on a shooting star.",
+    "say": "",
+    "note": "It is not a star. The science word is meteor.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "liftoff",
+    "pos": "noun",
+    "g": 1,
+    "def": "The moment when a rocket leaves the ground.",
+    "ex": "We held our breath at liftoff.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "footprint",
+    "pos": "noun",
+    "g": 1,
+    "def": "The mark a foot leaves in dirt, sand or snow.",
+    "ex": "An astronaut left a footprint on the moon.",
+    "say": "",
+    "note": "With no wind or rain up there, the footprints from 1969 could last for millions of years.",
+    "themes": []
+   },
+   {
+    "w": "shadow",
+    "pos": "noun",
+    "g": 1,
+    "def": "A dark shape made when something blocks the light.",
+    "ex": "Night is Earth's own shadow.",
+    "say": "SHAD-oh",
+    "note": "",
+    "themes": [
+     "light"
+    ]
    }
   ],
   "stretch": [
    {
     "w": "solar system",
     "pos": "noun",
+    "g": 2,
     "def": "The sun and all the planets, moons and rocks that travel around it.",
     "ex": "Our solar system has eight planets.",
     "say": "",
@@ -237,6 +398,7 @@
    {
     "w": "galaxy",
     "pos": "noun",
+    "g": 3,
     "def": "A huge group of billions of stars held together.",
     "ex": "Our galaxy is called the Milky Way.",
     "say": "GAL-uk-see",
@@ -246,6 +408,7 @@
    {
     "w": "Milky Way",
     "pos": "noun",
+    "g": 3,
     "def": "The galaxy we live in, seen as a pale band across the night sky.",
     "ex": "Far from city lights, we saw the Milky Way stretch across the sky.",
     "say": "",
@@ -257,6 +420,7 @@
    {
     "w": "constellation",
     "pos": "noun",
+    "g": 3,
     "def": "A group of stars that seem to make a picture in the sky.",
     "ex": "Orion is an easy constellation to spot in winter.",
     "say": "kon-stuh-LAY-shun",
@@ -269,6 +433,7 @@
    {
     "w": "asteroid",
     "pos": "noun",
+    "g": 3,
     "def": "A rocky lump that travels around the sun.",
     "ex": "Most asteroids orbit between Mars and Jupiter.",
     "say": "AS-ter-oyd",
@@ -278,6 +443,7 @@
    {
     "w": "meteor",
     "pos": "noun",
+    "g": 3,
     "def": "A streak of light made when a space rock burns up in our air.",
     "ex": "We counted twenty meteors on the August night.",
     "say": "MEE-tee-er",
@@ -289,6 +455,7 @@
    {
     "w": "meteorite",
     "pos": "noun",
+    "g": 3,
     "def": "A space rock that lands on Earth.",
     "ex": "The museum lets you touch a real meteorite.",
     "say": "MEE-tee-er-ite",
@@ -300,6 +467,7 @@
    {
     "w": "gravity",
     "pos": "noun",
+    "g": 3,
     "def": "The force that pulls things toward each other, like a ball to the ground.",
     "ex": "Gravity keeps the moon in orbit around Earth.",
     "say": "GRAV-ih-tee",
@@ -311,7 +479,8 @@
    {
     "w": "satellite",
     "pos": "noun",
-    "def": "Anything that orbits a planet, such as a moon or a machine.",
+    "g": 3,
+    "def": "Anything that orbits (goes around) a planet, such as a moon or a machine.",
     "ex": "Weather satellites send pictures of clouds.",
     "say": "SAT-uh-lite",
     "note": "",
@@ -322,6 +491,7 @@
    {
     "w": "space station",
     "pos": "noun",
+    "g": 2,
     "def": "A large spacecraft where astronauts live and work for months.",
     "ex": "The space station circles Earth about every 90 minutes.",
     "say": "",
@@ -333,6 +503,7 @@
    {
     "w": "Canadarm",
     "pos": "noun",
+    "g": 3,
     "def": "A Canadian robot arm used on the space shuttle and space station.",
     "ex": "The Canadarm grabbed the cargo ship and pulled it in.",
     "say": "KAN-uh-darm",
@@ -345,6 +516,7 @@
    {
     "w": "launch",
     "pos": "verb",
+    "g": 2,
     "def": "To send a rocket or spacecraft into the sky.",
     "ex": "They will launch the rocket at dawn.",
     "say": "LONCH",
@@ -354,6 +526,7 @@
    {
     "w": "countdown",
     "pos": "noun",
+    "g": 1,
     "def": "Counting backward to zero before something starts.",
     "ex": "The whole class joined in the countdown.",
     "say": "",
@@ -365,7 +538,8 @@
    {
     "w": "rover",
     "pos": "noun",
-    "def": "A robot car that drives on another planet or moon.",
+    "g": 2,
+    "def": "A robot car that drives on a moon or another planet.",
     "ex": "The rover took pictures of rocks on Mars.",
     "say": "",
     "note": "",
@@ -377,7 +551,8 @@
    {
     "w": "eclipse",
     "pos": "noun",
-    "def": "When the moon blocks the sun, or Earth's shadow falls on the moon.",
+    "g": 3,
+    "def": "A time when the moon blocks the sun, or when Earth's shadow falls on the moon.",
     "ex": "We watched the eclipse with special glasses.",
     "say": "ih-KLIPS",
     "note": "Never look at the sun without proper eclipse glasses.",
@@ -388,6 +563,7 @@
    {
     "w": "lunar",
     "pos": "adjective",
+    "g": 3,
     "def": "Having to do with the moon.",
     "ex": "The lunar rover drove across the dusty plain.",
     "say": "LOO-ner",
@@ -397,6 +573,7 @@
    {
     "w": "solar",
     "pos": "adjective",
+    "g": 3,
     "def": "Having to do with the sun.",
     "ex": "Solar panels make power from sunlight.",
     "say": "SOH-ler",
@@ -406,6 +583,7 @@
    {
     "w": "Mercury",
     "pos": "noun",
+    "g": 2,
     "def": "The smallest planet and the closest to the sun.",
     "ex": "A year on Mercury is only 88 Earth days.",
     "say": "MUR-kyuh-ree",
@@ -417,6 +595,7 @@
    {
     "w": "Venus",
     "pos": "noun",
+    "g": 2,
     "def": "The hottest planet, covered in thick clouds.",
     "ex": "Venus shines brightly just after sunset.",
     "say": "VEE-nus",
@@ -428,6 +607,7 @@
    {
     "w": "Uranus",
     "pos": "noun",
+    "g": 2,
     "def": "An icy blue-green planet that spins on its side.",
     "ex": "Uranus rolls around the sun like a ball.",
     "say": "YOOR-uh-nus",
@@ -439,6 +619,7 @@
    {
     "w": "Neptune",
     "pos": "noun",
+    "g": 2,
     "def": "The farthest planet from the sun, deep blue and very windy.",
     "ex": "Neptune's winds are the fastest in the solar system.",
     "say": "NEP-toon",
@@ -450,12 +631,554 @@
    {
     "w": "dwarf planet",
     "pos": "noun",
-    "def": "A small round world that orbits the sun but has not cleared its path.",
+    "g": 3,
+    "def": "A small round world that goes around the sun and shares its path with many other lumps of rock and ice.",
     "ex": "Pluto is now called a dwarf planet.",
     "say": "",
     "note": "Pluto was renamed a dwarf planet in 2006.",
     "themes": [
      "planets"
+    ]
+   },
+   {
+    "w": "crescent moon",
+    "pos": "noun",
+    "g": 2,
+    "def": "The moon when we see only a thin, curved slice of it.",
+    "ex": "A crescent moon hung over the trees like a smile.",
+    "say": "KRESS-unt",
+    "note": "",
+    "themes": [
+     "shapes",
+     "sky"
+    ]
+   },
+   {
+    "w": "new moon",
+    "pos": "noun",
+    "g": 3,
+    "def": "The time when the moon's dark side faces us, so that we cannot see it.",
+    "ex": "Stars look brightest at new moon.",
+    "say": "",
+    "note": "In the Jewish, Islamic and Chinese calendars, months begin near the new moon.",
+    "themes": [
+     "sky",
+     "time"
+    ]
+   },
+   {
+    "w": "half moon",
+    "pos": "noun",
+    "g": 2,
+    "def": "The moon when we see half of its face lit up.",
+    "ex": "The half moon looked like a slice of orange.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "shapes",
+     "sky"
+    ]
+   },
+   {
+    "w": "phases of the moon",
+    "pos": "noun",
+    "g": 3,
+    "def": "The changing shapes of the moon that we see during a month.",
+    "ex": "We drew the phases of the moon on a calendar.",
+    "say": "FAY-ziz",
+    "note": "",
+    "themes": [
+     "sky",
+     "patterns"
+    ]
+   },
+   {
+    "w": "Big Dipper",
+    "pos": "noun",
+    "g": 2,
+    "def": "Seven bright stars that look like a pot with a long handle.",
+    "ex": "Papa showed me how to find the Big Dipper.",
+    "say": "",
+    "note": "In Britain it is called the Plough.",
+    "themes": [
+     "sky",
+     "patterns"
+    ]
+   },
+   {
+    "w": "North Star",
+    "pos": "noun",
+    "g": 2,
+    "def": "The star that always shows which way is north.",
+    "ex": "Long ago, travellers followed the North Star.",
+    "say": "",
+    "note": "Another name for it is Polaris.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "Pluto",
+    "pos": "noun",
+    "g": 2,
+    "def": "A small, icy world far past Neptune.",
+    "ex": "Pluto has a pale patch shaped like a heart.",
+    "say": "PLOO-toh",
+    "note": "Venetia Burney, an 11-year-old girl in England, thought of the name in 1930.",
+    "themes": [
+     "planets"
+    ]
+   },
+   {
+    "w": "ring",
+    "pos": "noun",
+    "g": 2,
+    "def": "A band of ice, dust and rock around a planet.",
+    "ex": "Saturn has the brightest rings of all.",
+    "say": "",
+    "note": "Jupiter, Uranus and Neptune have thin rings too.",
+    "themes": [
+     "planets",
+     "shapes"
+    ]
+   },
+   {
+    "w": "spacecraft",
+    "pos": "noun",
+    "g": 2,
+    "def": "Any machine made to fly in space.",
+    "ex": "The spacecraft took three days to reach the moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "launch pad",
+    "pos": "noun",
+    "g": 2,
+    "def": "The strong, flat place a rocket takes off from.",
+    "ex": "The rocket stood on the launch pad all night.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "crew",
+    "pos": "noun",
+    "g": 2,
+    "def": "The people who work together on a ship or spacecraft.",
+    "ex": "The crew ate dinner floating in the air.",
+    "say": "KROO",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "fuel",
+    "pos": "noun",
+    "g": 2,
+    "def": "Something that is burned to make power.",
+    "ex": "A rocket needs tonnes of fuel to leave the ground.",
+    "say": "FYOO-ul",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "engine",
+    "pos": "noun",
+    "g": 2,
+    "def": "The part of a machine that makes it move.",
+    "ex": "The rocket's engines shook the ground.",
+    "say": "EN-jin",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "morning star",
+    "pos": "noun",
+    "g": 3,
+    "def": "The planet Venus when it shines before sunrise.",
+    "ex": "The farmer saw the morning star over the barn.",
+    "say": "",
+    "note": "When Venus shines after sunset, people call it the evening star.",
+    "themes": [
+     "sky",
+     "times of day"
+    ]
+   },
+   {
+    "w": "mission",
+    "pos": "noun",
+    "g": 3,
+    "def": "A trip into space with a special job to do.",
+    "ex": "The mission was to bring back rocks from the moon.",
+    "say": "MISH-un",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "mission control",
+    "pos": "noun",
+    "g": 3,
+    "def": "The people on the ground who guide a spacecraft.",
+    "ex": "Mission control told the crew to go to sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "space shuttle",
+    "pos": "noun",
+    "g": 3,
+    "def": "A spacecraft with wings that could go to space and come back many times.",
+    "ex": "The space shuttle landed on a runway like a plane.",
+    "say": "",
+    "note": "The shuttles flew from 1981 to 2011.",
+    "themes": [
+     "vehicles"
+    ]
+   },
+   {
+    "w": "capsule",
+    "pos": "noun",
+    "g": 3,
+    "def": "The small cabin at the top of a rocket where the crew sits.",
+    "ex": "Three people squeezed into the capsule.",
+    "say": "KAP-sul",
+    "note": "",
+    "themes": [
+     "vehicles"
+    ]
+   },
+   {
+    "w": "lander",
+    "pos": "noun",
+    "g": 3,
+    "def": "A spacecraft made to come down softly on a moon or planet.",
+    "ex": "The lander touched the dusty ground on four thin legs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "vehicles"
+    ]
+   },
+   {
+    "w": "splashdown",
+    "pos": "noun",
+    "g": 3,
+    "def": "The landing of a spacecraft in the sea.",
+    "ex": "Ships waited in the ocean for the splashdown.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "hatch",
+    "pos": "noun",
+    "g": 3,
+    "def": "A small, tight door in a spacecraft, ship or submarine.",
+    "ex": "They floated through the hatch to meet the other crew.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "Dextre",
+    "pos": "noun",
+    "g": 3,
+    "def": "A Canadian robot with two arms that does repair work outside the space station.",
+    "ex": "Dextre changed a broken part while the crew slept.",
+    "say": "DEK-ster",
+    "note": "The name is short for dexterous, which means good with your hands.",
+    "themes": [
+     "Canada",
+     "machines"
+    ]
+   },
+   {
+    "w": "asteroid belt",
+    "pos": "noun",
+    "g": 3,
+    "def": "The wide ring of space rocks between Mars and Jupiter.",
+    "ex": "Ceres is the biggest thing in the asteroid belt.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "Great Red Spot",
+    "pos": "noun",
+    "g": 3,
+    "def": "A giant storm on Jupiter, wider than Earth.",
+    "ex": "People have watched the Great Red Spot for well over a hundred years.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "planets",
+     "weather"
+    ]
+   },
+   {
+    "w": "universe",
+    "pos": "noun",
+    "g": 4,
+    "def": "Everything there is: all of space, with every star, planet and living thing.",
+    "ex": "Nobody knows how big the universe is.",
+    "say": "YOO-nih-vurs",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "atmosphere",
+    "pos": "noun",
+    "g": 4,
+    "def": "The layer of air around a planet.",
+    "ex": "Earth's atmosphere lets us breathe and keeps us warm.",
+    "say": "AT-mus-feer",
+    "note": "From Greek for vapour and ball.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "rotate",
+    "pos": "verb",
+    "g": 3,
+    "def": "To turn around a middle point, like a wheel.",
+    "ex": "Earth takes about 24 hours to rotate once.",
+    "say": "ROH-tayt",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "revolve",
+    "pos": "verb",
+    "g": 4,
+    "def": "To travel in a circle around something else.",
+    "ex": "Planets revolve around the sun.",
+    "say": "rih-VOLV",
+    "note": "Earth takes one year to revolve around the sun.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "axis",
+    "pos": "noun",
+    "g": 4,
+    "def": "The line, which you cannot see, that a planet spins around.",
+    "ex": "Earth's axis is tilted, and that gives us our seasons.",
+    "say": "AK-sis",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "probe",
+    "pos": "noun",
+    "g": 4,
+    "def": "A spacecraft without people that is sent to explore.",
+    "ex": "The probe sent back pictures of Pluto.",
+    "say": "",
+    "note": "From a Latin word for test.",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "booster",
+    "pos": "noun",
+    "g": 4,
+    "def": "An extra rocket that helps push a spacecraft off the ground and then drops away.",
+    "ex": "The two boosters fell into the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "heat shield",
+    "pos": "noun",
+    "g": 4,
+    "def": "A strong layer that keeps a spacecraft from burning when it comes home.",
+    "ex": "The heat shield glowed orange as they fell through the air.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "gas giant",
+    "pos": "noun",
+    "g": 4,
+    "def": "A huge planet made mostly of gas, with no solid ground to stand on.",
+    "ex": "Jupiter and Saturn are gas giants.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "planets"
+    ]
+   },
+   {
+    "w": "waxing",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Of the moon, looking bigger each night.",
+    "ex": "The waxing moon will be full by Friday.",
+    "say": "WAK-sing",
+    "note": "To wax is an old verb for to grow.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "waning",
+    "pos": "adjective",
+    "g": 4,
+    "def": "Of the moon, looking smaller each night.",
+    "ex": "We walked home under a waning moon.",
+    "say": "WAYN-ing",
+    "note": "",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "tether",
+    "pos": "noun",
+    "g": 4,
+    "def": "A strong line that keeps an astronaut from floating away.",
+    "ex": "She clipped her tether to the station before letting go.",
+    "say": "TETH-er",
+    "note": "",
+    "themes": [
+     "safety"
+    ]
+   },
+   {
+    "w": "extraterrestrial",
+    "pos": "adjective",
+    "g": 4,
+    "def": "From outside Earth.",
+    "ex": "A meteorite is an extraterrestrial rock.",
+    "say": "ek-struh-tuh-RES-tree-ul",
+    "note": "As a noun it means a being from another world. ET is short for it.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "space debris",
+    "pos": "noun",
+    "g": 4,
+    "def": "Old rocket parts and broken satellites that still circle Earth.",
+    "ex": "The station moved a little to dodge some space debris.",
+    "say": "duh-BREE",
+    "note": "Also called space junk.",
+    "themes": [
+     "environment"
+    ]
+   },
+   {
+    "w": "light pollution",
+    "pos": "noun",
+    "g": 4,
+    "def": "So much light from streets and buildings that people cannot see the stars.",
+    "ex": "Because of light pollution, city children may never see the Milky Way.",
+    "say": "",
+    "note": "Canada has dark-sky preserves, parks where lights are kept low. Jasper is one of the largest.",
+    "themes": [
+     "environment",
+     "Canada"
+    ]
+   },
+   {
+    "w": "fireball",
+    "pos": "noun",
+    "g": 3,
+    "def": "A very bright meteor (a space rock burning up in the air).",
+    "ex": "A fireball lit up the whole prairie for two seconds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "blue moon",
+    "pos": "noun",
+    "g": 3,
+    "def": "A second full moon in the same month.",
+    "ex": "There will be a blue moon on the last night of August.",
+    "say": "",
+    "note": "It is not really blue. Once in a blue moon means hardly ever.",
+    "themes": [
+     "sky",
+     "time"
+    ]
+   },
+   {
+    "w": "harvest moon",
+    "pos": "noun",
+    "g": 3,
+    "def": "The full moon closest to the first day of autumn.",
+    "ex": "Farmers used to work late by the light of the harvest moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky",
+     "seasons"
+    ]
+   },
+   {
+    "w": "supermoon",
+    "pos": "noun",
+    "g": 3,
+    "def": "A full moon that looks bigger because it is closer to Earth than usual.",
+    "ex": "The supermoon rose behind the bridge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "Pleiades",
+    "pos": "noun",
+    "g": 4,
+    "def": "A little group of bright stars, often called the Seven Sisters.",
+    "ex": "How many of the Pleiades can you see without a telescope?",
+    "say": "PLEE-uh-deez",
+    "note": "People all over the world tell stories about these stars. In Japan they are called Subaru.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "Southern Cross",
+    "pos": "noun",
+    "g": 4,
+    "def": "Four bright stars in the shape of a cross, seen from the southern half of the world.",
+    "ex": "The Southern Cross is on the flags of Australia and New Zealand.",
+    "say": "",
+    "note": "You cannot see it from Canada.",
+    "themes": [
+     "sky",
+     "shapes"
     ]
    }
   ],
@@ -463,6 +1186,7 @@
    {
     "w": "astronomy",
     "pos": "noun",
+    "g": 4,
     "def": "The science of stars, planets and everything else in space.",
     "ex": "She studies astronomy at the University of Toronto.",
     "say": "uh-STRON-uh-mee",
@@ -474,6 +1198,7 @@
    {
     "w": "light-year",
     "pos": "noun",
+    "g": 5,
     "def": "The distance light travels in one year, about 9.5 trillion kilometres.",
     "ex": "The nearest star beyond the sun is over four light-years away.",
     "say": "",
@@ -485,6 +1210,7 @@
    {
     "w": "nebula",
     "pos": "noun",
+    "g": 5,
     "def": "A huge cloud of gas and dust in space where stars can form.",
     "ex": "The Orion Nebula glows below Orion's belt.",
     "say": "NEB-yuh-luh",
@@ -494,6 +1220,7 @@
    {
     "w": "supernova",
     "pos": "noun",
+    "g": 5,
     "def": "The giant explosion of a large star at the end of its life.",
     "ex": "A supernova can shine brighter than a whole galaxy for a while.",
     "say": "soo-per-NOH-vuh",
@@ -503,6 +1230,7 @@
    {
     "w": "black hole",
     "pos": "noun",
+    "g": 5,
     "def": "A place in space where gravity is so strong that not even light escapes.",
     "ex": "Scientists took the first picture of a black hole in 2019.",
     "say": "",
@@ -514,7 +1242,8 @@
    {
     "w": "exoplanet",
     "pos": "noun",
-    "def": "A planet that orbits a star other than our sun.",
+    "g": 5,
+    "def": "A planet that goes around a star other than our sun.",
     "ex": "Thousands of exoplanets have been found since the 1990s.",
     "say": "EK-soh-plan-it",
     "note": "",
@@ -525,7 +1254,8 @@
    {
     "w": "microgravity",
     "pos": "noun",
-    "def": "The near-weightless state felt in orbit, where things seem to float.",
+    "g": 5,
+    "def": "The state in orbit where things have almost no weight and seem to float.",
     "ex": "In microgravity, water forms floating balls.",
     "say": "MY-kroh-grav-ih-tee",
     "note": "",
@@ -536,6 +1266,7 @@
    {
     "w": "trajectory",
     "pos": "noun",
+    "g": 6,
     "def": "The curved path that a moving object follows.",
     "ex": "Engineers worked out the rocket's trajectory to the moon.",
     "say": "truh-JEK-tuh-ree",
@@ -548,7 +1279,8 @@
    {
     "w": "payload",
     "pos": "noun",
-    "def": "The cargo a rocket carries, such as a satellite or supplies.",
+    "g": 5,
+    "def": "The cargo (load) a rocket carries, such as a satellite or supplies.",
     "ex": "The rocket's payload was a new weather satellite.",
     "say": "",
     "note": "",
@@ -557,6 +1289,7 @@
    {
     "w": "module",
     "pos": "noun",
+    "g": 4,
     "def": "A separate section of a spacecraft or space station.",
     "ex": "The astronauts slept in the crew module.",
     "say": "MOJ-ool",
@@ -566,6 +1299,7 @@
    {
     "w": "airlock",
     "pos": "noun",
+    "g": 4,
     "def": "A small sealed room between two doors that lets people go out without losing air.",
     "ex": "She waited in the airlock before her spacewalk.",
     "say": "",
@@ -575,6 +1309,7 @@
    {
     "w": "spacewalk",
     "pos": "noun",
+    "g": 3,
     "def": "Time an astronaut spends working outside a spacecraft.",
     "ex": "Chris Hadfield was the first Canadian to do a spacewalk.",
     "say": "",
@@ -586,7 +1321,8 @@
    {
     "w": "re-entry",
     "pos": "noun",
-    "def": "When a spacecraft comes back into Earth's air and gets very hot.",
+    "g": 4,
+    "def": "The moment when a spacecraft comes back into Earth's air and gets very hot.",
     "ex": "The heat shield glowed during re-entry.",
     "say": "ree-EN-tree",
     "note": "",
@@ -595,7 +1331,8 @@
    {
     "w": "aurora borealis",
     "pos": "noun",
-    "def": "Coloured lights that wave in the northern sky, made by particles from the sun.",
+    "g": 3,
+    "def": "Coloured lights that wave in the northern sky, made when tiny bits of matter from the sun hit the air high above us.",
     "ex": "We saw the aurora borealis dancing green over Yellowknife.",
     "say": "uh-ROR-uh bor-ee-AL-is",
     "note": "Also called the northern lights. The southern ones are the aurora australis.",
@@ -608,6 +1345,7 @@
    {
     "w": "equinox",
     "pos": "noun",
+    "g": 4,
     "def": "One of two days a year when day and night are about equal in length.",
     "ex": "The spring equinox falls around March 20.",
     "say": "EE-kwih-noks",
@@ -620,6 +1358,7 @@
    {
     "w": "solstice",
     "pos": "noun",
+    "g": 4,
     "def": "The longest or shortest day of the year.",
     "ex": "On the winter solstice, Iqaluit gets only about four hours of daylight.",
     "say": "SOL-stis",
@@ -632,7 +1371,8 @@
    {
     "w": "cosmonaut",
     "pos": "noun",
-    "def": "An astronaut from Russia or the former Soviet Union.",
+    "g": 4,
+    "def": "An astronaut from Russia or the former Soviet Union (a huge country that broke up in 1991).",
     "ex": "Yuri Gagarin, a cosmonaut, was the first person in space in 1961.",
     "say": "KOZ-muh-not",
     "note": "",
@@ -643,6 +1383,7 @@
    {
     "w": "astrophysics",
     "pos": "noun",
+    "g": 7,
     "def": "The science of how stars, planets and galaxies work, using physics.",
     "ex": "She wants to study astrophysics and work on telescopes.",
     "say": "as-troh-FIZ-iks",
@@ -654,6 +1395,7 @@
    {
     "w": "observatory",
     "pos": "noun",
+    "g": 3,
     "def": "A building with large telescopes for studying the sky.",
     "ex": "We visited the old observatory on a hill near Victoria.",
     "say": "ub-ZUR-vuh-tor-ee",
@@ -666,6 +1408,7 @@
    {
     "w": "zenith",
     "pos": "noun",
+    "g": 5,
     "def": "The point in the sky straight above you.",
     "ex": "At noon in summer the sun climbs close to its zenith.",
     "say": "ZEE-nith",
@@ -673,13 +1416,460 @@
     "themes": [
      "sky"
     ]
+   },
+   {
+    "w": "vacuum",
+    "pos": "noun",
+    "g": 5,
+    "def": "A space with nothing in it, not even air.",
+    "ex": "Sound cannot travel through the vacuum of space.",
+    "say": "VAK-yoom",
+    "note": "From Latin for empty.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "astronomical unit",
+    "pos": "noun",
+    "g": 6,
+    "def": "The distance from Earth to the sun, about 150 million kilometres, used as a measure.",
+    "ex": "Neptune is about 30 astronomical units from the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "measuring"
+    ]
+   },
+   {
+    "w": "ice giant",
+    "pos": "noun",
+    "g": 5,
+    "def": "A large, cold planet made mostly of icy slush under a thick layer of gas.",
+    "ex": "Uranus and Neptune are our two ice giants.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "planets"
+    ]
+   },
+   {
+    "w": "corona",
+    "pos": "noun",
+    "g": 5,
+    "def": "The thin, glowing gas around the sun, which we can see only when the moon covers the sun completely.",
+    "ex": "During the total eclipse, the corona shone like white feathers.",
+    "say": "kuh-ROH-nuh",
+    "note": "Latin for crown.",
+    "themes": []
+   },
+   {
+    "w": "sunspot",
+    "pos": "noun",
+    "g": 5,
+    "def": "A dark, cooler patch on the face of the sun.",
+    "ex": "One sunspot can be bigger than Earth.",
+    "say": "",
+    "note": "Never look for one without a special filter.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "solar flare",
+    "pos": "noun",
+    "g": 6,
+    "def": "A sudden, giant burst of energy from the sun.",
+    "ex": "A strong solar flare can upset radios and power lines.",
+    "say": "",
+    "note": "A storm from the sun left Quebec without power for nine hours in 1989.",
+    "themes": [
+     "science",
+     "Canada"
+    ]
+   },
+   {
+    "w": "solar wind",
+    "pos": "noun",
+    "g": 6,
+    "def": "A stream of tiny, fast bits of matter that blows out from the sun all the time.",
+    "ex": "The solar wind pushes a comet's tail away from the sun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "binary star",
+    "pos": "noun",
+    "g": 5,
+    "def": "Two stars that circle each other.",
+    "ex": "On a planet with a binary star, you could have two sunsets.",
+    "say": "BY-nuh-ree",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "habitable zone",
+    "pos": "noun",
+    "g": 5,
+    "def": "The space around a star where a planet could have liquid water, because it is not too hot and not too cold.",
+    "ex": "Earth is in the sun's habitable zone.",
+    "say": "HAB-ih-tuh-bul",
+    "note": "Also called the Goldilocks zone, after the girl who wanted her porridge just right.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "red giant",
+    "pos": "noun",
+    "g": 6,
+    "def": "An old star that has swelled up and turned red.",
+    "ex": "In about five billion years our sun will become a red giant.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "white dwarf",
+    "pos": "noun",
+    "g": 7,
+    "def": "The small, hot, heavy core left when a star like our sun has used up its fuel.",
+    "ex": "A teaspoon of a white dwarf would weigh as much as a truck.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "neutron star",
+    "pos": "noun",
+    "g": 8,
+    "def": "The tiny, unbelievably heavy core left after a big star explodes.",
+    "ex": "A neutron star is only as wide as a city but heavier than the sun.",
+    "say": "NOO-tron",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "pulsar",
+    "pos": "noun",
+    "g": 8,
+    "def": "A spinning neutron star (the core of an exploded star) that sends out beams like a lighthouse.",
+    "ex": "The first pulsar was found in 1967 by Jocelyn Bell Burnell, then a student.",
+    "say": "PUL-sar",
+    "note": "From pulsating star.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "quasar",
+    "pos": "noun",
+    "g": 9,
+    "def": "The very bright heart of a distant galaxy, powered by a giant black hole.",
+    "ex": "Light from the quasar has travelled for ten billion years.",
+    "say": "KWAY-zar",
+    "note": "Short for quasi-stellar, which means looking like a star.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Big Bang",
+    "pos": "noun",
+    "g": 6,
+    "def": "The moment about 13.8 billion years ago when the universe began to spread out from something tiny and hot.",
+    "ex": "Scientists can still pick up a faint glow left by the Big Bang.",
+    "say": "",
+    "note": "The name was first used in 1949 by Fred Hoyle, an astronomer who did not believe in it.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "Kuiper belt",
+    "pos": "noun",
+    "g": 6,
+    "def": "A wide ring of icy worlds beyond Neptune.",
+    "ex": "Pluto lies in the Kuiper belt.",
+    "say": "KY-per",
+    "note": "Named after the astronomer Gerard Kuiper.",
+    "themes": []
+   },
+   {
+    "w": "Oort cloud",
+    "pos": "noun",
+    "g": 7,
+    "def": "A huge shell of icy lumps thought to surround the whole solar system.",
+    "ex": "Some comets may come from the Oort cloud.",
+    "say": "ORT",
+    "note": "Named after the astronomer Jan Oort. Nobody has seen it directly.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "event horizon",
+    "pos": "noun",
+    "g": 8,
+    "def": "The edge around a black hole; whatever crosses it can never come back.",
+    "ex": "Beyond the event horizon, even light is trapped.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "dark matter",
+    "pos": "noun",
+    "g": 9,
+    "def": "Something that nobody can see, but whose pull on galaxies shows that it must be there.",
+    "ex": "There seems to be five times more dark matter than ordinary matter.",
+    "say": "",
+    "note": "Vera Rubin's work on spinning galaxies persuaded many scientists that it exists.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "dark energy",
+    "pos": "noun",
+    "g": 10,
+    "def": "The unknown cause that makes the universe spread out faster and faster.",
+    "ex": "Dark energy is one of the biggest puzzles in physics.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "redshift",
+    "pos": "noun",
+    "g": 9,
+    "def": "The stretching of light toward the red end of the rainbow when its source moves away from us.",
+    "ex": "The redshift of distant galaxies shows that the universe is growing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "science",
+     "colours"
+    ]
+   },
+   {
+    "w": "cosmology",
+    "pos": "noun",
+    "g": 9,
+    "def": "The study of how the whole universe began and how it changes.",
+    "ex": "James Peebles, born in Winnipeg, won a Nobel Prize for his work in cosmology.",
+    "say": "koz-MOL-uh-jee",
+    "note": "",
+    "themes": [
+     "science",
+     "Canada"
+    ]
+   },
+   {
+    "w": "parallax",
+    "pos": "noun",
+    "g": 8,
+    "def": "The way a near thing seems to jump sideways when you look at it from two different places.",
+    "ex": "Hold up a thumb and close one eye, then the other: that jump is parallax.",
+    "say": "PAIR-uh-laks",
+    "note": "Astronomers use it to work out how far away a star is.",
+    "themes": [
+     "science",
+     "measuring"
+    ]
+   },
+   {
+    "w": "parsec",
+    "pos": "noun",
+    "g": 9,
+    "def": "A measure of distance equal to about 3.26 light-years.",
+    "ex": "The nearest star is a little more than one parsec away.",
+    "say": "PAR-sek",
+    "note": "Made from the words parallax and second.",
+    "themes": [
+     "measuring"
+    ]
+   },
+   {
+    "w": "albedo",
+    "pos": "noun",
+    "g": 7,
+    "def": "How much light something throws back.",
+    "ex": "Fresh snow has a high albedo, and a parking lot has a low one.",
+    "say": "al-BEE-doh",
+    "note": "From Latin for whiteness.",
+    "themes": [
+     "science",
+     "colours"
+    ]
+   },
+   {
+    "w": "radio telescope",
+    "pos": "noun",
+    "g": 6,
+    "def": "A big dish that picks up radio waves from space instead of light.",
+    "ex": "The radio telescope works day and night, even through clouds.",
+    "say": "",
+    "note": "There is one near Penticton, British Columbia.",
+    "themes": [
+     "machines",
+     "Canada"
+    ]
+   },
+   {
+    "w": "transit",
+    "pos": "noun",
+    "g": 6,
+    "def": "A time when a small body crosses the face of a bigger one, like Venus crossing the sun.",
+    "ex": "We watched the transit as a tiny black dot on the sun.",
+    "say": "TRAN-zit",
+    "note": "",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "escape velocity",
+    "pos": "noun",
+    "g": 7,
+    "def": "The speed something needs to break free from a planet's pull.",
+    "ex": "Earth's escape velocity is about 11 kilometres a second.",
+    "say": "vuh-LOSS-ih-tee",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "geostationary",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Of a satellite, circling at the same speed as Earth turns, so that it seems to hang over one spot.",
+    "ex": "A geostationary satellite sends TV to the whole country.",
+    "say": "jee-oh-STAY-shun-air-ee",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "regolith",
+    "pos": "noun",
+    "g": 6,
+    "def": "The loose dust and broken rock that covers a moon or planet.",
+    "ex": "The rover's wheels sank into the red regolith.",
+    "say": "REG-uh-lith",
+    "note": "From Greek for blanket and stone.",
+    "themes": [
+     "rocks",
+     "science"
+    ]
+   },
+   {
+    "w": "terraform",
+    "pos": "verb",
+    "g": 7,
+    "def": "To change another planet so that people could live there.",
+    "ex": "In the novel, it takes a thousand years to terraform Mars.",
+    "say": "TAIR-uh-form",
+    "note": "From Latin terra, earth. The word began in science fiction.",
+    "themes": [
+     "story words",
+     "science"
+    ]
+   },
+   {
+    "w": "heliocentric",
+    "pos": "adjective",
+    "g": 7,
+    "def": "With the sun in the middle.",
+    "ex": "Copernicus drew a heliocentric map of the planets in 1543.",
+    "say": "hee-lee-oh-SEN-trik",
+    "note": "The older idea, with Earth in the middle, is called geocentric.",
+    "themes": [
+     "science",
+     "history"
+    ]
+   },
+   {
+    "w": "space race",
+    "pos": "noun",
+    "g": 7,
+    "def": "The contest between the United States and the Soviet Union to be first in space, from the 1950s to the 1970s.",
+    "ex": "The space race ended with a handshake in orbit in 1975.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "Alouette 1",
+    "pos": "noun",
+    "g": 5,
+    "def": "Canada's first satellite, sent up in 1962.",
+    "ex": "Alouette 1 studied the top of the air that bends radio waves.",
+    "say": "al-oo-ET",
+    "note": "Alouette is French for lark, a bird that sings high in the sky.",
+    "themes": [
+     "Canada",
+     "machines"
+    ]
+   },
+   {
+    "w": "panspermia",
+    "pos": "noun",
+    "g": 9,
+    "def": "The idea that life, in tiny forms, could travel from world to world on rocks or dust.",
+    "ex": "If panspermia is true, life on Earth may have started somewhere else.",
+    "say": "pan-SPUR-mee-uh",
+    "note": "From Greek for all and seed.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "spaghettification",
+    "pos": "noun",
+    "g": 7,
+    "def": "The stretching of an object into a long, thin string as it falls toward a black hole.",
+    "ex": "The book explained spaghettification with a picture of a very long astronaut.",
+    "say": "spuh-get-ih-fih-KAY-shun",
+    "note": "Yes, scientists really use this word.",
+    "themes": [
+     "science",
+     "fun to say"
+    ]
+   },
+   {
+    "w": "kill vehicle",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "The part of a defence rocket that destroys a flying missile by crashing into it high above Earth.",
+    "ex": "The kill vehicle carries no explosives; its speed does the damage.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
    }
   ],
   "treasure": [
    {
     "w": "orrery",
     "pos": "noun",
-    "def": "A clockwork model that shows the planets moving around the sun.",
+    "g": 4,
+    "def": "A clockwork model (moved by gears and a handle) that shows the planets going around the sun.",
     "ex": "Turn the crank and the planets on the orrery spin.",
     "say": "OR-er-ee",
     "note": "Named after an Earl of Orrery, for whom one was made around 1713.",
@@ -691,6 +1881,7 @@
    {
     "w": "astrolabe",
     "pos": "noun",
+    "g": 5,
     "def": "An old instrument for measuring the height of stars and telling the time.",
     "ex": "Samuel de Champlain is said to have lost his astrolabe in the Ottawa Valley in 1613.",
     "say": "AS-truh-labe",
@@ -704,6 +1895,7 @@
    {
     "w": "gibbous",
     "pos": "adjective",
+    "g": 4,
     "def": "Of the moon, more than half lit but not yet full.",
     "ex": "A gibbous moon lit the snowy field.",
     "say": "GIB-us",
@@ -716,7 +1908,8 @@
    {
     "w": "syzygy",
     "pos": "noun",
-    "def": "When three space bodies, such as the sun, moon and Earth, line up.",
+    "g": 5,
+    "def": "A time when three space bodies, such as the sun, moon and Earth, stand in one line.",
     "ex": "An eclipse happens during a syzygy.",
     "say": "SIZ-ih-jee",
     "note": "One of the few English words with three y's and no other vowels.",
@@ -727,8 +1920,9 @@
    {
     "w": "perihelion",
     "pos": "noun",
+    "g": 5,
     "def": "The point in a planet's orbit when it is nearest the sun.",
-    "ex": "Earth reaches perihelion in early January, in the middle of our winter.",
+    "ex": "Earth reaches perihelion in early January, in the middle of Canada's winter.",
     "say": "pair-ih-HEE-lee-un",
     "note": "The farthest point is the aphelion.",
     "themes": []
@@ -736,16 +1930,18 @@
    {
     "w": "apogee",
     "pos": "noun",
+    "g": 5,
     "def": "The point in an orbit where the moon or a satellite is farthest from Earth.",
     "ex": "At apogee, the moon looks a little smaller.",
     "say": "AP-uh-jee",
-    "note": "It also means the highest point of anything: the apogee of her career.",
+    "note": "The nearest point is the perigee. Apogee also means the highest point of anything: the apogee of her career.",
     "themes": []
    },
    {
     "w": "occultation",
     "pos": "noun",
-    "def": "When a nearer space body passes in front of a farther one and hides it.",
+    "g": 6,
+    "def": "A time when a nearer space body passes in front of a farther one and hides it.",
     "ex": "We watched the moon's occultation of a bright star.",
     "say": "ok-ul-TAY-shun",
     "note": "From Latin for hiding.",
@@ -754,6 +1950,7 @@
    {
     "w": "firmament",
     "pos": "noun",
+    "g": 4,
     "def": "An old, poetic word for the sky.",
     "ex": "Stars glittered across the firmament.",
     "say": "FUR-muh-ment",
@@ -766,6 +1963,7 @@
    {
     "w": "welkin",
     "pos": "noun",
+    "g": 4,
     "def": "An old word for the sky or the heavens.",
     "ex": "The cheering made the welkin ring.",
     "say": "WEL-kin",
@@ -778,6 +1976,7 @@
    {
     "w": "sidereal",
     "pos": "adjective",
+    "g": 7,
     "def": "Measured by the stars rather than by the sun.",
     "ex": "A sidereal day is about four minutes shorter than a regular day.",
     "say": "sy-DEER-ee-ul",
@@ -789,7 +1988,8 @@
    {
     "w": "gnomon",
     "pos": "noun",
-    "def": "The part of a sundial that casts the shadow.",
+    "g": 4,
+    "def": "The part of a sundial (a clock that uses the sun) that casts the shadow.",
     "ex": "The gnomon's shadow pointed to three o'clock.",
     "say": "NOH-mon",
     "note": "The g is silent.",
@@ -801,6 +2001,7 @@
    {
     "w": "planetarium",
     "pos": "noun",
+    "g": 2,
     "def": "A domed theatre that shows the night sky on its ceiling.",
     "ex": "At the planetarium in Montreal, stars filled the dome.",
     "say": "plan-uh-TAIR-ee-um",
@@ -812,7 +2013,8 @@
    {
     "w": "asterism",
     "pos": "noun",
-    "def": "A star pattern that is not one of the official constellations.",
+    "g": 4,
+    "def": "A star pattern that is not one of the 88 official constellations (named groups of stars).",
     "ex": "The Big Dipper is an asterism inside the Great Bear.",
     "say": "AS-ter-iz-um",
     "note": "",
@@ -824,6 +2026,7 @@
    {
     "w": "nadir",
     "pos": "noun",
+    "g": 5,
     "def": "The point straight below you, opposite the zenith.",
     "ex": "The astronomer pointed up to the zenith and down to the nadir.",
     "say": "NAY-der",
@@ -835,6 +2038,7 @@
    {
     "w": "moonlet",
     "pos": "noun",
+    "g": 2,
     "def": "A very small moon.",
     "ex": "Saturn's rings hide tiny moonlets.",
     "say": "",
@@ -844,7 +2048,8 @@
    {
     "w": "lodestar",
     "pos": "noun",
-    "def": "A star used to steer by, especially the North Star.",
+    "g": 4,
+    "def": "A star that sailors steer by, especially the North Star.",
     "ex": "The sailors kept the lodestar over the bow.",
     "say": "LODE-star",
     "note": "It also means a guide or example to follow.",
@@ -855,6 +2060,7 @@
    {
     "w": "Polaris",
     "pos": "noun",
+    "g": 3,
     "def": "The North Star, which stays almost still over the North Pole.",
     "ex": "Find the Big Dipper, and its pointer stars lead you to Polaris.",
     "say": "puh-LAIR-is",
@@ -866,12 +2072,387 @@
    {
     "w": "heliosphere",
     "pos": "noun",
-    "def": "The huge bubble of solar wind that surrounds the solar system.",
+    "g": 7,
+    "def": "The huge bubble around the sun and planets, blown by the solar wind (tiny bits of matter streaming from the sun).",
     "ex": "Voyager 1 left the heliosphere in 2012.",
     "say": "HEE-lee-oh-sfeer",
     "note": "",
     "themes": [
      "science"
+    ]
+   },
+   {
+    "w": "earthshine",
+    "pos": "noun",
+    "g": 4,
+    "def": "The faint glow on the dark part of a crescent moon, made by sunlight that bounces off Earth.",
+    "ex": "Thanks to earthshine, we could see the whole round moon behind its thin bright edge.",
+    "say": "",
+    "note": "People used to call it the old moon in the new moon's arms.",
+    "themes": [
+     "light",
+     "sky"
+    ]
+   },
+   {
+    "w": "moonglade",
+    "pos": "noun",
+    "g": 4,
+    "def": "The bright path that moonlight makes on water.",
+    "ex": "A moonglade stretched across the lake to our dock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "water",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "moonstruck",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Dreamy or acting a little strangely, as if because of the moon.",
+    "ex": "He was so moonstruck that he put his shoes in the fridge.",
+    "say": "",
+    "note": "People once believed that moonlight could change how you think.",
+    "themes": [
+     "feelings"
+    ]
+   },
+   {
+    "w": "moonbow",
+    "pos": "noun",
+    "g": 3,
+    "def": "A rainbow made by moonlight.",
+    "ex": "A pale moonbow stood over the waterfall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "weather",
+     "colours"
+    ]
+   },
+   {
+    "w": "perigee",
+    "pos": "noun",
+    "g": 5,
+    "def": "The point where the moon or a satellite is closest to Earth.",
+    "ex": "The tides are a bit higher when the moon is at perigee.",
+    "say": "PAIR-ih-jee",
+    "note": "From Greek for near the Earth.",
+    "themes": []
+   },
+   {
+    "w": "aphelion",
+    "pos": "noun",
+    "g": 5,
+    "def": "The point where a planet is farthest from the sun.",
+    "ex": "Earth reaches aphelion in early July.",
+    "say": "uh-FEE-lee-un",
+    "note": "So it is not distance that makes our summers hot; it is the tilt of the planet.",
+    "themes": []
+   },
+   {
+    "w": "lunation",
+    "pos": "noun",
+    "g": 5,
+    "def": "The time from one new moon to the next, about 29 and a half days.",
+    "ex": "Twelve lunations make a year of 354 days.",
+    "say": "loo-NAY-shun",
+    "note": "",
+    "themes": [
+     "time"
+    ]
+   },
+   {
+    "w": "terminator",
+    "pos": "noun",
+    "g": 6,
+    "def": "The line between day and night on a moon or planet.",
+    "ex": "Mountains near the terminator throw long shadows.",
+    "say": "TUR-mih-nay-ter",
+    "note": "From Latin for end.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "umbra",
+    "pos": "noun",
+    "g": 6,
+    "def": "The darkest part of a shadow, where all of the light is blocked.",
+    "ex": "People in the umbra saw the sun disappear completely.",
+    "say": "UM-bruh",
+    "note": "Latin for shadow; an umbrella makes a little one.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "penumbra",
+    "pos": "noun",
+    "g": 6,
+    "def": "The paler edge of a shadow, where only part of the light is blocked.",
+    "ex": "From the penumbra, the sun looked like a bitten cookie.",
+    "say": "puh-NUM-bruh",
+    "note": "From Latin for almost shadow.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "bolide",
+    "pos": "noun",
+    "g": 5,
+    "def": "A very bright meteor that blows apart in the air.",
+    "ex": "The bolide over Chelyabinsk, Russia, broke thousands of windows in 2013.",
+    "say": "BOH-lyde",
+    "note": "From Greek for something thrown.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "tektite",
+    "pos": "noun",
+    "g": 6,
+    "def": "A lump of natural glass, made when a space rock hits the ground and melts it.",
+    "ex": "The tektite was black, smooth and shaped like a button.",
+    "say": "TEK-tyte",
+    "note": "From Greek for melted.",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "aerolite",
+    "pos": "noun",
+    "g": 5,
+    "def": "An old word for a stony meteorite (a rock that has fallen from space).",
+    "ex": "The farmer kept the aerolite on his window sill.",
+    "say": "AIR-oh-lyte",
+    "note": "From Greek for air and stone.",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "planisphere",
+    "pos": "noun",
+    "g": 5,
+    "def": "A round map with a turning disc that shows which stars you can see on any night.",
+    "ex": "Set the planisphere to tonight's date and hold it over your head.",
+    "say": "PLAN-ih-sfeer",
+    "note": "",
+    "themes": [
+     "tools",
+     "maps"
+    ]
+   },
+   {
+    "w": "armillary sphere",
+    "pos": "noun",
+    "g": 6,
+    "def": "A globe made of open metal rings that show the paths of the sun and stars around Earth.",
+    "ex": "The brass armillary sphere stood in the king's library.",
+    "say": "AR-mih-lair-ee",
+    "note": "From Latin armilla, a bracelet.",
+    "themes": [
+     "tools",
+     "history",
+     "shapes"
+    ]
+   },
+   {
+    "w": "quadrant",
+    "pos": "noun",
+    "g": 6,
+    "def": "An old tool, shaped like a quarter of a circle, for measuring how high the sun or a star is.",
+    "ex": "The captain checked the North Star with his quadrant.",
+    "say": "KWOD-runt",
+    "note": "From Latin for a fourth part.",
+    "themes": [
+     "tools",
+     "history",
+     "shapes"
+    ]
+   },
+   {
+    "w": "Charles's Wain",
+    "pos": "noun",
+    "g": 5,
+    "def": "An old English name for the Big Dipper, seen as a wagon.",
+    "ex": "The shepherd told the time by Charles's Wain.",
+    "say": "CHARL-ziz WAYN",
+    "note": "Wain is an old word for wagon.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "Hesperus",
+    "pos": "noun",
+    "g": 5,
+    "def": "An old name for the evening star, the planet Venus after sunset.",
+    "ex": "Hesperus shone above the harbour.",
+    "say": "HES-per-us",
+    "note": "In Greek myth, Hesperus was a son of the dawn.",
+    "themes": [
+     "sky",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "cynosure",
+    "pos": "noun",
+    "g": 7,
+    "def": "Something or somebody that everyone looks at; long ago, a name for the North Star.",
+    "ex": "In her silver coat she was the cynosure of the party.",
+    "say": "SY-nuh-shoor",
+    "note": "From Greek for dog's tail, a name for the stars of the Little Dipper.",
+    "themes": [
+     "sky",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "empyrean",
+    "pos": "noun",
+    "g": 7,
+    "def": "The highest part of heaven in old stories; the sky.",
+    "ex": "The lark rose singing into the empyrean.",
+    "say": "em-py-REE-un",
+    "note": "From Greek for fiery, because it was thought to be made of pure fire.",
+    "themes": [
+     "sky",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "sublunary",
+    "pos": "adjective",
+    "g": 8,
+    "def": "Under the moon; belonging to this world and its everyday troubles.",
+    "ex": "The monk did not care about gold and other sublunary things.",
+    "say": "sub-LOO-nuh-ree",
+    "note": "",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "star-crossed",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Unlucky, as if the stars were against you.",
+    "ex": "They were star-crossed: each time they planned to meet, a storm stopped the ferry.",
+    "say": "",
+    "note": "Shakespeare used it for Romeo and Juliet.",
+    "themes": [
+     "feelings"
+    ]
+   },
+   {
+    "w": "music of the spheres",
+    "pos": "noun",
+    "g": 7,
+    "def": "An old belief that the moving planets make a harmony that people cannot hear.",
+    "ex": "The poet lay in the grass and listened for the music of the spheres.",
+    "say": "SFEERZ",
+    "note": "The idea goes back to the followers of Pythagoras in ancient Greece.",
+    "themes": [
+     "music",
+     "history"
+    ]
+   },
+   {
+    "w": "selenography",
+    "pos": "noun",
+    "g": 7,
+    "def": "The mapping of the moon's surface.",
+    "ex": "In selenography, the dark plains are called seas, though they are dry.",
+    "say": "sel-uh-NOG-ruh-fee",
+    "note": "From Selene, the Greek goddess of the moon.",
+    "themes": [
+     "maps",
+     "science"
+    ]
+   },
+   {
+    "w": "uranography",
+    "pos": "noun",
+    "g": 7,
+    "def": "The mapping of the stars.",
+    "ex": "A book on uranography lay open at the page for Orion.",
+    "say": "yoor-uh-NOG-ruh-fee",
+    "note": "From Greek ouranos, sky.",
+    "themes": [
+     "maps",
+     "science"
+    ]
+   },
+   {
+    "w": "analemma",
+    "pos": "noun",
+    "g": 8,
+    "def": "The long figure 8 that the sun draws in the sky if you mark its place at the same time each day for a year.",
+    "ex": "The photographer needed twelve months to take a picture of the analemma.",
+    "say": "an-uh-LEM-uh",
+    "note": "",
+    "themes": [
+     "shapes",
+     "time"
+    ]
+   },
+   {
+    "w": "ecliptic",
+    "pos": "noun",
+    "g": 8,
+    "def": "The path that the sun seems to follow across the stars in a year.",
+    "ex": "The planets are always found close to the ecliptic.",
+    "say": "ih-KLIP-tik",
+    "note": "Eclipses can happen only when the moon is near this line.",
+    "themes": [
+     "sky"
+    ]
+   },
+   {
+    "w": "zodiacal light",
+    "pos": "noun",
+    "g": 8,
+    "def": "A faint cone of light seen after sunset or before dawn, made by sunlight on dust between the planets.",
+    "ex": "Far out in the desert, the zodiacal light looked like the glow of a distant town.",
+    "say": "zoh-DY-uh-kul",
+    "note": "",
+    "themes": [
+     "light",
+     "sky"
+    ]
+   },
+   {
+    "w": "stellify",
+    "pos": "verb",
+    "g": 6,
+    "def": "To turn someone into a star or a group of stars, as the gods do in old myths.",
+    "ex": "In the story, Zeus decides to stellify the hunter Orion.",
+    "say": "STEL-ih-fy",
+    "note": "From Latin stella, star.",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "taikonaut",
+    "pos": "noun",
+    "g": 4,
+    "def": "An astronaut from China.",
+    "ex": "Yang Liwei became the first taikonaut in 2003.",
+    "say": "TY-koh-not",
+    "note": "From a Chinese word for space and the ending of astronaut.",
+    "themes": [
+     "jobs"
     ]
    }
   ]
@@ -882,7 +2463,9 @@
   "Merriam-Webster online",
   "Oxford English Dictionary (online etymologies: syzygy, welkin, orrery, gibbous)",
   "Canadian Museum of History (Champlain astrolabe)",
-  "Webster's Revised Unabridged Dictionary (1913)"
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "The Free Dictionary (American Heritage, Collins, Random House)",
+  "Wiktionary (meaning and origin of the old words)"
  ],
- "notes": "No Phrontistery glossary covers space directly (a few words such as syzygy and gibbous may be in its big A-Z dictionary or astronomy-related lists), so overlap is under 10%. Orrery also appears on the school list; that is fine as it is a different list. Left out and logged: Uranus jokes (R, Your call: the planet is kept with its proper name and a neutral sentence; teachers may want to know about the playground pun); astrology (Your call: not a science; mentioned only in a note); death star, kill vehicle (G, Removed)."
+ "notes": "No Phrontistery glossary covers space directly (a few words such as syzygy and gibbous may be in its big A-Z dictionary or astronomy-related lists), so overlap is under 10%. Orrery also appears on the school list; that is fine as it is a different list. Left out and logged: Uranus jokes (R, Your call: the planet is kept with its proper name and a neutral sentence; teachers may want to know about the playground pun); astrology (Your call: not a science; mentioned only in a note); death star, kill vehicle (G, Removed). 27 December 2026: a grade for every word, list doubled. Back in, marked adult (Probably Not for the Classroom): kill vehicle. Death Star stays out because it is a name from a film, not a word of astronomy."
 }

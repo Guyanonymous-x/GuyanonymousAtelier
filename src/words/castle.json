@@ -3,12 +3,13 @@
  "title": "In the Castle",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "Castles were stone homes and strongholds built by kings, queens and lords long ago. Here are words for the parts of a castle and the people who lived there, from tower and moat to portcullis and machicolation.",
+ "intro": "Castles were stone homes and strongholds built by kings, queens and lords long ago, and many countries still have them. Here are words for the parts of a castle, the clothes and armour, the food, the games and the people who lived there, from tower and moat to portcullis and machicolation.",
  "tiers": {
   "starter": [
    {
     "w": "castle",
     "pos": "noun",
+    "g": 0,
     "def": "A big, strong stone building where a king or lord lived.",
     "ex": "The castle sat on top of a hill.",
     "say": "KAS-ul",
@@ -20,6 +21,7 @@
    {
     "w": "king",
     "pos": "noun",
+    "g": 0,
     "def": "A man who rules a country.",
     "ex": "The king wore a gold crown.",
     "say": "",
@@ -31,6 +33,7 @@
    {
     "w": "queen",
     "pos": "noun",
+    "g": 0,
     "def": "A woman who rules a country, or a king's wife.",
     "ex": "The queen waved from the balcony.",
     "say": "",
@@ -42,6 +45,7 @@
    {
     "w": "prince",
     "pos": "noun",
+    "g": 0,
     "def": "The son of a king or queen.",
     "ex": "The prince rode a white horse.",
     "say": "",
@@ -53,6 +57,7 @@
    {
     "w": "princess",
     "pos": "noun",
+    "g": 0,
     "def": "The daughter of a king or queen.",
     "ex": "The princess built a fort of pillows.",
     "say": "",
@@ -64,7 +69,8 @@
    {
     "w": "knight",
     "pos": "noun",
-    "def": "A soldier in armour who served a king long ago.",
+    "g": 1,
+    "def": "A soldier in armour (a metal suit) who served a king long ago.",
     "ex": "The knight polished his shiny helmet.",
     "say": "NITE",
     "note": "The k is silent.",
@@ -75,6 +81,7 @@
    {
     "w": "crown",
     "pos": "noun",
+    "g": 0,
     "def": "A ring of gold and jewels worn on a ruler's head.",
     "ex": "The crown sparkled with red jewels.",
     "say": "",
@@ -84,6 +91,7 @@
    {
     "w": "throne",
     "pos": "noun",
+    "g": 1,
     "def": "A special chair for a king or queen.",
     "ex": "The queen sat on her tall throne.",
     "say": "",
@@ -95,6 +103,7 @@
    {
     "w": "tower",
     "pos": "noun",
+    "g": 1,
     "def": "A tall, narrow part of a building.",
     "ex": "We climbed the stairs to the top of the tower.",
     "say": "",
@@ -104,6 +113,7 @@
    {
     "w": "wall",
     "pos": "noun",
+    "g": 0,
     "def": "A thick stone side that keeps a place safe.",
     "ex": "The castle wall was very thick.",
     "say": "",
@@ -113,6 +123,7 @@
    {
     "w": "gate",
     "pos": "noun",
+    "g": 0,
     "def": "A big door in a wall.",
     "ex": "The guards opened the castle gate.",
     "say": "",
@@ -122,6 +133,7 @@
    {
     "w": "flag",
     "pos": "noun",
+    "g": 0,
     "def": "A cloth with colours and a picture that stands for a place.",
     "ex": "A red flag flew from the tower.",
     "say": "",
@@ -133,6 +145,7 @@
    {
     "w": "guard",
     "pos": "noun",
+    "g": 1,
     "def": "A person who watches over a place to keep it safe.",
     "ex": "A guard stood at the gate all night.",
     "say": "GARD",
@@ -144,6 +157,7 @@
    {
     "w": "horse",
     "pos": "noun",
+    "g": 0,
     "def": "A big animal that knights rode.",
     "ex": "The knight brushed his horse after the ride.",
     "say": "",
@@ -155,6 +169,7 @@
    {
     "w": "shield",
     "pos": "noun",
+    "g": 1,
     "def": "A big flat piece of metal or wood held up for protection.",
     "ex": "His shield had a lion painted on it.",
     "say": "SHEELD",
@@ -164,6 +179,7 @@
    {
     "w": "armour",
     "pos": "noun",
+    "g": 1,
     "def": "A metal suit that protects the body.",
     "ex": "The knight's armour clanked when he walked.",
     "say": "AR-mer",
@@ -175,6 +191,7 @@
    {
     "w": "dragon",
     "pos": "noun",
+    "g": 0,
     "def": "A make-believe giant lizard with wings that breathes fire.",
     "ex": "In the story, a friendly dragon guarded the castle.",
     "say": "",
@@ -186,6 +203,7 @@
    {
     "w": "feast",
     "pos": "noun",
+    "g": 1,
     "def": "A big, special meal with lots of food.",
     "ex": "The king held a feast for the whole village.",
     "say": "",
@@ -197,6 +215,7 @@
    {
     "w": "stairs",
     "pos": "noun",
+    "g": 0,
     "def": "Steps that go up or down.",
     "ex": "The stairs in the tower went round and round.",
     "say": "",
@@ -206,18 +225,256 @@
    {
     "w": "key",
     "pos": "noun",
+    "g": 0,
     "def": "A small metal piece that opens a lock.",
-    "ex": "The jailer had a big iron key.",
+    "ex": "The gatekeeper had a big iron key.",
     "say": "",
     "note": "",
     "themes": []
+   },
+   {
+    "w": "bell",
+    "pos": "noun",
+    "g": 0,
+    "def": "A metal cup that rings when you hit or swing it.",
+    "ex": "The bell in the tower rang at noon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sounds"
+    ]
+   },
+   {
+    "w": "candle",
+    "pos": "noun",
+    "g": 0,
+    "def": "A stick of wax with a string inside that burns to give light.",
+    "ex": "A candle glowed in every window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "treasure",
+    "pos": "noun",
+    "g": 0,
+    "def": "Gold, jewels and other precious things.",
+    "ex": "The treasure was locked in a big chest.",
+    "say": "TREZH-er",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "trumpet",
+    "pos": "noun",
+    "g": 0,
+    "def": "A shiny brass horn that makes a loud, clear sound.",
+    "ex": "The trumpet told everyone that the queen had come.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "music"
+    ]
+   },
+   {
+    "w": "cook",
+    "pos": "noun",
+    "g": 0,
+    "def": "A person who makes food.",
+    "ex": "The cook stirred a giant pot of soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "food"
+    ]
+   },
+   {
+    "w": "cape",
+    "pos": "noun",
+    "g": 0,
+    "def": "A cloth that hangs from the shoulders down the back.",
+    "ex": "The king's red cape swept the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "unicorn",
+    "pos": "noun",
+    "g": 0,
+    "def": "A make-believe horse with one horn on its head.",
+    "ex": "A white unicorn was painted on the wall.",
+    "say": "",
+    "note": "From Latin words for one and horn. The unicorn is the national animal of Scotland.",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "palace",
+    "pos": "noun",
+    "g": 0,
+    "def": "A very big, beautiful house for a king or queen.",
+    "ex": "The palace had a hundred windows.",
+    "say": "PAL-iss",
+    "note": "A castle is built for safety; a palace is built for show.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "jewel",
+    "pos": "noun",
+    "g": 1,
+    "def": "A beautiful stone, such as a ruby or a diamond, that sparkles.",
+    "ex": "One blue jewel shone in the middle of her ring.",
+    "say": "JOO-ul",
+    "note": "",
+    "themes": [
+     "rocks"
+    ]
+   },
+   {
+    "w": "wizard",
+    "pos": "noun",
+    "g": 1,
+    "def": "A man who does magic in stories.",
+    "ex": "The wizard turned the frog into a prince.",
+    "say": "WIZ-erd",
+    "note": "The first meaning was wise man.",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "sword",
+    "pos": "noun",
+    "g": 1,
+    "def": "A long metal blade with a handle, carried by knights.",
+    "ex": "The knight kept his sword in a leather case.",
+    "say": "SORD",
+    "note": "The w is silent.",
+    "themes": []
+   },
+   {
+    "w": "village",
+    "pos": "noun",
+    "g": 1,
+    "def": "A small group of houses, smaller than a town.",
+    "ex": "The village lay at the foot of the castle hill.",
+    "say": "VIL-ij",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "royal",
+    "pos": "adjective",
+    "g": 1,
+    "def": "Belonging to a king or queen.",
+    "ex": "The royal family waved from the balcony.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "hall",
+    "pos": "noun",
+    "g": 1,
+    "def": "A very big room for meals and parties.",
+    "ex": "A hundred people ate in the castle hall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "well",
+    "pos": "noun",
+    "g": 2,
+    "def": "A deep hole dug down to water.",
+    "ex": "They pulled up water from the well in a bucket.",
+    "say": "",
+    "note": "A castle needed its own well, so that people inside always had water.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "torch",
+    "pos": "noun",
+    "g": 2,
+    "def": "A stick with fire at one end, carried for light.",
+    "ex": "He held up a torch to see down the dark stairs.",
+    "say": "",
+    "note": "In Britain and Australia, a flashlight is called a torch.",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "archer",
+    "pos": "noun",
+    "g": 2,
+    "def": "A person who shoots arrows with a bow.",
+    "ex": "The archer hit the middle of the target.",
+    "say": "AR-cher",
+    "note": "",
+    "themes": [
+     "jobs",
+     "sports"
+    ]
+   },
+   {
+    "w": "bow",
+    "pos": "noun",
+    "g": 2,
+    "def": "A bent piece of wood with a string, used to shoot arrows.",
+    "ex": "She pulled back the string of her bow.",
+    "say": "BOH",
+    "note": "Rhymes with go. The bow you make to a queen rhymes with cow.",
+    "themes": []
+   },
+   {
+    "w": "falcon",
+    "pos": "noun",
+    "g": 2,
+    "def": "A fast bird with sharp claws that hunts other birds.",
+    "ex": "The falcon landed on the lady's thick glove.",
+    "say": "FAL-kun",
+    "note": "",
+    "themes": [
+     "birds"
+    ]
+   },
+   {
+    "w": "blacksmith",
+    "pos": "noun",
+    "g": 2,
+    "def": "A person who heats iron and hammers it into shape.",
+    "ex": "The blacksmith made a horseshoe while we watched.",
+    "say": "",
+    "note": "Smith is an old word for a maker of things from metal.",
+    "themes": [
+     "jobs"
+    ]
    }
   ],
   "stretch": [
    {
     "w": "moat",
     "pos": "noun",
-    "def": "A deep ditch, often full of water, around a castle.",
+    "g": 2,
+    "def": "A deep ditch (a long hole in the ground), often full of water, around a castle.",
     "ex": "Ducks swam in the castle moat.",
     "say": "",
     "note": "",
@@ -228,7 +485,8 @@
    {
     "w": "drawbridge",
     "pos": "noun",
-    "def": "A bridge over a moat that can be pulled up.",
+    "g": 2,
+    "def": "A bridge over a moat (a ditch full of water) that can be pulled up.",
     "ex": "They raised the drawbridge when strangers came near.",
     "say": "",
     "note": "",
@@ -237,6 +495,7 @@
    {
     "w": "turret",
     "pos": "noun",
+    "g": 2,
     "def": "A small tower on the corner or top of a castle.",
     "ex": "A turret stuck out from each corner of the wall.",
     "say": "TUR-it",
@@ -246,7 +505,8 @@
    {
     "w": "dungeon",
     "pos": "noun",
-    "def": "A dark underground room used as a prison.",
+    "g": 3,
+    "def": "A dark underground room used as a prison (a place where people are locked up).",
     "ex": "The dungeon was cold and damp.",
     "say": "DUN-jun",
     "note": "It first meant the castle's strongest tower, the same word as donjon.",
@@ -255,6 +515,7 @@
    {
     "w": "courtyard",
     "pos": "noun",
+    "g": 2,
     "def": "An open space surrounded by walls or buildings.",
     "ex": "Children played in the courtyard.",
     "say": "",
@@ -264,6 +525,7 @@
    {
     "w": "banner",
     "pos": "noun",
+    "g": 2,
     "def": "A long flag hung from a pole or a wall.",
     "ex": "Banners of blue and gold hung in the hall.",
     "say": "",
@@ -275,6 +537,7 @@
    {
     "w": "lance",
     "pos": "noun",
+    "g": 3,
     "def": "A very long pole carried by a knight on horseback.",
     "ex": "The knights lowered their lances for the joust.",
     "say": "",
@@ -284,7 +547,8 @@
    {
     "w": "joust",
     "pos": "noun",
-    "def": "A contest where two knights on horses ride at each other with lances.",
+    "g": 3,
+    "def": "A contest where two knights on horses ride at each other with lances (very long poles).",
     "ex": "Crowds cheered at the joust.",
     "say": "JOWST",
     "note": "",
@@ -295,7 +559,8 @@
    {
     "w": "squire",
     "pos": "noun",
-    "def": "A young man who served a knight while training to become one.",
+    "g": 3,
+    "def": "A young man who served a knight and was learning to become one.",
     "ex": "The squire carried the knight's shield.",
     "say": "",
     "note": "",
@@ -307,6 +572,7 @@
    {
     "w": "page",
     "pos": "noun",
+    "g": 3,
     "def": "A boy who served in a castle, the first step to becoming a knight.",
     "ex": "At seven, the page learned to serve at the table.",
     "say": "",
@@ -319,6 +585,7 @@
    {
     "w": "jester",
     "pos": "noun",
+    "g": 2,
     "def": "A clown who told jokes and did tricks for a king.",
     "ex": "The jester juggled three apples.",
     "say": "",
@@ -331,8 +598,9 @@
    {
     "w": "minstrel",
     "pos": "noun",
+    "g": 3,
     "def": "A travelling singer and musician of long ago.",
-    "ex": "A minstrel sang songs of brave deeds.",
+    "ex": "The minstrel sang about a brave girl who tamed a dragon.",
     "say": "MIN-strul",
     "note": "",
     "themes": [
@@ -343,6 +611,7 @@
    {
     "w": "noble",
     "pos": "noun",
+    "g": 4,
     "def": "A person of high rank, such as a lord or duke.",
     "ex": "The nobles bowed to the queen.",
     "say": "",
@@ -354,6 +623,7 @@
    {
     "w": "peasant",
     "pos": "noun",
+    "g": 4,
     "def": "A poor farm worker of long ago.",
     "ex": "Peasants farmed the land around the castle.",
     "say": "PEZ-unt",
@@ -366,6 +636,7 @@
    {
     "w": "kingdom",
     "pos": "noun",
+    "g": 2,
     "def": "A land ruled by a king or queen.",
     "ex": "The kingdom stretched from the mountains to the sea.",
     "say": "",
@@ -375,6 +646,7 @@
    {
     "w": "tapestry",
     "pos": "noun",
+    "g": 4,
     "def": "A heavy woven cloth with a picture on it, hung on a wall.",
     "ex": "A tapestry of a unicorn kept the draft out.",
     "say": "TAP-uh-stree",
@@ -387,6 +659,7 @@
    {
     "w": "goblet",
     "pos": "noun",
+    "g": 3,
     "def": "A cup with a stem and a base, often made of metal.",
     "ex": "She drank apple cider from a silver goblet.",
     "say": "GOB-lit",
@@ -398,6 +671,7 @@
    {
     "w": "catapult",
     "pos": "noun",
+    "g": 3,
     "def": "A machine that hurls big stones through the air.",
     "ex": "The catapult flung a rock at the wall.",
     "say": "KAT-uh-pult",
@@ -409,6 +683,7 @@
    {
     "w": "helmet",
     "pos": "noun",
+    "g": 2,
     "def": "A hard hat that protects the head.",
     "ex": "The knight lifted the visor of his helmet.",
     "say": "",
@@ -420,7 +695,8 @@
    {
     "w": "coat of arms",
     "pos": "noun",
-    "def": "A family's special design of pictures and colours on a shield.",
+    "g": 4,
+    "def": "A family's special design of pictures and colours, painted on a shield.",
     "ex": "Their coat of arms showed a gold lion on red.",
     "say": "",
     "note": "Canada has its own coat of arms, with a lion and a unicorn holding the shield.",
@@ -432,12 +708,385 @@
    {
     "w": "siege",
     "pos": "noun",
-    "def": "When an army surrounds a castle or town to make it give up.",
+    "g": 5,
+    "def": "A time when an army surrounds a castle or town so that nobody can get in or out, to make it give up.",
     "ex": "The siege lasted all winter.",
     "say": "SEEJ",
     "note": "",
     "themes": [
      "history"
+    ]
+   },
+   {
+    "w": "gatehouse",
+    "pos": "noun",
+    "g": 3,
+    "def": "The strong building around the main gate of a castle.",
+    "ex": "Two guards slept in the gatehouse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "great hall",
+    "pos": "noun",
+    "g": 2,
+    "def": "The biggest room in a castle, where everybody ate and met.",
+    "ex": "Long tables filled the great hall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "spiral staircase",
+    "pos": "noun",
+    "g": 2,
+    "def": "Stairs that wind round and round inside a tower.",
+    "ex": "We felt dizzy at the top of the spiral staircase.",
+    "say": "SPY-rul",
+    "note": "",
+    "themes": [
+     "buildings",
+     "shapes"
+    ]
+   },
+   {
+    "w": "fortress",
+    "pos": "noun",
+    "g": 3,
+    "def": "A very strong building or town made to keep enemies out.",
+    "ex": "The fortress stood on a cliff above the river.",
+    "say": "FOR-tris",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "stronghold",
+    "pos": "noun",
+    "g": 4,
+    "def": "A place that is hard to attack and easy to defend.",
+    "ex": "The island was the pirates' stronghold.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "ruin",
+    "pos": "noun",
+    "g": 3,
+    "def": "What is left of a building that has fallen down.",
+    "ex": "Only the walls of the old ruin are still standing.",
+    "say": "ROO-in",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ]
+   },
+   {
+    "w": "tournament",
+    "pos": "noun",
+    "g": 3,
+    "def": "A big event where knights showed their skill in contests.",
+    "ex": "Tents of every colour went up for the tournament.",
+    "say": "TOOR-nuh-ment",
+    "note": "Today we have chess tournaments and hockey tournaments.",
+    "themes": [
+     "sports"
+    ]
+   },
+   {
+    "w": "sceptre",
+    "pos": "noun",
+    "g": 3,
+    "def": "A decorated stick that a king or queen holds on special days.",
+    "ex": "The queen held a golden sceptre in her right hand.",
+    "say": "SEP-ter",
+    "note": "Spelled scepter in the United States.",
+    "themes": []
+   },
+   {
+    "w": "orb",
+    "pos": "noun",
+    "g": 4,
+    "def": "A golden ball that a ruler holds, a sign of power over the world.",
+    "ex": "The orb had a small cross on top.",
+    "say": "",
+    "note": "Orb also means any round thing, such as the moon.",
+    "themes": [
+     "shapes"
+    ]
+   },
+   {
+    "w": "crown jewels",
+    "pos": "noun",
+    "g": 3,
+    "def": "The crowns, rings and other precious things that belong to a royal family.",
+    "ex": "Guards watch the crown jewels in the Tower of London.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "banquet",
+    "pos": "noun",
+    "g": 3,
+    "def": "A very grand meal for many guests.",
+    "ex": "There were nine kinds of pie at the banquet.",
+    "say": "BANG-kwit",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "hearth",
+    "pos": "noun",
+    "g": 3,
+    "def": "The stone floor of a fireplace, and the space around it.",
+    "ex": "The dogs slept on the warm hearth.",
+    "say": "HARTH",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "cauldron",
+    "pos": "noun",
+    "g": 2,
+    "def": "A huge metal pot for cooking over a fire.",
+    "ex": "Stew bubbled in the cauldron.",
+    "say": "KAWL-drun",
+    "note": "",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "steed",
+    "pos": "noun",
+    "g": 3,
+    "def": "A horse for riding, in stories and poems.",
+    "ex": "The knight jumped onto his trusty steed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "horses",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "visor",
+    "pos": "noun",
+    "g": 3,
+    "def": "The front part of a helmet that moves up and down over the eyes.",
+    "ex": "He pushed up his visor to say hello.",
+    "say": "VY-zer",
+    "note": "The brim of a sun hat has the same name.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "tunic",
+    "pos": "noun",
+    "g": 3,
+    "def": "A long, loose shirt that reaches the knees.",
+    "ex": "The boy wore a green tunic and a belt.",
+    "say": "TOO-nik",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "quiver",
+    "pos": "noun",
+    "g": 3,
+    "def": "A long case for carrying arrows.",
+    "ex": "She took the last arrow from her quiver.",
+    "say": "KWIV-er",
+    "note": "To quiver also means to shake a little, but that is a different word.",
+    "themes": []
+   },
+   {
+    "w": "quest",
+    "pos": "noun",
+    "g": 3,
+    "def": "A long journey to look for something important.",
+    "ex": "The knights set out on a quest to find the golden cup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "legend",
+    "pos": "noun",
+    "g": 3,
+    "def": "A very old story that some people believe is partly true.",
+    "ex": "The legend says that King Arthur pulled a sword from a stone.",
+    "say": "LEJ-und",
+    "note": "",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "duke",
+    "pos": "noun",
+    "g": 4,
+    "def": "A nobleman (a man of high rank) just below a prince.",
+    "ex": "The duke owned three castles.",
+    "say": "",
+    "note": "A woman of this rank is a duchess.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "falconer",
+    "pos": "noun",
+    "g": 4,
+    "def": "A person who trains falcons (fast hunting birds).",
+    "ex": "The falconer whistled, and the bird came back to his arm.",
+    "say": "FAL-kun-er",
+    "note": "",
+    "themes": [
+     "jobs",
+     "birds"
+    ]
+   },
+   {
+    "w": "stonemason",
+    "pos": "noun",
+    "g": 4,
+    "def": "A person who cuts stone and builds with it.",
+    "ex": "Each stonemason carved a small mark on his blocks.",
+    "say": "STOHN-may-sun",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "armoury",
+    "pos": "noun",
+    "g": 4,
+    "def": "A room where armour and weapons are kept.",
+    "ex": "Rows of helmets hung in the armoury.",
+    "say": "AR-mer-ee",
+    "note": "Spelled armory in the United States.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "sentry",
+    "pos": "noun",
+    "g": 4,
+    "def": "A soldier who stands guard and watches for danger.",
+    "ex": "The sentry called out when he saw riders on the road.",
+    "say": "SEN-tree",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "battering ram",
+    "pos": "noun",
+    "g": 4,
+    "def": "A heavy log swung again and again to break down a gate.",
+    "ex": "Ten men swung the battering ram at the door.",
+    "say": "",
+    "note": "Some had a metal end shaped like the head of a ram, a male sheep.",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "crossbow",
+    "pos": "noun",
+    "g": 4,
+    "def": "A bow fixed across a wooden handle, fired by pulling a trigger.",
+    "ex": "A crossbow was slow to load but easy to aim.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "machines"
+    ]
+   },
+   {
+    "w": "crest",
+    "pos": "noun",
+    "g": 4,
+    "def": "A decoration on top of a helmet, or a badge that stands for a family or school.",
+    "ex": "Our school crest has a beaver on it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "symbols"
+    ]
+   },
+   {
+    "w": "motto",
+    "pos": "noun",
+    "g": 4,
+    "def": "A few words that say what a person, family or country believes in.",
+    "ex": "Canada's motto means from sea to sea.",
+    "say": "MOT-oh",
+    "note": "In Latin it is A Mari Usque Ad Mare.",
+    "themes": [
+     "symbols",
+     "Canada"
+    ]
+   },
+   {
+    "w": "lady-in-waiting",
+    "pos": "noun",
+    "g": 4,
+    "def": "A noblewoman who keeps a queen or princess company and helps her.",
+    "ex": "The lady-in-waiting read letters aloud to the queen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "jobs"
+    ]
+   },
+   {
+    "w": "thatch",
+    "pos": "noun",
+    "g": 4,
+    "def": "A roof made of thick layers of straw or reeds (tall grasses that grow by water).",
+    "ex": "Sparks from the fire landed on the thatch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "lute",
+    "pos": "noun",
+    "g": 4,
+    "def": "A musical instrument like a guitar with a round back.",
+    "ex": "She played the lute while the guests ate.",
+    "say": "LOOT",
+    "note": "It came to Europe from the Arab world, where the oud is still played.",
+    "themes": [
+     "music"
     ]
    }
   ],
@@ -445,7 +1094,8 @@
    {
     "w": "portcullis",
     "pos": "noun",
-    "def": "A heavy iron or wooden grille that slides down to close a castle gate.",
+    "g": 3,
+    "def": "A heavy gate of crossed iron or wooden bars that slides down to close a castle doorway.",
     "ex": "The portcullis crashed down just in time.",
     "say": "port-KUL-is",
     "note": "From old French for a sliding door.",
@@ -454,7 +1104,8 @@
    {
     "w": "battlement",
     "pos": "noun",
-    "def": "A wall along the top of a castle with gaps for defenders.",
+    "g": 3,
+    "def": "A wall along the top of a castle with gaps to look or shoot through.",
     "ex": "Archers watched from the battlements.",
     "say": "BAT-ul-ment",
     "note": "",
@@ -463,7 +1114,8 @@
    {
     "w": "crenellation",
     "pos": "noun",
-    "def": "The tooth-like up-and-down pattern along the top of a castle wall.",
+    "g": 4,
+    "def": "The up-and-down pattern, like square teeth, along the top of a castle wall.",
     "ex": "Even the gingerbread castle had crenellations.",
     "say": "kren-uh-LAY-shun",
     "note": "The gaps are crenels and the raised parts are merlons.",
@@ -475,6 +1127,7 @@
    {
     "w": "merlon",
     "pos": "noun",
+    "g": 4,
     "def": "One of the raised blocks between gaps on a castle wall.",
     "ex": "The guard ducked behind a merlon.",
     "say": "MUR-lun",
@@ -484,10 +1137,11 @@
    {
     "w": "rampart",
     "pos": "noun",
+    "g": 5,
     "def": "A wide, thick wall of earth or stone that defends a fort.",
     "ex": "Visitors walk along the ramparts of Quebec City.",
     "say": "RAM-part",
-    "note": "Quebec City is the only city north of Mexico whose old fortified walls still stand.",
+    "note": "Quebec City is the only city north of Mexico whose fortified (made strong against attack) walls still stand.",
     "themes": [
      "Canada"
     ]
@@ -495,6 +1149,7 @@
    {
     "w": "keep",
     "pos": "noun",
+    "g": 4,
     "def": "The strongest central tower of a castle.",
     "ex": "The family fled to the keep when the outer wall fell.",
     "say": "",
@@ -504,15 +1159,17 @@
    {
     "w": "bailey",
     "pos": "noun",
+    "g": 4,
     "def": "The open yard inside a castle's outer wall.",
     "ex": "Horses and workshops filled the bailey.",
     "say": "BAY-lee",
-    "note": "Early castles were called motte-and-bailey castles.",
+    "note": "Early castles were called motte-and-bailey castles. A motte is a mound of earth.",
     "themes": []
    },
    {
     "w": "motte",
     "pos": "noun",
+    "g": 4,
     "def": "A tall mound of earth with a wooden or stone tower on top.",
     "ex": "The Normans built a tower on a motte overlooking the river.",
     "say": "MOT",
@@ -524,7 +1181,8 @@
    {
     "w": "barbican",
     "pos": "noun",
-    "def": "An outer fortified gate or tower guarding a castle entrance.",
+    "g": 5,
+    "def": "An outer gate or tower, built extra strong, guarding the way into a castle.",
     "ex": "Attackers had to pass the barbican before reaching the main gate.",
     "say": "BAR-bih-kun",
     "note": "",
@@ -533,6 +1191,7 @@
    {
     "w": "arrow slit",
     "pos": "noun",
+    "g": 4,
     "def": "A tall, narrow opening in a wall for shooting arrows through.",
     "ex": "Light came in through the arrow slit in a thin stripe.",
     "say": "",
@@ -542,6 +1201,7 @@
    {
     "w": "parapet",
     "pos": "noun",
+    "g": 5,
     "def": "A low protective wall along the edge of a roof or bridge.",
     "ex": "He leaned on the parapet to look at the river.",
     "say": "PAIR-uh-pet",
@@ -551,8 +1211,9 @@
    {
     "w": "chamberlain",
     "pos": "noun",
-    "def": "An officer in charge of a royal household.",
-    "ex": "The chamberlain planned every detail of the coronation.",
+    "g": 5,
+    "def": "An officer in charge of the rooms and servants of a king, queen or lord.",
+    "ex": "The chamberlain planned every detail of the crowning.",
     "say": "CHAME-ber-lin",
     "note": "",
     "themes": [
@@ -562,7 +1223,8 @@
    {
     "w": "steward",
     "pos": "noun",
-    "def": "A person who runs a large estate or household for its owner.",
+    "g": 5,
+    "def": "A person who runs a large house and its lands for the owner.",
     "ex": "The steward kept count of every sack of grain.",
     "say": "STOO-erd",
     "note": "",
@@ -573,7 +1235,8 @@
    {
     "w": "feudalism",
     "pos": "noun",
-    "def": "A system in which lords gave land to people in return for loyalty and work.",
+    "g": 7,
+    "def": "A system in the Middle Ages (about 500 to 1500) in which lords gave land to people in return for loyalty and work.",
     "ex": "Under feudalism, peasants farmed the lord's land.",
     "say": "FYOO-dul-iz-um",
     "note": "",
@@ -585,6 +1248,7 @@
    {
     "w": "vassal",
     "pos": "noun",
+    "g": 6,
     "def": "In the Middle Ages, a person who held land from a lord and promised loyalty.",
     "ex": "The vassal knelt and swore to serve the duke.",
     "say": "VAS-ul",
@@ -597,7 +1261,8 @@
    {
     "w": "heraldry",
     "pos": "noun",
-    "def": "The art and study of coats of arms.",
+    "g": 5,
+    "def": "The art and study of coats of arms (the designs that stand for a family, town or country).",
     "ex": "In heraldry, gold is called or and red is called gules.",
     "say": "HAIR-ul-dree",
     "note": "Canada has its own Heraldic Authority, started in 1988.",
@@ -610,6 +1275,7 @@
    {
     "w": "chain mail",
     "pos": "noun",
+    "g": 4,
     "def": "Armour made of thousands of small metal rings linked together.",
     "ex": "Chain mail is heavy but bends as you move.",
     "say": "",
@@ -621,7 +1287,8 @@
    {
     "w": "trebuchet",
     "pos": "noun",
-    "def": "A huge siege machine that throws stones with a swinging arm and counterweight.",
+    "g": 4,
+    "def": "A huge machine that throws stones with a long swinging arm and a heavy weight.",
     "ex": "Our class built a little trebuchet that threw marshmallows.",
     "say": "TREB-yoo-shet",
     "note": "",
@@ -633,6 +1300,7 @@
    {
     "w": "coronation",
     "pos": "noun",
+    "g": 4,
     "def": "The ceremony of crowning a king or queen.",
     "ex": "Crowds lined the streets for the coronation.",
     "say": "kor-uh-NAY-shun",
@@ -642,7 +1310,8 @@
    {
     "w": "regent",
     "pos": "noun",
-    "def": "A person who rules while the true ruler is too young or away.",
+    "g": 6,
+    "def": "A person who rules while the true king or queen is too young, too ill or away.",
     "ex": "Her uncle ruled as regent until she turned eighteen.",
     "say": "REE-junt",
     "note": "",
@@ -650,13 +1319,519 @@
      "government",
      "people"
     ]
+   },
+   {
+    "w": "citadel",
+    "pos": "noun",
+    "g": 5,
+    "def": "A fortress (a strong building) that protects a city, often on a hill.",
+    "ex": "Halifax grew up around its citadel.",
+    "say": "SIT-uh-del",
+    "note": "From an Italian word for little city. The Halifax Citadel is shaped like a star.",
+    "themes": [
+     "Canada",
+     "buildings"
+    ]
+   },
+   {
+    "w": "fortification",
+    "pos": "noun",
+    "g": 5,
+    "def": "A wall, ditch or tower built to make a place safe from attack.",
+    "ex": "The fortifications were thicker on the side facing the sea.",
+    "say": "for-tih-fih-KAY-shun",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "curtain wall",
+    "pos": "noun",
+    "g": 5,
+    "def": "The long outer wall that joins the towers of a castle.",
+    "ex": "A path ran along the top of the curtain wall.",
+    "say": "",
+    "note": "It hangs between the towers like a curtain between posts.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "buttress",
+    "pos": "noun",
+    "g": 5,
+    "def": "A thick piece of stone built against a wall to hold it up.",
+    "ex": "Without the buttress, the old wall would lean and fall.",
+    "say": "BUT-ris",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "bastion",
+    "pos": "noun",
+    "g": 6,
+    "def": "A part of a fort that sticks out so that guards can see along the walls.",
+    "ex": "From the bastion they could watch both gates.",
+    "say": "BAS-chun",
+    "note": "It also means a person or place that protects an idea: a bastion of free speech.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "embrasure",
+    "pos": "noun",
+    "g": 6,
+    "def": "An opening in a wall that is wider on the inside, so that a guard could aim in many directions.",
+    "ex": "A cat sat in the sunny embrasure.",
+    "say": "em-BRAY-zher",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "concentric castle",
+    "pos": "noun",
+    "g": 6,
+    "def": "A castle with one ring of walls inside another.",
+    "ex": "To reach the middle of a concentric castle, an enemy had to get past every ring.",
+    "say": "kun-SEN-trik",
+    "note": "Beaumaris in Wales and Krak des Chevaliers in Syria are famous examples.",
+    "themes": [
+     "buildings",
+     "shapes"
+    ]
+   },
+   {
+    "w": "manor",
+    "pos": "noun",
+    "g": 5,
+    "def": "A large country house with its lands, owned by a lord.",
+    "ex": "Forty families worked the fields of the manor.",
+    "say": "MAN-er",
+    "note": "",
+    "themes": [
+     "buildings",
+     "land"
+    ]
+   },
+   {
+    "w": "heir",
+    "pos": "noun",
+    "g": 5,
+    "def": "The person who will get someone's money, land or title when that person dies.",
+    "ex": "The king's oldest daughter was his heir.",
+    "say": "AIR",
+    "note": "Sounds exactly like air.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "monarch",
+    "pos": "noun",
+    "g": 5,
+    "def": "A king, queen or other ruler who inherits the throne (gets it through the family).",
+    "ex": "Canada's monarch is also the monarch of the United Kingdom.",
+    "say": "MON-ark",
+    "note": "From Greek for ruling alone. A big orange butterfly has the same name.",
+    "themes": [
+     "government",
+     "people"
+    ]
+   },
+   {
+    "w": "courtier",
+    "pos": "noun",
+    "g": 6,
+    "def": "A person who spends time at a royal court and tries to please the king or queen.",
+    "ex": "The courtiers laughed at every joke the king made.",
+    "say": "KOR-tee-er",
+    "note": "",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "serf",
+    "pos": "noun",
+    "g": 6,
+    "def": "A farm worker in the Middle Ages who was not free to leave the lord's land.",
+    "ex": "A serf needed permission to move to another village.",
+    "say": "SURF",
+    "note": "Sounds like surf.",
+    "themes": [
+     "people",
+     "history"
+    ]
+   },
+   {
+    "w": "yeoman",
+    "pos": "noun",
+    "g": 6,
+    "def": "A farmer who owned the land he worked, or a servant in a royal house.",
+    "ex": "The yeoman was proud of his forty acres.",
+    "say": "YOH-mun",
+    "note": "The guards at the Tower of London are called Yeomen Warders.",
+    "themes": [
+     "people",
+     "history"
+    ]
+   },
+   {
+    "w": "reeve",
+    "pos": "noun",
+    "g": 6,
+    "def": "An officer who looked after a lord's land and saw that the work was done.",
+    "ex": "The reeve counted every sheaf of wheat.",
+    "say": "",
+    "note": "In parts of Canada, the head of a rural council is still called a reeve.",
+    "themes": [
+     "jobs",
+     "Canada",
+     "history"
+    ]
+   },
+   {
+    "w": "castellan",
+    "pos": "noun",
+    "g": 6,
+    "def": "The person put in charge of a castle for its owner.",
+    "ex": "While the duke was away, the castellan held the keys.",
+    "say": "KAS-tuh-lun",
+    "note": "",
+    "themes": [
+     "jobs"
+    ]
+   },
+   {
+    "w": "chivalry",
+    "pos": "noun",
+    "g": 6,
+    "def": "The rules of good behaviour for knights: be brave, polite and fair, and help the weak.",
+    "ex": "Chivalry told a knight to be kind to a beaten enemy.",
+    "say": "SHIV-ul-ree",
+    "note": "From an old French word for horseman.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "fief",
+    "pos": "noun",
+    "g": 7,
+    "def": "Land that a lord gave to someone in return for loyal service.",
+    "ex": "The knight's fief was one valley and a mill.",
+    "say": "FEEF",
+    "note": "",
+    "themes": [
+     "land",
+     "history"
+    ]
+   },
+   {
+    "w": "fealty",
+    "pos": "noun",
+    "g": 7,
+    "def": "A solemn promise to be loyal to a lord.",
+    "ex": "The barons swore fealty to the new queen.",
+    "say": "FEE-ul-tee",
+    "note": "Related to the word faith.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "homage",
+    "pos": "noun",
+    "g": 7,
+    "def": "A show of respect; in the Middle Ages, a ceremony in which a man knelt and promised to serve a lord.",
+    "ex": "The count knelt to do homage to the king.",
+    "say": "HOM-ij",
+    "note": "Today a film or song can be a homage to an artist.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "truce",
+    "pos": "noun",
+    "g": 5,
+    "def": "An agreement to stop fighting for a while.",
+    "ex": "Both sides called a truce for three days.",
+    "say": "TROOS",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "parley",
+    "pos": "noun",
+    "g": 6,
+    "def": "A talk between enemies to try to settle things.",
+    "ex": "A white flag was the sign that they wanted a parley.",
+    "say": "PAR-lee",
+    "note": "From French parler, to speak.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "ransom",
+    "pos": "noun",
+    "g": 6,
+    "def": "Money paid to set a prisoner free.",
+    "ex": "The whole country paid the ransom for King Richard.",
+    "say": "RAN-sum",
+    "note": "Knights often tried to catch each other alive, because a ransom could make them rich.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "treason",
+    "pos": "noun",
+    "g": 7,
+    "def": "The crime of betraying your own country or ruler.",
+    "ex": "He was accused of treason for selling the plans of the fort.",
+    "say": "TREE-zun",
+    "note": "",
+    "themes": [
+     "history",
+     "law"
+    ]
+   },
+   {
+    "w": "abdicate",
+    "pos": "verb",
+    "g": 7,
+    "def": "To give up being king or queen.",
+    "ex": "The old king chose to abdicate and grow roses.",
+    "say": "AB-dih-kayt",
+    "note": "Edward VIII gave up the British throne in 1936.",
+    "themes": [
+     "government"
+    ]
+   },
+   {
+    "w": "dynasty",
+    "pos": "noun",
+    "g": 7,
+    "def": "A line of rulers who all come from one family.",
+    "ex": "The Ming dynasty ruled China for almost three hundred years.",
+    "say": "DY-nuh-stee",
+    "note": "",
+    "themes": [
+     "history",
+     "government"
+    ]
+   },
+   {
+    "w": "usurper",
+    "pos": "noun",
+    "g": 8,
+    "def": "A person who takes a throne that belongs to someone else.",
+    "ex": "The nobles called him a usurper and would not bow.",
+    "say": "yoo-ZURP-er",
+    "note": "",
+    "themes": [
+     "history",
+     "government"
+    ]
+   },
+   {
+    "w": "interregnum",
+    "pos": "noun",
+    "g": 8,
+    "def": "The time between one ruler and the next.",
+    "ex": "Nobody made new laws during the interregnum.",
+    "say": "in-ter-REG-num",
+    "note": "From Latin for between reigns.",
+    "themes": [
+     "history",
+     "government"
+    ]
+   },
+   {
+    "w": "Magna Carta",
+    "pos": "noun",
+    "g": 8,
+    "def": "A list of promises that English nobles made King John seal in 1215, which said that even a king must obey the law.",
+    "ex": "Magna Carta helped people to argue that rulers have limits.",
+    "say": "MAG-nuh KAR-tuh",
+    "note": "Latin for great charter (a written promise of rights).",
+    "themes": [
+     "history",
+     "law",
+     "government"
+    ]
+   },
+   {
+    "w": "primogeniture",
+    "pos": "noun",
+    "g": 9,
+    "def": "The rule that the oldest child, often the oldest son, gets everything.",
+    "ex": "Under primogeniture, the younger brothers had to find their own way in life.",
+    "say": "pry-moh-JEN-ih-cher",
+    "note": "From Latin for first and birth.",
+    "themes": [
+     "law",
+     "history"
+    ]
+   },
+   {
+    "w": "divine right",
+    "pos": "noun",
+    "g": 9,
+    "def": "The belief that a king's power comes from God, so that no one on Earth may question it.",
+    "ex": "Louis XIV of France claimed to rule by divine right.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "government",
+     "history"
+    ]
+   },
+   {
+    "w": "demesne",
+    "pos": "noun",
+    "g": 8,
+    "def": "The land that a lord kept for his own use instead of renting it out.",
+    "ex": "The villagers worked three days a week on the demesne.",
+    "say": "dih-MAYN",
+    "note": "The same word as domain, spelled another way.",
+    "themes": [
+     "land",
+     "history"
+    ]
+   },
+   {
+    "w": "suzerain",
+    "pos": "noun",
+    "g": 9,
+    "def": "A ruler or state that has power over another ruler, who still runs his own land.",
+    "ex": "The prince paid gold each year to his suzerain.",
+    "say": "SOO-zuh-run",
+    "note": "",
+    "themes": [
+     "government",
+     "history"
+    ]
+   },
+   {
+    "w": "stocks",
+    "pos": "noun",
+    "g": 6,
+    "def": "A wooden frame that held a person's feet in place, as a punishment in front of the whole village.",
+    "ex": "The baker who sold bread that was too light had to sit in the stocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "law"
+    ]
+   },
+   {
+    "w": "executioner",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "A person whose job was to carry out a sentence of death.",
+    "ex": "The executioner was paid by the town and often had to live outside its walls.",
+    "say": "ek-sih-KYOO-shun-er",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "gallows",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "A wooden frame on which people were hanged as a punishment.",
+    "ex": "The gallows stood outside the town as a warning.",
+    "say": "GAL-ohz",
+    "note": "Gallows humour means jokes about death or disaster.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "rack",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "A frame once used for torture, which stretched a person's body.",
+    "ex": "The museum's rack was built long after the Middle Ages.",
+    "say": "",
+    "note": "To rack your brains comes from the same idea of straining.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "thumbscrew",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "A small clamp once used for torture by crushing the thumbs.",
+    "ex": "Laws now forbid the thumbscrew and everything like it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "murder hole",
+    "pos": "noun",
+    "g": 12,
+    "adult": true,
+    "def": "A gap in the ceiling of a gateway, through which defenders could attack people below.",
+    "ex": "The guide pointed up at the murder hole above the gate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "history"
+    ]
+   },
+   {
+    "w": "mead",
+    "pos": "noun",
+    "g": 6,
+    "def": "An alcoholic drink made from honey.",
+    "ex": "The lords drank mead from horns with silver rims.",
+    "say": "MEED",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "buttery",
+    "pos": "noun",
+    "g": 5,
+    "def": "The room in a castle where barrels of ale and wine were kept.",
+    "ex": "A servant ran to the buttery to fill the jugs.",
+    "say": "BUT-er-ee",
+    "note": "It has nothing to do with butter; it is related to the word butt, a large barrel.",
+    "themes": [
+     "buildings"
+    ]
    }
   ],
   "treasure": [
    {
     "w": "donjon",
     "pos": "noun",
-    "def": "An old word for the great tower, or keep, of a castle.",
+    "g": 3,
+    "def": "An old word for the great tower, or keep (the strongest part), of a castle.",
     "ex": "The donjon rose above every other tower.",
     "say": "DUN-jun",
     "note": "The same old word that gave us dungeon.",
@@ -665,7 +1840,8 @@
    {
     "w": "machicolation",
     "pos": "noun",
-    "def": "An opening in the floor of an overhanging wall for dropping stones on attackers.",
+    "g": 5,
+    "def": "An opening in the floor of a wall that sticks out, for dropping stones on attackers below.",
     "ex": "Guards waited above the gate at the machicolations.",
     "say": "muh-chik-uh-LAY-shun",
     "note": "",
@@ -674,6 +1850,7 @@
    {
     "w": "postern",
     "pos": "noun",
+    "g": 4,
     "def": "A small back or side gate in a castle wall.",
     "ex": "The messenger slipped out by the postern at night.",
     "say": "POST-ern",
@@ -683,7 +1860,8 @@
    {
     "w": "sally port",
     "pos": "noun",
-    "def": "A small, hidden gate for making a quick sally, or dash, out of a fort.",
+    "g": 5,
+    "def": "A small, hidden gate for making a sally (a quick dash) out of a fort.",
     "ex": "Soldiers burst through the sally port to surprise the enemy.",
     "say": "",
     "note": "",
@@ -692,6 +1870,7 @@
    {
     "w": "garderobe",
     "pos": "noun",
+    "g": 4,
     "def": "A small room in a castle wall used as a toilet; the word also meant a room for storing clothes.",
     "ex": "The guide showed us the garderobe, a stone seat that hung out over the moat.",
     "say": "GARD-robe",
@@ -703,6 +1882,7 @@
    {
     "w": "solar",
     "pos": "noun",
+    "g": 4,
     "def": "The lord's private sitting room on an upper floor of a castle.",
     "ex": "The family read by the fire in the sunny solar.",
     "say": "SOH-ler",
@@ -712,6 +1892,7 @@
    {
     "w": "oubliette",
     "pos": "noun",
+    "g": 7,
     "def": "A secret pit-like cell with a trapdoor in its ceiling.",
     "ex": "The guide pointed to a grate over the old oubliette.",
     "say": "oo-blee-ET",
@@ -721,6 +1902,7 @@
    {
     "w": "garrison",
     "pos": "noun",
+    "g": 5,
     "def": "The group of soldiers who live in and guard a fort.",
     "ex": "The garrison kept watch over the harbour.",
     "say": "GAIR-ih-sun",
@@ -732,7 +1914,8 @@
    {
     "w": "seneschal",
     "pos": "noun",
-    "def": "The chief officer who ran a lord's household and lands.",
+    "g": 5,
+    "def": "The chief officer who ran a lord's house and lands.",
     "ex": "The seneschal settled the farmers' quarrel.",
     "say": "SEN-uh-shul",
     "note": "",
@@ -743,7 +1926,8 @@
    {
     "w": "pursuivant",
     "pos": "noun",
-    "def": "A junior officer who helps the heralds with coats of arms.",
+    "g": 5,
+    "def": "A junior officer who helps the heralds (royal messengers) with coats of arms.",
     "ex": "The pursuivant carried the royal message across the land.",
     "say": "PUR-swih-vunt",
     "note": "",
@@ -754,7 +1938,8 @@
    {
     "w": "herald",
     "pos": "noun",
-    "def": "A royal messenger who also kept records of coats of arms.",
+    "g": 4,
+    "def": "A royal messenger who also kept records of coats of arms (family designs on shields).",
     "ex": "The herald blew a trumpet and read the news.",
     "say": "HAIR-uld",
     "note": "",
@@ -765,7 +1950,8 @@
    {
     "w": "liege",
     "pos": "noun",
-    "def": "A lord to whom loyalty and service are owed.",
+    "g": 5,
+    "def": "A lord to whom people owed loyalty (staying true) and service.",
     "ex": "\"I am yours to command, my liege,\" said the knight.",
     "say": "LEEJ",
     "note": "",
@@ -776,7 +1962,8 @@
    {
     "w": "gauntlet",
     "pos": "noun",
-    "def": "An armoured glove.",
+    "g": 4,
+    "def": "A glove made of metal plates, part of a suit of armour.",
     "ex": "The knight threw down his gauntlet as a challenge.",
     "say": "GONT-lit",
     "note": "To throw down the gauntlet still means to issue a challenge.",
@@ -787,7 +1974,8 @@
    {
     "w": "surcoat",
     "pos": "noun",
-    "def": "A loose cloth tunic worn over armour, often showing a coat of arms.",
+    "g": 4,
+    "def": "A loose cloth shirt worn over armour, often showing a coat of arms (a family's design).",
     "ex": "His white surcoat had a red cross on it.",
     "say": "SUR-kote",
     "note": "",
@@ -798,6 +1986,7 @@
    {
     "w": "caparison",
     "pos": "noun",
+    "g": 4,
     "def": "A decorated cloth covering for a knight's horse.",
     "ex": "The horse's caparison was blue with gold stars.",
     "say": "kuh-PAIR-ih-sun",
@@ -809,6 +1998,7 @@
    {
     "w": "tourney",
     "pos": "noun",
+    "g": 3,
     "def": "An old word for a tournament of knights.",
     "ex": "Knights came from far and wide to the spring tourney.",
     "say": "TOOR-nee",
@@ -820,7 +2010,8 @@
    {
     "w": "escutcheon",
     "pos": "noun",
-    "def": "The shield shape on which a coat of arms is shown.",
+    "g": 5,
+    "def": "The shield shape on which a coat of arms (a family's design) is shown.",
     "ex": "A silver star was painted on the escutcheon.",
     "say": "es-KUCH-un",
     "note": "A blot on your escutcheon is an old saying for a stain on your good name.",
@@ -831,13 +2022,684 @@
    {
     "w": "wassail",
     "pos": "noun",
-    "def": "An old wish of good health, and the warm spiced punch shared at winter feasts.",
+    "g": 4,
+    "def": "An old wish of good health, and the warm spiced punch (a mixed drink) shared at winter feasts.",
     "ex": "Carollers went from door to door singing a wassail song.",
     "say": "WOS-ul",
     "note": "From Old English for be healthy.",
     "themes": [
      "seasons",
      "food"
+    ]
+   },
+   {
+    "w": "dais",
+    "pos": "noun",
+    "g": 4,
+    "def": "A low platform at the end of a hall where the most important people sit.",
+    "ex": "The king's table stood on the dais.",
+    "say": "DAY-iss",
+    "note": "From Latin discus, a disc, which later meant a table.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "undercroft",
+    "pos": "noun",
+    "g": 5,
+    "def": "A cellar with an arched stone ceiling under a castle or church.",
+    "ex": "Barrels of apples were kept in the undercroft.",
+    "say": "UN-der-kroft",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "fosse",
+    "pos": "noun",
+    "g": 5,
+    "def": "An old word for a ditch around a castle.",
+    "ex": "Brambles had filled the dry fosse.",
+    "say": "FOSS",
+    "note": "From Latin for something dug, like the word fossil.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "corbel",
+    "pos": "noun",
+    "g": 5,
+    "def": "A stone that sticks out from a wall to hold up a beam or a floor.",
+    "ex": "Each corbel was carved with a funny face.",
+    "say": "KOR-bul",
+    "note": "From an old French word for a little raven, because of its beak shape.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "bartizan",
+    "pos": "noun",
+    "g": 5,
+    "def": "A small tower that hangs from the corner of a wall, with nothing under it.",
+    "ex": "From the bartizan you could see down both sides of the wall.",
+    "say": "BAR-tih-zun",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "glacis",
+    "pos": "noun",
+    "g": 6,
+    "def": "A long, bare slope in front of a fort, with nowhere for attackers to hide.",
+    "ex": "Sheep now graze on the grassy glacis.",
+    "say": "GLASS-iss",
+    "note": "",
+    "themes": [
+     "land",
+     "buildings"
+    ]
+   },
+   {
+    "w": "casemate",
+    "pos": "noun",
+    "g": 7,
+    "def": "A room with very thick walls inside a fort, from which cannons could be fired.",
+    "ex": "Rain dripped into the dark casemate.",
+    "say": "KAYS-mayt",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "ravelin",
+    "pos": "noun",
+    "g": 7,
+    "def": "A small, pointed fort built in front of the main wall to split up an attack.",
+    "ex": "They crossed one bridge to the ravelin and another to the gate.",
+    "say": "RAV-lin",
+    "note": "",
+    "themes": [
+     "buildings",
+     "shapes"
+    ]
+   },
+   {
+    "w": "cresset",
+    "pos": "noun",
+    "g": 4,
+    "def": "An iron basket on a pole that holds a fire for light.",
+    "ex": "A cresset burned on each side of the gate.",
+    "say": "KRES-it",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "sconce",
+    "pos": "noun",
+    "g": 4,
+    "def": "A holder on a wall for a candle or a torch.",
+    "ex": "Wax had dripped from every sconce in the hall.",
+    "say": "SKONS",
+    "note": "",
+    "themes": [
+     "light"
+    ]
+   },
+   {
+    "w": "rushlight",
+    "pos": "noun",
+    "g": 4,
+    "def": "A cheap candle made by dipping a rush (a thin marsh plant) in fat.",
+    "ex": "She sewed by the light of one rushlight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "history"
+    ]
+   },
+   {
+    "w": "arras",
+    "pos": "noun",
+    "g": 5,
+    "def": "A woven wall hanging with pictures.",
+    "ex": "The children hid behind the arras.",
+    "say": "AIR-us",
+    "note": "Named for Arras, a town in France where fine ones were made.",
+    "themes": [
+     "art"
+    ]
+   },
+   {
+    "w": "aumbry",
+    "pos": "noun",
+    "g": 4,
+    "def": "A cupboard set into a stone wall.",
+    "ex": "The silver cups were kept in the aumbry.",
+    "say": "AWM-bree",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "ewer",
+    "pos": "noun",
+    "g": 4,
+    "def": "A tall jug with a wide mouth, for pouring water.",
+    "ex": "A servant poured water from the ewer so that the guests could wash their hands.",
+    "say": "YOO-er",
+    "note": "From Latin aqua, water, like aquarium.",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "trencher",
+    "pos": "noun",
+    "g": 3,
+    "def": "A thick slice of old bread or a piece of wood used as a plate.",
+    "ex": "Gravy soaked into the trencher.",
+    "say": "TREN-cher",
+    "note": "From French trancher, to cut. A good eater is still called a good trencherman.",
+    "themes": [
+     "kitchen",
+     "food"
+    ]
+   },
+   {
+    "w": "manchet",
+    "pos": "noun",
+    "g": 4,
+    "def": "The finest white bread, baked for rich people.",
+    "ex": "The lord ate manchet, and the servants ate brown bread.",
+    "say": "MAN-chit",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "frumenty",
+    "pos": "noun",
+    "g": 4,
+    "def": "A thick porridge of wheat boiled in milk.",
+    "ex": "Sweet frumenty was served on feast days.",
+    "say": "FROO-men-tee",
+    "note": "From Latin frumentum, grain.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "subtlety",
+    "pos": "noun",
+    "g": 5,
+    "def": "At a feast in the Middle Ages, a fancy decoration made of sugar or pastry.",
+    "ex": "The last subtlety was a sugar ship with real sails.",
+    "say": "SUT-ul-tee",
+    "note": "Today the word means being hard to notice.",
+    "themes": [
+     "food",
+     "history"
+    ]
+   },
+   {
+    "w": "scullion",
+    "pos": "noun",
+    "g": 4,
+    "def": "A kitchen helper who did the dirtiest jobs.",
+    "ex": "The scullion scrubbed pots from morning to night.",
+    "say": "SKUL-yun",
+    "note": "",
+    "themes": [
+     "jobs",
+     "kitchen"
+    ]
+   },
+   {
+    "w": "pantler",
+    "pos": "noun",
+    "g": 4,
+    "def": "The servant in charge of the bread.",
+    "ex": "The pantler cut the crusts off for the high table.",
+    "say": "PANT-ler",
+    "note": "From the same root as pantry; pain is French for bread.",
+    "themes": [
+     "jobs",
+     "food"
+    ]
+   },
+   {
+    "w": "almoner",
+    "pos": "noun",
+    "g": 6,
+    "def": "A person who gave out alms (food and money for the poor).",
+    "ex": "Every morning the almoner handed bread to the people at the gate.",
+    "say": "AL-muh-ner",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "chatelaine",
+    "pos": "noun",
+    "g": 5,
+    "def": "The lady of a castle, or a chain at her belt for keys and scissors.",
+    "ex": "You could hear the chatelaine coming by the jingle of her keys.",
+    "say": "SHAT-uh-layn",
+    "note": "French for lady of the castle.",
+    "themes": [
+     "people",
+     "clothing"
+    ]
+   },
+   {
+    "w": "varlet",
+    "pos": "noun",
+    "g": 5,
+    "def": "A knight's servant boy; later, an old word for a rascal.",
+    "ex": "The varlet held the horse while the knight climbed down.",
+    "say": "VAR-lit",
+    "note": "A cousin of the word valet.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "jongleur",
+    "pos": "noun",
+    "g": 5,
+    "def": "A travelling performer who sang, told stories and did tricks.",
+    "ex": "The jongleur walked on his hands between the tables.",
+    "say": "zhong-GLUR",
+    "note": "Related to juggler.",
+    "themes": [
+     "jobs",
+     "music"
+    ]
+   },
+   {
+    "w": "destrier",
+    "pos": "noun",
+    "g": 5,
+    "def": "A knight's big, strong war horse.",
+    "ex": "The destrier was trained not to fear noise.",
+    "say": "DES-tree-er",
+    "note": "",
+    "themes": [
+     "horses"
+    ]
+   },
+   {
+    "w": "palfrey",
+    "pos": "noun",
+    "g": 5,
+    "def": "A gentle riding horse with a smooth walk.",
+    "ex": "The countess rode her palfrey to market.",
+    "say": "PAWL-free",
+    "note": "",
+    "themes": [
+     "horses"
+    ]
+   },
+   {
+    "w": "mews",
+    "pos": "noun",
+    "g": 5,
+    "def": "A building where hunting birds such as falcons were kept.",
+    "ex": "The falcons slept on wooden bars in the mews.",
+    "say": "MYOOZ",
+    "note": "In London, the royal stables were built where the king's mews had been, so mews came to mean a row of stables, and later the houses made from them.",
+    "themes": [
+     "birds",
+     "buildings"
+    ]
+   },
+   {
+    "w": "quintain",
+    "pos": "noun",
+    "g": 5,
+    "def": "A target on a post that riders hit with a pole to practise for the joust (a contest on horseback).",
+    "ex": "If you hit the quintain too slowly, the sandbag swung round and knocked you off.",
+    "say": "KWIN-tun",
+    "note": "",
+    "themes": [
+     "sports"
+    ]
+   },
+   {
+    "w": "hauberk",
+    "pos": "noun",
+    "g": 5,
+    "def": "A long shirt of chain mail (small metal rings linked together).",
+    "ex": "The hauberk weighed as much as a small child.",
+    "say": "HAW-burk",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "gambeson",
+    "pos": "noun",
+    "g": 5,
+    "def": "A thick padded jacket worn under or instead of armour.",
+    "ex": "His gambeson was stuffed with wool.",
+    "say": "GAM-bih-sun",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "coif",
+    "pos": "noun",
+    "g": 5,
+    "def": "A close-fitting cap; a knight wore one of metal rings under the helmet.",
+    "ex": "A few curls had slipped out of her white coif.",
+    "say": "KOYF",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "greave",
+    "pos": "noun",
+    "g": 5,
+    "def": "A piece of armour that covers the shin.",
+    "ex": "A dog chewed the strap of his left greave.",
+    "say": "GREEV",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "vambrace",
+    "pos": "noun",
+    "g": 5,
+    "def": "A piece of armour for the lower arm.",
+    "ex": "The arrow bounced off her vambrace.",
+    "say": "VAM-brayss",
+    "note": "From old French words for front and arm.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "sabaton",
+    "pos": "noun",
+    "g": 5,
+    "def": "A shoe made of metal plates, part of a suit of armour.",
+    "ex": "It is hard to climb stairs in sabatons.",
+    "say": "SAB-uh-ton",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "tabard",
+    "pos": "noun",
+    "g": 5,
+    "def": "A short coat, open at the sides, showing a coat of arms (a family's design).",
+    "ex": "The herald wore a tabard with three golden lions.",
+    "say": "TAB-erd",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "wimple",
+    "pos": "noun",
+    "g": 4,
+    "def": "A cloth wound around the head and under the chin, once worn by many women.",
+    "ex": "Her face was framed by a white wimple.",
+    "say": "WIM-pul",
+    "note": "Some nuns still wear one.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "hennin",
+    "pos": "noun",
+    "g": 3,
+    "def": "A tall, pointed hat shaped like a cone, worn by ladies in the 1400s.",
+    "ex": "The princess had to duck so that her hennin would fit through the door.",
+    "say": "HEN-in",
+    "note": "It is the hat that princesses wear in many picture books.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "poulaine",
+    "pos": "noun",
+    "g": 4,
+    "def": "A shoe with a very long, pointed toe.",
+    "ex": "He tripped over the tip of his own poulaine.",
+    "say": "poo-LAYN",
+    "note": "From an old French word for Polish. Some towns made laws about how long the toes could be.",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "pennon",
+    "pos": "noun",
+    "g": 4,
+    "def": "A long, narrow flag on the end of a knight's lance (a very long pole).",
+    "ex": "A red pennon fluttered from every lance.",
+    "say": "PEN-un",
+    "note": "",
+    "themes": [
+     "symbols"
+    ]
+   },
+   {
+    "w": "gonfalon",
+    "pos": "noun",
+    "g": 5,
+    "def": "A banner that hangs down from a crossbar.",
+    "ex": "The city's gonfalon was carried at the front of the parade.",
+    "say": "GON-fuh-lun",
+    "note": "",
+    "themes": [
+     "symbols"
+    ]
+   },
+   {
+    "w": "oriflamme",
+    "pos": "noun",
+    "g": 6,
+    "def": "The red banner that French kings carried into battle.",
+    "ex": "When the soldiers saw the oriflamme, they knew the king was near.",
+    "say": "OR-ih-flam",
+    "note": "From Latin for golden flame.",
+    "themes": [
+     "symbols",
+     "history"
+    ]
+   },
+   {
+    "w": "fleur-de-lis",
+    "pos": "noun",
+    "g": 4,
+    "def": "A design of a lily with three petals.",
+    "ex": "There is a white fleur-de-lis in each corner of Quebec's blue flag.",
+    "say": "flur-duh-LEE",
+    "note": "French for lily flower.",
+    "themes": [
+     "symbols",
+     "Canada",
+     "shapes"
+    ]
+   },
+   {
+    "w": "rampant",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Of an animal on a coat of arms, standing up on its back legs.",
+    "ex": "The shield showed a lion rampant.",
+    "say": "RAM-punt",
+    "note": "Today it often means spreading without control, like rampant weeds.",
+    "themes": [
+     "symbols"
+    ]
+   },
+   {
+    "w": "chevron",
+    "pos": "noun",
+    "g": 3,
+    "def": "A shape like an upside-down V.",
+    "ex": "A gold chevron crossed the knight's blue shield.",
+    "say": "SHEV-run",
+    "note": "Chevrons on road signs warn drivers of a sharp curve.",
+    "themes": [
+     "shapes",
+     "symbols",
+     "patterns"
+    ]
+   },
+   {
+    "w": "blazon",
+    "pos": "noun",
+    "g": 6,
+    "def": "A description in words of a coat of arms (a family's design on a shield).",
+    "ex": "An artist can paint the whole shield from its blazon.",
+    "say": "BLAY-zun",
+    "note": "From an old French word for shield.",
+    "themes": [
+     "symbols"
+    ]
+   },
+   {
+    "w": "gules",
+    "pos": "noun",
+    "g": 5,
+    "def": "The word for red on a coat of arms (a family's design).",
+    "ex": "The maple leaves on Canada's shield are gules.",
+    "say": "GYOOLZ",
+    "note": "",
+    "themes": [
+     "colours",
+     "symbols",
+     "Canada"
+    ]
+   },
+   {
+    "w": "mangonel",
+    "pos": "noun",
+    "g": 5,
+    "def": "A war machine that threw stones from a kind of giant spoon.",
+    "ex": "The mangonel shook the ground each time it fired.",
+    "say": "MANG-guh-nel",
+    "note": "",
+    "themes": [
+     "machines",
+     "history"
+    ]
+   },
+   {
+    "w": "ballista",
+    "pos": "noun",
+    "g": 6,
+    "def": "An ancient machine like a giant crossbow that shot heavy bolts or stones.",
+    "ex": "It took four people to load the ballista.",
+    "say": "buh-LIS-tuh",
+    "note": "From a Greek word for throw.",
+    "themes": [
+     "machines",
+     "history"
+    ]
+   },
+   {
+    "w": "mantlet",
+    "pos": "noun",
+    "g": 6,
+    "def": "A big shield on wheels or legs that attackers hid behind.",
+    "ex": "The archers crept forward behind the mantlet.",
+    "say": "MANT-lit",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "sapper",
+    "pos": "noun",
+    "g": 6,
+    "def": "A soldier who dug tunnels under a castle wall to make it fall.",
+    "ex": "The sappers worked all night without a sound.",
+    "say": "SAP-er",
+    "note": "Army engineers in Canada are still called sappers.",
+    "themes": [
+     "jobs",
+     "history",
+     "Canada"
+    ]
+   },
+   {
+    "w": "caltrop",
+    "pos": "noun",
+    "g": 7,
+    "def": "A spiky piece of metal scattered on the ground to stop horses and soldiers.",
+    "ex": "However a caltrop lands, one point always sticks up.",
+    "say": "KAL-trup",
+    "note": "",
+    "themes": [
+     "history",
+     "shapes"
+    ]
+   },
+   {
+    "w": "largesse",
+    "pos": "noun",
+    "g": 7,
+    "def": "Generous giving, or the gifts themselves.",
+    "ex": "The new king showed his largesse by throwing coins to the crowd.",
+    "say": "lar-ZHESS",
+    "note": "Related to large.",
+    "themes": []
+   },
+   {
+    "w": "kasbah",
+    "pos": "noun",
+    "g": 5,
+    "def": "A fortress or old walled quarter of a city in North Africa.",
+    "ex": "Narrow lanes wind through the kasbah of Algiers.",
+    "say": "KAZ-bah",
+    "note": "From Arabic.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "alcazar",
+    "pos": "noun",
+    "g": 6,
+    "def": "A castle or palace in Spain, built by its Muslim rulers.",
+    "ex": "Orange trees grow in the gardens of the alcazar in Seville.",
+    "say": "al-KAZ-er",
+    "note": "From Arabic al-qasr, the castle.",
+    "themes": [
+     "buildings",
+     "history"
     ]
    }
   ]
@@ -848,7 +2710,9 @@
   "Oxford English Dictionary (online etymologies: dungeon/donjon, oubliette, solar, garderobe)",
   "Canadian Heraldic Authority (Governor General of Canada website)",
   "Parks Canada (Fortifications of Quebec)",
-  "Wiktionary (fact checks only)"
+  "Wiktionary (fact checks only)",
+  "The Free Dictionary (American Heritage, Collins, Random House)",
+  "Wiktionary (meaning and origin of the old words)"
  ],
- "notes": "No Phrontistery glossary is about castles (a few words such as machicolation and barbican may be on its architecture or military glossaries), so overlap is under 5%. Weapons are kept to tournament and siege gear (lance, catapult, trebuchet); swords, axes and maces are left to other lists. Left out and logged: executioner, gallows, rack, thumbscrew, murder hole (G, Removed); mead, buttery (D, Removed; buttery was the room for ale casks); garderobe in its toilet sense (B; kept only in the wardrobe sense, Your call); oubliette kept (Your call: a prison pit, mild in children's books); wassail kept (Your call: the punch was often ale, but the carolling sense is clean). Dave (17 Dec 2026), on garderobe: \"even castles have toilets\": kept, with both meanings."
+ "notes": "No Phrontistery glossary is about castles (a few words such as machicolation and barbican may be on its architecture or military glossaries), so overlap is under 5%. Weapons are kept to tournament and siege gear (lance, catapult, trebuchet); swords, axes and maces are left to other lists. Left out and logged: executioner, gallows, rack, thumbscrew, murder hole (G, Removed); mead, buttery (D, Removed; buttery was the room for ale casks); garderobe in its toilet sense (B; kept only in the wardrobe sense, Your call); oubliette kept (Your call: a prison pit, mild in children's books); wassail kept (Your call: the punch was often ale, but the carolling sense is clean). Dave (17 Dec 2026), on garderobe: \"even castles have toilets\": kept, with both meanings. 27 December 2026: a grade for every word, list doubled. Back in, marked adult (Probably Not for the Classroom): executioner, gallows, rack, thumbscrew, murder hole, mead, buttery. Kept for the classroom with a fitting grade: sword, crossbow, oubliette, stocks, siege words."
 }

@@ -3,12 +3,13 @@
  "title": "At the Campsite and in the Forest",
  "shelf": "A",
  "inspiredBy": "our own",
- "intro": "Canada has more forest than almost any country in the world, and camping is a favourite summer trip. Here are words for tents, campfires, trails and the trees and creatures of the woods, from marshmallow to muskeg.",
+ "intro": "Canada has more forest than almost any country in the world, and camping is a favourite summer trip. Here are words for tents, campfires, canoes and trails, for the trees and creatures of the woods, and for small groves, strange lights and forest sounds with old names, from marshmallow to muskeg.",
  "tiers": {
   "starter": [
    {
     "w": "tent",
     "pos": "noun",
+    "g": 0,
     "def": "A cloth shelter held up by poles, for sleeping outdoors.",
     "ex": "We set up our tent by the lake.",
     "say": "",
@@ -20,6 +21,7 @@
    {
     "w": "campfire",
     "pos": "noun",
+    "g": 0,
     "def": "A fire made outdoors for warmth and cooking.",
     "ex": "We sang songs around the campfire.",
     "say": "",
@@ -29,6 +31,7 @@
    {
     "w": "marshmallow",
     "pos": "noun",
+    "g": 0,
     "def": "A soft, puffy white candy you can toast on a fire.",
     "ex": "My marshmallow caught fire and turned black.",
     "say": "",
@@ -40,6 +43,7 @@
    {
     "w": "sleeping bag",
     "pos": "noun",
+    "g": 0,
     "def": "A warm, padded bag to sleep in.",
     "ex": "I zipped up my sleeping bag to my nose.",
     "say": "",
@@ -49,6 +53,7 @@
    {
     "w": "flashlight",
     "pos": "noun",
+    "g": 0,
     "def": "A small light you carry that runs on batteries.",
     "ex": "Shine the flashlight on the path.",
     "say": "",
@@ -60,6 +65,7 @@
    {
     "w": "tree",
     "pos": "noun",
+    "g": 0,
     "def": "A tall plant with a wooden trunk, branches and leaves.",
     "ex": "A squirrel ran up the tree.",
     "say": "",
@@ -71,6 +77,7 @@
    {
     "w": "log",
     "pos": "noun",
+    "g": 0,
     "def": "A thick piece of a tree trunk or branch.",
     "ex": "We sat on a log by the fire.",
     "say": "",
@@ -80,6 +87,7 @@
    {
     "w": "stick",
     "pos": "noun",
+    "g": 0,
     "def": "A thin piece of wood from a tree.",
     "ex": "I roasted my hot dog on a long stick.",
     "say": "",
@@ -89,6 +97,7 @@
    {
     "w": "leaf",
     "pos": "noun",
+    "g": 0,
     "def": "A flat green part that grows on a plant.",
     "ex": "A red maple leaf fell on my hat.",
     "say": "",
@@ -100,6 +109,7 @@
    {
     "w": "pine cone",
     "pos": "noun",
+    "g": 1,
     "def": "The hard, scaly seed holder of a pine tree.",
     "ex": "I collected pine cones in a bucket.",
     "say": "",
@@ -111,6 +121,7 @@
    {
     "w": "path",
     "pos": "noun",
+    "g": 0,
     "def": "A narrow way to walk through the woods.",
     "ex": "Stay on the path so you do not get lost.",
     "say": "",
@@ -120,6 +131,7 @@
    {
     "w": "lake",
     "pos": "noun",
+    "g": 0,
     "def": "A large body of water with land all around.",
     "ex": "We went swimming in the lake.",
     "say": "",
@@ -131,7 +143,8 @@
    {
     "w": "canoe",
     "pos": "noun",
-    "def": "A long, narrow boat you move with a paddle.",
+    "g": 1,
+    "def": "A long, narrow boat that you move with a paddle.",
     "ex": "We paddled the canoe across the bay.",
     "say": "kuh-NOO",
     "note": "",
@@ -143,7 +156,8 @@
    {
     "w": "paddle",
     "pos": "noun",
-    "def": "A short oar with a wide blade for moving a canoe.",
+    "g": 1,
+    "def": "A stick with a wide, flat end for moving a canoe.",
     "ex": "Dip your paddle deep into the water.",
     "say": "",
     "note": "",
@@ -154,6 +168,7 @@
    {
     "w": "bear",
     "pos": "noun",
+    "g": 0,
     "def": "A big, furry wild animal with strong claws.",
     "ex": "Keep food locked away so bears stay away.",
     "say": "",
@@ -165,7 +180,8 @@
    {
     "w": "deer",
     "pos": "noun",
-    "def": "A fast, gentle animal; the males have antlers.",
+    "g": 0,
+    "def": "A fast, gentle animal; the father has big bony antlers on his head.",
     "ex": "A deer drank from the stream at dawn.",
     "say": "",
     "note": "",
@@ -176,6 +192,7 @@
    {
     "w": "owl",
     "pos": "noun",
+    "g": 0,
     "def": "A bird with big eyes that hunts at night.",
     "ex": "An owl hooted in the dark.",
     "say": "",
@@ -187,6 +204,7 @@
    {
     "w": "bug",
     "pos": "noun",
+    "g": 0,
     "def": "A small creature such as an insect or spider.",
     "ex": "A bug crawled across our picnic table.",
     "say": "",
@@ -198,6 +216,7 @@
    {
     "w": "hike",
     "pos": "verb",
+    "g": 0,
     "def": "To take a long walk in nature.",
     "ex": "We hiked to the top of the hill.",
     "say": "",
@@ -209,6 +228,7 @@
    {
     "w": "camp",
     "pos": "verb",
+    "g": 0,
     "def": "To stay outdoors and sleep in a tent or cabin.",
     "ex": "We camp every summer at the provincial park.",
     "say": "",
@@ -218,6 +238,7 @@
    {
     "w": "cooler",
     "pos": "noun",
+    "g": 1,
     "def": "A box that keeps food and drinks cold.",
     "ex": "The juice is in the cooler.",
     "say": "",
@@ -225,12 +246,326 @@
     "themes": [
      "food"
     ]
+   },
+   {
+    "w": "forest",
+    "pos": "noun",
+    "g": 0,
+    "def": "A big place where many trees grow close together.",
+    "ex": "We walked quietly through the forest.",
+    "say": "FOR-ist",
+    "note": "",
+    "themes": [
+     "land",
+     "plants"
+    ]
+   },
+   {
+    "w": "squirrel",
+    "pos": "noun",
+    "g": 0,
+    "def": "A small furry animal with a bushy tail that lives in trees.",
+    "ex": "A squirrel buried a nut near our tent.",
+    "say": "SKWUR-ul",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "rabbit",
+    "pos": "noun",
+    "g": 0,
+    "def": "A small animal with long ears that hops.",
+    "ex": "A rabbit nibbled the grass by the path.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "frog",
+    "pos": "noun",
+    "g": 0,
+    "def": "A small green animal that jumps and says ribbit.",
+    "ex": "A frog jumped off the lily pad.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "fox",
+    "pos": "noun",
+    "g": 0,
+    "def": "A wild animal like a small dog with a pointed nose and a fluffy tail.",
+    "ex": "A red fox ran across the trail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "nest",
+    "pos": "noun",
+    "g": 0,
+    "def": "A home that a bird builds for its eggs.",
+    "ex": "There were three blue eggs in the nest.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "backpack",
+    "pos": "noun",
+    "g": 0,
+    "def": "A bag that you carry on your back.",
+    "ex": "I put my raincoat in my backpack.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing"
+    ]
+   },
+   {
+    "w": "picnic",
+    "pos": "noun",
+    "g": 0,
+    "def": "A meal that you eat outdoors.",
+    "ex": "We had a picnic on a big flat rock.",
+    "say": "PIK-nik",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "s'more",
+    "pos": "noun",
+    "g": 0,
+    "def": "A toasted marshmallow and chocolate between two crackers.",
+    "ex": "My s'more dripped all over my fingers.",
+    "say": "SMOR",
+    "note": "Short for some more.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "branch",
+    "pos": "noun",
+    "g": 0,
+    "def": "A part of a tree that grows out from the trunk like an arm.",
+    "ex": "The owl sat on a high branch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "acorn",
+    "pos": "noun",
+    "g": 1,
+    "def": "The nut of an oak tree.",
+    "ex": "The chipmunk hid an acorn under a leaf.",
+    "say": "AY-korn",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "bark",
+    "pos": "noun",
+    "g": 1,
+    "def": "The rough skin on the outside of a tree.",
+    "ex": "The bark felt bumpy under my hand.",
+    "say": "",
+    "note": "A dog's bark is a different word.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "stump",
+    "pos": "noun",
+    "g": 1,
+    "def": "The bottom of a tree that stays in the ground after the tree is cut down.",
+    "ex": "We counted the rings on the stump.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "twig",
+    "pos": "noun",
+    "g": 1,
+    "def": "A very small, thin branch.",
+    "ex": "A twig snapped under my boot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "root",
+    "pos": "noun",
+    "g": 1,
+    "def": "The part of a plant that grows down into the ground and drinks water.",
+    "ex": "I tripped over a tree root on the trail.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "berry",
+    "pos": "noun",
+    "g": 1,
+    "def": "A small, soft fruit that grows on a bush.",
+    "ex": "We picked blueberries, one berry at a time.",
+    "say": "",
+    "note": "Never eat a wild berry unless a grown-up knows what it is.",
+    "themes": [
+     "food",
+     "plants"
+    ]
+   },
+   {
+    "w": "skunk",
+    "pos": "noun",
+    "g": 1,
+    "def": "A black and white animal that sprays a very bad smell when it is scared.",
+    "ex": "We backed away slowly from the skunk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "beaver",
+    "pos": "noun",
+    "g": 1,
+    "def": "An animal with a flat tail and strong teeth that builds dams (walls across a stream).",
+    "ex": "The beaver slapped its tail on the water.",
+    "say": "",
+    "note": "The beaver is a national animal of Canada and is on the five-cent coin.",
+    "themes": [
+     "animals",
+     "Canada"
+    ]
+   },
+   {
+    "w": "wolf",
+    "pos": "noun",
+    "g": 1,
+    "def": "A wild animal like a big dog that lives in a family called a pack.",
+    "ex": "Far away, a wolf howled at the moon.",
+    "say": "",
+    "note": "One wolf, two wolves.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "woodpecker",
+    "pos": "noun",
+    "g": 1,
+    "def": "A bird that taps holes in trees with its beak.",
+    "ex": "Tap, tap, tap went the woodpecker.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "birds"
+    ]
+   },
+   {
+    "w": "firefly",
+    "pos": "noun",
+    "g": 1,
+    "def": "A small beetle that lights up at night.",
+    "ex": "A firefly blinked in the tall grass.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "light"
+    ]
+   },
+   {
+    "w": "cabin",
+    "pos": "noun",
+    "g": 1,
+    "def": "A small, simple house in the woods, often made of logs.",
+    "ex": "Rain drummed on the cabin roof.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "hammock",
+    "pos": "noun",
+    "g": 1,
+    "def": "A bed made of cloth or net that hangs between two trees.",
+    "ex": "I read my book in the hammock.",
+    "say": "HAM-uk",
+    "note": "From Taino, a language of the Caribbean islands, by way of Spanish.",
+    "themes": []
+   },
+   {
+    "w": "smoke",
+    "pos": "noun",
+    "g": 1,
+    "def": "The grey cloud that rises from a fire.",
+    "ex": "The smoke always blew into my face.",
+    "say": "",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "map",
+    "pos": "noun",
+    "g": 1,
+    "def": "A picture that shows where places are.",
+    "ex": "The map shows a waterfall near our camp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ]
+   },
+   {
+    "w": "whistle",
+    "pos": "noun",
+    "g": 1,
+    "def": "A small thing you blow into to make a loud, high sound.",
+    "ex": "If you are lost, stay where you are and blow your whistle.",
+    "say": "WIS-ul",
+    "note": "",
+    "themes": [
+     "sounds",
+     "safety"
+    ]
    }
   ],
   "stretch": [
    {
     "w": "campsite",
     "pos": "noun",
+    "g": 2,
     "def": "A place set up for putting up a tent, often with a picnic table and fire pit.",
     "ex": "Our campsite was right beside the beach.",
     "say": "",
@@ -240,6 +575,7 @@
    {
     "w": "trail",
     "pos": "noun",
+    "g": 2,
     "def": "A marked path through the woods or hills.",
     "ex": "The trail climbed to a lookout over the river.",
     "say": "",
@@ -249,6 +585,7 @@
    {
     "w": "compass",
     "pos": "noun",
+    "g": 3,
     "def": "A tool with a needle that always points north.",
     "ex": "Use the compass to find which way is east.",
     "say": "KUM-pus",
@@ -261,6 +598,7 @@
    {
     "w": "lantern",
     "pos": "noun",
+    "g": 2,
     "def": "A light inside a case with a handle, for carrying.",
     "ex": "The lantern lit up the whole tent.",
     "say": "",
@@ -270,6 +608,7 @@
    {
     "w": "kindling",
     "pos": "noun",
+    "g": 3,
     "def": "Small, dry sticks used to start a fire.",
     "ex": "Gather kindling before you light the fire.",
     "say": "",
@@ -279,6 +618,7 @@
    {
     "w": "firewood",
     "pos": "noun",
+    "g": 2,
     "def": "Wood cut up for burning.",
     "ex": "Buy firewood locally so you do not spread tree pests.",
     "say": "",
@@ -288,7 +628,8 @@
    {
     "w": "portage",
     "pos": "noun",
-    "def": "Carrying a canoe and gear over land between two lakes or rivers.",
+    "g": 3,
+    "def": "Carrying a canoe and camping gear over land between two lakes or rivers.",
     "ex": "The portage was a long, muddy kilometre.",
     "say": "POR-tij",
     "note": "A Canadian classic, from French porter, to carry.",
@@ -300,7 +641,8 @@
    {
     "w": "evergreen",
     "pos": "noun",
-    "def": "A tree that keeps its green leaves or needles all year.",
+    "g": 3,
+    "def": "A tree that keeps its green leaves or needles (thin, pointed leaves) all year.",
     "ex": "Snow sat on the branches of the evergreens.",
     "say": "",
     "note": "",
@@ -311,7 +653,8 @@
    {
     "w": "conifer",
     "pos": "noun",
-    "def": "A tree that grows cones and usually has needles.",
+    "g": 3,
+    "def": "A tree that grows cones and usually has needles (thin, pointed leaves).",
     "ex": "Pines, spruces and firs are all conifers.",
     "say": "KON-ih-fer",
     "note": "Latin for cone-bearing.",
@@ -322,6 +665,7 @@
    {
     "w": "birch",
     "pos": "noun",
+    "g": 3,
     "def": "A tree with thin white bark that peels in papery strips.",
     "ex": "The birch trees shone white in the moonlight.",
     "say": "",
@@ -334,7 +678,8 @@
    {
     "w": "maple",
     "pos": "noun",
-    "def": "A tree with pointed leaves; some give sap for syrup.",
+    "g": 2,
+    "def": "A tree with pointed leaves; some kinds give sap (sweet juice inside the tree) for syrup.",
     "ex": "The maple turned bright red in October.",
     "say": "",
     "note": "",
@@ -346,6 +691,7 @@
    {
     "w": "moss",
     "pos": "noun",
+    "g": 2,
     "def": "A soft, green plant that grows in mats on rocks and logs.",
     "ex": "The rock was covered in soft moss.",
     "say": "",
@@ -357,6 +703,7 @@
    {
     "w": "mushroom",
     "pos": "noun",
+    "g": 1,
     "def": "A fungus with a stem and a cap.",
     "ex": "Never eat a wild mushroom unless an expert says it is safe.",
     "say": "",
@@ -368,6 +715,7 @@
    {
     "w": "stream",
     "pos": "noun",
+    "g": 2,
     "def": "A small, narrow river.",
     "ex": "We filled our water filter at the stream.",
     "say": "",
@@ -379,10 +727,11 @@
    {
     "w": "raccoon",
     "pos": "noun",
+    "g": 1,
     "def": "A furry animal with a striped tail and a mask-like face.",
     "ex": "A raccoon opened our cooler in the night.",
     "say": "ra-KOON",
-    "note": "From a Powhatan word, an Algonquian language.",
+    "note": "From a word in Powhatan, an Algonquian language (one of a large family of Indigenous languages).",
     "themes": [
      "animals"
     ]
@@ -390,6 +739,7 @@
    {
     "w": "chipmunk",
     "pos": "noun",
+    "g": 1,
     "def": "A small striped squirrel that stuffs food in its cheeks.",
     "ex": "A chipmunk stole a peanut from the picnic table.",
     "say": "",
@@ -401,7 +751,8 @@
    {
     "w": "moose",
     "pos": "noun",
-    "def": "The largest deer, with a long face and wide flat antlers.",
+    "g": 1,
+    "def": "The largest kind of deer, with a long face and wide, flat antlers (bony branches on its head).",
     "ex": "A moose waded in the marsh at sunrise.",
     "say": "",
     "note": "From an Algonquian word, probably meaning he strips bark.",
@@ -413,6 +764,7 @@
    {
     "w": "loon",
     "pos": "noun",
+    "g": 2,
     "def": "A diving bird with a haunting, wailing call.",
     "ex": "We fell asleep to the call of a loon.",
     "say": "",
@@ -425,6 +777,7 @@
    {
     "w": "mosquito",
     "pos": "noun",
+    "g": 2,
     "def": "A small flying insect that bites and leaves itchy bumps.",
     "ex": "Put on bug spray before the mosquitoes come out.",
     "say": "muh-SKEE-toh",
@@ -436,6 +789,7 @@
    {
     "w": "bug spray",
     "pos": "noun",
+    "g": 2,
     "def": "A spray that keeps biting insects away.",
     "ex": "Dad sprayed us with bug spray at dusk.",
     "say": "",
@@ -445,6 +799,7 @@
    {
     "w": "life jacket",
     "pos": "noun",
+    "g": 2,
     "def": "A vest that keeps you floating in water.",
     "ex": "Always wear a life jacket in the canoe.",
     "say": "",
@@ -457,8 +812,9 @@
    {
     "w": "wilderness",
     "pos": "noun",
+    "g": 3,
     "def": "Wild land where few or no people live.",
-    "ex": "They paddled for a week through the wilderness.",
+    "ex": "They paddled for a week through the wilderness without meeting anyone.",
     "say": "WIL-der-nis",
     "note": "",
     "themes": [
@@ -468,6 +824,7 @@
    {
     "w": "outhouse",
     "pos": "noun",
+    "g": 2,
     "def": "A small wooden hut with a toilet, outside the cottage or camp.",
     "ex": "We took a flashlight to the outhouse at night.",
     "say": "",
@@ -479,6 +836,7 @@
    {
     "w": "bear spray",
     "pos": "noun",
+    "g": 4,
     "def": "A strong pepper spray that campers carry to scare away a bear that comes too close.",
     "ex": "Dad keeps the bear spray on his belt on the trail.",
     "say": "",
@@ -486,13 +844,558 @@
     "themes": [
      "safety"
     ]
+   },
+   {
+    "w": "campground",
+    "pos": "noun",
+    "g": 2,
+    "def": "A park or field with many places to put up tents.",
+    "ex": "The campground had sixty sites and a small store.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "tarp",
+    "pos": "noun",
+    "g": 2,
+    "def": "A large sheet that keeps out the rain.",
+    "ex": "We tied a tarp over the picnic table.",
+    "say": "",
+    "note": "Short for tarpaulin.",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "tent peg",
+    "pos": "noun",
+    "g": 2,
+    "def": "A short stake pushed into the ground to hold a tent down.",
+    "ex": "The tent peg bent when it hit a stone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "knot",
+    "pos": "noun",
+    "g": 2,
+    "def": "A place where rope or string is tied.",
+    "ex": "Can you untie this knot?",
+    "say": "NOT",
+    "note": "The k is silent.",
+    "themes": [
+     "tools"
+    ]
+   },
+   {
+    "w": "den",
+    "pos": "noun",
+    "g": 2,
+    "def": "The hidden home of a wild animal such as a bear or fox.",
+    "ex": "The bear slept in its den all winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "burrow",
+    "pos": "noun",
+    "g": 2,
+    "def": "A hole or tunnel that an animal digs to live in.",
+    "ex": "A groundhog popped out of its burrow.",
+    "say": "BUR-oh",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "antler",
+    "pos": "noun",
+    "g": 2,
+    "def": "A bony branch that grows on the head of a deer or moose and falls off each year.",
+    "ex": "We found an old antler in the leaves.",
+    "say": "ANT-ler",
+    "note": "Horns stay for life, but antlers grow new every year.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "tracks",
+    "pos": "noun",
+    "g": 2,
+    "def": "Footprints that an animal leaves in mud or snow.",
+    "ex": "We followed the deer tracks to the stream.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "fern",
+    "pos": "noun",
+    "g": 2,
+    "def": "A green plant with feathery leaves that likes shade.",
+    "ex": "The ferns were as high as my shoulders.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "sap",
+    "pos": "noun",
+    "g": 2,
+    "def": "The juice inside a plant or tree.",
+    "ex": "Sticky sap got on my mittens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "meadow",
+    "pos": "noun",
+    "g": 2,
+    "def": "A field full of grass and wild flowers.",
+    "ex": "Butterflies filled the meadow.",
+    "say": "MED-oh",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "waterfall",
+    "pos": "noun",
+    "g": 2,
+    "def": "A place where a river drops over a cliff.",
+    "ex": "We could hear the waterfall before we saw it.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "porcupine",
+    "pos": "noun",
+    "g": 2,
+    "def": "An animal covered in sharp, stiff hairs called quills.",
+    "ex": "The porcupine climbed slowly up the pine tree.",
+    "say": "POR-kyoo-pyne",
+    "note": "From old French words for pig and spine.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "hibernate",
+    "pos": "verb",
+    "g": 2,
+    "def": "To sleep deeply through the winter.",
+    "ex": "Groundhogs hibernate until spring.",
+    "say": "HY-ber-nayt",
+    "note": "",
+    "themes": [
+     "animals",
+     "seasons"
+    ]
+   },
+   {
+    "w": "ghost story",
+    "pos": "noun",
+    "g": 2,
+    "def": "A spooky tale about ghosts, told for fun.",
+    "ex": "My cousin told a ghost story, and then nobody could sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "trail mix",
+    "pos": "noun",
+    "g": 2,
+    "def": "A snack of nuts, raisins and seeds.",
+    "ex": "I ate all the chocolate bits out of the trail mix.",
+    "say": "",
+    "note": "Hikers also call it gorp. In New Zealand it is called scroggin.",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "canteen",
+    "pos": "noun",
+    "g": 3,
+    "def": "A bottle for carrying water on a hike.",
+    "ex": "She filled her canteen at the pump.",
+    "say": "kan-TEEN",
+    "note": "It can also mean a place to buy food at a school or factory.",
+    "themes": [
+     "kitchen"
+    ]
+   },
+   {
+    "w": "pocket knife",
+    "pos": "noun",
+    "g": 3,
+    "def": "A small knife whose blade folds into its handle.",
+    "ex": "Grandpa used his pocket knife to sharpen my roasting stick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "safety"
+    ]
+   },
+   {
+    "w": "first aid kit",
+    "pos": "noun",
+    "g": 2,
+    "def": "A box of bandages and other things for small hurts.",
+    "ex": "Mom took a bandage from the first aid kit.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety",
+     "health"
+    ]
+   },
+   {
+    "w": "campfire song",
+    "pos": "noun",
+    "g": 1,
+    "def": "A song that people sing together around a fire.",
+    "ex": "Our favourite campfire song has a silly dance.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "music"
+    ]
+   },
+   {
+    "w": "fire ban",
+    "pos": "noun",
+    "g": 3,
+    "def": "A rule that nobody may light a fire, because the woods are too dry.",
+    "ex": "There was a fire ban, so we ate cold beans.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "safety",
+     "weather"
+    ]
+   },
+   {
+    "w": "poison ivy",
+    "pos": "noun",
+    "g": 3,
+    "def": "A plant with three shiny leaves that gives you an itchy rash.",
+    "ex": "Leaves of three, let it be: that is how you spot poison ivy.",
+    "say": "POY-zun EYE-vee",
+    "note": "",
+    "themes": [
+     "plants",
+     "safety"
+    ]
+   },
+   {
+    "w": "black fly",
+    "pos": "noun",
+    "g": 3,
+    "def": "A tiny biting fly that swarms in the woods in spring.",
+    "ex": "Every black fly in Ontario seemed to find my ears.",
+    "say": "",
+    "note": "There is a famous Canadian folk song about them by Wade Hemsworth.",
+    "themes": [
+     "insects",
+     "Canada"
+    ]
+   },
+   {
+    "w": "tick",
+    "pos": "noun",
+    "g": 4,
+    "def": "A tiny animal, related to spiders, that clings to skin and sucks blood.",
+    "ex": "After the hike we checked our legs for ticks.",
+    "say": "",
+    "note": "Tucking your pants into your socks helps to keep them off.",
+    "themes": [
+     "animals",
+     "health",
+     "safety"
+    ]
+   },
+   {
+    "w": "embers",
+    "pos": "noun",
+    "g": 3,
+    "def": "The small glowing pieces left when a fire has burned down.",
+    "ex": "We baked potatoes in the embers.",
+    "say": "EM-berz",
+    "note": "",
+    "themes": []
+   },
+   {
+    "w": "rapids",
+    "pos": "noun",
+    "g": 3,
+    "def": "A part of a river where the water runs fast over rocks.",
+    "ex": "We carried the canoe around the rapids.",
+    "say": "RAP-idz",
+    "note": "",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "marsh",
+    "pos": "noun",
+    "g": 3,
+    "def": "Soft, wet land where grasses and cattails grow.",
+    "ex": "A heron stood still in the marsh.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ]
+   },
+   {
+    "w": "swamp",
+    "pos": "noun",
+    "g": 3,
+    "def": "Wet land where trees grow in the water.",
+    "ex": "Frogs sang all night in the swamp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "water"
+    ]
+   },
+   {
+    "w": "bog",
+    "pos": "noun",
+    "g": 3,
+    "def": "Soft, soaked ground made of old moss.",
+    "ex": "My boot came off in the bog.",
+    "say": "",
+    "note": "From an Irish word for soft.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "habitat",
+    "pos": "noun",
+    "g": 3,
+    "def": "The natural home of a plant or animal.",
+    "ex": "An old forest is the habitat of the spotted owl.",
+    "say": "HAB-ih-tat",
+    "note": "",
+    "themes": [
+     "science",
+     "animal homes"
+    ]
+   },
+   {
+    "w": "nocturnal",
+    "pos": "adjective",
+    "g": 3,
+    "def": "Awake and busy at night.",
+    "ex": "Raccoons are nocturnal, so lock up your food.",
+    "say": "nok-TUR-nul",
+    "note": "From Latin for night.",
+    "themes": [
+     "animals",
+     "times of day"
+    ]
+   },
+   {
+    "w": "camouflage",
+    "pos": "noun",
+    "g": 3,
+    "def": "Colours or shapes that help an animal hide.",
+    "ex": "The moth's camouflage made it look like bark.",
+    "say": "KAM-uh-flahzh",
+    "note": "",
+    "themes": [
+     "animals",
+     "colours"
+    ]
+   },
+   {
+    "w": "predator",
+    "pos": "noun",
+    "g": 3,
+    "def": "An animal that hunts other animals for food.",
+    "ex": "The lynx is a predator that eats mostly snowshoe hares.",
+    "say": "PRED-uh-ter",
+    "note": "The hunted animal is the prey.",
+    "themes": [
+     "animals",
+     "science"
+    ]
+   },
+   {
+    "w": "lumberjack",
+    "pos": "noun",
+    "g": 3,
+    "def": "A person who cuts down trees for a living.",
+    "ex": "The lumberjacks ate huge breakfasts before dawn.",
+    "say": "",
+    "note": "Loggers, as they are called today, use machines for most of the work.",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "fire tower",
+    "pos": "noun",
+    "g": 4,
+    "def": "A tall lookout from which a ranger watches for smoke.",
+    "ex": "She spent the summer alone in a fire tower in Alberta.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "jobs"
+    ]
+   },
+   {
+    "w": "wildfire",
+    "pos": "noun",
+    "g": 4,
+    "def": "A big fire that burns out of control in a forest or on grassland.",
+    "ex": "Smoke from the wildfire turned the sun orange.",
+    "say": "",
+    "note": "To spread like wildfire means to spread very fast.",
+    "themes": [
+     "weather",
+     "safety"
+    ]
+   },
+   {
+    "w": "treeline",
+    "pos": "noun",
+    "g": 4,
+    "def": "The edge beyond which it is too cold or too high for trees to grow.",
+    "ex": "Above the treeline there was only rock and moss.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "rainforest",
+    "pos": "noun",
+    "g": 3,
+    "def": "A thick forest where it rains a great deal.",
+    "ex": "Ferns and moss cover the rainforest on the coast of British Columbia.",
+    "say": "",
+    "note": "Most rainforests are hot, but Canada's is cool.",
+    "themes": [
+     "land",
+     "Canada"
+    ]
+   },
+   {
+    "w": "growth ring",
+    "pos": "noun",
+    "g": 3,
+    "def": "One of the circles inside a tree trunk; the tree adds one each year.",
+    "ex": "We counted ninety growth rings on the old stump.",
+    "say": "",
+    "note": "Wide rings come from good years and thin rings from dry ones.",
+    "themes": [
+     "plants",
+     "science"
+    ]
+   },
+   {
+    "w": "leaf litter",
+    "pos": "noun",
+    "g": 4,
+    "def": "The layer of dead leaves on the forest floor.",
+    "ex": "A salamander hid in the leaf litter.",
+    "say": "",
+    "note": "It is not garbage; it turns into soil.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "undergrowth",
+    "pos": "noun",
+    "g": 4,
+    "def": "Bushes and small plants growing under the trees.",
+    "ex": "Something rustled in the undergrowth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "hatchet",
+    "pos": "noun",
+    "g": 4,
+    "def": "A small axe used with one hand.",
+    "ex": "He split the kindling with a hatchet.",
+    "say": "HACH-it",
+    "note": "To bury the hatchet means to make peace.",
+    "themes": [
+     "tools",
+     "safety"
+    ]
+   },
+   {
+    "w": "glamping",
+    "pos": "noun",
+    "g": 4,
+    "def": "Camping in comfort, with real beds and often electric lights.",
+    "ex": "Their idea of glamping was a tent with a chandelier.",
+    "say": "",
+    "note": "A blend of glamorous and camping.",
+    "themes": []
+   },
+   {
+    "w": "Leave No Trace",
+    "pos": "noun",
+    "g": 3,
+    "def": "A set of rules for visiting nature without harming it.",
+    "ex": "Leave No Trace means that you carry your garbage home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "environment"
+    ]
    }
   ],
   "expert": [
    {
     "w": "boreal forest",
     "pos": "noun",
-    "def": "The great northern forest of spruce, pine, fir and birch that circles the globe.",
+    "g": 4,
+    "def": "The great northern forest of spruce, pine, fir and birch that circles the top of the globe.",
     "ex": "The boreal forest stretches across most of northern Canada.",
     "say": "BOR-ee-ul",
     "note": "Named after Boreas, the Greek god of the north wind.",
@@ -504,6 +1407,7 @@
    {
     "w": "deciduous",
     "pos": "adjective",
+    "g": 4,
     "def": "Losing its leaves each fall.",
     "ex": "Oaks and maples are deciduous trees.",
     "say": "dih-SID-yoo-us",
@@ -516,6 +1420,7 @@
    {
     "w": "canopy",
     "pos": "noun",
+    "g": 4,
     "def": "The roof of leaves and branches formed by the tops of trees.",
     "ex": "Little sunlight reached the ground through the thick canopy.",
     "say": "KAN-uh-pee",
@@ -527,7 +1432,8 @@
    {
     "w": "understorey",
     "pos": "noun",
-    "def": "The smaller trees and shrubs growing beneath the forest canopy.",
+    "g": 5,
+    "def": "The smaller trees and bushes growing beneath the tops of the tall trees.",
     "ex": "Ferns and young maples filled the understorey.",
     "say": "UN-der-stor-ee",
     "note": "Also spelled understory.",
@@ -538,6 +1444,7 @@
    {
     "w": "old-growth",
     "pos": "adjective",
+    "g": 4,
     "def": "Of a forest, very old and never logged.",
     "ex": "Some old-growth cedars on Vancouver Island are over a thousand years old.",
     "say": "",
@@ -550,6 +1457,7 @@
    {
     "w": "ecosystem",
     "pos": "noun",
+    "g": 5,
     "def": "All the living things in an area and how they depend on each other and their surroundings.",
     "ex": "A fallen log is a tiny ecosystem of fungi, insects and moss.",
     "say": "EE-koh-sis-tum",
@@ -561,7 +1469,8 @@
    {
     "w": "lichen",
     "pos": "noun",
-    "def": "A crusty growth on rocks and trees, made of a fungus and an alga living together.",
+    "g": 4,
+    "def": "A crusty growth on rocks and trees, made of a fungus and an alga (a tiny plant-like thing) living together.",
     "ex": "Caribou dig through snow to eat lichen.",
     "say": "LY-kun",
     "note": "",
@@ -573,7 +1482,8 @@
    {
     "w": "fungus",
     "pos": "noun",
-    "def": "A living thing such as a mushroom or mould that feeds on other matter.",
+    "g": 4,
+    "def": "A living thing such as a mushroom or mould that feeds on dead or living plants and animals.",
     "ex": "A shelf fungus grew on the side of the stump.",
     "say": "FUNG-gus",
     "note": "The plural is fungi.",
@@ -584,6 +1494,7 @@
    {
     "w": "humus",
     "pos": "noun",
+    "g": 4,
     "def": "Dark, rich soil made from rotted leaves and plants.",
     "ex": "The forest floor was soft with humus.",
     "say": "HYOO-mus",
@@ -596,7 +1507,8 @@
    {
     "w": "watershed",
     "pos": "noun",
-    "def": "An area of land where all the water drains into one river or lake.",
+    "g": 5,
+    "def": "An area of land where all the water drains (runs down) into one river or lake.",
     "ex": "Our town is in the Fraser River watershed.",
     "say": "",
     "note": "",
@@ -608,6 +1520,7 @@
    {
     "w": "topographic map",
     "pos": "noun",
+    "g": 4,
     "def": "A map with lines that show the height and shape of the land.",
     "ex": "The topographic map showed a steep climb ahead.",
     "say": "top-uh-GRAF-ik",
@@ -619,6 +1532,7 @@
    {
     "w": "orienteering",
     "pos": "noun",
+    "g": 4,
     "def": "A sport of finding your way across country with a map and compass.",
     "ex": "Our class tried orienteering in the provincial park.",
     "say": "or-ee-en-TEER-ing",
@@ -631,7 +1545,8 @@
    {
     "w": "bivouac",
     "pos": "noun",
-    "def": "A simple camp with little or no tent, often for one night.",
+    "g": 5,
+    "def": "A simple camp with a small tent or none at all, often for one night.",
     "ex": "The climbers made a bivouac on the ledge.",
     "say": "BIV-oo-ak",
     "note": "",
@@ -642,6 +1557,7 @@
    {
     "w": "lean-to",
     "pos": "noun",
+    "g": 3,
     "def": "A simple shelter with one sloping roof leaning against a support.",
     "ex": "We built a lean-to from branches and a tarp.",
     "say": "",
@@ -653,7 +1569,8 @@
    {
     "w": "hypothermia",
     "pos": "noun",
-    "def": "A dangerous drop in body temperature from cold.",
+    "g": 5,
+    "def": "A dangerous drop in body temperature from being cold too long.",
     "ex": "Wet clothes in cold wind can lead to hypothermia.",
     "say": "hy-poh-THUR-mee-uh",
     "note": "",
@@ -665,6 +1582,7 @@
    {
     "w": "tinder",
     "pos": "noun",
+    "g": 3,
     "def": "Very dry, fluffy material that catches a spark easily.",
     "ex": "Birch bark makes excellent tinder.",
     "say": "",
@@ -674,6 +1592,7 @@
    {
     "w": "carabiner",
     "pos": "noun",
+    "g": 4,
     "def": "A metal loop with a spring gate, used for clipping ropes and gear.",
     "ex": "She clipped her water bottle to her pack with a carabiner.",
     "say": "kair-uh-BEE-ner",
@@ -685,6 +1604,7 @@
    {
     "w": "switchback",
     "pos": "noun",
+    "g": 4,
     "def": "A zigzag trail or road up a steep slope.",
     "ex": "The trail climbed the mountain in tight switchbacks.",
     "say": "",
@@ -696,10 +1616,11 @@
    {
     "w": "cairn",
     "pos": "noun",
+    "g": 4,
     "def": "A pile of stones built as a trail marker or landmark.",
     "ex": "Follow the cairns across the bare rock.",
     "say": "KAIRN",
-    "note": "In the Arctic, the Inuit build stone figures called inuksuit, which are different from simple cairns.",
+    "note": "In the Arctic, Inuit build stone figures called inuksuit, which are different from simple cairns.",
     "themes": [
      "rocks"
     ]
@@ -707,6 +1628,7 @@
    {
     "w": "forest ranger",
     "pos": "noun",
+    "g": 3,
     "def": "A person whose job is to look after a forest or park.",
     "ex": "The forest ranger warned us about a fire ban.",
     "say": "",
@@ -718,6 +1640,7 @@
    {
     "w": "latrine",
     "pos": "noun",
+    "g": 4,
     "def": "A simple toilet, often a pit, dug at a camp.",
     "ex": "The scouts dug the latrine far from the lake.",
     "say": "luh-TREEN",
@@ -729,18 +1652,378 @@
    {
     "w": "trapline",
     "pos": "noun",
-    "def": "A route through the bush with a line of traps that a trapper checks in winter.",
+    "g": 6,
+    "def": "A route through the bush with a line of traps for fur animals, which a trapper checks in winter.",
     "ex": "Her grandfather walked his trapline on snowshoes.",
     "say": "",
     "note": "Trapping for furs is an old way of life in northern Canada, for many First Nations families too.",
     "themes": []
+   },
+   {
+    "w": "decomposer",
+    "pos": "noun",
+    "g": 5,
+    "def": "A living thing, such as a worm or fungus, that breaks down dead plants and animals.",
+    "ex": "Without decomposers, the forest would be buried in dead leaves.",
+    "say": "dee-kum-POH-zer",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "mycelium",
+    "pos": "noun",
+    "g": 6,
+    "def": "The web of fine threads that is the main part of a fungus, hidden under the ground.",
+    "ex": "Mushrooms are only the fruit of the mycelium.",
+    "say": "my-SEE-lee-um",
+    "note": "From Greek for mushroom.",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "nurse log",
+    "pos": "noun",
+    "g": 5,
+    "def": "A fallen tree on which young trees and plants grow.",
+    "ex": "Seven little hemlocks were growing on the nurse log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "snag",
+    "pos": "noun",
+    "g": 5,
+    "def": "A dead tree that is still standing.",
+    "ex": "Woodpeckers had filled the snag with holes.",
+    "say": "",
+    "note": "It also means a hidden problem.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "burl",
+    "pos": "noun",
+    "g": 5,
+    "def": "A round, knobby lump on the side of a tree.",
+    "ex": "The bowl was carved from a maple burl.",
+    "say": "BURL",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "crepuscular",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Active at dawn and dusk (the half-dark before sunrise and after sunset).",
+    "ex": "Deer are crepuscular, so drivers should take care in the evening.",
+    "say": "krih-PUS-kyoo-ler",
+    "note": "From Latin for twilight.",
+    "themes": [
+     "animals",
+     "times of day"
+    ]
+   },
+   {
+    "w": "clear-cut",
+    "pos": "noun",
+    "g": 6,
+    "def": "A piece of forest where every tree has been cut down.",
+    "ex": "From the plane, each clear-cut looked like a missing patch in a quilt.",
+    "say": "",
+    "note": "As an adjective, clear-cut means easy to understand.",
+    "themes": [
+     "environment"
+    ]
+   },
+   {
+    "w": "controlled burn",
+    "pos": "noun",
+    "g": 6,
+    "def": "A fire lit on purpose, and carefully watched, to clear away dry brush.",
+    "ex": "Rangers planned a controlled burn for the first calm day of spring.",
+    "say": "",
+    "note": "Many First Nations have used fire in this way for thousands of years.",
+    "themes": [
+     "environment",
+     "safety"
+    ]
+   },
+   {
+    "w": "taiga",
+    "pos": "noun",
+    "g": 6,
+    "def": "The cold forest of evergreen trees that lies just south of the treeless Arctic.",
+    "ex": "Wolves and lynx live in the taiga of Siberia.",
+    "say": "TY-guh",
+    "note": "From Russian.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "biome",
+    "pos": "noun",
+    "g": 6,
+    "def": "A large region with its own climate, plants and animals, such as a desert or rainforest.",
+    "ex": "The boreal forest is the largest land biome on Earth.",
+    "say": "BY-ohm",
+    "note": "",
+    "themes": [
+     "science"
+    ]
+   },
+   {
+    "w": "silviculture",
+    "pos": "noun",
+    "g": 8,
+    "def": "The science of growing and caring for forests.",
+    "ex": "He studied silviculture and now plans where new trees should be planted.",
+    "say": "SIL-vih-kul-cher",
+    "note": "From Latin silva, forest.",
+    "themes": [
+     "science",
+     "jobs"
+    ]
+   },
+   {
+    "w": "dendrochronology",
+    "pos": "noun",
+    "g": 8,
+    "def": "Finding out how old something is by studying tree rings.",
+    "ex": "Dendrochronology showed that the beam was cut in the year 1284.",
+    "say": "den-droh-kruh-NOL-uh-jee",
+    "note": "From Greek words for tree and time.",
+    "themes": [
+     "science",
+     "history"
+    ]
+   },
+   {
+    "w": "deforestation",
+    "pos": "noun",
+    "g": 7,
+    "def": "The clearing of forests over a wide area.",
+    "ex": "Deforestation leaves jaguars with nowhere to live.",
+    "say": "dee-for-ist-AY-shun",
+    "note": "",
+    "themes": [
+     "environment"
+    ]
+   },
+   {
+    "w": "carbon sink",
+    "pos": "noun",
+    "g": 8,
+    "def": "Something, such as a forest or ocean, that takes in more carbon dioxide (a gas that warms the planet) than it gives off.",
+    "ex": "A healthy peat bog is a carbon sink.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "environment",
+     "science"
+    ]
+   },
+   {
+    "w": "gunwale",
+    "pos": "noun",
+    "g": 5,
+    "def": "The top edge along the side of a canoe or boat.",
+    "ex": "Hold on to both gunwales when you step in.",
+    "say": "GUN-ul",
+    "note": "Long ago, guns on ships rested on it.",
+    "themes": [
+     "boats"
+    ]
+   },
+   {
+    "w": "J-stroke",
+    "pos": "noun",
+    "g": 5,
+    "def": "A canoe stroke with a small hook at the end, which keeps the boat going straight.",
+    "ex": "Once I learned the J-stroke, we stopped going in circles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "boats",
+     "shapes"
+    ]
+   },
+   {
+    "w": "bushwhack",
+    "pos": "verb",
+    "g": 5,
+    "def": "To push your way through thick woods where there is no trail.",
+    "ex": "We had to bushwhack for an hour to reach the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ways to move"
+    ]
+   },
+   {
+    "w": "trailhead",
+    "pos": "noun",
+    "g": 4,
+    "def": "The place where a trail begins.",
+    "ex": "We left the car at the trailhead.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "maps"
+    ]
+   },
+   {
+    "w": "blaze",
+    "pos": "noun",
+    "g": 4,
+    "def": "A mark painted or cut on a tree to show the way.",
+    "ex": "Look for a white blaze on every tenth tree.",
+    "say": "",
+    "note": "To blaze a trail means to go first and show others the way.",
+    "themes": [
+     "maps"
+    ]
+   },
+   {
+    "w": "scree",
+    "pos": "noun",
+    "g": 5,
+    "def": "Loose broken stones on the side of a mountain.",
+    "ex": "For every step up the scree, we slid half a step back.",
+    "say": "SKREE",
+    "note": "From an Old Norse word for landslide.",
+    "themes": [
+     "rocks",
+     "land"
+    ]
+   },
+   {
+    "w": "tarn",
+    "pos": "noun",
+    "g": 5,
+    "def": "A small mountain lake.",
+    "ex": "The tarn was so cold that my toes went numb.",
+    "say": "",
+    "note": "From Old Norse.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "w": "fell",
+    "pos": "noun",
+    "g": 6,
+    "def": "A high, bare hill in the north of England or Scandinavia.",
+    "ex": "Sheep wandered over the fell in the mist.",
+    "say": "",
+    "note": "From Old Norse. Running races up these hills is called fell running.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "damper",
+    "pos": "noun",
+    "g": 4,
+    "def": "Simple bread baked in the ashes of a campfire in Australia.",
+    "ex": "We ate hot damper with golden syrup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
+   },
+   {
+    "w": "tramping",
+    "pos": "noun",
+    "g": 4,
+    "def": "The New Zealand word for hiking for several days.",
+    "ex": "They went tramping in the mountains for a week.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "ways to move"
+    ]
+   },
+   {
+    "w": "coureur des bois",
+    "pos": "noun",
+    "g": 6,
+    "def": "A French trader in early Canada who travelled deep into the woods to buy furs.",
+    "ex": "The coureur des bois learned from First Nations how to live through the winter.",
+    "say": "koo-RUR day BWAH",
+    "note": "French for runner of the woods. Unlike the voyageurs, they often traded without permission.",
+    "themes": [
+     "history",
+     "Canada",
+     "jobs"
+    ]
+   },
+   {
+    "w": "poacher",
+    "pos": "noun",
+    "g": 6,
+    "def": "A person who hunts or fishes where it is against the law.",
+    "ex": "The ranger found the poacher's boat hidden in the reeds.",
+    "say": "POHCH-er",
+    "note": "",
+    "themes": [
+     "history",
+     "law"
+    ]
+   },
+   {
+    "w": "backcountry",
+    "pos": "noun",
+    "g": 4,
+    "def": "Wild land far from any road.",
+    "ex": "In the backcountry, you carry everything you need.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "cathole",
+    "pos": "noun",
+    "g": 5,
+    "def": "A small hole that campers dig, far from water, to use as a toilet and then cover up.",
+    "ex": "A cathole should be about as deep as your hand is long.",
+    "say": "",
+    "note": "Cats dig one too.",
+    "themes": [
+     "environment"
+    ]
+   },
+   {
+    "w": "beer",
+    "pos": "noun",
+    "g": 6,
+    "def": "An alcoholic drink made from grain and hops.",
+    "ex": "Beer is not allowed at this campground.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ]
    }
   ],
   "treasure": [
    {
     "w": "muskeg",
     "pos": "noun",
-    "def": "A northern bog of wet moss and spongy ground.",
+    "g": 4,
+    "def": "A northern bog (soft, soaked ground) of deep, wet moss.",
     "ex": "Walking across muskeg feels like walking on a waterbed.",
     "say": "MUS-keg",
     "note": "From a Cree word.",
@@ -753,6 +2036,7 @@
    {
     "w": "duff",
     "pos": "noun",
+    "g": 4,
     "def": "The layer of fallen needles and rotting leaves on a forest floor.",
     "ex": "Our boots sank into the soft duff.",
     "say": "",
@@ -764,6 +2048,7 @@
    {
     "w": "windfall",
     "pos": "noun",
+    "g": 4,
     "def": "A tree or fruit blown down by the wind.",
     "ex": "A windfall blocked the trail after the storm.",
     "say": "",
@@ -775,6 +2060,7 @@
    {
     "w": "deadfall",
     "pos": "noun",
+    "g": 4,
     "def": "A tangle of fallen trees and branches.",
     "ex": "We climbed over deadfall for an hour.",
     "say": "",
@@ -784,6 +2070,7 @@
    {
     "w": "spinney",
     "pos": "noun",
+    "g": 4,
     "def": "A small group of trees, a little wood.",
     "ex": "Rabbits darted into the spinney.",
     "say": "SPIN-ee",
@@ -795,7 +2082,8 @@
    {
     "w": "copse",
     "pos": "noun",
-    "def": "A small thicket of trees or bushes.",
+    "g": 4,
+    "def": "A small group of trees or bushes growing close together.",
     "ex": "The deer hid in a copse of aspens.",
     "say": "KOPS",
     "note": "",
@@ -806,8 +2094,9 @@
    {
     "w": "sylvan",
     "pos": "adjective",
+    "g": 5,
     "def": "Having to do with woods; leafy and shady.",
-    "ex": "They picnicked in a sylvan glade.",
+    "ex": "They ate their lunch in a sylvan valley.",
     "say": "SIL-vun",
     "note": "From Latin silva, a wood.",
     "themes": [
@@ -817,6 +2106,7 @@
    {
     "w": "glade",
     "pos": "noun",
+    "g": 3,
     "def": "An open, grassy space in a forest.",
     "ex": "Sunlight filled the quiet glade.",
     "say": "",
@@ -828,6 +2118,7 @@
    {
     "w": "dingle",
     "pos": "noun",
+    "g": 4,
     "def": "A small, deep, wooded valley.",
     "ex": "A brook trickled through the dingle.",
     "say": "DING-gul",
@@ -839,7 +2130,8 @@
    {
     "w": "tump",
     "pos": "noun",
-    "def": "A carrying strap across the forehead used for hauling loads on a portage.",
+    "g": 5,
+    "def": "A strap across the forehead used for carrying heavy loads on a portage (a walk between two lakes with canoe and gear).",
     "ex": "He carried the heavy pack with a tump across his brow.",
     "say": "",
     "note": "Also called a tumpline; the word comes from an Algonquian language.",
@@ -851,7 +2143,8 @@
    {
     "w": "voyageur",
     "pos": "noun",
-    "def": "A canoe paddler who carried furs and goods for the fur trade.",
+    "g": 4,
+    "def": "A canoe paddler who carried furs and goods for the fur trade (the buying and selling of animal skins).",
     "ex": "The voyageurs sang as they paddled to keep time.",
     "say": "voy-uh-ZHUR",
     "note": "French for traveller. Voyageurs could paddle from dawn to dusk.",
@@ -864,6 +2157,7 @@
    {
     "w": "bannock",
     "pos": "noun",
+    "g": 3,
     "def": "A simple flat bread that can be cooked over a campfire.",
     "ex": "We twisted bannock dough around sticks and baked it over the coals.",
     "say": "BAN-uk",
@@ -876,10 +2170,11 @@
    {
     "w": "billy",
     "pos": "noun",
+    "g": 3,
     "def": "A tin can or pot with a wire handle for boiling water over a fire.",
     "ex": "The tea water bubbled in the billy.",
     "say": "",
-    "note": "Also called a billycan, a word from Australia.",
+    "note": "Also called a billycan. The word is used most in Australia and New Zealand.",
     "themes": [
      "kitchen"
     ]
@@ -887,7 +2182,8 @@
    {
     "w": "babiche",
     "pos": "noun",
-    "def": "Strips of rawhide used to lace snowshoes.",
+    "g": 5,
+    "def": "Strips of rawhide (animal skin that has not been made into leather) used to lace snowshoes.",
     "ex": "Grandfather laced the snowshoes with babiche.",
     "say": "bah-BEESH",
     "note": "Canadian French, from an Algonquian language.",
@@ -899,6 +2195,7 @@
    {
     "w": "sapling",
     "pos": "noun",
+    "g": 2,
     "def": "A young tree.",
     "ex": "We planted a sapling for Earth Day.",
     "say": "",
@@ -910,6 +2207,7 @@
    {
     "w": "petrichor",
     "pos": "noun",
+    "g": 4,
     "def": "The fresh, earthy smell after rain falls on dry ground.",
     "ex": "After the storm, the woods were full of petrichor.",
     "say": "PET-rih-kor",
@@ -922,6 +2220,7 @@
    {
     "w": "susurration",
     "pos": "noun",
+    "g": 4,
     "def": "A soft whispering or rustling sound.",
     "ex": "We listened to the susurration of the pines.",
     "say": "soo-suh-RAY-shun",
@@ -933,6 +2232,7 @@
    {
     "w": "gloaming",
     "pos": "noun",
+    "g": 4,
     "def": "Twilight; the soft light after sunset.",
     "ex": "Bats swooped over the lake in the gloaming.",
     "say": "GLOH-ming",
@@ -945,12 +2245,549 @@
    {
     "w": "arboreal",
     "pos": "adjective",
+    "g": 3,
     "def": "Living in trees, or having to do with trees.",
     "ex": "Squirrels are arboreal animals.",
     "say": "ar-BOR-ee-ul",
     "note": "",
     "themes": [
      "animals"
+    ]
+   },
+   {
+    "w": "dell",
+    "pos": "noun",
+    "g": 3,
+    "def": "A small valley with trees in it.",
+    "ex": "A stream ran through the dell.",
+    "say": "",
+    "note": "It is the dell in The Farmer in the Dell.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "thicket",
+    "pos": "noun",
+    "g": 3,
+    "def": "A group of bushes growing so close together that it is hard to get through.",
+    "ex": "A rabbit vanished into the thicket.",
+    "say": "THIK-it",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "greenwood",
+    "pos": "noun",
+    "g": 4,
+    "def": "A forest in full leaf, in old songs and stories.",
+    "ex": "Robin Hood and his friends lived in the greenwood.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poetic words",
+     "land"
+    ]
+   },
+   {
+    "w": "wildwood",
+    "pos": "noun",
+    "g": 4,
+    "def": "A forest that nobody has cut or planted.",
+    "ex": "Few people dared to walk in the wildwood after dark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "story words"
+    ]
+   },
+   {
+    "w": "holt",
+    "pos": "noun",
+    "g": 4,
+    "def": "An old word for a small wood, or the den of an otter.",
+    "ex": "The otter slid into its holt under the bank.",
+    "say": "HOHLT",
+    "note": "",
+    "themes": [
+     "land",
+     "animal homes"
+    ]
+   },
+   {
+    "w": "shaw",
+    "pos": "noun",
+    "g": 4,
+    "def": "A strip of trees along the edge of a field.",
+    "ex": "Bluebells grew in the shaw.",
+    "say": "",
+    "note": "An old word that lives on in the family name Shaw.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "carr",
+    "pos": "noun",
+    "g": 6,
+    "def": "A wet wood where willows and alders grow in soggy ground.",
+    "ex": "We needed boots to cross the carr.",
+    "say": "KAR",
+    "note": "From Old Norse.",
+    "themes": [
+     "land",
+     "water"
+    ]
+   },
+   {
+    "w": "weald",
+    "pos": "noun",
+    "g": 6,
+    "def": "An old word for wooded country.",
+    "ex": "Smoke rose from a cottage deep in the weald.",
+    "say": "WEELD",
+    "note": "The Weald is still the name of a region in the south of England.",
+    "themes": [
+     "land"
+    ]
+   },
+   {
+    "w": "bosky",
+    "pos": "adjective",
+    "g": 5,
+    "def": "Covered with bushes or trees.",
+    "ex": "We lost the ball on a bosky hillside.",
+    "say": "BOSS-kee",
+    "note": "",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "boscage",
+    "pos": "noun",
+    "g": 6,
+    "def": "A mass of trees or bushes growing thickly.",
+    "ex": "Birds sang from somewhere in the boscage.",
+    "say": "BOSS-kij",
+    "note": "From the same old root as bush.",
+    "themes": [
+     "plants",
+     "poetic words"
+    ]
+   },
+   {
+    "w": "frondescence",
+    "pos": "noun",
+    "g": 6,
+    "def": "The time when leaves open, or the leaves themselves.",
+    "ex": "In May the whole valley is bright with frondescence.",
+    "say": "fron-DESS-ens",
+    "note": "From Latin for leafy branch.",
+    "themes": [
+     "plants",
+     "seasons",
+     "fun to say"
+    ]
+   },
+   {
+    "w": "nemophilist",
+    "pos": "noun",
+    "g": 5,
+    "def": "A person who loves the woods.",
+    "ex": "A true nemophilist, she walks in the forest even in the rain.",
+    "say": "neh-MOF-ih-list",
+    "note": "From Greek for a wooded place and loving.",
+    "themes": [
+     "people"
+    ]
+   },
+   {
+    "w": "nemoral",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Having to do with groves and woods.",
+    "ex": "The painter was famous for her cool, nemoral scenes.",
+    "say": "NEM-er-ul",
+    "note": "From Latin nemus, a grove.",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "psithurism",
+    "pos": "noun",
+    "g": 5,
+    "def": "The sound of wind in the trees.",
+    "ex": "We fell asleep to the psithurism of the birches.",
+    "say": "SITH-er-iz-um",
+    "note": "From Greek for whispering. The p is silent.",
+    "themes": [
+     "sounds",
+     "weather"
+    ]
+   },
+   {
+    "w": "shinrin-yoku",
+    "pos": "noun",
+    "g": 5,
+    "def": "Spending quiet time among trees to feel calm and well.",
+    "ex": "After a week of exams, we went to the park for some shinrin-yoku.",
+    "say": "SHIN-rin YOH-koo",
+    "note": "Japanese for forest bathing.",
+    "themes": [
+     "health",
+     "feelings"
+    ]
+   },
+   {
+    "w": "foxfire",
+    "pos": "noun",
+    "g": 5,
+    "def": "A pale glow made by some mushrooms growing on rotting wood.",
+    "ex": "Foxfire shone faintly blue-green on the old log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "science"
+    ]
+   },
+   {
+    "w": "will-o'-the-wisp",
+    "pos": "noun",
+    "g": 4,
+    "def": "A ghostly light said to float over marshes at night and lead travellers astray (the wrong way).",
+    "ex": "He followed the will-o'-the-wisp until his boots filled with water.",
+    "say": "wil-uh-thuh-WISP",
+    "note": "It means Will with the torch. A wisp is a bundle of straw.",
+    "themes": [
+     "light",
+     "story words"
+    ]
+   },
+   {
+    "w": "witch's broom",
+    "pos": "noun",
+    "g": 4,
+    "def": "A messy bunch of twigs that grows in one spot on a sick tree.",
+    "ex": "It looked like a nest, but it was a witch's broom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "fairy ring",
+    "pos": "noun",
+    "g": 3,
+    "def": "A circle of mushrooms growing in the grass.",
+    "ex": "We tiptoed around the fairy ring.",
+    "say": "",
+    "note": "People once said that fairies danced there at night.",
+    "themes": [
+     "shapes",
+     "story words"
+    ]
+   },
+   {
+    "w": "dryad",
+    "pos": "noun",
+    "g": 4,
+    "def": "In Greek myths, a spirit who lives in a tree.",
+    "ex": "The dryad wept when her oak was cut down.",
+    "say": "DRY-ad",
+    "note": "From Greek for oak.",
+    "themes": [
+     "story words"
+    ]
+   },
+   {
+    "w": "bracken",
+    "pos": "noun",
+    "g": 4,
+    "def": "A tall, tough fern that covers hillsides.",
+    "ex": "The deer was hidden up to its ears in bracken.",
+    "say": "BRAK-un",
+    "note": "",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "samara",
+    "pos": "noun",
+    "g": 4,
+    "def": "The winged seed of a maple or ash that spins as it falls.",
+    "ex": "I split a samara and stuck it on my nose.",
+    "say": "suh-MAIR-uh",
+    "note": "Many people call them keys or helicopters.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "catkin",
+    "pos": "noun",
+    "g": 3,
+    "def": "A soft, fuzzy tail of tiny flowers that hangs from a willow or birch.",
+    "ex": "Yellow catkins shook in the wind.",
+    "say": "KAT-kin",
+    "note": "From an old Dutch word for kitten.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "mast",
+    "pos": "noun",
+    "g": 5,
+    "def": "The nuts that fall from oaks and beeches and feed wild animals.",
+    "ex": "In a good mast year, the bears grow fat on acorns.",
+    "say": "",
+    "note": "It is not the same word as the mast of a ship.",
+    "themes": [
+     "plants",
+     "food"
+    ]
+   },
+   {
+    "w": "pannage",
+    "pos": "noun",
+    "g": 6,
+    "def": "The old right to let pigs eat acorns in a forest.",
+    "ex": "Every autumn the villagers paid a penny a pig for pannage.",
+    "say": "PAN-ij",
+    "note": "It still goes on in the New Forest in England.",
+    "themes": [
+     "history",
+     "animals"
+    ]
+   },
+   {
+    "w": "coppice",
+    "pos": "verb",
+    "g": 6,
+    "def": "To cut a tree down to its stump so that many thin new stems grow.",
+    "ex": "They coppice the hazels every eight years to make fences.",
+    "say": "KOP-iss",
+    "note": "The word copse is a short form of it.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "pollard",
+    "pos": "noun",
+    "g": 6,
+    "def": "A tree whose top branches are cut back so that it grows a bushy round head.",
+    "ex": "A row of willow pollards stood along the river.",
+    "say": "POL-erd",
+    "note": "From an old word, poll, for the head.",
+    "themes": [
+     "plants"
+    ]
+   },
+   {
+    "w": "krummholz",
+    "pos": "noun",
+    "g": 6,
+    "def": "Short, twisted trees shaped by the wind, high on a mountain.",
+    "ex": "We crouched behind the krummholz to eat our lunch.",
+    "say": "KROOM-hohlts",
+    "note": "German for crooked wood.",
+    "themes": [
+     "plants",
+     "weather"
+    ]
+   },
+   {
+    "w": "drey",
+    "pos": "noun",
+    "g": 3,
+    "def": "A squirrel's nest, made of twigs and leaves.",
+    "ex": "The ball of leaves up there is a squirrel's drey.",
+    "say": "DRAY",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "sett",
+    "pos": "noun",
+    "g": 3,
+    "def": "The underground home of a badger.",
+    "ex": "A badger's sett can have a dozen doors.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "form",
+    "pos": "noun",
+    "g": 3,
+    "def": "The hollow in the grass where a hare rests.",
+    "ex": "The form was still warm, so the hare had just left.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animal homes"
+    ]
+   },
+   {
+    "w": "scat",
+    "pos": "noun",
+    "g": 4,
+    "def": "The droppings (poop) of a wild animal.",
+    "ex": "The bear scat was full of berry seeds.",
+    "say": "",
+    "note": "Scientists study it to learn what animals eat.",
+    "themes": [
+     "animals"
+    ]
+   },
+   {
+    "w": "smudge",
+    "pos": "noun",
+    "g": 4,
+    "def": "A smoky fire made to keep insects away.",
+    "ex": "They lit a smudge of green leaves to drive off the mosquitoes.",
+    "say": "",
+    "note": "Among many First Nations, smudging is something different: a ceremony with the smoke of sacred plants.",
+    "themes": [
+     "insects",
+     "history"
+    ]
+   },
+   {
+    "w": "punk",
+    "pos": "noun",
+    "g": 5,
+    "def": "Soft, rotten wood that is good for starting a fire.",
+    "ex": "One spark landed in the punk and began to glow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "slumgullion",
+    "pos": "noun",
+    "g": 4,
+    "def": "A cheap stew made from whatever there is.",
+    "ex": "Everything left in the cooler went into the slumgullion.",
+    "say": "slum-GUL-yun",
+    "note": "",
+    "themes": [
+     "food",
+     "fun to say"
+    ]
+   },
+   {
+    "w": "swag",
+    "pos": "noun",
+    "g": 4,
+    "def": "A rolled-up blanket with a traveller's things inside, in Australia.",
+    "ex": "He slung his swag over his shoulder and walked on.",
+    "say": "",
+    "note": "The man in the song Waltzing Matilda carries one.",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "bothy",
+    "pos": "noun",
+    "g": 5,
+    "def": "A simple hut in the Scottish hills where hikers can sleep for free.",
+    "ex": "We dried our socks by the fire in the bothy.",
+    "say": "BOTH-ee",
+    "note": "",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "yurt",
+    "pos": "noun",
+    "g": 3,
+    "def": "A round tent of felt (thick wool cloth) on a wooden frame, used by herders in Central Asia.",
+    "ex": "It was warm and quiet inside the yurt.",
+    "say": "YURT",
+    "note": "From a Turkic word. Some Canadian parks rent them to campers.",
+    "themes": [
+     "buildings"
+    ]
+   },
+   {
+    "w": "noctivagant",
+    "pos": "adjective",
+    "g": 6,
+    "def": "Wandering around at night.",
+    "ex": "Our noctivagant cat comes home at breakfast.",
+    "say": "nok-TIV-uh-gunt",
+    "note": "From Latin for night and wandering.",
+    "themes": [
+     "times of day",
+     "fun to say"
+    ]
+   },
+   {
+    "w": "solivagant",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Wandering alone.",
+    "ex": "Her solivagant summer took her from Halifax to Victoria on foot.",
+    "say": "suh-LIV-uh-gunt",
+    "note": "From Latin for alone and wandering.",
+    "themes": [
+     "poetic words"
+    ]
+   },
+   {
+    "w": "woodcraft",
+    "pos": "noun",
+    "g": 4,
+    "def": "Skill at living in the woods, such as finding food and making a fire.",
+    "ex": "His woodcraft kept them warm and dry for three days.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history"
+    ]
+   },
+   {
+    "w": "verderer",
+    "pos": "noun",
+    "g": 6,
+    "def": "An officer who looked after the king's forest in England.",
+    "ex": "The verderer fined the man for cutting a green branch.",
+    "say": "VUR-der-er",
+    "note": "The New Forest still has verderers today.",
+    "themes": [
+     "jobs",
+     "history"
+    ]
+   },
+   {
+    "w": "hylophagous",
+    "pos": "adjective",
+    "g": 7,
+    "def": "Eating wood.",
+    "ex": "Termites are hylophagous insects.",
+    "say": "hy-LOF-uh-gus",
+    "note": "From Greek for wood and eating.",
+    "themes": [
+     "animals",
+     "science"
     ]
    }
   ]
@@ -961,7 +2798,9 @@
   "Dictionary of Canadianisms on Historical Principles (DCHP-2; muskeg, portage, tump, babiche, bannock)",
   "Natural Resources Canada (boreal forest facts)",
   "Webster's Revised Unabridged Dictionary (1913)",
-  "Oxford English Dictionary (online; petrichor, gloaming, spinney)"
+  "Oxford English Dictionary (online; petrichor, gloaming, spinney)",
+  "The Free Dictionary (American Heritage, Collins, Random House)",
+  "Wiktionary (meaning and origin of the old and regional words)"
  ],
- "notes": "No Phrontistery glossary covers camping or forests, so overlap is 0. Gloaming and petrichor may overlap with the times-of-day and five-senses lists in this batch; they fit here too. Left out and logged: latrine, outhouse, cathole (B, Removed); bear spray (Your call: a safety item but a weapon of sorts); trapline, snare (G, Your call: trapping animals); beer (D, Removed). Indigenous word origins are given by language family where the exact source is uncertain. Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: outhouse, latrine. Put back in: bear spray, trapline. Dave, 17 Dec 2026: put back in."
+ "notes": "No Phrontistery glossary covers camping or forests, so overlap is 0. Gloaming and petrichor may overlap with the times-of-day and five-senses lists in this batch; they fit here too. Left out and logged: latrine, outhouse, cathole (B, Removed); bear spray (Your call: a safety item but a weapon of sorts); trapline, snare (G, Your call: trapping animals); beer (D, Removed). Indigenous word origins are given by language family where the exact source is uncertain. Dave (17 Dec 2026): plain, everyday toilet and farm-waste words are fine (\"even castles have toilets\"), so these came back: outhouse, latrine. Put back in: bear spray, trapline. Dave, 17 Dec 2026: put back in. 27 December 2026: a grade for every word, list doubled. Back in, marked adult (Probably Not for the Classroom): snare, beer. Cathole is back with a plain meaning (toilet words are fine). No new words from Indigenous languages were added; those wait for a check by speakers."
 }
