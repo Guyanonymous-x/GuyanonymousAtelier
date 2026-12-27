@@ -1,0 +1,2531 @@
+{
+ "id": "figures-of-speech",
+ "title": "Figures of Speech and Word Games",
+ "shelf": "C",
+ "inspiredBy": "Phrontistery: Definitions of Rhetorical Devices (for the choice of some rare words only)",
+ "intro": "A figure of speech is a clever way to say a thing so that people notice and remember it. Most sentences here show the figure they name. Begin with rhymes, riddles and tongue twisters, go on to metaphors, puns and tricks of argument, and end with grand old Greek words for things you already do every day.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "rhyme",
+    "pos": "noun",
+    "def": "Words that end with the same sound, such as cat and hat.",
+    "ex": "\"Bear\" and \"chair\" make a good rhyme.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "riddle",
+    "pos": "noun",
+    "def": "A question with a tricky answer that you have to guess.",
+    "ex": "Here is a riddle: what gets wetter as it dries? A towel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 2
+   },
+   {
+    "w": "joke",
+    "pos": "noun",
+    "def": "Something you say to make people laugh.",
+    "ex": "Here is a joke: why did the teddy bear say no to cake? She was stuffed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 0
+   },
+   {
+    "w": "knock-knock joke",
+    "pos": "noun",
+    "def": "A joke for two people that starts with \"Knock, knock\" and \"Who's there?\"",
+    "ex": "Every knock-knock joke my brother tells ends with a lettuce.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tongue twister",
+    "pos": "noun",
+    "def": "A sentence that is hard to say fast because the sounds are so alike.",
+    "ex": "Try this tongue twister: six slick snails slid slowly south.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games",
+     "sound"
+    ],
+    "g": 1
+   },
+   {
+    "w": "echo",
+    "pos": "noun",
+    "def": "A sound that comes back to you.",
+    "ex": "I called \"Hello!\" and the echo said \"Hello ... lo ... lo\".",
+    "say": "EK-oh",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 2
+   },
+   {
+    "w": "opposite",
+    "pos": "noun",
+    "def": "A thing as different as can be, such as up and down.",
+    "ex": "The opposite of big is small.",
+    "say": "OP-uh-zit",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sound word",
+    "pos": "noun",
+    "def": "A word that sounds like the noise it names, such as buzz, moo or splash.",
+    "ex": "\"Plop!\" is the sound word for a frog in a pond.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "make-believe",
+    "pos": "noun",
+    "def": "Things that you pretend are real.",
+    "ex": "In our make-believe the sofa was a boat and the rug was the sea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pretend",
+    "pos": "verb",
+    "def": "To act as if something is true when it is not.",
+    "ex": "Let's pretend that this box is a rocket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "repeat",
+    "pos": "verb",
+    "def": "To say or do something again.",
+    "ex": "Row, row, row: we repeat the word \"row\" three times in the song.",
+    "say": "rih-PEET",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 0
+   },
+   {
+    "w": "guess",
+    "pos": "verb",
+    "def": "To give an answer when you are not sure.",
+    "ex": "Guess what I am: I have a trunk, but I am not a car.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 0
+   },
+   {
+    "w": "silly",
+    "pos": "adjective",
+    "def": "Funny and not serious.",
+    "ex": "We made up a silly song about a banana in boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fun"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nickname",
+    "pos": "noun",
+    "def": "A short or friendly name used in place of a real name.",
+    "ex": "We call the tallest boy Shorty; that is his nickname.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "names"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nonsense",
+    "pos": "noun",
+    "def": "Words that sound funny but do not mean anything.",
+    "ex": "\"The wibbly wob went flim\" is nonsense.",
+    "say": "NON-senss",
+    "note": "",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 1
+   },
+   {
+    "w": "I spy",
+    "pos": "noun",
+    "def": "A guessing game in which you give the first letter or the colour of something you can see.",
+    "ex": "In I spy I said \"something green\", and it was the frog on her shirt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chant",
+    "pos": "noun",
+    "def": "Words that people say or shout together to a beat.",
+    "ex": "\"Go, team, go!\" was our chant at the game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 1
+   },
+   {
+    "w": "secret code",
+    "pos": "noun",
+    "def": "A way to hide a message so that only your friends can read it.",
+    "ex": "In our secret code, 1 is A and 2 is B, so 3-1-2 means \"cab\".",
+    "say": "SEE-krit kohd",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 1
+   },
+   {
+    "w": "compare",
+    "pos": "verb",
+    "def": "To say how things are alike or different.",
+    "ex": "We compare the moon to a cookie because both are round.",
+    "say": "kum-PAIR",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 1
+   },
+   {
+    "w": "wordplay",
+    "pos": "noun",
+    "def": "Having fun with the sounds and meanings of words.",
+    "ex": "\"The bakery is rolling in dough\" is wordplay: dough also means money.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pun",
+    "pos": "noun",
+    "def": "A joke that uses a word with two meanings, or two words that sound alike.",
+    "ex": "I made a pun about bees: honey, bee mine.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 2
+   },
+   {
+    "w": "simile",
+    "pos": "noun",
+    "def": "A comparison that uses like or as.",
+    "ex": "\"As brave as a bear\" is a simile, and so is \"slept like a log\".",
+    "say": "SIM-uh-lee",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "alphabet book",
+    "pos": "noun",
+    "def": "A book with a page for every letter, from A to Z.",
+    "ex": "In my alphabet book, B is for a bear in a big blue boat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   }
+  ],
+  "stretch": [
+   {
+    "w": "fact",
+    "pos": "noun",
+    "def": "Something that is true and can be checked.",
+    "ex": "It is a fact that a spider has eight legs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 2
+   },
+   {
+    "w": "opinion",
+    "pos": "noun",
+    "def": "What somebody thinks or feels about a thing; others may not agree.",
+    "ex": "\"Winter is the best season\" is an opinion.",
+    "say": "uh-PIN-yun",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 2
+   },
+   {
+    "w": "saying",
+    "pos": "noun",
+    "def": "A short sentence that people have repeated for years.",
+    "ex": "My aunt's favourite saying is \"Many hands make light work\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 2
+   },
+   {
+    "w": "advertisement",
+    "pos": "noun",
+    "def": "A picture, film or notice that tries to make you want or buy something.",
+    "ex": "The advertisement said that the soap would make us sing.",
+    "say": "ad-VUR-tiz-munt",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 2
+   },
+   {
+    "w": "exaggerate",
+    "pos": "verb",
+    "def": "To say that something is bigger, better or worse than it really is.",
+    "ex": "You exaggerate when you say you have told me a million times.",
+    "say": "eg-ZAJ-uh-rate",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pig Latin",
+    "pos": "noun",
+    "def": "A play language in which the first sound of a word goes to the end, followed by \"ay\".",
+    "ex": "In pig Latin, \"pig\" is \"igpay\" and \"Latin\" is \"atinlay\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "palindrome",
+    "pos": "noun",
+    "def": "A word or sentence that reads the same forwards and backwards.",
+    "ex": "\"Racecar\" is a palindrome, and so is \"never odd or even\".",
+    "say": "PAL-in-drome",
+    "note": "From Greek for running back again.",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "anagram",
+    "pos": "noun",
+    "def": "A word made by mixing up the letters of another word.",
+    "ex": "\"Listen\" is an anagram of \"silent\".",
+    "say": "AN-uh-gram",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hink pink",
+    "pos": "noun",
+    "def": "A riddle with two short rhyming words for its answer.",
+    "ex": "What is an overweight cat? The answer to that hink pink is \"fat cat\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "acrostic",
+    "pos": "noun",
+    "def": "A poem in which the first letters of the lines spell a word.",
+    "ex": "The four lines of her acrostic began with F, R, O and G.",
+    "say": "uh-KROS-tik",
+    "note": "",
+    "themes": [
+     "word games",
+     "poems"
+    ],
+    "g": 3
+   },
+   {
+    "w": "limerick",
+    "pos": "noun",
+    "def": "A funny five-line poem with a bouncy rhythm.",
+    "ex": "His limerick began: \"There once was a moose from Moncton\".",
+    "say": "LIM-er-ik",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 3
+   },
+   {
+    "w": "slogan",
+    "pos": "noun",
+    "def": "A short phrase that is easy to remember, used to sell something or to win people over.",
+    "ex": "The slogan on the bus is \"Leave the car, see the stars\".",
+    "say": "SLOH-gun",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "motto",
+    "pos": "noun",
+    "def": "A few words that tell what a person, school or country believes in.",
+    "ex": "Our team motto is \"Try, trip, try again\".",
+    "say": "MOT-oh",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "alliteration",
+    "pos": "noun",
+    "def": "Beginning several words in a row with the same sound.",
+    "ex": "\"Seven silly seals\" shows alliteration.",
+    "say": "uh-lit-uh-RAY-shun",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "onomatopoeia",
+    "pos": "noun",
+    "def": "The making of words that sound like what they name, such as buzz, crash and sizzle.",
+    "ex": "The bacon sizzled and the kettle hissed: that is onomatopoeia.",
+    "say": "on-uh-mat-uh-PEE-uh",
+    "note": "From Greek for the making of names.",
+    "themes": [
+     "sound"
+    ],
+    "g": 3
+   },
+   {
+    "w": "metaphor",
+    "pos": "noun",
+    "def": "Saying that one thing is another thing, to show how they are alike.",
+    "ex": "\"My brother's room is a jungle\" is a metaphor.",
+    "say": "MET-uh-for",
+    "note": "From Greek for carrying across.",
+    "themes": [
+     "comparing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "personification",
+    "pos": "noun",
+    "def": "Writing about a thing or an animal as if it were a person.",
+    "ex": "\"The wind begged us to come out and play\" is personification.",
+    "say": "per-son-ih-fih-KAY-shun",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hyperbole",
+    "pos": "noun",
+    "def": "A huge exaggeration that nobody is meant to believe.",
+    "ex": "\"This bag weighs a ton\" is hyperbole.",
+    "say": "hy-PER-buh-lee",
+    "note": "From Greek for throwing beyond.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 5
+   },
+   {
+    "w": "idiom",
+    "pos": "noun",
+    "def": "A phrase whose meaning you cannot work out from its words.",
+    "ex": "\"Spill the beans\" is an idiom that means to tell a secret.",
+    "say": "ID-ee-um",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "proverb",
+    "pos": "noun",
+    "def": "A short, well-known saying that gives advice.",
+    "ex": "\"Look before you leap\" is a proverb.",
+    "say": "PROV-erb",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "refrain",
+    "pos": "noun",
+    "def": "Lines that come back again and again in a song or poem.",
+    "ex": "Everyone joined in the refrain: \"Heave ho, away we go!\"",
+    "say": "rih-FRAYN",
+    "note": "",
+    "themes": [
+     "sound",
+     "poems"
+    ],
+    "g": 4
+   },
+   {
+    "w": "moral",
+    "pos": "noun",
+    "def": "The lesson of a story.",
+    "ex": "The moral of the fable is \"Slow and steady wins the race\".",
+    "say": "MOR-ul",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "symbol",
+    "pos": "noun",
+    "def": "A thing or picture that stands for an idea.",
+    "ex": "In the story the lamp is a symbol: as long as it burns, there is hope.",
+    "say": "SIM-bul",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jingle",
+    "pos": "noun",
+    "def": "A short, catchy song that advertises something.",
+    "ex": "\"Pop a Plum in Your Tum\" was the jingle for the jam.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading",
+     "sound"
+    ],
+    "g": 3
+   },
+   {
+    "w": "persuade",
+    "pos": "verb",
+    "def": "To get somebody to believe or do something by giving reasons.",
+    "ex": "She tried to persuade us with three good reasons and a cookie.",
+    "say": "per-SWADE",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spoonerism",
+    "pos": "noun",
+    "def": "A slip of the tongue that swaps the first sounds of two words.",
+    "ex": "\"I hit my funny bone\" became the spoonerism \"I hit my bunny phone\".",
+    "say": "SPOON-uh-riz-um",
+    "note": "Named after William Archibald Spooner of Oxford, England, who was said to make such slips.",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pangram",
+    "pos": "noun",
+    "def": "A sentence that uses every letter of the alphabet.",
+    "ex": "\"The quick brown fox jumps over the lazy dog\" is a pangram.",
+    "say": "PAN-gram",
+    "note": "From Greek for all letters.",
+    "themes": [
+     "word games"
+    ],
+    "g": 4
+   },
+   {
+    "w": "portmanteau",
+    "pos": "noun",
+    "def": "A word made by joining parts of two words.",
+    "ex": "\"Brunch\" is a portmanteau of \"breakfast\" and \"lunch\".",
+    "say": "port-MAN-toh",
+    "note": "First a French name for a case for clothes. Lewis Carroll joked that such a word has two meanings packed into it.",
+    "themes": [
+     "word games"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cliché",
+    "pos": "noun",
+    "def": "A phrase used so often that it has gone stale.",
+    "ex": "\"It was a dark and stormy night\" is a cliché.",
+    "say": "klee-SHAY",
+    "note": "From French, a printer's word for a ready-made metal plate.",
+    "themes": [
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oxymoron",
+    "pos": "noun",
+    "def": "Two words side by side that seem to fight each other.",
+    "ex": "\"Jumbo shrimp\" is an oxymoron, and so is \"awfully good\".",
+    "say": "ok-see-MOR-on",
+    "note": "From Greek for sharp and dull.",
+    "themes": [
+     "contrast"
+    ],
+    "g": 5
+   },
+   {
+    "w": "irony",
+    "pos": "noun",
+    "def": "Saying the opposite of what you mean; also, when things turn out the opposite of what you would expect.",
+    "ex": "What irony: the fire station burned down.",
+    "say": "EYE-ruh-nee",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sarcasm",
+    "pos": "noun",
+    "def": "Saying the opposite of what you mean in order to mock (make fun of) someone.",
+    "ex": "\"Oh, great, more rain,\" he said with sarcasm.",
+    "say": "SAR-kaz-um",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 5
+   },
+   {
+    "w": "understatement",
+    "pos": "noun",
+    "def": "Saying much less than you could, often to be funny.",
+    "ex": "\"It's a bit chilly\" was an understatement: it was forty below.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rhetorical question",
+    "pos": "noun",
+    "def": "A question asked to make a point, not to get an answer.",
+    "ex": "\"Do you think I'm made of money?\" is a rhetorical question.",
+    "say": "rih-TOR-ih-kul KWES-chun",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 5
+   },
+   {
+    "w": "allusion",
+    "pos": "noun",
+    "def": "A quick mention of a well-known story, person or event, without explaining it.",
+    "ex": "\"He met his Waterloo\" is an allusion to a famous lost battle.",
+    "say": "uh-LOO-zhun",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "assonance",
+    "pos": "noun",
+    "def": "The same vowel sound (a, e, i, o or u) repeated in words close together.",
+    "ex": "\"The rain in Spain\" shows assonance.",
+    "say": "ASS-uh-nunss",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 6
+   },
+   {
+    "w": "consonance",
+    "pos": "noun",
+    "def": "The same consonant (a letter such as k, t or m) repeated inside or at the end of words close together.",
+    "ex": "\"A stroke of luck in the dark\" shows consonance.",
+    "say": "KON-suh-nunss",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 6
+   },
+   {
+    "w": "internal rhyme",
+    "pos": "noun",
+    "def": "A rhyme inside one line of a poem.",
+    "ex": "\"The cook took a look at his book\" has internal rhyme.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound",
+     "poems"
+    ],
+    "g": 5
+   },
+   {
+    "w": "slant rhyme",
+    "pos": "noun",
+    "def": "A rhyme that is close but not perfect.",
+    "ex": "\"Home\" and \"stone\" make a slant rhyme.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound",
+     "poems"
+    ],
+    "g": 6
+   },
+   {
+    "w": "eye rhyme",
+    "pos": "noun",
+    "def": "Two words that look as if they rhyme but do not sound alike.",
+    "ex": "\"Cough\" and \"through\" make an eye rhyme.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound",
+     "poems"
+    ],
+    "g": 6
+   },
+   {
+    "w": "orator",
+    "pos": "noun",
+    "def": "A person who is good at making speeches.",
+    "ex": "The orator raised one hand, and ten thousand people fell silent.",
+    "say": "OR-uh-tur",
+    "note": "",
+    "themes": [
+     "persuading",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "buzzword",
+    "pos": "noun",
+    "def": "A fashionable word that people use to sound modern or important.",
+    "ex": "\"Smart\" is the buzzword now: a smart kettle, a smart sock, a smart broom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mondegreen",
+    "pos": "noun",
+    "def": "Words that you hear wrongly in a song or poem.",
+    "ex": "\"Gladly the cross-eyed bear\" is a mondegreen of a line in an old hymn (church song).",
+    "say": "MON-duh-green",
+    "note": "Named by the American writer Sylvia Wright in 1954. As a child she heard \"Lady Mondegreen\" in a poem that said \"laid him on the green\".",
+    "themes": [
+     "word games",
+     "sound"
+    ],
+    "g": 5
+   },
+   {
+    "w": "eggcorn",
+    "pos": "noun",
+    "def": "A wrong word that sounds right and even makes a kind of sense.",
+    "ex": "\"For all intensive purposes\" is an eggcorn for \"for all intents and purposes\".",
+    "say": "EG-korn",
+    "note": "Named in 2003 after someone who wrote egg corn for acorn.",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Tom Swifty",
+    "pos": "noun",
+    "def": "A joke in which the way a person speaks makes a pun on what is said.",
+    "ex": "\"I dropped the toothpaste,\" said Tom, crestfallen: that is a Tom Swifty.",
+    "say": "",
+    "note": "Named after Tom Swift, the hero of a series of American children's books.",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 4
+   },
+   {
+    "w": "shaggy dog story",
+    "pos": "noun",
+    "def": "A very long joke with a weak or silly ending.",
+    "ex": "Grandpa's shaggy dog story lasted from Sudbury to Wawa, and then the dog just went home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games",
+     "fun"
+    ],
+    "g": 5
+   },
+   {
+    "w": "isogram",
+    "pos": "noun",
+    "def": "A word in which no letter is used twice.",
+    "ex": "\"Blacksmith\" is an isogram of ten letters.",
+    "say": "EYE-suh-gram",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "contronym",
+    "pos": "noun",
+    "def": "A word that can mean two opposite things.",
+    "ex": "\"Dust\" is a contronym: you dust a shelf to clean it and dust a cake with sugar.",
+    "say": "KON-truh-nim",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "double negative",
+    "pos": "noun",
+    "def": "Two \"no\" words in one sentence, which some people use to make the \"no\" stronger.",
+    "ex": "\"I don't know nothing\" has a double negative.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reduplication",
+    "pos": "noun",
+    "def": "Making a word by doubling a sound, sometimes with a small change.",
+    "ex": "\"Zigzag\", \"teeny-weeny\" and \"bye-bye\" come from reduplication.",
+    "say": "rih-doo-plih-KAY-shun",
+    "note": "",
+    "themes": [
+     "sound"
+    ],
+    "g": 5
+   },
+   {
+    "w": "flattery",
+    "pos": "noun",
+    "def": "Too much praise, given to get something.",
+    "ex": "\"Only a genius like you could fix my bike\" was pure flattery.",
+    "say": "FLAT-uh-ree",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 4
+   },
+   {
+    "w": "debate",
+    "pos": "noun",
+    "def": "A contest or talk in which two sides argue about a question.",
+    "ex": "In the debate, one team spoke for school uniforms and the other against.",
+    "say": "dih-BATE",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 5
+   },
+   {
+    "w": "boast",
+    "pos": "verb",
+    "def": "To talk with too much pride about yourself.",
+    "ex": "He likes to boast that he can eat ten pancakes, but he stops at six.",
+    "say": "BOHST",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "rhetoric",
+    "pos": "noun",
+    "def": "The art of speaking or writing so that people listen and agree; also, grand words with little behind them.",
+    "ex": "Her rhetoric was so fine that nobody noticed she had made no promise.",
+    "say": "RET-uh-rik",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "euphemism",
+    "pos": "noun",
+    "def": "A soft or polite way to say something harsh or awkward.",
+    "ex": "\"He passed away\" is a euphemism for \"he died\".",
+    "say": "YOO-fuh-miz-um",
+    "note": "From Greek for speaking well.",
+    "themes": [
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "paradox",
+    "pos": "noun",
+    "def": "A statement that seems to contradict itself (say yes and no at once) but may be true.",
+    "ex": "\"The more you learn, the less you know\" is a paradox.",
+    "say": "PAIR-uh-doks",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 7
+   },
+   {
+    "w": "antithesis",
+    "pos": "noun",
+    "def": "Two opposite ideas set side by side in matching words.",
+    "ex": "\"One small step for a man, one giant leap for mankind\" is an antithesis.",
+    "say": "an-TITH-uh-sis",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 8
+   },
+   {
+    "w": "allegory",
+    "pos": "noun",
+    "def": "A story in which the people and events stand for ideas.",
+    "ex": "The tale of the farm animals is an allegory about power.",
+    "say": "AL-uh-gor-ee",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "satire",
+    "pos": "noun",
+    "def": "Writing that makes fun of people or society to show what is wrong.",
+    "ex": "In the satire, the town spends all its money on a statue of its own mayor.",
+    "say": "SAT-ire",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "parody",
+    "pos": "noun",
+    "def": "A funny imitation of a well-known work or style.",
+    "ex": "\"To eat or not to eat\" begins a parody of Hamlet.",
+    "say": "PAIR-uh-dee",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "extended metaphor",
+    "pos": "noun",
+    "def": "A comparison that goes on through several lines or a whole poem.",
+    "ex": "\"Life is a road\" became an extended metaphor with hills, forks, potholes and a flat tire.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mixed metaphor",
+    "pos": "noun",
+    "def": "Two comparisons that do not fit together and make a funny picture.",
+    "ex": "\"We'll burn that bridge when we come to it\" is a mixed metaphor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dead metaphor",
+    "pos": "noun",
+    "def": "A comparison so old that nobody sees the picture in it any more.",
+    "ex": "\"The leg of the table\" is a dead metaphor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "anticlimax",
+    "pos": "noun",
+    "def": "A dull or silly end to something exciting.",
+    "ex": "What an anticlimax: the treasure chest held one left sock.",
+    "say": "an-tee-KLY-maks",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 6
+   },
+   {
+    "w": "climax",
+    "pos": "noun",
+    "def": "The most exciting point of a story; also, a row of words that grow stronger step by step.",
+    "ex": "\"I came, I saw, I conquered\" rises to a climax.",
+    "say": "KLY-maks",
+    "note": "From Greek for ladder.",
+    "themes": [
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "epithet",
+    "pos": "noun",
+    "def": "A describing word or phrase attached to a name, or used in place of it.",
+    "ex": "\"The Lionheart\" is the epithet of King Richard I of England.",
+    "say": "EP-ih-thet",
+    "note": "",
+    "themes": [
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "malapropism",
+    "pos": "noun",
+    "def": "Using a wrong word that sounds like the right one, with a funny result.",
+    "ex": "\"He is the very pineapple of politeness\" is a malapropism; she meant \"pinnacle\".",
+    "say": "MAL-uh-prop-iz-um",
+    "note": "Named after Mrs. Malaprop, who talks that way in a play by Richard Brinsley Sheridan, The Rivals (1775).",
+    "themes": [
+     "word games"
+    ],
+    "g": 4
+   },
+   {
+    "w": "aphorism",
+    "pos": "noun",
+    "def": "A short, clever sentence that holds a general truth.",
+    "ex": "\"Well begun is half done\" is an old aphorism.",
+    "say": "AF-uh-riz-um",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "adage",
+    "pos": "noun",
+    "def": "An old saying that many people accept as true.",
+    "ex": "Remember the adage: measure twice, cut once.",
+    "say": "AD-ij",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "maxim",
+    "pos": "noun",
+    "def": "A short rule for how to live or act.",
+    "ex": "Her maxim was \"Never go to bed angry or hungry\".",
+    "say": "MAK-sim",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epigram",
+    "pos": "noun",
+    "def": "A short, witty (clever and funny) remark or poem, often with a sting at the end.",
+    "ex": "\"I can resist everything except temptation\" is an epigram by Oscar Wilde.",
+    "say": "EP-ih-gram",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "platitude",
+    "pos": "noun",
+    "def": "A flat, overused remark that is meant to sound wise.",
+    "ex": "\"It is what it is,\" he said, and the platitude helped nobody.",
+    "say": "PLAT-ih-tood",
+    "note": "From French plat, flat.",
+    "themes": [
+     "sayings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "propaganda",
+    "pos": "noun",
+    "def": "One-sided or false information spread to make people think a certain way.",
+    "ex": "The wartime poster was propaganda: our side was all smiles, and the enemy was a monster.",
+    "say": "prop-uh-GAN-duh",
+    "note": "",
+    "themes": [
+     "persuading",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bandwagon",
+    "pos": "noun",
+    "def": "The trick of saying that you should do a thing because everybody does it.",
+    "ex": "\"Everyone is buying these boots!\" is a bandwagon argument.",
+    "say": "",
+    "note": "First a wagon that carried a band of musicians in a parade.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 6
+   },
+   {
+    "w": "loaded word",
+    "pos": "noun",
+    "def": "A word that carries a strong good or bad feeling besides its plain meaning.",
+    "ex": "\"Mob\" is a loaded word for \"crowd\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "red herring",
+    "pos": "noun",
+    "def": "Something that leads people away from the real question or the real clue.",
+    "ex": "The muddy boots were a red herring; the cook had never left the kitchen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading",
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "straw man",
+    "pos": "noun",
+    "def": "A false, weak version of someone's argument, set up because it is easy to knock down.",
+    "ex": "\"You want less homework, so you want us all to be ignorant\" is a straw man.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "slippery slope",
+    "pos": "noun",
+    "def": "The claim that one small step must lead to a disaster.",
+    "ex": "\"If we allow gum, soon there will be food fights\" is a slippery slope argument.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "circular reasoning",
+    "pos": "noun",
+    "def": "Proving something by just saying it again in other words.",
+    "ex": "\"He's honest because he tells the truth\" is circular reasoning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ad hominem",
+    "pos": "adjective",
+    "def": "Attacking the person instead of answering what the person said.",
+    "ex": "\"Why listen to him? Look at his shoes!\" is an ad hominem argument.",
+    "say": "ad HOM-ih-nem",
+    "note": "Latin for to the person.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "non sequitur",
+    "pos": "noun",
+    "def": "A remark that does not follow from what was said before.",
+    "ex": "\"She's from Regina, so she must love soup\" is a non sequitur.",
+    "say": "non SEK-wih-tur",
+    "note": "Latin for it does not follow.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "rebuttal",
+    "pos": "noun",
+    "def": "An answer that tries to prove the other side wrong.",
+    "ex": "In her rebuttal she took their three points and answered them one by one.",
+    "say": "rih-BUT-ul",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sound bite",
+    "pos": "noun",
+    "def": "A few words cut from a long speech for the news.",
+    "ex": "All that was left of his hour-long speech was one sound bite about potatoes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "spin",
+    "pos": "noun",
+    "def": "A way of telling the news so that it sounds better, or worse, than it is.",
+    "ex": "\"We came second\" is a cheerful spin on a race with two runners.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "weasel word",
+    "pos": "noun",
+    "def": "A word that makes a claim sound strong but takes away its meaning, such as \"up to\" or \"may help\".",
+    "ex": "In \"helps fight dirt\", the weasel word is \"helps\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "doublespeak",
+    "pos": "noun",
+    "def": "Language meant to hide the truth while seeming to tell it.",
+    "ex": "\"We are letting you explore new careers\" is doublespeak for \"you are fired\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bafflegab",
+    "pos": "noun",
+    "def": "Long, confusing official talk.",
+    "ex": "\"The non-availability of seating units\" is bafflegab for \"no chairs\".",
+    "say": "BAF-ul-gab",
+    "note": "Made up in 1952 from baffle and gab.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 6
+   },
+   {
+    "w": "glittering generality",
+    "pos": "noun",
+    "def": "Fine words such as \"freedom\" or \"progress\" that sound good but promise nothing exact.",
+    "ex": "\"A brighter tomorrow for all\" is a glittering generality.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dog whistle",
+    "pos": "noun",
+    "def": "A message in a speech that sounds harmless to most people but has a second meaning for one group.",
+    "ex": "Reporters asked whether the phrase was a dog whistle to voters who disliked newcomers.",
+    "say": "",
+    "note": "A real dog whistle is too high for people to hear.",
+    "themes": [
+     "persuading",
+     "politics"
+    ],
+    "g": 10
+   },
+   {
+    "w": "innuendo",
+    "pos": "noun",
+    "def": "A sly hint that something bad is true of a person, without saying so openly.",
+    "ex": "\"He was honest today\" is an innuendo about all the other days.",
+    "say": "in-yoo-EN-doh",
+    "note": "From Latin for by nodding.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "filibuster",
+    "pos": "noun",
+    "def": "A very long speech made to stop or delay a vote.",
+    "ex": "Her filibuster lasted all night, and she read out recipes when she ran out of arguments.",
+    "say": "FIL-ih-bus-tur",
+    "note": "First a word for a pirate or raider.",
+    "themes": [
+     "persuading",
+     "politics"
+    ],
+    "g": 9
+   },
+   {
+    "w": "invective",
+    "pos": "noun",
+    "def": "Harsh, angry words of attack.",
+    "ex": "His invective, all \"liars, thieves and fools\", filled two pages.",
+    "say": "in-VEK-tiv",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "circumlocution",
+    "pos": "noun",
+    "def": "Talking around a thing with too many words.",
+    "ex": "\"The object with which one opens the door\" is a circumlocution for \"key\".",
+    "say": "sur-kum-loh-KYOO-shun",
+    "note": "From Latin for talking around.",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tautology",
+    "pos": "noun",
+    "def": "Saying the same thing twice in different words.",
+    "ex": "\"A free gift\" is a tautology.",
+    "say": "taw-TOL-uh-jee",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pathos",
+    "pos": "noun",
+    "def": "The power to make people feel pity or sadness; in a speech, an appeal to feelings.",
+    "ex": "\"Look into this puppy's eyes and then say no\" is pure pathos.",
+    "say": "PAY-thos",
+    "note": "From Greek for suffering.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ethos",
+    "pos": "noun",
+    "def": "The character of a speaker or group; in a speech, the trust that the speaker earns.",
+    "ex": "\"As a nurse for thirty years, I tell you this\" builds ethos.",
+    "say": "EE-thos",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "logos",
+    "pos": "noun",
+    "def": "In a speech, the use of facts and clear reasons.",
+    "ex": "\"The bridge carries 900 cars a day and was built for 300\" is an example of logos.",
+    "say": "LOH-gos",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "syllogism",
+    "pos": "noun",
+    "def": "An argument in three steps: two facts and what follows from them.",
+    "ex": "\"All birds have feathers; an owl is a bird; so an owl has feathers\" is a syllogism.",
+    "say": "SIL-uh-jiz-um",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "analogy",
+    "pos": "noun",
+    "def": "A comparison that explains something new by something you already know.",
+    "ex": "By analogy, a cell is like a town, with a power plant and a town hall.",
+    "say": "uh-NAL-uh-jee",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "anaphora",
+    "pos": "noun",
+    "def": "Beginning several sentences or lines with the same words.",
+    "ex": "\"We will wait. We will hope. We will win.\" This is anaphora.",
+    "say": "uh-NAF-uh-ruh",
+    "note": "From Greek for carrying back.",
+    "themes": [
+     "repeating"
+    ],
+    "g": 8
+   },
+   {
+    "w": "parallelism",
+    "pos": "noun",
+    "def": "Using the same pattern of words for ideas that belong together.",
+    "ex": "\"Easy to say, hard to do\" shows parallelism.",
+    "say": "PAIR-uh-lel-iz-um",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 7
+   },
+   {
+    "w": "synaesthesia",
+    "pos": "noun",
+    "def": "Mixing the senses in words; also, in some people, a real mixing of senses such as seeing colours in sounds.",
+    "ex": "\"A loud yellow tie\" and \"a cool blue note\" are synaesthesia.",
+    "say": "sin-us-THEE-zhuh",
+    "note": "",
+    "themes": [
+     "comparing",
+     "senses"
+    ],
+    "g": 7
+   },
+   {
+    "w": "metonymy",
+    "pos": "noun",
+    "def": "Calling a thing by the name of something closely linked with it.",
+    "ex": "\"Ottawa has decided\" is metonymy: a city does not decide, the government does.",
+    "say": "mih-TON-uh-mee",
+    "note": "From Greek for change of name.",
+    "themes": [
+     "comparing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "synecdoche",
+    "pos": "noun",
+    "def": "Naming a part to mean the whole, or the whole to mean a part.",
+    "ex": "\"All hands on deck\" is synecdoche: the hands bring the sailors with them.",
+    "say": "sih-NEK-duh-kee",
+    "note": "",
+    "themes": [
+     "comparing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "litotes",
+    "pos": "noun",
+    "def": "Saying something by denying its opposite.",
+    "ex": "\"That's not bad\" is litotes for \"that's good\".",
+    "say": "LY-tuh-teez",
+    "note": "From Greek for plainness.",
+    "themes": [
+     "contrast"
+    ],
+    "g": 9
+   },
+   {
+    "w": "juxtaposition",
+    "pos": "noun",
+    "def": "Placing two things side by side so that people see how they differ.",
+    "ex": "The juxtaposition of a tiny shoe and a giant boot makes the picture sad and funny.",
+    "say": "juk-stuh-puh-ZISH-un",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cacophony",
+    "pos": "noun",
+    "def": "A harsh mix of sounds; in a poem, hard and noisy words.",
+    "ex": "\"Crash, clang, crack went the cook's cracked crocks\" is cacophony.",
+    "say": "kuh-KOF-uh-nee",
+    "note": "From Greek for bad sound.",
+    "themes": [
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "euphony",
+    "pos": "noun",
+    "def": "A pleasing, smooth sound in words.",
+    "ex": "Many people hear euphony in the words \"cellar door\".",
+    "say": "YOO-fuh-nee",
+    "note": "From Greek for good sound.",
+    "themes": [
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "backronym",
+    "pos": "noun",
+    "def": "A phrase made up later to fit the letters of a word.",
+    "ex": "\"Posh\" for \"port out, starboard home\" is almost certainly a backronym.",
+    "say": "BAK-ruh-nim",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "retronym",
+    "pos": "noun",
+    "def": "A new name for an old thing, needed because something newer took the old name.",
+    "ex": "\"Acoustic guitar\" is a retronym: before electric guitars, it was just a guitar.",
+    "say": "RET-ruh-nim",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aptronym",
+    "pos": "noun",
+    "def": "A name that suits its owner perfectly.",
+    "ex": "Usain Bolt, the sprinter, has a perfect aptronym.",
+    "say": "AP-truh-nim",
+    "note": "",
+    "themes": [
+     "names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snowclone",
+    "pos": "noun",
+    "def": "A ready-made sentence pattern in which people keep changing a word or two.",
+    "ex": "\"Grey is the new black\" gave us the snowclone \"X is the new Y\".",
+    "say": "",
+    "note": "Named in 2004, with a joke on snow cone.",
+    "themes": [
+     "word games",
+     "sayings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "crash blossom",
+    "pos": "noun",
+    "def": "A headline that can be read in a wrong and often funny way.",
+    "ex": "\"Dog Helps Bite Victim\" is a crash blossom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 8
+   },
+   {
+    "w": "garden path sentence",
+    "pos": "noun",
+    "def": "A sentence that tricks you into reading it wrongly at first.",
+    "ex": "\"The old man the boat\" is a garden path sentence: the old people are its crew.",
+    "say": "",
+    "note": "From the saying \"to lead someone up the garden path\", which means to fool someone.",
+    "themes": [
+     "word games"
+    ],
+    "g": 8
+   },
+   {
+    "w": "double entendre",
+    "pos": "noun",
+    "def": "A phrase with two meanings, one of them usually about sex.",
+    "ex": "The old comedian could turn a remark about plumbing into a double entendre.",
+    "say": "DUB-ul on-TON-druh",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "irony of fate",
+    "pos": "noun",
+    "def": "A turn of events so opposite to what was hoped that fate seems to be joking.",
+    "ex": "By an irony of fate, the swimming coach had never learned to swim.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 7
+   },
+   {
+    "w": "truism",
+    "pos": "noun",
+    "def": "Something so plainly true that it is hardly worth saying.",
+    "ex": "\"You can't be in two places at once\" is a truism.",
+    "say": "TROO-iz-um",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "pleonasm",
+    "pos": "noun",
+    "def": "The use of more words than are needed.",
+    "ex": "\"I saw it with my own eyes\" is a pleonasm.",
+    "say": "PLEE-uh-naz-um",
+    "note": "From Greek for too much.",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "periphrasis",
+    "pos": "noun",
+    "def": "A roundabout way of naming or saying something.",
+    "ex": "\"The big smoke\" is a periphrasis for a large city.",
+    "say": "puh-RIF-ruh-sis",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kenning",
+    "pos": "noun",
+    "def": "A pair of words used in old northern poems in place of a plain name.",
+    "ex": "\"Whale-road\" is a kenning for the sea.",
+    "say": "KEN-ing",
+    "note": "",
+    "themes": [
+     "comparing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "clerihew",
+    "pos": "noun",
+    "def": "A funny four-line poem about a person whose name ends the first line.",
+    "ex": "My clerihew begins: \"Alexander Graham Bell / Did not hear the dinner bell\".",
+    "say": "KLAIR-ih-hyoo",
+    "note": "Named after its inventor, Edmund Clerihew Bentley.",
+    "themes": [
+     "poems",
+     "fun"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lipogram",
+    "pos": "noun",
+    "def": "A piece of writing that leaves out one letter on purpose.",
+    "ex": "This is a lipogram without the letter e: \"A big brown dog ran at my cat\".",
+    "say": "LIP-uh-gram",
+    "note": "From Greek for leaving out a letter.",
+    "themes": [
+     "word games"
+    ],
+    "g": 5
+   },
+   {
+    "w": "univocalic",
+    "pos": "noun",
+    "def": "A piece of writing that uses only one of the vowels (a, e, i, o, u).",
+    "ex": "\"Bob's dog took off for London\" is a univocalic in o.",
+    "say": "yoo-nih-voh-KAL-ik",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 6
+   },
+   {
+    "w": "semordnilap",
+    "pos": "noun",
+    "def": "A word that makes a different word when you read it backwards.",
+    "ex": "\"Stressed\" is a semordnilap: turn it around and you get \"desserts\".",
+    "say": "SEM-urd-nih-lap",
+    "note": "It is the word palindromes spelled backwards.",
+    "themes": [
+     "word games"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ambigram",
+    "pos": "noun",
+    "def": "A drawn word that can be read in two ways, for example right side up and upside down.",
+    "ex": "Her name is an ambigram: turn the card around and it still says \"Anna\".",
+    "say": "AM-bih-gram",
+    "note": "",
+    "themes": [
+     "word games",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "holorime",
+    "pos": "noun",
+    "def": "Two lines that sound exactly alike but are made of different words.",
+    "ex": "\"Ice cream\" and \"I scream\" make a tiny holorime.",
+    "say": "HOL-uh-rime",
+    "note": "",
+    "themes": [
+     "word games",
+     "sound"
+    ],
+    "g": 6
+   },
+   {
+    "w": "charactonym",
+    "pos": "noun",
+    "def": "A name that tells you what a character in a story is like.",
+    "ex": "\"Mr. Grimm Grumble\" is a charactonym for a cross old man.",
+    "say": "KAIR-uk-tuh-nim",
+    "note": "",
+    "themes": [
+     "names",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wellerism",
+    "pos": "noun",
+    "def": "A joke that puts a well-known saying in the mouth of someone in an odd situation.",
+    "ex": "\"'Every little bit helps,' said the mouse, and cried into the sea\" is a wellerism.",
+    "say": "WEL-uh-riz-um",
+    "note": "Named after Sam Weller in The Pickwick Papers by Charles Dickens.",
+    "themes": [
+     "sayings",
+     "fun"
+    ],
+    "g": 6
+   },
+   {
+    "w": "paraprosdokian",
+    "pos": "noun",
+    "def": "A sentence with an ending that you do not expect.",
+    "ex": "\"He is a man of few words, and he never stops saying them\" is a paraprosdokian.",
+    "say": "pair-uh-pros-DOH-kee-un",
+    "note": "From Greek for against expectation.",
+    "themes": [
+     "word games",
+     "contrast"
+    ],
+    "g": 6
+   },
+   {
+    "w": "apostrophe",
+    "pos": "noun",
+    "def": "Speaking to someone who is not there, or to a thing, as if it could answer.",
+    "ex": "\"O Moon, why do you follow me?\" is an apostrophe.",
+    "say": "uh-POS-truh-fee",
+    "note": "From Greek for turning away. The punctuation mark has the same name.",
+    "themes": [
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "prosopopoeia",
+    "pos": "noun",
+    "def": "Letting a thing, an animal or an absent person speak.",
+    "ex": "\"I am the river, and I was here before your bridge\" is prosopopoeia.",
+    "say": "pruh-soh-puh-PEE-uh",
+    "note": "",
+    "themes": [
+     "comparing",
+     "talking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "epistrophe",
+    "pos": "noun",
+    "def": "Ending several sentences or lines with the same words.",
+    "ex": "\"See no evil, hear no evil, speak no evil\" shows epistrophe.",
+    "say": "ih-PIS-truh-fee",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 8
+   },
+   {
+    "w": "symploce",
+    "pos": "noun",
+    "def": "Repeating both the first and the last words of several sentences.",
+    "ex": "\"When I am tired, I sing. When I am sad, I sing.\" That is symploce.",
+    "say": "SIM-ploh-see",
+    "note": "From Greek for weaving together.",
+    "themes": [
+     "repeating"
+    ],
+    "g": 9
+   },
+   {
+    "w": "anadiplosis",
+    "pos": "noun",
+    "def": "Starting a new part with the word that ended the last one.",
+    "ex": "\"Fear leads to anger, anger leads to trouble\" shows anadiplosis.",
+    "say": "an-uh-dih-PLOH-sis",
+    "note": "From Greek for doubling.",
+    "themes": [
+     "repeating"
+    ],
+    "g": 8
+   },
+   {
+    "w": "epizeuxis",
+    "pos": "noun",
+    "def": "Saying a word several times in a row to make it stronger.",
+    "ex": "\"Never, never, never give up\" is epizeuxis.",
+    "say": "ep-ih-ZOOK-sis",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 6
+   },
+   {
+    "w": "diacope",
+    "pos": "noun",
+    "def": "Repeating a word with only a few words in between.",
+    "ex": "\"Home, sweet home\" is a diacope.",
+    "say": "dy-AK-uh-pee",
+    "note": "From Greek for a cutting through.",
+    "themes": [
+     "repeating"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epanalepsis",
+    "pos": "noun",
+    "def": "Ending a sentence with the word that began it.",
+    "ex": "\"Nothing comes of nothing\" is an epanalepsis.",
+    "say": "ep-uh-nuh-LEP-sis",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 9
+   },
+   {
+    "w": "polyptoton",
+    "pos": "noun",
+    "def": "Using one word again in different forms.",
+    "ex": "\"She dreamed a dream no dreamer had dared\" is a polyptoton.",
+    "say": "pol-ip-TOH-ton",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 9
+   },
+   {
+    "w": "antanaclasis",
+    "pos": "noun",
+    "def": "Using a word twice with two different meanings.",
+    "ex": "\"Time flies like an arrow; fruit flies like a banana\" plays with antanaclasis.",
+    "say": "an-tuh-NAK-luh-sis",
+    "note": "",
+    "themes": [
+     "repeating",
+     "word games"
+    ],
+    "g": 9
+   },
+   {
+    "w": "paronomasia",
+    "pos": "noun",
+    "def": "A grand old word for making puns.",
+    "ex": "\"The baker's jokes were crumby\" is paronomasia at its worst.",
+    "say": "pair-uh-noh-MAY-zhuh",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 8
+   },
+   {
+    "w": "chiasmus",
+    "pos": "noun",
+    "def": "A sentence whose second half turns the first half around.",
+    "ex": "\"Eat to live, do not live to eat\" is a chiasmus.",
+    "say": "ky-AZ-mus",
+    "note": "From the Greek letter chi, which looks like an X.",
+    "themes": [
+     "repeating",
+     "contrast"
+    ],
+    "g": 8
+   },
+   {
+    "w": "antimetabole",
+    "pos": "noun",
+    "def": "Repeating the same words in the opposite order.",
+    "ex": "\"When the going gets tough, the tough get going\" is an antimetabole.",
+    "say": "an-tee-muh-TAB-uh-lee",
+    "note": "",
+    "themes": [
+     "repeating",
+     "contrast"
+    ],
+    "g": 9
+   },
+   {
+    "w": "isocolon",
+    "pos": "noun",
+    "def": "Two or more phrases of the same length and pattern.",
+    "ex": "\"Buy one, get one\" is a neat isocolon.",
+    "say": "eye-suh-KOH-lun",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tricolon",
+    "pos": "noun",
+    "def": "A group of three phrases with the same pattern.",
+    "ex": "\"Of the people, by the people, for the people\" is a tricolon.",
+    "say": "try-KOH-lun",
+    "note": "",
+    "themes": [
+     "repeating"
+    ],
+    "g": 8
+   },
+   {
+    "w": "asyndeton",
+    "pos": "noun",
+    "def": "Leaving out the joining words, such as and.",
+    "ex": "\"He ran, jumped, slipped, fell\" is an asyndeton.",
+    "say": "uh-SIN-duh-ton",
+    "note": "From Greek for not tied together.",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "polysyndeton",
+    "pos": "noun",
+    "def": "Using many joining words, one after another.",
+    "ex": "\"We had soup and bread and cheese and pie and tea\" is a polysyndeton.",
+    "say": "pol-ee-SIN-duh-ton",
+    "note": "From Greek for tied together many times.",
+    "themes": [
+     "words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hendiadys",
+    "pos": "noun",
+    "def": "Saying one idea with two words joined by and.",
+    "ex": "\"Nice and warm\" for \"nicely warm\" is a hendiadys.",
+    "say": "hen-DY-uh-dis",
+    "note": "From Greek for one through two.",
+    "themes": [
+     "words"
+    ],
+    "g": 10
+   },
+   {
+    "w": "zeugma",
+    "pos": "noun",
+    "def": "Letting one word do two different jobs in a sentence.",
+    "ex": "\"She caught the bus and a cold\" is a zeugma.",
+    "say": "ZOOG-muh",
+    "note": "From Greek for a yoke (the bar that joins two oxen).",
+    "themes": [
+     "words",
+     "fun"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hypallage",
+    "pos": "noun",
+    "def": "Giving a describing word to the wrong thing on purpose.",
+    "ex": "\"A sleepless night\" is hypallage: it was the person, not the night, who did not sleep.",
+    "say": "hy-PAL-uh-jee",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "anastrophe",
+    "pos": "noun",
+    "def": "Putting words in an unusual order.",
+    "ex": "\"Into the dark forest went she\" shows anastrophe.",
+    "say": "uh-NAS-truh-fee",
+    "note": "From Greek for turning back.",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tmesis",
+    "pos": "noun",
+    "def": "Putting a word in the middle of another word.",
+    "ex": "\"Abso-blooming-lutely\" is tmesis.",
+    "say": "TMEE-sis",
+    "note": "From Greek for cutting.",
+    "themes": [
+     "words",
+     "fun"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aposiopesis",
+    "pos": "noun",
+    "def": "Suddenly breaking off in the middle of a sentence.",
+    "ex": "\"If you touch that cake, I'll ...\" is aposiopesis.",
+    "say": "ap-uh-sy-uh-PEE-sis",
+    "note": "From Greek for falling silent.",
+    "themes": [
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "anacoluthon",
+    "pos": "noun",
+    "def": "A sentence that starts in one way and goes on in another.",
+    "ex": "\"The thing about my uncle is, well, have you seen his boat?\" is an anacoluthon.",
+    "say": "an-uh-kuh-LOO-thon",
+    "note": "From Greek for not following.",
+    "themes": [
+     "talking",
+     "grammar"
+    ],
+    "g": 9
+   },
+   {
+    "w": "apophasis",
+    "pos": "noun",
+    "def": "Mentioning a thing by saying that you will not mention it.",
+    "ex": "\"I won't say a word about your burnt toast\" is apophasis.",
+    "say": "uh-POF-uh-sis",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "hypophora",
+    "pos": "noun",
+    "def": "Asking a question and answering it yourself.",
+    "ex": "\"What do we want? A longer recess!\" is hypophora.",
+    "say": "hy-POF-uh-ruh",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 8
+   },
+   {
+    "w": "procatalepsis",
+    "pos": "noun",
+    "def": "Answering an objection (a reason against you) before anyone can make it.",
+    "ex": "\"You will say it costs too much; it costs less than a coffee\" is procatalepsis.",
+    "say": "proh-kat-uh-LEP-sis",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 10
+   },
+   {
+    "w": "aporia",
+    "pos": "noun",
+    "def": "Real or pretended doubt about what to say or think.",
+    "ex": "\"Where shall I begin? How can I choose?\" is aporia.",
+    "say": "uh-POR-ee-uh",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 10
+   },
+   {
+    "w": "epanorthosis",
+    "pos": "noun",
+    "def": "Correcting yourself on purpose to make a stronger point.",
+    "ex": "\"It was a good meal, no, a feast\" is epanorthosis.",
+    "say": "ep-uh-nor-THOH-sis",
+    "note": "From Greek for setting straight.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "accismus",
+    "pos": "noun",
+    "def": "Pretending not to want something that you want very much.",
+    "ex": "\"Oh, I couldn't take the last cookie,\" she said, and her accismus fooled nobody.",
+    "say": "ak-SIZ-mus",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "adynaton",
+    "pos": "noun",
+    "def": "An exaggeration so great that it is impossible.",
+    "ex": "\"When pigs fly\" is an adynaton.",
+    "say": "uh-DIN-uh-ton",
+    "note": "From Greek for impossible.",
+    "themes": [
+     "persuading",
+     "fun"
+    ],
+    "g": 7
+   },
+   {
+    "w": "auxesis",
+    "pos": "noun",
+    "def": "Making something sound greater than it is.",
+    "ex": "\"I'm bleeding to death!\" for a scratch is auxesis.",
+    "say": "awg-ZEE-sis",
+    "note": "From Greek for growth.",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "meiosis",
+    "pos": "noun",
+    "def": "Making something sound smaller or less important than it is.",
+    "ex": "Calling the ocean \"the pond\" is meiosis.",
+    "say": "my-OH-sis",
+    "note": "From Greek for making less. In biology the same word names a way in which cells divide.",
+    "themes": [
+     "contrast"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tapinosis",
+    "pos": "noun",
+    "def": "Making something great seem small by giving it a humble name.",
+    "ex": "Calling the Rocky Mountains \"those bumps\" is tapinosis.",
+    "say": "tap-ih-NOH-sis",
+    "note": "From Greek tapeinos, low.",
+    "themes": [
+     "contrast",
+     "fun"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bathos",
+    "pos": "noun",
+    "def": "A sudden drop from the grand to the silly.",
+    "ex": "\"He lost his crown, his kingdom and his left mitten\" ends in bathos.",
+    "say": "BAY-thos",
+    "note": "From Greek for depth.",
+    "themes": [
+     "contrast",
+     "fun"
+    ],
+    "g": 9
+   },
+   {
+    "w": "charientism",
+    "pos": "noun",
+    "def": "Hiding an insult in a friendly joke.",
+    "ex": "\"I've never met anyone so gifted at resting\" is a charientism.",
+    "say": "KAIR-ee-en-tiz-um",
+    "note": "",
+    "themes": [
+     "talking",
+     "fun"
+    ],
+    "g": 9
+   },
+   {
+    "w": "antiphrasis",
+    "pos": "noun",
+    "def": "Using a word to mean its opposite.",
+    "ex": "Calling a giant \"Tiny\" is antiphrasis.",
+    "say": "an-TIF-ruh-sis",
+    "note": "",
+    "themes": [
+     "contrast"
+    ],
+    "g": 9
+   },
+   {
+    "w": "antonomasia",
+    "pos": "noun",
+    "def": "Using a title instead of a name, or a famous name for a type of person.",
+    "ex": "\"He's no Einstein\" is antonomasia.",
+    "say": "an-tuh-nuh-MAY-zhuh",
+    "note": "",
+    "themes": [
+     "names"
+    ],
+    "g": 9
+   },
+   {
+    "w": "anthimeria",
+    "pos": "noun",
+    "def": "Using one kind of word as if it were another, such as a noun (a naming word) as a verb.",
+    "ex": "\"Don't 'but Mom' me!\" is anthimeria.",
+    "say": "an-thih-MEER-ee-uh",
+    "note": "",
+    "themes": [
+     "words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hysteron proteron",
+    "pos": "noun",
+    "def": "Putting first what should come last.",
+    "ex": "\"Put on your boots and socks\" is a hysteron proteron.",
+    "say": "HIS-tuh-ron PROT-uh-ron",
+    "note": "From Greek for the later first.",
+    "themes": [
+     "words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "catachresis",
+    "pos": "noun",
+    "def": "A strange or wrong use of a word, by mistake or for effect.",
+    "ex": "\"I can hear the smell of toast\" is a catachresis.",
+    "say": "kat-uh-KREE-sis",
+    "note": "From Greek for misuse.",
+    "themes": [
+     "words",
+     "comparing"
+    ],
+    "g": 10
+   },
+   {
+    "w": "dysphemism",
+    "pos": "noun",
+    "def": "A harsh word used in place of a neutral or kind one; the opposite of a euphemism.",
+    "ex": "\"Rust bucket\" is a dysphemism for \"old car\".",
+    "say": "DIS-fuh-miz-um",
+    "note": "",
+    "themes": [
+     "sayings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "homeoteleuton",
+    "pos": "noun",
+    "def": "Using words with the same ending close together.",
+    "ex": "\"Quickly, quietly and politely\" is a homeoteleuton.",
+    "say": "hoh-mee-oh-tuh-LOO-ton",
+    "note": "From Greek for same ending.",
+    "themes": [
+     "sound"
+    ],
+    "g": 9
+   },
+   {
+    "w": "ekphrasis",
+    "pos": "noun",
+    "def": "A vivid description in words of a work of art.",
+    "ex": "Her poem about the painted storm is an ekphrasis: \"Grey waves climb the frame\".",
+    "say": "EK-fruh-sis",
+    "note": "From Greek for describing.",
+    "themes": [
+     "stories",
+     "art"
+    ],
+    "g": 10
+   },
+   {
+    "w": "enthymeme",
+    "pos": "noun",
+    "def": "An argument with one step left out because everyone can guess it.",
+    "ex": "\"He's a cat, so he hates baths\" is an enthymeme.",
+    "say": "EN-thih-meem",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 10
+   },
+   {
+    "w": "kairos",
+    "pos": "noun",
+    "def": "The right moment to speak or act.",
+    "ex": "She waited until Dad had eaten his pie, and then asked: that is kairos.",
+    "say": "KY-ross",
+    "note": "",
+    "themes": [
+     "persuading",
+     "time"
+    ],
+    "g": 9
+   },
+   {
+    "w": "stichomythia",
+    "pos": "noun",
+    "def": "Quick talk in a play in which two people answer each other line by line.",
+    "ex": "\"You lie.\" \"I don't.\" \"You do.\" \"Prove it.\" This is stichomythia.",
+    "say": "stik-uh-MITH-ee-uh",
+    "note": "",
+    "themes": [
+     "talking",
+     "stories"
+    ],
+    "g": 10
+   },
+   {
+    "w": "exordium",
+    "pos": "noun",
+    "def": "The opening of a speech or essay.",
+    "ex": "\"Friends, I will be brief,\" began his exordium, and he was not.",
+    "say": "eg-ZOR-dee-um",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "peroration",
+    "pos": "noun",
+    "def": "The last part of a speech, in which the speaker sums up and stirs the crowd.",
+    "ex": "\"And so I ask you: if not now, when?\" made a fine peroration.",
+    "say": "pair-uh-RAY-shun",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "encomium",
+    "pos": "noun",
+    "def": "A speech or piece of writing full of high praise.",
+    "ex": "\"No finer dog ever fetched a slipper,\" said the encomium to old Rex.",
+    "say": "en-KOH-mee-um",
+    "note": "",
+    "themes": [
+     "persuading"
+    ],
+    "g": 9
+   },
+   {
+    "w": "philippic",
+    "pos": "noun",
+    "def": "A bitter speech of attack.",
+    "ex": "Her philippic against the new parking rules began, \"Fellow sufferers!\"",
+    "say": "fih-LIP-ik",
+    "note": "Named after the speeches of Demosthenes, a Greek, against King Philip of Macedon.",
+    "themes": [
+     "persuading",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "bdelygmia",
+    "pos": "noun",
+    "def": "A long, heated list of insults.",
+    "ex": "\"You soggy, grey, foul-smelling sock!\" he told the fish pie, in a fine bdelygmia.",
+    "say": "deh-LIG-mee-uh",
+    "note": "",
+    "themes": [
+     "persuading",
+     "fun"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shibboleth",
+    "pos": "noun",
+    "def": "A word, saying or custom that shows who belongs to a group and who does not.",
+    "ex": "How you say \"Newfoundland\" is a shibboleth: people from there stress the end.",
+    "say": "SHIB-uh-leth",
+    "note": "",
+    "themes": [
+     "words",
+     "people"
+    ],
+    "g": 10
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Wikipedia (word games, rhetorical devices)"
+ ],
+ "notes": "New collection, 27 December 2026. The Phrontistery glossary of rhetorical devices was used for ideas only and its definitions were not used; 52 of its about 160 headwords are here (less than a third). Rare words were looked up in Wiktionary and in Webster 1913 or Wikipedia; charientism, hink pink and crash blossom in Wiktionary only. Everyday words were not looked up."
+}

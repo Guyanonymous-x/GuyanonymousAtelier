@@ -1,0 +1,3492 @@
+{
+ "id": "books-writing-and-language",
+ "title": "Books, Writing and Language",
+ "shelf": "C",
+ "inspiredBy": "our own (a few of the rare words are also in the Phrontistery word list)",
+ "intro": "From your first picture book to a monk's calfskin pages, people have found a thousand ways to keep words. Here are the parts of a book, letters and marks, kinds of stories and poems, words about words, and the lost tools of writers: quills, wax tablets, powder for wet ink and a wooden lesson board.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "book",
+    "pos": "noun",
+    "def": "Pages with words or pictures held together inside a cover.",
+    "ex": "Dad read me a book about a lost bear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "page",
+    "pos": "noun",
+    "def": "One side of a sheet of paper in a book.",
+    "ex": "Turn the page to see what happens next.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cover",
+    "pos": "noun",
+    "def": "The outside of a book, front and back.",
+    "ex": "The cover shows a red fox in the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "picture book",
+    "pos": "noun",
+    "def": "A book that tells its story with big pictures and a few words.",
+    "ex": "We looked at a picture book about trucks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "story",
+    "pos": "noun",
+    "def": "Something you tell or read about what happened to someone, real or made up.",
+    "ex": "Grandma told us a story about a talking goose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "once upon a time",
+    "pos": "phrase",
+    "def": "Words that begin many fairy tales; they mean long ago.",
+    "ex": "Once upon a time there was a frog who wanted to fly.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "letter",
+    "pos": "noun",
+    "def": "One of the signs we use to write words, such as A, B or C.",
+    "ex": "The first letter of my name is M.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "alphabet",
+    "pos": "noun",
+    "def": "All the letters from A to Z.",
+    "ex": "We sing the alphabet every morning.",
+    "say": "AL-fuh-bet",
+    "note": "From alpha and beta, the first two Greek letters.",
+    "themes": [
+     "writing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "word",
+    "pos": "noun",
+    "def": "A group of letters or sounds that means something.",
+    "ex": "The first word my baby sister said was \"ball\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pencil",
+    "pos": "noun",
+    "def": "A thin wooden stick with a dark core for writing and drawing.",
+    "ex": "I wrote with a pencil so that I could rub out my mistakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "paper",
+    "pos": "noun",
+    "def": "Thin sheets you write, draw or paint on.",
+    "ex": "Fold the paper in half to make a card.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "read",
+    "pos": "verb",
+    "def": "To look at words and know what they say.",
+    "ex": "My brother can read the street signs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "write",
+    "pos": "verb",
+    "def": "To make letters and words with a pencil, a pen or keys.",
+    "ex": "I can write my own name.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scribble",
+    "pos": "noun",
+    "def": "Quick, messy lines that make no real letters or picture.",
+    "ex": "The baby made a purple scribble on the wall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "library",
+    "pos": "noun",
+    "def": "A room or building full of books to borrow.",
+    "ex": "We took five books home from the library.",
+    "say": "LY-brair-ee",
+    "note": "",
+    "themes": [
+     "books",
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bookmark",
+    "pos": "noun",
+    "def": "A strip of paper or cloth that keeps your place in a book.",
+    "ex": "She made a bookmark out of a ribbon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pop-up book",
+    "pos": "noun",
+    "def": "A book with paper pictures that stand up when you open it.",
+    "ex": "A paper castle stood up in the pop-up book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rhyme",
+    "pos": "noun",
+    "def": "Words that end with the same sound, such as cat and hat.",
+    "ex": "\"Moon\" and \"spoon\" make a rhyme.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nursery rhyme",
+    "pos": "noun",
+    "def": "A short, old poem or song for little children.",
+    "ex": "Her favourite nursery rhyme is about a cow that jumps over the moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 0
+   },
+   {
+    "w": "fairy tale",
+    "pos": "noun",
+    "def": "An old story with magic in it, and often a witch, a giant or a talking animal.",
+    "ex": "In the fairy tale, a kiss turns the frog into a prince.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "librarian",
+    "pos": "noun",
+    "def": "A person who looks after a library and helps people find books.",
+    "ex": "The librarian found me three books about owls.",
+    "say": "ly-BRAIR-ee-un",
+    "note": "",
+    "themes": [
+     "books",
+     "jobs"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bookworm",
+    "pos": "noun",
+    "def": "Someone who loves to read.",
+    "ex": "My cousin is a bookworm who reads at breakfast, on the bus and in bed.",
+    "say": "",
+    "note": "Real bookworms are insects that eat paper and glue.",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "author",
+    "pos": "noun",
+    "def": "The person who wrote a book.",
+    "ex": "The author came to our school and read to us.",
+    "say": "AW-thur",
+    "note": "",
+    "themes": [
+     "books",
+     "jobs"
+    ],
+    "g": 1
+   },
+   {
+    "w": "title",
+    "pos": "noun",
+    "def": "The name of a book, a story, a song or a film.",
+    "ex": "The title is printed in gold on the front.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "pen",
+    "pos": "noun",
+    "def": "A tool for writing with ink.",
+    "ex": "Sign the card with a blue pen.",
+    "say": "",
+    "note": "From the Latin word penna, a feather: the first pens were cut from feathers.",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ink",
+    "pos": "noun",
+    "def": "Coloured liquid for writing or printing.",
+    "ex": "The ink in my pen ran out in the middle of a word.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "print",
+    "pos": "verb",
+    "def": "To write with separate letters that do not join; also, to put words on paper with a machine.",
+    "ex": "Please print your name at the top of the page.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "capital letter",
+    "pos": "noun",
+    "def": "A big letter, such as A, B or C, used to begin a sentence or a name.",
+    "ex": "Canada starts with a capital letter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sentence",
+    "pos": "noun",
+    "def": "A group of words that tells or asks something and makes sense by itself.",
+    "ex": "\"The dog is wet\" is a short sentence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 1
+   },
+   {
+    "w": "period",
+    "pos": "noun",
+    "def": "The dot that ends a sentence.",
+    "ex": "Put a period after the last word.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 1
+   },
+   {
+    "w": "question mark",
+    "pos": "noun",
+    "def": "The mark ? at the end of a question.",
+    "ex": "\"Where is my hat?\" ends with a question mark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 1
+   },
+   {
+    "w": "spell",
+    "pos": "verb",
+    "def": "To say or write the letters of a word in the right order.",
+    "ex": "Can you spell \"butterfly\"?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 1
+   },
+   {
+    "w": "poem",
+    "pos": "noun",
+    "def": "A piece of writing in short lines, often with a beat or a rhyme.",
+    "ex": "I learned a poem about rain by heart.",
+    "say": "POH-um",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 1
+   },
+   {
+    "w": "comic book",
+    "pos": "noun",
+    "def": "A thin book that tells a story in rows of pictures with words in bubbles.",
+    "ex": "The hero of this comic book is a flying moose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "speech bubble",
+    "pos": "noun",
+    "def": "The round shape in a comic that holds what someone says.",
+    "ex": "The cat's speech bubble said \"Feed me!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "spine",
+    "pos": "noun",
+    "def": "The back edge of a book, where the title is printed.",
+    "ex": "I read the title on the spine without taking the book off the shelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dog-ear",
+    "pos": "noun",
+    "def": "A folded-down corner of a page.",
+    "ex": "Use a bookmark, please, not a dog-ear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "illustrator",
+    "pos": "noun",
+    "def": "A person who makes the pictures for a book.",
+    "ex": "The illustrator painted every leaf with a tiny brush.",
+    "say": "IL-uh-stray-tur",
+    "note": "",
+    "themes": [
+     "books",
+     "jobs",
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "chapter",
+    "pos": "noun",
+    "def": "One of the parts that a long book is divided into.",
+    "ex": "We read one chapter each night before bed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 2
+   },
+   {
+    "w": "diary",
+    "pos": "noun",
+    "def": "A book in which you write what you did, thought and felt each day.",
+    "ex": "She wrote about the storm in her diary.",
+    "say": "DY-uh-ree",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "vowel",
+    "pos": "noun",
+    "def": "One of the letters a, e, i, o, u, and sometimes y.",
+    "ex": "The word \"cat\" has one vowel, the letter a.",
+    "say": "VOW-ul",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 2
+   },
+   {
+    "w": "consonant",
+    "pos": "noun",
+    "def": "Any letter that is not a vowel (a, e, i, o or u), such as b, k or t.",
+    "ex": "The word \"zoo\" begins with the consonant z.",
+    "say": "KON-suh-nunt",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 2
+   },
+   {
+    "w": "rebus",
+    "pos": "noun",
+    "def": "A puzzle in which pictures and letters stand for words.",
+    "ex": "A picture of an eye and a picture of a can is a rebus for \"I can\".",
+    "say": "REE-bus",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dictionary",
+    "pos": "noun",
+    "def": "A book that lists words in ABC order and tells what they mean.",
+    "ex": "I looked up \"gizzard\" in the dictionary.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "language"
+    ],
+    "g": 2
+   },
+   {
+    "w": "atlas",
+    "pos": "noun",
+    "def": "A book of maps.",
+    "ex": "We found Nunavut in the atlas.",
+    "say": "AT-lus",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 2
+   },
+   {
+    "w": "exclamation mark",
+    "pos": "noun",
+    "def": "The mark ! that shows a shout, a surprise or a strong feeling.",
+    "ex": "\"Look out!\" needs an exclamation mark.",
+    "say": "ek-skluh-MAY-shun mark",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bookmobile",
+    "pos": "noun",
+    "def": "A bus or van that is a small library on wheels.",
+    "ex": "The bookmobile stops in our village on Tuesdays.",
+    "say": "BOOK-moh-beel",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 2
+   },
+   {
+    "w": "the end",
+    "pos": "phrase",
+    "def": "The words that close a story.",
+    "ex": "\"They all went home for soup. The end,\" read the teacher.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "name",
+    "pos": "noun",
+    "def": "The word that people call you by.",
+    "ex": "I can write my name on my drawing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crayon",
+    "pos": "noun",
+    "def": "A stick of coloured wax for drawing.",
+    "ex": "He drew the sun with a yellow crayon.",
+    "say": "KRAY-on",
+    "note": "",
+    "themes": [
+     "writing",
+     "art"
+    ],
+    "g": 0
+   },
+   {
+    "w": "draw",
+    "pos": "verb",
+    "def": "To make a picture with a pencil, a pen or a crayon.",
+    "ex": "Draw a cat beside the word \"cat\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "writing"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bookshelf",
+    "pos": "noun",
+    "def": "A shelf or a set of shelves for books.",
+    "ex": "Put the atlas on the bottom bookshelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "board book",
+    "pos": "noun",
+    "def": "A small book with thick, stiff pages that babies can hold and even chew.",
+    "ex": "The baby chewed the corner of her board book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 0
+   },
+   {
+    "w": "postcard",
+    "pos": "noun",
+    "def": "A small card with a picture on one side and room for a message on the other.",
+    "ex": "Aunt Rosa sent us a postcard from Mexico.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "message",
+    "pos": "noun",
+    "def": "Words that you send or leave for someone.",
+    "ex": "Mom left a message on the fridge: \"Back at five.\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 1
+   },
+   {
+    "w": "notebook",
+    "pos": "noun",
+    "def": "A book of empty pages to write in.",
+    "ex": "The detective wrote every clue in a notebook.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "riddle",
+    "pos": "noun",
+    "def": "A question with a tricky answer that you have to guess.",
+    "ex": "Here is a riddle: what has hands but cannot clap? A clock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 2
+   },
+   {
+    "w": "headline",
+    "pos": "noun",
+    "def": "The big words at the top of a news story.",
+    "ex": "The headline said \"Bear Walks into Bakery\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "noun",
+    "pos": "noun",
+    "def": "A word that names a person, a place, a thing or an idea.",
+    "ex": "In \"The goat ate my hat\", the word \"goat\" is a noun.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 2
+   },
+   {
+    "w": "verb",
+    "pos": "noun",
+    "def": "A word for doing or being, such as run, think or is.",
+    "ex": "In \"Frogs jump\", the verb is \"jump\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 2
+   },
+   {
+    "w": "adjective",
+    "pos": "noun",
+    "def": "A word that tells more about a person or thing, such as red, tall or funny.",
+    "ex": "In \"a muddy boot\", the adjective is \"muddy\".",
+    "say": "AJ-ik-tiv",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 3
+   },
+   {
+    "w": "adverb",
+    "pos": "noun",
+    "def": "A word that tells how, when, where or how much, such as slowly, soon or very.",
+    "ex": "In \"She sang loudly\", the adverb is \"loudly\".",
+    "say": "AD-vurb",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pronoun",
+    "pos": "noun",
+    "def": "A short word used in place of a noun (a naming word), such as he, she, it or they.",
+    "ex": "In \"Ali lost his boot and found it\", the pronoun \"it\" stands for the boot.",
+    "say": "PROH-nown",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 3
+   },
+   {
+    "w": "comma",
+    "pos": "noun",
+    "def": "The mark , that shows a small pause or separates the things in a list.",
+    "ex": "In \"eggs, milk and jam\", the comma comes after \"eggs\".",
+    "say": "KOM-uh",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 3
+   },
+   {
+    "w": "apostrophe",
+    "pos": "noun",
+    "def": "The mark ' that shows missing letters or tells who owns something.",
+    "ex": "The apostrophe in \"don't\" stands for a missing o.",
+    "say": "uh-POS-truh-fee",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quotation marks",
+    "pos": "noun",
+    "def": "The pair of marks around the exact words that somebody said.",
+    "ex": "Put quotation marks around what the pirate shouted: \"Land ahead!\"",
+    "say": "kwoh-TAY-shun marks",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 3
+   },
+   {
+    "w": "syllable",
+    "pos": "noun",
+    "def": "A beat in a word.",
+    "ex": "\"Banana\" has three beats, so it has one more syllable than \"apple\".",
+    "say": "SIL-uh-bul",
+    "note": "From Greek for held together: letters that are said together.",
+    "themes": [
+     "language"
+    ],
+    "g": 3
+   },
+   {
+    "w": "synonym",
+    "pos": "noun",
+    "def": "A word that means the same, or almost the same, as another word.",
+    "ex": "\"Quick\" is a synonym of \"fast\".",
+    "say": "SIN-uh-nim",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 2
+   },
+   {
+    "w": "antonym",
+    "pos": "noun",
+    "def": "A word that means the opposite of another word.",
+    "ex": "\"Hot\" is the antonym of \"cold\".",
+    "say": "AN-tuh-nim",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 2
+   },
+   {
+    "w": "homophone",
+    "pos": "noun",
+    "def": "A word that sounds like another word but is spelled another way and means something else.",
+    "ex": "\"Flour\" is a homophone of \"flower\".",
+    "say": "HOM-uh-fone",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 3
+   },
+   {
+    "w": "prefix",
+    "pos": "noun",
+    "def": "A small part added to the front of a word to change its meaning.",
+    "ex": "The prefix \"un\" turns \"happy\" into \"unhappy\".",
+    "say": "PREE-fiks",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 3
+   },
+   {
+    "w": "suffix",
+    "pos": "noun",
+    "def": "A small part added to the end of a word, such as -ful, -less or -er.",
+    "ex": "The suffix \"less\" turns \"hope\" into \"hopeless\".",
+    "say": "SUF-iks",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paragraph",
+    "pos": "noun",
+    "def": "A group of sentences about one idea.",
+    "ex": "Start a new paragraph when you start a new idea.",
+    "say": "PAIR-uh-graf",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 2
+   },
+   {
+    "w": "limerick",
+    "pos": "noun",
+    "def": "A funny five-line poem with a bouncy rhythm.",
+    "ex": "Sam wrote a limerick about a young lady from Gander who danced with a goose.",
+    "say": "LIM-er-ik",
+    "note": "Probably named after Limerick in Ireland, but no one is sure why.",
+    "themes": [
+     "poems"
+    ],
+    "g": 3
+   },
+   {
+    "w": "haiku",
+    "pos": "noun",
+    "def": "A short poem from Japan in three lines, often about nature and the seasons.",
+    "ex": "Her haiku was about one frog and one splash.",
+    "say": "HY-koo",
+    "note": "In English, a haiku is often written with five, seven and five syllables (beats).",
+    "themes": [
+     "poems"
+    ],
+    "g": 3
+   },
+   {
+    "w": "acrostic",
+    "pos": "noun",
+    "def": "A poem in which the first letters of the lines spell a word.",
+    "ex": "The first letters of my acrostic spell SNOW.",
+    "say": "uh-KROS-tik",
+    "note": "",
+    "themes": [
+     "poems",
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fable",
+    "pos": "noun",
+    "def": "A short story, often about animals, that teaches a lesson.",
+    "ex": "In the fable, the slow tortoise beats the hare because he never stops.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "folk tale",
+    "pos": "noun",
+    "def": "An old story that people told aloud for many years before anyone wrote it down.",
+    "ex": "Grandpa knows a folk tale about a fisherman who caught the moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "legend",
+    "pos": "noun",
+    "def": "A very old story that some people believe is partly true.",
+    "ex": "The legend says a king still sleeps under the hill.",
+    "say": "LEJ-und",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tall tale",
+    "pos": "noun",
+    "def": "A funny story full of things too big or too strange to be true.",
+    "ex": "Uncle Joe told a tall tale about a trout as long as a school bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "biography",
+    "pos": "noun",
+    "def": "The true story of a person's life, written by someone else.",
+    "ex": "I read a biography of the runner Terry Fox.",
+    "say": "by-OG-ruh-fee",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "autobiography",
+    "pos": "noun",
+    "def": "The story of your own life, written by you.",
+    "ex": "The astronaut told about her childhood in her autobiography.",
+    "say": "aw-toh-by-OG-ruh-fee",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "glossary",
+    "pos": "noun",
+    "def": "A list at the back of a book that explains hard words.",
+    "ex": "The glossary told me what a glacier is.",
+    "say": "GLOS-uh-ree",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "table of contents",
+    "pos": "noun",
+    "def": "The list at the front of a book that shows its chapters and their pages.",
+    "ex": "The table of contents says that \"Sharks\" begins on page 12.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "paperback",
+    "pos": "noun",
+    "def": "A book with a soft paper cover.",
+    "ex": "She packed a light paperback for the train.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "dust jacket",
+    "pos": "noun",
+    "def": "A loose paper cover folded around a hardcover book.",
+    "ex": "The dust jacket was torn, but the book under it looked new.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cursive",
+    "pos": "noun",
+    "def": "Handwriting in which the letters are joined together.",
+    "ex": "Grandma writes her letters in cursive.",
+    "say": "KUR-siv",
+    "note": "From Latin currere, to run, because the pen runs along without lifting.",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "calligraphy",
+    "pos": "noun",
+    "def": "Beautiful, decorative handwriting.",
+    "ex": "The names on the wedding cards were done in calligraphy.",
+    "say": "kuh-LIG-ruh-fee",
+    "note": "From Greek kallos, beauty.",
+    "themes": [
+     "writing",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "braille",
+    "pos": "noun",
+    "def": "Raised dots that people who are blind read with their fingertips.",
+    "ex": "The elevator buttons are marked in braille.",
+    "say": "BRAYL",
+    "note": "Named after Louis Braille of France, who was blind. He worked it out as a boy of about fifteen, in the 1820s.",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "quill",
+    "pos": "noun",
+    "def": "A pen made from a large feather.",
+    "ex": "The clerk dipped his quill in the ink and wrote on.",
+    "say": "KWIL",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "typewriter",
+    "pos": "noun",
+    "def": "A machine with keys that prints letters on paper.",
+    "ex": "The typewriter went clack, clack, ding.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "machines"
+    ],
+    "g": 3
+   },
+   {
+    "w": "character",
+    "pos": "noun",
+    "def": "A person or animal in a story.",
+    "ex": "My favourite character is the grumpy badger.",
+    "say": "KAIR-uk-tur",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sequel",
+    "pos": "noun",
+    "def": "A book or film that goes on with an earlier story.",
+    "ex": "At the end the dragon opened one eye, so there must be a sequel.",
+    "say": "SEE-kwul",
+    "note": "",
+    "themes": [
+     "books",
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "index",
+    "pos": "noun",
+    "def": "The list at the back of a book that shows on which page to find each topic.",
+    "ex": "Look up \"whales\" in the index.",
+    "say": "",
+    "note": "Latin for pointing finger.",
+    "themes": [
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thesaurus",
+    "pos": "noun",
+    "def": "A book that lists words with nearly the same meaning.",
+    "ex": "The thesaurus gave me ten other words for \"nice\".",
+    "say": "thuh-SOR-us",
+    "note": "From a Greek word for treasure.",
+    "themes": [
+     "books",
+     "language"
+    ],
+    "g": 4
+   },
+   {
+    "w": "myth",
+    "pos": "noun",
+    "def": "A very old story about gods, heroes or how the world began.",
+    "ex": "In the Greek myth, a girl is turned into a spider.",
+    "say": "MITH",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plot",
+    "pos": "noun",
+    "def": "The chain of things that happen in a story.",
+    "ex": "The plot has a stolen map, a storm and a surprise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cliffhanger",
+    "pos": "noun",
+    "def": "An ending that stops at the most exciting moment.",
+    "ex": "The chapter ended with a cliffhanger: the rope began to break.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blurb",
+    "pos": "noun",
+    "def": "The short text on a book's cover that makes you want to read it.",
+    "ex": "The blurb promised pirates, and there was not one in the book.",
+    "say": "",
+    "note": "Made up as a joke by the American writer Gelett Burgess, on a book cover of 1907.",
+    "themes": [
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "edit",
+    "pos": "verb",
+    "def": "To improve a piece of writing by cutting, adding and fixing.",
+    "ex": "I had to edit my story from ten pages to two.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "publish",
+    "pos": "verb",
+    "def": "To print a book or put writing online so that everyone can read it.",
+    "ex": "The class will publish its poems in a little book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "margin",
+    "pos": "noun",
+    "def": "The empty space along the edge of a page.",
+    "ex": "The teacher drew a star in the margin.",
+    "say": "MAR-jin",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "italics",
+    "pos": "noun",
+    "def": "Letters that lean to the right, often used to make a word or title stand out.",
+    "ex": "The name of the ship was printed in italics.",
+    "say": "ih-TAL-iks",
+    "note": "Named after Italy, where a printer first used them about the year 1500.",
+    "themes": [
+     "printing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hyphen",
+    "pos": "noun",
+    "def": "The short line - that joins two words or shows that a word goes on in the next line.",
+    "ex": "\"Merry-go-round\" has more than one hyphen.",
+    "say": "HY-fun",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pseudonym",
+    "pos": "noun",
+    "def": "A made-up name an author uses instead of their real name.",
+    "ex": "Dr. Seuss was a pseudonym; the writer's name was Theodor Geisel.",
+    "say": "SOO-duh-nim",
+    "note": "From Greek pseudes, false.",
+    "themes": [
+     "books",
+     "names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scroll",
+    "pos": "noun",
+    "def": "A long strip of paper or skin with writing on it, kept rolled up.",
+    "ex": "The messenger unrolled the scroll and read it aloud.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "scribe",
+    "pos": "noun",
+    "def": "A person who wrote and copied books and letters by hand, before printing.",
+    "ex": "The scribe copied one page a day by candlelight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "parchment",
+    "pos": "noun",
+    "def": "Animal skin, cleaned, stretched and dried to write on.",
+    "ex": "The old treaty (agreement between nations) was written on parchment.",
+    "say": "PARCH-munt",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hieroglyph",
+    "pos": "noun",
+    "def": "A small picture that stood for a word or sound in ancient Egypt.",
+    "ex": "One hieroglyph looks just like an owl.",
+    "say": "HY-ruh-glif",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rune",
+    "pos": "noun",
+    "def": "A letter of the old alphabets of northern Europe, made of straight lines that were easy to carve.",
+    "ex": "The Viking cut one more rune into the stone.",
+    "say": "ROON",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bilingual",
+    "pos": "adjective",
+    "def": "Able to use two languages; also, written in two languages.",
+    "ex": "The cereal box is bilingual: one side is in English and one is in French.",
+    "say": "by-LING-gwul",
+    "note": "",
+    "themes": [
+     "language",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "printing press",
+    "pos": "noun",
+    "def": "A machine that presses inky letters onto paper to make many copies.",
+    "ex": "Before the printing press, every book was copied by hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "printing",
+     "machines",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "manuscript",
+    "pos": "noun",
+    "def": "A book or paper written by hand; also, an author's text before it is printed.",
+    "ex": "She mailed her manuscript to a publisher in Toronto.",
+    "say": "MAN-yuh-skript",
+    "note": "From Latin for written by hand.",
+    "themes": [
+     "books",
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prologue",
+    "pos": "noun",
+    "def": "A short part that comes before the real beginning of a story or play.",
+    "ex": "The prologue tells us how the ring was lost.",
+    "say": "PROH-log",
+    "note": "",
+    "themes": [
+     "books",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "epilogue",
+    "pos": "noun",
+    "def": "A short part after the end of a story that tells what happened later.",
+    "ex": "In the epilogue, the children have grown up.",
+    "say": "EP-uh-log",
+    "note": "",
+    "themes": [
+     "books",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stanza",
+    "pos": "noun",
+    "def": "A group of lines in a poem, set apart by a space.",
+    "ex": "Each stanza of the poem has four lines.",
+    "say": "STAN-zuh",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ballad",
+    "pos": "noun",
+    "def": "A song or poem that tells a story, often a sad one.",
+    "ex": "The ballad tells of a ship that sank in a storm on the lake.",
+    "say": "BAL-ud",
+    "note": "",
+    "themes": [
+     "poems",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "genre",
+    "pos": "noun",
+    "def": "A kind of book, film or music, such as mystery or fantasy.",
+    "ex": "Mystery is my favourite genre.",
+    "say": "ZHON-ruh",
+    "note": "From the French word for kind or sort.",
+    "themes": [
+     "books"
+    ],
+    "g": 5
+   },
+   {
+    "w": "conjunction",
+    "pos": "noun",
+    "def": "A joining word, such as and, but, or, because.",
+    "ex": "In \"I ran, but I was late\", the conjunction is \"but\".",
+    "say": "kun-JUNGK-shun",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 5
+   },
+   {
+    "w": "preposition",
+    "pos": "noun",
+    "def": "A word that shows where or when a thing is, such as in, under, beside or after.",
+    "ex": "In \"The cat is under the bed\", the preposition is \"under\".",
+    "say": "prep-uh-ZISH-un",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 5
+   },
+   {
+    "w": "colon",
+    "pos": "noun",
+    "def": "The mark : that says \"here it comes\", before a list or an explanation.",
+    "ex": "Put a colon before the list: tent, rope, matches.",
+    "say": "KOH-lun",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 5
+   },
+   {
+    "w": "parenthesis",
+    "pos": "noun",
+    "def": "One of the curved marks ( ) around extra words. Two of them are called parentheses.",
+    "ex": "You opened the first parenthesis, but you forgot to close the second one.",
+    "say": "puh-REN-thuh-sis",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 5
+   },
+   {
+    "w": "slang",
+    "pos": "noun",
+    "def": "Very informal words used by friends or by one group, which often go out of style.",
+    "ex": "\"Groovy\" was slang when my grandfather was young.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 5
+   },
+   {
+    "w": "whodunit",
+    "pos": "noun",
+    "def": "A mystery story in which the reader tries to guess who did the crime.",
+    "ex": "It was a good whodunit: I never suspected the gardener.",
+    "say": "hoo-DUN-it",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bestiary",
+    "pos": "noun",
+    "def": "A book from the Middle Ages (about 500 to 1500) about animals, some real and some imagined.",
+    "ex": "The bestiary shows a unicorn next to an ordinary goat.",
+    "say": "BES-chee-air-ee",
+    "note": "From Latin bestia, beast.",
+    "themes": [
+     "books",
+     "history",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "verse",
+    "pos": "noun",
+    "def": "One part of a song or poem; also, poetry in general.",
+    "ex": "We all know the first verse, but nobody knows the second.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 3
+   },
+   {
+    "w": "encyclopedia",
+    "pos": "noun",
+    "def": "A book, set of books or website with facts about almost everything.",
+    "ex": "I learned about volcanoes in the encyclopedia.",
+    "say": "en-sy-kluh-PEE-dee-uh",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hardcover",
+    "pos": "noun",
+    "def": "A book with stiff boards for a cover.",
+    "ex": "The hardcover cost more, but it lasted for years.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "caption",
+    "pos": "noun",
+    "def": "The words beside or under a picture that tell about it.",
+    "ex": "The caption says that the tiny dog is called Moose.",
+    "say": "KAP-shun",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hero",
+    "pos": "noun",
+    "def": "The main person in a story, often a brave one.",
+    "ex": "The hero of the story is a girl who is afraid of water.",
+    "say": "HEER-oh",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "villain",
+    "pos": "noun",
+    "def": "The bad person in a story.",
+    "ex": "The villain laughed and locked the door.",
+    "say": "VIL-un",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "graphic novel",
+    "pos": "noun",
+    "def": "A book that tells a long story in comic-style pictures and words.",
+    "ex": "I finished the graphic novel in one evening.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "handwriting",
+    "pos": "noun",
+    "def": "The way a person writes by hand.",
+    "ex": "Nobody can read the doctor's handwriting.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spelling bee",
+    "pos": "noun",
+    "def": "A contest in which players spell words aloud and leave when they make a mistake.",
+    "ex": "He won the spelling bee with the word \"rhubarb\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "word games"
+    ],
+    "g": 3
+   },
+   {
+    "w": "setting",
+    "pos": "noun",
+    "def": "The time and place in which a story happens.",
+    "ex": "The setting is a lighthouse in Nova Scotia, a hundred years ago.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "narrator",
+    "pos": "noun",
+    "def": "The person or voice that tells the story.",
+    "ex": "The narrator of this book is a very old horse.",
+    "say": "NAIR-ay-tur",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "draft",
+    "pos": "noun",
+    "def": "A first try at a piece of writing, to be made better later.",
+    "ex": "My first draft had no ending.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "proofread",
+    "pos": "verb",
+    "def": "To read your writing again and fix the mistakes.",
+    "ex": "Always proofread a letter before you mail it.",
+    "say": "",
+    "note": "A proof was a test page made by a printer.",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "contraction",
+    "pos": "noun",
+    "def": "Two words squeezed into one, with a mark where letters are missing.",
+    "ex": "\"Can't\" is a contraction of \"cannot\".",
+    "say": "kun-TRAK-shun",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 4
+   },
+   {
+    "w": "abbreviation",
+    "pos": "noun",
+    "def": "A short form of a word or name.",
+    "ex": "\"Dr.\" is the abbreviation of \"Doctor\".",
+    "say": "uh-bree-vee-AY-shun",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pen pal",
+    "pos": "noun",
+    "def": "A friend you make by writing letters, often in another country.",
+    "ex": "My pen pal in Kenya sent me a stamp with a giraffe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "folklore",
+    "pos": "noun",
+    "def": "The old stories, songs, sayings and beliefs of a group of people.",
+    "ex": "In Irish folklore, a small shoemaker guards a pot of gold.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "almanac",
+    "pos": "noun",
+    "def": "A book printed each year with a calendar, weather, tides and useful facts.",
+    "ex": "The farmer checked the almanac before planting his beans.",
+    "say": "AWL-muh-nak",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trilogy",
+    "pos": "noun",
+    "def": "Three books or films that belong together.",
+    "ex": "I have read two books of the trilogy and cannot wait for the third.",
+    "say": "TRIL-uh-jee",
+    "note": "",
+    "themes": [
+     "books",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "couplet",
+    "pos": "noun",
+    "def": "Two lines of a poem that belong together and usually rhyme.",
+    "ex": "The poem ends with a couplet that rhymes \"light\" and \"night\".",
+    "say": "KUP-lit",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ode",
+    "pos": "noun",
+    "def": "A poem written to praise or speak to someone or something.",
+    "ex": "He wrote an ode to his old running shoes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 5
+   },
+   {
+    "w": "accent",
+    "pos": "noun",
+    "def": "The way people from one place say their words; also, a mark over a letter, as in é.",
+    "ex": "She speaks English with a Scottish accent.",
+    "say": "AK-sent",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 5
+   },
+   {
+    "w": "toponym",
+    "pos": "noun",
+    "def": "A place name.",
+    "ex": "\"Moose Jaw\" is a toponym that makes visitors smile.",
+    "say": "TOP-uh-nim",
+    "note": "From Greek topos, place.",
+    "themes": [
+     "names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "typo",
+    "pos": "noun",
+    "def": "A small mistake in typed or printed words.",
+    "ex": "Because of a typo, the sign said \"Fresh Bred\".",
+    "say": "TY-poh",
+    "note": "Short for typographical error.",
+    "themes": [
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bibliography",
+    "pos": "noun",
+    "def": "A list of the books and other sources used in a piece of writing.",
+    "ex": "Put the website in your bibliography too.",
+    "say": "bib-lee-OG-ruh-fee",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "plagiarism",
+    "pos": "noun",
+    "def": "Passing off someone else's words or ideas as your own.",
+    "ex": "Copying the article without naming its author was plagiarism.",
+    "say": "PLAY-juh-riz-um",
+    "note": "From a Latin word for a kidnapper.",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "copyright",
+    "pos": "noun",
+    "def": "The legal right to decide who may copy, print or sell a work.",
+    "ex": "The author's family still holds the copyright to the book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "law"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quatrain",
+    "pos": "noun",
+    "def": "Four lines of verse that belong together.",
+    "ex": "The song has a quatrain, then a chorus.",
+    "say": "KWOT-rayn",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 6
+   },
+   {
+    "w": "epic",
+    "pos": "noun",
+    "def": "A very long poem or story about heroes and great deeds.",
+    "ex": "The epic follows a king on his ten-year voyage home.",
+    "say": "EP-ik",
+    "note": "",
+    "themes": [
+     "poems",
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tense",
+    "pos": "noun",
+    "def": "The form of a verb (a doing word) that shows whether something is past, present or future.",
+    "ex": "\"I walked\" is in the past tense.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 6
+   },
+   {
+    "w": "clause",
+    "pos": "noun",
+    "def": "A group of words with its own subject and verb (who does it, and what is done).",
+    "ex": "\"When the bell rings\" is a clause, but it is not a whole sentence.",
+    "say": "KLAWZ",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 6
+   },
+   {
+    "w": "monologue",
+    "pos": "noun",
+    "def": "A long speech by one person.",
+    "ex": "The actor stood alone on the stage and gave a monologue.",
+    "say": "MON-uh-log",
+    "note": "",
+    "themes": [
+     "talking",
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "foreshadowing",
+    "pos": "noun",
+    "def": "Small hints of what will happen later in a story.",
+    "ex": "The crack in the ice on page two was foreshadowing.",
+    "say": "for-SHAD-oh-ing",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 6
+   },
+   {
+    "w": "typeface",
+    "pos": "noun",
+    "def": "A set of letters all designed in one style.",
+    "ex": "The menu used a curly typeface that nobody could read.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "printing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "speechwriter",
+    "pos": "noun",
+    "def": "A person who writes speeches for someone else to give.",
+    "ex": "The mayor's speechwriter put in a joke about potholes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "gazetteer",
+    "pos": "noun",
+    "def": "A list or dictionary of place names.",
+    "ex": "The gazetteer lists eleven villages with the same name.",
+    "say": "gaz-uh-TEER",
+    "note": "",
+    "themes": [
+     "books",
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "battledore",
+    "pos": "noun",
+    "def": "A racket for an old game like badminton; also, a child's first alphabet sheet or board.",
+    "ex": "Little Tom learned his ABC from a battledore.",
+    "say": "BAT-ul-dor",
+    "note": "",
+    "themes": [
+     "books",
+     "school",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "octothorpe",
+    "pos": "noun",
+    "def": "The symbol #, also called the number sign or hashtag.",
+    "ex": "Press the octothorpe when you have typed your number.",
+    "say": "OK-tuh-thorp",
+    "note": "The name came from Bell Labs, part of a telephone company, in the 1960s or early 1970s.",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 4
+   },
+   {
+    "w": "primer",
+    "pos": "noun",
+    "def": "A first book for learning to read.",
+    "ex": "The whole village school shared one worn primer.",
+    "say": "PRIM-ur",
+    "note": "",
+    "themes": [
+     "books",
+     "school"
+    ],
+    "g": 5
+   },
+   {
+    "w": "eth",
+    "pos": "noun",
+    "def": "The letter ð, which made the th sound in Old English and is still used in Icelandic.",
+    "ex": "The Icelandic word for \"weather\" has an eth in it: veður.",
+    "say": "EDH",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "logophile",
+    "pos": "noun",
+    "def": "A person who loves words.",
+    "ex": "A logophile reads the dictionary for fun.",
+    "say": "LOG-uh-file",
+    "note": "From Greek logos, word.",
+    "themes": [
+     "language",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sesquipedalian",
+    "pos": "adjective",
+    "def": "Using very long words; or, of a word, very long.",
+    "ex": "His sesquipedalian letter used \"pulchritudinous\" where \"pretty\" would do.",
+    "say": "ses-kwih-puh-DAY-lee-un",
+    "note": "From Latin for a foot and a half long.",
+    "themes": [
+     "language"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fleuron",
+    "pos": "noun",
+    "def": "A small printed ornament shaped like a flower or leaf.",
+    "ex": "The printer set a fleuron between the two poems.",
+    "say": "FLUR-on",
+    "note": "From an Old French word for flower.",
+    "themes": [
+     "printing",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "virgule",
+    "pos": "noun",
+    "def": "An old name for the slash /, once used much like a comma.",
+    "ex": "Medieval scribes (people who copied books) marked a pause with a virgule.",
+    "say": "VUR-gyool",
+    "note": "From Latin for little rod or twig.",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 6
+   },
+   {
+    "w": "scrivener",
+    "pos": "noun",
+    "def": "A person paid to write or copy letters and papers by hand.",
+    "ex": "The scrivener charged a penny a page.",
+    "say": "SKRIV-ih-ner",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 6
+   }
+  ],
+  "expert": [
+   {
+    "w": "etymology",
+    "pos": "noun",
+    "def": "The study of where words come from; also, the history of one word.",
+    "ex": "The etymology of \"window\" is \"wind eye\".",
+    "say": "et-ih-MOL-uh-jee",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 5
+   },
+   {
+    "w": "footnote",
+    "pos": "noun",
+    "def": "A small note at the bottom of a page that explains or adds something.",
+    "ex": "The footnote says where the author found the letter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "preface",
+    "pos": "noun",
+    "def": "An author's own words at the front of a book about why or how it was written.",
+    "ex": "In the preface she thanks her dog.",
+    "say": "PREF-iss",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "memoir",
+    "pos": "noun",
+    "def": "A true book about part of the writer's own life.",
+    "ex": "His memoir tells of one summer as a lighthouse keeper.",
+    "say": "MEM-wahr",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "anthology",
+    "pos": "noun",
+    "def": "A book of poems or stories by different writers.",
+    "ex": "The anthology holds poems from twenty countries.",
+    "say": "an-THOL-uh-jee",
+    "note": "From Greek for a gathering of flowers.",
+    "themes": [
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sonnet",
+    "pos": "noun",
+    "def": "A poem of fourteen lines with a set rhyme pattern, often about love.",
+    "ex": "Shakespeare compared someone to a summer's day in a sonnet.",
+    "say": "SON-it",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 6
+   },
+   {
+    "w": "free verse",
+    "pos": "noun",
+    "def": "Poetry without a regular beat or rhyme.",
+    "ex": "I like free verse because my lines can be any length.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dialect",
+    "pos": "noun",
+    "def": "A form of a language spoken in one region, with its own words and grammar.",
+    "ex": "In the dialect of Newfoundland, a \"scoff\" is a big meal.",
+    "say": "DY-uh-lekt",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jargon",
+    "pos": "noun",
+    "def": "Special words used by people in one job, which are hard for others to follow.",
+    "ex": "The mechanic's jargon meant nothing to me until he pointed at the broken part.",
+    "say": "JAR-gun",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ellipsis",
+    "pos": "noun",
+    "def": "Three dots ... that show a pause or words left out.",
+    "ex": "\"I opened the door and ...\" ends with an ellipsis.",
+    "say": "ih-LIP-sis",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 6
+   },
+   {
+    "w": "semicolon",
+    "pos": "noun",
+    "def": "The mark ; that joins two sentences more gently than a period would.",
+    "ex": "Use a semicolon here: the rain stopped; the birds began to sing.",
+    "say": "SEM-ee-koh-lun",
+    "note": "",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 6
+   },
+   {
+    "w": "prose",
+    "pos": "noun",
+    "def": "Ordinary writing in sentences, not poetry.",
+    "ex": "She writes prose in the morning and poems at night.",
+    "say": "PROHZ",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "serif",
+    "pos": "noun",
+    "def": "A tiny foot or line at the end of a letter's stroke.",
+    "ex": "The capital I in this book has a serif at the top and the bottom.",
+    "say": "SAIR-if",
+    "note": "",
+    "themes": [
+     "printing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "papyrus",
+    "pos": "noun",
+    "def": "A tall water plant, and the writing sheets that ancient Egyptians made from it.",
+    "ex": "The sheet of papyrus was brown and cracked, but the ink was still black.",
+    "say": "puh-PY-rus",
+    "note": "",
+    "themes": [
+     "writing",
+     "history",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cuneiform",
+    "pos": "noun",
+    "def": "The wedge-shaped writing of ancient Mesopotamia (now mostly Iraq), pressed into wet clay.",
+    "ex": "The clay tablet, covered in cuneiform, was a receipt for barley.",
+    "say": "kyoo-NEE-ih-form",
+    "note": "From Latin cuneus, a wedge.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stylus",
+    "pos": "noun",
+    "def": "A pointed stick for writing on wax or clay; today, a pen for a touch screen.",
+    "ex": "The Roman girl smoothed the wax and picked up her stylus.",
+    "say": "STY-lus",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ghostwriter",
+    "pos": "noun",
+    "def": "A person paid to write a book that appears under someone else's name.",
+    "ex": "The hockey star told his stories to a ghostwriter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "protagonist",
+    "pos": "noun",
+    "def": "The main character of a story.",
+    "ex": "The protagonist is a shy boy who can talk to crows.",
+    "say": "proh-TAG-uh-nist",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "loanword",
+    "pos": "noun",
+    "def": "A word that one language takes from another.",
+    "ex": "\"Ketchup\" is a loanword that travelled to English from Asia.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cognate",
+    "pos": "noun",
+    "def": "A word related to a word in another language because both grew from the same older word.",
+    "ex": "English \"night\" is a cognate of German \"Nacht\".",
+    "say": "KOG-nayt",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lexicographer",
+    "pos": "noun",
+    "def": "A person who writes dictionaries.",
+    "ex": "The lexicographer spent a week on the word \"set\".",
+    "say": "lek-sih-KOG-ruh-fur",
+    "note": "",
+    "themes": [
+     "jobs",
+     "language"
+    ],
+    "g": 4
+   },
+   {
+    "w": "polyglot",
+    "pos": "noun",
+    "def": "A person who knows many languages.",
+    "ex": "The hotel clerk is a polyglot who greets guests in nine languages.",
+    "say": "POL-ee-glot",
+    "note": "From Greek for many tongues.",
+    "themes": [
+     "language",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "schwa",
+    "pos": "noun",
+    "def": "The weak \"uh\" sound, the most common vowel sound in English.",
+    "ex": "The first sound in \"about\" is a schwa.",
+    "say": "SHWAH",
+    "note": "",
+    "themes": [
+     "language",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "elegy",
+    "pos": "noun",
+    "def": "A sad poem, often written for someone who has died.",
+    "ex": "The poet read an elegy for her father.",
+    "say": "EL-uh-jee",
+    "note": "",
+    "themes": [
+     "poems"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dystopia",
+    "pos": "noun",
+    "def": "An imagined world in which life is unfair, controlled or frightening.",
+    "ex": "In the novel's dystopia, it is a crime to own a book.",
+    "say": "dis-TOH-pee-uh",
+    "note": "The opposite of utopia, an imagined perfect place.",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "colophon",
+    "pos": "noun",
+    "def": "A note at the end of a book about how it was printed, or the sign of its publisher.",
+    "ex": "The colophon gives the name of the paper and the type.",
+    "say": "KOL-uh-fon",
+    "note": "From Greek for summit or finishing touch.",
+    "themes": [
+     "books",
+     "printing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "frontispiece",
+    "pos": "noun",
+    "def": "A picture that faces the title page of a book.",
+    "ex": "The frontispiece is a portrait of the explorer in a fur hat.",
+    "say": "FRUN-tis-peess",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vellum",
+    "pos": "noun",
+    "def": "Fine writing material made from the skin of a calf.",
+    "ex": "The monks wrote their best books on vellum.",
+    "say": "VEL-um",
+    "note": "From an Old French word for calf; veal is a relative.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "codex",
+    "pos": "noun",
+    "def": "An old handwritten book with pages, not a scroll (one long rolled sheet).",
+    "ex": "A codex was easier to search than a scroll.",
+    "say": "KOH-deks",
+    "note": "",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "scriptorium",
+    "pos": "noun",
+    "def": "A room, often in a monastery (a house of monks), where books were copied by hand.",
+    "ex": "Nobody spoke in the cold scriptorium; you heard only the pens.",
+    "say": "skrip-TOR-ee-um",
+    "note": "",
+    "themes": [
+     "places",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "woodcut",
+    "pos": "noun",
+    "def": "A picture printed from a block of wood in which the white parts are cut away.",
+    "ex": "The woodcut shows a whale as big as an island.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "printing",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dangling modifier",
+    "pos": "noun",
+    "def": "A describing phrase that seems to describe the wrong thing.",
+    "ex": "\"Running for the bus, my hat fell off\" has a dangling modifier: the hat was not running.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gerund",
+    "pos": "noun",
+    "def": "A verb with -ing that is used as a noun (a naming word).",
+    "ex": "In \"Swimming is fun\", the word \"swimming\" is a gerund.",
+    "say": "JAIR-und",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lingua franca",
+    "pos": "noun",
+    "def": "A language that people use together when they do not share a first language.",
+    "ex": "Pilots from every country use English as a lingua franca.",
+    "say": "LING-gwuh FRANG-kuh",
+    "note": "From Italian for Frankish language: a mix once spoken around the Mediterranean.",
+    "themes": [
+     "language"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bowdlerize",
+    "pos": "verb",
+    "def": "To remove the parts of a book thought to be improper.",
+    "ex": "The publisher tried to bowdlerize the old play, and the jokes stopped making sense.",
+    "say": "BOWD-ler-ize",
+    "note": "Named after Thomas Bowdler, who published a \"family\" edition of Shakespeare in 1818.",
+    "themes": [
+     "books",
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "slush pile",
+    "pos": "noun",
+    "def": "The heap of stories sent to a publisher by unknown writers who were not asked.",
+    "ex": "Her famous book was found by chance in the slush pile.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 8
+   },
+   {
+    "w": "idiolect",
+    "pos": "noun",
+    "def": "One person's own way of using a language.",
+    "ex": "\"Splendiferous\" is part of my aunt's idiolect.",
+    "say": "ID-ee-uh-lekt",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bildungsroman",
+    "pos": "noun",
+    "def": "A novel about a young person growing up and finding a place in the world.",
+    "ex": "The book is a bildungsroman: the boy of page one is a doctor at the end.",
+    "say": "BIL-doongs-roh-mahn",
+    "note": "German Bildung means education or forming, and Roman means novel.",
+    "themes": [
+     "books"
+    ],
+    "g": 9
+   },
+   {
+    "w": "roman à clef",
+    "pos": "noun",
+    "def": "A novel about real people under made-up names.",
+    "ex": "Everyone at the palace read the roman à clef and tried to guess who was who.",
+    "say": "roh-mahn ah KLAY",
+    "note": "French for novel with a key.",
+    "themes": [
+     "books"
+    ],
+    "g": 10
+   },
+   {
+    "w": "samizdat",
+    "pos": "noun",
+    "def": "Banned writing copied and passed on in secret, above all in the Soviet Union.",
+    "ex": "She typed the poems at night, five copies at a time, as samizdat.",
+    "say": "SAH-meez-daht",
+    "note": "From Russian for self-publishing.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "antagonist",
+    "pos": "noun",
+    "def": "The person or force that stands against the main character.",
+    "ex": "In that novel the antagonist is not a person but the winter.",
+    "say": "an-TAG-uh-nist",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vernacular",
+    "pos": "noun",
+    "def": "The everyday language of ordinary people in a place.",
+    "ex": "The song was written not in Latin but in the vernacular.",
+    "say": "vur-NAK-yuh-lur",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 7
+   },
+   {
+    "w": "lexicon",
+    "pos": "noun",
+    "def": "All the words of a language, a person or a subject; also, a dictionary.",
+    "ex": "\"Icing\" and \"power play\" belong to the lexicon of hockey.",
+    "say": "LEK-sih-kon",
+    "note": "",
+    "themes": [
+     "language",
+     "books"
+    ],
+    "g": 7
+   },
+   {
+    "w": "linguistics",
+    "pos": "noun",
+    "def": "The scientific study of language.",
+    "ex": "In linguistics, nobody asks whether a word is pretty, only how people use it.",
+    "say": "ling-GWIS-tiks",
+    "note": "",
+    "themes": [
+     "language",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "diphthong",
+    "pos": "noun",
+    "def": "Two vowel sounds that glide together in one syllable (one beat of a word).",
+    "ex": "The \"oi\" in \"coin\" is a diphthong.",
+    "say": "DIF-thong",
+    "note": "",
+    "themes": [
+     "language",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "satire",
+    "pos": "noun",
+    "def": "Writing that makes fun of people or society to show what is wrong.",
+    "ex": "The satire is about a town that elects a pig as mayor.",
+    "say": "SAT-ire",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "parody",
+    "pos": "noun",
+    "def": "A funny imitation of a well-known work or style.",
+    "ex": "We sang a parody of the anthem of a rival school, all about lost socks.",
+    "say": "PAIR-uh-dee",
+    "note": "",
+    "themes": [
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "shorthand",
+    "pos": "noun",
+    "def": "A way of writing very fast with quick signs for sounds and words.",
+    "ex": "The reporter took down the whole speech in shorthand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "novella",
+    "pos": "noun",
+    "def": "A story longer than a short story but shorter than a novel.",
+    "ex": "You can read the novella in one afternoon.",
+    "say": "noh-VEL-uh",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 7
+   },
+   {
+    "w": "epistolary",
+    "pos": "adjective",
+    "def": "Written as a set of letters.",
+    "ex": "In this epistolary novel, two sisters quarrel and make up by mail.",
+    "say": "ih-PIS-tuh-lair-ee",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 8
+   },
+   {
+    "w": "subjunctive",
+    "pos": "noun",
+    "def": "A verb form for wishes and for things that are not real.",
+    "ex": "\"If I were a bird\" uses the subjunctive \"were\".",
+    "say": "sub-JUNGK-tiv",
+    "note": "",
+    "themes": [
+     "grammar"
+    ],
+    "g": 9
+   },
+   {
+    "w": "morpheme",
+    "pos": "noun",
+    "def": "The smallest piece of a word that has a meaning.",
+    "ex": "\"Unhelpful\" is built from \"un\", \"help\" and \"ful\", and each is a morpheme.",
+    "say": "MOR-feem",
+    "note": "",
+    "themes": [
+     "language"
+    ],
+    "g": 8
+   },
+   {
+    "w": "redact",
+    "pos": "verb",
+    "def": "To black out secret or private parts of a text before others see it.",
+    "ex": "They had to redact every name in the letter.",
+    "say": "rih-DAKT",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "epithet",
+    "pos": "noun",
+    "def": "A describing word or phrase attached to a name, or used in place of it.",
+    "ex": "\"The Great\" is the epithet of Alexander the Great.",
+    "say": "EP-ih-thet",
+    "note": "",
+    "themes": [
+     "language",
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "boilerplate",
+    "pos": "noun",
+    "def": "Ready-made text that is used again and again with few changes.",
+    "ex": "The last page of the contract was all boilerplate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "isogloss",
+    "pos": "noun",
+    "def": "A line on a map between places where people say a thing in different ways.",
+    "ex": "East of the isogloss they say \"bucket\"; west of it they say \"pail\".",
+    "say": "EYE-suh-gloss",
+    "note": "",
+    "themes": [
+     "language",
+     "maps"
+    ],
+    "g": 9
+   },
+   {
+    "w": "calque",
+    "pos": "noun",
+    "def": "A phrase copied from another language by translating it piece by piece.",
+    "ex": "\"Flea market\" is probably a calque of the French \"marché aux puces\".",
+    "say": "KALK",
+    "note": "From a French word for a tracing or copy.",
+    "themes": [
+     "language"
+    ],
+    "g": 9
+   },
+   {
+    "w": "picaresque",
+    "pos": "adjective",
+    "def": "Telling the adventures of a likeable rogue (a dishonest but charming person).",
+    "ex": "The picaresque novel follows a penniless cook from town to town.",
+    "say": "pik-uh-RESK",
+    "note": "From Spanish picaro, a rogue.",
+    "themes": [
+     "books"
+    ],
+    "g": 9
+   },
+   {
+    "w": "blackletter",
+    "pos": "noun",
+    "def": "Heavy, pointed letters used in early printed books in Europe.",
+    "ex": "The name of the newspaper is still printed in blackletter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "printing",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "octavo",
+    "pos": "noun",
+    "def": "A book size made by folding each printed sheet three times, which gives eight leaves (sheets).",
+    "ex": "An octavo fits nicely in one hand.",
+    "say": "ok-TAY-voh",
+    "note": "From Latin for eighth.",
+    "themes": [
+     "books",
+     "printing",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bibliopegy",
+    "pos": "noun",
+    "def": "The art of binding books.",
+    "ex": "Gold leaf and red leather show her skill in bibliopegy.",
+    "say": "bib-lee-OP-uh-jee",
+    "note": "",
+    "themes": [
+     "books",
+     "crafts"
+    ],
+    "g": 8
+   },
+   {
+    "w": "orthoepy",
+    "pos": "noun",
+    "def": "The study of the right way to say words.",
+    "ex": "In a lesson on orthoepy we learned to say \"often\" two ways.",
+    "say": "OR-thoh-eh-pee",
+    "note": "",
+    "themes": [
+     "language",
+     "sound"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cacoepy",
+    "pos": "noun",
+    "def": "Bad or wrong pronunciation (the way a word is said).",
+    "ex": "His \"libary\" was a famous bit of cacoepy.",
+    "say": "KAK-oh-eh-pee",
+    "note": "",
+    "themes": [
+     "language",
+     "sound"
+    ],
+    "g": 8
+   },
+   {
+    "w": "incipit",
+    "pos": "noun",
+    "def": "The first words of a text, used as its name when it had no title.",
+    "ex": "The untitled song is listed by its incipit.",
+    "say": "IN-sih-pit",
+    "note": "Latin for it begins.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "tittle",
+    "pos": "noun",
+    "def": "The dot over a lowercase i or j.",
+    "ex": "He draws a tiny heart for the tittle of every i.",
+    "say": "TIT-ul",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hornbook",
+    "pos": "noun",
+    "def": "An old wooden paddle holding a lesson sheet covered with a thin, see-through layer of animal horn.",
+    "ex": "The child held up her hornbook and read out the letters.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "school",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "abecedary",
+    "pos": "noun",
+    "def": "An alphabet book, or the alphabet written out in order.",
+    "ex": "In her abecedary, X is for a xylophone, as always.",
+    "say": "ay-bee-SEE-duh-ree",
+    "note": "From the letters A, B, C, D.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "inkhorn",
+    "pos": "noun",
+    "def": "A small bottle for ink, once made of animal horn.",
+    "ex": "The travelling clerk wore an inkhorn on his belt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "penknife",
+    "pos": "noun",
+    "def": "A small knife that folds up.",
+    "ex": "The clerk took out his penknife and cut a fresh point on his feather.",
+    "say": "",
+    "note": "It was made for cutting feathers into pens.",
+    "themes": [
+     "writing",
+     "tools",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "ampersand",
+    "pos": "noun",
+    "def": "The symbol & meaning and.",
+    "ex": "The sign of the shop reads \"Singh & Daughters\", with a golden ampersand.",
+    "say": "AM-per-sand",
+    "note": "Children once ended the alphabet with \"and, per se, and\" (and, by itself, and). Said fast, it became ampersand.",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pilcrow",
+    "pos": "noun",
+    "def": "The paragraph mark ¶.",
+    "ex": "The monk painted each pilcrow red.",
+    "say": "PIL-kroh",
+    "note": "Probably a worn-down form of the word paragraph.",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 4
+   },
+   {
+    "w": "interrobang",
+    "pos": "noun",
+    "def": "A punctuation mark that joins a question mark and an exclamation mark in one symbol.",
+    "ex": "\"You ate the whole cake?!\" is a good place for an interrobang.",
+    "say": "in-TAIR-uh-bang",
+    "note": "Invented in 1962 by Martin Speckter, who worked in advertising (making ads).",
+    "themes": [
+     "punctuation"
+    ],
+    "g": 3
+   },
+   {
+    "w": "manicule",
+    "pos": "noun",
+    "def": "A little drawn hand with a pointing finger that says \"look here\".",
+    "ex": "A reader long ago drew a manicule beside the best joke in the book.",
+    "say": "MAN-ih-kyool",
+    "note": "From Latin for little hand.",
+    "themes": [
+     "punctuation",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cedilla",
+    "pos": "noun",
+    "def": "The small hook under the letter ç, which gives it an s sound in French.",
+    "ex": "\"Garçon\" is written with a cedilla.",
+    "say": "sih-DIL-uh",
+    "note": "From Spanish for little z: the hook began as a small z.",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "thorn",
+    "pos": "noun",
+    "def": "The Old English letter þ, which made the th sound.",
+    "ex": "In old books, \"the\" could be written with a thorn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bibliosmia",
+    "pos": "noun",
+    "def": "The smell of books, and the pleasure of sniffing it.",
+    "ex": "He opened the old atlas, closed his eyes and enjoyed the bibliosmia.",
+    "say": "bib-lee-OZ-mee-uh",
+    "note": "A new word, made up from Greek parts in 2014.",
+    "themes": [
+     "books",
+     "smell"
+    ],
+    "g": 3
+   },
+   {
+    "w": "librocubicularist",
+    "pos": "noun",
+    "def": "A person who reads in bed.",
+    "ex": "Every librocubicularist needs a good lamp and warm socks.",
+    "say": "ly-broh-kyoo-BIK-yuh-lur-ist",
+    "note": "From Latin liber, book, and cubiculum, bedroom.",
+    "themes": [
+     "books",
+     "people",
+     "bed"
+    ],
+    "g": 3
+   },
+   {
+    "w": "biblioklept",
+    "pos": "noun",
+    "def": "A person who steals books.",
+    "ex": "The biblioklept wore a coat with very deep pockets.",
+    "say": "BIB-lee-uh-klept",
+    "note": "From Greek kleptes, thief.",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bibliophile",
+    "pos": "noun",
+    "def": "A person who loves books.",
+    "ex": "The bibliophile owned nine copies of the same story.",
+    "say": "BIB-lee-uh-file",
+    "note": "From Greek biblion, book.",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bibliopole",
+    "pos": "noun",
+    "def": "An old word for a bookseller, above all one who sells rare books.",
+    "ex": "The bibliopole climbed his ladder and came down with a dusty map book.",
+    "say": "BIB-lee-uh-pohl",
+    "note": "",
+    "themes": [
+     "books",
+     "jobs",
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cacography",
+    "pos": "noun",
+    "def": "Bad handwriting or bad spelling.",
+    "ex": "Such was his cacography that the baker wrote \"Happy Bathday\" on the cake.",
+    "say": "kuh-KOG-ruh-fee",
+    "note": "From Greek kakos, bad.",
+    "themes": [
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pounce",
+    "pos": "noun",
+    "def": "Fine powder shaken over paper so that ink would not spread or stay wet.",
+    "ex": "She shook a little pounce on the wet letter and blew it off.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wax tablet",
+    "pos": "noun",
+    "def": "A small board covered with wax for writing that could be smoothed out and used again.",
+    "ex": "The Roman schoolboy did his sums on a wax tablet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "tools",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "letterlocking",
+    "pos": "noun",
+    "def": "Folding and cutting a letter so that it closes itself, without an envelope.",
+    "ex": "With clever letterlocking, nobody could open the note without tearing it.",
+    "say": "",
+    "note": "The name was made up in 2009 by the paper expert Jana Dambrogio.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foxing",
+    "pos": "noun",
+    "def": "Brown spots that come on old paper.",
+    "ex": "The map was sound, except for some foxing along the edge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chapbook",
+    "pos": "noun",
+    "def": "A small, cheap booklet of stories, songs or poems, once sold in the street.",
+    "ex": "For a penny she bought a chapbook about a giant and a tailor.",
+    "say": "",
+    "note": "Sold by chapmen, an old word for travelling sellers.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "commonplace book",
+    "pos": "noun",
+    "def": "A notebook in which you copy quotations, recipes and ideas you want to keep.",
+    "ex": "Her commonplace book had a cure for hiccups next to a line from a poem.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ogham",
+    "pos": "noun",
+    "def": "An old Irish alphabet of straight strokes cut along the edge of a stone.",
+    "ex": "The name on the standing stone is cut in ogham.",
+    "say": "OH-um",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "boustrophedon",
+    "pos": "noun",
+    "def": "Writing that runs left to right in one line and right to left in the next.",
+    "ex": "The Greek stone is carved in boustrophedon, so your eyes go back and forth.",
+    "say": "boo-struh-FEE-dun",
+    "note": "From Greek for the way an ox turns when it ploughs a field.",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "quire",
+    "pos": "noun",
+    "def": "A set of 24 or 25 sheets of paper; also, folded sheets sewn together to make part of a book.",
+    "ex": "The clerk ordered a quire of his best paper.",
+    "say": "KWIRE",
+    "note": "",
+    "themes": [
+     "books",
+     "paper"
+    ],
+    "g": 5
+   },
+   {
+    "w": "deckle edge",
+    "pos": "noun",
+    "def": "The rough, wavy edge of handmade paper.",
+    "ex": "The deckle edge made the new card look a hundred years old.",
+    "say": "DEK-ul edge",
+    "note": "A deckle is the frame that holds the wet pulp (mashed fibres) when paper is made by hand.",
+    "themes": [
+     "books",
+     "paper"
+    ],
+    "g": 4
+   },
+   {
+    "w": "catchword",
+    "pos": "noun",
+    "def": "In old books, the first word of the next page, printed at the foot of the page before.",
+    "ex": "The catchword helped the binder put the pages in order.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "printing",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "majuscule",
+    "pos": "noun",
+    "def": "A capital letter, above all in old handwriting.",
+    "ex": "The page begins with one huge majuscule, painted blue and gold.",
+    "say": "muh-JUS-kyool",
+    "note": "",
+    "themes": [
+     "writing"
+    ],
+    "g": 4
+   },
+   {
+    "w": "marginalia",
+    "pos": "noun",
+    "def": "Notes and drawings in the margins (the empty edges) of a book.",
+    "ex": "In the marginalia, a snail fights a knight.",
+    "say": "mar-juh-NAY-lee-uh",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 5
+   },
+   {
+    "w": "penny dreadful",
+    "pos": "noun",
+    "def": "A cheap, thrilling story paper about crime and horror, sold in Britain in the 1800s.",
+    "ex": "The errand boy hid a penny dreadful inside his cap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "palimpsest",
+    "pos": "noun",
+    "def": "A page from which old writing was scraped off so that it could be used again.",
+    "ex": "Under the prayers on the palimpsest, scientists found lost Greek mathematics.",
+    "say": "PAL-imp-sest",
+    "note": "From Greek for scraped again.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lacuna",
+    "pos": "noun",
+    "def": "A gap where part of a text is missing.",
+    "ex": "Mice had eaten the corner, which left a lacuna in the king's letter.",
+    "say": "luh-KYOO-nuh",
+    "note": "From Latin for pit or pool; the word lagoon is a relative.",
+    "themes": [
+     "books",
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "uncial",
+    "pos": "noun",
+    "def": "A style of rounded capital letters used in books from about the 300s to the 800s.",
+    "ex": "The oldest page is written in uncial, with a fat, round E.",
+    "say": "UN-shul",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "copperplate",
+    "pos": "noun",
+    "def": "Fine, sloping handwriting with thin and thick strokes, as once engraved (cut) on copper plates.",
+    "ex": "The invitation was written in perfect copperplate.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "writing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "amanuensis",
+    "pos": "noun",
+    "def": "A person who writes down what another person says, or copies out a text.",
+    "ex": "When the poet went blind, his daughter became his amanuensis.",
+    "say": "uh-man-yoo-EN-sis",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "grimoire",
+    "pos": "noun",
+    "def": "A book of magic spells.",
+    "ex": "The wizard in the story keeps his grimoire on a chain.",
+    "say": "grim-WAHR",
+    "note": "From French, where it began as a form of the word for grammar.",
+    "themes": [
+     "books",
+     "magic"
+    ],
+    "g": 7
+   },
+   {
+    "w": "quarto",
+    "pos": "noun",
+    "def": "A book size made by folding each printed sheet twice, which gives four leaves (sheets).",
+    "ex": "Many of Shakespeare's plays were first sold in a small, cheap quarto.",
+    "say": "KWOR-toh",
+    "note": "From Latin for fourth.",
+    "themes": [
+     "books",
+     "printing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "folio",
+    "pos": "noun",
+    "def": "A large book made of sheets folded only once; also, a single leaf of an old book.",
+    "ex": "It took two hands to lift the folio.",
+    "say": "FOH-lee-oh",
+    "note": "From Latin for leaf.",
+    "themes": [
+     "books",
+     "printing",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "incunabulum",
+    "pos": "noun",
+    "def": "A book printed in Europe before 1501, when printing was new.",
+    "ex": "The library keeps its only incunabulum in a cool, dark safe.",
+    "say": "in-kyoo-NAB-yuh-lum",
+    "note": "From Latin for cradle things: the baby days of printing.",
+    "themes": [
+     "books",
+     "printing",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "florilegium",
+    "pos": "noun",
+    "def": "A collection of the best bits from many writers; also, a book of flower pictures.",
+    "ex": "The monk's florilegium held a hundred wise sayings.",
+    "say": "flor-ih-LEE-jee-um",
+    "note": "From Latin for flower gathering.",
+    "themes": [
+     "books",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bibliotaph",
+    "pos": "noun",
+    "def": "A person who hides books away and lets nobody read them.",
+    "ex": "The old bibliotaph kept four thousand books behind a locked door.",
+    "say": "BIB-lee-uh-taf",
+    "note": "From Greek for book and tomb.",
+    "themes": [
+     "books",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dittography",
+    "pos": "noun",
+    "def": "Writing a letter or word twice by mistake.",
+    "ex": "\"The the cat\" is a case of dittography.",
+    "say": "dih-TOG-ruh-fee",
+    "note": "From Greek dittos, double.",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "haplography",
+    "pos": "noun",
+    "def": "Writing once what should be written twice, as in \"mispell\".",
+    "ex": "\"Bookeeper\" with one k is haplography.",
+    "say": "hap-LOG-ruh-fee",
+    "note": "From Greek haplos, single.",
+    "themes": [
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hapax legomenon",
+    "pos": "noun",
+    "def": "A word that is found only once in a book, or in all the writing left in a language.",
+    "ex": "The scholars argued for years over one hapax legomenon in the old poem.",
+    "say": "HAP-aks lih-GOM-uh-non",
+    "note": "From Greek for said once.",
+    "themes": [
+     "language"
+    ],
+    "g": 9
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913, with later additions)",
+  "Merriam-Webster online"
+ ],
+ "notes": "New collection, 27 December 2026. Rare words were looked up in Wiktionary and in Webster 1913 or Merriam-Webster; haplography, bibliosmia, librocubicularist, bildungsroman, letterlocking, manicule and slush pile were found in Wiktionary only. Everyday words were not looked up. The tilde, the asterisk and the braces are left out because the signs may not be printed."
+}

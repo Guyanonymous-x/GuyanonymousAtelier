@@ -1,0 +1,2633 @@
+{
+ "id": "sleep-and-dreams",
+ "title": "Sleep and Dreams",
+ "shelf": "G",
+ "inspiredBy": "our own (a few of the rare words are also in the Phrontistery word list)",
+ "intro": "We sleep for about a third of our lives, and we have words for all of it: the yawn, the blanket, the lullaby, the nap in a hammock, the dream that made no sense. Here are beds old and new, what science knows about sleep, and lovely lost words for being drowsy, dreamy or still in bed at noon.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "sleep",
+    "pos": "verb",
+    "def": "To rest with your eyes closed, not knowing what goes on around you.",
+    "ex": "Bears sleep all winter in their dens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bed",
+    "pos": "noun",
+    "def": "A piece of furniture to sleep on.",
+    "ex": "The cat always takes the middle of my bed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pillow",
+    "pos": "noun",
+    "def": "A soft cushion for your head in bed.",
+    "ex": "I put my tooth under the pillow.",
+    "say": "PIL-oh",
+    "note": "",
+    "themes": [
+     "beds",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "blanket",
+    "pos": "noun",
+    "def": "A warm cover for a bed.",
+    "ex": "Dad pulled the blanket up to my chin.",
+    "say": "BLANG-kit",
+    "note": "",
+    "themes": [
+     "beds",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sheet",
+    "pos": "noun",
+    "def": "A big, thin cloth that covers a bed.",
+    "ex": "Pull the sheet over the mattress and tuck it in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pyjamas",
+    "pos": "noun",
+    "def": "Soft, loose clothes for sleeping in.",
+    "ex": "My pyjamas have rockets on them.",
+    "say": "puh-JAH-muz",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bedtime",
+    "pos": "noun",
+    "def": "The time when you go to bed.",
+    "ex": "Bedtime is right after my bath.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "time"
+    ],
+    "g": 0
+   },
+   {
+    "w": "goodnight",
+    "pos": "interjection",
+    "def": "What you say to someone who is going to bed.",
+    "ex": "\"Goodnight, sleep tight,\" whispered Mom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "greetings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dream",
+    "pos": "noun",
+    "def": "The pictures and stories in your mind while you sleep.",
+    "ex": "In my dream I could fly over the school.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nap",
+    "pos": "noun",
+    "def": "A short sleep in the day.",
+    "ex": "The baby takes a nap after lunch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "yawn",
+    "pos": "noun",
+    "def": "A big, wide breath that you take when you are tired.",
+    "ex": "Her yawn was so big that I saw all her teeth.",
+    "say": "YAWN",
+    "note": "",
+    "themes": [
+     "sleep",
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tired",
+    "pos": "adjective",
+    "def": "Needing rest or sleep.",
+    "ex": "After the hike I was too tired to eat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleepy",
+    "pos": "adjective",
+    "def": "Ready to fall asleep.",
+    "ex": "The sleepy puppy closed one eye, then the other.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "awake",
+    "pos": "adjective",
+    "def": "Not asleep.",
+    "ex": "I was awake before the sun came up.",
+    "say": "uh-WAKE",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wake",
+    "pos": "verb",
+    "def": "To stop sleeping, or to make someone stop sleeping.",
+    "ex": "Please wake me at seven.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "asleep",
+    "pos": "adjective",
+    "def": "Sleeping.",
+    "ex": "Shh, the baby is asleep.",
+    "say": "uh-SLEEP",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "night-light",
+    "pos": "noun",
+    "def": "A small lamp that stays on in a bedroom all night.",
+    "ex": "My night-light is shaped like a moon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "light"
+    ],
+    "g": 0
+   },
+   {
+    "w": "teddy bear",
+    "pos": "noun",
+    "def": "A soft toy bear to hug.",
+    "ex": "I cannot fall asleep without my teddy bear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "toys",
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bedroom",
+    "pos": "noun",
+    "def": "A room for sleeping in.",
+    "ex": "My brother and I share a bedroom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home",
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cuddle",
+    "pos": "verb",
+    "def": "To hold someone close and lovingly.",
+    "ex": "We cuddle under a quilt when it storms.",
+    "say": "KUD-ul",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tuck in",
+    "pos": "verb",
+    "def": "To push the covers snugly around someone in bed.",
+    "ex": "Grandpa comes up to tuck in the twins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "lullaby",
+    "pos": "noun",
+    "def": "A soft song that helps a child fall asleep.",
+    "ex": "She hummed a lullaby until his eyes closed.",
+    "say": "LUL-uh-by",
+    "note": "",
+    "themes": [
+     "sleep",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bedtime story",
+    "pos": "noun",
+    "def": "A story told or read to a child before sleep.",
+    "ex": "One more bedtime story, please!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snore",
+    "pos": "verb",
+    "def": "To breathe with a loud, rough noise while you sleep.",
+    "ex": "Uncle Bob can snore so loudly that the windows shake.",
+    "say": "SNOR",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "snooze",
+    "pos": "verb",
+    "def": "To sleep lightly for a short time.",
+    "ex": "The old dog likes to snooze by the stove.",
+    "say": "SNOOZ",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "doze",
+    "pos": "verb",
+    "def": "To fall into a light sleep, often without meaning to.",
+    "ex": "Passengers doze as the train rocks along.",
+    "say": "DOHZ",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "nightmare",
+    "pos": "noun",
+    "def": "A very scary dream.",
+    "ex": "I had a nightmare about a giant spider, and Mom sat with me until I felt better.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "crib",
+    "pos": "noun",
+    "def": "A baby's bed with high sides.",
+    "ex": "The baby stood up in her crib and called us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "babies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cradle",
+    "pos": "noun",
+    "def": "A small bed for a baby that rocks from side to side.",
+    "ex": "He rocked the cradle with one foot while he read.",
+    "say": "KRAY-dul",
+    "note": "",
+    "themes": [
+     "beds",
+     "babies"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bunk bed",
+    "pos": "noun",
+    "def": "Two beds, one above the other.",
+    "ex": "I sleep on the top of the bunk bed and my sister sleeps below.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sleeping bag",
+    "pos": "noun",
+    "def": "A warm, padded bag to sleep in when you camp.",
+    "ex": "I wriggled into my sleeping bag like a caterpillar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "camping"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mattress",
+    "pos": "noun",
+    "def": "The thick, soft part of a bed that you lie on.",
+    "ex": "The princess felt a pea under her mattress.",
+    "say": "MAT-riss",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "quilt",
+    "pos": "noun",
+    "def": "A warm bed cover with a soft filling, often sewn from many bits of cloth.",
+    "ex": "Grandma made my quilt from our old shirts.",
+    "say": "KWILT",
+    "note": "",
+    "themes": [
+     "beds",
+     "textiles"
+    ],
+    "g": 0
+   },
+   {
+    "w": "alarm clock",
+    "pos": "noun",
+    "def": "A clock that rings or buzzes to wake you.",
+    "ex": "The alarm clock rang at six, and I hid under the pillow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking",
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sleepover",
+    "pos": "noun",
+    "def": "A night spent at a friend's house.",
+    "ex": "At the sleepover nobody slept until midnight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "friends"
+    ],
+    "g": 1
+   },
+   {
+    "w": "sleepyhead",
+    "pos": "noun",
+    "def": "A friendly name for someone who is sleepy or slow to wake up.",
+    "ex": "\"Come on, sleepyhead, the pancakes are ready!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "night owl",
+    "pos": "noun",
+    "def": "A person who likes to stay up late.",
+    "ex": "My sister is a night owl who does her best drawings at midnight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "early bird",
+    "pos": "noun",
+    "def": "A person who gets up or arrives early.",
+    "ex": "The early bird had the whole beach to herself.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "daydream",
+    "pos": "noun",
+    "def": "Pleasant thoughts that carry your mind away while you are awake.",
+    "ex": "I was lost in a daydream about pirates when the teacher called my name.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 2
+   },
+   {
+    "w": "sandman",
+    "pos": "noun",
+    "def": "A man in old tales who puts sand in children's eyes to make them sleep.",
+    "ex": "\"The sandman has been here,\" said Dad, and wiped the corners of my eyes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "stories"
+    ],
+    "g": 0
+   },
+   {
+    "w": "duvet",
+    "pos": "noun",
+    "def": "A thick, soft bed cover filled with feathers or something like them.",
+    "ex": "On cold nights only my nose sticks out of the duvet.",
+    "say": "DOO-vay",
+    "note": "From French for down (the softest feathers).",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "den",
+    "pos": "noun",
+    "def": "A wild animal's home, where it sleeps.",
+    "ex": "The bear cubs were born in the den.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "animals",
+     "sleep"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "slumber",
+    "pos": "noun",
+    "def": "A gentle word for sleep.",
+    "ex": "The whole village lay in slumber under the snow.",
+    "say": "SLUM-bur",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 3
+   },
+   {
+    "w": "drowsy",
+    "pos": "adjective",
+    "def": "Half asleep; heavy with sleep.",
+    "ex": "The warm bus made us drowsy.",
+    "say": "DROW-zee",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "restless",
+    "pos": "adjective",
+    "def": "Not able to lie or sit still.",
+    "ex": "I had a restless night before the big race.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "forty winks",
+    "pos": "noun",
+    "def": "A short nap.",
+    "ex": "Grandpa took forty winks in his chair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "catnap",
+    "pos": "noun",
+    "def": "A short, light sleep.",
+    "ex": "The nurse had a catnap between her two jobs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hit the hay",
+    "pos": "phrase",
+    "def": "To go to bed.",
+    "ex": "It's late, so let's hit the hay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sleep like a log",
+    "pos": "phrase",
+    "def": "To sleep very deeply.",
+    "ex": "After a day of shovelling snow, you sleep like a log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sleep on it",
+    "pos": "phrase",
+    "def": "To wait until the next day before you decide.",
+    "ex": "\"Don't sell the boat tonight,\" said Gran. \"Sleep on it.\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "beauty sleep",
+    "pos": "noun",
+    "def": "A joking name for the sleep you need to look and feel your best.",
+    "ex": "Don't call before nine; I need my beauty sleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "the land of Nod",
+    "pos": "noun",
+    "def": "A playful name for sleep.",
+    "ex": "Two pages into the story, he was off in the land of Nod.",
+    "say": "",
+    "note": "A joke on nodding off. Nod is also the name of a land in the Bible.",
+    "themes": [
+     "sleep",
+     "sayings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sleepwalk",
+    "pos": "verb",
+    "def": "To get up and walk around while you are asleep.",
+    "ex": "My cousin used to sleepwalk, and once he woke up in the pantry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 3
+   },
+   {
+    "w": "oversleep",
+    "pos": "verb",
+    "def": "To wake up later than you meant to.",
+    "ex": "If I oversleep, I miss the school bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hammock",
+    "pos": "noun",
+    "def": "A bed of cloth or net that hangs from two trees or posts.",
+    "ex": "She read all afternoon in a hammock between the pines.",
+    "say": "HAM-uk",
+    "note": "From Spanish hamaca, a word taken from the Taíno people of the Caribbean.",
+    "themes": [
+     "beds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cot",
+    "pos": "noun",
+    "def": "A light, narrow bed that folds up.",
+    "ex": "We set up a cot in the living room for our guest.",
+    "say": "",
+    "note": "In Britain a cot is a baby's crib.",
+    "themes": [
+     "beds",
+     "camping"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bassinet",
+    "pos": "noun",
+    "def": "A small basket-like bed for a new baby.",
+    "ex": "The new baby sleeps in a bassinet beside her parents.",
+    "say": "bass-ih-NET",
+    "note": "",
+    "themes": [
+     "beds",
+     "babies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "four-poster",
+    "pos": "noun",
+    "def": "A bed with a tall post at each corner, often with curtains.",
+    "ex": "In the museum we saw a four-poster with a roof of red velvet.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bedspread",
+    "pos": "noun",
+    "def": "A pretty cover laid over the blankets by day.",
+    "ex": "She smoothed the blue bedspread and set the cushions on top.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "comforter",
+    "pos": "noun",
+    "def": "In Canada and the United States, a thick, warm bed cover.",
+    "ex": "The dog had pulled the comforter onto the floor and was asleep in it.",
+    "say": "KUM-fur-tur",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "headboard",
+    "pos": "noun",
+    "def": "The upright board at the top end of a bed.",
+    "ex": "I leaned my pillow on the headboard and read.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "patchwork",
+    "pos": "noun",
+    "def": "Pieces of different cloth sewn together in a pattern.",
+    "ex": "The patchwork on my bed has bits of everyone's old clothes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles",
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "afghan",
+    "pos": "noun",
+    "def": "A knitted or crocheted blanket.",
+    "ex": "Under the afghan my toes poked through the holes.",
+    "say": "AF-gan",
+    "note": "",
+    "themes": [
+     "beds",
+     "textiles"
+    ],
+    "g": 4
+   },
+   {
+    "w": "futon",
+    "pos": "noun",
+    "def": "A thin mattress from Japan that is laid on the floor, or a sofa that opens into a bed.",
+    "ex": "In the morning they folded the futon and put it in the cupboard.",
+    "say": "FOO-ton",
+    "note": "From Japanese.",
+    "themes": [
+     "beds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nightgown",
+    "pos": "noun",
+    "def": "A long, loose dress to sleep in.",
+    "ex": "Nana came down in her nightgown to see who had knocked.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "sleep"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nightcap",
+    "pos": "noun",
+    "def": "A soft cap once worn in bed to keep the head warm.",
+    "ex": "The old man leaned out of the window in his nightcap.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hot-water bottle",
+    "pos": "noun",
+    "def": "A flat rubber bottle filled with hot water to warm a bed.",
+    "ex": "On frosty nights I hug a hot-water bottle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hibernate",
+    "pos": "verb",
+    "def": "To spend the winter in a deep sleep.",
+    "ex": "Groundhogs hibernate until spring.",
+    "say": "HY-bur-nate",
+    "note": "From Latin for to pass the winter.",
+    "themes": [
+     "animals",
+     "sleep",
+     "winter"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dormouse",
+    "pos": "noun",
+    "def": "A small, furry animal of Europe, Africa and Asia that sleeps through the winter.",
+    "ex": "The dormouse curled up in its nest of leaves until April.",
+    "say": "DOR-mowss",
+    "note": "",
+    "themes": [
+     "animals",
+     "sleep"
+    ],
+    "g": 3
+   },
+   {
+    "w": "siesta",
+    "pos": "noun",
+    "def": "A short sleep in the early afternoon, when it is hot.",
+    "ex": "After lunch the whole town lay down for a siesta.",
+    "say": "see-ES-tuh",
+    "note": "From Latin for the sixth hour, which was noon.",
+    "themes": [
+     "sleep",
+     "Spanish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "recurring dream",
+    "pos": "noun",
+    "def": "A dream that comes back again and again.",
+    "ex": "In my recurring dream I am late for a train made of cheese.",
+    "say": "rih-KUR-ing dreem",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dreamcatcher",
+    "pos": "noun",
+    "def": "A hoop with a web of thread, hung over a bed. It is said to catch bad dreams.",
+    "ex": "Her grandmother showed her how to weave the web of a dreamcatcher.",
+    "say": "",
+    "note": "First made by the Ojibwe people, for their children.",
+    "themes": [
+     "dreams"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sleep mask",
+    "pos": "noun",
+    "def": "A soft band that covers the eyes to keep out light.",
+    "ex": "On the night train she put on a sleep mask and was gone in a minute.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "clothing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "curfew",
+    "pos": "noun",
+    "def": "A time in the evening when you must be home.",
+    "ex": "My brother's curfew is ten o'clock.",
+    "say": "KUR-fyoo",
+    "note": "From Old French for cover the fire: a bell once told people to put out their fires for the night.",
+    "themes": [
+     "night",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bleary",
+    "pos": "adjective",
+    "def": "With eyes that are dull and watery from tiredness.",
+    "ex": "Four bleary campers crawled out of the tent and asked for cocoa.",
+    "say": "BLEER-ee",
+    "note": "",
+    "themes": [
+     "waking",
+     "body"
+    ],
+    "g": 5
+   },
+   {
+    "w": "groggy",
+    "pos": "adjective",
+    "def": "Weak and unsteady, as when you have just woken up.",
+    "ex": "I was so groggy that I put my socks on over my slippers.",
+    "say": "GROG-ee",
+    "note": "",
+    "themes": [
+     "waking",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "insomnia",
+    "pos": "noun",
+    "def": "Trouble falling asleep or staying asleep.",
+    "ex": "Because of her insomnia, Aunt May knows every late-night radio show.",
+    "say": "in-SOM-nee-uh",
+    "note": "From Latin in, not, and somnus, sleep.",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jet lag",
+    "pos": "noun",
+    "def": "The tired, muddled feeling after flying to a place where the clock is different.",
+    "ex": "With jet lag, we were wide awake in Tokyo at three in the morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "travel"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sleep apnea",
+    "pos": "noun",
+    "def": "A health problem in which breathing stops and starts again during sleep.",
+    "ex": "Dad has sleep apnea and wears a mask that keeps the air flowing.",
+    "say": "AP-nee-uh",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rapid eye movement",
+    "pos": "noun",
+    "def": "The part of sleep in which the eyes move quickly and most vivid dreams happen; short form REM.",
+    "ex": "During rapid eye movement the sleeper's eyelids flutter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "deep sleep",
+    "pos": "noun",
+    "def": "The part of sleep from which it is hardest to wake someone.",
+    "ex": "He was in such deep sleep that he missed the thunder.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lucid dream",
+    "pos": "noun",
+    "def": "A dream in which you know that you are dreaming.",
+    "ex": "In a lucid dream I told myself, \"This isn't real, so I can fly.\"",
+    "say": "LOO-sid dreem",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 6
+   },
+   {
+    "w": "night shift",
+    "pos": "noun",
+    "def": "Working hours that run through the night.",
+    "ex": "The baker on the night shift goes to bed when I get up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "night"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bedridden",
+    "pos": "adjective",
+    "def": "Having to stay in bed because of illness or weakness.",
+    "ex": "A kind neighbour read to him every day while he was bedridden.",
+    "say": "BED-rid-un",
+    "note": "",
+    "themes": [
+     "medicine"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dormitory",
+    "pos": "noun",
+    "def": "A large room with many beds, or a building where students sleep.",
+    "ex": "At camp twelve of us slept in one dormitory.",
+    "say": "DOR-mih-tor-ee",
+    "note": "From Latin dormire, to sleep.",
+    "themes": [
+     "places",
+     "sleep"
+    ],
+    "g": 4
+   },
+   {
+    "w": "reverie",
+    "pos": "noun",
+    "def": "A state of being lost in pleasant thoughts.",
+    "ex": "The slam of a door broke her reverie.",
+    "say": "REV-uh-ree",
+    "note": "From French.",
+    "themes": [
+     "dreams"
+    ],
+    "g": 6
+   },
+   {
+    "w": "trundle bed",
+    "pos": "noun",
+    "def": "A low bed on wheels that is stored under a higher one.",
+    "ex": "When cousins came, we rolled out the trundle bed.",
+    "say": "TRUN-dul",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Murphy bed",
+    "pos": "noun",
+    "def": "A bed that folds up into the wall or a cupboard.",
+    "ex": "In the tiny flat the Murphy bed came down at night and the table went away.",
+    "say": "",
+    "note": "Named after William Murphy, an American inventor.",
+    "themes": [
+     "beds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sound asleep",
+    "pos": "adjective",
+    "def": "Sleeping very deeply.",
+    "ex": "By nine the twins were sound asleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dozy",
+    "pos": "adjective",
+    "def": "Sleepy and slow.",
+    "ex": "Dozy cows lay in the shade of the maple.",
+    "say": "DOH-zee",
+    "note": "",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wide-awake",
+    "pos": "adjective",
+    "def": "Fully awake.",
+    "ex": "At midnight the baby was wide-awake and wanted to play.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bedbug",
+    "pos": "noun",
+    "def": "A tiny, flat insect that hides in beds and bites people at night.",
+    "ex": "\"Don't let the bedbugs bite\" is an old rhyme, but nobody likes to find a bedbug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "insects",
+     "beds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tooth fairy",
+    "pos": "noun",
+    "def": "A fairy who takes your lost tooth from under the pillow and leaves a coin.",
+    "ex": "The tooth fairy left me a shiny loonie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "stories",
+     "sleep"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stargaze",
+    "pos": "verb",
+    "def": "To look at the stars.",
+    "ex": "Instead of going to bed, we lay on the dock to stargaze.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "night"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "circadian rhythm",
+    "pos": "noun",
+    "def": "The body's inner clock, which makes us sleepy or awake at certain hours of each day.",
+    "ex": "Bright screens at night can upset your circadian rhythm.",
+    "say": "sur-KAY-dee-un RITH-um",
+    "note": "From Latin circa, about, and dies, day.",
+    "themes": [
+     "sleep",
+     "science",
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "melatonin",
+    "pos": "noun",
+    "def": "A chemical that the body makes in the dark and that helps us feel sleepy.",
+    "ex": "In the evening the brain sends out more melatonin.",
+    "say": "mel-uh-TOH-nin",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science",
+     "body"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sleep cycle",
+    "pos": "noun",
+    "def": "One round of light, deep and dreaming sleep.",
+    "ex": "A sleep cycle in an adult lasts about an hour and a half.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sleep debt",
+    "pos": "noun",
+    "def": "The sleep you have missed and still need.",
+    "ex": "After exam week she paid off her sleep debt with two long mornings.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sleep deprivation",
+    "pos": "noun",
+    "def": "Not getting enough sleep.",
+    "ex": "Sleep deprivation makes drivers slow to react.",
+    "say": "dep-rih-VAY-shun",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sleep inertia",
+    "pos": "noun",
+    "def": "The heavy, slow feeling just after you wake up.",
+    "ex": "Because of sleep inertia, she never answers the phone before her tea.",
+    "say": "ih-NUR-shuh",
+    "note": "",
+    "themes": [
+     "waking",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "chronotype",
+    "pos": "noun",
+    "def": "Your natural pattern of being more awake in the morning or in the evening.",
+    "ex": "His chronotype is \"owl\", and his job starts at five in the morning.",
+    "say": "KRON-uh-type",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "zeitgeber",
+    "pos": "noun",
+    "def": "A signal from outside, such as daylight, that sets the body's inner clock.",
+    "ex": "Morning light is the strongest zeitgeber we have.",
+    "say": "TSYT-gay-bur",
+    "note": "German for time giver.",
+    "themes": [
+     "science",
+     "time"
+    ],
+    "g": 10
+   },
+   {
+    "w": "hypnic jerk",
+    "pos": "noun",
+    "def": "A sudden twitch of the body as you fall asleep.",
+    "ex": "A hypnic jerk woke me just when I dreamed that I had missed a step.",
+    "say": "HIP-nik jurk",
+    "note": "",
+    "themes": [
+     "sleep",
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "false awakening",
+    "pos": "noun",
+    "def": "A dream in which you dream that you have woken up.",
+    "ex": "I got dressed, ate my toast and then woke up: it was a false awakening.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sleep paralysis",
+    "pos": "noun",
+    "def": "Waking up, or falling asleep, and for a short time not being able to move.",
+    "ex": "The doctor told her that sleep paralysis is frightening but passes in a minute or two.",
+    "say": "puh-RAL-uh-sis",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 8
+   },
+   {
+    "w": "night terror",
+    "pos": "noun",
+    "def": "A sudden fright in deep sleep, with screaming, that the sleeper usually forgets.",
+    "ex": "After his night terror, Leo slept on and remembered nothing in the morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bruxism",
+    "pos": "noun",
+    "def": "Grinding the teeth, often during sleep.",
+    "ex": "The dentist saw from his flat back teeth that he had bruxism.",
+    "say": "BRUK-siz-um",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine",
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "somnambulist",
+    "pos": "noun",
+    "def": "A person who walks while asleep.",
+    "ex": "The somnambulist opened the front door, took in the milk and went back to bed.",
+    "say": "som-NAM-byuh-list",
+    "note": "From Latin somnus, sleep, and ambulare, to walk.",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "somniloquy",
+    "pos": "noun",
+    "def": "Talking in one's sleep.",
+    "ex": "In his nightly somniloquy he sells hats to somebody called Pierre.",
+    "say": "som-NIL-uh-kwee",
+    "note": "From Latin somnus, sleep, and loqui, to speak.",
+    "themes": [
+     "sleep",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "parasomnia",
+    "pos": "noun",
+    "def": "Any strange thing that the body does during sleep, such as walking or talking.",
+    "ex": "Sleepwalking is a common parasomnia in children.",
+    "say": "pair-uh-SOM-nee-uh",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 10
+   },
+   {
+    "w": "hypersomnia",
+    "pos": "noun",
+    "def": "Being very sleepy by day, even after enough sleep.",
+    "ex": "Tests showed that hypersomnia, not laziness, kept him in bed.",
+    "say": "hy-pur-SOM-nee-uh",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 9
+   },
+   {
+    "w": "narcolepsy",
+    "pos": "noun",
+    "def": "An illness that makes a person suddenly fall asleep during the day.",
+    "ex": "Because of her narcolepsy she does not drive.",
+    "say": "NAR-kuh-lep-see",
+    "note": "",
+    "themes": [
+     "sleep",
+     "medicine"
+    ],
+    "g": 8
+   },
+   {
+    "w": "insomniac",
+    "pos": "noun",
+    "def": "A person who often cannot sleep.",
+    "ex": "At three in the morning the insomniac was baking bread.",
+    "say": "in-SOM-nee-ak",
+    "note": "",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "soporific",
+    "pos": "adjective",
+    "def": "Making you sleepy.",
+    "ex": "The speaker's soporific voice put the back row to sleep.",
+    "say": "sop-uh-RIF-ik",
+    "note": "From Latin sopor, deep sleep.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 6
+   },
+   {
+    "w": "somnolent",
+    "pos": "adjective",
+    "def": "Sleepy, or making you feel sleepy.",
+    "ex": "It was a somnolent afternoon of bees and long grass.",
+    "say": "SOM-nuh-lunt",
+    "note": "From Latin somnus, sleep.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 6
+   },
+   {
+    "w": "lethargy",
+    "pos": "noun",
+    "def": "A lack of energy, so that you do not want to do anything.",
+    "ex": "The heat wave filled the whole town with lethargy.",
+    "say": "LETH-ur-jee",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "torpor",
+    "pos": "noun",
+    "def": "A state in which an animal's body slows down and cools to save energy.",
+    "ex": "On cold nights a hummingbird goes into torpor until the sun warms it.",
+    "say": "TOR-pur",
+    "note": "",
+    "themes": [
+     "animals",
+     "sleep",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "aestivation",
+    "pos": "noun",
+    "def": "A long summer sleep that some animals use to get through heat and drought (a time without rain).",
+    "ex": "Some desert snails spend months in aestivation.",
+    "say": "es-tih-VAY-shun",
+    "note": "From Latin for summer.",
+    "themes": [
+     "animals",
+     "sleep",
+     "science"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dormant",
+    "pos": "adjective",
+    "def": "Not active now, but able to wake up or grow later.",
+    "ex": "The bulbs lie dormant under the snow.",
+    "say": "DOR-munt",
+    "note": "From Latin dormire, to sleep.",
+    "themes": [
+     "sleep",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "nocturnal",
+    "pos": "adjective",
+    "def": "Active at night.",
+    "ex": "The nocturnal flying squirrel sleeps while we are at school.",
+    "say": "nok-TUR-nul",
+    "note": "",
+    "themes": [
+     "animals",
+     "night"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hypnosis",
+    "pos": "noun",
+    "def": "A relaxed state in which a person pays close attention to someone's voice and follows its suggestions.",
+    "ex": "Under hypnosis he remembered the name of his first teacher.",
+    "say": "hip-NOH-sis",
+    "note": "From Greek hypnos, sleep.",
+    "themes": [
+     "mind",
+     "medicine"
+    ],
+    "g": 5
+   },
+   {
+    "w": "coma",
+    "pos": "noun",
+    "def": "A very deep, long loss of consciousness (being awake and aware) after an injury or illness.",
+    "ex": "He came out of the coma after two weeks and asked for his mother.",
+    "say": "KOH-muh",
+    "note": "From Greek for deep sleep.",
+    "themes": [
+     "medicine"
+    ],
+    "g": 8
+   },
+   {
+    "w": "anesthetic",
+    "pos": "noun",
+    "def": "A medicine that stops you from feeling pain or makes you sleep during an operation.",
+    "ex": "With the anesthetic she slept through the whole operation.",
+    "say": "an-us-THET-ik",
+    "note": "",
+    "themes": [
+     "medicine"
+    ],
+    "g": 7
+   },
+   {
+    "w": "sedative",
+    "pos": "noun",
+    "def": "A medicine that makes a person calm or sleepy.",
+    "ex": "The vet gave the frightened horse a sedative.",
+    "say": "SED-uh-tiv",
+    "note": "",
+    "themes": [
+     "medicine"
+    ],
+    "g": 9
+   },
+   {
+    "w": "valerian",
+    "pos": "noun",
+    "def": "A plant with small, sweet-smelling flowers, whose root was long used in teas for sleep.",
+    "ex": "A jar of dried valerian stood on the herb seller's shelf.",
+    "say": "vuh-LEER-ee-un",
+    "note": "",
+    "themes": [
+     "plants",
+     "sleep"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chamomile",
+    "pos": "noun",
+    "def": "A plant like a small daisy, used to make a mild tea.",
+    "ex": "Grandma drinks a cup of chamomile before bed.",
+    "say": "KAM-uh-mile",
+    "note": "",
+    "themes": [
+     "plants",
+     "sleep"
+    ],
+    "g": 5
+   },
+   {
+    "w": "power nap",
+    "pos": "noun",
+    "def": "A very short nap taken to feel fresh again.",
+    "ex": "A twenty-minute power nap got the pilot ready for her next flight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wakeful",
+    "pos": "adjective",
+    "def": "Not sleeping, or not able to sleep.",
+    "ex": "All night I lay wakeful and listened to the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vigil",
+    "pos": "noun",
+    "def": "A time of staying awake to watch, wait or pray.",
+    "ex": "The family kept a vigil beside the sick boy's bed.",
+    "say": "VIJ-ul",
+    "note": "",
+    "themes": [
+     "waking",
+     "night"
+    ],
+    "g": 7
+   },
+   {
+    "w": "supine",
+    "pos": "adjective",
+    "def": "Lying on your back, face up.",
+    "ex": "He lay supine on the raft and looked at the clouds.",
+    "say": "soo-PINE",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "prone",
+    "pos": "adjective",
+    "def": "Lying on your front, face down.",
+    "ex": "She lay prone on the ice and peered at the fish below.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "recumbent",
+    "pos": "adjective",
+    "def": "Lying down.",
+    "ex": "A recumbent stone lion guards the gate.",
+    "say": "rih-KUM-bunt",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dreamscape",
+    "pos": "noun",
+    "def": "A strange, dreamlike scene.",
+    "ex": "The painting is a dreamscape of melting clocks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "subconscious",
+    "pos": "noun",
+    "def": "The part of the mind that works without our noticing.",
+    "ex": "Perhaps my subconscious solved the puzzle while I slept.",
+    "say": "sub-KON-shus",
+    "note": "",
+    "themes": [
+     "mind",
+     "dreams"
+    ],
+    "g": 8
+   },
+   {
+    "w": "glymphatic system",
+    "pos": "noun",
+    "def": "The way the brain washes out its waste, thought to work best during sleep.",
+    "ex": "The students drew the glymphatic system as a night crew with hoses.",
+    "say": "glim-FAT-ik",
+    "note": "The name was made up by scientists in this century.",
+    "themes": [
+     "science",
+     "sleep",
+     "body"
+    ],
+    "g": 11
+   },
+   {
+    "w": "polysomnography",
+    "pos": "noun",
+    "def": "A test that records brain waves, breathing and movement through a whole night of sleep.",
+    "ex": "For the polysomnography she slept in a clinic with wires on her head.",
+    "say": "pol-ee-som-NOG-ruh-fee",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science",
+     "medicine"
+    ],
+    "g": 11
+   },
+   {
+    "w": "polyphasic sleep",
+    "pos": "noun",
+    "def": "Sleep taken in several short parts instead of one long one.",
+    "ex": "Cats are masters of polyphasic sleep.",
+    "say": "pol-ee-FAY-zik",
+    "note": "",
+    "themes": [
+     "sleep",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Hypnos",
+    "pos": "noun",
+    "def": "The god of sleep in Greek myth.",
+    "ex": "On the old vase, Hypnos has wings.",
+    "say": "HIP-noss",
+    "note": "",
+    "themes": [
+     "myths",
+     "sleep"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Morpheus",
+    "pos": "noun",
+    "def": "The god of dreams in old Roman poems, who takes the shape of people we know.",
+    "ex": "To be \"in the arms of Morpheus\" is to be asleep.",
+    "say": "MOR-fee-us",
+    "note": "From Greek morphe, shape.",
+    "themes": [
+     "myths",
+     "dreams"
+    ],
+    "g": 7
+   },
+   {
+    "w": "opium",
+    "pos": "noun",
+    "def": "A strong, dangerous drug made from the juice of a kind of poppy; it dulls pain and brings sleep.",
+    "ex": "In the 1800s opium ruined the health of many thousands of people.",
+    "say": "OH-pee-um",
+    "note": "",
+    "themes": [
+     "medicine",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "opiate",
+    "pos": "noun",
+    "def": "A medicine or drug made from opium, which dulls pain, brings sleep and can be addictive.",
+    "ex": "The hospital keeps every opiate in a locked cupboard.",
+    "say": "OH-pee-ut",
+    "note": "",
+    "themes": [
+     "medicine"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "narcotic",
+    "pos": "noun",
+    "def": "A drug that dulls pain and brings sleep; in law, any of several banned drugs.",
+    "ex": "The nurse signed for each dose of the narcotic.",
+    "say": "nar-KOT-ik",
+    "note": "From Greek for making numb.",
+    "themes": [
+     "medicine",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pillow talk",
+    "pos": "noun",
+    "def": "Private talk between lovers in bed.",
+    "ex": "The spy in the film learns the secret from pillow talk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "trance",
+    "pos": "noun",
+    "def": "A state between sleeping and waking in which you hardly notice anything around you.",
+    "ex": "She stared at the falling snow as if in a trance.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "mind"
+    ],
+    "g": 7
+   },
+   {
+    "w": "barbiturate",
+    "pos": "noun",
+    "def": "One of a group of strong drugs once widely given to make people sleep.",
+    "ex": "Doctors now rarely order a barbiturate for sleep, because it is easy to take too much.",
+    "say": "bar-BICH-ur-ut",
+    "note": "",
+    "themes": [
+     "medicine",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ],
+  "treasure": [
+   {
+    "w": "slugabed",
+    "pos": "noun",
+    "def": "A lazy person who stays in bed long after it is time to get up.",
+    "ex": "\"Up, slugabed!\" cried the cook. \"The porridge is getting cold.\"",
+    "say": "SLUG-uh-bed",
+    "note": "",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lie-abed",
+    "pos": "noun",
+    "def": "Another old word for someone who lies in bed late.",
+    "ex": "On Sundays even the farmer was a lie-abed.",
+    "say": "LY-uh-bed",
+    "note": "",
+    "themes": [
+     "sleep",
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "land of Cockaigne",
+    "pos": "noun",
+    "def": "An imaginary country of ease in old tales, where nobody works and food walks up to be eaten.",
+    "ex": "In the land of Cockaigne you are paid to sleep.",
+    "say": "kok-AYN",
+    "note": "",
+    "themes": [
+     "sleep",
+     "food",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hushaby",
+    "pos": "interjection",
+    "def": "A soft word to calm a baby to sleep.",
+    "ex": "\"Hushaby, my little one,\" sang the old nurse.",
+    "say": "HUSH-uh-by",
+    "note": "",
+    "themes": [
+     "sleep",
+     "babies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lullay",
+    "pos": "interjection",
+    "def": "An old word sung to a baby to make it sleep.",
+    "ex": "\"Lullay, lullay,\" goes the old song beside the cradle.",
+    "say": "LUL-ay",
+    "note": "",
+    "themes": [
+     "sleep",
+     "babies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "berceuse",
+    "pos": "noun",
+    "def": "A piece of music like a lullaby.",
+    "ex": "The pianist ended with a berceuse, and the whole hall breathed more slowly.",
+    "say": "bair-SUHZ",
+    "note": "From French, a woman who rocks a cradle.",
+    "themes": [
+     "music",
+     "sleep"
+    ],
+    "g": 5
+   },
+   {
+    "w": "counterpane",
+    "pos": "noun",
+    "def": "An old word for a bedspread.",
+    "ex": "The sick child lined up his tin soldiers on the counterpane.",
+    "say": "KOWN-tur-payn",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "coverlet",
+    "pos": "noun",
+    "def": "A light bed cover.",
+    "ex": "She drew the coverlet over the sleeping boy.",
+    "say": "KUV-ur-lit",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "eiderdown",
+    "pos": "noun",
+    "def": "A thick bed cover filled with the soft breast feathers of the eider, a sea duck.",
+    "ex": "They slept under an eiderdown as light as a cloud.",
+    "say": "EYE-dur-down",
+    "note": "",
+    "themes": [
+     "beds",
+     "birds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "feather bed",
+    "pos": "noun",
+    "def": "A mattress stuffed with feathers.",
+    "ex": "You sank into Granny's feather bed and could hardly climb out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bolster",
+    "pos": "noun",
+    "def": "A long, firm pillow that lies across the whole bed.",
+    "ex": "He put a bolster down the middle so that his brother would not kick him.",
+    "say": "BOHL-stur",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 3
+   },
+   {
+    "w": "straw tick",
+    "pos": "noun",
+    "def": "A cloth bag stuffed with straw, used as a mattress.",
+    "ex": "The settlers' children slept on a straw tick that rustled all night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "palliasse",
+    "pos": "noun",
+    "def": "A thin mattress filled with straw.",
+    "ex": "Each soldier was given a blanket and a palliasse.",
+    "say": "pal-ee-ASS",
+    "note": "From French paille, straw.",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "truckle bed",
+    "pos": "noun",
+    "def": "A low bed on small wheels, pushed under a bigger bed by day.",
+    "ex": "The servant pulled out her truckle bed when the lady was asleep.",
+    "say": "TRUK-ul",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "box-bed",
+    "pos": "noun",
+    "def": "A bed built into a cupboard, with doors or curtains to keep out the cold.",
+    "ex": "In the old farmhouse the children shut the doors of the box-bed and told stories in the dark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tester",
+    "pos": "noun",
+    "def": "The roof over a bed with four posts.",
+    "ex": "A spider was working on the tester above the queen's head.",
+    "say": "TES-tur",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "warming pan",
+    "pos": "noun",
+    "def": "A metal pan of hot coals on a long handle, used to warm a bed.",
+    "ex": "The maid slid the warming pan between the icy sheets.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shakedown",
+    "pos": "noun",
+    "def": "A rough bed made up quickly on the floor.",
+    "ex": "\"We're full,\" said the innkeeper, \"but I can give you a shakedown by the fire.\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "beds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "knocker-up",
+    "pos": "noun",
+    "def": "A person once paid to wake workers by tapping on their windows with a long stick.",
+    "ex": "Every morning at five the knocker-up came down the street with her pole.",
+    "say": "NOK-ur UP",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history",
+     "waking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "curtain lecture",
+    "pos": "noun",
+    "def": "A private scolding given by a wife to her husband in bed, behind the bed curtains.",
+    "ex": "After the party he got a curtain lecture about his jokes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "wakerife",
+    "pos": "adjective",
+    "def": "An old Scottish word for wakeful, unable to sleep.",
+    "ex": "The wakerife child counted every bark of the farmer's dog.",
+    "say": "WAYK-rife",
+    "note": "",
+    "themes": [
+     "waking",
+     "Scots"
+    ],
+    "g": 3
+   },
+   {
+    "w": "doss",
+    "pos": "verb",
+    "def": "To sleep in any place that will do.",
+    "ex": "We missed the last bus and had to doss on a bench.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "British"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kip",
+    "pos": "noun",
+    "def": "A short sleep.",
+    "ex": "The lorry driver pulled over for a quick kip.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep",
+     "British"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dover",
+    "pos": "verb",
+    "def": "To doze off, in Scotland.",
+    "ex": "Grandad began to dover in front of the fire.",
+    "say": "DOH-vur",
+    "note": "",
+    "themes": [
+     "sleep",
+     "Scots"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sloom",
+    "pos": "noun",
+    "def": "A light sleep, in old northern English.",
+    "ex": "The shepherd woke from his sloom when the dog barked.",
+    "say": "SLOOM",
+    "note": "A relative of the word slumber.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 1
+   },
+   {
+    "w": "dogsleep",
+    "pos": "noun",
+    "def": "A light sleep that is broken by every small sound; once also a pretended sleep.",
+    "ex": "Sailors in a storm live on dogsleep.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 3
+   },
+   {
+    "w": "drowsihead",
+    "pos": "noun",
+    "def": "An old word for drowsiness.",
+    "ex": "A pleasant drowsihead came over the travellers in the warm inn.",
+    "say": "DROW-zee-hed",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "slumberous",
+    "pos": "adjective",
+    "def": "Sleepy, or bringing sleep.",
+    "ex": "The slumberous sound of the river came through the window.",
+    "say": "SLUM-bur-us",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pandiculation",
+    "pos": "noun",
+    "def": "A good stretch of the whole body, with a yawn, when you are sleepy or just awake.",
+    "ex": "The cat began the day with a long pandiculation.",
+    "say": "pan-dik-yuh-LAY-shun",
+    "note": "",
+    "themes": [
+     "waking",
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "oscitancy",
+    "pos": "noun",
+    "def": "Yawning, or being sleepy.",
+    "ex": "The general oscitancy told the speaker that he had gone on too long.",
+    "say": "OSS-ih-tun-see",
+    "note": "From Latin for to yawn.",
+    "themes": [
+     "sleep",
+     "body"
+    ],
+    "g": 3
+   },
+   {
+    "w": "clinomania",
+    "pos": "noun",
+    "def": "A very strong wish to stay in bed.",
+    "ex": "On dark January mornings the whole family suffers from clinomania.",
+    "say": "kly-noh-MAY-nee-uh",
+    "note": "From Greek for to lean or lie, and madness.",
+    "themes": [
+     "sleep",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dysania",
+    "pos": "noun",
+    "def": "Finding it very hard to get out of bed in the morning.",
+    "ex": "Three alarm clocks were no match for his dysania.",
+    "say": "dih-SAY-nee-uh",
+    "note": "",
+    "themes": [
+     "waking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sweven",
+    "pos": "noun",
+    "def": "A very old word for a dream.",
+    "ex": "The king told his wise men the sweven that had troubled him.",
+    "say": "SWEV-un",
+    "note": "",
+    "themes": [
+     "dreams"
+    ],
+    "g": 1
+   },
+   {
+    "w": "oneiric",
+    "pos": "adjective",
+    "def": "Like a dream, or about dreams.",
+    "ex": "Fog turned the harbour into an oneiric world.",
+    "say": "oh-NY-rik",
+    "note": "From Greek oneiros, dream.",
+    "themes": [
+     "dreams"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oneirology",
+    "pos": "noun",
+    "def": "The study of dreams.",
+    "ex": "For her work in oneirology she wakes people up and asks what they saw.",
+    "say": "oh-ny-ROL-uh-jee",
+    "note": "",
+    "themes": [
+     "dreams",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "oneiromancy",
+    "pos": "noun",
+    "def": "Telling the future from dreams.",
+    "ex": "The queen's expert in oneiromancy said that seven thin cows meant hunger.",
+    "say": "oh-NY-ruh-man-see",
+    "note": "",
+    "themes": [
+     "dreams",
+     "magic",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "oneirocritic",
+    "pos": "noun",
+    "def": "A person who explains what dreams mean.",
+    "ex": "\"A flying fish means a letter,\" said the oneirocritic, and held out his hand for a coin.",
+    "say": "oh-ny-ruh-KRIT-ik",
+    "note": "",
+    "themes": [
+     "dreams",
+     "people",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Baku",
+    "pos": "noun",
+    "def": "A creature in Japanese tales that eats bad dreams.",
+    "ex": "In the story the child calls the Baku three times, and it comes to eat her nightmare.",
+    "say": "BAH-koo",
+    "note": "",
+    "themes": [
+     "dreams",
+     "myths"
+    ],
+    "g": 2
+   },
+   {
+    "w": "mare",
+    "pos": "noun",
+    "def": "In old tales, a spirit that sits on sleepers and gives them bad dreams.",
+    "ex": "People once hung a stone with a hole over the bed to keep off the mare.",
+    "say": "",
+    "note": "This mare, not the horse, is the second part of the word nightmare.",
+    "themes": [
+     "dreams",
+     "myths"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hag-ridden",
+    "pos": "adjective",
+    "def": "Troubled by nightmares, as if a witch rode on you in your sleep.",
+    "ex": "He came to breakfast pale and hag-ridden.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams",
+     "myths"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Old Hag",
+    "pos": "noun",
+    "def": "A Newfoundland name for waking up unable to move, as if a witch sat on your chest.",
+    "ex": "\"I had the Old Hag last night,\" said the fisherman, and drank his tea.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "dreams",
+     "myths",
+     "Canada"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hypnagogic",
+    "pos": "adjective",
+    "def": "Belonging to the drowsy time just before sleep.",
+    "ex": "In a hypnagogic haze she heard someone call her name.",
+    "say": "hip-nuh-GOJ-ik",
+    "note": "From Greek for sleep and leading.",
+    "themes": [
+     "sleep",
+     "mind"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hypnopompic",
+    "pos": "adjective",
+    "def": "Belonging to the misty time just before you are fully awake.",
+    "ex": "A hypnopompic picture of a blue horse stayed for a second and was gone.",
+    "say": "hip-nuh-POM-pik",
+    "note": "From Greek for sleep and sending away.",
+    "themes": [
+     "waking",
+     "mind"
+    ],
+    "g": 8
+   },
+   {
+    "w": "hypnopaedia",
+    "pos": "noun",
+    "def": "Teaching people while they sleep.",
+    "ex": "He tried to learn Greek by hypnopaedia, and woke up knowing only that he was thirsty.",
+    "say": "hip-noh-PEE-dee-uh",
+    "note": "The word is known from the novel Brave New World (1932).",
+    "themes": [
+     "sleep",
+     "school"
+    ],
+    "g": 9
+   },
+   {
+    "w": "lychnobite",
+    "pos": "noun",
+    "def": "A person who works at night and sleeps by day.",
+    "ex": "The baker, a true lychnobite, locks his door at sunrise and goes to bed.",
+    "say": "LIK-noh-bite",
+    "note": "From Greek for lamp and life.",
+    "themes": [
+     "night",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "noctivagant",
+    "pos": "adjective",
+    "def": "Wandering about at night.",
+    "ex": "A noctivagant raccoon had opened every bin in the street.",
+    "say": "nok-TIV-uh-gunt",
+    "note": "From Latin for night and to wander.",
+    "themes": [
+     "night"
+    ],
+    "g": 5
+   },
+   {
+    "w": "antelucan",
+    "pos": "adjective",
+    "def": "Before dawn.",
+    "ex": "The monks gathered in the antelucan dark.",
+    "say": "an-tih-LOO-kun",
+    "note": "From Latin ante, before, and lux, light.",
+    "themes": [
+     "time",
+     "waking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pernoctate",
+    "pos": "verb",
+    "def": "To stay all night, or to stay up all night.",
+    "ex": "Since the bridge was out, they had to pernoctate at the mill.",
+    "say": "PUR-nok-tate",
+    "note": "From Latin per, through, and nox, night.",
+    "themes": [
+     "night"
+    ],
+    "g": 6
+   },
+   {
+    "w": "consopite",
+    "pos": "verb",
+    "def": "To lull to sleep.",
+    "ex": "The hum of the engine seemed to consopite the whole crew.",
+    "say": "KON-soh-pite",
+    "note": "",
+    "themes": [
+     "sleep"
+    ],
+    "g": 4
+   },
+   {
+    "w": "somniferous",
+    "pos": "adjective",
+    "def": "Bringing sleep.",
+    "ex": "Warm milk and a dull book make a somniferous evening.",
+    "say": "som-NIF-ur-us",
+    "note": "From Latin somnus, sleep, and ferre, to bring.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stertorous",
+    "pos": "adjective",
+    "def": "Breathing with a heavy snoring sound.",
+    "ex": "From the next room came the stertorous breathing of the landlord.",
+    "say": "STUR-tur-us",
+    "note": "From Latin stertere, to snore.",
+    "themes": [
+     "sleep",
+     "sound"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rhonchisonant",
+    "pos": "adjective",
+    "def": "Making a snoring noise.",
+    "ex": "The rhonchisonant uncle drove us all out to the porch.",
+    "say": "rong-KIS-uh-nunt",
+    "note": "",
+    "themes": [
+     "sleep",
+     "sound"
+    ],
+    "g": 4
+   },
+   {
+    "w": "obdormition",
+    "pos": "noun",
+    "def": "The numb feeling in an arm or leg that has \"fallen asleep\".",
+    "ex": "After an hour on the hard bench, obdormition had taken both my feet.",
+    "say": "ob-dor-MISH-un",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 4
+   },
+   {
+    "w": "posset",
+    "pos": "noun",
+    "def": "A hot drink of milk curdled (made thick and lumpy) with wine or ale, once taken at bedtime.",
+    "ex": "The doctor of 1650 ordered a posset and a warm bed for her cold.",
+    "say": "POSS-it",
+    "note": "",
+    "themes": [
+     "food",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bedgown",
+    "pos": "noun",
+    "def": "An old word for a nightgown.",
+    "ex": "She ran down the stairs in her bedgown with a candle in her hand.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothing",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dormition",
+    "pos": "noun",
+    "def": "Falling asleep; also, a gentle word for death.",
+    "ex": "The old painting shows the dormition of a saint, with friends around the bed.",
+    "say": "dor-MISH-un",
+    "note": "From Latin dormire, to sleep.",
+    "themes": [
+     "sleep"
+    ],
+    "g": 10
+   },
+   {
+    "w": "laudanum",
+    "pos": "noun",
+    "def": "A mixture of opium and alcohol, once sold as a medicine for pain and sleeplessness.",
+    "ex": "Many people of the 1800s took laudanum without knowing how hard it was to stop.",
+    "say": "LAWD-uh-num",
+    "note": "",
+    "themes": [
+     "medicine",
+     "history"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "incubus",
+    "pos": "noun",
+    "def": "In old belief, a male demon who lay on sleeping women; also, a nightmare or a heavy worry.",
+    "ex": "The preacher of 1600 blamed an incubus for her troubled nights.",
+    "say": "ING-kyuh-bus",
+    "note": "From Latin for to lie upon.",
+    "themes": [
+     "myths",
+     "dreams"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "succubus",
+    "pos": "noun",
+    "def": "In old belief, a female demon who came to sleeping men for sex.",
+    "ex": "The monk wrote that a succubus had come to him in a dream.",
+    "say": "SUK-yuh-bus",
+    "note": "From Latin for to lie under.",
+    "themes": [
+     "myths",
+     "dreams"
+    ],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Wikipedia (sleep science, beds and folklore)"
+ ],
+ "notes": "New collection, 27 December 2026. Every rare word was looked up in Wiktionary and in Webster 1913 or Wikipedia; dover, wakerife, dysania, clinomania and the numb-limb sense of obdormition rest mainly on Wiktionary. Everyday words were not looked up. The medicine words only explain; they give no advice."
+}

@@ -1,0 +1,3079 @@
+{
+ "id": "latin-and-french-phrases",
+ "title": "Borrowed Phrases: Latin, French and More",
+ "shelf": "C",
+ "inspiredBy": "Phrontistery: Latin Adverbs and Prepositions (for the choice of a few words only)",
+ "intro": "English borrows from everybody. You say \"a.m.\" and \"etc.\" in Latin, wish people a good trip in French, sneeze in German and say goodbye in Italian. Here is how to say these borrowed words and phrases, what they mean, and what their parts mean, from bonjour and bravo to mottoes carved in stone.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "bonjour",
+    "pos": "interjection",
+    "def": "Hello, or good day, in French.",
+    "ex": "\"Bonjour!\" said the baker in Quebec City.",
+    "say": "bohn-ZHOOR",
+    "note": "French bon, good, and jour, day.",
+    "themes": [
+     "French",
+     "greetings",
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "merci",
+    "pos": "interjection",
+    "def": "Thank you, in French.",
+    "ex": "I said \"Merci\" when she gave me the cookie.",
+    "say": "mair-SEE",
+    "note": "",
+    "themes": [
+     "French",
+     "greetings",
+     "Canada"
+    ],
+    "g": 0
+   },
+   {
+    "w": "s'il vous plaît",
+    "pos": "phrase",
+    "def": "Please, in French.",
+    "ex": "\"A hot chocolate, s'il vous plaît,\" I said to the waiter.",
+    "say": "seel voo PLEH",
+    "note": "French for if it pleases you.",
+    "themes": [
+     "French",
+     "greetings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bienvenue",
+    "pos": "interjection",
+    "def": "Welcome, in French.",
+    "ex": "The sign at the edge of the village says \"Welcome / Bienvenue\".",
+    "say": "byan-vuh-NOO",
+    "note": "French bien, well, and venue, come.",
+    "themes": [
+     "French",
+     "greetings",
+     "Canada"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hola",
+    "pos": "interjection",
+    "def": "Hello, in Spanish.",
+    "ex": "\"Hola!\" called my friend from Mexico.",
+    "say": "OH-lah",
+    "note": "",
+    "themes": [
+     "Spanish",
+     "greetings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ciao",
+    "pos": "interjection",
+    "def": "Hi or bye, in Italian.",
+    "ex": "\"Ciao!\" she called, and jumped on her bike.",
+    "say": "CHOW",
+    "note": "",
+    "themes": [
+     "Italian",
+     "greetings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "adios",
+    "pos": "interjection",
+    "def": "Goodbye, in Spanish.",
+    "ex": "\"Adios!\" he said, and waved until the train was gone.",
+    "say": "ah-dee-OHSS",
+    "note": "",
+    "themes": [
+     "Spanish",
+     "greetings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "au revoir",
+    "pos": "interjection",
+    "def": "Goodbye until we meet again, in French.",
+    "ex": "We said au revoir to our cousins in Montreal.",
+    "say": "oh ruh-VWAHR",
+    "note": "French for until we see each other again.",
+    "themes": [
+     "French",
+     "greetings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bravo",
+    "pos": "interjection",
+    "def": "Well done!",
+    "ex": "\"Bravo!\" we shouted when the little pianist took a bow.",
+    "say": "BRAH-voh",
+    "note": "From Italian.",
+    "themes": [
+     "Italian",
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "voilà",
+    "pos": "interjection",
+    "def": "Look, there it is!",
+    "ex": "She pulled off the cloth, and voilà: a birthday cake!",
+    "say": "vwah-LAH",
+    "note": "French for see there.",
+    "themes": [
+     "French"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bon appétit",
+    "pos": "phrase",
+    "def": "Enjoy your meal!",
+    "ex": "\"Bon appétit!\" said Grandpa, and we all picked up our forks.",
+    "say": "bohn ap-ay-TEE",
+    "note": "French for good appetite.",
+    "themes": [
+     "French",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bon voyage",
+    "pos": "phrase",
+    "def": "Have a good trip!",
+    "ex": "We waved at the ship and shouted, \"Bon voyage!\"",
+    "say": "bohn voy-AHZH",
+    "note": "French bon, good, and voyage, journey.",
+    "themes": [
+     "French",
+     "travel"
+    ],
+    "g": 2
+   },
+   {
+    "w": "gesundheit",
+    "pos": "interjection",
+    "def": "What you say to someone who has just sneezed.",
+    "ex": "\"Achoo!\" \"Gesundheit!\"",
+    "say": "guh-ZOONT-hite",
+    "note": "German for health.",
+    "themes": [
+     "German",
+     "greetings"
+    ],
+    "g": 1
+   },
+   {
+    "w": "exit",
+    "pos": "noun",
+    "def": "The way out.",
+    "ex": "The red sign over the door says \"Exit\".",
+    "say": "EG-zit",
+    "note": "From Latin for going out.",
+    "themes": [
+     "Latin",
+     "places"
+    ],
+    "g": 0
+   },
+   {
+    "w": "kindergarten",
+    "pos": "noun",
+    "def": "The first year or two of school for young children.",
+    "ex": "In kindergarten we painted with our fingers.",
+    "say": "KIN-dur-gar-tun",
+    "note": "German for children's garden. Friedrich Fröbel of Germany chose the name in 1840.",
+    "themes": [
+     "German",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "a.m.",
+    "pos": "abbreviation",
+    "def": "In the morning, before noon.",
+    "ex": "School starts at 9 a.m.",
+    "say": "ay EM",
+    "note": "Short for Latin ante meridiem, before midday.",
+    "themes": [
+     "Latin",
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "p.m.",
+    "pos": "abbreviation",
+    "def": "After noon, in the afternoon or evening.",
+    "ex": "My bedtime is 8 p.m.",
+    "say": "pee EM",
+    "note": "Short for Latin post meridiem, after midday.",
+    "themes": [
+     "Latin",
+     "time"
+    ],
+    "g": 2
+   },
+   {
+    "w": "encore",
+    "pos": "noun",
+    "def": "An extra song or piece at the end of a show, because the people clapped so much.",
+    "ex": "We clapped and clapped until the band played an encore.",
+    "say": "ON-kor",
+    "note": "French for again.",
+    "themes": [
+     "French",
+     "music"
+    ],
+    "g": 3
+   },
+   {
+    "w": "presto",
+    "pos": "interjection",
+    "def": "A magician's word when something happens as if by magic; in music, very fast.",
+    "ex": "He tapped the hat and, presto, out hopped a rabbit!",
+    "say": "PRES-toh",
+    "note": "Italian for quickly.",
+    "themes": [
+     "Italian",
+     "magic",
+     "music"
+    ],
+    "g": 2
+   },
+   {
+    "w": "pronto",
+    "pos": "adverb",
+    "def": "Right away, quickly.",
+    "ex": "Get your boots on, pronto, or we will miss the bus!",
+    "say": "PRON-toh",
+    "note": "",
+    "themes": [
+     "Spanish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "fiesta",
+    "pos": "noun",
+    "def": "A party or festival in Spain or Latin America.",
+    "ex": "There was music in every street at the fiesta.",
+    "say": "fee-ES-tuh",
+    "note": "",
+    "themes": [
+     "Spanish",
+     "celebrations"
+    ],
+    "g": 2
+   },
+   {
+    "w": "siesta",
+    "pos": "noun",
+    "def": "A short sleep in the early afternoon, when it is hot.",
+    "ex": "The shops close at two for a siesta.",
+    "say": "see-ES-tuh",
+    "note": "From Latin for the sixth hour, which was noon.",
+    "themes": [
+     "Spanish",
+     "sleep"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hocus pocus",
+    "pos": "phrase",
+    "def": "Words that a magician says; also, trickery.",
+    "ex": "\"Hocus pocus!\" said the clown, and the coin was gone.",
+    "say": "HOH-kus POH-kus",
+    "note": "Made to sound like Latin, but nobody is sure where it comes from.",
+    "themes": [
+     "magic"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "et cetera",
+    "pos": "phrase",
+    "def": "And other things like these; short form etc.",
+    "ex": "Bring your tent, sleeping bag, flashlight, et cetera.",
+    "say": "et SET-er-uh",
+    "note": "Latin et, and, and cetera, the other things.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 3
+   },
+   {
+    "w": "versus",
+    "pos": "preposition",
+    "def": "Against; short form vs. or v.",
+    "ex": "Tonight's game is Calgary versus Edmonton.",
+    "say": "VUR-sus",
+    "note": "",
+    "themes": [
+     "Latin",
+     "sports"
+    ],
+    "g": 3
+   },
+   {
+    "w": "eureka",
+    "pos": "interjection",
+    "def": "I've found it!",
+    "ex": "\"Eureka!\" she cried, and held up the missing puzzle piece.",
+    "say": "yoo-REE-kuh",
+    "note": "Greek for I have found it. The story says that Archimedes shouted it in his bath.",
+    "themes": [
+     "Greek",
+     "science"
+    ],
+    "g": 4
+   },
+   {
+    "w": "RSVP",
+    "pos": "abbreviation",
+    "def": "Please answer; written on an invitation.",
+    "ex": "The card says \"RSVP by Friday\", so tell her whether you are coming.",
+    "say": "ar ess vee PEE",
+    "note": "Short for French répondez s'il vous plaît, answer if you please.",
+    "themes": [
+     "French",
+     "celebrations"
+    ],
+    "g": 3
+   },
+   {
+    "w": "P.S.",
+    "pos": "abbreviation",
+    "def": "Letters put before something you add at the end of a letter.",
+    "ex": "Love, Mia. P.S. The hamster is fine.",
+    "say": "pee ESS",
+    "note": "Short for Latin postscriptum, written after.",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 3
+   },
+   {
+    "w": "à la mode",
+    "pos": "phrase",
+    "def": "With ice cream on top; also, in fashion.",
+    "ex": "I'll have the apple pie à la mode, please.",
+    "say": "ah lah MODE",
+    "note": "French for in the fashion.",
+    "themes": [
+     "French",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "papier mâché",
+    "pos": "noun",
+    "def": "A mix of torn paper and paste that dries hard, used to make masks and shapes.",
+    "ex": "We made a papier mâché moose head for the play.",
+    "say": "PAY-per muh-SHAY",
+    "note": "French for chewed paper.",
+    "themes": [
+     "French",
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "comme ci, comme ça",
+    "pos": "phrase",
+    "def": "So-so; not good and not bad.",
+    "ex": "\"How was the film?\" \"Comme ci, comme ça.\"",
+    "say": "kum SEE kum SAH",
+    "note": "French for like this, like that.",
+    "themes": [
+     "French"
+    ],
+    "g": 3
+   },
+   {
+    "w": "déjà vu",
+    "pos": "noun",
+    "def": "The feeling that what is happening now has happened before.",
+    "ex": "I had déjà vu when I walked into a house I had never seen.",
+    "say": "day-zhah VOO",
+    "note": "French for already seen.",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vice versa",
+    "pos": "phrase",
+    "def": "And the other way around.",
+    "ex": "I help her with math and vice versa.",
+    "say": "VY-suh VUR-suh",
+    "note": "Latin for with the position turned.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rendezvous",
+    "pos": "noun",
+    "def": "A meeting at an agreed time and place, or the place itself.",
+    "ex": "Our rendezvous is the big clock at noon.",
+    "say": "RON-day-voo",
+    "note": "French rendez-vous, meaning go to or present yourself.",
+    "themes": [
+     "French"
+    ],
+    "g": 4
+   },
+   {
+    "w": "en route",
+    "pos": "phrase",
+    "def": "On the way.",
+    "ex": "We saw three moose en route to Whitehorse.",
+    "say": "on ROOT",
+    "note": "",
+    "themes": [
+     "French",
+     "travel"
+    ],
+    "g": 4
+   },
+   {
+    "w": "incognito",
+    "pos": "adverb",
+    "def": "With your name or face hidden.",
+    "ex": "The movie star went shopping incognito in a false beard.",
+    "say": "in-kog-NEE-toh",
+    "note": "From Latin for unknown.",
+    "themes": [
+     "Italian"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vamoose",
+    "pos": "verb",
+    "def": "To leave in a hurry.",
+    "ex": "When the skunk came in, we decided to vamoose.",
+    "say": "vuh-MOOSS",
+    "note": "From Spanish vamos, let's go.",
+    "themes": [
+     "Spanish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "smorgasbord",
+    "pos": "noun",
+    "def": "A meal where you choose from many dishes on a long table; also, any wide choice.",
+    "ex": "The library is a smorgasbord of good books.",
+    "say": "SMOR-gus-bord",
+    "note": "From Swedish.",
+    "themes": [
+     "Swedish",
+     "food"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mañana",
+    "pos": "adverb",
+    "def": "Tomorrow, or at some time later.",
+    "ex": "\"I'll clean my room mañana,\" said Luis, as he did every day.",
+    "say": "mun-YAH-nuh",
+    "note": "",
+    "themes": [
+     "Spanish",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cul-de-sac",
+    "pos": "noun",
+    "def": "A street that is closed at one end.",
+    "ex": "We play road hockey in our cul-de-sac because no cars drive through.",
+    "say": "KUL-duh-sak",
+    "note": "French for bottom of the sack.",
+    "themes": [
+     "French",
+     "places"
+    ],
+    "g": 4
+   },
+   {
+    "w": "verbatim",
+    "pos": "adverb",
+    "def": "In exactly the same words.",
+    "ex": "My little sister repeated the joke verbatim, but forgot to laugh.",
+    "say": "vur-BAY-tum",
+    "note": "From Latin verbum, word.",
+    "themes": [
+     "Latin",
+     "words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "circa",
+    "pos": "preposition",
+    "def": "About; used with a date that is not certain.",
+    "ex": "The label says \"Snowshoes, circa 1880\".",
+    "say": "SUR-kuh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "time",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "via",
+    "pos": "preposition",
+    "def": "By way of.",
+    "ex": "We flew to Iqaluit via Ottawa.",
+    "say": "VY-uh",
+    "note": "Latin for road.",
+    "themes": [
+     "Latin",
+     "travel"
+    ],
+    "g": 4
+   },
+   {
+    "w": "per annum",
+    "pos": "adverb",
+    "def": "Each year.",
+    "ex": "The museum has 40,000 visitors per annum.",
+    "say": "per AN-um",
+    "note": "",
+    "themes": [
+     "Latin",
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "alter ego",
+    "pos": "noun",
+    "def": "A second side of a person, or a hidden second identity.",
+    "ex": "By day she sells shoes; her alter ego fights crime in a cape.",
+    "say": "AWL-tur EE-goh",
+    "note": "Latin for other I.",
+    "themes": [
+     "Latin",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "alibi",
+    "pos": "noun",
+    "def": "Proof that you were somewhere else when a thing was done.",
+    "ex": "The cat had an alibi: she was asleep on my bed when the fish vanished.",
+    "say": "AL-uh-by",
+    "note": "Latin for elsewhere.",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ad lib",
+    "pos": "verb",
+    "def": "To make up words or music on the spot.",
+    "ex": "When the actor forgot his line, he had to ad lib.",
+    "say": "ad LIB",
+    "note": "Short for Latin ad libitum, as you please.",
+    "themes": [
+     "Latin",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Homo sapiens",
+    "pos": "noun",
+    "def": "The scientific name for human beings.",
+    "ex": "You, your teacher and your baby cousin all belong to Homo sapiens.",
+    "say": "HOH-moh SAY-pee-enz",
+    "note": "Latin for wise human.",
+    "themes": [
+     "Latin",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "terra firma",
+    "pos": "noun",
+    "def": "Solid ground, after water or air.",
+    "ex": "After two weeks at sea, the sailors were glad to stand on terra firma.",
+    "say": "TAIR-uh FUR-muh",
+    "note": "Latin for firm land.",
+    "themes": [
+     "Latin",
+     "land"
+    ],
+    "g": 5
+   },
+   {
+    "w": "faux pas",
+    "pos": "noun",
+    "def": "A small, embarrassing mistake in front of others.",
+    "ex": "I called the teacher \"Mom\", a faux pas nobody will let me forget.",
+    "say": "foh PAH",
+    "note": "French for false step.",
+    "themes": [
+     "French",
+     "manners"
+    ],
+    "g": 5
+   },
+   {
+    "w": "c'est la vie",
+    "pos": "phrase",
+    "def": "That's life; that is how things go.",
+    "ex": "We missed the bus and it rained. C'est la vie!",
+    "say": "say lah VEE",
+    "note": "",
+    "themes": [
+     "French"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crème de la crème",
+    "pos": "noun",
+    "def": "The very best of a group.",
+    "ex": "These skaters are the crème de la crème of the province.",
+    "say": "KREM duh lah KREM",
+    "note": "French for cream of the cream.",
+    "themes": [
+     "French"
+    ],
+    "g": 5
+   },
+   {
+    "w": "à la carte",
+    "pos": "phrase",
+    "def": "Ordered one dish at a time from the menu, not as a set meal.",
+    "ex": "We ordered à la carte: two soups and one enormous dessert.",
+    "say": "ah lah KART",
+    "note": "French for by the card.",
+    "themes": [
+     "French",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "auld lang syne",
+    "pos": "phrase",
+    "def": "Times long ago; the title of a song sung at New Year.",
+    "ex": "We held hands at midnight and sang about auld lang syne.",
+    "say": "awld lang ZINE",
+    "note": "Scots for old long since. Robert Burns wrote down the words of the song.",
+    "themes": [
+     "Scots",
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ceilidh",
+    "pos": "noun",
+    "def": "A party with fiddle music, dancing and stories in Scotland, Ireland or Cape Breton.",
+    "ex": "At the ceilidh even the priest danced a reel.",
+    "say": "KAY-lee",
+    "note": "From Gaelic, the old language of Scotland and Ireland.",
+    "themes": [
+     "Gaelic",
+     "music",
+     "celebrations",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hygge",
+    "pos": "noun",
+    "def": "A warm, cosy feeling of being comfortable with people you like.",
+    "ex": "Candles, thick socks and soup with friends: that is hygge.",
+    "say": "HOO-guh",
+    "note": "From Danish and Norwegian.",
+    "themes": [
+     "Danish",
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cwtch",
+    "pos": "noun",
+    "def": "A cuddle that makes you feel safe; also, a small cosy corner.",
+    "ex": "Come here and have a cwtch, love; it was only a dream.",
+    "say": "KUUTCH",
+    "note": "From Welsh.",
+    "themes": [
+     "Welsh",
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dépanneur",
+    "pos": "noun",
+    "def": "A corner store in Quebec.",
+    "ex": "Run to the dépanneur for a carton of milk.",
+    "say": "day-pan-UR",
+    "note": "Often shortened to dep.",
+    "themes": [
+     "French",
+     "Canada",
+     "places"
+    ],
+    "g": 3
+   },
+   {
+    "w": "a mari usque ad mare",
+    "pos": "phrase",
+    "def": "From sea to sea: the motto of Canada.",
+    "ex": "The coat of arms of Canada says \"A mari usque ad mare\".",
+    "say": "ah MAR-ee OOS-kway ahd MAR-ay",
+    "note": "Taken from a Latin Bible, Psalm 72.",
+    "themes": [
+     "Latin",
+     "mottoes",
+     "Canada"
+    ],
+    "g": 5
+   },
+   {
+    "w": "je me souviens",
+    "pos": "phrase",
+    "def": "I remember: the motto of Quebec.",
+    "ex": "Cars in Quebec have \"Je me souviens\" on their licence plates.",
+    "say": "zhuh muh soov-YAN",
+    "note": "",
+    "themes": [
+     "French",
+     "mottoes",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "per ardua ad astra",
+    "pos": "phrase",
+    "def": "Through struggle to the stars: the motto of several air forces.",
+    "ex": "The old pilot had \"Per ardua ad astra\" on his ring.",
+    "say": "per AR-doo-uh ad AS-truh",
+    "note": "Once also the motto of the Royal Canadian Air Force.",
+    "themes": [
+     "Latin",
+     "mottoes",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wanderlust",
+    "pos": "noun",
+    "def": "A strong wish to travel and see the world.",
+    "ex": "Every spring wanderlust pulled her back to the road with a map and a tent.",
+    "say": "WON-dur-lust",
+    "note": "",
+    "themes": [
+     "German",
+     "travel",
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "doppelgänger",
+    "pos": "noun",
+    "def": "Someone who looks exactly like another person.",
+    "ex": "I met my doppelgänger at the pool: same hair, same nose, even the same towel.",
+    "say": "DOP-ul-gang-ur",
+    "note": "From German for double-goer.",
+    "themes": [
+     "German",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "poltergeist",
+    "pos": "noun",
+    "def": "A noisy ghost that throws things around.",
+    "ex": "\"It was a poltergeist,\" said Theo, beside the broken jar.",
+    "say": "POHL-tur-gyst",
+    "note": "From German poltern, to make a racket, and Geist, ghost.",
+    "themes": [
+     "German",
+     "ghosts"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kaput",
+    "pos": "adjective",
+    "def": "Broken; not working any more.",
+    "ex": "The toaster is kaput, so we are having cold bread.",
+    "say": "kuh-PUUT",
+    "note": "",
+    "themes": [
+     "German"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bric-a-brac",
+    "pos": "noun",
+    "def": "Small ornaments and odds and ends of little value.",
+    "ex": "Great-Aunt Edna's shelves were full of bric-a-brac: china dogs, shells and thimbles.",
+    "say": "BRIK-uh-brak",
+    "note": "",
+    "themes": [
+     "French",
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tout de suite",
+    "pos": "adverb",
+    "def": "Right away.",
+    "ex": "Wash your hands and come to the table, tout de suite!",
+    "say": "toot SWEET",
+    "note": "",
+    "themes": [
+     "French",
+     "time"
+    ],
+    "g": 4
+   },
+   {
+    "w": "touché",
+    "pos": "interjection",
+    "def": "Good answer; you have scored a point against me.",
+    "ex": "\"You're late.\" \"You're wearing two different shoes.\" \"Touché.\"",
+    "say": "too-SHAY",
+    "note": "French for touched. A fencer says it when the other sword touches.",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bona fide",
+    "pos": "adjective",
+    "def": "Real and honest.",
+    "ex": "This is a bona fide dinosaur tooth, not a plastic one.",
+    "say": "BOH-nuh fide",
+    "note": "Latin for in good faith.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "curriculum vitae",
+    "pos": "noun",
+    "def": "A list of your schooling and jobs, sent when you look for work; short form CV.",
+    "ex": "Her curriculum vitae says she once trained sled dogs.",
+    "say": "kuh-RIK-yuh-lum VEE-ty",
+    "note": "Latin for course of life.",
+    "themes": [
+     "Latin",
+     "jobs"
+    ],
+    "g": 6
+   },
+   {
+    "w": "veto",
+    "pos": "noun",
+    "def": "The power to stop a plan by saying no.",
+    "ex": "Dad has a veto on all plans that include a snake.",
+    "say": "VEE-toh",
+    "note": "Latin for I forbid.",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quorum",
+    "pos": "noun",
+    "def": "The number of members who must be at a meeting before it can decide anything.",
+    "ex": "Only two people came, so the club had no quorum.",
+    "say": "KWOR-um",
+    "note": "From Latin for of whom.",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 7
+   },
+   {
+    "w": "en masse",
+    "pos": "adverb",
+    "def": "All together, in a large group.",
+    "ex": "The geese left the lake en masse.",
+    "say": "on MASS",
+    "note": "",
+    "themes": [
+     "French"
+    ],
+    "g": 5
+   },
+   {
+    "w": "apropos",
+    "pos": "preposition",
+    "def": "About; on the subject of.",
+    "ex": "Apropos lunch, has anyone seen my sandwich?",
+    "say": "ap-ruh-POH",
+    "note": "From French à propos.",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "déjeuner sur l'herbe",
+    "pos": "noun",
+    "def": "A picnic: lunch on the grass.",
+    "ex": "We spread a blanket by the river for a déjeuner sur l'herbe with ants.",
+    "say": "day-zhuh-NAY soor LAIRB",
+    "note": "",
+    "themes": [
+     "French",
+     "food"
+    ],
+    "g": 6
+   },
+   {
+    "w": "craic",
+    "pos": "noun",
+    "def": "Fun and good talk with friends, in Ireland.",
+    "ex": "The food was poor, but the craic was great.",
+    "say": "KRAK",
+    "note": "",
+    "themes": [
+     "Irish",
+     "fun"
+    ],
+    "g": 5
+   },
+   {
+    "w": "memorandum",
+    "pos": "noun",
+    "def": "A short note to the people at work; short form memo.",
+    "ex": "The boss sent a memorandum about the missing mugs.",
+    "say": "mem-uh-RAN-dum",
+    "note": "Latin for a thing to be remembered.",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "au contraire",
+    "pos": "phrase",
+    "def": "On the contrary; no, the opposite.",
+    "ex": "\"You must be tired.\" \"Au contraire, I could dance all night!\"",
+    "say": "oh kon-TRAIR",
+    "note": "",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lagom",
+    "pos": "adjective",
+    "def": "Not too much and not too little: just right.",
+    "ex": "A lagom piece of cake is bigger than a crumb and smaller than a brick.",
+    "say": "LAH-gom",
+    "note": "From Swedish.",
+    "themes": [
+     "Swedish"
+    ],
+    "g": 6
+   }
+  ],
+  "expert": [
+   {
+    "w": "ad hoc",
+    "pos": "adjective",
+    "def": "Made or done for one special purpose, not planned for long.",
+    "ex": "An ad hoc team of neighbours searched for the lost dog.",
+    "say": "ad HOK",
+    "note": "Latin for to this.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "status quo",
+    "pos": "noun",
+    "def": "The way things are now.",
+    "ex": "Some wanted a new park, and some liked the status quo.",
+    "say": "STAY-tus KWOH",
+    "note": "",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 7
+   },
+   {
+    "w": "per capita",
+    "pos": "adverb",
+    "def": "For each person.",
+    "ex": "Canada has more lakes per capita than most countries.",
+    "say": "per KAP-ih-tuh",
+    "note": "Latin for by heads.",
+    "themes": [
+     "Latin",
+     "numbers"
+    ],
+    "g": 7
+   },
+   {
+    "w": "per se",
+    "pos": "adverb",
+    "def": "By itself; in itself.",
+    "ex": "The snow is not dangerous per se; the ice under it is.",
+    "say": "per SAY",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nota bene",
+    "pos": "phrase",
+    "def": "Notice this well; short form NB.",
+    "ex": "Nota bene: the last ferry leaves at six.",
+    "say": "NOH-tuh BEN-ay",
+    "note": "",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "et al.",
+    "pos": "abbreviation",
+    "def": "And others; used for a list of authors.",
+    "ex": "The study is by Singh, Leblanc, et al.",
+    "say": "et AL",
+    "note": "Short for Latin et alii.",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ibid.",
+    "pos": "abbreviation",
+    "def": "In the same book as the one just named; used in footnotes (small notes at the bottom of a page).",
+    "ex": "Footnote 7 says only \"Ibid., page 42\".",
+    "say": "IB-id",
+    "note": "Short for Latin ibidem, in the same place.",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sic",
+    "pos": "adverb",
+    "def": "Written after a mistake in a quotation (someone's exact words) to show that it was there already.",
+    "ex": "The sign said \"Fresh lobster's [sic] sold here\".",
+    "say": "SIK",
+    "note": "Latin for so or thus.",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "quasi",
+    "pos": "adverb",
+    "def": "Almost, but not really.",
+    "ex": "The old barn is a quasi museum, with one plough and a cat.",
+    "say": "KWAH-zee",
+    "note": "Latin for as if.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ergo",
+    "pos": "adverb",
+    "def": "Therefore.",
+    "ex": "The snow is untouched; ergo, nobody has left the house.",
+    "say": "UR-goh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "persuading"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cum laude",
+    "pos": "adverb",
+    "def": "With praise: added to a university degree for very good marks.",
+    "ex": "My cousin graduated cum laude in marine biology.",
+    "say": "kum LOUD-ay",
+    "note": "",
+    "themes": [
+     "Latin",
+     "school"
+    ],
+    "g": 8
+   },
+   {
+    "w": "alma mater",
+    "pos": "noun",
+    "def": "The school or university where you once studied.",
+    "ex": "Every autumn she goes back to her alma mater in Halifax for the big game.",
+    "say": "AL-muh MAH-tur",
+    "note": "Latin for nourishing mother.",
+    "themes": [
+     "Latin",
+     "school"
+    ],
+    "g": 9
+   },
+   {
+    "w": "emeritus",
+    "pos": "adjective",
+    "def": "Retired, but allowed to keep a title as an honour.",
+    "ex": "The professor emeritus still waters the plants in the lab.",
+    "say": "ih-MAIR-ih-tus",
+    "note": "",
+    "themes": [
+     "Latin",
+     "jobs"
+    ],
+    "g": 8
+   },
+   {
+    "w": "magnum opus",
+    "pos": "noun",
+    "def": "The greatest work of an artist or writer.",
+    "ex": "The sand castle, with nine towers, was his magnum opus.",
+    "say": "MAG-num OH-pus",
+    "note": "Latin for great work.",
+    "themes": [
+     "Latin",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "mea culpa",
+    "pos": "phrase",
+    "def": "It was my fault.",
+    "ex": "Mea culpa: I left the gate open.",
+    "say": "MAY-uh KUUL-puh",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "modus operandi",
+    "pos": "noun",
+    "def": "A person's usual way of doing something; short form MO.",
+    "ex": "The raccoon's modus operandi never changes: lid off, bag out, run.",
+    "say": "MOH-dus op-uh-RAN-dee",
+    "note": "Latin for way of working.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "persona non grata",
+    "pos": "noun",
+    "def": "A person who is not welcome.",
+    "ex": "After he ate the wedding cake, the dog was persona non grata.",
+    "say": "per-SOH-nuh non GRAH-tuh",
+    "note": "In diplomacy (dealings between countries) it means someone who is told to go home.",
+    "themes": [
+     "Latin",
+     "people",
+     "politics"
+    ],
+    "g": 8
+   },
+   {
+    "w": "post-mortem",
+    "pos": "noun",
+    "def": "An examination of a dead body to find the cause of death; also, a talk about why something failed.",
+    "ex": "The team held a post-mortem on the lost game.",
+    "say": "pohst MOR-tum",
+    "note": "Latin for after death.",
+    "themes": [
+     "Latin",
+     "medicine"
+    ],
+    "g": 9
+   },
+   {
+    "w": "quid pro quo",
+    "pos": "noun",
+    "def": "Something given in return for something else.",
+    "ex": "It was a quid pro quo: he fixed her bike and she cut his hair.",
+    "say": "kwid proh KWOH",
+    "note": "Latin for something for something.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "carpe diem",
+    "pos": "phrase",
+    "def": "Make the most of today.",
+    "ex": "Carpe diem! The sun is out, so let's leave the dishes.",
+    "say": "KAR-pay DEE-em",
+    "note": "Latin for pluck the day, from a poem by Horace.",
+    "themes": [
+     "Latin",
+     "mottoes"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tempus fugit",
+    "pos": "phrase",
+    "def": "Time flies.",
+    "ex": "The words \"Tempus fugit\" are painted on the old clock.",
+    "say": "TEM-pus FYOO-jit",
+    "note": "",
+    "themes": [
+     "Latin",
+     "mottoes",
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "terra incognita",
+    "pos": "noun",
+    "def": "Unknown land; a subject nobody has explored.",
+    "ex": "To me, my brother's closet is terra incognita.",
+    "say": "TAIR-uh in-kog-NEE-tuh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "land",
+     "maps"
+    ],
+    "g": 7
+   },
+   {
+    "w": "in memoriam",
+    "pos": "phrase",
+    "def": "In memory of someone who has died.",
+    "ex": "The bench has a small plate: \"In memoriam, Rose Tran, who loved this view\".",
+    "say": "in muh-MOR-ee-um",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "caveat emptor",
+    "pos": "phrase",
+    "def": "Let the buyer beware: check a thing before you pay for it.",
+    "ex": "Caveat emptor: the cheap tent had no poles.",
+    "say": "KAV-ee-aht EMP-tor",
+    "note": "",
+    "themes": [
+     "Latin",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "pro bono",
+    "pos": "adverb",
+    "def": "Done without pay, to help people.",
+    "ex": "The lawyer took the family's case pro bono.",
+    "say": "proh BOH-noh",
+    "note": "Short for Latin pro bono publico, for the public good.",
+    "themes": [
+     "Latin",
+     "law",
+     "jobs"
+    ],
+    "g": 8
+   },
+   {
+    "w": "de facto",
+    "pos": "adjective",
+    "def": "Real in practice, though not made official.",
+    "ex": "Nobody chose her, but Priya is the de facto captain.",
+    "say": "day FAK-toh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 8
+   },
+   {
+    "w": "de jure",
+    "pos": "adjective",
+    "def": "By law; official.",
+    "ex": "The boy was king de jure, but his uncle ruled.",
+    "say": "day JOOR-ay",
+    "note": "",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 10
+   },
+   {
+    "w": "in loco parentis",
+    "pos": "phrase",
+    "def": "Taking the place of a parent for a time.",
+    "ex": "On the school trip the teachers act in loco parentis.",
+    "say": "in LOH-koh puh-REN-tis",
+    "note": "",
+    "themes": [
+     "Latin",
+     "law",
+     "school"
+    ],
+    "g": 9
+   },
+   {
+    "w": "habeas corpus",
+    "pos": "noun",
+    "def": "The right of a prisoner to be brought before a judge, who decides if the arrest is lawful.",
+    "ex": "Without habeas corpus, a person could be locked up for years and never know why.",
+    "say": "HAY-bee-us KOR-pus",
+    "note": "From Latin for you shall have the body.",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "subpoena",
+    "pos": "noun",
+    "def": "An order to come to a court of law.",
+    "ex": "The witness (a person who saw it happen) got a subpoena to appear on Monday.",
+    "say": "suh-PEE-nuh",
+    "note": "From Latin for under penalty.",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 7
+   },
+   {
+    "w": "in vitro",
+    "pos": "adverb",
+    "def": "In a glass dish or tube, outside a living body.",
+    "ex": "The medicine was first tested in vitro.",
+    "say": "in VEE-troh",
+    "note": "Latin for in glass.",
+    "themes": [
+     "Latin",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "ad infinitum",
+    "pos": "adverb",
+    "def": "On and on for ever.",
+    "ex": "Two mirrors face each other and repeat the room ad infinitum.",
+    "say": "ad in-fih-NY-tum",
+    "note": "Latin for to infinity.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ad nauseam",
+    "pos": "adverb",
+    "def": "Again and again until people are sick of it.",
+    "ex": "He told the fish story ad nauseam.",
+    "say": "ad NAW-zee-um",
+    "note": "Latin for to sickness.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "non sequitur",
+    "pos": "noun",
+    "def": "A remark that does not follow from what was said before.",
+    "ex": "\"It's Tuesday, so I like cheese\" is a non sequitur.",
+    "say": "non SEK-wih-tur",
+    "note": "Latin for it does not follow.",
+    "themes": [
+     "Latin",
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "avant-garde",
+    "pos": "adjective",
+    "def": "Very new and daring in art, music or style.",
+    "ex": "The avant-garde concert was played on fridges and bicycle wheels.",
+    "say": "ah-vahn GARD",
+    "note": "French for the front guard of an army.",
+    "themes": [
+     "French",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "bête noire",
+    "pos": "noun",
+    "def": "A person or thing that you cannot stand.",
+    "ex": "Long division was my bête noire.",
+    "say": "bet NWAHR",
+    "note": "French for black beast.",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "carte blanche",
+    "pos": "noun",
+    "def": "Full freedom to do as you think best.",
+    "ex": "We gave the cook carte blanche, and he made nine desserts.",
+    "say": "kart BLAHNSH",
+    "note": "French for blank paper.",
+    "themes": [
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "connoisseur",
+    "pos": "noun",
+    "def": "A person who knows a great deal about a fine thing and can judge it.",
+    "ex": "Uncle Raj is a connoisseur of maple syrup.",
+    "say": "kon-uh-SUR",
+    "note": "",
+    "themes": [
+     "French",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "joie de vivre",
+    "pos": "noun",
+    "def": "Joy in being alive.",
+    "ex": "The puppy ran in circles, full of joie de vivre.",
+    "say": "zhwah duh VEEV-ruh",
+    "note": "",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "je ne sais quoi",
+    "pos": "noun",
+    "def": "A special something that you cannot put into words.",
+    "ex": "The song is simple, but it has a certain je ne sais quoi.",
+    "say": "zhuh nuh say KWAH",
+    "note": "French for I don't know what.",
+    "themes": [
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nom de plume",
+    "pos": "noun",
+    "def": "A pen name: a made-up name used by a writer.",
+    "ex": "She wrote her mysteries under the nom de plume \"Ravenna Black\".",
+    "say": "nom duh PLOOM",
+    "note": "French words for name of feather.",
+    "themes": [
+     "French",
+     "books",
+     "names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nom de guerre",
+    "pos": "noun",
+    "def": "A made-up name used by a fighter or for some dangerous work.",
+    "ex": "In the war the radio girl was known only by her nom de guerre, \"Swallow\".",
+    "say": "nom duh GAIR",
+    "note": "French for war name.",
+    "themes": [
+     "French",
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "raison d'être",
+    "pos": "noun",
+    "def": "The reason why something exists.",
+    "ex": "Good bread is the raison d'être of that bakery.",
+    "say": "ray-zohn DET-ruh",
+    "note": "",
+    "themes": [
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "savoir faire",
+    "pos": "noun",
+    "def": "Knowing the right thing to do or say in any company.",
+    "ex": "With great savoir faire he caught the falling tray and went on talking.",
+    "say": "sav-wahr FAIR",
+    "note": "French for to know how to do.",
+    "themes": [
+     "French",
+     "manners"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tête-à-tête",
+    "pos": "noun",
+    "def": "A private talk between two people.",
+    "ex": "The two grandmothers had a long tête-à-tête in the kitchen.",
+    "say": "tet uh TET",
+    "note": "French for head to head.",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "coup d'état",
+    "pos": "noun",
+    "def": "The sudden taking of power in a country by a small group.",
+    "ex": "The radio went silent, and by morning everyone knew there had been a coup d'état.",
+    "say": "koo day-TAH",
+    "note": "French for blow against the state.",
+    "themes": [
+     "French",
+     "politics",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "coup de grâce",
+    "pos": "noun",
+    "def": "A last blow that ends something.",
+    "ex": "The storm was the coup de grâce for the old barn.",
+    "say": "koo duh GRAHSS",
+    "note": "French for blow of mercy.",
+    "themes": [
+     "French"
+    ],
+    "g": 10
+   },
+   {
+    "w": "fait accompli",
+    "pos": "noun",
+    "def": "A thing already done, so that it is too late to object.",
+    "ex": "By the time we got home the purple kitchen was a fait accompli.",
+    "say": "fet uh-kom-PLEE",
+    "note": "",
+    "themes": [
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "laissez-faire",
+    "pos": "adjective",
+    "def": "Letting people, or business, do as they please, with few rules.",
+    "ex": "With their laissez-faire babysitter, bedtime was at midnight.",
+    "say": "less-ay FAIR",
+    "note": "French for let do.",
+    "themes": [
+     "French",
+     "politics",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "noblesse oblige",
+    "pos": "noun",
+    "def": "The idea that people with wealth or rank have a duty to help others.",
+    "ex": "Out of noblesse oblige the duchess opened her cellars to the flooded village.",
+    "say": "noh-BLESS oh-BLEEZH",
+    "note": "",
+    "themes": [
+     "French",
+     "manners"
+    ],
+    "g": 9
+   },
+   {
+    "w": "dénouement",
+    "pos": "noun",
+    "def": "The end of a story, when everything is made clear.",
+    "ex": "In the dénouement we learn that the maid was the lost princess.",
+    "say": "day-noo-MAHN",
+    "note": "French for untying a knot.",
+    "themes": [
+     "French",
+     "stories"
+    ],
+    "g": 8
+   },
+   {
+    "w": "esprit de corps",
+    "pos": "noun",
+    "def": "Pride and loyalty shared by the members of a group.",
+    "ex": "Matching hats did wonders for the esprit de corps of the canoe club.",
+    "say": "es-pree duh KOR",
+    "note": "",
+    "themes": [
+     "French",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pièce de résistance",
+    "pos": "noun",
+    "def": "The best or most important item of all.",
+    "ex": "The pièce de résistance of the feast was a cake shaped like a tuba.",
+    "say": "pee-ess duh ray-zee-STAHNSS",
+    "note": "",
+    "themes": [
+     "French",
+     "food",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "trompe l'œil",
+    "pos": "noun",
+    "def": "A painting so lifelike that it fools you into thinking it is real.",
+    "ex": "The open window in the hall is trompe l'œil: there is only a wall.",
+    "say": "tromp LOY",
+    "note": "French for fool the eye.",
+    "themes": [
+     "French",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sang-froid",
+    "pos": "noun",
+    "def": "Calm courage in danger.",
+    "ex": "With perfect sang-froid the pilot asked who wanted tea.",
+    "say": "sahn FRWAH",
+    "note": "French for cold blood.",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "bon mot",
+    "pos": "noun",
+    "def": "A clever remark.",
+    "ex": "Everyone at dinner waited for her next bon mot.",
+    "say": "bohn MOH",
+    "note": "French for good word.",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "en passant",
+    "pos": "adverb",
+    "def": "In passing; also, a special way for a pawn to capture in chess.",
+    "ex": "She mentioned en passant that she had once met the Queen.",
+    "say": "on pah-SAHN",
+    "note": "",
+    "themes": [
+     "French",
+     "games"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ennui",
+    "pos": "noun",
+    "def": "Deep boredom.",
+    "ex": "By the third week of rain, ennui had settled on the cottage.",
+    "say": "on-WEE",
+    "note": "",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "film noir",
+    "pos": "noun",
+    "def": "A dark, moody kind of crime film, first made in the 1940s.",
+    "ex": "In film noir it is always night and it always rains.",
+    "say": "film NWAHR",
+    "note": "French for black film.",
+    "themes": [
+     "French",
+     "film"
+    ],
+    "g": 9
+   },
+   {
+    "w": "zeitgeist",
+    "pos": "noun",
+    "def": "The spirit of an age: what most people of a time think, like and feel.",
+    "ex": "Long hair and protest songs caught the zeitgeist of the 1960s.",
+    "say": "TSYT-gyst",
+    "note": "German for spirit of the time.",
+    "themes": [
+     "German",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "schadenfreude",
+    "pos": "noun",
+    "def": "Pleasure at someone else's bad luck.",
+    "ex": "I felt a little schadenfreude when the boy who had splashed me fell in the puddle.",
+    "say": "SHAH-dun-froy-duh",
+    "note": "From German for harm and joy.",
+    "themes": [
+     "German",
+     "feelings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "angst",
+    "pos": "noun",
+    "def": "A strong, vague feeling of worry about life.",
+    "ex": "Her poems were full of teenage angst.",
+    "say": "AHNGST",
+    "note": "German for fear.",
+    "themes": [
+     "German",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "ersatz",
+    "pos": "adjective",
+    "def": "Used in place of the real thing, and not as good.",
+    "ex": "In wartime people drank ersatz coffee made from acorns.",
+    "say": "AIR-zahts",
+    "note": "",
+    "themes": [
+     "German"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kitsch",
+    "pos": "noun",
+    "def": "Art or ornaments so sweet or showy that they seem silly.",
+    "ex": "The shop is a heaven of kitsch: glow-in-the-dark angels and singing fish.",
+    "say": "KICH",
+    "note": "",
+    "themes": [
+     "German",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "wunderkind",
+    "pos": "noun",
+    "def": "A child or young person with an amazing gift.",
+    "ex": "Mozart was a wunderkind who played for an empress at the age of six.",
+    "say": "VUUN-dur-kint",
+    "note": "German for wonder child.",
+    "themes": [
+     "German",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "leitmotif",
+    "pos": "noun",
+    "def": "A short tune that comes back whenever a certain person or idea appears.",
+    "ex": "The shark has its own leitmotif: two low notes.",
+    "say": "LYT-moh-teef",
+    "note": "From German for leading motif.",
+    "themes": [
+     "German",
+     "music"
+    ],
+    "g": 9
+   },
+   {
+    "w": "al fresco",
+    "pos": "adverb",
+    "def": "In the open air.",
+    "ex": "On warm evenings we eat al fresco on the fire escape.",
+    "say": "al FRES-koh",
+    "note": "From Italian for in the cool.",
+    "themes": [
+     "Italian",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prima donna",
+    "pos": "noun",
+    "def": "The chief woman singer in an opera; also, a person who expects special treatment.",
+    "ex": "Our goalie is a prima donna who will only drink warm lemonade.",
+    "say": "pree-muh DON-uh",
+    "note": "Italian for first lady.",
+    "themes": [
+     "Italian",
+     "music",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sotto voce",
+    "pos": "adverb",
+    "def": "In a very quiet voice.",
+    "ex": "\"That's the wrong hat,\" she said sotto voce.",
+    "say": "SOT-oh VOH-chay",
+    "note": "Italian for under the voice.",
+    "themes": [
+     "Italian",
+     "talking",
+     "music"
+    ],
+    "g": 8
+   },
+   {
+    "w": "aficionado",
+    "pos": "noun",
+    "def": "A person who loves and knows a lot about a hobby.",
+    "ex": "Only a true train aficionado gets up at four to see an old engine.",
+    "say": "uh-fish-ee-uh-NAH-doh",
+    "note": "",
+    "themes": [
+     "Spanish",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ombudsman",
+    "pos": "noun",
+    "def": "A person whose job is to look into complaints against a government or company.",
+    "ex": "The ombudsman found that the city had charged her twice.",
+    "say": "OM-budz-mun",
+    "note": "Swedish for a person who acts for others. Many places now say ombudsperson.",
+    "themes": [
+     "Swedish",
+     "jobs",
+     "politics"
+    ],
+    "g": 7
+   },
+   {
+    "w": "hoi polloi",
+    "pos": "noun",
+    "def": "The ordinary people.",
+    "ex": "The duke left his box and sat with the hoi polloi, where the fun was.",
+    "say": "hoy puh-LOY",
+    "note": "Greek for the many.",
+    "themes": [
+     "Greek",
+     "people"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kudos",
+    "pos": "noun",
+    "def": "Praise and honour for something done well.",
+    "ex": "Kudos to the people who shovelled the whole street!",
+    "say": "KOO-doss",
+    "note": "",
+    "themes": [
+     "Greek"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ménage à trois",
+    "pos": "noun",
+    "def": "Three people who live together as lovers.",
+    "ex": "The biography (life story) says that the painter, his wife and the poet lived as a ménage à trois.",
+    "say": "may-nahzh ah TWAH",
+    "note": "French for household of three.",
+    "themes": [
+     "French",
+     "people"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "in flagrante delicto",
+    "pos": "adverb",
+    "def": "In the very act of doing something wrong, or of having sex.",
+    "ex": "The husband in the old comedy finds the lovers in flagrante delicto.",
+    "say": "in fluh-GRAN-tay dih-LIK-toh",
+    "note": "Latin for while the crime is blazing.",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "in vino veritas",
+    "pos": "phrase",
+    "def": "In wine there is truth: people who are drunk say what they really think.",
+    "ex": "\"In vino veritas,\" sighed the host, when his guest called the soup terrible.",
+    "say": "in VEE-noh VAIR-ih-tahss",
+    "note": "",
+    "themes": [
+     "Latin",
+     "sayings"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "pro rata",
+    "pos": "adverb",
+    "def": "In proportion: each gets or pays a fair share of the whole.",
+    "ex": "She worked half the month, so she was paid pro rata.",
+    "say": "proh RAY-tuh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "money"
+    ],
+    "g": 8
+   },
+   {
+    "w": "exeunt",
+    "pos": "verb",
+    "def": "They leave the stage: a note to actors in a play.",
+    "ex": "The page says \"Exeunt all but the ghost\".",
+    "say": "EK-see-unt",
+    "note": "",
+    "themes": [
+     "Latin",
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "in absentia",
+    "pos": "adverb",
+    "def": "While not there.",
+    "ex": "She won the prize in absentia; her brother carried it home.",
+    "say": "in ab-SEN-shuh",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "in situ",
+    "pos": "adverb",
+    "def": "In its own or first place.",
+    "ex": "They left the fossil in situ and built a shelter over it.",
+    "say": "in SY-too",
+    "note": "",
+    "themes": [
+     "Latin",
+     "science"
+    ],
+    "g": 8
+   },
+   {
+    "w": "vox populi",
+    "pos": "noun",
+    "def": "What ordinary people think; the voice of the people.",
+    "ex": "The reporter went to the market to collect the vox populi.",
+    "say": "voks POP-yoo-lee",
+    "note": "",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 9
+   },
+   {
+    "w": "compos mentis",
+    "pos": "adjective",
+    "def": "Having a clear mind, able to decide for oneself.",
+    "ex": "Gran, at ninety-eight, was perfectly compos mentis and beat us all at cards.",
+    "say": "KOM-pus MEN-tis",
+    "note": "",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "vis-à-vis",
+    "pos": "preposition",
+    "def": "In relation to; compared with.",
+    "ex": "What are our chances vis-à-vis the team from Regina?",
+    "say": "veez uh VEE",
+    "note": "French for face to face.",
+    "themes": [
+     "French"
+    ],
+    "g": 9
+   },
+   {
+    "w": "nouveau riche",
+    "pos": "adjective",
+    "def": "Having become rich only lately, and often thought to show it off.",
+    "ex": "The old families laughed at the gold gates of their nouveau riche neighbour.",
+    "say": "noo-voh REESH",
+    "note": "",
+    "themes": [
+     "French",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sobriquet",
+    "pos": "noun",
+    "def": "A nickname given by others.",
+    "ex": "A drummer called Bang-Bang had earned his sobriquet.",
+    "say": "SOH-brih-kay",
+    "note": "",
+    "themes": [
+     "French",
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cause célèbre",
+    "pos": "noun",
+    "def": "A person or case that everybody argues about.",
+    "ex": "The boy who refused to cut his hair became a cause célèbre.",
+    "say": "kawz suh-LEB-ruh",
+    "note": "",
+    "themes": [
+     "French",
+     "law"
+    ],
+    "g": 9
+   },
+   {
+    "w": "incommunicado",
+    "pos": "adjective",
+    "def": "Not able, or not willing, to talk with others.",
+    "ex": "She is writing her exam book and is incommunicado until June.",
+    "say": "in-kuh-myoo-nih-KAH-doh",
+    "note": "",
+    "themes": [
+     "Spanish"
+    ],
+    "g": 8
+   },
+   {
+    "w": "a fortiori",
+    "pos": "adverb",
+    "def": "With even better reason.",
+    "ex": "If a child can lift it, then a fortiori so can you.",
+    "say": "ah for-tee-OR-ee",
+    "note": "",
+    "themes": [
+     "Latin",
+     "thinking"
+    ],
+    "g": 11
+   },
+   {
+    "w": "ipse dixit",
+    "pos": "noun",
+    "def": "A claim with no proof except that somebody said it.",
+    "ex": "That the lake has no bottom is the ipse dixit of one old fisherman.",
+    "say": "IP-say DIK-sit",
+    "note": "Latin for he himself said it.",
+    "themes": [
+     "Latin",
+     "persuading"
+    ],
+    "g": 10
+   },
+   {
+    "w": "mutatis mutandis",
+    "pos": "adverb",
+    "def": "With the needed changes made.",
+    "ex": "The rules for skiers apply, mutatis mutandis, to snowboarders.",
+    "say": "moo-TAH-tiss moo-TAN-diss",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 11
+   },
+   {
+    "w": "sine die",
+    "pos": "adverb",
+    "def": "Without fixing a day to meet again.",
+    "ex": "The meeting broke up sine die, and the committee was never seen again.",
+    "say": "SIN-ay DEE-ay",
+    "note": "",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 10
+   },
+   {
+    "w": "primus inter pares",
+    "pos": "noun",
+    "def": "First among equals: the leader of a group whose members have the same rank.",
+    "ex": "At the round table the king was primus inter pares.",
+    "say": "PREE-mus IN-tur PAR-ayz",
+    "note": "",
+    "themes": [
+     "Latin",
+     "politics"
+    ],
+    "g": 9
+   },
+   {
+    "w": "casus belli",
+    "pos": "noun",
+    "def": "An event used as a reason for starting a war.",
+    "ex": "The sinking of the ship became the casus belli.",
+    "say": "KAH-sus BEL-ee",
+    "note": "Latin for occasion of war.",
+    "themes": [
+     "Latin",
+     "war",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "honi soit qui mal y pense",
+    "pos": "phrase",
+    "def": "Shame on anyone who thinks evil of it: the motto of the Order of the Garter in England.",
+    "ex": "\"Honi soit qui mal y pense\" is written around the shield on the old coin.",
+    "say": "OH-nee SWAH kee mal ee PAHNSS",
+    "note": "From old French.",
+    "themes": [
+     "French",
+     "mottoes",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "chacun à son goût",
+    "pos": "phrase",
+    "def": "Everyone has their own taste.",
+    "ex": "He puts ketchup on pancakes. Chacun à son goût!",
+    "say": "shah-kun ah sohn GOO",
+    "note": "",
+    "themes": [
+     "French",
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "honnête homme",
+    "pos": "noun",
+    "def": "A cultured, modest and well-mannered person: an ideal of France in the 1600s.",
+    "ex": "He was an honnête homme who knew much and boasted of nothing.",
+    "say": "on-ET UM",
+    "note": "",
+    "themes": [
+     "French",
+     "people",
+     "history"
+    ],
+    "g": 11
+   },
+   {
+    "w": "enfant terrible",
+    "pos": "noun",
+    "def": "A person who shocks others with rude or very new ideas.",
+    "ex": "The enfant terrible of the fashion world sent her models out in cardboard.",
+    "say": "ahn-fahn teh-REE-bluh",
+    "note": "French for terrible child.",
+    "themes": [
+     "French",
+     "people",
+     "art"
+    ],
+    "g": 9
+   },
+   {
+    "w": "jeu d'esprit",
+    "pos": "noun",
+    "def": "A light, witty piece of writing.",
+    "ex": "The poem about the bishop's bicycle was only a jeu d'esprit.",
+    "say": "zhuh des-PREE",
+    "note": "",
+    "themes": [
+     "French",
+     "writing"
+    ],
+    "g": 9
+   },
+   {
+    "w": "pied-à-terre",
+    "pos": "noun",
+    "def": "A small second home in a town.",
+    "ex": "The fisherman keeps a pied-à-terre in St. John's for the winter.",
+    "say": "pyay dah TAIR",
+    "note": "French for foot on the ground.",
+    "themes": [
+     "French",
+     "home"
+    ],
+    "g": 9
+   },
+   {
+    "w": "volte-face",
+    "pos": "noun",
+    "def": "A complete change of mind.",
+    "ex": "In a sudden volte-face, the council voted to keep the trees.",
+    "say": "volt FAHSS",
+    "note": "",
+    "themes": [
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "soi-disant",
+    "pos": "adjective",
+    "def": "Calling oneself something; so-called.",
+    "ex": "The soi-disant prince turned out to be a waiter from Moncton.",
+    "say": "swah dee-ZAHN",
+    "note": "",
+    "themes": [
+     "French",
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "weltanschauung",
+    "pos": "noun",
+    "def": "A person's whole view of the world and of life.",
+    "ex": "Kindness to animals was the heart of her weltanschauung.",
+    "say": "VELT-ahn-show-oong",
+    "note": "",
+    "themes": [
+     "German",
+     "thinking"
+    ],
+    "g": 11
+   },
+   {
+    "w": "Sprachgefühl",
+    "pos": "noun",
+    "def": "A natural feeling for what sounds right in a language.",
+    "ex": "Her Sprachgefühl told her that the sentence was wrong before she knew why.",
+    "say": "SHPRAHKH-guh-fuel",
+    "note": "",
+    "themes": [
+     "German",
+     "language"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "quidnunc",
+    "pos": "noun",
+    "def": "A person who always wants to know the latest gossip.",
+    "ex": "The village quidnunc sat at her window with a pair of opera glasses.",
+    "say": "KWID-nunk",
+    "note": "From Latin quid nunc, what now?",
+    "themes": [
+     "Latin",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "billet-doux",
+    "pos": "noun",
+    "def": "A love letter.",
+    "ex": "He hid the billet-doux inside her mitten.",
+    "say": "bil-ay DOO",
+    "note": "French for sweet note.",
+    "themes": [
+     "French",
+     "writing"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ignoramus",
+    "pos": "noun",
+    "def": "A person who knows nothing about a subject.",
+    "ex": "I am an ignoramus about cars; I only know which end goes first.",
+    "say": "ig-nuh-RAY-mus",
+    "note": "Latin for we do not know. A foolish lawyer has this name in a play of 1615.",
+    "themes": [
+     "Latin",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stet",
+    "pos": "verb",
+    "def": "Let it stand: a note telling the printer to leave a crossed-out word in.",
+    "ex": "She had crossed out \"jolly\", then wrote \"stet\" beside it.",
+    "say": "STET",
+    "note": "",
+    "themes": [
+     "Latin",
+     "writing"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vade mecum",
+    "pos": "noun",
+    "def": "A small book or useful thing that you always carry with you.",
+    "ex": "The bird guide was her vade mecum on every walk.",
+    "say": "VAH-day MAY-kum",
+    "note": "Latin for go with me.",
+    "themes": [
+     "Latin",
+     "books"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ex libris",
+    "pos": "phrase",
+    "def": "From the books of: words on a label that show who owns a book.",
+    "ex": "Inside the cover is a tiny owl and the words \"Ex libris Thomas Okafor\".",
+    "say": "eks LIB-ris",
+    "note": "",
+    "themes": [
+     "Latin",
+     "books"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rara avis",
+    "pos": "noun",
+    "def": "A rare person or thing.",
+    "ex": "A teenager who loves turnips is a rara avis.",
+    "say": "RAIR-uh AY-vis",
+    "note": "Latin for rare bird.",
+    "themes": [
+     "Latin",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "festina lente",
+    "pos": "phrase",
+    "def": "Hurry slowly: do things quickly but with care.",
+    "ex": "\"Festina lente,\" said the carpenter, and measured the board again.",
+    "say": "fess-TEE-nah LEN-tay",
+    "note": "",
+    "themes": [
+     "Latin",
+     "mottoes"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lapsus linguae",
+    "pos": "noun",
+    "def": "A slip of the tongue.",
+    "ex": "Calling the mayor \"Your Majesty\" was just a lapsus linguae.",
+    "say": "LAP-sus LING-gwy",
+    "note": "",
+    "themes": [
+     "Latin",
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sub rosa",
+    "pos": "adverb",
+    "def": "In secret.",
+    "ex": "The two rivals met sub rosa behind the boathouse.",
+    "say": "sub ROH-zuh",
+    "note": "Latin for under the rose, an old sign of silence.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sine qua non",
+    "pos": "noun",
+    "def": "A thing that you cannot do without.",
+    "ex": "Snow is the sine qua non of a snowball fight.",
+    "say": "sin-ay kwah NOHN",
+    "note": "Latin for without which not.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 9
+   },
+   {
+    "w": "tabula rasa",
+    "pos": "noun",
+    "def": "A blank slate: a fresh start, or a mind with nothing written on it yet.",
+    "ex": "The empty lot was a tabula rasa for the gardeners.",
+    "say": "TAB-yuh-luh RAH-zuh",
+    "note": "Latin for scraped tablet.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 9
+   },
+   {
+    "w": "deus ex machina",
+    "pos": "noun",
+    "def": "Someone or something that suddenly appears and solves everything in a story.",
+    "ex": "Just as the heroes lose hope, a flying horse drops in like a deus ex machina.",
+    "say": "DAY-us eks MAH-kih-nuh",
+    "note": "Latin for god from a machine. In ancient plays, actors who played gods were lowered by a crane.",
+    "themes": [
+     "Latin",
+     "stories"
+    ],
+    "g": 9
+   },
+   {
+    "w": "in medias res",
+    "pos": "adverb",
+    "def": "In the middle of the story.",
+    "ex": "The film starts in medias res, with the hero hanging from a bridge.",
+    "say": "in MAY-dee-ahss RAYSS",
+    "note": "Latin for into the middle of things.",
+    "themes": [
+     "Latin",
+     "stories"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Q.E.D.",
+    "pos": "abbreviation",
+    "def": "That is what we set out to prove: written at the end of a proof.",
+    "ex": "\"So the two angles are equal. Q.E.D.\"",
+    "say": "kyoo ee DEE",
+    "note": "Short for Latin quod erat demonstrandum.",
+    "themes": [
+     "Latin",
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "a priori",
+    "pos": "adverb",
+    "def": "Known by thinking alone, before looking or testing.",
+    "ex": "We know a priori that a triangle cannot have four sides.",
+    "say": "ah pree-OR-ee",
+    "note": "Latin for from what comes before.",
+    "themes": [
+     "Latin",
+     "thinking"
+    ],
+    "g": 11
+   },
+   {
+    "w": "ceteris paribus",
+    "pos": "adverb",
+    "def": "If all other things stay the same.",
+    "ex": "Ceteris paribus, people buy less when the price goes up.",
+    "say": "KAY-tuh-riss PAIR-ih-bus",
+    "note": "",
+    "themes": [
+     "Latin",
+     "thinking",
+     "money"
+    ],
+    "g": 11
+   },
+   {
+    "w": "prima facie",
+    "pos": "adverb",
+    "def": "At first sight, until something else is shown.",
+    "ex": "Crumbs on his chin are prima facie proof that he ate the pie.",
+    "say": "PRY-muh FAY-shuh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "law"
+    ],
+    "g": 10
+   },
+   {
+    "w": "ipso facto",
+    "pos": "adverb",
+    "def": "By that very fact.",
+    "ex": "Whoever has the key is ipso facto the one who locks up.",
+    "say": "IP-soh FAK-toh",
+    "note": "",
+    "themes": [
+     "Latin"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sui generis",
+    "pos": "adjective",
+    "def": "One of a kind.",
+    "ex": "The platypus seems sui generis: it has fur, lays eggs and wears a duck's bill.",
+    "say": "SOO-ee JEN-er-iss",
+    "note": "Latin for of its own kind.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 10
+   },
+   {
+    "w": "ne plus ultra",
+    "pos": "noun",
+    "def": "The very best that can be reached.",
+    "ex": "To Grandpa, a buttered new potato is the ne plus ultra of food.",
+    "say": "nay plus UL-truh",
+    "note": "Latin for no more beyond.",
+    "themes": [
+     "Latin"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mirabile dictu",
+    "pos": "phrase",
+    "def": "Wonderful to tell!",
+    "ex": "We searched all day and, mirabile dictu, the ring was in the cheese.",
+    "say": "mih-RAH-bih-lay DIK-too",
+    "note": "",
+    "themes": [
+     "Latin",
+     "talking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "pons asinorum",
+    "pos": "noun",
+    "def": "A test that beginners or slow learners cannot get past.",
+    "ex": "Fractions were the pons asinorum of our class.",
+    "say": "ponz ass-ih-NOR-um",
+    "note": "Latin for bridge of donkeys. It was a joking name for a proof in the geometry book of Euclid.",
+    "themes": [
+     "Latin",
+     "math"
+    ],
+    "g": 8
+   },
+   {
+    "w": "Pax Romana",
+    "pos": "noun",
+    "def": "The long time of fairly settled peace in the Roman Empire.",
+    "ex": "In the Pax Romana a merchant could travel safely from Spain to Syria.",
+    "say": "paks roh-MAH-nuh",
+    "note": "Latin for Roman peace.",
+    "themes": [
+     "Latin",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "panem et circenses",
+    "pos": "phrase",
+    "def": "Bread and circuses: food and shows given to keep people from complaining.",
+    "ex": "The new stadium, said her column, was only panem et circenses.",
+    "say": "PAH-nem et kir-KEN-sayz",
+    "note": "From the Roman poet Juvenal.",
+    "themes": [
+     "Latin",
+     "politics",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mens sana in corpore sano",
+    "pos": "phrase",
+    "def": "A healthy mind in a healthy body.",
+    "ex": "Over the gym door it says \"Mens sana in corpore sano\".",
+    "say": "menz SAH-nah in KOR-puh-ray SAH-noh",
+    "note": "From the Roman poet Juvenal.",
+    "themes": [
+     "Latin",
+     "mottoes",
+     "health"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ars longa, vita brevis",
+    "pos": "phrase",
+    "def": "Art is long, life is short.",
+    "ex": "\"Ars longa, vita brevis,\" she sighed, and began the ceiling again.",
+    "say": "arz LONG-guh VEE-tuh BREV-iss",
+    "note": "First said in Greek by the doctor Hippocrates, about how long it takes to learn medicine.",
+    "themes": [
+     "Latin",
+     "mottoes",
+     "art"
+    ],
+    "g": 9
+   },
+   {
+    "w": "dum spiro spero",
+    "pos": "phrase",
+    "def": "While I breathe, I hope.",
+    "ex": "The shipwrecked sailor scratched \"Dum spiro spero\" on a rock.",
+    "say": "dum SPEE-roh SPAIR-oh",
+    "note": "",
+    "themes": [
+     "Latin",
+     "mottoes"
+    ],
+    "g": 8
+   },
+   {
+    "w": "amor vincit omnia",
+    "pos": "phrase",
+    "def": "Love conquers all.",
+    "ex": "Inside the ring are the words \"Amor vincit omnia\".",
+    "say": "AH-mor VIN-kit OM-nee-uh",
+    "note": "From the Roman poet Virgil.",
+    "themes": [
+     "Latin",
+     "mottoes"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cave canem",
+    "pos": "phrase",
+    "def": "Beware of the dog.",
+    "ex": "A mosaic (picture of small stones) in Pompeii shows a dog and the words \"Cave canem\".",
+    "say": "KAH-vay KAH-nem",
+    "note": "",
+    "themes": [
+     "Latin",
+     "animals",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "veni, vidi, vici",
+    "pos": "phrase",
+    "def": "I came, I saw, I conquered.",
+    "ex": "\"Veni, vidi, vici,\" said Omar, and put down the empty pizza box.",
+    "say": "VAY-nee VEE-dee VEE-chee",
+    "note": "Said to be the words of Julius Caesar after a quick victory.",
+    "themes": [
+     "Latin",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "memento mori",
+    "pos": "noun",
+    "def": "An object that reminds us that we must all die one day, such as a painted skull.",
+    "ex": "The skull beside the flowers in the painting is a memento mori.",
+    "say": "muh-MEN-toh MOR-ee",
+    "note": "Latin for remember that you must die.",
+    "themes": [
+     "Latin",
+     "art"
+    ],
+    "g": 9
+   },
+   {
+    "w": "sic transit gloria mundi",
+    "pos": "phrase",
+    "def": "So passes the glory of the world: fame does not last.",
+    "ex": "The film star's name had faded from the wall. Sic transit gloria mundi.",
+    "say": "sik TRAN-zit GLOR-ee-uh MUUN-dee",
+    "note": "",
+    "themes": [
+     "Latin",
+     "sayings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "et tu, Brute",
+    "pos": "phrase",
+    "def": "You too, Brutus? Said when a friend turns against you.",
+    "ex": "\"Et tu, Brute?\" said Dad, when I voted for the other film.",
+    "say": "et TOO BROO-tay",
+    "note": "Caesar says it to his friend Brutus in the play by Shakespeare.",
+    "themes": [
+     "Latin",
+     "stories",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dulce et decorum est",
+    "pos": "phrase",
+    "def": "It is sweet and right, from a line by the Roman poet Horace about dying for one's country.",
+    "ex": "Wilfred Owen called \"Dulce et decorum est\" an old lie in his poem about the First World War.",
+    "say": "DUL-chay et duh-KOR-um est",
+    "note": "",
+    "themes": [
+     "Latin",
+     "war",
+     "poems"
+    ],
+    "g": 10
+   },
+   {
+    "w": "annus mirabilis",
+    "pos": "noun",
+    "def": "A wonderful year.",
+    "ex": "1905 was the annus mirabilis of Albert Einstein, who changed physics in twelve months.",
+    "say": "AN-us mih-RAH-bih-lis",
+    "note": "Its opposite is annus horribilis, a horrible year.",
+    "themes": [
+     "Latin",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "lorem ipsum",
+    "pos": "noun",
+    "def": "Meaningless text that fills a page while its design is being tried out.",
+    "ex": "The poster was printed too soon, and it still said \"Lorem ipsum\".",
+    "say": "LOR-um IP-sum",
+    "note": "Made from a chopped-up passage by the Roman writer Cicero.",
+    "themes": [
+     "Latin",
+     "printing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "esprit de l'escalier",
+    "pos": "noun",
+    "def": "The clever answer that you think of only when it is too late.",
+    "ex": "On the bus home I had a perfect reply: pure esprit de l'escalier.",
+    "say": "es-pree duh les-kal-YAY",
+    "note": "French for wit of the staircase.",
+    "themes": [
+     "French",
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "plus ça change",
+    "pos": "phrase",
+    "def": "The more things change, the more they stay the same.",
+    "ex": "A new mayor and the same potholes: plus ça change.",
+    "say": "ploo sah SHAHNZH",
+    "note": "The first half of a longer French saying.",
+    "themes": [
+     "French",
+     "sayings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "coup de foudre",
+    "pos": "noun",
+    "def": "Love at first sight, or any sudden surprise.",
+    "ex": "They met in the rain at a bus stop; it was a coup de foudre.",
+    "say": "koo duh FOOD-ruh",
+    "note": "French for stroke of lightning.",
+    "themes": [
+     "French",
+     "feelings"
+    ],
+    "g": 8
+   },
+   {
+    "w": "idée fixe",
+    "pos": "noun",
+    "def": "An idea that somebody cannot let go of.",
+    "ex": "A tunnel to Newfoundland was his idée fixe.",
+    "say": "ee-day FEEKS",
+    "note": "",
+    "themes": [
+     "French",
+     "thinking"
+    ],
+    "g": 9
+   },
+   {
+    "w": "mot juste",
+    "pos": "noun",
+    "def": "Exactly the right word.",
+    "ex": "She chewed her pencil for an hour, hunting for the mot juste.",
+    "say": "moh ZHOOST",
+    "note": "",
+    "themes": [
+     "French",
+     "writing"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tant pis",
+    "pos": "phrase",
+    "def": "Too bad; it can't be helped.",
+    "ex": "The museum is closed? Tant pis; we'll have waffles.",
+    "say": "tahn PEE",
+    "note": "",
+    "themes": [
+     "French",
+     "sayings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "dolce far niente",
+    "pos": "noun",
+    "def": "The sweetness of doing nothing at all.",
+    "ex": "We lay in the hammock all afternoon in perfect dolce far niente.",
+    "say": "DOHL-chay far nee-EN-tay",
+    "note": "",
+    "themes": [
+     "Italian",
+     "feelings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sprezzatura",
+    "pos": "noun",
+    "def": "The skill of making a hard thing look easy.",
+    "ex": "She iced forty cakes with such sprezzatura that nobody saw her sweat.",
+    "say": "spret-suh-TOOR-uh",
+    "note": "From a book by Baldassare Castiglione, printed in 1528.",
+    "themes": [
+     "Italian",
+     "art",
+     "manners"
+    ],
+    "g": 9
+   },
+   {
+    "w": "chiaroscuro",
+    "pos": "noun",
+    "def": "Strong light and deep shadow in a picture.",
+    "ex": "One candle lights the faces in a fine example of chiaroscuro.",
+    "say": "kee-ar-uh-SKYOOR-oh",
+    "note": "Italian for light-dark.",
+    "themes": [
+     "Italian",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "weltschmerz",
+    "pos": "noun",
+    "def": "Sadness at how far the world is from what it should be.",
+    "ex": "After the evening news he sat in the dark, full of weltschmerz.",
+    "say": "VELT-shmairts",
+    "note": "German for world pain.",
+    "themes": [
+     "German",
+     "feelings"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Sturm und Drang",
+    "pos": "noun",
+    "def": "Storm and stress: wild, strong feelings, or a time full of them.",
+    "ex": "There was much Sturm und Drang over who would get the last ticket.",
+    "say": "shturm uunt DRAHNG",
+    "note": "The name of a German play of 1776, and then of a whole group of young writers.",
+    "themes": [
+     "German",
+     "feelings",
+     "history"
+    ],
+    "g": 10
+   },
+   {
+    "w": "Fernweh",
+    "pos": "noun",
+    "def": "A longing for faraway places; the opposite of homesickness.",
+    "ex": "The smell of the harbour always filled him with Fernweh.",
+    "say": "FAIRN-vay",
+    "note": "German for far-pain.",
+    "themes": [
+     "German",
+     "travel",
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Waldeinsamkeit",
+    "pos": "noun",
+    "def": "The feeling of being alone in the woods.",
+    "ex": "Snow fell without a sound, and she stood still in deep Waldeinsamkeit.",
+    "say": "VAHLT-ine-zahm-kite",
+    "note": "German for forest and loneliness.",
+    "themes": [
+     "German",
+     "forest",
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Torschlusspanik",
+    "pos": "noun",
+    "def": "The fear that time is running out to do something in life.",
+    "ex": "At forty-nine, in a fit of Torschlusspanik, he bought a drum kit.",
+    "say": "TOR-shlooss-pah-nik",
+    "note": "German for gate-closing panic. City gates were once shut at night.",
+    "themes": [
+     "German",
+     "feelings",
+     "time"
+    ],
+    "g": 8
+   },
+   {
+    "w": "saudade",
+    "pos": "noun",
+    "def": "A sad, sweet longing for a person, place or time that is gone.",
+    "ex": "The old song from Lisbon was full of saudade.",
+    "say": "soh-DAH-duh",
+    "note": "From Portuguese.",
+    "themes": [
+     "Portuguese",
+     "feelings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hiraeth",
+    "pos": "noun",
+    "def": "A deep longing for home, or for a home that is no longer there.",
+    "ex": "A photograph of the green valley filled her with hiraeth.",
+    "say": "HEER-eyeth",
+    "note": "From Welsh.",
+    "themes": [
+     "Welsh",
+     "feelings"
+    ],
+    "g": 6
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Wikipedia (mottoes, sayings, German, Danish and French phrases)"
+ ],
+ "notes": "New collection, 27 December 2026. The Phrontistery list of Latin adverbs was used for ideas only; its definitions were not read. The way to say each phrase is how English speakers usually say it, not the exact French, Latin or German sound. Phrases were looked up in Wiktionary and, for most, in Webster 1913 or Wikipedia; everyday words were not. Only languages of Western Europe are here."
+}
