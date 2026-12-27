@@ -15,8 +15,8 @@
       // i18n-skip-end
       const storyOf = one => [one.origin, [/^Nobody (knows|is sure|can)/.test(one.origin) ? '' : SURE[one.sure], one.since ? FIRST + one.since + '.' : ''].filter(Boolean).join(' '), one.myth ? CAREFUL + one.myth : ''].filter(Boolean);
       const put = (K, text, x, y, room, size, weight) => { const got = K.flow(own(text), x, y, room, size, weight || 400, 1.26); return { rows: got.rows, body: got.body }; };
-      // the largest size at which words fill at most so many rows
-      const fit = (K, text, room, rows, most, weight) => { let size = most; while (size > 2.5 && put(K, text, 0, 0, room, size, weight).rows > rows) size -= 0.15; return size; };
+      // the largest size at which words fill at most so many rows and no word is wider than the room
+      const fit = (K, text, room, rows, most, weight) => { let size = most; const words = own(text).split(/\s+/), broad = () => Math.max(...words.map(word => K.wideOf(word, size, weight || 400))) > room; while (size > 2.5 && (broad() || put(K, text, 0, 0, room, size, weight).rows > rows)) size -= 0.15; return size; };
       // eight on a page: the idiom, its picture and what it means
       function eight(K, list, from, o) {
         const { say, LEFT, WIDE, wideOf } = K, gap = 4, wide = (WIDE - gap) / 2, tall = 53;
