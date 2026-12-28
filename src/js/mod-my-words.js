@@ -27,7 +27,7 @@
         const cut = [...title.matchAll(/ /g)].map(one => one.index).sort((one, two) => Math.abs(one - title.length / 2) - Math.abs(two - title.length / 2))[0]; return [title.slice(0, cut), title.slice(cut + 1)];
       };
       REF11.make(1670, ID, 'Make your own word collection', 'Type your own words and what they mean, and get a list and a colourful poster. Keep the words, and they also work in the word search, the crossword, bingo, flash cards and the practice on screen.',
-        { group: 'myWords', tags: 'class', grades: 'K3 46 79 1012', web: true, tall: 'poster' }, [['poster', 'The poster'], ['list', 'The words and what they mean']],
+        { group: 'myWords', tags: 'class', grades: 'K3 46 79 1012', web: true, tall: ['poster'] }, [['poster', 'The poster'], ['list', 'The words and what they mean']],
         [pText('sheetTitle', 'Title', TITLE), Object.assign(pText('collection', 'One word on each line, then a colon and what it means', START), { multi: true }), pSel('picture', 'Picture on the poster', 'star', PICTURES), pSel('tone', 'Colours of the poster', '0', COLOURS), pSel('look', 'Look', 'colour', [['colour', 'In colour'], ['plain', 'Black and white, to colour in']])],
         (K, get) => {
           const P = { sheetTitle: get('sheetTitle'), collection: get('collection') }, all = cards(P), title = titleOf(P); if (!all.length) return { list: [own(title), ['p', 'Type your words first.']] };

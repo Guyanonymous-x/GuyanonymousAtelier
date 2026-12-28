@@ -154,7 +154,7 @@
                 if (y + need > LOW && !first) turn(p.heads);
                 page.add(p.draw(y)); y += p.tall; first = false;
               });
-              if (about.tall && ` ${about.tall} `.includes(` ${key} `)) pages.slice(from).forEach(one => { one.more = WORDART.more(); });   // these parts fill taller paper
+              if (about.tall && about.tall.includes(key)) pages.slice(from).forEach(one => { one.more = WORDART.more(); });   // these parts fill taller paper
             });
             const none = pages.length ? '' : TX('Choose at least one part.'); if (none) { const page = new Page('', { name: false }); page.add(say(none, LEFT, 40, 6, 700)); pages.push(page); }   // never an empty page
             find('pages').innerHTML = pages.map((p, i) => p.html(i + 1)).join(''); find('state').textContent = none;
