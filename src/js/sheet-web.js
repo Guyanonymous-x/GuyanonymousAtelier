@@ -92,7 +92,7 @@
       const tpl = state.mode === 'paper' ? currentTemplate() : null, own = tpl && sheetWebOf(tpl), any = own || (SHEET_PAGES.has(tpl) ? { id: tpl.id, pages: true } : null), sheet = any && !SHEET_BAR.drawn.has(tpl.id) ? any : null; let page = document.getElementById('sheet-web');
       document.body.classList.toggle('web-sheet', !!sheet);   // the box with the title and the notes for the drawn page are put away
       SHEET_BAR.back(any && tpl);
-      if (!sheet) { if (page) page.hidden = true; sheetWebKey = ''; return; }
+      if (!sheet) { if (page) page.hidden = true; sheetWebKey = ''; SONG_PLAYER.stop(); return; }
       if (!page) {
         page = document.createElement('div'); page.id = 'sheet-web'; page.tabIndex = 0; page.dataset.notr = ''; // its text is translated here: the reader of the whole screen would take 911 for the Spanish of "Operator"
          page.append(document.createElement('article')); wrapper.appendChild(page);
@@ -111,5 +111,5 @@
       if (onPhone()) article.querySelectorAll('.sw-typing').forEach(note => { const text = document.createElement('div'), more = document.createElement('button'); text.className = 'sw-brief'; text.append(...note.childNodes); more.type = 'button'; more.className = 'sw-jump'; more.textContent = TX('Read all of it'); more.addEventListener('click', () => { text.classList.remove('sw-brief'); more.remove(); }); note.append(text, more); });
       page.querySelector('.sw-bar')?.remove(); page.prepend(SHEET_BAR.build(tpl, article, !!sheet.pages, !!article.querySelector('.sw-spot, .sw-typing')));
       if (sheet.pages) SHEET_DRAW.start(page, tpl, article); else SHEET_DRAW.stop(page);
-      OWN_FORM.mount(page, tpl); MY_WORDS.mount(page, tpl); PRACTISE.mount(page, tpl); if (page.dataset.sheet !== tpl.id) { page.dataset.sheet = tpl.id; CLASS_FORMS.close(); }
+      OWN_FORM.mount(page, tpl); MY_WORDS.mount(page, tpl); SONG_PLAYER.mount(page, tpl); PRACTISE.mount(page, tpl); if (page.dataset.sheet !== tpl.id) { page.dataset.sheet = tpl.id; CLASS_FORMS.close(); }
     }
