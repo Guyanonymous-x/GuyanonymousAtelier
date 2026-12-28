@@ -14,7 +14,7 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - Verbs Worth Saving, Describing Words Worth Knowing, Tools and Things Around the House, Talking, Listening and Silence, and People and Their Pastimes. Each has a K to 12 version (1257 to 1261), a full version (1380 to 1384) and a poster (1822 to 1826).
 
 ## New: word posters with meanings
-- The posters of the word collections (1570 to 1648 and 1822 to 1826) have a new tick box, "A brief meaning under each word". It puts a short definition in smaller text under every large word, with about 20 words to a page, in colour or in black and white. Without the tick, the posters are as before.
+- The posters of the word collections (1570 to 1648 and 1822 to 1826) and the "ways to say" posters (1500 to 1538 and 1564 to 1568) have a new choice, "A brief meaning under each word". On one page, the words are as large as they can be, to read from a desk, and the meanings are in small print to walk up to: at least 5 points on letter paper and 6.5 at 11 x 17 inches. Up to 100 words fit. Or choose larger print on more pages. Without it, the posters are as before.
 
 ## Put right
 - **Older iPads:** the app stayed blank in Safari 15. The commands that it could not read are gone, and the build now refuses them. It has not been tried on such an iPad yet.

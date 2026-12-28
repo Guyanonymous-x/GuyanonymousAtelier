@@ -5,12 +5,12 @@
      */
     (() => {
       const { en } = PUNCT, own = words => (I18N.cur === 'en' ? words : en(words)), ownKit = K => ({ say: (words, ...rest) => K.say(own(words), ...rest), wideOf: (words, ...rest) => K.wideOf(own(words), ...rest) });
-      const UP_TO = [['all', 'All grades'], ['2', 'Kindergarten to grade 2'], ['4', 'Up to grade 4'], ['6', 'Up to grade 6'], ['8', 'Up to grade 8']], LOOK = [['colour', 'In colour'], ['plain', 'Black and white, to colour in']];
+      const UP_TO = [['all', 'All grades'], ['2', 'Kindergarten to grade 2'], ['4', 'Up to grade 4'], ['6', 'Up to grade 6'], ['8', 'Up to grade 8']], UNDER = [['no', 'No'], ['small', 'Yes, on one page, in small print'], ['large', 'Yes, in larger print, on more pages']], LOOK = [['colour', 'In colour'], ['plain', 'Black and white, to colour in']];
       const about = { tags: 'class', grades: 'K3 46 79 1012' }, T = WORDART.TONES, saywell = Object.fromEntries(SAYWELL.map(row => [row[1], row]));
       const page = work => ['draw', 224, work], pages = (title, list) => [title, ...list.flatMap((work, at) => (at ? [['page'], page(work)] : [page(work)]))];
-      const everyWord = id => (BIGWORDS[id][4] ? BIGWORDS[id][0] : [...saywell[id][7].flatMap(([, words]) => words), ...BIGWORDS[id][0]]), look = () => pSel('look', 'Look', 'colour', LOOK), tagsOn = () => pBool('tags', 'Grade beside each word', true);
+      const everyWord = id => (BIGWORDS[id][4] ? BIGWORDS[id][0] : [...saywell[id][7].flatMap(([, words]) => words), ...BIGWORDS[id][0]]), look = () => pSel('look', 'Look', 'colour', LOOK), under = () => pSel('under', 'A brief meaning under each word', 'no', UNDER), tagsOn = () => pBool('tags', 'Grade beside each word', true);
       // i18n-skip-start
-      const ALL = many => `What the ${many} words mean`, SOME = 'What the words mean';
+      const ALL = many => `What the ${many} words mean`, SOME = 'What the words mean', WAYS = many => `${many} ways to say`;
       const LINES = { 'thing-stuff': ['thing'], 'i-think': ['I think'], 'and-then': ['and then'], 'kind-of': ['kind of'], 'sort-of': ['sort of'], 'i-dont-care': ['I don’t', 'care'], 'its-not-fair': ['it’s', 'not fair'], 'i-cant': ['I can’t'], 'a-lot': ['a lot'] };
       const BOTH = { beautiful: 'beautiful & pretty', cool: 'cool & awesome', 'thing-stuff': 'thing & stuff', 'kind-of': 'kind of, sort of' };   // together on the posters of many words
       // the lettering and the picture for each word collection
@@ -110,12 +110,12 @@
         if (!BIGWORDS[id]) return;
         const [, lines, tip] = BIGWORDS[id], all = everyWord(id), means = Object.fromEntries(all.map(one => [one[0].toLowerCase(), one[2]])), tone = T.words[at % T.words.length];
         REF11.make(number, 'ways-' + id, BIGTITLES[id], 'Two posters for one overused word: many other ways to say it, from A to Z, and fifteen of them with a sentence. With pages that say what every word means. In colour, or black and white to colour in.',
-          Object.assign({ group: 'ways' }, about), [['ways', 'All the words, A to Z'], ['fifteen', 'Fifteen words with a sentence'], ['means', 'What the words mean']], [pSel('grade', 'Words for', 'all', UP_TO), look(), tagsOn()],
+          Object.assign({ group: 'ways' }, about), [['ways', 'All the words, A to Z'], ['fifteen', 'Fifteen words with a sentence'], ['means', 'What the words mean']], [pSel('grade', 'Words for', 'all', UP_TO), under(), look(), tagsOn()],
           (K, get) => {
             const to = get('grade') === 'all' ? 12 : +get('grade'), list = all.filter(one => one[1] <= to), kit = ownKit(K), plain = get('look') === 'plain';
             const sorted = [...list].sort((one, two) => WORDART.byLetter(one[0], two[0]));
             return {
-              ways: pages('', [() => WORDART.drawn(plain, () => WORDART.hundred(kit, id, linesOf(id), list.map(one => one[0]), tone))]),
+              ways: get('under') !== 'no' ? pages('', WORDART.drawn(plain, () => WORDART.defined(kit, [WAYS(list.length), linesOf(id).join(' ')], WORDART.HERO[id], list, tone, 3, 5, { small: get('under') === 'small', tall: 44 })).map(body => () => body)) : pages('', [() => WORDART.drawn(plain, () => WORDART.hundred(kit, id, linesOf(id), list.map(one => one[0]), tone))]),
               fifteen: pages('', [() => WORDART.drawn(plain, () => WORDART.friendly(kit, id, linesOf(id), lines.map(([word, sentence]) => [word, means[word.toLowerCase()], sentence]), tip, tone))]),
               means: get('means') && pages('', WORDART.drawn(plain, () => WORDART.glossary(kit, ALL(list.length), [['', sorted]], tone, { tags: get('tags'), size: { small: 3.5, normal: 4, large: 5 }[get('printSize')] })).map(body => () => body))
             };
@@ -150,14 +150,14 @@
         REF11.make(at < 79 ? 1570 + at : 1743 + at, 'poster-' + id,   // (1649 to 1668 are the word parts)
           `${title} (Poster)`, adult ? 'A poster with words of this collection, large and colourful, and pages that say what they mean. It is meant for home, not for the classroom. In colour, or black and white to colour in.' : 'A poster with words of this collection, large and colourful, and pages that say what they mean. Choose how many words, for which grades, and other words with another number. In colour, or black and white to colour in.',
           Object.assign({ group: adult ? 'postersHome' : 'posters' + shelf }, about, adult ? { tags: '', grades: '1012' } : {}), [['poster', 'The poster'], ['means', 'What the words mean']],
-          [pSel('many', 'How many words', '40', MANY), pSel('grade', 'Words for', 'all', UP_TO), pNum('version', 'Other words (another number)', 1, 1, 99, 1), pBool('under', 'A brief meaning under each word (about 20 words to a page)', false), look()],
+          [pSel('many', 'How many words', '40', MANY), pSel('grade', 'Words for', 'all', UP_TO), pNum('version', 'Other words (another number)', 1, 1, 99, 1), under(), look()],
           (K, get) => {
             const to = get('grade') === 'all' ? 12 : +get('grade'), ready = list.filter(row => row[6] <= to), short = get('many') === 'all' || id === 'very-long-words' ? ready : ready.filter(row => row[0].split(/[ -]/).every(part => part.length < 15)), fit = short.length ? short : ready, most = get('many') === 'all' ? fit.length : Math.min(+get('many'), fit.length), kit = ownKit(K), plain = get('look') === 'plain', names = [first, second];
             if (!fit.length) return { poster: ['', ['note', TX('The words of this collection start at grade {1}. Choose a higher grade.', Math.min(...list.map(row => row[6])))]] };
             // from easy to hard in even steps, so that a poster has some of each
             const steps = fit.length / most, words = Array.from({ length: most }, (_, turn) => fit[(Math.floor(turn * steps) + get('version') - 1) % fit.length]), some = [...new Set(words)];
             return {
-              poster: get('under') ? pages('', WORDART.drawn(plain, () => WORDART.defined(kit, names, hero, some.map(row => [row[0], row[6], row[3]]), tone, at % 3, id === 'very-long-words' ? 2 : 3)).map(body => () => body)) : pages('', [() => WORDART.drawn(plain, () => WORDART.collection(kit, names, hero, some.map(row => row[0]), tone, at % 3, id === 'very-long-words' && some.length < 60 || some.length <= 20 ? 2 : id === 'dinosaurs' && some.length < 60 ? 3 : 5))]),
+              poster: get('under') !== 'no' ? pages('', WORDART.drawn(plain, () => WORDART.defined(kit, names, hero, some.map(row => [row[0], row[6], row[3]]), tone, at % 3, id === 'very-long-words' && some.length < 60 ? 2 : 5, { small: get('under') === 'small' })).map(body => () => body)) : pages('', [() => WORDART.drawn(plain, () => WORDART.collection(kit, names, hero, some.map(row => row[0]), tone, at % 3, id === 'very-long-words' && some.length < 60 || some.length <= 20 ? 2 : id === 'dinosaurs' && some.length < 60 ? 3 : 5))]),
               means: get('means') && pages('', WORDART.drawn(plain, () => WORDART.meanings(kit, names, hero, some.map(row => [row[0], row[6], row[3]]), tone)).map(body => () => body))
             };
           });
