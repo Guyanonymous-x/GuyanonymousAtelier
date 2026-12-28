@@ -111,4 +111,5 @@
       if (onPhone()) article.querySelectorAll('.sw-typing').forEach(note => { const text = document.createElement('div'), more = document.createElement('button'); text.className = 'sw-brief'; text.append(...note.childNodes); more.type = 'button'; more.className = 'sw-jump'; more.textContent = TX('Read all of it'); more.addEventListener('click', () => { text.classList.remove('sw-brief'); more.remove(); }); note.append(text, more); });
       page.querySelector('.sw-bar')?.remove(); page.prepend(SHEET_BAR.build(tpl, article, !!sheet.pages, !!article.querySelector('.sw-spot, .sw-typing')));
       if (sheet.pages) SHEET_DRAW.start(page, tpl, article); else SHEET_DRAW.stop(page);
+      OWN_FORM.mount(page, tpl); if (page.dataset.sheet !== tpl.id) { page.dataset.sheet = tpl.id; CLASS_FORMS.close(); }
     }

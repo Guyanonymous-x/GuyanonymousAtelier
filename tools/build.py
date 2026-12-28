@@ -122,10 +122,12 @@ JS_ORDER = [
     'upgrade.js',  # V10: old links, files and favourites open the sheet or generator that replaced theirs
     'about.js', 'page10.js', 'examples.js',  # V10: instructions, captions with their sources, the smallest text size
     'twins.js',  # V10: near twins among the sheets, linked in the panel
+    'mod-own-form.js',  # V11.8: sheet 1669, make your own form
     'library.js',  # V10: the one list: every item's home, kind and tags
     'doors.js',
     'favs.js', 'packs.js',  # V10: a folder of favourites as one PDF, and ready packs
     'screen.js', 'notes.js',
+    'class-forms.js',  # V11.8: a form once for each student
     'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
     'library-ui.js',
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open

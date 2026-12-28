@@ -58,7 +58,7 @@
             let high = Math.min(tall - 0.8, boxed ? 14 : 7), top = y - high, left = a + 0.4; const right = b - 0.4;
             if (!boxed && b - a > 30 && HZ.some(h => h[2] > y + 4.5 && h[2] < y + 12 && Math.abs(h[0] - x0) < 0.5 && Math.abs(h[1] - x1) < 0.5)) { const low = Math.max(0, ...words.filter(t => hits(t, a, top + 0.8, b, y - 0.4)).map(t => t.y1)); if (low > top && low < y - 4.6 && words.every(t => !hits(t, a, top + 0.8, b, y - 0.4) || t.x0 > a - 0.6)) { top = low + 0.1; high = y - top; } } // the first of some writing lines, close under a small hint
             const said = words.filter(t => /\p{L}/u.test(t.s) && hits(t, a, lid && boxed ? lid[2] : top + 0.8, b, y - 0.4));
-            if (said.length && !boxed) continue; // words with a line under them: a heading
+            if (said.length && !boxed && !said.every(t => t.x0 < a - 0.5 && t.x1 < a + 8 && /[:：]\s*$/.test(t.s))) continue; // words with a line under them: a heading. A label that reaches a little over the beginning of its line is one before a blank
             if (said.length && !said.every(t => /[:：]\s*$/.test(t.s) || (lid && t.y1 < y - 4.5 && y - t.y1 > tall * 0.5 && said.length < 7))) continue; // a cell that already says something
             words.forEach(t => { if (hits(t, left, top + 0.8, right, y - 0.4) && t.x1 < a + (b - a) * 0.55 && t.x0 < a + 6) left = t.x1 + 1.5; });
             if (right - left < 10 || words.some(t => hits(t, left, top + 0.8, right, y - 0.4)) || !clear(left + 0.5, top + 1, right - 0.5, y - 0.6)) continue;
