@@ -14,6 +14,9 @@ KEEP = 'id d fill stroke stroke-width stroke-linecap stroke-linejoin fill-rule f
 NAMED = {'red': '#ff0000', 'white': '#ffffff', 'black': '#000000', 'blue': '#0000ff', 'green': '#008000', 'yellow': '#ffff00', 'gold': '#ffd700', 'navy': '#000080', 'maroon': '#800000', 'gray': '#808080', 'grey': '#808080', 'silver': '#c0c0c0', 'orange': '#ffa500', 'purple': '#800080', 'brown': '#a52a2a', 'olive': '#808000', 'teal': '#008080', 'tan': '#d2b48c', 'peru': '#cd853f', 'snow': '#fffafa', 'azure': '#f0ffff', 'ivory': '#fffff0', 'khaki': '#f0e68c', 'coral': '#ff7f50', 'crimson': '#dc143c', 'lime': '#00ff00', 'pink': '#ffc0cb', 'plum': '#dda0dd', 'sienna': '#a0522d', 'tomato': '#ff6347', 'wheat': '#f5deb3', 'beige': '#f5f5dc', 'bisque': '#ffe4c4', 'indigo': '#4b0082', 'linen': '#faf0e6', 'orchid': '#da70d6', 'salmon': '#fa8072', 'violet': '#ee82ee', 'aqua': '#00ffff', 'cyan': '#00ffff', 'fuchsia': '#ff00ff'}
 # mended: Belize had its white disc up and to the left of the wreath, and a little small (Dave saw it, and sent a picture of the right flag)
 MEND = {'bz': [('<circle cx="414.43" cy="301.623" fill="#fff" r="210"/>', '<circle cx="431.7" cy="314.19" fill="#fff" r="218.75"/>')]}
+MARK = '<path fill="#ffc828" stroke="#000" stroke-width="18" transform="translate(%d %d)" d="m-105-190h210v380h-210z"/>'
+# the 15 letters on the scroll of Morelos are text in its file: drawn as strokes, in the place and size of each letter
+LETTERS = {'T': 'M.5-13.4H11.7M6.1-13.4V0', 'I': 'M2.8-14.3V0', 'E': 'M12-13.4H2.5V-.9H12.3M2.5-7.4H11.4', 'R': 'M2.5 0V-13.4H8.6C13.6-13.4 13.6-6.6 8.6-6.6H2.5M8.2-6.6L13 0', 'A': 'M.9 0L6.6-14L12.4 0M2.9-5H10.4', 'Y': 'M.9-14L6.6-6L12.4-14M6.6-6V0', 'L': 'M2.4-14.3V-.9H10.4', 'B': 'M2.4-13.4H7.4C12-13.4 12-7.5 7.4-7.5H2.4M7.4-7.5C13.4-7.5 13.4-.9 7.4-.9H2.4zV-.9', 'D': 'M2.5-13.4H6.8C14.4-13.4 14.4-.9 6.8-.9H2.5z'}
 odd = []
 
 
@@ -93,6 +96,10 @@ def convert(code, path):
     text = open(path, encoding='utf-8').read()
     for old, new in MEND.get(code, []):
         assert text.count(old) == 1, code; text = text.replace(old, new)
+    if code == 'ca-nt':
+        line = '<path  marker-mid="url(#m)" stroke="none" d="m-1200-425h0 480v1140h480 480 480l-1680-570h480H0v1140h-480 960 0"/>'; spots = [(-1200, -425), (-720, -425), (-720, 715), (-240, 715), (240, 715), (720, 715), (-960, 145), (-480, 145), (0, 145), (0, 1285), (-480, 1285), (480, 1285)]
+        assert line in text; text = text.replace(line, ''.join(MARK % spot for spot in spots))
+    if code == 'mx-mor': text = re.sub(r'<text\s[^>]*?transform="([^"]+)"[^>]*>([A-Z])</text>', lambda found: '<path transform="%s" d="%s" fill="none" stroke="#1a171b" stroke-width="1.9"/>' % (found.group(1), LETTERS[found.group(2)]), text)
     root = Tree.fromstring(text); local = lambda tag: tag.split('}')[-1]; css = {}
     for node in root.iter():
         if local(node.tag) == 'style': css.update(rules(node.text or ''))
@@ -100,9 +107,24 @@ def convert(code, path):
     box = [float(one) for one in re.split(r'[ ,]+', root.get('viewBox').strip())] if root.get('viewBox') else [0, 0] + size
     if all(size) and abs(size[0] / size[1] - box[2] / box[3]) > .012: odd.append('%s: box %s, size %s, %s' % (code, box, size, root.get('preserveAspectRatio')))
 
+    if code != 'qa' and all(size) and abs(size[0] / size[1] - box[2] / box[3]) > .012:  # the drawing stands in the middle of a wider or taller ground
+        wide, tall = max(box[2], box[3] * size[0] / size[1]), max(box[3], box[2] * size[1] / size[0]); box = [box[0] - (wide - box[2]) / 2, box[1] - (tall - box[3]) / 2, wide, tall]
+    wanted = {value[1:] for node in root.iter() for key, value in node.attrib.items() if local(key) == 'href'}; where = {node.get('id'): node for node in root.iter() if node.get('id')}
+
     def write(node, top=False, size=1.0, named=False):
         tag = local(node.tag)
-        if tag in ('style', 'title', 'desc', 'metadata'): return ''
+        if tag in ('style', 'title', 'desc', 'metadata', 'namedview', 'perspective', 'foreignObject', 'marker'): return ''
+        if tag == 'switch': tag = 'g'
+        if tag == 'clipPath':  # a clip that points to a shape gets the shape itself
+            node = Tree.Element(node.tag, node.attrib) if not len(node) else node
+            for at, kid in enumerate(list(node)):
+                if local(kid.tag) != 'use': continue
+                more = {local(key): value for key, value in kid.attrib.items()}
+                if more['href'][1:] not in where: odd.append('%s: clip without its shape %s' % (code, more['href'])); continue
+                true = where[more['href'][1:]]; shape = Tree.Element(true.tag, {key: value for key, value in true.attrib.items() if key != 'id'})
+                move = ' '.join(filter(None, [more.get('transform'), 'translate(%s %s)' % (more.get('x', 0), more.get('y', 0)) if more.get('x') or more.get('y') else None, true.get('transform')]))
+                if move: shape.set('transform', move)
+                node.remove(kid); node.insert(at, shape)
         if tag not in ('svg', 'g', 'defs', 'path', 'use', 'clipPath', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'linearGradient', 'radialGradient', 'stop'): odd.append('%s: <%s>' % (code, tag)); return ''
         have = {local(key): value for key, value in node.attrib.items()}
         for name in (have.get('class') or '').split(): have.update(css.get(name, {}))
@@ -120,10 +142,11 @@ def convert(code, path):
             for key, value in kin.attrib.items(): have.setdefault(local(key), value)
             if len(node) == 0: node = Tree.Element(node.tag, node.attrib); node.extend(list(kin))
         if tag.endswith('Gradient'): have.pop('href', None)
+        if have.get('fill', '').startswith('url(') and float(have.get('opacity') or have.get('fill-opacity') or 1) < .35: return ''  # a faint shine over the colours: the app draws gradients solid
         if tag == 'stop' and have.get('stop-opacity', '1') != '1': odd.append('%s: stop-opacity %s' % (code, have['stop-opacity']))
         if tag == 'stop' and have.get('offset', '').endswith('%'): have['offset'] = '%g' % (float(have['offset'][:-1]) / 100)
         if have.get('clip-rule') == 'evenodd': have['fill-rule'] = 'evenodd'
-        size *= grow(have.get('transform')); named = named or tag == 'defs' or bool(have.get('id'))
+        size *= grow(have.get('transform')); named = named or have.get('id') in wanted
         # a round shape as a path, so that it stays right when a flag is stretched into the shape of its country
         if tag in ('circle', 'ellipse'):
             wide, tall = [float(have.pop(key, None) or have.get('r') or 0) for key in ('rx', 'ry')]; have.pop('r', None); x, y = [float(have.pop(key, None) or 0) for key in ('cx', 'cy')]; tag = 'path'
@@ -133,11 +156,12 @@ def convert(code, path):
             value = have.get(key)
             if value is None: continue
             value = re.sub(r'\s+', ' ', value.strip())
-            if key == 'd' and not named: short = tight(value, max(0, math.ceil(-math.log10(box[2] / 9000 / size)))); value = short if len(short) < len(value) else value
+            if key == 'd': short = tight(value, max(0, math.ceil(-math.log10(box[2] / 9000 / size))) + (3 if named else 0)); value = short if len(short) < len(value) or 'e' in value else value
             if key in ('fill', 'stroke', 'stop-color'):
                 value = NAMED.get(value.lower(), value); value = have.get('color', '#000000') if value == 'currentColor' else value
                 mix = re.fullmatch(r'rgb\((\d+), ?(\d+), ?(\d+)\)', value); value = '#%02x%02x%02x' % tuple(map(int, mix.groups())) if mix else value
                 if not re.fullmatch(r'#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?|none|url\(#[\w-]+\)', value): odd.append('%s: colour %s' % (code, value))
+            if key == 'id' and value not in wanted and tag not in ('clipPath', 'linearGradient', 'radialGradient'): continue
             if key == 'id': value = code + '-' + value
             if value.startswith('url(#'): value = value.replace('url(#', 'url(#%s-' % code)
             if key in ('stroke-width', 'x', 'y', 'width', 'height'): value = re.sub(r'px$', '', value)

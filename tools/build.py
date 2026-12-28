@@ -118,13 +118,13 @@ JS_ORDER = [
     'forms.js',  # V10: PDFs to fill in on screen
     'paper-export.js',
     'braille-export.js',
-    'grades.js',
     'upgrade.js',  # V10: old links, files and favourites open the sheet or generator that replaced theirs
     'about.js', 'page10.js', 'examples.js',  # V10: instructions, captions with their sources, the smallest text size
     'twins.js',  # V10: near twins among the sheets, linked in the panel
     # V11.8: new sections, sheets 1672 to 1757
-    'mod-new-science.js', 'mod-new-cooking.js', 'mod-new-trips.js', 'mod-new-parties.js', 'mod-new-pets.js', 'mod-new-own.js', 'mod-new-canada.js', 'mod-new-older.js', 'mod-new-debate.js', 'mod-new-escape.js', 'mod-new-manners.js', 'mod-new-sciposters.js', 'mod-new-letterstories.js', 'mod-songs.js', 'mod-bingo.js', 'mod-gifts.js', 'mod-schedule.js', 'mod-pride-flags.js', 'flagdata.js', 'statedata.js', 'mod-world-flags.js',
+    'mod-new-science.js', 'mod-new-cooking.js', 'mod-new-trips.js', 'mod-new-parties.js', 'mod-new-pets.js', 'mod-new-own.js', 'mod-new-canada.js', 'mod-new-older.js', 'mod-new-debate.js', 'mod-new-escape.js', 'mod-new-manners.js', 'mod-new-sciposters.js', 'mod-new-letterstories.js', 'mod-songs.js', 'mod-bingo.js', 'mod-gifts.js', 'mod-schedule.js', 'mod-pride-flags.js', 'flagdata.js', 'statedata.js', 'northdata.js', 'mod-world-flags.js',
     'mod-own-form.js',  # V11.8: sheet 1669, make your own form
+    'grades.js',  # after every module that makes sheets
     'mod-my-words.js', 'practise.js',  # V11.8: your own word collection, and practice on screen
     'mod-own-pictures.js',  # V11.8: stencil maker (1760) and a photo to make (1761)
     'library.js',  # V10: the one list: every item's home, kind and tags

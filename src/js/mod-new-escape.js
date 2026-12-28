@@ -132,7 +132,7 @@
     // ---- 1795: how to run it ----
     REF11.make(1795, 'escape-run', 'How to run a classroom escape room',
       'Set-up, teams, the course of the game with times, hints, how it works for everybody, how to write good puzzles, and a plan to fill in.',
-      { web: true, group: 'escape', tags: 'class' },
+      { web: true, group: 'escape', tags: 'class', grades: '46 79 1012' },
       [['course', 'Set-up and course'], ['teams', 'Teams and hints'], ['all', 'So that it works for everybody'], ['write', 'Write your own puzzles'], ['mine', 'My plan, to fill in']],
       [pNum('students', 'How many students', 24, 6, 60), pNum('minutes', 'Playing time in minutes', 40, 5, 180)],
       (K, get) => {
