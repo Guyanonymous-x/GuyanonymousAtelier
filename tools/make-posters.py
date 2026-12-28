@@ -63,12 +63,18 @@ LISTS = [(1545, 'meeting-and-praise', 'Say It Another Way: Meeting and Praise'),
          (1555, 'kind-words', 'Kind Words to Tell Someone, A to Z'), (1556, 'feelings', 'Feelings, A to Z'), (1557, 'action-words', 'Action Words, A to Z'), (1558, 'story-people', 'People in a Story, A to Z'), (1559, 'sound-words', 'Sound Words, A to Z'),
          (1560, 'food-words', 'Food Words, A to Z'), (1561, 'weather-words', 'Weather Words, A to Z'), (1562, 'thinking-words', 'Thinking Words, A to Z'), (1563, 'team-words', 'Teamwork Words, A to Z')]
 have = {name[:-5] for name in os.listdir(MORE)}
+# the second word of a pair that was split (sheets from 1564, new ones at the end only); the first word keeps the sheet of the pair
+SECOND = [(1564, 'pretty'), (1565, 'awesome'), (1566, 'stuff'), (1567, 'sort-of'), (1568, 'i-dont-care')]
 big, titles = {}, {}
-for name in [one for _, names in GROUPS for one in names.split()]:
+for name in [one for _, names in GROUPS for one in names.split()] + [one for _, one in SECOND]:
     if name not in have:
         print('not written yet: ' + name)
         continue
     data = json.load(io.open(os.path.join(MORE, name + '.json'), encoding='utf-8'))
+    if 'all' in data:   # a list of its own, nothing from the poster file
+        big[name] = [data['all'], data['lines'], data['tip'], data['ten'], 1]
+        titles[name] = '%d Ways to Say “%s”' % (len(data['all']), data['word'])
+        continue
     say = json.load(io.open(os.path.join(HERE, 'src', 'posters', 'say', name + '.json'), encoding='utf-8'))
     big[name] = [data['more'], data['lines'], data['tip'], data['ten']]
     many = len(data['more']) + sum(len(part['words']) for part in say['groups'])
@@ -84,8 +90,8 @@ for number, name, title in LISTS:
     lists.append([number, name, data['kind'], title, data['title'], data['rows']])
 pack = lambda thing: json.dumps(thing, ensure_ascii=False, separators=(',', ':'))
 text = ('    // The words of the big word posters. Made by tools/make-posters.py from src/posters/say-more and src/posters/lists: change those files, not this one.\n'
-        '    // BIGWORDS: id: [more words [word, grade, meaning], fifteen [word, sentence], tip, ten for the poster of many words]. BIGQUILTS: [id, title, lettering, words]. BIGLISTS: [sheet, id, kind, title, lettering, rows]\n'
+        '    // BIGWORDS: id: [more words [word, grade, meaning], fifteen [word, sentence], tip, ten for the poster of many words, 1: these are all the words]. BIGSECOND: [sheet, id]. BIGQUILTS: [id, title, lettering, words]. BIGLISTS: [sheet, id, kind, title, lettering, rows]\n'
         '    // i18n-skip-start\n    const BIGWORDS = {\n' + ',\n'.join('%s:%s' % (pack(name), pack(row)) for name, row in big.items()) + '\n    };\n'
-        '    const BIGTITLES = ' + pack(titles) + ';\n    const BIGQUILTS = [\n' + ',\n'.join(pack(row) for row in quilts) + '\n    ];\n    const BIGLISTS = [\n' + ',\n'.join(pack(row) for row in lists) + '\n    ];\n    // i18n-skip-end\n')
+        '    const BIGSECOND = ' + pack(SECOND) + ';\n    const BIGTITLES = ' + pack(titles) + ';\n    const BIGQUILTS = [\n' + ',\n'.join(pack(row) for row in quilts) + '\n    ];\n    const BIGLISTS = [\n' + ',\n'.join(pack(row) for row in lists) + '\n    ];\n    // i18n-skip-end\n')
 io.open(os.path.join(HERE, 'src', 'js', 'bigwords.js'), 'w', encoding='utf-8', newline='\n').write(text)
 print('%d words with big posters, %d together, %d lists, %d letters' % (len(big), len(quilts), len(lists), len(text)))

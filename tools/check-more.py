@@ -30,8 +30,13 @@ def there(folder):
 
 
 asked = sys.argv[1:]
+PAIRS = [('beautiful', 'pretty'), ('cool', 'awesome'), ('thing-stuff', 'stuff'), ('kind-of', 'sort-of'), ('whatever', 'i-dont-care')]   # one poster file in say, two words with their own list
 for name in [one for one in there('say-more') if not asked or one in asked]:
-    data, say = load('say-more', name), load('say', name)
+    data = load('say-more', name)
+    if 'all' in data:   # a list that stands alone: nothing comes from the poster file
+        data['more'], say = data['all'], {'word': data['word'], 'groups': []}
+    else:
+        say = load('say', name)
     old = {one['w'].lower(): one['m'] for group in say['groups'] for one in group['words']}
     new = [one[0].lower() for one in data['more']]
     every = set(old) | set(new)
@@ -71,6 +76,22 @@ for name in [one for one in there('say-more') if not asked or one in asked]:
         short(name + ' ten', one, 14)
     signs(name, data)
     print('%s: %d and %d words, %d in all' % (name, len(old), len(new), len(every)))
+for first, second in PAIRS:
+    if (not asked or first in asked or second in asked) and second in there('say-more'):
+        one, two = load('say-more', first), load('say-more', second)
+        if 'all' not in one or 'all' not in two:
+            faults.append('%s, %s: not both have a list of their own' % (first, second))
+            continue
+        words = [{row[0].lower() for row in data['all']} for data in (one, two)]
+        both = words[0] & words[1]
+        if len(both) > min(len(some) for some in words) / 2:
+            faults.append('%s, %s: %d words in both lists, more than half' % (first, second, len(both)))
+        if len({row[0].lower() for row in one['lines']} & {row[0].lower() for row in two['lines']}) > 5:
+            faults.append('%s, %s: more than 5 of the 15 words are the same' % (first, second))
+        if {row[1] for row in one['lines']} & {row[1] for row in two['lines']}:
+            faults.append('%s, %s: a sentence is in both' % (first, second))
+        if one['tip'] == two['tip']:
+            faults.append('%s, %s: the same tip' % (first, second))
 for name in [one for one in there('lists') if not asked or one in asked]:
     data = load('lists', name)
     if data['kind'] == 'alphabet':

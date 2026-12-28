@@ -54,7 +54,36 @@ WORDS = {
     'Thinking Words, A to Z': ('Mots pour réfléchir, de A à Z', 'Palabras para pensar, de la A a la Z'),
     'Teamwork Words, A to Z': ('Mots du travail d’équipe, de A à Z', 'Palabras de equipo, de la A a la Z'),
 }
+WORDS.update({
+    'A poster with words of this collection, large and colourful, and pages that say what they mean. Choose how many words, for which grades, and other words with another number. In colour, or black and white to colour in.':
+        ('Une affiche avec des mots anglais de cette collection, en grand et en couleurs, et des pages qui donnent leur sens. Choisissez combien de mots, pour quelles années, et d’autres mots avec un autre numéro. En couleur, ou en noir et blanc à colorier.',
+         'Un cartel con palabras inglesas de esta colección, grandes y de colores, y páginas que explican qué significan. Elija cuántas palabras, para qué grados, y otras palabras con otro número. En color, o en blanco y negro para colorear.'),
+    'A poster with words of this collection, large and colourful, and pages that say what they mean. It is meant for home, not for the classroom. In colour, or black and white to colour in.':
+        ('Une affiche avec des mots anglais de cette collection, en grand et en couleurs, et des pages qui donnent leur sens. Elle est faite pour la maison, pas pour la classe. En couleur, ou en noir et blanc à colorier.',
+         'Un cartel con palabras inglesas de esta colección, grandes y de colores, y páginas que explican qué significan. Es para la casa, no para el salón de clases. En color, o en blanco y negro para colorear.'),
+    'How many words': ('Nombre de mots', 'Cuántas palabras'),
+    '20, very large': ('20, très grands', '20, muy grandes'),
+    '40, large': ('40, grands', '40, grandes'),
+    'All of them, small': ('Tous, en petit', 'Todas, pequeñas'),
+    'Other words (another number)': ('D’autres mots (un autre numéro)', 'Otras palabras (otro número)'),
+    'Posters of the word collections': ('Affiches des collections de mots', 'Carteles de las colecciones de palabras'),
+    'The word collections': ('Les collections de mots', 'Las colecciones de palabras'),
+    'Posters for home, not for the classroom': ('Affiches pour la maison, pas pour la classe', 'Carteles para la casa, no para el salón de clases'),
+    '{1} (Poster)': ('{1} (affiche)', '{1} (cartel)'),
+    'Posters: places': ('Affiches : lieux', 'Carteles: lugares'),
+    'Posters: things and kinds': ('Affiches : choses et espèces', 'Carteles: cosas y clases'),
+    'Posters: a writer’s toolbox': ('Affiches : la boîte à outils de l’écriture', 'Carteles: la caja de herramientas de quien escribe'),
+    'Posters: word play and wonder': ('Affiches : jeux de mots et merveilles', 'Carteles: juegos de palabras y maravillas'),
+    'Posters: lost and old words': ('Affiches : mots perdus et anciens', 'Carteles: palabras perdidas y antiguas'),
+    'Posters: words from Greek and Latin': ('Affiches : mots venus du grec et du latin', 'Carteles: palabras del griego y del latín'),
+    'Posters: subjects and ideas': ('Affiches : sujets et idées', 'Carteles: temas e ideas'),
+    'Posters: Canada and winter': ('Affiches : le Canada et l’hiver', 'Carteles: Canadá y el invierno'),
+    'Posters: patterns and drawing': ('Affiches : motifs et dessin', 'Carteles: patrones y dibujo'),
+})
 known = {'fr': {}, 'es': {}}
+looks = re.search(r"const LOOKS = \{\n        '(.*?)\n      \};", io.open(os.path.join(HERE, 'src', 'js', 'mod-wordposters.js'), encoding='utf-8').read().split('for each word collection', 1)[1], re.S).group(0)
+main = {lang: json.load(io.open(os.path.join(HERE, 'src', 'i18n', lang + '.json'), encoding='utf-8')) for lang in ('fr', 'es')}
+collections = [title for name, title in re.findall(r'^\[\d+,"([^"]+)",("(?:[^"\\\\]|\\\\.)*")', io.open(os.path.join(HERE, 'src', 'js', 'wordbook.js'), encoding='utf-8').read(), re.M) if "'%s': [" % name in looks]
 for spot, lang in enumerate(('fr', 'es')):
     for name in os.listdir(os.path.join(HERE, 'src', 'i18n', 'parts')):
         if name.endswith('.%s.json' % lang) and not name.startswith('mod-wordposters.'):
@@ -64,6 +93,8 @@ for spot, lang in enumerate(('fr', 'es')):
         many, names = re.match(r'(\d+) Ways to Say (.*)$', title).groups()
         names = re.findall('“(.*?)”', names)
         rows[title] = ('%s façons de dire %s' % (many, ' ou '.join('« %s »' % one for one in names)) if lang == 'fr' else '%s maneras de decir %s' % (many, ' o '.join('“%s”' % one for one in names)))
+    for title in [json.loads(one) for one in collections]:
+        rows[title + ' (Poster)'] = known[lang].get(title, main[lang].get(title)) + (' (affiche)' if lang == 'fr' else ' (cartel)')
     text = '{\n' + ',\n'.join(' %s: %s' % (json.dumps(key, ensure_ascii=False), json.dumps(value, ensure_ascii=False)) for key, value in rows.items()) + '\n}\n'
     io.open(os.path.join(HERE, 'src', 'i18n', 'parts', 'mod-wordposters.%s.json' % lang), 'w', encoding='utf-8', newline='\n').write(text)
     print(lang, len(rows), 'strings;', 'already there:', [key[:30] for key in WORDS if key in known[lang]])

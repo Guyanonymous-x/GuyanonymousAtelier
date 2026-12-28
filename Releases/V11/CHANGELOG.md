@@ -1,11 +1,12 @@
 # Guy's Atelier v11.7: changes (in work, not published)
 
 ## New: big word posters
-- 57 new sheets of posters to hang up, with large lettering, characters and colours of their own. They are in Words, under "Word posters", and in School. The words are in English.
-- One sheet for each of the 39 overused words (1500 to 1538): "100 Ways to Say “Nice”" and so on. The first poster has all the words from A to Z: 100, or 75 or 50 where a word honestly has no more. The second has fifteen of them, each with its meaning and a sentence. The pages after it say what every word means, with its grade.
+- 139 new sheets of posters to hang up, with large lettering, characters and colours of their own. They are in Words, under "Word posters", and in School. The words are in English.
+- One sheet for each of the 44 overused words (1500 to 1538 and 1564 to 1568): "100 Ways to Say “Nice”" and so on. The first poster has all the words from A to Z: 100, or 75 or 50 where a word honestly has no more. The second has fifteen of them, each with its meaning and a sentence. The pages after it say what every word means, with its grade.
 - Three posters with many overused words together, each with ten better ones (1540 to 1542).
 - Six posters of everyday phrases, such as "Let me know", "I'm sorry" and "I don't get it": four ways to say each with friends, and four that are more formal (1545 to 1550).
 - Nine lists from A to Z with a short meaning for each word: kind words to tell someone, feelings, action words, people in a story, sounds, food, weather, thinking and teamwork (1555 to 1563).
+- A poster for 77 of the word collections (1570 to 1648), from the kitchen and the hockey rink to space and dinosaurs: 20, 40, 80 or all of the words, large and colourful, for the grades you choose, and pages that say what they mean. Another number gives other words. The posters about drinks and parties, Canadian insults, and weddings are only in Words, not in School.
 - Every one of them can also be printed in black and white, with large open letters and pictures to colour in.
 
 ## Better

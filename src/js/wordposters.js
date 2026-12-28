@@ -2,6 +2,7 @@
      * Word posters to hang up (Dave, 27 December 2026: "Posters are more graphic design oriented"): one big lettered word, one idea, one set of colours on each.
      * Every poster is one page, drawn on the frame of the sheets, 20 to 201 across and 9 to 262 down. The words stay English.
      * hundred: 100 (75, 50) ways to say a word. glossary: what the words mean. friendly: 15 words, each with what it means and a sentence. phrases: everyday phrases, with friends and more formal.
+     * collection, meanings: the words of one word collection, large, and with what they mean on ribbons.
      * quilt: many overused words, a patch for each. alphabet: a list from A to Z on coloured ribbons.
      */
     // i18n-skip-start: the posters are English in every language of the app
@@ -24,7 +25,7 @@
         o = o || {}; const track = (o.track || 0) * size, full = wideOf(text, size, o.track); let here = x - (o.anchor === 'middle' ? full / 2 : o.anchor === 'end' ? full : 0); const spots = [];
         [...text].forEach((letter, at) => { const [wide, way] = sign(letter), step = wide * size / 1000; if (way) spots.push([here + step / 2, wide, way, o.hop ? [-1, 0.8, -0.4, 1][at % 4] * o.hop : 0]); here += step + track; });
         const all = (dx, dy, paint, thick) => spots.map(([middle, wide, way, hop]) => `<g transform="translate(${num(middle + dx)} ${num(y + dy + hop * size * 0.012)}) rotate(${num(hop * 1.6)}) scale(${+(size / 1000).toFixed(5)}) translate(${-wide / 2} 0)"><path d="${way}" fill="${paint}"${thick ? ` stroke="${paint}" stroke-width="${num(thick * 1000 / size)}" stroke-linejoin="round"` : ''}/></g>`).join('');
-        if (mono) return size > 15 ? all(0, 0, DARK, 1.1) + all(0, 0, '#fff') : all(0, 0, DARK);
+        if (mono) return size > 15 || o.open ? all(0, 0, DARK, 1.1) + all(0, 0, '#fff') : all(0, 0, DARK);
         return (o.shade ? all(size * 0.035, size * 0.045, o.shade, o.cut || 0) : '') + (o.cut ? all(0, 0, o.edge || '#fff', o.cut) : '') + all(0, 0, fill);
       }
       const write = (K, words, x, y, size, weight, anchor, fill) => K.say(words, x, y, size, weight, anchor, mono ? DARK : fill);
@@ -75,7 +76,54 @@
         scales: () => shape('M0 -12V10M-7 12H7', 'none', '#4a3589', 2) + shape('M-11 -5L11 -11', 'none', '#4a3589', 1.8) + shape('M-15.4 3L-11 -5L-6.6 3M6.6 -3L11 -11L15.4 -3', 'none', '#4a3589', 0.8) + shape('M-16 3h10a5 5 0 0 1 -10 0Z', '#ffb703') + shape('M6 -3h10a5 5 0 0 1 -10 0Z', '#12977f') + disc(0, -13, 2, '#e2452d'),
         sprout: () => shape('M0 3Q0 -4 0 -7', 'none', '#2f7a34', 1.8) + shape('M0 -5Q-10 -4 -11 -12Q-2 -13 0 -5ZM0 -7Q8 -7 10 -14Q1 -15 0 -7Z', '#5fb562') + shape('M-8 2H8L6 13H-6Z', '#d9743a') + place(0, 7, eyes(-1, 2.2) + curve(1.4, 1.9, 2.4), 1)
       };
-      const HERO = { good: 'star', bad: 'rain', nice: 'sun', big: 'whale', small: 'mouse', beautiful: 'flower', cool: 'shades', weird: 'alien', fun: 'balloon', interesting: 'lens', hard: 'mountain', easy: 'plane', important: 'bang', very: 'flame', really: 'star', 'a-lot': 'worm', happy: 'sun', sad: 'rain', mad: 'volcano', scared: 'ghost', tired: 'moon', said: 'bubble', went: 'rocket', walked: 'boot', looked: 'owl', got: 'gift', made: 'pencil', put: 'box', shows: 'lens', like: 'heart', 'thing-stuff': 'box', 'i-think': 'bulb', because: 'bulb', 'and-then': 'worm', 'kind-of': 'drift', literally: 'book', whatever: 'cat', 'its-not-fair': 'scales', 'i-cant': 'sprout' };
+      // more little pictures, for the posters of the word collections
+      Object.assign(HEROES, {
+        pot: () => shape('M-10 -1h-2.6a1.8 1.8 0 0 0 0 3.6h2.6M10 -1h2.6a1.8 1.8 0 0 1 0 3.6h-2.6', 'none', '#8f1f12', 1.6) + rect(-10, -5, 20, 15, '#e2452d', 3.4) + rect(-11.6, -7.4, 23.2, 3.4, '#8f1f12', 1.7) + disc(0, -9.4, 2, '#8f1f12') + smile(0.6, 3.2),
+        puck: () => shape('M8.6 -13.4L11.6 -12.4L3.2 6.4Q1.8 9.6 -1.6 9.6H-12V5.8H-2.4Q-0.6 5.8 0.2 4.2Z', '#c07a3a') + shape('M-12 5.8H-7V9.6H-12Z', '#1c2340') + shape('M-9 -4.6V-0.6Q-9 1.8 -4 1.8T1 -0.6V-4.6Z', '#1c2340') + oval(-4, -4.6, 5, 2, '#4a5270'),
+        ship: () => rect(-0.8, -13, 1.6, 17, '#5b3a1a') + shape('M1.4 -12Q11.6 -8 10.4 1.6H1.4Z', '#e2452d') + shape('M-1.4 -10Q-10.6 -6 -9.4 1.6H-1.4Z', '#ffd23f') + shape('M-13 3.4H13L8.6 11.6H-8.6Z', '#8a5a2b') + [-5, 0, 5].map(x => disc(x, 7, 1.3, '#ffd9a0')).join(''),
+        shell: () => shape('M-3.4 8.4L-6.6 11.6H6.6L3.4 8.4Z', '#e8705a') + shape('M0 10L-11.6 -1.4Q-12 -11.4 0 -11.6Q12 -11.4 11.6 -1.4Z', '#ff9f7a') + shape('M-1.4 7L-6.4 -9M1.4 7L6.4 -9', 'none', '#e8705a', 1) + smile(-2.4),
+        note: () => shape('M-5.4 -9.6L9.4 -13V-8L-5.4 -4.6Z', '#7a3fa0') + rect(-5.4, -8, 2, 15.6, '#7a3fa0') + rect(7.4, -11, 2, 15.4, '#7a3fa0') + oval(-7.2, 7.8, 3.9, 3.1, '#7a3fa0') + oval(5.6, 4.6, 3.9, 3.1, '#7a3fa0'),
+        castle: () => rect(-0.5, -14, 1, 8, '#5b3a1a') + shape('M0.5 -14L6 -12.2L0.5 -10.4Z', '#e2452d') + shape('M-11.4 11.4V-7.4H-7.6V-4.4H-3.8V-7.4H3.8V-4.4H7.6V-7.4H11.4V11.4Z', '#a9b4c6') + shape('M-3 11.4V8a3 3 0 0 1 6 0V11.4Z', '#6b4a2b') + eyes(-0.4) + blush(-6.4, 2.6, 1.4) + blush(6.4, 2.6, 1.4) + curve(2, 2, 2.4),
+        barn: () => shape('M-10.4 11.4V-2.6L-6.4 -9.4L0 -12.6L6.4 -9.4L10.4 -2.6V11.4Z', '#d13a23') + rect(-3.6, 3.4, 7.2, 8, '#fff', 0.6) + shape('M-3.6 3.4L3.6 11.4M3.6 3.4L-3.6 11.4', 'none', '#d13a23', 0.9) + eyes(-4) + blush(-6.2, -1.2, 1.4) + blush(6.2, -1.2, 1.4) + curve(-1.6, 2, 2.2),
+        tent: () => shape('M0 -11.4L13 10.4H-13Z', '#2f9a55') + shape('M0 -3.6L4.8 10.4H-4.8Z', '#ffd23f') + shape('M0 -11.4L-1.8 -14M0 -11.4L1.8 -14', 'none', '#6b4a2b', 1.2) + disc(-5.6, 5.4, 1, DARK) + disc(5.6, 5.4, 1, DARK),
+        planet: () => disc(0, 0, 9, '#ffb703') + smile(-2, 3) + shape('M-8.6 -1.4Q-15.6 4 -13.6 6.2Q-10.6 9 4.6 1.4Q16 -4.6 13.8 -7.2Q12 -8.8 7.2 -6.6', 'none', '#7a3fa0', 1.8),
+        palette: () => shape('M0 -10.4Q13.4 -10 13 0Q12.6 4.4 7.6 3.8Q3.6 3.6 4.4 7Q5 10.6 0 10.4Q-13 9.6 -13 0T0 -10.4Z', '#e8b878') + [[-7.6, -3.6, '#e2452d'], [-2, -6.8, '#ffd23f'], [4.4, -6.2, '#2f9a55'], [8.6, -2, '#2f7de1'], [-8, 3.2, '#7a3fa0']].map(([x, y, fill]) => disc(x, y, 1.9, fill)).join('') + place(-1.6, 2, smile(), 0.7),
+        gem: () => shape('M-7.4 -9.6H7.4L12.6 -3.2L0 11.8L-12.6 -3.2Z', '#4fc0ea') + shape('M-12.6 -3.2H12.6M-7.4 -9.6L-4.6 -3.2L0 -9.6L4.6 -3.2L7.4 -9.6', 'none', '#1786b5', 0.8) + place(0, 1, smile(), 0.78),
+        dino: () => shape('M-13 10.6Q-9.6 9.6 -9 5Q-8 -2.4 -1 -3V-8.6Q-1 -13 3.4 -13H8.4Q12.6 -13 12.6 -9.2Q12.6 -5.8 8 -5.8H5.6V11H1.6V7.6H-3.4V11H-7.4V9Q-9.6 11.4 -13 10.6Z', '#5fb562') + shape('M-8.6 1.6L-10.4 -1.6L-6.4 -1.4L-6.4 -5L-3.2 -3L-2.2 -6.4L-1 -4', '#f29b38') + disc(5.4, -9.8, 1.1, DARK) + curve(-7.6, 1.6, 1.4) + blush(2.6, -7, 1.3),
+        leaf: () => shape('M0 -13L2.8 -8L6.6 -9.6L5.4 -3.6L9 -6.2L10 -3.8L13.2 -4.2L11.2 1.2L12.8 2.6L6.2 7.6L6.8 10L0.9 9.2V13.4H-0.9V9.2L-6.8 10L-6.2 7.6L-12.8 2.6L-11.2 1.2L-13.2 -4.2L-10 -3.8L-9 -6.2L-5.4 -3.6L-6.6 -9.6L-2.8 -8Z', '#d13a23') + smile(0.4, 3),
+        hat: () => oval(0, 7, 13.4, 3.8, '#4a3589') + shape('M-8 7Q-8.6 -2 -7.4 -9.6Q0 -12 7.4 -9.6Q8.6 -2 8 7Q0 10 -8 7Z', '#6a52b3') + shape('M-8.1 3.4Q0 6.6 8.1 3.4V7Q0 10 -8.1 7Z', '#ffb703') + place(0, -2, smile(), 0.8),
+        spool: () => rect(-6.6, -8, 13.2, 16, '#e2452d') + shape('M-6.6 6L6.6 3.6M6.6 5.6Q12.6 6 11.4 11.6', 'none', '#8f1f12', 0.9) + rect(-9, -11.4, 18, 4, '#d9a066', 1.8) + rect(-9, 7.4, 18, 4, '#d9a066', 1.8) + place(0, -1.4, smile(), 0.86),
+        wheel: () => disc(0, 0, 11, '#fff', '#8a5a2b', 2.8) + Array.from({ length: 6 }, (_, at) => place(0, 0, shape('M0 -2V-9.8', 'none', '#8a5a2b', 1.6), 1, at * 60)).join('') + disc(0, 0, 4.6, '#ffb703') + place(0, 0.2, smile(), 0.42),
+        die: () => rect(-10.6, -10.6, 21.2, 21.2, '#fff', 4, DARK, 0.9) + [[-7, -7], [7, -7], [-7, 7], [7, 7]].map(([x, y]) => disc(x, y, 1.6, '#e2452d')).join('') + place(0, 0, smile(), 0.84),
+        mask: () => shape('M-10.4 -9.6Q0 -6.6 10.4 -9.6Q12 7 0 11.8Q-12 7 -10.4 -9.6Z', '#ffd23f') + shape('M-6.6 -2.6Q-4 -5.8 -1.4 -2.6M1.4 -2.6Q4 -5.8 6.6 -2.6', 'none', DARK, 1.2) + blush(-6.4, 1.6, 1.6) + blush(6.4, 1.6, 1.6) + shape('M-4.6 2.4Q0 4 4.6 2.4Q4 8 0 8T-4.6 2.4Z', '#7c1f2b'),
+        ruler: () => place(0, 0, rect(-14, -5, 28, 10, '#ffd23f', 1.4) + shape('M-11 -5v3M-7.4 -5v2M-3.8 -5v3M-0.2 -5v2M3.4 -5v3M7 -5v2M10.6 -5v3', 'none', DARK, 0.7) + place(0, 1.4, smile(), 0.62), 1, -24),
+        coin: () => disc(0, 0, 11.4, '#ffb703', '#c98a00', 1.4) + shape('M-7.8 -4Q-6.4 -7.6 -2.8 -8.6', 'none', '#fff', 1.4) + smile(-1.2),
+        house: () => rect(5, -10, 3.4, 7, '#8a5a2b') + rect(-9.4, -1.4, 18.8, 12.8, '#fff0d6') + shape('M-12.6 0L0 -11.8L12.6 0Z', '#d13a23') + shape('M-2.4 11.4V7.6a2.4 2.4 0 0 1 4.8 0V11.4Z', '#0b7a75') + eyes(2.4, 5) + blush(-6.4, 5.2, 1.3) + blush(6.4, 5.2, 1.3),
+        apple: () => shape('M0 -6Q-0.6 -10 1.6 -12.6', 'none', '#6b4a2b', 1.6) + shape('M1.4 -9Q5 -13.4 9 -11Q6 -7.4 1.4 -9Z', '#2f9a55') + shape('M0 -6.4Q-11.4 -11 -11.4 1Q-10.4 12.2 -3.4 11.6Q0 10.6 3.4 11.6Q10.4 12.2 11.4 1Q11.4 -11 0 -6.4Z', '#e2452d') + smile(0.2),
+        orb: () => shape('M-7.6 6H7.6L10.4 12H-10.4Z', '#8a5a2b') + disc(0, -2.4, 10.2, '#b9a5ee') + shape('M-6.8 -6.4Q-5 -9.6 -1.6 -10.4', 'none', '#fff', 1.3) + smile(-3.4),
+        shield: () => shape('M-10.4 -10.4Q0 -6.8 10.4 -10.4Q11.8 6 0 13Q-11.8 6 -10.4 -10.4Z', '#2f7de1') + shape('M0 -8.6Q5.8 -8.6 10.4 -10.4Q11.8 6 0 13Z', '#1f5fb5') + smile(-1.4, 4.4),
+        flake: () => [0, 60, 120].map(turn => place(0, 0, shape('M0 -13V13M-3.2 -10.8L0 -7.6L3.2 -10.8M-3.2 10.8L0 7.6L3.2 10.8', 'none', '#2f7de1', 1.7), 1, turn)).join('') + disc(0, 0, 5.8, '#fff', '#2f7de1', 1) + place(0, 0, smile(), 0.56),
+        tooth: () => shape('M-8.4 -8.4Q-4.4 -12.4 0 -9.4Q4.4 -12.4 8.4 -8.4Q11.6 -2 7.6 4.4L5.4 12Q3 12.6 2.2 6Q0 3.4 -2.2 6Q-3 12.6 -5.4 12L-7.6 4.4Q-11.6 -2 -8.4 -8.4Z', '#fff', DARK, 0.8) + smile(-4.2),
+        egg: () => shape('M0 -12.6Q9.6 -6 9.6 2.4Q9.6 11.8 0 11.8Q-9.6 11.8 -9.6 2.4Q-9.6 -6 0 -12.6Z', '#fff0d6', '#e0a878', 0.7) + [[-4, -6.4], [3.6, -7.4], [6.6, 6.6], [-6.4, 7]].map(([x, y]) => disc(x, y, 1.1, '#e0a878')).join('') + smile(-0.4),
+        cube: () => shape('M0 -12L10.6 -6L0 0L-10.6 -6Z', '#ffd23f') + shape('M-10.6 -6L0 0V12L-10.6 6Z', '#0b9a92') + shape('M10.6 -6L0 0V12L10.6 6Z', '#7a3fa0') + disc(-7, 1.4, 1, '#fff') + disc(-3.4, 3.4, 1, '#fff'),
+        glass: () => shape('M-7.4 -9.6H7.4Q6.6 -3.4 1.2 0Q6.6 3.4 7.4 9.6H-7.4Q-6.6 3.4 -1.2 0Q-6.6 -3.4 -7.4 -9.6Z', '#dff3fb') + shape('M-5.4 -5.4H5.4Q4 -2.4 0 0Q-4 -2.4 -5.4 -5.4ZM-6.6 9.6Q0 3.4 6.6 9.6Z', '#ffb703') + rect(-9.4, -12.6, 18.8, 3.4, '#8a5a2b', 1.6) + rect(-9.4, 9.2, 18.8, 3.4, '#8a5a2b', 1.6),
+        globe: () => disc(0, 0, 11.2, '#43a5e8') + shape('M-9.6 -5.6Q-6 -10.6 -1.6 -10.8Q1.6 -7.8 -2.4 -6.4Q-4.4 -3.4 -8.6 -2.6ZM4.4 -9.8Q10.4 -6.4 10.8 -1.6Q6 -2.4 4.4 -9.8ZM-6 9Q-1 5.8 4.6 9.6Q0 12 -6 9Z', '#5fb562') + smile(-1),
+        fish: () => shape('M5.4 0L13 -7.4Q11 0 13 7.4Z', '#e2452d') + shape('M-12.4 0Q-4.6 -10 7.4 0Q-4.6 10 -12.4 0Z', '#f29b38') + shape('M-1.6 -4.4Q1 0 -1.6 4.4', 'none', '#e2452d', 1.1) + disc(-6.6, -1.4, 1.2, DARK) + blush(-5.6, 2, 1.3),
+        ring: () => disc(0, 4, 8, 'none', '#ffb703', 2.6) + shape('M-4.4 -11.4H4.4L6.6 -8L0 -2L-6.6 -8Z', '#4fc0ea') + shape('M-10.6 -9.4L-12.4 -11M10.6 -9.4L12.4 -11M0 -13.8V-15.6', 'none', '#ffb703', 1.1),
+        cup: () => shape('M6.6 -3.4H9.4a3.4 3.4 0 0 1 0 7.4H6.6', 'none', '#0b7a75', 1.8) + shape('M-9.4 -6H7.4V5.6Q7.4 11 2 11H-4Q-9.4 11 -9.4 5.6Z', '#12a396') + shape('M-4 -8.6q-1.6 -2 0 -4M1.6 -8.6q-1.6 -2 0 -4', 'none', '#9aa7b8', 1.2) + place(-1, 0.6, smile(), 0.94),
+        drum: () => shape('M-10.6 -4V6Q-10.6 10.8 0 10.8T10.6 6V-4Z', '#e2452d') + shape('M-10.6 -1L-5.4 9.4L0 1.4L5.4 9.4L10.6 -1', 'none', '#ffd23f', 1.1) + oval(0, -4, 10.6, 3.8, '#fff0d6', '#ffb703', 1.2) + shape('M-13 -13L-3 -5.6M13 -13L3 -5.6', 'none', '#8a5a2b', 1.5) + disc(-3, -5.4, 1.5, '#8a5a2b') + disc(3, -5.4, 1.5, '#8a5a2b'),
+        spyglass: () => place(0, 0, rect(-13, -4.6, 11, 9.2, '#0b7a75', 1.2) + rect(-2.6, -3.6, 8.6, 7.2, '#ffb703', 0.8) + rect(5.4, -2.6, 7.4, 5.2, '#0b7a75', 0.8) + rect(-14.4, -5.6, 3, 11.2, '#ffb703', 1.2), 1, 28) + place(9, -8, shape(tips(4, 4, 1.4), '#ffd23f'), 1),
+        tree: () => shape('M-2 11.8V2H2V11.8Z', '#8a5a2b') + disc(-5.4, -0.6, 6, '#2f9a55') + disc(5.4, -0.6, 6, '#2f9a55') + disc(0, -5.6, 7.4, '#2f9a55') + (mono ? '' : disc(0, -1.4, 6, '#2f9a55')) + smile(-4),
+        bee: () => oval(-3.4, -7.6, 3.4, 5, '#dff3fb', '#8fc4dc', 0.7) + oval(3.4, -7.6, 3.4, 5, '#dff3fb', '#8fc4dc', 0.7) + shape('M10.6 2L14 3L10.6 4.6Z', '#1c2340') + oval(0, 3, 11, 7.6, '#ffd23f') + shape('M2.6 -4.4Q5.4 3 2.6 10.4L5.8 9.4Q8.4 3 5.8 -3.4Z', '#1c2340') + place(-4.4, 2.6, smile(), 0.72),
+        crown: () => shape('M-11.6 9.4V-6.6L-5.6 -0.6L0 -10.6L5.6 -0.6L11.6 -6.6V9.4Z', '#ffc933') + disc(-11.6, -7.6, 1.8, '#e2452d') + disc(0, -11.4, 1.9, '#2f7de1') + disc(11.6, -7.6, 1.8, '#e2452d') + smile(2, 3.2),
+        badge: () => rect(-12, -9, 24, 18, '#e2452d', 3) + rect(-12, -3.6, 24, 9, '#fff') + (mono ? '' : letters('Hello', 0, -4.6, 4.4, '#fff', { anchor: 'middle' })) + place(0, 0.4, smile(), 0.7),
+        spider: () => shape('M-6 -2Q-11 -8 -13 -2M-6.4 1Q-12 -1 -13.6 5M-5.6 4Q-10 5 -10.6 11M6 -2Q11 -8 13 -2M6.4 1Q12 -1 13.6 5M5.6 4Q10 5 10.6 11', 'none', '#4a3589', 1.3) + shape('M0 -14V-7', 'none', '#9aa7b8', 0.7) + disc(0, 1, 7.8, '#7a5fc0') + smile(-0.4, 3),
+        lantern: () => shape('M-4 -10a4 4 0 0 1 8 0', 'none', '#5b3a1a', 1.3) + shape('M-6.4 -9.4H6.4L8 -5.6H-8Z', '#5b3a1a') + rect(-7, -5.6, 14, 14, '#ffe9a8', 1.6) + shape('M0 -3.4Q5.4 2.6 3 5.8Q0 8.6 -3 5.8Q-5.4 2.6 0 -3.4Z', '#f29b38') + rect(-8.4, 8, 16.8, 3.6, '#5b3a1a', 1.4) + place(0, 3.6, eyes(0, 2), 0.62),
+        tile: () => [['M-11 0A11 11 0 0 1 0 -11V0Z', '#ffc933', '#e2452d'], ['M0 -11A11 11 0 0 1 11 0H0Z', '#0b7a75', '#ffd9cc'], ['M0 11A11 11 0 0 1 -11 0H0Z', '#7a3fa0', '#ffc933'], ['M11 0A11 11 0 0 1 0 11V0Z', '#e2452d', '#cfe9e4']].map(([way, ground, inside], at) => rect(at % 2 ? 0 : -11, at < 2 ? -11 : 0, 11, 11, ground) + shape(way, inside)).join(''),
+        cloudy: () => cloud('#c9d6ea') + shape('M-6 -1.4H-2M2 -1.4H6', 'none', DARK, 1.2) + shape('M-2.6 3.6H2.6', 'none', DARK, 1.1),
+        three: () => rect(-10.6, -10.6, 21.2, 21.2, '#0b9a92', 3.4) + letters('3', 0, 6.6, 18.5, '#fff', { anchor: 'middle' })
+      });
+      const HERO = { good: 'star', bad: 'rain', nice: 'sun', big: 'whale', small: 'mouse', beautiful: 'flower', pretty: 'gem', cool: 'shades', awesome: 'rocket', stuff: 'hat', 'sort-of': 'orb', 'i-dont-care': 'cloudy', weird: 'alien', fun: 'balloon', interesting: 'lens', hard: 'mountain', easy: 'plane', important: 'bang', very: 'flame', really: 'star', 'a-lot': 'worm', happy: 'sun', sad: 'rain', mad: 'volcano', scared: 'ghost', tired: 'moon', said: 'bubble', went: 'rocket', walked: 'boot', looked: 'owl', got: 'gift', made: 'pencil', put: 'box', shows: 'lens', like: 'heart', 'thing-stuff': 'box', 'i-think': 'bulb', because: 'bulb', 'and-then': 'worm', 'kind-of': 'drift', literally: 'book', whatever: 'cat', 'its-not-fair': 'scales', 'i-cant': 'sprout' };
       const spark = fill => shape('M0 -5Q0.7 -0.7 5 0Q0.7 0.7 0 5Q-0.7 0.7 -5 0Q-0.7 -0.7 0 -5Z', fill);
       const tips = (many, far, near) => Array.from({ length: many * 2 }, (_, at) => { const long = at % 2 ? near : far, angle = at * Math.PI / many; return `${at ? 'L' : 'M'}${num(Math.sin(angle) * long)} ${num(-Math.cos(angle) * long)}`; }).join('') + 'Z';
       const star = fill => shape(tips(5, 10, 4.4), fill, fill, 2.4);
@@ -198,6 +246,63 @@
         });
         return pages.map(one => one.body);
       }
+      // ---- a word collection: the words of one subject, large and colourful, under a title with a picture ----
+      const bright = tone => ['#c8371f', '#0b7a75', '#7a3fa0', '#b85500', '#0c5f9e', '#2f7a34', '#b0316f'].filter(one => one !== tone.ground);
+      function heading(title, hero, tone, tall) {
+        const big = tall > 40, room = big ? 114 : 140, most = big ? 24.5 : 10.6;
+        let out = shape(`M${LEFT} ${TOP + tall - 5}V${TOP + 4}q0 -4 4 -4H${RIGHT - 4}q4 0 4 4V${TOP + tall - 9}Q${MID + 40} ${TOP + tall + 9} ${MID} ${TOP + tall - 3}T${LEFT} ${TOP + tall - 5}Z`, tone.ground);
+        if (big) out += disc(RIGHT - 28, TOP + tall / 2 - 2, 23.4, '#fff') + (mono ? '' : disc(RIGHT - 28, TOP + tall / 2 - 2, 20.6, tone.sky)) + disc(RIGHT - 5.4, TOP + 6.4, 1.8, tone.pop) + disc(RIGHT - 50, TOP + 5.6, 1.3, tone.pop) + place(RIGHT - 28, TOP + tall / 2 - 2, (HEROES[hero] || HEROES.star)(), 1.28, 4);
+        else out += disc(RIGHT - 15, TOP + tall / 2 - 1.6, 11, '#fff') + place(RIGHT - 15, TOP + tall / 2 - 1.6, (HEROES[hero] || HEROES.star)(), 0.62, 4);
+        const lines = title.filter(Boolean), sizes = lines.map(one => fit(one, lines.length > 1 ? most : most * 1.3, room, -0.012)), full = sizes.reduce((sum, one) => sum + one * 0.98, 0); let y = TOP + (tall - (big ? 4 : 8) - full) / 2;
+        lines.forEach((one, at) => { out += letters(one, LEFT + 9, y + sizes[at] * 0.8, sizes[at], at ? tone.pop : '#fff', { track: -0.012, hop: big ? 0.8 : 0, open: big, shade: big && sizes[at] > 15 ? tone.deep : '' }); y += sizes[at] * 0.98; });
+        return out;
+      }
+      // a long phrase goes on two lines, cut where both are about as long
+      function halves(one) {
+        const cuts = [...one.matchAll(/[ -]/g)].map(found => found.index + 1); if (!cuts.length) return null;
+        const cut = cuts.sort((left, right) => Math.abs(left - one.length / 2) - Math.abs(right - one.length / 2))[0]; return [one.slice(0, cut).trim(), one.slice(cut)];
+      }
+      function collection(K, title, hero, words, tone, style, most) {
+        const list = [...words].sort(byLetter), inks = bright(tone), tall = 60, top = TOP + tall + 9, room = LOW - 5 - top; let plan = null;
+        [2, 3, 4, 5].filter(columns => columns <= (most || 5)).forEach(columns => {
+          const rows = Math.ceil(list.length / columns), step = Math.min(room / rows, 24), pad = step < 7.5 ? 1 : 7, wide = (WIDE - 10 - (columns - 1) * 3.4) / columns, even = Math.min(12, step * (step < 7.5 ? 0.78 : 0.5)), sizes = list.map(one => fit(one, even, wide - pad)), mean = sizes.reduce((sum, one) => sum + one, 0) / list.length;
+          if (step < 7.5 && (list.length <= 85 || columns < 4)) return;   // up to 85 words have a shape of their own; more are plain coloured words in at least four columns
+          if (!plan || mean > plan.mean * 1.02) plan = { columns, rows, step, wide, sizes, mean };
+        });
+        const { rows, step, wide, sizes } = plan, high = step - Math.min(3, step * 0.17), start = top + (room - step * rows) / 2;
+        let out = rect(LEFT, TOP, WIDE, LOW - TOP, tone.paper, 4) + heading(title, hero, tone, tall);
+        list.forEach((one, at) => {
+          const column = Math.floor(at / rows), row = at % rows, x = LEFT + 5 + column * (wide + 3.4), y = start + row * step, ink = inks[(row + column * 3) % inks.length], size = sizes[at], base = y + high / 2 + size * 0.34;
+          if (step < 7.5) { out += letters(one, x, base, size, mono ? DARK : ink); return; }
+          const parts = size < Math.min(12, step * 0.5) * 0.72 && high > 8 ? halves(one) : null, small = parts && Math.min(high * 0.38, ...parts.map(part => fit(part, 12, wide - 7)));
+          const word = (across, middle, fill) => (parts && small > size ? parts.map((part, turn) => letters(part, across, middle + small * 0.34 + (turn - 0.5) * small * 1.02, small, fill, { anchor: 'middle' })).join('') : letters(one, across, middle + size * 0.34, size, fill, { anchor: 'middle' }));
+          if (style === 1) out += place(x + wide / 2, y + high / 2, rect(-wide / 2 + 0.8, -high / 2 + 1, wide, high, ink, 3) + rect(-wide / 2, -high / 2, wide, high, '#fff', 3, ink, 0.7) + word(0, 0, ink), 1, [-0.8, 0.6, 0.9, -0.5, 0.3][at % 5]);
+          else out += (style === 2 ? shape(`M${num(x)} ${num(y)}H${num(x + wide)}l-2.6 ${num(high / 2)}l2.6 ${num(high / 2)}H${num(x)}l2.6 ${num(-high / 2)}Z`, ink) : rect(x, y, wide, high, ink, high / 2)) + word(x + wide / 2, y + high / 2, mono ? DARK : '#fff');
+        });
+        return out;
+      }
+      // the same words with what they mean, on ribbons as high as their text needs; gives one drawing for each page
+      function meanings(K, title, hero, rows, tone) {
+        const inks = bright(tone), tall = 34, top = TOP + tall + 6, room = LOW - 4 - top, wide = (WIDE - 14) / 2, width = wide - 21, gap = 2.4, pages = [];
+        const flow = (some, most) => { const out = []; let used = most; some.forEach(one => { if (!out.length || used + one.high > most) { out.push([]); used = 0; } out[out.length - 1].push(one); used += one.high + gap; }); return out; };
+        // as few pages as the largest text allows, or fewer with slightly smaller text; then all columns about as high as each other
+        const tries = [4.8, 4.5, 4.2, 4, 3.8, 3.65, 3.5].map(size => { const list = [...rows].sort((one, two) => byLetter(one[0], two[0])).map(([word, , means]) => ({ word, means, high: 9.6 + text(K, means, 0, 0, width, size, { ink: '#fff', weight: 600, lead: 1.16 }).tall + 1.8 })); return { size, list, many: Math.ceil(flow(list, room).length / 2) }; });
+        const { size, list, many } = tries.reduce((best, one) => (one.many < best.many ? one : best)), sum = list.reduce((all, one) => all + one.high + gap, 0);
+        let most = Math.min(room, sum / many / 2), columns = flow(list, most); while (columns.length > many * 2 && most < room) { most = Math.min(room, most + 2); columns = flow(list, most); }
+        for (let from = 0; from < columns.length; from += 2) {
+          let out = rect(LEFT, TOP, WIDE, LOW - TOP, tone.paper, 4) + heading(title, hero, tone, tall);
+          columns.slice(from, from + 2).forEach((some, column) => {
+            const spare = some.length > 1 ? Math.min(7, (room - some.reduce((all, one) => all + one.high, 0)) / (some.length - 1)) : gap; let y = top;
+            some.forEach(({ word, means, high }, at) => {
+              const x = LEFT + 5 + column * (wide + 4), ink = inks[(at + column * 3) % inks.length], left = x + 15.6;
+              out += shape(`M${num(x + 6.6)} ${num(y)}H${num(x + wide)}l-3.6 ${num(high / 2)}l3.6 ${num(high / 2)}H${num(x + 6.6)}Z`, ink) + disc(x + 6.8, y + high / 2, 7, '#fff', ink, 1.3) + letters(bare(word)[0].toUpperCase(), x + 6.8, y + high / 2 + 3.5, 10, ink, { anchor: 'middle' });
+              out += letters(word, left, y + 6.8, fit(word, 6.6, width), mono ? DARK : '#fff') + text(K, means, left, y + 8.8 + size * 0.8, width, size, { ink: '#fff', weight: 600, lead: 1.16 }).body; y += high + spare;
+            });
+          });
+          pages.push(out);
+        }
+        return pages;
+      }
       // the colours: six sets for the posters of single words, taken in turn
       const inks = ['#c8371f', '#0b7a75', '#7a3fa0', '#a65a00', '#1f7a3d'];
       const WORDTONES = [
@@ -216,6 +321,6 @@
       };
       // black and white is a way to draw, not a set of colours: WORDART.drawn(true, () => WORDART.hundred(…))
       const drawn = (plain, work) => { mono = plain; try { return work(); } finally { mono = false; } };
-      return { hundred, friendly, phrases, quilt, alphabet, glossary, drawn, byLetter, TONES, HERO };
+      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, meanings, drawn, byLetter, TONES, HERO };
     })();
     // i18n-skip-end
