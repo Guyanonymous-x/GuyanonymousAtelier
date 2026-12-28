@@ -32,6 +32,8 @@
     BR_LET.w = brMask('2456');
     const BR = { cap: 32, num: brMask('3456'), g1: brMask('56') };
     const BR_LANGS = {};
+    // A replace that also looks at what stands before a match. Older Safari cannot read the sign for that in a pattern, and then the whole app stays blank.
+    const brReplace = (text, find, before, change) => { const here = new RegExp(find.source, find.flags + 'y'); let out = '', at = 0; while (at < text.length) { here.lastIndex = at; const hit = before.test(text.slice(Math.max(0, at - 2), at)) ? null : here.exec(text), took = hit ? hit[0] : String.fromCodePoint(text.codePointAt(at)); out += hit ? change(...hit) : took; at += took.length; } return out; };
     (() => {
       const cells = text => text.split('-').map(brMask), signs = (text, base) => { const all = Object.assign({}, base); text.trim().split(/\s+/).forEach(pair => { const sign = [...pair][0]; all[sign] = cells(pair.slice(sign.length)); }); return all; };
       const letters = text => { const all = {}; Object.keys(BR_LET).forEach(sign => { all[sign] = [BR_LET[sign]]; }); return signs(text, all); };
@@ -62,12 +64,12 @@
       const letter = (code, sign) => { const low = sign.toLowerCase(); if (code.let[low]) return { low, cells: code.let[low] }; const plain = { æ: 'ae', œ: 'oe', ß: 'ss', ø: 'o', ł: 'l', đ: 'd' }[low] || low.normalize('NFD')[0]; return [...plain].every(one => code.let[one]) ? { low, cells: [...plain].flatMap(one => code.let[one]), plain } : null; };
       const wordsOf = text => text.split(/\s+/).filter(Boolean), shown = word => word.split(IN).join(' ').split(OUT).join(' ');
       // 36 000 and 1 234 567, but not 1 2 3 500 3055
-      const grouped = line => line.replace(/(?<![\d.,]|\d )(\d{1,3})((?: \d{3})+)(?!\d| \d)/g, (all, first, rest) => first + rest.split(' ').join(IN));
+      const grouped = line => brReplace(line, /(\d{1,3})((?: \d{3})+)(?!\d| \d)/, /[\d.,]$|\d $/, (all, first, rest) => first + rest.split(' ').join(IN));
 
       /* ---------------- French ---------------- */
       function french(line, louis) {
         const code = BR_LANGS.fr;
-        line = grouped(line.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\.\.\./g, '…').replace(/‘([^’]*)’(?!\p{L})/gu, '“$1”')).replace(/(?<![\d ]|\d )\d\d(?: \d\d){4}(?!\d| \d)/g, all => all.split(' ').join(IN)).replace(/(\d) (?=[½¼¾⅓-⅞])/g, '$1' + IN);
+        line = brReplace(grouped(line.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\.\.\./g, '…').replace(/‘([^’]*)’(?!\p{L})/gu, '“$1”')), /\d\d(?: \d\d){4}(?!\d| \d)/, /[\d ]$/, all => all.split(' ').join(IN)).replace(/(\d) (?=[½¼¾⅓-⅞])/g, '$1' + IN);
         line = line.replace(/([\d)%⁰¹²³⁴-⁹]) ([+\-−×÷=]) (?=[\d(])/g, `$1${OUT}$2${OUT}`).replace(/(\d) : (?=\d+ ?=|\d+\ue001=)/g, `$1${OUT}:${OUT}`);
         line = line.replace(/(\S) +(?=[,;:?!…»)\]}”]|\.(?!\d))/g, '$1' + OUT).replace(/([«([{“]) +(?=\S)/g, '$1' + OUT);
         const words = wordsOf(line), all = words.map(word => { const own = [...word].filter(isLetter); return { own, caps: own.length > 0 && own.every(isUp) }; }), way = words.map((word, i) => (all[i].caps ? 'word' : ''));
@@ -115,7 +117,7 @@
       function spanish(line) {
         const code = BR_LANGS.es; let inner = false;
         // O.N.U.: the points of an abbreviation in capitals are not written
-        line = grouped(line.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\.\.\./g, '…')).replace(/(?<![\p{L}.])(?:\p{Lu}\.){2,}/gu, all => all.split('.').join('\ue002'));
+        line = brReplace(grouped(line.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\.\.\./g, '…')), /(?:\p{Lu}\.){2,}/u, /[\p{L}.]$/u, all => all.split('.').join('\ue002'));
         return wordsOf(line).map(word => {
           const out = [], print = shown(word).split('\ue002').join('.'), list = [...word]; let on = false; // on: digits go on without a new number sign
           const start = () => { if (!on) out.push(60); on = true; };

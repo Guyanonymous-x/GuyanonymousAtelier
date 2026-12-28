@@ -181,6 +181,15 @@ def main():
             seen['/'.join(name)] = sorted(set(re.findall(pattern, f.read()))) or ['none found']
     if len({tuple(found) for found in seen.values()}) > 1 or any(len(found) > 1 for found in seen.values()):
         sys.exit('The version numbers do not agree: ' + ', '.join('%s %s' % (name, ' and '.join(found)) for name, found in seen.items()))
+    # Commands that an older iPad (Safari 15, as in many schools) cannot read: a look back in a pattern even leaves the whole app blank
+    too_new = re.compile(r"\(\?<[=!]|\.to(?:Sorted|Reversed|Spliced)\(|\bstructuredClone\(|\b(?:Object|Map)\.groupBy\(|\.(?:values|keys|entries)\(\)\.(?:map|filter|some|every|find|toArray|flatMap|reduce|forEach)\(")
+    for folder, _, names in os.walk(os.path.join(ROOT, 'src', 'js')):
+        for name in names:
+            if name.endswith('.js'):
+                with io.open(os.path.join(folder, name), encoding='utf-8') as f:
+                    found = too_new.search(f.read())
+                if found:
+                    sys.exit('Too new for an older iPad: %s in %s' % (found.group(0), name))
     out_dir = os.path.join(ROOT, 'Releases', 'V' + VERSION)
     base = 'Guyanonymous_Atelier_v' + VERSION
     out_name = base + ('-dev.html' if dev else '.html')

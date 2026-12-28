@@ -15,7 +15,7 @@
         const rowsOf = (s, wide, z, indent) => {
           let slant = false; const space = wideOf('n n', z) - wideOf('nn', z), rows = [[]]; let used = 0;
           // a web address too long for the line is broken after a slash or a period, with no hyphen
-          const words = []; s.split(' ').filter(Boolean).forEach(word => { if (!word.includes('*') && /[/.]\w/.test(word) && wideOf(word, z) > wide - indent) word.split(/(?<=[/.])(?=\w)/).forEach((bit, at) => words.push({ word: bit, glued: at > 0 })); else words.push({ word, glued: false }); });
+          const words = []; s.split(' ').filter(Boolean).forEach(word => { if (!word.includes('*') && /[/.]\w/.test(word) && wideOf(word, z) > wide - indent) word.replace(/([/.])(?=\w)/g, '$1\n').split('\n').forEach((bit, at) => words.push({ word: bit, glued: at > 0 })); else words.push({ word, glued: false }); });
           words.forEach(({ word, glued }) => {
             const parts = word.split('*').map((p, at) => { if (at) slant = !slant; return { s: p, slant }; }).filter(p => p.s), w = parts.reduce((t, p) => t + wideOf(p.s, z), 0), gap = glued ? 0 : space;
             const room = rows.length > 1 ? wide - indent : wide;

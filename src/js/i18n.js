@@ -207,7 +207,7 @@
         if (r === undefined) {
           let t = s; const held = [];
           SP_PHRASES.forEach(p => { if (t.includes(p)) t = t.split(p).join('\u0001' + (held.push(p) - 1) + '\u0002'); });
-          t = t.replace(/(?<![#.\/\w\u0001])[A-Za-z]+(?![\w\/\u0002])/g, w => (spTyped && spTyped.has(w) ? w : spWord(w, sp)));
+          t = t.replace(/(^|[^#.\/\w\u0001])([A-Za-z]+)(?![\w\/\u0002])/g, (all, before, w) => before + (spTyped && spTyped.has(w) ? w : spWord(w, sp)));
           r = held.length ? t.replace(/\u0001(\d+)\u0002/g, (m, i) => held[+i]) : t;
           if (!spTyped) { if (mm.size > 30000) { mm.clear(); outs.en.clear(); } mm.set(s, r); }
         }
