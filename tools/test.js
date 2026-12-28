@@ -21,7 +21,7 @@ function picture(wide, tall) {
   const data = new Uint8ClampedArray(wide * tall * 4); for (let y = 0; y < tall; y++) for (let x = 0; x < wide; x++) { const far = Math.hypot(x / wide - 0.5, y / tall - 0.5), dark = (far > 0.2 && far < 0.35) || (x > wide * 0.8 && y > tall * 0.8); data.set(dark ? [40, 60, 90, 255] : [240, 235, 200 + Math.round(40 * x / wide), 255], (y * wide + x) * 4); } return data;
 }
 function stubCtx() {
-  const target = { canvas: { width: 800, height: 600 }, measureText: s => ({ width: String(s).length * 6 }), getLineDash: () => [], createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), getImageData: (x, y, wide, tall) => ({ data: picture(wide || 1, tall || 1) }), getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }) };
+  const target = { canvas: { width: 800, height: 600 }, measureText: s => ({ width: String(s).length * 6 }), getLineDash: () => [], createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), fillText: () => { target.wrote = true; }, getImageData: (x, y, wide, tall) => ({ data: target.wrote ? new Uint8ClampedArray(4) : picture(wide || 1, tall || 1) }) /* a canvas with words on it has no picture: 3D letters then use their plain signs */, getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }) };
   return new Proxy(target, { get: (t, k) => (k in t ? t[k] : () => {}), set: (t, k, v) => { t[k] = v; return true; } });
 }
 function stubEl(tag) {
@@ -136,7 +136,7 @@ if (!only || only === 'library') {
   need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 5 && count.sections === 25 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 5 && count.sections === 25 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older', 'manners'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {

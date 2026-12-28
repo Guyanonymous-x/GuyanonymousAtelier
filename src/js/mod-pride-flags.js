@@ -60,7 +60,7 @@
             const now = list.slice(from, from + each); pages.push(...(from ? [['page']] : []), ['draw', tall * Math.ceil(now.length / across), (x, y, w) => now.map((item, at) => {
               const cell = w / across, left = x + at % across * cell, top = y + Math.floor(at / across) * tall, middle = left + cell / 2, turned = each === 1, wide = turned ? Math.min(tall - 3 - foot, cell / .6) : Math.min(cell - 3, (tall - 4 - foot) / .6), under = top + (turned ? wide : wide * .6) + size * 1.1 + .6;
               return flag(item, middle - (turned ? wide * .6 : wide) / 2, top, wide, turned, get('look') === 'lines' ? (each < 3 ? .3 : each < 9 ? .24 : .19) : 0) + (named ? K.say(item[1], middle, under, K.fitSize(item[1], size, cell - 3, 700), 700, 'middle') : '') + (means ? K.say(item[2], middle, under + size * 1.15, K.fitSize(item[2], size * .78, cell - 3, 400), 400, 'middle') : '');
-            }).join('')]);
+            }).join(''), across < 3]);
           }
           return { flags: ['Pride flags', ...pages] };
         });

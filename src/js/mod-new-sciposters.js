@@ -442,7 +442,7 @@
       const said = (K, words) => (typeof words === 'string' ? (/\p{L}/u.test(words) ? K.inLang(words) : words) : words.map(one => said(K, one)));
       const poster = (number, id, name, summary, grades, words) => REF11.make(number, 'sciposters-' + id, name, summary, { group: 'sciPosters', grades, tags: 'class', web: 'drawn' }, [['poster', 'The poster']], [pSel('look', 'Look', 'colour', LOOK)], (K, get) => {
         const work = () => { mono = get('look') === 'plain'; try { return DRAW[id](K, said(K, words)); } finally { mono = false; } };
-        return { poster: ['', ['draw', 224, (x, y) => (y > 30 ? work() : place(x + WIDE / 2, y, place(-MID, -TOP, work()), 224 / (LOW - TOP)))]] };   // on paper the poster fills the page; on the web page it fits in the frame it gets
+        return { poster: ['', ['draw', 224, (x, y) => (y > 30 ? work() : place(x + WIDE / 2, y, place(-MID, -TOP, work()), 224 / (LOW - TOP))), true]] };   // on paper the poster fills the page; on the web page it fits in the frame it gets
       });
 
       poster(1800, 'states', 'States of Matter (Poster)', 'A poster of solid, liquid and gas: something you know, what it does, and how its particles stand. With the four changes between them. In colour, or black and white to colour in.', 'K3 46 79', [

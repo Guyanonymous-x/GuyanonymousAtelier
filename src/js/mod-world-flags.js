@@ -94,7 +94,7 @@
         for (let from = 0; from < list.length; from += each) { const now = list.slice(from, from + each); pages.push(...(from ? [['page']] : []), ['draw', tall * Math.ceil(now.length / across), (x, y, w) => now.map((item, at) => {
           const cell = w / across, left = x + at % across * cell, top = y + Math.floor(at / across) * tall, wide = cell - 4, high = tall - 4 - foot, low = top + high + size * 1.15 + .6, picture = K.place(left + 2, top, draw(item, wide, high));
           if (names === 'below') return picture + K.say(item[1], left + cell / 2, low, K.fitSize(item[1], size, cell - 3, 700), 700, 'middle'); if (names !== 'write') return picture; const number = `${from + at + 1}.`; return picture + K.say(number, left + 2, low, size * .9, 700) + K.line(left + 3 + K.wideOf(number, size * .9, 700), low + .5, left + cell - 2, low + .5, .25);
-        }).join('')]); } return pages;
+        }).join(''), across < 3]); } return pages;
       }
       // the flag upright in its box, as large as it fits; on a whole page it lies on its side
       function fitted(code, wide, tall, black, line, turn) { const part = ratio(code); if (turn) { const long = Math.min(tall, wide * part), high = long / part; return `<g transform="translate(${round((wide + high) / 2)} ${round((tall - long) / 2)}) rotate(90)">${plain(code, long, black, line)}</g>`; } const broad = Math.min(wide, tall * part); return `<g transform="translate(${round((wide - broad) / 2)} ${round((tall - broad / part) / 2)})">${plain(code, broad, black, line)}</g>`; }

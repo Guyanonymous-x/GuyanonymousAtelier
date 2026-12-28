@@ -74,7 +74,7 @@
         cards: (columns, list) => make('div', list.filter((card, at) => list.findIndex(other => String(other) === String(card)) === at).map(([title, body, pic]) => make('div', [...(pic ? [picture(pic.pic, (181 - 4 * (columns - 1)) / columns - 6, pic.tall)] : []), make('h3', words(title)), ...lines(body)], CARD)), CARDS),
         // pictures with a name, and one drawing as wide as the page
         pics: (columns, high, list) => make('div', list.map(([pic, name, more]) => make('div', [picture(pic, (181 - 4 * (columns - 1)) / columns, high), make('h3', words(name)), ...lines(more || [])], CARD)), CARDS),
-        draw: (tall, paint) => picture(paint, 181, tall, 'sw-pic sw-wide'),
+        draw: (tall, paint, fit) => picture(paint, 181, tall, fit ? 'sw-pic' : 'sw-pic sw-wide'),
         fields: (columns, list) => make('div', list.map(label => make('label', [make('span', words(label)), blank(blankOf('field', label), 1)])), BLANKS),
         lines: (many, label) => make('div', make('label', [label ? make('span', words(label)) : '', blank(blankOf('lines', label || many), many, label ? '' : tell('Lines to write on'))]), BLANKS)
       };
