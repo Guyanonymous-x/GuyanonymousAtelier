@@ -16,8 +16,12 @@ const m = /<script>\n([\s\S]*)\n  <\/script>\n<\/body>/.exec(html);
 if (!m) { console.error('no inline script found'); process.exit(2); }
 
 // ---- a permissive stub DOM ----
+// what a sheet that works on a picture gets to read here: a light picture with a dark ring and a dark corner
+function picture(wide, tall) {
+  const data = new Uint8ClampedArray(wide * tall * 4); for (let y = 0; y < tall; y++) for (let x = 0; x < wide; x++) { const far = Math.hypot(x / wide - 0.5, y / tall - 0.5), dark = (far > 0.2 && far < 0.35) || (x > wide * 0.8 && y > tall * 0.8); data.set(dark ? [40, 60, 90, 255] : [240, 235, 200 + Math.round(40 * x / wide), 255], (y * wide + x) * 4); } return data;
+}
 function stubCtx() {
-  const target = { canvas: { width: 800, height: 600 }, measureText: s => ({ width: String(s).length * 6 }), getLineDash: () => [], createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), getImageData: () => ({ data: new Uint8ClampedArray(4) }), getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }) };
+  const target = { canvas: { width: 800, height: 600 }, measureText: s => ({ width: String(s).length * 6 }), getLineDash: () => [], createLinearGradient: () => ({ addColorStop() {} }), createRadialGradient: () => ({ addColorStop() {} }), getImageData: (x, y, wide, tall) => ({ data: picture(wide || 1, tall || 1) }), getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }) };
   return new Proxy(target, { get: (t, k) => (k in t ? t[k] : () => {}), set: (t, k, v) => { t[k] = v; return true; } });
 }
 function stubEl(tag) {
@@ -47,7 +51,7 @@ const sandbox = {
   requestAnimationFrame: () => 0, cancelAnimationFrame() {}, setTimeout: () => 0, clearTimeout() {}, setInterval: () => 0, clearInterval() {},
   devicePixelRatio: 1, innerWidth: 1400, innerHeight: 900, matchMedia: () => ({ matches: false, addEventListener() {} }),
   ResizeObserver: class { observe() {} disconnect() {} }, Blob: class { constructor(p) { this.parts = p; } }, URL: { createObjectURL: () => 'blob:', revokeObjectURL() {} },
-  CompressionStream: undefined, TextEncoder, TextDecoder, Uint8Array, Uint8ClampedArray, Float32Array, Float64Array, Math, Date, JSON, Promise, Map, Set, Object, Array, String, Number, Boolean, Error, RegExp, Symbol, Proxy, Reflect, parseFloat, parseInt, isNaN, isFinite,
+  CompressionStream: undefined, Path2D: class { addPath() {} }, TextEncoder, TextDecoder, Uint8Array, Uint8ClampedArray, Float32Array, Float64Array, Math, Date, JSON, Promise, Map, Set, Object, Array, String, Number, Boolean, Error, RegExp, Symbol, Proxy, Reflect, parseFloat, parseInt, isNaN, isFinite,
   btoa, atob, addEventListener() {}, removeEventListener() {}, alert() {}, confirm: () => true, prompt: () => null, location: { href: 'file:///test', search: '' }, history: { replaceState() {} }, performance: { now: () => Date.now() }, fetch: () => Promise.reject(new Error('offline'))
 };
 sandbox.window = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
@@ -132,7 +136,7 @@ if (!only || only === 'library') {
   need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 5 && count.sections === 25, `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 5 && count.sections === 25 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {

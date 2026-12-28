@@ -18,6 +18,7 @@
           ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
           ['Coding and computers', 'work', '921 925 960 965 980 999'],
           ['Science experiments, step by step', 'work', REF11.items('science')],
+          ['A classroom escape room', 'game', REF11.items('escape')],
         ].filter(([, , items]) => items)],
         ['reading', 'Reading, writing & languages', [
           ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
@@ -113,7 +114,7 @@
           ['Weaving', 'blank', '95 153 154 155 238 239 240 241 607'],
           ['Beading and bracelets', 'blank', '90 145 146 147 148 149 150 151 152 236 237'],
           ['Mosaic and stained glass', 'blank', '98 100 101 102 103 104 105 106 107 108 243'],
-          ['Paper craft, boxes and envelopes', 'make', '99 280 281 420 708 709 711 950 951 981'],
+          ['Paper craft, boxes and envelopes', 'make', '1760 1761 99 280 281 420 708 709 711 950 951 981'],
         ]],
       ]],
       ['patterns', 'Patterns', [
@@ -188,7 +189,7 @@
         // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
         ['wordplay', 'Word puzzles, games and makers', [
           ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
-          ['Word games to play', 'game', '1671 +320 +339 +263 +267 +916'],
+          ['Word games to play', 'game', '1671 +1762 +320 +339 +263 +267 +916'],
           ['Word cards and word makers', 'make', '1670 +337 +336 +984 +319 +322 +160 +498 +940'],
           ['Stories, rhymes and poems to make', 'work', '+406 +994 +70'],
         ]],
@@ -203,6 +204,7 @@
         ['music', 'Music', [
           ['Staff, tab and chord paper', 'blank', '77 78 79 80 81 82 83 84 85 86 87 224 225 226 228'],
           ['Charts, rhythm and practice', 'chart', '227 229 472 945 958 973 978 983 995 997'],
+          ['A debate in class', 'work', REF11.items('debate')],
           ['Songs to play', 'work', TEMPLATES.filter(one => one.id === 'songs').map(one => one.n).join(' ')],
         ].filter(([, , items]) => items)],
         ['home', 'Home & planning', [
@@ -221,7 +223,7 @@
           ['older', 'For older adults', [['Large-print puzzles and pastimes', 'game', 'olderPlay'], ['About me, memories and daily life', 'form', 'older']]],
         ].map(([id, name, groups]) => [id, name, groups.map(([group, kind, items]) => [group, kind, REF11.items(items)]).filter(([, , items]) => items)]).filter(([, , groups]) => groups.length),
         ['games', 'Games & puzzles', [
-          ['Board, dice and pencil games', 'game', '138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
+          ['Board, dice and pencil games', 'game', '1762 138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
           ['Puzzles', 'game', '142 143 403 510 511 916 985 1027'],
           ['Mazes', 'game', 'G.mazes 144 387'],
         ]],
