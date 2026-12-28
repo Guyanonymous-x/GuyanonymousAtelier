@@ -9,6 +9,10 @@
      *   places: store, favourites, make, library, find, screen, or section-<id of a section of the library>
      */
     const NEWS = [
+      ['11.10', '2026-12-28', [
+        ['section', 'Weird and wonderful words', 'The odd, old and funny words in one place, under Words and under School: exclamations and insults, words that are fun to say, lost words, odd names, fears and crazes. Each list has its poster beside it. In the search, “weird”, “funny” or “rare” finds them too.', '', 'section-weird'],
+        ['sheet', 'One subject on each list', 'Five lists that held two subjects are now ten, each with its own name and poster: Old Exclamations, Polite Insults, Tiny Amounts, Noise and Fuss, Name Words, Fans of Things, -ology and -vore, Animal Adjectives, Blended Words, and Words from Places.', '1187 1188 1211 1215 1218 1262-1266 1827-1831'],
+      ]],
       ['11.9', '2026-12-28', [
         ['tool', 'What’s new', 'This page: what is new in each version, with links that open it. It is in the menu at the top.', ''],
         ['tool', 'Hide and reorder the library', 'Hide templates, groups or whole sections that you do not need, put the menus in your own order, and bring things back one by one, by group or all at once.', '', 'arrange'],

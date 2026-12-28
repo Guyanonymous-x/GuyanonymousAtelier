@@ -136,7 +136,7 @@ if (!only || only === 'library') {
   need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 5 && count.sections === 25 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older', 'manners'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 5 && count.sections === 26 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older', 'manners'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {

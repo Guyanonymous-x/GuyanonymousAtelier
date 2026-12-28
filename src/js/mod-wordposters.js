@@ -24,8 +24,8 @@
         'sound-words': ['Sound', 'Words', 'bang'],
         'collective-nouns-animals': ['What do you call', 'a group of…?', 'bee'],
         'nonsense-and-fun-to-say': ['Nonsense and', 'fun-to-say words', 'alien'],
-        'old-exclamations-and-polite-insults': ['Old exclamations', 'and polite insults', 'bang'],
-        'ology-vore-animal-adjectives': ['Building words', '-ology and -vore', 'owl'],
+        'old-exclamations-and-polite-insults': ['Old', 'exclamations', 'bang'],
+        'ology-vore-animal-adjectives': ['Building words', '-ology and -vore', 'lens'],
         'canadian-words': ['Canadian', 'Words', 'leaf'],
         'pattern-words': ['Pattern', 'Words', 'tile'],
         'things-you-didnt-know-had-names': ['Things you didn’t', 'know had names', 'lens'],
@@ -48,14 +48,14 @@
         'ways-to-move': ['Ways to', 'Move', 'rocket'],
         'times-of-day': ['Times of day', 'and seasons', 'sun'],
         'eponyms': ['Words named', 'after people', 'badge'],
-        'blended-words': ['Blended words', 'and words from places', 'cup'],
+        'blended-words': ['Blended', 'words', 'cup'],
         'words-that-changed-meaning': ['Words that changed', 'their meaning', 'sprout'],
         'very-long-words': ['Very long', 'Words', 'worm'],
         'lost-words': ['Lost words', 'worth bringing back', 'glass'],
-        'tiny-amounts-and-hullabaloo': ['Tiny amounts', 'and noisy fuss', 'mouse'],
+        'tiny-amounts-and-hullabaloo': ['Tiny', 'amounts', 'mouse'],
         'phobias': ['Fear words', '-phobia', 'spider'],
         'meter-scope-graph': ['-meter, -scope', 'and -graph', 'spyglass'],
-        'nym-and-phile': ['Words with', '-nym and -phile', 'heart'],
+        'nym-and-phile': ['Name words', 'with -nym', 'badge'],
         'snow-ice-and-winter': ['Snow, ice', 'and winter', 'flake'],
         'mythical-creatures': ['Mythical', 'Creatures', 'ghost'],
         'clothing-and-hats': ['Clothes, shoes', 'and hats', 'hat'],
@@ -96,7 +96,12 @@
         'describing-words': ['Describing words', 'worth knowing', 'palette'],
         'tools-and-household-things': ['Tools and things', 'around the house', 'lantern'],
         'talk-listening-and-silence': ['Talking, listening', 'and silence', 'bubble'],
-        'people-and-pastimes': ['People and their', 'pastimes', 'die']
+        'people-and-pastimes': ['People and their', 'pastimes', 'die'],
+        'polite-insults': ['Polite', 'insults', 'crown'],
+        'noisy-fuss': ['Noise, fuss', 'and hullabaloo', 'drum'],
+        'fans-and-philes': ['Fans of things', 'with -phile', 'heart'],
+        'animal-adjectives': ['Animal', 'adjectives', 'owl'],
+        'words-from-places': ['Words from', 'places', 'globe']
       };
       // in the collections, but too serious for a cheerful poster
       const SERIOUS = new Set(['residential school', 'genocide', 'racism', 'Nazism', 'antisemitism', 'Islamophobia', 'homophobia', 'transphobia', 'colonialism', 'abolitionism', 'cakewalk', 'conflict diamond', 'cancer', 'cobalt therapy', 'Alzheimer’s disease', 'Parkinson’s disease', 'hearse', 'plague doctor', 'cutthroat', 'sin-eater', 'whipping boy', 'tumbril', 'corpse flower', 'corpse', 'execution', 'executioner', 'gallows', 'guillotine', 'slavery', 'slave', 'beer', 'mead', 'brewer', 'tapster', 'distillery']);

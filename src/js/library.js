@@ -7,6 +7,28 @@
      * The French and Spanish copies of a sheet follow their English one and are not written here.
      */
     // shelf: [id, name, its sections: [id, name, its groups: [name, usual kind, items]]]
+    // Dave, 28 December 2026: "collect the weird word lists and collections and look at ways to make them as easy to find". The odd, old and funny words have a section of their own under Words, and a
+    // group of their own under School: the list and the poster of each subject side by side. They are second places (+): each sheet keeps its home
+    // i18n-skip-start
+    const WEIRD_IDS = {
+      insults: 'old-exclamations-and-polite-insults polite-insults canadian-insults',
+      funny: 'nonsense-and-fun-to-say noisy-fuss sound-words blended-words very-long-words',
+      lost: 'lost-words words-that-changed-meaning old-jobs verbs-worth-saving describing-words',
+      names: 'things-you-didnt-know-had-names tiny-amounts-and-hullabaloo collective-nouns-animals animal-adjectives nym-and-phile fans-and-philes eponyms words-from-places people-and-pastimes',
+      fears: 'phobias manias-and-cravings telling-the-future ology-vore-animal-adjectives words-for-killing mythical-creatures'
+    };
+    const weirdOf = (ids, ...kinds) => { const numbers = new Map(REF11.made.map(one => [one.id, one.n])); return ids.split(' ').flatMap(id => kinds.map(kind => numbers.get(kind + id))).filter(Boolean).map(number => '+' + number).join(' '); };
+    // the words by which people look for them, in the three languages of the app
+    const WEIRD_ALSO = 'weird strange odd rare unusual funny silly bizarre curious obscure étrange bizarre insolite rare drôle curieux raro extraño curioso insólito divertido gracioso';
+    const isWeird = grp => grp.section.id === 'weird' || /^Weird /.test(grp.name);
+    // i18n-skip-end
+    const WEIRD = [
+      ['Old exclamations and polite insults', WEIRD_IDS.insults],
+      ['Funny words and words that are fun to say', WEIRD_IDS.funny],
+      ['Lost, old and changed words', WEIRD_IDS.lost],
+      ['Odd names for things, animals and people', WEIRD_IDS.names],
+      ['Fears, crazes, fortune-telling and strange creatures', WEIRD_IDS.fears]
+    ];
     const LIBRARY = [
       ['school', 'School', [
         ['maths', 'Maths & science', [
@@ -41,6 +63,7 @@
         ]],
         ['words', 'Words, K to 12: collections and dictionary', [
           ['A dictionary, A to Z (K to 12)', 'guide', REF11.items('wordsDictionary')],
+          ['Weird and wonderful words (K to 12)', 'guide', weirdOf(WEIRD.map(one => one[1]).join(' ').replace('canadian-insults ', ''), 'words-', 'poster-')],
           ['Lost and old words (K to 12)', 'guide', REF11.items('wordsE')],
           ['Word play and wonder (K to 12)', 'guide', REF11.items('wordsD')],
           ['Places (K to 12)', 'guide', REF11.items('wordsA')],
@@ -161,6 +184,7 @@
           ['Posters: talking and joining', 'chart', REF11.items('sayP').replace(/\d+/g, '+$&')],
           ['Posters: English idioms', 'chart', REF11.items('idioms').replace(/\d+/g, '+$&')],
         ]],
+        ['weird', 'Weird and wonderful words', WEIRD.map(([name, ids]) => [name, 'guide', weirdOf(ids, 'words-full-', 'poster-')])],
         ['collected', 'Posters of the word collections', [
           ['Posters: places', 'chart', (REF11.items('postersA') || '').replace(/\d+/g, '+$&')],
           ['Posters: things and kinds', 'chart', (REF11.items('postersB') || '').replace(/\d+/g, '+$&')],
@@ -446,6 +470,7 @@
         const parts = [libName(it), libDesc(it), it.group.name, it.section.name, kindName(it.kind)];
         if (it.type === 'sheet') parts.push(it.src.cat, it.src.id);
         parts.push(...(OLD_NAMES[it.key] || []));
+        const weird = it.places.some(isWeird); if (weird) parts.push(WEIRD_ALSO, 'Weird and wonderful words', ...it.places.map(grp => grp.name));
         if (it.type === 'plate') parts.push(`plate ${it.src.plate} ${it.src.defaultFold}-fold`);
         TAG_GROUPS.slice(2).forEach(([g, , list]) => list.forEach(([id, name]) => { if (it.tags.has(g + ':' + id)) parts.push(name); }));
         h = { name: libFold(libName(it) + ' ' + TX(libName(it))), all: libFold(parts.concat(parts.map(p => TX(p)), [libNumber(it)]).join(' ')) };
@@ -474,6 +499,13 @@
     const libTopic = (it, Q) => (Q.words.length && Q.words.every(w => w.length > 2) && libTopics(it).find(t => Q.words.every(w => t[2].includes(w)))) || null;
     // the word list an item was found by, when its own name and description do not match the search
     function libFoundList(it) { const Q = libQuery(); return Q.q && libScore(it, Q) === 0.5 ? libTopic(it, Q) : null; }
+    // a word of a word collection, typed whole, finds the collections that hold it: kerfuffle finds Noise, Fuss and Hullabaloo
+    let bookWords = null;
+    function libWord(it, Q) {
+      if (it.type !== 'sheet' || Q.q.length < 3 || !it.src.id.startsWith('words-')) return false;
+      if (!bookWords) { bookWords = new Map(); WORDBOOK.forEach(book => book[5].forEach(row => { const word = libFold(row[0]).replace(/\u2019/g, "'"); if (!bookWords.has(word)) bookWords.set(word, new Map()); const at = bookWords.get(word); at.set('words-full-' + book[1], true); if (!row[7]) at.set('words-' + book[1], true); })); }
+      return !!bookWords.get(Q.q.replace(/\u2019/g, "'"))?.has(it.src.id);
+    }
     // how well an item matches the search, 0 for not at all; a number typed alone finds that number first
     function libScore(it, Q) {
       if (Q.num != null) {
@@ -481,7 +513,7 @@
         if ((it.type === 'plate' && it.i + 1 === Q.num) || it.src.code === 'G' + Q.num) return 5;
       }
       const h = libHay(it);
-      if (!Q.words.every(w => h.all.includes(w))) return libTopic(it, Q) ? 0.5 : 0;
+      if (!Q.words.every(w => h.all.includes(w))) return libTopic(it, Q) ? 0.5 : libWord(it, Q) ? 0.4 : 0;
       if (Q.words.every(w => h.name.includes(w))) return h.name.startsWith(Q.words[0]) ? 4 : 3;
       return Q.words.some(w => h.name.includes(w)) ? 2 : 1;
     }

@@ -1,3 +1,15 @@
+# v11.10
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## New: weird and wonderful words, easy to find
+- A section of its own under Words, and a group of its own under School: exclamations and insults, words that are fun to say, lost and old words, odd names, and fears, crazes and strange creatures. Each list has its poster beside it.
+- In the search, "weird", "strange", "rare" or "funny" finds them too, in English, French and Spanish.
+
+## New: one subject on each list
+- Old Exclamations (1187) and Polite Insults (1262) are now two lists, each with its own poster (1579, 1827).
+- So are Tiny Amounts and Noise, Fuss and Hullabaloo (1263, 1828); Name Words: -nym and Fans of Things: -phile (1264, 1829); Word-Building: -ology and -vore and Animal Adjectives (1265, 1830); Blended Words and Words from Places (1266, 1831). No word was taken away. The first list of each pair keeps its number, so saved links still open.
+
 # v11.9
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.

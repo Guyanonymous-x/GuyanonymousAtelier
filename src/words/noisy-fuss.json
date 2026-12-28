@@ -1,0 +1,1083 @@
+{
+ "id": "noisy-fuss",
+ "title": "Noise, Fuss and Hullabaloo",
+ "shelf": "D",
+ "inspiredBy": "our own",
+ "intro": "Some words sound just like the fuss they describe: a ruckus, a kerfuffle, a hullabaloo! Here are words for noise, quarrels, bustle and great confusion, from a small squabble to complete pandemonium.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "noise",
+    "pos": "noun",
+    "def": "A sound, often a loud or unpleasant one.",
+    "ex": "What is that noise in the attic?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 0
+   },
+   {
+    "w": "racket",
+    "pos": "noun",
+    "def": "A loud, unpleasant noise.",
+    "ex": "The crows made a racket at dawn.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fuss",
+    "pos": "noun",
+    "def": "Too much worry or excitement about something small.",
+    "ex": "Don't make a fuss about a little scratch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rumpus",
+    "pos": "noun",
+    "def": "A noisy, wild time.",
+    "ex": "The puppies had a rumpus in the hall.",
+    "say": "RUM-pus",
+    "note": "First recorded in the middle of the 1700s; nobody knows where it came from.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 1
+   },
+   {
+    "w": "ruckus",
+    "pos": "noun",
+    "def": "A noisy disturbance.",
+    "ex": "The raccoons caused a ruckus in the garbage.",
+    "say": "RUK-us",
+    "note": "Probably a mix of ruction and rumpus, from about 1890.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bustle",
+    "pos": "noun",
+    "def": "Busy, noisy movement by lots of people.",
+    "ex": "I like the bustle of the farmers' market.",
+    "say": "BUS-ul",
+    "note": "The t is silent.",
+    "themes": [
+     "noisy fuss",
+     "silent letters"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bother",
+    "pos": "noun",
+    "def": "Something that gives you extra trouble.",
+    "ex": "Tangled mitten strings are such a bother.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tantrum",
+    "pos": "noun",
+    "def": "A burst of crying, yelling and stamping by someone who is upset.",
+    "ex": "My little brother had a tantrum over his nap.",
+    "say": "TAN-trum",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clatter",
+    "pos": "noun",
+    "def": "A loud rattling noise of hard things hitting each other.",
+    "ex": "The spoons fell with a clatter.",
+    "say": "KLAT-er",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 1
+   },
+   {
+    "w": "squabble",
+    "pos": "noun",
+    "def": "A small, noisy quarrel about something that does not matter much.",
+    "ex": "The sisters had a squabble over the blue crayon.",
+    "say": "SKWOB-ul",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rowdy",
+    "pos": "adjective",
+    "def": "Loud and rough.",
+    "ex": "The bus was rowdy on the way to the zoo.",
+    "say": "ROW-dee, with row as in cow",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "commotion",
+    "pos": "noun",
+    "def": "Noisy, excited confusion.",
+    "ex": "The moose on the playground caused a commotion.",
+    "say": "kuh-MOH-shun",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "uproar",
+    "pos": "noun",
+    "def": "Loud, angry or excited noise from many people.",
+    "ex": "The fans were in an uproar after the goal.",
+    "say": "",
+    "note": "From Dutch oproer, an uprising (people rising up against their rulers). It had nothing to do with roaring at first, but it sounds like it!",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hubbub",
+    "pos": "noun",
+    "def": "The loud mix of many voices.",
+    "ex": "The hubbub of the market made it hard to hear.",
+    "say": "HUB-ub",
+    "note": "Probably from an old Irish shout, from the 1550s.",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hullabaloo",
+    "pos": "noun",
+    "def": "A big noisy fuss.",
+    "ex": "There was a hullabaloo when the gerbil escaped.",
+    "say": "HUL-uh-buh-loo",
+    "note": "From the 1760s, from northern England or Scotland.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 1
+   },
+   {
+    "w": "kerfuffle",
+    "pos": "noun",
+    "def": "A small fuss or commotion.",
+    "ex": "There was a kerfuffle over who got the window seat.",
+    "say": "ker-FUF-ul",
+    "note": "From an old Scottish word, carfuffle: fuffle meant to mess something up.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "to-do",
+    "pos": "noun",
+    "def": "A fuss or bother.",
+    "ex": "What a to-do over a lost mitten!",
+    "say": "tuh-DOO",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hoopla",
+    "pos": "noun",
+    "def": "Noisy excitement or showy fuss.",
+    "ex": "The hoopla over the new mall died down fast.",
+    "say": "HOOP-lah",
+    "note": "From a French cry, houp-la, in the 1870s.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stir",
+    "pos": "noun",
+    "def": "Excitement or a fuss.",
+    "ex": "The new student caused quite a stir.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "din",
+    "pos": "noun",
+    "def": "A loud noise that goes on and on.",
+    "ex": "Nobody heard the bell over the din of the drums.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 2
+   },
+   {
+    "w": "clamour",
+    "pos": "noun",
+    "def": "Loud shouting or noise from many people or animals.",
+    "ex": "We woke to the clamour of geese.",
+    "say": "KLAM-er",
+    "note": "Also spelled clamor.",
+    "themes": [
+     "noisy fuss",
+     "sounds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "boisterous",
+    "pos": "adjective",
+    "def": "Noisy, lively and full of energy.",
+    "ex": "The boisterous puppies knocked over the plant.",
+    "say": "BOY-ster-us",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rambunctious",
+    "pos": "adjective",
+    "def": "Full of wild, noisy energy.",
+    "ex": "The rambunctious twins raced around the yard.",
+    "say": "ram-BUNK-shus",
+    "note": "An American word from the 1800s.",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fluster",
+    "pos": "noun",
+    "def": "A nervous, hurried, mixed-up feeling.",
+    "ex": "He was in a fluster because he could not find his shoes.",
+    "say": "FLUS-ter",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tizzy",
+    "pos": "noun",
+    "def": "A very nervous or excited state over something small.",
+    "ex": "Dad was in a tizzy about the burnt toast.",
+    "say": "TIZ-ee",
+    "note": "An American word from the 1930s.",
+    "themes": [
+     "noisy fuss",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "conniption",
+    "pos": "noun",
+    "def": "A sudden fit of anger or upset.",
+    "ex": "Grandma nearly had a conniption when the dog ate the cake.",
+    "say": "kuh-NIP-shun",
+    "note": "An American word from the 1800s, often said as a conniption fit.",
+    "themes": [
+     "noisy fuss",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hustle and bustle",
+    "pos": "noun",
+    "def": "A lot of busy, noisy hurrying.",
+    "ex": "We watched the hustle and bustle of the train station.",
+    "say": "HUS-ul and BUS-ul",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "cities"
+    ],
+    "g": 2
+   },
+   {
+    "w": "shindig",
+    "pos": "noun",
+    "def": "A big, lively party.",
+    "ex": "The whole street came to our summer shindig.",
+    "say": "SHIN-dig",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "parties"
+    ],
+    "g": 3
+   },
+   {
+    "w": "razzle-dazzle",
+    "pos": "noun",
+    "def": "Noise, lights and tricks meant to amaze people.",
+    "ex": "The magic show was full of razzle-dazzle.",
+    "say": "RAZ-ul-DAZ-ul",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "shows"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scuffle",
+    "pos": "noun",
+    "def": "A short, clumsy fight with pushing and grabbing.",
+    "ex": "A teacher stopped the scuffle by the lockers.",
+    "say": "SKUF-ul",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "flap",
+    "pos": "noun",
+    "def": "An excited or worried fuss.",
+    "ex": "Do not get in a flap; we have lots of time.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "carry-on",
+    "pos": "noun",
+    "def": "A silly, noisy fuss.",
+    "ex": "What a carry-on about one wet sock!",
+    "say": "",
+    "note": "A British way to say it. In Canada a carry-on is a small bag you take on a plane.",
+    "themes": [
+     "noisy fuss",
+     "British"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tempest in a teapot",
+    "pos": "noun",
+    "def": "A big fuss about something very small.",
+    "ex": "The fight over the red marker was a tempest in a teapot.",
+    "say": "",
+    "note": "A tempest is a violent storm. In Britain people say a storm in a teacup.",
+    "themes": [
+     "noisy fuss",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chaos",
+    "pos": "noun",
+    "def": "Complete confusion, with nothing in order.",
+    "ex": "There was chaos when the hamsters got loose.",
+    "say": "KAY-oss",
+    "note": "From Greek khaos, the empty space before the world began.",
+    "themes": [
+     "noisy fuss",
+     "Greek"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pell-mell",
+    "pos": "adverb",
+    "def": "In a wild, confused rush.",
+    "ex": "The children ran pell-mell down the hill.",
+    "say": "PEL-MEL",
+    "note": "From an Old French rhyme, pesle mesle.",
+    "themes": [
+     "noisy fuss",
+     "rhyming words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hurly-burly",
+    "pos": "noun",
+    "def": "Noisy, busy confusion.",
+    "ex": "I like the hurly-burly of the first day of school.",
+    "say": "HUR-lee-BUR-lee",
+    "note": "The witches in Shakespeare's Macbeth use it.",
+    "themes": [
+     "noisy fuss",
+     "rhyming words"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "brouhaha",
+    "pos": "noun",
+    "def": "A noisy fuss over something.",
+    "ex": "The brouhaha over the new school colours lasted a week.",
+    "say": "BROO-hah-hah",
+    "note": "French, in English since the 1800s; possibly from a Hebrew greeting.",
+    "themes": [
+     "noisy fuss",
+     "French"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pandemonium",
+    "pos": "noun",
+    "def": "Wild, noisy disorder.",
+    "ex": "Pandemonium broke out when the bell rang early.",
+    "say": "pan-deh-MOH-nee-um",
+    "note": "Made up by the poet John Milton in Paradise Lost (1667) as the name of a noisy city of demons. It is Greek for all demons.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bedlam",
+    "pos": "noun",
+    "def": "A scene of noisy confusion.",
+    "ex": "The cafeteria was bedlam on pizza day.",
+    "say": "BED-lum",
+    "note": "From Bethlem Hospital in London, where people with mental illness were once treated harshly. For that reason some people choose another word.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tumult",
+    "pos": "noun",
+    "def": "Loud, confused noise, often of a crowd.",
+    "ex": "The tumult of the crowd filled the arena.",
+    "say": "TOO-mult",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "fracas",
+    "pos": "noun",
+    "def": "A noisy quarrel or scuffle.",
+    "ex": "A fracas broke out over the last swing.",
+    "say": "FRAK-us",
+    "note": "French, from Italian fracassare, to smash.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "furor",
+    "pos": "noun",
+    "def": "An angry or excited public fuss.",
+    "ex": "The new rule caused a furor at school.",
+    "say": "FYOOR-or",
+    "note": "Latin for rage. Also spelled furore, the usual British way.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 6
+   },
+   {
+    "w": "turmoil",
+    "pos": "noun",
+    "def": "A state of great confusion or disturbance.",
+    "ex": "Moving day left the house in turmoil.",
+    "say": "TER-moyl",
+    "note": "First recorded in the 1520s; its origin is unknown.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ado",
+    "pos": "noun",
+    "def": "Fuss or trouble.",
+    "ex": "Without further ado, here is our play!",
+    "say": "uh-DOO",
+    "note": "From at do, an old way to say to do. Shakespeare wrote a play called Much Ado About Nothing.",
+    "themes": [
+     "noisy fuss",
+     "Shakespeare"
+    ],
+    "g": 3
+   },
+   {
+    "w": "raucous",
+    "pos": "adjective",
+    "def": "Loud, harsh and wild.",
+    "ex": "The crowd gave a raucous cheer at the last goal.",
+    "say": "RAW-kus",
+    "note": "From Latin for hoarse (rough-voiced).",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cacophony",
+    "pos": "noun",
+    "def": "A mix of loud sounds that do not go together.",
+    "ex": "Thirty beginners with recorders made a cacophony.",
+    "say": "kuh-KOF-uh-nee",
+    "note": "Greek for bad sound.",
+    "themes": [
+     "noisy fuss",
+     "sounds",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vociferous",
+    "pos": "adjective",
+    "def": "Loud and forceful in giving an opinion.",
+    "ex": "She was a vociferous supporter of the new skate park.",
+    "say": "voh-SIF-er-us",
+    "note": "From Latin for carrying the voice.",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "obstreperous",
+    "pos": "adjective",
+    "def": "Noisy and hard to control.",
+    "ex": "The obstreperous goat would not leave the kitchen.",
+    "say": "ob-STREP-er-us",
+    "note": "From Latin for making a noise against something.",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "outcry",
+    "pos": "noun",
+    "def": "A strong, loud protest by many people.",
+    "ex": "There was an outcry when the town cut down the old maple.",
+    "say": "OWT-kry",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "society"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hype",
+    "pos": "noun",
+    "def": "So much excited talk that a thing sounds better than it is.",
+    "ex": "The movie was fun, but it did not live up to the hype.",
+    "say": "HYP",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "movies"
+    ],
+    "g": 5
+   },
+   {
+    "w": "upheaval",
+    "pos": "noun",
+    "def": "A sudden, great change that upsets people's lives.",
+    "ex": "The flood brought upheaval to the whole valley.",
+    "say": "up-HEE-vul",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "society"
+    ],
+    "g": 7
+   },
+   {
+    "w": "unrest",
+    "pos": "noun",
+    "def": "Anger among many people that may lead to protests.",
+    "ex": "High bread prices caused unrest in the city.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "society",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "melee",
+    "pos": "noun",
+    "def": "A confused crowd or struggle where everyone is mixed together.",
+    "ex": "In the melee for the ball, both players lost a shoe.",
+    "say": "MAY-lay",
+    "note": "From French mêlée, mixed.",
+    "themes": [
+     "noisy fuss",
+     "French"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mayhem",
+    "pos": "noun",
+    "def": "Wild disorder and confusion.",
+    "ex": "It was mayhem in the gym when the lights went out.",
+    "say": "MAY-hem",
+    "note": "In old law it meant hurting someone badly; it is related to maim (to injure for life).",
+    "themes": [
+     "noisy fuss",
+     "law"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hue and cry",
+    "pos": "noun",
+    "def": "A loud public call for something to be done.",
+    "ex": "There was a hue and cry over the closed library.",
+    "say": "HYOO and CRY",
+    "note": "In the Middle Ages, everyone who heard a hue and cry had to help chase the thief.",
+    "themes": [
+     "noisy fuss",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "palaver",
+    "pos": "noun",
+    "def": "A long, tiring talk or a lot of fuss.",
+    "ex": "Buying one stamp was such a palaver!",
+    "say": "puh-LAV-er",
+    "note": "From Portuguese palavra, word. Traders used it for talks on the coast of West Africa.",
+    "themes": [
+     "noisy fuss",
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rigmarole",
+    "pos": "noun",
+    "def": "A long, complicated set of steps that seems silly.",
+    "ex": "We had to go through the whole rigmarole of signing in twice.",
+    "say": "RIG-muh-rohl",
+    "note": "From ragman roll, an old word for a long list.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "imbroglio",
+    "pos": "noun",
+    "def": "A complicated and embarrassing quarrel or mix-up.",
+    "ex": "The two mayors were caught in an imbroglio over the bridge.",
+    "say": "im-BROHL-yoh",
+    "note": "Italian for a tangle.",
+    "themes": [
+     "noisy fuss",
+     "Italian",
+     "government"
+    ],
+    "g": 8
+   },
+   {
+    "w": "babel",
+    "pos": "noun",
+    "def": "A confusing mix of many voices or languages.",
+    "ex": "A babel of voices filled the airport.",
+    "say": "BAY-bul",
+    "note": "From the Tower of Babel in the Bible, where people suddenly spoke different languages.",
+    "themes": [
+     "noisy fuss",
+     "languages"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tamasha",
+    "pos": "noun",
+    "def": "A lively show, or a big fuss.",
+    "ex": "The street was full of the tamasha of the wedding.",
+    "say": "tuh-MAH-shuh",
+    "note": "From Arabic, by way of Persian and Hindi. It is also a kind of folk theatre in Maharashtra, India.",
+    "themes": [
+     "noisy fuss",
+     "India"
+    ],
+    "g": 5
+   }
+  ],
+  "treasure": [
+   {
+    "w": "callithumpian",
+    "pos": "adjective",
+    "def": "Noisy, like a parade banging pots and blowing horns.",
+    "ex": "A callithumpian parade clanged down Main Street.",
+    "say": "kal-ih-THUMP-ee-un",
+    "note": "From the 1800s in the United States. Some country towns still hold callithumpian parades.",
+    "themes": [
+     "noisy fuss",
+     "parades"
+    ],
+    "g": 3
+   },
+   {
+    "w": "charivari",
+    "pos": "noun",
+    "def": "A noisy joke concert with pots and pans, once played outside the home of a couple who had just married.",
+    "ex": "The neighbours held a charivari outside the farmhouse.",
+    "say": "shiv-uh-REE",
+    "note": "From French. In rural Canada and the US it was called a shivaree.",
+    "themes": [
+     "noisy fuss",
+     "Canadian"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tintamarre",
+    "pos": "noun",
+    "def": "A noisy parade held by Acadians (French-speaking people of the Maritimes) on 15 August, their national day.",
+    "ex": "We banged pots at the tintamarre in Caraquet.",
+    "say": "tan-tah-MAR",
+    "note": "French for a racket. The first one was held in New Brunswick in 1955, 200 years after the Acadians were forced from their homes.",
+    "themes": [
+     "noisy fuss",
+     "Canadian",
+     "French"
+    ],
+    "g": 3
+   },
+   {
+    "w": "stramash",
+    "pos": "noun",
+    "def": "An uproar or noisy scramble.",
+    "ex": "There was a stramash when the doors opened for the sale.",
+    "say": "struh-MASH",
+    "note": "A Scottish word.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "collieshangie",
+    "pos": "noun",
+    "def": "A noisy squabble.",
+    "ex": "The gulls had a collieshangie over a french fry.",
+    "say": "kol-ee-SHANG-ee",
+    "note": "A Scottish word; the poet Robert Burns used it.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "foofaraw",
+    "pos": "noun",
+    "def": "A big fuss over something small; also, flashy decoration.",
+    "ex": "All that foofaraw over a lost sock!",
+    "say": "FOO-fuh-raw",
+    "note": "An American word; nobody is sure where it came from.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "donnybrook",
+    "pos": "noun",
+    "def": "A wild, noisy fight or quarrel that everyone seems to join.",
+    "ex": "The meeting turned into a donnybrook over parking.",
+    "say": "DON-ee-brook",
+    "note": "From Donnybrook Fair near Dublin, famous for its rowdiness until 1855.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 6
+   },
+   {
+    "w": "ballyhoo",
+    "pos": "noun",
+    "def": "Loud, showy advertising to get people excited.",
+    "ex": "The ballyhoo for the movie was everywhere.",
+    "say": "BAL-ee-hoo",
+    "note": "American circus slang from about 1900.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pother",
+    "pos": "noun",
+    "def": "A fuss or commotion.",
+    "ex": "Such a pother over a spilled glass of milk!",
+    "say": "POTH-er",
+    "note": "In English since the late 1500s; nobody is sure where it came from.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "bobbery",
+    "pos": "noun",
+    "def": "A noisy row.",
+    "ex": "The monkeys raised a bobbery in the trees.",
+    "say": "BOB-er-ee",
+    "note": "Probably from a Hindi cry of surprise, Bap re! (Oh, father!). It came into English in India.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 4
+   },
+   {
+    "w": "katzenjammer",
+    "pos": "noun",
+    "def": "A loud, confused noise; also, the sick feeling after drinking too much.",
+    "ex": "The brass band made a katzenjammer under the window.",
+    "say": "KAT-sun-jam-er",
+    "note": "German for the wailing of cats. The Katzenjammer Kids, a comic strip about two rascals, began in 1897.",
+    "themes": [
+     "noisy fuss",
+     "German",
+     "drinks"
+    ],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "shindy",
+    "pos": "noun",
+    "def": "A noisy fuss or quarrel.",
+    "ex": "The cats kicked up a shindy on the roof.",
+    "say": "SHIN-dee",
+    "note": "From the 1800s; perhaps linked to shinty, a rough Scottish game like field hockey.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 2
+   },
+   {
+    "w": "ruction",
+    "pos": "noun",
+    "def": "A noisy quarrel or disturbance.",
+    "ex": "There were ructions when the cook hid the pudding.",
+    "say": "RUK-shun",
+    "note": "",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shemozzle",
+    "pos": "noun",
+    "def": "A muddle, or a noisy mix-up.",
+    "ex": "The parade turned into a shemozzle when the rain began.",
+    "say": "shuh-MOZ-ul",
+    "note": "Probably from Yiddish, the language of many Jewish families in Eastern Europe.",
+    "themes": [
+     "noisy fuss",
+     "Yiddish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hurrah's nest",
+    "pos": "noun",
+    "def": "A wild, tangled mess.",
+    "ex": "My desk is a hurrah's nest of paper and string.",
+    "say": "huh-RAHZ nest",
+    "note": "American sailors used it in the 1800s.",
+    "themes": [
+     "noisy fuss",
+     "sailors"
+    ],
+    "g": 2
+   },
+   {
+    "w": "garboil",
+    "pos": "noun",
+    "def": "Confusion and uproar.",
+    "ex": "The market was all garboil when the pigs broke loose.",
+    "say": "GAR-boyl",
+    "note": "An old word from the 1500s, from French and Italian.",
+    "themes": [
+     "noisy fuss"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tohubohu",
+    "pos": "noun",
+    "def": "Complete disorder and confusion.",
+    "ex": "After the move, our house was a tohubohu of boxes.",
+    "say": "TOH-hoo-BOH-hoo",
+    "note": "From Hebrew words at the start of the Bible that describe the world before it had any shape.",
+    "themes": [
+     "noisy fuss",
+     "Hebrew"
+    ],
+    "g": 4
+   },
+   {
+    "w": "strepitous",
+    "pos": "adjective",
+    "def": "Very noisy.",
+    "ex": "The strepitous crows would not let us sleep.",
+    "say": "STREP-ih-tus",
+    "note": "From Latin strepitus, a loud noise.",
+    "themes": [
+     "noisy fuss",
+     "describing words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "hubbleshow",
+    "pos": "noun",
+    "def": "A noisy commotion or a rowdy crowd.",
+    "ex": "There was a hubbleshow outside the shop.",
+    "say": "HUB-ul-shoo",
+    "note": "An old Scottish word.",
+    "themes": [
+     "noisy fuss",
+     "Scotland"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stushie",
+    "pos": "noun",
+    "def": "A noisy fuss or argument.",
+    "ex": "There was a stushie over who would steer the sled.",
+    "say": "STUSH-ee",
+    "note": "A Scottish word, also spelled stooshie.",
+    "themes": [
+     "noisy fuss",
+     "Scotland"
+    ],
+    "g": 2
+   },
+   {
+    "w": "razzmatazz",
+    "pos": "noun",
+    "def": "Noisy, colourful showing off.",
+    "ex": "The circus rolled into town with plenty of razzmatazz.",
+    "say": "RAZ-muh-taz",
+    "note": "",
+    "themes": [
+     "noisy fuss",
+     "shows"
+    ],
+    "g": 3
+   },
+   {
+    "w": "bunfight",
+    "pos": "noun",
+    "def": "A noisy argument over something small; also, a joking name for a crowded tea party.",
+    "ex": "The meeting became a bunfight about parking.",
+    "say": "BUN-fyt",
+    "note": "A British word.",
+    "themes": [
+     "noisy fuss",
+     "British"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coil",
+    "pos": "noun",
+    "def": "In Shakespeare's time, noise and trouble.",
+    "ex": "\"What a coil is there!\" cries a character in one of his comedies.",
+    "say": "",
+    "note": "Hamlet's mortal coil means the troubles of human life.",
+    "themes": [
+     "noisy fuss",
+     "Shakespeare"
+    ],
+    "g": 8
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online etymologies)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Webster's Revised Unabridged Dictionary (1913)",
+  "Canadian Oxford Dictionary (furor, tintamarre)",
+  "Dictionary of the Scots Language (stramash, collieshangie, kerfuffle)",
+  "Hobson-Jobson (1886; bobbery)",
+  "The Canadian Encyclopedia (tintamarre, charivari)",
+  "Wordnik (American Heritage Dictionary, Century Dictionary, Webster 1913 and Wiktionary entries side by side)"
+ ],
+ "notes": "28 December 2026: split in two at Dave’s request (\"separate the old exclamations and polite insults to two separate templates\"), so that every subject has its own name and poster. The notes of the list that it came from: Our own theme from the plan's section 4b (tiny amounts; noise and fuss). Some words also appear in pilot lists 07 and 09 (hullabaloo, kerfuffle, brouhaha, hubbub); they are kept because they are the heart of this theme. Bedlam is kept, but its note explains it came from a London hospital where patients with mental illness were once treated cruelly; Dave may wish to review it. Left out and logged: tittynope (R, Removed); piddling (B, Your call: means trifling, but comes from a childish word for peeing); dram, katzenjammer, snootful (D, Removed); titchy (R, Your call); melee (G, Your call). December 2026: every word has a grade by its meaning, and the list was about doubled with new words, each rare one checked in at least two dictionaries. Back in, marked as probably not for the classroom: dram, katzenjammer, snootful, tittynope. Back in as ordinary words: piddling, titchy, melee."
+}

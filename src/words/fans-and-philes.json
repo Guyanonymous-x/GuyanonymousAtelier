@@ -1,0 +1,1123 @@
+{
+ "id": "fans-and-philes",
+ "title": "Fans of Things: -phile",
+ "shelf": "F",
+ "inspiredBy": "Phrontistery: Names for Names (the -phile set is our own)",
+ "intro": "Do you love books, trains, cheese or rain? There is a word for you. Many of these words use -phile, from the Greek word philos, loving: a bibliophile loves books, and even Philadelphia and Philip have love hidden in them. Everyday words for fans, such as foodie and bookworm, are here too.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "fan",
+    "pos": "noun",
+    "def": "Someone who likes a team, singer or hobby very much.",
+    "ex": "I am a big fan of the Blue Jays.",
+    "say": "",
+    "note": "Short for fanatic (someone who is far too excited about a thing).",
+    "themes": [
+     "fans"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bookworm",
+    "pos": "noun",
+    "def": "Someone who loves to read.",
+    "ex": "My sister is a bookworm who reads every night.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "reading"
+    ],
+    "g": 1
+   },
+   {
+    "w": "collector",
+    "pos": "noun",
+    "def": "A person who gathers many things of one kind.",
+    "ex": "The stamp collector showed us her album.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hobby",
+    "pos": "noun",
+    "def": "Something you love to do in your free time.",
+    "ex": "My hobby is building model planes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "hobbies"
+    ],
+    "g": 1
+   },
+   {
+    "w": "favourite",
+    "pos": "adjective",
+    "def": "Liked the most.",
+    "ex": "Blue is my favourite colour.",
+    "say": "FAY-vrit",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 0
+   },
+   {
+    "w": "cat person",
+    "pos": "noun",
+    "def": "Someone who loves cats.",
+    "ex": "Mom is a cat person; she has three.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dog person",
+    "pos": "noun",
+    "def": "Someone who loves dogs.",
+    "ex": "My uncle is a dog person and walks five dogs.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "book lover",
+    "pos": "noun",
+    "def": "Someone who loves books.",
+    "ex": "Our librarian is a real book lover.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "reading"
+    ],
+    "g": 0
+   },
+   {
+    "w": "animal lover",
+    "pos": "noun",
+    "def": "Someone who loves animals.",
+    "ex": "An animal lover puts out seeds for the birds.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "animals"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sweet tooth",
+    "pos": "noun",
+    "def": "A love of eating sweet things.",
+    "ex": "Grandpa has a sweet tooth and always asks for pie.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fan club",
+    "pos": "noun",
+    "def": "A group of people who love the same singer, team or show.",
+    "ex": "I joined the fan club for my favourite band.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 1
+   },
+   {
+    "w": "early bird",
+    "pos": "noun",
+    "def": "Someone who gets up or arrives early.",
+    "ex": "Dad is an early bird who bakes bread before sunrise.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "time"
+    ],
+    "g": 1
+   },
+   {
+    "w": "night owl",
+    "pos": "noun",
+    "def": "Someone who loves to stay up late.",
+    "ex": "My sister is a night owl who reads after dark.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "night"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stargazer",
+    "pos": "noun",
+    "def": "Someone who loves to look at the stars.",
+    "ex": "The stargazer lay on a blanket and found the Big Dipper.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "space"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nature lover",
+    "pos": "noun",
+    "def": "Someone who loves plants, animals and the outdoors.",
+    "ex": "A nature lover never picks rare flowers.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "birdwatcher",
+    "pos": "noun",
+    "def": "Someone who loves to look for wild birds.",
+    "ex": "The birdwatcher whispered, \"Look, a blue jay!\"",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "birds"
+    ],
+    "g": 1
+   }
+  ],
+  "stretch": [
+   {
+    "w": "bibliophile",
+    "pos": "noun",
+    "def": "A person who loves books.",
+    "ex": "The bibliophile had books stacked on every chair.",
+    "say": "BIB-lee-uh-file",
+    "note": "Greek biblion, book.",
+    "themes": [
+     "-phile",
+     "reading"
+    ],
+    "g": 3
+   },
+   {
+    "w": "logophile",
+    "pos": "noun",
+    "def": "A person who loves words.",
+    "ex": "Every logophile will enjoy this list!",
+    "say": "LOG-uh-file",
+    "note": "Greek logos, word.",
+    "themes": [
+     "-phile",
+     "words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Francophile",
+    "pos": "noun",
+    "def": "A person who loves France or French culture.",
+    "ex": "The Francophile spent her summer in Quebec City and Paris.",
+    "say": "FRANK-uh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "languages"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Anglophile",
+    "pos": "noun",
+    "def": "A person who loves England or English culture.",
+    "ex": "The Anglophile drank tea at four every day.",
+    "say": "ANG-gluh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "languages"
+    ],
+    "g": 5
+   },
+   {
+    "w": "cinephile",
+    "pos": "noun",
+    "def": "A person who loves films.",
+    "ex": "The cinephile went to every show at the film festival.",
+    "say": "SIN-uh-file",
+    "note": "From cinema.",
+    "themes": [
+     "-phile",
+     "movies"
+    ],
+    "g": 3
+   },
+   {
+    "w": "technophile",
+    "pos": "noun",
+    "def": "A person who loves new technology.",
+    "ex": "The technophile lined up for the newest phone.",
+    "say": "TEK-nuh-file",
+    "note": "The opposite is a technophobe, who fears new machines.",
+    "themes": [
+     "-phile",
+     "computers"
+    ],
+    "g": 4
+   },
+   {
+    "w": "audiophile",
+    "pos": "noun",
+    "def": "A person who loves high-quality sound.",
+    "ex": "The audiophile built his own speakers.",
+    "say": "AW-dee-oh-file",
+    "note": "Latin audire, to hear.",
+    "themes": [
+     "-phile",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philosopher",
+    "pos": "noun",
+    "def": "A person who thinks deeply about big questions, like what is true and what is fair.",
+    "ex": "The philosopher asked, \"What makes a good friend?\"",
+    "say": "fih-LOS-uh-fer",
+    "note": "Greek for lover of wisdom.",
+    "themes": [
+     "-phile",
+     "thinking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philharmonic",
+    "pos": "adjective",
+    "def": "Loving music; used in the names of orchestras.",
+    "ex": "We heard the Calgary Philharmonic Orchestra.",
+    "say": "fil-har-MON-ik",
+    "note": "Greek philos, loving, plus harmonia, harmony.",
+    "themes": [
+     "-phile",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "superfan",
+    "pos": "noun",
+    "def": "Someone who is an extra big fan.",
+    "ex": "The superfan painted her whole face blue and white.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fans",
+     "sports"
+    ],
+    "g": 2
+   },
+   {
+    "w": "foodie",
+    "pos": "noun",
+    "def": "Someone who loves good food and trying new dishes.",
+    "ex": "The foodie knew where to find the best dumplings in Vancouver.",
+    "say": "FOO-dee",
+    "note": "",
+    "themes": [
+     "fans",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "movie buff",
+    "pos": "noun",
+    "def": "Someone who knows a lot about movies.",
+    "ex": "A movie buff can tell you who drew the first cartoons.",
+    "say": "",
+    "note": "Buff first meant someone who loved to watch fires being put out, perhaps because volunteer firefighters in New York wore buff (pale yellow) coats.",
+    "themes": [
+     "fans",
+     "movies"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rockhound",
+    "pos": "noun",
+    "def": "Someone who loves to look for and collect rocks.",
+    "ex": "The rockhound filled her pockets with agates (striped stones).",
+    "say": "ROK-hownd",
+    "note": "",
+    "themes": [
+     "fans",
+     "rocks"
+    ],
+    "g": 2
+   },
+   {
+    "w": "trainspotter",
+    "pos": "noun",
+    "def": "Someone who watches trains and writes down their numbers.",
+    "ex": "The trainspotter waited in the rain for the old steam engine.",
+    "say": "",
+    "note": "A mostly British hobby.",
+    "themes": [
+     "fans",
+     "trains"
+    ],
+    "g": 3
+   },
+   {
+    "w": "twitcher",
+    "pos": "noun",
+    "def": "A birdwatcher who will travel far just to see a rare bird.",
+    "ex": "A twitcher drove all night to see one lost gull.",
+    "say": "TWICH-er",
+    "note": "A British word.",
+    "themes": [
+     "fans",
+     "birds"
+    ],
+    "g": 4
+   },
+   {
+    "w": "enthusiast",
+    "pos": "noun",
+    "def": "Someone who is very interested in something.",
+    "ex": "The kite enthusiast owns forty kites.",
+    "say": "en-THOO-zee-ast",
+    "note": "From Greek for having a god inside.",
+    "themes": [
+     "fans"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philatelist",
+    "pos": "noun",
+    "def": "Someone who studies and collects stamps.",
+    "ex": "The philatelist has a stamp from every country in Africa.",
+    "say": "fih-LAT-uh-list",
+    "note": "Greek philos, loving, plus ateleia, free of tax: a stamp showed that the postage was already paid.",
+    "themes": [
+     "-phile",
+     "hobbies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Philip",
+    "pos": "noun",
+    "def": "A boy's name that means lover of horses.",
+    "ex": "Philip laughed when he learned what his name means, because he is afraid of horses.",
+    "say": "FIL-ip",
+    "note": "Greek philos, loving, plus hippos, horse.",
+    "themes": [
+     "-phile",
+     "names",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "Philadelphia",
+    "pos": "noun",
+    "def": "A large city in the United States, often called the City of Brotherly Love.",
+    "ex": "We saw the cracked Liberty Bell in Philadelphia.",
+    "say": "fil-uh-DEL-fee-uh",
+    "note": "Greek philos, loving, plus adelphos, brother.",
+    "themes": [
+     "-phile",
+     "place names"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philodendron",
+    "pos": "noun",
+    "def": "A climbing house plant with big, shiny leaves.",
+    "ex": "The philodendron grew right up the bookcase.",
+    "say": "fil-uh-DEN-drun",
+    "note": "Greek for tree-loving, because it climbs trees in the wild.",
+    "themes": [
+     "-phile",
+     "plants"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "philanthropist",
+    "pos": "noun",
+    "def": "A person who gives money or time to help others.",
+    "ex": "The philanthropist paid for the new community centre.",
+    "say": "fih-LAN-thruh-pist",
+    "note": "Greek for lover of people.",
+    "themes": [
+     "-phile",
+     "citizenship"
+    ],
+    "g": 5
+   },
+   {
+    "w": "philology",
+    "pos": "noun",
+    "def": "The study of the history of languages.",
+    "ex": "J. R. R. Tolkien was a professor of philology.",
+    "say": "fih-LOL-uh-jee",
+    "note": "Greek for love of words.",
+    "themes": [
+     "-phile",
+     "languages"
+    ],
+    "g": 7
+   },
+   {
+    "w": "ailurophile",
+    "pos": "noun",
+    "def": "A person who loves cats.",
+    "ex": "The ailurophile had cat pictures on every wall.",
+    "say": "eye-LOOR-uh-file",
+    "note": "Greek ailouros, cat.",
+    "themes": [
+     "-phile",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cynophile",
+    "pos": "noun",
+    "def": "A person who loves dogs.",
+    "ex": "The cynophile volunteered at the animal shelter.",
+    "say": "SY-nuh-file",
+    "note": "Greek kyon, dog.",
+    "themes": [
+     "-phile",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hippophile",
+    "pos": "noun",
+    "def": "A person who loves horses.",
+    "ex": "The hippophile rode every day at the stables.",
+    "say": "HIP-uh-file",
+    "note": "Greek hippos, horse.",
+    "themes": [
+     "-phile",
+     "animals"
+    ],
+    "g": 3
+   },
+   {
+    "w": "xenophile",
+    "pos": "noun",
+    "def": "A person who loves foreign people, places and things.",
+    "ex": "The xenophile tried food from every country.",
+    "say": "ZEN-uh-file",
+    "note": "Greek xenos, stranger. The opposite is a xenophobe, who fears or dislikes foreign people.",
+    "themes": [
+     "-phile"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hydrophilic",
+    "pos": "adjective",
+    "def": "Attracted to water; mixing easily with water.",
+    "ex": "Sugar is hydrophilic, so it dissolves in tea.",
+    "say": "hy-druh-FIL-ik",
+    "note": "Greek hydor, water.",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aficionado",
+    "pos": "noun",
+    "def": "Someone who loves something and knows it very well.",
+    "ex": "The jazz aficionado could name every trumpet player.",
+    "say": "uh-fish-ee-uh-NAH-doh",
+    "note": "Spanish; it was first used in English for fans of bullfighting.",
+    "themes": [
+     "fans",
+     "Spanish"
+    ],
+    "g": 5
+   },
+   {
+    "w": "connoisseur",
+    "pos": "noun",
+    "def": "Someone with expert taste in food, art or other fine things.",
+    "ex": "A connoisseur of cheese can tell where the cows were kept.",
+    "say": "kon-uh-SUR",
+    "note": "From Old French for one who knows.",
+    "themes": [
+     "fans",
+     "French"
+    ],
+    "g": 6
+   },
+   {
+    "w": "maven",
+    "pos": "noun",
+    "def": "Someone who knows a great deal about a subject.",
+    "ex": "Ask Priya; she is our grammar maven.",
+    "say": "MAY-vun",
+    "note": "From Yiddish and Hebrew for one who understands.",
+    "themes": [
+     "fans",
+     "Yiddish"
+    ],
+    "g": 5
+   },
+   {
+    "w": "devotee",
+    "pos": "noun",
+    "def": "Someone who gives a lot of time and love to something.",
+    "ex": "My uncle is a devotee of old radio plays.",
+    "say": "dev-oh-TEE",
+    "note": "",
+    "themes": [
+     "fans"
+    ],
+    "g": 5
+   },
+   {
+    "w": "extremophile",
+    "pos": "noun",
+    "def": "A living thing that thrives where most life could not, such as in boiling springs.",
+    "ex": "Scientists found an extremophile living in salty ice.",
+    "say": "ek-STREE-muh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "thermophile",
+    "pos": "noun",
+    "def": "A tiny living thing that grows best in great heat.",
+    "ex": "The orange edge of the hot spring is alive with one kind of thermophile.",
+    "say": "THUR-muh-file",
+    "note": "Greek therme, heat.",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "halophile",
+    "pos": "noun",
+    "def": "A living thing that thrives in very salty places.",
+    "ex": "A pink halophile gives some salt lakes their colour.",
+    "say": "HAL-uh-file",
+    "note": "Greek hals, salt.",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "xerophile",
+    "pos": "noun",
+    "def": "A plant or animal that thrives in very dry places.",
+    "ex": "A cactus is a xerophile.",
+    "say": "ZEER-uh-file",
+    "note": "Greek xeros, dry.",
+    "themes": [
+     "-phile",
+     "science",
+     "plants"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lipophilic",
+    "pos": "adjective",
+    "def": "Mixing easily with fats and oils.",
+    "ex": "Vitamin D is lipophilic, so it is stored in body fat.",
+    "say": "lip-uh-FIL-ik",
+    "note": "Greek lipos, fat.",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 9
+   },
+   {
+    "w": "hemophilia",
+    "pos": "noun",
+    "def": "An illness, passed down in families, in which blood does not clot (thicken and stop) as it should.",
+    "ex": "People with hemophilia take medicine that helps stop bleeding.",
+    "say": "hee-muh-FIL-ee-uh",
+    "note": "Greek haima, blood, plus philia, love or leaning. Also spelled haemophilia.",
+    "themes": [
+     "-phile",
+     "health"
+    ],
+    "g": 8
+   },
+   {
+    "w": "neophile",
+    "pos": "noun",
+    "def": "Someone who loves new things.",
+    "ex": "The neophile had already tried every app on the list.",
+    "say": "NEE-uh-file",
+    "note": "Greek neos, new.",
+    "themes": [
+     "-phile"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Japanophile",
+    "pos": "noun",
+    "def": "Someone who loves Japan or Japanese culture.",
+    "ex": "The Japanophile learned to fold paper cranes and read manga.",
+    "say": "juh-PAN-uh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "Japan"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Italophile",
+    "pos": "noun",
+    "def": "Someone who loves Italy or Italian culture.",
+    "ex": "The Italophile sang opera while cooking pasta.",
+    "say": "ih-TAL-uh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "Italy"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Sinophile",
+    "pos": "noun",
+    "def": "Someone who loves China or Chinese culture.",
+    "ex": "The Sinophile filled her home with ink paintings of mountains.",
+    "say": "SY-nuh-file",
+    "note": "From an old Greek and Latin name for the Chinese.",
+    "themes": [
+     "-phile",
+     "China"
+    ],
+    "g": 6
+   }
+  ],
+  "treasure": [
+   {
+    "w": "arctophile",
+    "pos": "noun",
+    "def": "A person who loves or collects teddy bears.",
+    "ex": "The arctophile owned over 300 teddy bears.",
+    "say": "ARK-tuh-file",
+    "note": "Greek arktos, bear.",
+    "themes": [
+     "-phile",
+     "toys"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pluviophile",
+    "pos": "noun",
+    "def": "A person who loves rain.",
+    "ex": "The pluviophile danced in the downpour.",
+    "say": "PLOO-vee-uh-file",
+    "note": "Latin pluvia, rain. A new word of the Internet age, not yet in most dictionaries.",
+    "themes": [
+     "-phile",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chionophile",
+    "pos": "noun",
+    "def": "A living thing that thrives in snow; also, a snow lover.",
+    "ex": "Every Canadian skier is a chionophile.",
+    "say": "ky-ON-uh-file",
+    "note": "Greek chion, snow. Scientists use it for snow-loving plants and animals.",
+    "themes": [
+     "-phile",
+     "winter",
+     "Canadian"
+    ],
+    "g": 3
+   },
+   {
+    "w": "heliophile",
+    "pos": "noun",
+    "def": "A plant, animal or person that loves the sun.",
+    "ex": "Sunflowers are heliophiles.",
+    "say": "HEE-lee-uh-file",
+    "note": "Greek helios, sun.",
+    "themes": [
+     "-phile",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "turophile",
+    "pos": "noun",
+    "def": "A person who loves cheese.",
+    "ex": "The turophile tasted every cheese at the market.",
+    "say": "TOOR-uh-file",
+    "note": "Greek tyros, cheese. Coined about 1938.",
+    "themes": [
+     "-phile",
+     "food"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nyctophile",
+    "pos": "noun",
+    "def": "A person who loves the night.",
+    "ex": "The nyctophile stargazed until dawn.",
+    "say": "NIK-tuh-file",
+    "note": "Greek nyx, night. A new Internet-age word, not yet in most dictionaries.",
+    "themes": [
+     "-phile",
+     "night"
+    ],
+    "g": 3
+   },
+   {
+    "w": "anthophilous",
+    "pos": "adjective",
+    "def": "Loving flowers; feeding on flowers.",
+    "ex": "Bees are anthophilous insects.",
+    "say": "an-THOF-ih-lus",
+    "note": "Greek anthos, flower. In Webster (1913).",
+    "themes": [
+     "-phile",
+     "insects",
+     "science"
+    ],
+    "g": 3
+   },
+   {
+    "w": "philomath",
+    "pos": "noun",
+    "def": "A lover of learning.",
+    "ex": "The philomath studied stars, birds and history.",
+    "say": "FIL-uh-math",
+    "note": "Greek manthanein, to learn. In Webster (1913).",
+    "themes": [
+     "-phile",
+     "learning"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philhellene",
+    "pos": "noun",
+    "def": "A lover of Greece and Greek culture.",
+    "ex": "The English poet Lord Byron was a famous philhellene.",
+    "say": "fil-HEL-een",
+    "note": "Greek Hellen, a Greek.",
+    "themes": [
+     "-phile",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "oenophile",
+    "pos": "noun",
+    "def": "A person who loves and knows wine.",
+    "ex": "The oenophile kept notes on every bottle in the cellar.",
+    "say": "EE-nuh-file",
+    "note": "Greek oinos, wine.",
+    "themes": [
+     "-phile",
+     "drinks"
+    ],
+    "g": 7
+   },
+   {
+    "w": "astrophile",
+    "pos": "noun",
+    "def": "Someone who loves stars and space.",
+    "ex": "The astrophile stayed up all night for the meteor shower.",
+    "say": "ASS-truh-file",
+    "note": "Greek astron, star.",
+    "themes": [
+     "-phile",
+     "space"
+    ],
+    "g": 3
+   },
+   {
+    "w": "thalassophile",
+    "pos": "noun",
+    "def": "Someone who loves the sea.",
+    "ex": "A thalassophile is happiest with sand between her toes.",
+    "say": "thuh-LASS-uh-file",
+    "note": "Greek thalassa, sea. A new word, not yet in most dictionaries.",
+    "themes": [
+     "-phile",
+     "ocean"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nemophilist",
+    "pos": "noun",
+    "def": "Someone who loves woods and forests.",
+    "ex": "The nemophilist knew every tree along the trail.",
+    "say": "nih-MOF-ih-list",
+    "note": "Greek nemos, a wooded place. A rare word of the 1800s, loved again today.",
+    "themes": [
+     "-phile",
+     "trees"
+    ],
+    "g": 3
+   },
+   {
+    "w": "phillumenist",
+    "pos": "noun",
+    "def": "Someone who collects matchboxes and their labels.",
+    "ex": "The phillumenist kept six hundred matchboxes in one big drawer.",
+    "say": "fih-LOO-meh-nist",
+    "note": "Greek philos, loving, plus Latin lumen, light.",
+    "themes": [
+     "-phile",
+     "hobbies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cartophilist",
+    "pos": "noun",
+    "def": "Someone who collects picture cards, such as the small ones once packed with tea.",
+    "ex": "The cartophilist needed one more bird card for the set.",
+    "say": "kar-TOF-ih-list",
+    "note": "",
+    "themes": [
+     "-phile",
+     "hobbies"
+    ],
+    "g": 4
+   },
+   {
+    "w": "galanthophile",
+    "pos": "noun",
+    "def": "Someone who loves and collects snowdrops, small white flowers of early spring.",
+    "ex": "The galanthophile knelt in the mud to look at one snowdrop.",
+    "say": "guh-LAN-thuh-file",
+    "note": "From Galanthus, the scientific name of the snowdrop: Greek for milk flower.",
+    "themes": [
+     "-phile",
+     "flowers"
+    ],
+    "g": 4
+   },
+   {
+    "w": "discophile",
+    "pos": "noun",
+    "def": "Someone who loves and collects music records.",
+    "ex": "The discophile had jazz records from floor to ceiling.",
+    "say": "DISS-kuh-file",
+    "note": "",
+    "themes": [
+     "-phile",
+     "music"
+    ],
+    "g": 4
+   },
+   {
+    "w": "notaphily",
+    "pos": "noun",
+    "def": "The hobby of collecting paper money.",
+    "ex": "Her interest in notaphily began with a purple Canadian ten-dollar bill.",
+    "say": "noh-TAF-ih-lee",
+    "note": "From note, as in bank note, plus philia, love.",
+    "themes": [
+     "-phile",
+     "hobbies",
+     "money"
+    ],
+    "g": 5
+   },
+   {
+    "w": "scripophily",
+    "pos": "noun",
+    "def": "The hobby of collecting old share certificates (papers that show you own part of a company).",
+    "ex": "Through scripophily he owned a piece of a railway that no longer runs.",
+    "say": "skrih-POF-ih-lee",
+    "note": "From scrip, a paper for a share, plus philia, love.",
+    "themes": [
+     "-phile",
+     "hobbies",
+     "money"
+    ],
+    "g": 9
+   },
+   {
+    "w": "myrmecophile",
+    "pos": "noun",
+    "def": "A small animal that lives in the nests of ants.",
+    "ex": "One tiny cricket is a myrmecophile and dines with the ants.",
+    "say": "MUR-mih-koh-file",
+    "note": "Greek myrmex, ant.",
+    "themes": [
+     "-phile",
+     "insects",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "anemophilous",
+    "pos": "adjective",
+    "def": "Using the wind to carry pollen (the dust that helps plants make seeds) from flower to flower.",
+    "ex": "Grasses are anemophilous, which is bad news for people with hay fever.",
+    "say": "an-ih-MOF-ih-lus",
+    "note": "Greek anemos, wind.",
+    "themes": [
+     "-phile",
+     "plants",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ornithophilous",
+    "pos": "adjective",
+    "def": "Having flowers that birds visit and pollinate (carry flower dust for).",
+    "ex": "Red, tube-shaped flowers are often ornithophilous and loved by hummingbirds.",
+    "say": "or-nih-THOF-ih-lus",
+    "note": "Greek ornis, bird.",
+    "themes": [
+     "-phile",
+     "plants",
+     "birds"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ombrophilous",
+    "pos": "adjective",
+    "def": "Growing well in very rainy places.",
+    "ex": "Ferns in a rainforest are ombrophilous.",
+    "say": "om-BROF-ih-lus",
+    "note": "Greek ombros, rain shower.",
+    "themes": [
+     "-phile",
+     "plants",
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "balletomane",
+    "pos": "noun",
+    "def": "Someone who is crazy about ballet.",
+    "ex": "The balletomane saw The Nutcracker nine times in one winter.",
+    "say": "bal-ET-uh-mane",
+    "note": "From ballet plus mania.",
+    "themes": [
+     "fans",
+     "dance"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bibliomane",
+    "pos": "noun",
+    "def": "Someone with such a craze for books that they cannot stop collecting them.",
+    "ex": "The bibliomane slept on the floor because books covered his bed.",
+    "say": "BIB-lee-uh-mane",
+    "note": "Greek biblion, book, plus mania.",
+    "themes": [
+     "fans",
+     "reading"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cruciverbalist",
+    "pos": "noun",
+    "def": "Someone who loves to make or solve crossword puzzles.",
+    "ex": "The cruciverbalist solved the puzzle in ink.",
+    "say": "kroo-sih-VUR-buh-list",
+    "note": "Latin crux, cross, plus verbum, word. Made up in the 1970s or so.",
+    "themes": [
+     "fans",
+     "word play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "verbivore",
+    "pos": "noun",
+    "def": "Someone who loves words so much that they seem to eat them up.",
+    "ex": "A verbivore reads the dictionary at breakfast.",
+    "say": "VUR-bih-vor",
+    "note": "A joke on words like herbivore (a plant eater), made popular by the writer Richard Lederer.",
+    "themes": [
+     "fans",
+     "words"
+    ],
+    "g": 4
+   }
+  ]
+ },
+ "sources": [
+  "Merriam-Webster online",
+  "Oxford English Dictionary (online)",
+  "Online Etymology Dictionary (Douglas Harper)",
+  "Liddell and Scott Greek Lexicon (Greek roots)",
+  "Webster's Revised Unabridged Dictionary (1913; philomath, anthophilous, hypocorism)",
+  "Canadian Oxford Dictionary (demonyms, Francophile)",
+  "William Safire, On Language columns (retronym)",
+  "Wordnik (American Heritage Dictionary, Century Dictionary, Webster 1913 and Wiktionary entries side by side)"
+ ],
+ "notes": "28 December 2026: split in two at Dave’s request (\"separate the old exclamations and polite insults to two separate templates\"), so that every subject has its own name and poster. The notes of the list that it came from: The Starter tier uses plain name words and plain words for fans, so K-2 classes can join in. About 29 of the 70 words are name words that could be on the Phrontistery Names for Names glossary; many of these (synonym, antonym, homonym, acronym) are school words the glossary may not list, so the real overlap is probably well under a third. The -phile words are a clean, hand-picked set, as the plan asks. Pluviophile and nyctophile are new words of the Internet age, found in Wiktionary and word blogs but not yet in most dictionaries; their notes say so. Selenophile was not used because in science it names a plant that takes up selenium, not a Moon lover. Left out and logged: pedophile, zoophile, necrophile (S, Removed); oenophile (D, Removed); dendrophile (S, Your call: harmless as tree lover, but its -philia form has an adult meaning); necronym (G, Your call). December 2026: every word has a grade by its meaning, and the list was about doubled with new words, each rare one checked in at least two dictionaries. Back in, marked as probably not for the classroom: oenophile (wine). Back in as an ordinary word: necronym. The three -phile words for sexual crimes and disorders stay out: they do not fit a playful list of fans."
+}
