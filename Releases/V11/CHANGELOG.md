@@ -39,7 +39,8 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - The rules on names, pronouns and SOGI 123, the help lines and the clock rules were read again at their sources on 27 December 2026. A few sites did not let us in, and the rules for the United States and the United Kingdom were only searched, not read again.
 - On some drawings and grids, such as number squares and crosswords, there is nothing to type in: print those.
 - Nobody from outside has read the new pages yet. Corrections are welcome.
-- Tried in Edge, Chrome and Firefox. Not tried in Safari or on a real phone.
+- An answer that is too long for its space gets smaller, and the app says when the space is full. It does not run on to another page yet.
+- Tried in Edge, Chrome and Firefox. The pages to fill in were tried at phone size, not on a real phone. Not tried in Safari.
 
 # v11.6
 
