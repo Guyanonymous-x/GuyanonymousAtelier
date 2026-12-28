@@ -152,7 +152,7 @@
             let n = 0;
             ['names', 'words'].forEach(k => (Array.isArray(o[k]) ? o[k] : []).forEach(l => {
               if (!l || !Array.isArray(l.items)) return;
-              const clean = { id: String(l.id || newListId()).slice(0, 40), name: String(l.name || 'List').slice(0, 80), items: l.items.map(x => String(x).slice(0, 80)).filter(Boolean).slice(0, 2000) };
+              const clean = { id: String(l.id || newListId()).slice(0, 40), name: String(l.name || 'List').slice(0, 80), items: l.items.map(x => String(x).slice(0, 80)).filter(Boolean).slice(0, 2000) }; withMeanings(clean, l);
               const at = STORED_LISTS[k].findIndex(x => x.id === clean.id);
               if (at >= 0) STORED_LISTS[k][at] = clean; else STORED_LISTS[k].push(clean); n++;
             }));
@@ -195,9 +195,16 @@
       const m = /ATELIER-SETUP ([A-Za-z0-9+/=]+)/.exec(text || ''); if (!m) return null;
       try { const o = JSON.parse(unb64utf8(m[1])); return o && typeof o.tpl === 'string' ? o : null; } catch (e) { return null; }
     }
+    // a word collection of the person's own (sheet 1670) also keeps what its words mean
+    function withMeanings(to, from) {
+      if (from && from.own) to.own = true;
+      if (from && from.defs && typeof from.defs === 'object') to.defs = Object.fromEntries(to.items.filter(word => typeof from.defs[word] === 'string').map(word => [word, from.defs[word].slice(0, 400)]));
+      return to;
+    }
     function cleanList(l) {
       const c = { id: String((l && l.id) || newListId()).slice(0, 40), name: String((l && l.name) || 'List').slice(0, 80), items: (l && Array.isArray(l.items) ? l.items : []).map(x => String(x).slice(0, 80)).filter(Boolean).slice(0, 2000) };
       if (l && l.ordered) c.ordered = true;
+      withMeanings(c, l);
       return c;
     }
     // Adds a list unless the very same one is already stored; returns its id in this browser (null if empty).

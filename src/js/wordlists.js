@@ -65,7 +65,7 @@
     if (typeof WORD_COLL !== 'undefined') WORD_LISTS.push(...WORD_COLL);
     // the headings of the word list menu
     const wordListGroup = id => (/^my:/.test(id) ? 'My lists' : /^sp-/.test(id) ? 'Spelling patterns' : /^wc-/.test(id) ? 'Word collections' : 'Sight words and spellers');
-    const wordCollDef = (P, w) => P.list === 'mix' ? WORDMIX.def(P, w) : ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
+    const wordCollDef = (P, w) => P.list === 'mix' ? WORDMIX.def(P, w) : /^my:/.test(P.list || '') ? ((storedList('words', P.list) || {}).defs || {})[w] || '' : ((typeof WORD_COLL_DEFS !== 'undefined' && WORD_COLL_DEFS[P.list]) || {})[w] || '';
     /**
      * V5.0: word lists for the French (Quebec) and Spanish (Latin American) versions of the word templates. These are
      * not official lists (not the Quebec ministry's Liste orthographique, nor any one country's list): they are common,

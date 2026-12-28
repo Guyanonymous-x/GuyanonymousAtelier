@@ -3,7 +3,7 @@
      * and get six things to do. How long something takes is a guess from what kind of thing it is, and the page says so.
      */
     const FIND_ME = (() => {
-      const TOPICS = [['any', 'Anything'], ['maths', 'Math & science'], ['language', 'Reading, writing & languages'], ['words', 'Words and word play'], ['geography', 'Maps, history & the world'], ['drawing', 'Drawing and lettering'], ['colouring', 'Colouring and illusions'], ['crafts', 'Crafts'], ['patterns', 'Patterns and geometry'], ['music', 'Music'], ['games', 'Games and puzzles'], ['feelings', 'Health and getting along']];
+      const TOPICS = [['any', 'Anything'], ['maths', 'Maths & science'], ['language', 'Reading, writing & languages'], ['words', 'Words and word play'], ['geography', 'Maps, history & the world'], ['drawing', 'Drawing and lettering'], ['colouring', 'Colouring and illusions'], ['crafts', 'Crafts'], ['patterns', 'Patterns and geometry'], ['music', 'Music'], ['games', 'Games and puzzles'], ['feelings', 'Health and getting along']];
       const TIMES = [['any', 'As long as it takes'], ['short', 'About 10 to 15 minutes'], ['middle', 'About half an hour'], ['long', 'An hour or more']];
       const SORTS = [['any', 'Any sort'], ['paper', 'To do with a pencil'], ['make', 'To make or cut out'], ['colour', 'To colour in'], ['play', 'To play or solve'], ['draw', 'To draw step by step'], ['wall', 'For the wall']];
       // i18n-skip-start

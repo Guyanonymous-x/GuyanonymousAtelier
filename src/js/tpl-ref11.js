@@ -134,7 +134,7 @@
         // i18n-skip-start
         const quoted = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
         const panel = params.map(p => (p.type === 'sel' ? `<label><select id="${p.at}">${p.options.map(o => [].concat(o)).map(o => `<option value="${quoted(o[0])}"${o[0] === p.def ? ' selected' : ''}></option>`).join('')}</select></label>`
-          : p.type === 'bool' ? `<label class="tick"><input type="checkbox" id="${p.at}"${p.def ? ' checked' : ''}></label>` : `<label><input type="${p.type === 'num' ? 'number' : 'text'}" id="${p.at}" value="${quoted(p.def)}"></label>`)).join('');
+          : p.type === 'bool' ? `<label class="tick"><input type="checkbox" id="${p.at}"${p.def ? ' checked' : ''}></label>` : p.multi ? `<label><textarea id="${p.at}">${quoted(p.def).replace(/</g, '&lt;')}</textarea></label>` : `<label><input type="${p.type === 'num' ? 'number' : 'text'}" id="${p.at}" value="${quoted(p.def)}"></label>`)).join('');
         // i18n-skip-end
         MODEL10.make(n, id, name, 'Teaching', summary, params, {}, panel, K => {
           const { Page, say, find, TX, LEFT, WIDE, fitSize } = K;

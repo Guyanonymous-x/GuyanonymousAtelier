@@ -17,7 +17,7 @@
       const INK = '#1a3373', FACE = 'sw-page', TICKED = 'M', key = (at, name, nth) => REF11.blankOf('spot', at, name, nth);
       // i18n-skip-end
       let own = null; const flows = () => own || (own = new Set(REF11.made.filter(one => one.web).map(one => one.id))); // these have a web page of their own (sheet-web.js)
-      const has = tpl => !!tpl && (tpl.n < 1430 || tpl.n === 1669) && !LESS.has(tpl.n) && !flows().has(tpl.id) && (CATS.has(tpl.cat) || MORE.has(tpl.n));
+      const has = tpl => !!tpl && (tpl.n < 1430 || tpl.n === 1669 || tpl.n === 1671) && !LESS.has(tpl.n) && !flows().has(tpl.id) && (CATS.has(tpl.cat) || MORE.has(tpl.n));
       const wideOf = (text, size) => KIT.tw(text, size, false);
 
       /* ----- the blanks of one page ----- */
@@ -238,7 +238,7 @@
       }
       function build(tpl, article, pages, blanks) {
         const bar = document.createElement('div'); bar.className = 'sw-bar'; bar.setAttribute('role', 'toolbar');
-        bar.append(make('Copy all the text', () => copy(pages ? SHEET_PAGES.allText() : webText(article))), ...(blanks ? [make('Save my filled-in form', () => saveForm(tpl)), make('Open a saved form', ask)] : []), ...(pages ? [SHEET_DRAW.button(make), ...(blanks ? [CLASS_FORMS.button(make)] : [])] : []), make('Save as PDF, to keep or print', () => paperExportPDF('pdf')), make('Show the drawn page', () => { drawn.add(tpl.id); requestRedraw(); }));
+        bar.append(...(PRACTISE.has(tpl) ? [PRACTISE.button(make)] : []), make('Copy all the text', () => copy(pages ? SHEET_PAGES.allText() : webText(article))), ...(blanks ? [make('Save my filled-in form', () => saveForm(tpl)), make('Open a saved form', ask)] : []), ...(pages ? [SHEET_DRAW.button(make), ...(blanks ? [CLASS_FORMS.button(make)] : [])] : []), make('Save as PDF, to keep or print', () => paperExportPDF('pdf')), make('Show the drawn page', () => { drawn.add(tpl.id); requestRedraw(); }));
         return bar;
       }
       // on the drawn page: one button that leads back to the web page

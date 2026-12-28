@@ -6,6 +6,9 @@
      */
     const OWN_FORM = (() => {
       const N = 1669, MARKS = { head: '#', ask: '?', blanks: '_', ticks: '[]', table: '=', draw: '+', page: '---' };
+      // whole forms: each is translated as one text (mod-own-form.fr.json, .es.json)
+      // i18n-skip-start
+      const BOX = 'of-box of-form';
       const START = ['# About the book', '_ Title | Author', '_ Pages | Date finished', '# What happened?', '? Tell the story in your own words | 4', '? What was the best part, and why? | 3', '[] I would read it again | I would tell a friend about it | It was not for me', '+ Draw a moment from the book | 55'].join('\n');
       const READY = {
         club: ['# Join the club', 'Fill this in and give it back to the person who runs the club.', '_ Name | Grade', '_ Parent or guardian | Phone', '# Which days can you come?', '[] Monday | Tuesday | Wednesday | Thursday | Friday', '? Is there anything we should know, such as an allergy? | 2', '_ Signature | Date'].join('\n'),
@@ -13,6 +16,7 @@
         survey: ['# Tell us what you think', 'Your answers help us make this better. You do not have to give your name.', '[] Very good | Good | Not so good | Poor', '? What should stay the same? | 3', '? What should change? | 3', '# Anything else?', '? | 4'].join('\n'),
         list: ['# Sign up here', '= Name, Phone or email, What I will bring | 18'].join('\n'), empty: ['# My heading', '? My first question | 3'].join('\n')
       };
+      // i18n-skip-end
       const whole = (text, usual, least, most) => { const found = parseInt(text, 10); return Math.max(least, Math.min(most, found > 0 ? found : usual)); };
       // the text as parts: { kind, text, list, many }
       function read(text) {
@@ -105,9 +109,9 @@
         const host = box.querySelector('.of-list'); host.replaceChildren(...parts.map(rowOf));
       }
       function mount(page, tpl) {
-        const old = page.querySelector('.of-box'); if (!tpl || tpl.id !== 'own-form') { if (old) old.remove(); box = null; shown = null; return; }
+        const old = page.querySelector('.of-form'); if (!tpl || tpl.id !== 'own-form') { if (old) old.remove(); box = null; shown = null; return; }
         const now = formOf(getPaperParams(tpl)), lang = I18N.menu; if (old && old === box && now === shown && box.lang === lang) return;
-        const open = box ? box.open : true; if (old) old.remove(); shown = now; parts = read(now); box = make('details', '', 'of-box'); box.lang = lang; box.open = open; box.append(make('summary', 'Build your form'), make('p', 'Add parts, fill in their words, and move them up or down. The form below changes as you go, and you can fill it in, print it or save it.', 'of-tip'), make('div', '', 'of-list'));
+        const open = box ? box.open : true; if (old) old.remove(); shown = now; parts = read(now); box = make('details', '', BOX); box.lang = lang; box.open = open; box.append(make('summary', 'Build your form'), make('p', 'Add parts, fill in their words, and move them up or down. The form below changes as you go, and you can fill it in, print it or save it.', 'of-tip'), make('div', '', 'of-list'));
         const more = make('div', '', 'of-add'); more.append(make('b', 'Add:')); Object.entries(NAMES).forEach(([kind, name]) => { const button = make('button', name, 'sw-tool'); button.type = 'button'; button.addEventListener('click', () => { parts.push(Object.assign({ kind }, JSON.parse(JSON.stringify(FRESH[kind])))); list(); send(true); const rows = box.querySelectorAll('.of-row'); (rows[rows.length - 1].querySelector('input') || button).focus(); }); more.append(button); });
         const label = make('label', '', 'cf-label'), field = make('input'); field.type = 'text'; field.autocomplete = 'off'; field.value = titleOf(getPaperParams(tpl)); field.addEventListener('input', () => { clearTimeout(field.wait); field.wait = setTimeout(() => paperChange(currentTemplate(), 'sheetTitle', field.value, true), 500); }); label.append(make('span', 'Title'), field); box.insertBefore(label, box.querySelector('.of-list'));
         box.append(more); page.insertBefore(box, page.querySelector('article')); list();

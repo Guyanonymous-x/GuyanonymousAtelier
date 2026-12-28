@@ -4,6 +4,9 @@
      * one PDF. The names stay in memory only, until the app is closed.
      */
     const CLASS_FORMS = (() => {
+      // i18n-skip-start
+      const BOX = 'of-box cf-box';
+      // i18n-skip-end
       let names = '', date = '', host = null; const MOST = 60;
       const make = (tag, words, name) => { const el = document.createElement(tag); if (words) el.textContent = TX(words); if (name) el.className = name; return el; };
       const isName = text => /^(name|nom|nombre)\b/i.test(text) || /^(student|child|pupil|learner)(’s|'s)?( name)?$/i.test(text) || /^(nom (de l[’']|du |de la )|nombre del? |élève|enfant|estudiante|alumn)/i.test(text), isDate = text => /^(date|fecha)$/i.test(text.replace(/[:\s]+$/, ''));
@@ -28,7 +31,7 @@
       }
       function close() { if (host) host.remove(); host = null; }
       function open(page) {
-        if (host) { close(); return; } host = make('div', '', 'of-box cf-box'); const list = STORED_LISTS.names, area = make('textarea', '', 'cf-names'), told = make('p', '', 'of-tip'), day = make('input'), row = make('div', '', 'of-add'), go = make('button', 'Save one PDF for everyone', 'sw-tool'), away = make('button', 'Close', 'sw-tool');
+        if (host) { close(); return; } host = make('div', '', BOX); const list = STORED_LISTS.names, area = make('textarea', '', 'cf-names'), told = make('p', '', 'of-tip'), day = make('input'), row = make('div', '', 'of-add'), go = make('button', 'Save one PDF for everyone', 'sw-tool'), away = make('button', 'Close', 'sw-tool');
         told.setAttribute('role', 'status'); area.rows = 6; area.value = names; area.autocomplete = 'off'; area.spellcheck = false; day.type = 'text'; day.value = date; day.autocomplete = 'off'; go.type = away.type = 'button';
         const count = () => { const many = splitListText('names', area.value).length; told.textContent = many > MOST ? TX('Only the first {1} names are used at one time.', MOST) : many ? TX('{1} names', many) : ''; };
         area.addEventListener('input', () => { names = area.value; count(); }); day.addEventListener('input', () => { date = day.value; });

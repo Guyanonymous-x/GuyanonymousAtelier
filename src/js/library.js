@@ -21,7 +21,7 @@
         ['reading', 'Reading, writing & languages', [
           ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
           ['Alphabet and desk strips', 'chart', '324 326 904 308'],
-          ['Spelling and word work', 'work', '160 162 313 314 315 316 317 318 319 320 321 322 323 335 336 337 338 339 406 498 919'],
+          ['Spelling and word work', 'work', '+1670 +1671 160 162 313 314 315 316 317 318 319 320 321 322 323 335 336 337 338 339 406 498 919'],
           ['Writing: planning and editing', 'work', '182 211 342 343 344 348 349 350 351 353 376 441 442 445 1018 1028 1029'],
           ['Punctuation, step by step', 'work', REF11.items('punct')],
           ['Reading', 'work', '136 334 345 374 443 444 497 946 979 991 992 994 1005'],
@@ -187,8 +187,8 @@
         // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
         ['wordplay', 'Word puzzles, games and makers', [
           ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
-          ['Word games to play', 'game', '+320 +339 +263 +267 +916'],
-          ['Word cards and word makers', 'make', '+337 +336 +984 +319 +322 +160 +498 +940'],
+          ['Word games to play', 'game', '1671 +320 +339 +263 +267 +916'],
+          ['Word cards and word makers', 'make', '1670 +337 +336 +984 +319 +322 +160 +498 +940'],
           ['Stories, rhymes and poems to make', 'work', '+406 +994 +70'],
         ]],
       ]],

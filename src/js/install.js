@@ -10,12 +10,15 @@
       // i18n-skip-end
       let offer = null, busy = false, news = false, said = '';
       const make = (tag, words, name) => { const el = document.createElement(tag); if (words) el.textContent = TX(words); if (name) el.className = name; return el; };
-      const inApp = () => !!(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      // i18n-skip-start
+      const ALONE = '(display-mode: standalone)', CARD = 'manifest.webmanifest';
+      // i18n-skip-end
+      const inApp = () => !!(window.matchMedia && window.matchMedia(ALONE).matches);
       const kept = async () => { try { return await (await caches.open(STORE)).match(file); } catch (fault) { return null; } };
       const mark = got => (got && (got.headers.get('etag') || got.headers.get('last-modified')) || '').replace(/^W\//, '');
       if (can && document.head && document.head.append) {
         // i18n-skip-start
-        const link = (rel, name) => { const el = document.createElement('link'); el.rel = rel; el.href = home + name; document.head.append(el); }; link('manifest', 'manifest.webmanifest'); link('apple-touch-icon', 'icon-192.png');
+        const link = (rel, name) => { const el = document.createElement('link'); el.rel = rel; el.href = home + name; document.head.append(el); }; link('manifest', CARD); link('apple-touch-icon', 'icon-192.png');
         // i18n-skip-end
         window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); offer = event; show(); });
         window.addEventListener('appinstalled', () => { offer = null; said = 'The app is on your device. Open it from its own icon.'; show(); });
@@ -24,7 +27,7 @@
         if (busy) return; busy = true; said = 'Fetching the app. Leave this open until it is done.'; show();
         try {
           const got = await fetch(file, { cache: 'reload' }); if (!got.ok) throw new Error('HTTP ' + got.status); const store = await caches.open(STORE); await store.put(file, got);
-          for (const name of ['manifest.webmanifest', 'icon-192.png', 'icon-512.png']) { const one = await fetch(home + name); if (one.ok) await store.put(home + name, one); }
+          for (const name of [CARD, 'icon-192.png', 'icon-512.png']) { const one = await fetch(home + name); if (one.ok) await store.put(home + name, one); }
           await navigator.serviceWorker.register(home + 'sw.js', { scope: home }); await navigator.serviceWorker.ready;
           said = news ? 'The newest version is here now. Close the app and open it again.' : 'Done. The app now opens without internet on this device.'; news = false;
         } catch (fault) { console.error(fault); said = 'That did not work. Check your internet and the free space on your device, then try again.'; }
