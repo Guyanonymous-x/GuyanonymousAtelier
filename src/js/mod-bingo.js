@@ -111,5 +111,5 @@
         const pairs = make('label', '', PAIRS), tick = make('input'), ask = make('label', '', 'song-pick'), number = make('input', '', 'bingo-number'); tick.type = 'checkbox'; tick.checked = answers; tick.addEventListener('change', () => { answers = tick.checked; show(params(), list); }); pairs.append(tick, make('span', 'Show the answers')); number.type = 'number'; number.min = 1; number.max = whole(P.many, 1, 100, 8); number.value = old || ''; number.addEventListener('input', () => check(params(), list)); ask.append(make('span', 'Check card number'), number);
         const foot = make('div', '', 'of-add'); foot.append(ask); row.append(pairs); box.append(stage, row, make('p', '', 'bingo-left'), make('h2', 'Called already', 'bingo-head'), make('div', '', 'bingo-board'), foot, make('div', '', 'bingo-check')); page.insertBefore(box, page.querySelector('article')); fill(list); show(P, list);
       }
-      return { mount, stop, balls, card, sideOf, draw, fast(time) { spin = time; }, state: () => ({ called: game.called.slice(), busy }) };
+      return { mount, stop, put, balls, card, sideOf, draw, fast(time) { spin = time; }, state: () => ({ called: game.called.slice(), busy }) };
     })();

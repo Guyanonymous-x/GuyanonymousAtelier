@@ -25,6 +25,9 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - Trips and camping (1700 to 1707): packing lists, a trip planner, camping, campfires, games for the car, scavenger hunts, a journal and road trip bingo with pictures.
 - Parties (1710 to 1717): a planner, guest list and thank-you notes, a string of flags with your own words, games where nobody is out, seating plans, favours to fold, a treasure hunt, and how much food and drink to buy.
 
+## New: a secret gift exchange
+- Type the names, and everybody draws a person to give a gift to (1763). Nobody gets their own name, and you say who should not draw each other. The slips to fold name only a number, so that the organizer does not read who has whom. On screen, each person can look at their own name.
+
 ## New: forms, words and finding things
 - "Find me something to do", at the top of the library.
 - Make your own form (1669), and one form for each student of a class.
