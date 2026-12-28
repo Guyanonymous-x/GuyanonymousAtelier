@@ -72,7 +72,7 @@
         ['classroom', 'Classroom', [
           ['Attendance, lists and records', 'form', '300 301 302 303 304 305 306 307 309 310 311 312 329'],
           ['Labels, jobs, charts and rewards', 'form', '330 331 332 333 371 372 449 450 451 440 401 912 913 926 930 940 941'],
-          ['Lesson plans and timetables', 'form', '261 365 366 400 1025'],
+          ['Lesson plans and timetables', 'form', '261 365 366 400 1025 +1764'],
           ['Letters and forms for home', 'form', '1669 368 369 370 377 903'],
           ['Health and getting along', 'work', '906 907 908 909 910 911 914 927 944 954 961 974 987 988 1007 1024 1032'],
           ['Organizers and study skills', 'work', '340 341 346 347 357 358 367 447 448 452 453 455 905'],
@@ -208,7 +208,7 @@
           ['Songs to play', 'work', TEMPLATES.filter(one => one.id === 'songs').map(one => one.n).join(' ')],
         ].filter(([, , items]) => items)],
         ['home', 'Home & planning', [
-          ['Calendars, goals and lists', 'form', '127 128 129 130 131 132 133 134 135 260 262 917'],
+          ['Calendars, goals and lists', 'form', '1764 127 128 129 130 131 132 133 134 135 260 262 917'],
           ['Food and fitness', 'form', '137 259 465 466 467 929 935 953 986 996 1026'],
           ['Work and careers', 'work', '928 936 959 971 982 993 1022 1023'],
           ['House and garden', 'form', '120 121 122 250 251 252 253 955'],
