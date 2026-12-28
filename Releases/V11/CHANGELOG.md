@@ -7,8 +7,35 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - The extra page is made by itself, on screen, in print and in the PDF, and goes away again when the answer is short.
 - Small writing stays larger than before: at least about 6 points in most spaces.
 
+## New: a photo becomes something to make
+- Choose a photo from your computer and get one of these (1761): a page of a colouring book, colouring by number, a pixel picture, a pencil drawing in crosshatching, a drawing in dots, a silhouette of someone in front of a bright wall, a cross-stitch chart, or a mosaic plan in true size.
+- The pencil lines and the dots can follow the shapes in the photo, or lie on a grid with a numbered page to draw it yourself.
+- You choose how fine it is, how many colours and how thick the lines are. The photo stays on your computer.
+- A stencil maker (1760) for your own words, twelve shapes or a photo. Parts that would fall out, such as the middle of an O, are tied to the rest with bridges. It prints at the size you choose, over several pages when it is large.
+
+## New: bingo with a hopper on screen
+- A hopper that spins when you press the button and draws a ball at random (1762). The ball is shown large, and everything that has been called stays in view. Another button only mixes the balls. It also works on the full screen. It makes no sound.
+- Up to 100 bingo cards that are all different, balls to cut out and a list for the caller. Numbers, letters, or your own words, also with a question on the ball and its answer on the card.
+- When a player calls bingo, type the number of the card to see whether a row is full.
+
+## New: songs to play
+- Seventeen songs for recorder, ukulele and piano (1690), with a button to hear them slowly or as they are sung. Each note lights up as it sounds.
+
+## New: trips and parties
+- Trips and camping (1700 to 1707): packing lists, a trip planner, camping, campfires, games for the car, scavenger hunts, a journal and road trip bingo with pictures.
+- Parties (1710 to 1717): a planner, guest list and thank-you notes, a string of flags with your own words, games where nobody is out, seating plans, favours to fold, a treasure hunt, and how much food and drink to buy.
+
+## New: forms, words and finding things
+- "Find me something to do", at the top of the library.
+- Make your own form (1669), and one form for each student of a class.
+- Your own word collection (1670), and practising words on screen (1671).
+- Draw and sign on a form.
+- A slimmer view on a phone, and the app can be kept on the device for use without internet.
+
 ## Good to know, and not checked
 - Tried in Edge, Chrome and Firefox. Not tried in Safari.
+- The song player was measured and not listened to. The boxes to fold for a party (1715) were checked by calculation and have not been cut and folded yet.
+- A photo with clear shapes and good light gives the best drawing. Fine leaves and petals can turn into a tangle of lines: choose fewer lines.
 
 # v11.7
 
