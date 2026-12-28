@@ -11,7 +11,7 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - Tick "Remember this on this device" to keep it. Without the tick, the library is as before when you close the app.
 
 ## New: five word collections, in English
-- Verbs Worth Saving, Describing Words Worth Knowing, Tools and Things Around the House, Talking, Listening and Silence, and People and Their Pastimes. Each has a K to 12 version (1257 to 1261) and a full version (1380 to 1384).
+- Verbs Worth Saving, Describing Words Worth Knowing, Tools and Things Around the House, Talking, Listening and Silence, and People and Their Pastimes. Each has a K to 12 version (1257 to 1261), a full version (1380 to 1384) and a poster (1822 to 1826).
 
 ## Put right
 - **Older iPads:** the app stayed blank in Safari 15. The commands that it could not read are gone, and the build now refuses them. It has not been tried on such an iPad yet.

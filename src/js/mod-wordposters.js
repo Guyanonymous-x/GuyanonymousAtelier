@@ -91,7 +91,12 @@
         'instead-of-small': ['More words for', '“small”', 'mouse'],
         'instead-of-good': ['More words for', '“good”', 'star'],
         'instead-of-nice': ['More words for', '“nice”', 'sun'],
-        'instead-of-went': ['More words for', '“went”', 'plane']
+        'instead-of-went': ['More words for', '“went”', 'plane'],
+        'verbs-worth-saving': ['Verbs worth', 'saving', 'wheel'],
+        'describing-words': ['Describing words', 'worth knowing', 'palette'],
+        'tools-and-household-things': ['Tools and things', 'around the house', 'lantern'],
+        'talk-listening-and-silence': ['Talking, listening', 'and silence', 'bubble'],
+        'people-and-pastimes': ['People and their', 'pastimes', 'die']
       };
       // in the collections, but too serious for a cheerful poster
       const SERIOUS = new Set(['residential school', 'genocide', 'racism', 'Nazism', 'antisemitism', 'Islamophobia', 'homophobia', 'transphobia', 'colonialism', 'abolitionism', 'cakewalk', 'conflict diamond', 'cancer', 'cobalt therapy', 'Alzheimer’s disease', 'Parkinson’s disease', 'hearse', 'plague doctor', 'cutthroat', 'sin-eater', 'whipping boy', 'tumbril', 'corpse flower', 'corpse', 'execution', 'executioner', 'gallows', 'guillotine', 'slavery', 'slave', 'beer', 'mead', 'brewer', 'tapster', 'distillery']);
@@ -142,7 +147,8 @@
       WORDBOOK.forEach(([, id, title, shelf, , every], at) => {
         if (!LOOKS[id]) return;
         const adult = ADULT.has(id), rows = every.filter(row => (adult ? row[7] !== 1 : !row[7]) && (adult || !SERIOUS.has(row[0]))), [first, second, hero] = LOOKS[id], tone = T.words[at % T.words.length], seen = new Set(), list = rows.filter(row => !seen.has(row[0]) && seen.add(row[0]));
-        REF11.make(1570 + at, 'poster-' + id, `${title} (Poster)`, adult ? 'A poster with words of this collection, large and colourful, and pages that say what they mean. It is meant for home, not for the classroom. In colour, or black and white to colour in.' : 'A poster with words of this collection, large and colourful, and pages that say what they mean. Choose how many words, for which grades, and other words with another number. In colour, or black and white to colour in.',
+        REF11.make(at < 79 ? 1570 + at : 1743 + at, 'poster-' + id,   // (1649 to 1668 are the word parts)
+          `${title} (Poster)`, adult ? 'A poster with words of this collection, large and colourful, and pages that say what they mean. It is meant for home, not for the classroom. In colour, or black and white to colour in.' : 'A poster with words of this collection, large and colourful, and pages that say what they mean. Choose how many words, for which grades, and other words with another number. In colour, or black and white to colour in.',
           Object.assign({ group: adult ? 'postersHome' : 'posters' + shelf }, about, adult ? { tags: '', grades: '1012' } : {}), [['poster', 'The poster'], ['means', 'What the words mean']],
           [pSel('many', 'How many words', '40', MANY), pSel('grade', 'Words for', 'all', UP_TO), pNum('version', 'Other words (another number)', 1, 1, 99, 1), look()],
           (K, get) => {

@@ -1,0 +1,2255 @@
+{
+ "id": "tools-and-household-things",
+ "title": "Tools and Things Around the House",
+ "shelf": "B",
+ "inspiredBy": "Phrontistery: general word list (ideas for some of the rare words only)",
+ "intro": "Hammers and buckets, lamps and ladders, chairs and chests: somebody has made a tool or a pot for almost every job. Here are the things in your own cupboards, the tools of the workshop, and lost treasures such as the froe, the posser and the girandole.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "hammer",
+    "pos": "noun",
+    "def": "A tool with a heavy head for hitting nails.",
+    "ex": "Grandma let me tap the nail with her small hammer.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "nail",
+    "pos": "noun",
+    "def": "A thin, sharp piece of metal that holds wood together.",
+    "ex": "One more nail and the birdhouse was done.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "bucket",
+    "pos": "noun",
+    "def": "A deep, round container with a handle, for carrying water, sand or anything else.",
+    "ex": "We put a bucket under the drip.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "broom",
+    "pos": "noun",
+    "def": "A long stick with stiff bristles at the end, for sweeping the floor.",
+    "ex": "He swept up the crumbs with a broom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mop",
+    "pos": "noun",
+    "def": "A long stick with a soft, wet end for washing floors.",
+    "ex": "The mop left the kitchen floor shiny.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "sponge",
+    "pos": "noun",
+    "def": "A soft thing that soaks up water, for washing up.",
+    "ex": "One squeeze, and all the water ran out of the sponge.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dustpan",
+    "pos": "noun",
+    "def": "A flat scoop for picking up what you sweep.",
+    "ex": "Hold the dustpan still while I sweep the glitter in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lamp",
+    "pos": "noun",
+    "def": "A light that stands on a table or on the floor.",
+    "ex": "I turned on the lamp to read my book.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home",
+     "light"
+    ],
+    "g": 0
+   },
+   {
+    "w": "candle",
+    "pos": "noun",
+    "def": "A stick of wax with a string inside that burns to give light.",
+    "ex": "When the power went out, Dad lit a candle.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 0
+   },
+   {
+    "w": "flashlight",
+    "pos": "noun",
+    "def": "A small light you carry that runs on batteries.",
+    "ex": "The flashlight found the cat under the porch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 0
+   },
+   {
+    "w": "basket",
+    "pos": "noun",
+    "def": "A container woven from thin strips of wood, straw or other bendy things.",
+    "ex": "The clean socks are in the basket.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "table",
+    "pos": "noun",
+    "def": "A piece of furniture with a flat top and legs.",
+    "ex": "Six of us fit around the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chair",
+    "pos": "noun",
+    "def": "A seat with a back, for one person.",
+    "ex": "Pull up a chair and eat with us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shelf",
+    "pos": "noun",
+    "def": "A flat board on a wall or in a cupboard, for keeping things on.",
+    "ex": "The teddy bear sits on the top shelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "stool",
+    "pos": "noun",
+    "def": "A seat with no back and no arms.",
+    "ex": "She stood on the stool to reach the sink.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "mirror",
+    "pos": "noun",
+    "def": "A shiny piece of glass in which you can see yourself.",
+    "ex": "The baby waved at the baby in the mirror.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "rug",
+    "pos": "noun",
+    "def": "A thick piece of cloth that covers part of a floor.",
+    "ex": "We built a block tower on the rug.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "key",
+    "pos": "noun",
+    "def": "A small metal piece that opens a lock.",
+    "ex": "The key to the shed hangs by the back door.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ladder",
+    "pos": "noun",
+    "def": "Two long poles with steps between them, for climbing.",
+    "ex": "Mom held the ladder while Uncle Ray cleaned the gutters.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "scissors",
+    "pos": "noun",
+    "def": "A tool with two blades for cutting paper.",
+    "ex": "Always pass scissors with the handle first.",
+    "say": "SIZ-erz",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 0
+   },
+   {
+    "w": "drawer",
+    "pos": "noun",
+    "def": "A box in a table or cupboard that slides in and out.",
+    "ex": "The spoons live in the top drawer.",
+    "say": "DROR",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 1
+   },
+   {
+    "w": "cupboard",
+    "pos": "noun",
+    "def": "A piece of furniture with doors and shelves, for keeping things in.",
+    "ex": "The board games are in the hall cupboard.",
+    "say": "KUB-erd",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rocking chair",
+    "pos": "noun",
+    "def": "A chair on two curved pieces of wood, so that it tips gently back and forth.",
+    "ex": "She sang to the baby in the rocking chair.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bunk bed",
+    "pos": "noun",
+    "def": "Two beds, one on top of the other.",
+    "ex": "My sister has the top of the bunk bed, and I have the bottom.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 0
+   },
+   {
+    "w": "clothespin",
+    "pos": "noun",
+    "def": "A small clip that holds wet washing on a line.",
+    "ex": "One clothespin let go, and a sock sailed over the fence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "saw",
+    "pos": "noun",
+    "def": "A tool with sharp teeth for cutting wood.",
+    "ex": "The saw went back and forth through the log.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "toolbox",
+    "pos": "noun",
+    "def": "A strong box with a handle, for keeping tools in.",
+    "ex": "Everything in the toolbox has its own place.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "vacuum cleaner",
+    "pos": "noun",
+    "def": "A machine that sucks up dust and dirt.",
+    "ex": "The cat hides when the vacuum cleaner comes out.",
+    "say": "VAK-yoom KLEE-ner",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "screwdriver",
+    "pos": "noun",
+    "def": "A tool for turning screws.",
+    "ex": "You need a small screwdriver to change the battery in this toy.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "screw",
+    "pos": "noun",
+    "def": "A metal pin with a spiral ridge around it, which you turn to push it into wood.",
+    "ex": "Turn the screw to the right to make it tight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "wrench",
+    "pos": "noun",
+    "def": "A tool that grips a nut or bolt (a metal fastener that screws together) so that you can turn it.",
+    "ex": "She fixed the bike's front wheel with a wrench.",
+    "say": "RENCH",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "drill",
+    "pos": "noun",
+    "def": "A tool that turns fast to make holes.",
+    "ex": "The drill made a neat round hole in the board.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "tape measure",
+    "pos": "noun",
+    "def": "A long strip marked with numbers that rolls up into a case, for finding out how long things are.",
+    "ex": "The tape measure snapped back into its case.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "plunger",
+    "pos": "noun",
+    "def": "A rubber cup on a stick, for pushing water through a blocked drain.",
+    "ex": "One good push with the plunger, and the sink went glug.",
+    "say": "PLUN-jer",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "workbench",
+    "pos": "noun",
+    "def": "A strong table where people make and fix things.",
+    "ex": "Sawdust covered the workbench and most of the dog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lantern",
+    "pos": "noun",
+    "def": "A light inside a case with a handle, for carrying.",
+    "ex": "He held up the lantern and saw two raccoons at the bins.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "mend",
+    "pos": "verb",
+    "def": "To fix something that is torn or broken.",
+    "ex": "Can you mend the leg of this chair?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "duct tape",
+    "pos": "noun",
+    "def": "Wide, strong, silvery sticky tape used for all sorts of quick repairs.",
+    "ex": "The hockey bag was more duct tape than bag.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pliers",
+    "pos": "noun",
+    "def": "A tool like strong metal fingers, for gripping, bending and pulling.",
+    "ex": "She pulled the bent nail out with pliers.",
+    "say": "PLY-erz",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sandpaper",
+    "pos": "noun",
+    "def": "Strong paper with a rough, gritty side for rubbing wood smooth.",
+    "ex": "Rub the edge with sandpaper so nobody gets a splinter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "axe",
+    "pos": "noun",
+    "def": "A tool with a heavy, sharp blade on a long handle, for chopping wood.",
+    "ex": "Dad splits the firewood with an axe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "padlock",
+    "pos": "noun",
+    "def": "A lock with a curved bar that you can hang on a gate or a locker.",
+    "ex": "I forgot the number for my padlock again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chandelier",
+    "pos": "noun",
+    "def": "A grand light with many arms that hangs from the ceiling.",
+    "ex": "Every crystal on the chandelier sparkled.",
+    "say": "shan-duh-LEER",
+    "note": "It goes back to the Latin word for candle.",
+    "themes": [
+     "light"
+    ],
+    "g": 3
+   },
+   {
+    "w": "candlestick",
+    "pos": "noun",
+    "def": "A holder for one candle.",
+    "ex": "Set the candlestick where nobody will knock it over.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wardrobe",
+    "pos": "noun",
+    "def": "A tall cupboard for hanging clothes.",
+    "ex": "There was no magic land in the wardrobe, only coats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 3
+   },
+   {
+    "w": "squeegee",
+    "pos": "noun",
+    "def": "A tool with a rubber edge that wipes water off glass.",
+    "ex": "The window cleaner pulled the squeegee down in one long stripe.",
+    "say": "SKWEE-jee",
+    "note": "Probably from squeege, an old way of saying squeeze hard.",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gadget",
+    "pos": "noun",
+    "def": "A small, clever tool or machine.",
+    "ex": "This gadget takes the stones out of cherries.",
+    "say": "GAJ-it",
+    "note": "Nobody is sure where the word comes from.",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "trivet",
+    "pos": "noun",
+    "def": "A small stand that keeps a hot pot off the table.",
+    "ex": "Quick, slide the trivet under the soup pot!",
+    "say": "TRIV-it",
+    "note": "Old trivets had three legs, and the word is linked to the Latin for three feet.",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "besom",
+    "pos": "noun",
+    "def": "A broom made of a bundle of twigs tied to a stick.",
+    "ex": "He cleared the leaves from the path with a besom.",
+    "say": "BEE-zum",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "crowbar",
+    "pos": "noun",
+    "def": "A strong metal bar with a flat, bent end, for prying things apart.",
+    "ex": "They opened the old crate with a crowbar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mallet",
+    "pos": "noun",
+    "def": "A hammer with a big head of wood or rubber, for hitting things without marking them.",
+    "ex": "Tap the tent pegs in with a mallet.",
+    "say": "MAL-it",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hacksaw",
+    "pos": "noun",
+    "def": "A saw with a thin blade and fine teeth, for cutting metal.",
+    "ex": "It took a hacksaw to cut through the rusty bolt.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "vise",
+    "pos": "noun",
+    "def": "A tool fixed to a workbench, with two jaws that screw together to hold something tight.",
+    "ex": "Put the pipe in the vise before you cut it.",
+    "say": "",
+    "note": "In Britain it is spelled vice.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spirit level",
+    "pos": "noun",
+    "def": "A bar with a bubble in a small tube of liquid, which shows if something is flat or tilted.",
+    "ex": "The bubble in the spirit level sat right in the middle, so the shelf was straight.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pulley",
+    "pos": "noun",
+    "def": "A wheel with a groove for a rope, which makes it easier to lift heavy things.",
+    "ex": "With a pulley, the two of us got the piano up to the second floor.",
+    "say": "PUUL-ee",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sawhorse",
+    "pos": "noun",
+    "def": "A stand with four legs that holds wood while you saw it.",
+    "ex": "Lay the plank across the sawhorse.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bellows",
+    "pos": "noun",
+    "def": "A bag that you squeeze to blow air at a fire and make it burn hotter.",
+    "ex": "Three puffs of the bellows, and the coals glowed orange.",
+    "say": "BEL-ohz",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "chamois",
+    "pos": "noun",
+    "def": "A very soft leather cloth for drying and polishing.",
+    "ex": "He dried the car with a chamois.",
+    "say": "SHAM-ee",
+    "note": "It is named after a wild mountain goat, whose skin was used at first.",
+    "themes": [
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tuffet",
+    "pos": "noun",
+    "def": "A low, soft seat with no back.",
+    "ex": "Miss Muffet sat on a tuffet, until the spider came.",
+    "say": "TUF-it",
+    "note": "A tuffet is also a clump of grass; the word is related to tuft.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hassock",
+    "pos": "noun",
+    "def": "A thick, firm cushion to rest your feet on or to kneel on.",
+    "ex": "She put her tired feet up on the hassock.",
+    "say": "HASS-uk",
+    "note": "It first meant a clump of coarse grass.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ottoman",
+    "pos": "noun",
+    "def": "A padded seat or footrest with no back, often with room inside to store things.",
+    "ex": "We keep the blankets in the ottoman.",
+    "say": "OT-uh-mun",
+    "note": "Named after the Ottomans, the Turkish rulers of a great empire.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trundle bed",
+    "pos": "noun",
+    "def": "A low bed on wheels that rolls away under a higher bed.",
+    "ex": "My cousin slept on the trundle bed.",
+    "say": "TRUN-dul",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 3
+   },
+   {
+    "w": "whittle",
+    "pos": "verb",
+    "def": "To shape a piece of wood by cutting off small slices with a knife.",
+    "ex": "His grandfather taught him to whittle a whistle.",
+    "say": "",
+    "note": "From an old word for a knife.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "warming pan",
+    "pos": "noun",
+    "def": "A metal pan with a lid and a long handle, filled with hot coals and slid between the sheets to warm a bed.",
+    "ex": "She ran the warming pan up and down until the bed was toasty.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "flatiron",
+    "pos": "noun",
+    "def": "A heavy iron that was heated on a stove to press clothes.",
+    "ex": "One flatiron heated on the stove while she worked with the other.",
+    "say": "FLAT-eye-ern",
+    "note": "",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rushlight",
+    "pos": "noun",
+    "def": "A cheap candle made by dipping a rush (a thin marsh plant) in fat.",
+    "ex": "They told stories until the rushlight burned out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "Robertson screwdriver",
+    "pos": "noun",
+    "def": "A screwdriver with a square tip that fits a square hole in the head of the screw.",
+    "ex": "With a Robertson screwdriver, the screw stays on the tip even when you let go.",
+    "say": "ROB-ert-sun",
+    "note": "Named after P. L. Robertson, a Canadian inventor.",
+    "themes": [
+     "tools",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "monkey wrench",
+    "pos": "noun",
+    "def": "A wrench with one jaw that moves, so that it fits nuts of many sizes.",
+    "ex": "The plumber opened the monkey wrench a little wider.",
+    "say": "",
+    "note": "To throw a monkey wrench into a plan means to spoil it.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tinderbox",
+    "pos": "noun",
+    "def": "A small box that held flint (a hard stone), steel and dry scraps for starting a fire.",
+    "ex": "Before matches, every kitchen had its tinderbox.",
+    "say": "",
+    "note": "A dry forest that could easily catch fire is called a tinderbox too.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "snuffer",
+    "pos": "noun",
+    "def": "A small metal cone on a handle, for putting out a candle.",
+    "ex": "He lowered the snuffer, and the flame was gone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home",
+     "light"
+    ],
+    "g": 4
+   },
+   {
+    "w": "andiron",
+    "pos": "noun",
+    "def": "One of a pair of metal stands that hold up the logs in a fireplace.",
+    "ex": "The log rolled off the andiron in a shower of sparks.",
+    "say": "AND-eye-ern",
+    "note": "It is also called a firedog.",
+    "themes": [
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "clotheshorse",
+    "pos": "noun",
+    "def": "A folding frame on which wet clothes are hung to dry.",
+    "ex": "On rainy days the clotheshorse stood by the stove.",
+    "say": "",
+    "note": "It is also a joking name for a person who thinks a great deal about clothes.",
+    "themes": [
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mangle",
+    "pos": "noun",
+    "def": "A machine with heavy rollers that wrings or presses sheets and clothes.",
+    "ex": "It took two people to feed the big sheet through the mangle.",
+    "say": "MANG-gul",
+    "note": "From a Dutch word.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sconce",
+    "pos": "noun",
+    "def": "A lamp or candle holder fixed to a wall.",
+    "ex": "A brass sconce glowed on each side of the door.",
+    "say": "SKONS",
+    "note": "",
+    "themes": [
+     "light",
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "candelabrum",
+    "pos": "noun",
+    "def": "A big candle holder with several branches. More than one are candelabra.",
+    "ex": "All seven candles in the candelabrum were lit.",
+    "say": "kan-duh-LAH-brum",
+    "note": "From Latin candela, a candle.",
+    "themes": [
+     "light"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ewer",
+    "pos": "noun",
+    "def": "A tall jug with a wide spout, once used for washing water.",
+    "ex": "She poured cold water from the ewer and washed her face.",
+    "say": "YOO-er",
+    "note": "From the Latin word for water, aqua, just like aquarium.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "creel",
+    "pos": "noun",
+    "def": "A basket for carrying fish, worn by a person fishing.",
+    "ex": "Two trout lay in the creel under some wet grass.",
+    "say": "KREEL",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "punnet",
+    "pos": "noun",
+    "def": "A small, light box or basket in which berries are sold.",
+    "ex": "We ate the whole punnet of raspberries on the way home.",
+    "say": "PUN-it",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "plane",
+    "pos": "noun",
+    "def": "A tool with a blade in its flat bottom, pushed along wood to shave it smooth.",
+    "ex": "A long curl of pine came out of the plane.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "chisel",
+    "pos": "noun",
+    "def": "A tool with a sharp, flat end for cutting wood or stone.",
+    "ex": "Tap the chisel gently, and take off a little at a time.",
+    "say": "CHIZ-ul",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "awl",
+    "pos": "noun",
+    "def": "A pointed tool for making small holes in leather or wood.",
+    "ex": "The shoemaker pushed the awl through the thick sole.",
+    "say": "AWL",
+    "note": "From an Old English word.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gimlet",
+    "pos": "noun",
+    "def": "A small hand tool with a screw tip, turned with a crossbar to make holes in wood.",
+    "ex": "She started the hole with a gimlet.",
+    "say": "GIM-lit",
+    "note": "Gimlet eyes are eyes that seem to look right through you.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "whetstone",
+    "pos": "noun",
+    "def": "A flat stone for sharpening knives and tools.",
+    "ex": "He drew the blade across the wet whetstone.",
+    "say": "WET-stohn",
+    "note": "Whet is an old word for sharpen, and has nothing to do with wet.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "anvil",
+    "pos": "noun",
+    "def": "A heavy iron block on which a blacksmith (a person who shapes hot iron) hammers metal.",
+    "ex": "Clang went the hammer on the anvil.",
+    "say": "AN-vil",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "plumb bob",
+    "pos": "noun",
+    "def": "A pointed weight on a string, used to see if something stands straight up and down.",
+    "ex": "When the plumb bob stopped swinging, they could see that the wall leaned.",
+    "say": "PLUM bob",
+    "note": "From Latin plumbum, lead, the heavy metal it was made of.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trestle",
+    "pos": "noun",
+    "def": "A frame with sloping legs; two of them hold up a board to make a table.",
+    "ex": "They laid an old door across the trestles for the party food.",
+    "say": "TRESS-ul",
+    "note": "",
+    "themes": [
+     "tools",
+     "furniture"
+    ],
+    "g": 5
+   },
+   {
+    "w": "solder",
+    "pos": "verb",
+    "def": "To join pieces of metal with a softer metal that is melted between them.",
+    "ex": "In shop class we learned to solder two wires together.",
+    "say": "SOD-er",
+    "note": "From the Latin for to make solid. In Britain the L is spoken.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shim",
+    "pos": "noun",
+    "def": "A thin slip of wood or metal pushed into a gap to make something level or tight.",
+    "ex": "One shim under the short leg, and the table stopped wobbling.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "heirloom",
+    "pos": "noun",
+    "def": "A treasured thing handed down in a family from parents to children.",
+    "ex": "The cracked blue teapot is our heirloom.",
+    "say": "AIR-loom",
+    "note": "Loom once meant any tool: an heirloom was a tool passed on to an heir (a person who receives something when someone dies).",
+    "themes": [
+     "home",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "upcycle",
+    "pos": "verb",
+    "def": "To turn something old or unwanted into something better.",
+    "ex": "We will upcycle these skateboards into a bench.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gizmo",
+    "pos": "noun",
+    "def": "A gadget, most of all one whose name you do not know.",
+    "ex": "What does this gizmo with the crank do?",
+    "say": "GIZ-moh",
+    "note": "Nobody knows where the word comes from.",
+    "themes": [
+     "tools"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lazy Susan",
+    "pos": "noun",
+    "def": "A turning tray in the middle of a table, so that everyone can reach the food.",
+    "ex": "Spin the lazy Susan so the dumplings come to me.",
+    "say": "",
+    "note": "Nobody knows who Susan was, or if there ever was one.",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   }
+  ],
+  "expert": [
+   {
+    "w": "adze",
+    "pos": "noun",
+    "def": "A tool like an axe with its blade turned sideways, for shaping and smoothing big pieces of wood.",
+    "ex": "You can still see the marks of the adze on the old barn beams.",
+    "say": "ADZ",
+    "note": "From an Old English word.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "drawknife",
+    "pos": "noun",
+    "def": "A blade with a handle at each end, which you pull toward you to shave wood.",
+    "ex": "Long strips of bark fell away under the drawknife.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "spokeshave",
+    "pos": "noun",
+    "def": "A small blade set between two handles, for shaving round and curved pieces of wood.",
+    "ex": "A few strokes of the spokeshave, and the canoe paddle felt right in his hands.",
+    "say": "",
+    "note": "It was made for shaping the spokes of wheels.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "maul",
+    "pos": "noun",
+    "def": "A heavy hammer with a long handle, for splitting logs or driving in posts.",
+    "ex": "She swung the maul, and the log split in two.",
+    "say": "MAWL",
+    "note": "From Latin malleus, hammer.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "peavey",
+    "pos": "noun",
+    "def": "A strong pole with a spike and a hinged hook at the end, for rolling and moving logs.",
+    "ex": "With a peavey in his hands, the logger turned the great log over.",
+    "say": "PEE-vee",
+    "note": "It is said to be named after its inventor.",
+    "themes": [
+     "tools",
+     "Canada"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whipsaw",
+    "pos": "noun",
+    "def": "A long, narrow saw pulled by two people, often to cut logs into boards.",
+    "ex": "One of them stood on the log and one below it, and the whipsaw went up and down.",
+    "say": "",
+    "note": "To be whipsawed is to be hit by trouble from two sides at once.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mitre",
+    "pos": "noun",
+    "def": "A corner joint made from two pieces that are both cut at a slant, as in a picture frame.",
+    "ex": "If the mitre is cut well, you can hardly see the join.",
+    "say": "MY-ter",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mortise",
+    "pos": "noun",
+    "def": "A hole cut in a piece of wood so that the end of another piece fits into it.",
+    "ex": "He cleaned out the mortise with a chisel.",
+    "say": "MOR-tiss",
+    "note": "The word may come from Arabic.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "tenon",
+    "pos": "noun",
+    "def": "The narrowed end of a piece of wood, cut to fit into a matching hole.",
+    "ex": "The tenon slid in with a soft squeak and needed no nails.",
+    "say": "TEN-un",
+    "note": "From the French for to hold.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dovetail",
+    "pos": "noun",
+    "def": "A joint in wood where the parts fit together like the spread tails of birds.",
+    "ex": "You can tell a well-made drawer by the dovetail at each corner.",
+    "say": "DUV-tayl",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rabbet",
+    "pos": "noun",
+    "def": "A step or groove cut along the edge of a board so that another piece fits into it.",
+    "ex": "The glass rests in a rabbet at the back of the frame.",
+    "say": "RAB-it",
+    "note": "In Britain it is mostly called a rebate.",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chamfer",
+    "pos": "noun",
+    "def": "A sloping edge made by cutting off a sharp corner.",
+    "ex": "A small chamfer keeps the edge of the table from chipping.",
+    "say": "CHAM-fer",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kerf",
+    "pos": "noun",
+    "def": "The slot that a saw makes as it cuts.",
+    "ex": "A thick blade leaves a wide kerf and wastes more wood.",
+    "say": "KURF",
+    "note": "It has the same root as carve.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lathe",
+    "pos": "noun",
+    "def": "A machine that spins a piece of wood so that it can be cut into a round shape.",
+    "ex": "The chair legs were turned on a lathe.",
+    "say": "LAYTH",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 7
+   },
+   {
+    "w": "calipers",
+    "pos": "noun",
+    "def": "A tool with two curved or straight legs, for measuring how thick or wide something is.",
+    "ex": "The calipers showed that the pipe was exactly two centimetres across.",
+    "say": "KAL-ih-perz",
+    "note": "A changed form of the word calibre.",
+    "themes": [
+     "tools",
+     "measuring"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vernier",
+    "pos": "noun",
+    "def": "A small sliding scale beside the main one on a measuring tool, for reading very small parts of a unit.",
+    "ex": "With the vernier she could measure to a tenth of a millimetre.",
+    "say": "VUR-nee-er",
+    "note": "Named after its inventor, Pierre Vernier.",
+    "themes": [
+     "tools",
+     "measuring"
+    ],
+    "g": 8
+   },
+   {
+    "w": "crucible",
+    "pos": "noun",
+    "def": "A pot that can stand great heat, in which metal is melted; also, a hard test that changes a person.",
+    "ex": "The gold glowed like a small sun in the crucible.",
+    "say": "KROO-sih-bul",
+    "note": "",
+    "themes": [
+     "tools",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cannibalize",
+    "pos": "verb",
+    "def": "To take parts from one machine in order to mend another.",
+    "ex": "We had to cannibalize two broken bicycles to make one good one.",
+    "say": "KAN-ih-buh-lyz",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 8
+   },
+   {
+    "w": "jury-rig",
+    "pos": "verb",
+    "def": "To fix something for a short time with whatever is at hand.",
+    "ex": "They jury-rigged a sail from a tarp and two hockey sticks.",
+    "say": "",
+    "note": "Sailors called a mast put up for a short time a jury mast.",
+    "themes": [
+     "tools",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jerry-built",
+    "pos": "adjective",
+    "def": "Put together quickly, cheaply and badly.",
+    "ex": "The jerry-built shed leaned a little more after every storm.",
+    "say": "",
+    "note": "Nobody knows who Jerry was.",
+    "themes": [
+     "tools",
+     "buildings"
+    ],
+    "g": 7
+   },
+   {
+    "w": "planned obsolescence",
+    "pos": "noun",
+    "def": "Making a product so that it soon breaks or goes out of style, in order that people buy a new one.",
+    "ex": "A phone whose battery cannot be changed looks like planned obsolescence.",
+    "say": "pland ob-suh-LESS-ens",
+    "note": "",
+    "themes": [
+     "money",
+     "machines"
+    ],
+    "g": 9
+   },
+   {
+    "w": "patina",
+    "pos": "noun",
+    "def": "The green, brown or soft shine that old metal or wood gets with age and use.",
+    "ex": "Never scrub the patina off an old bronze bell.",
+    "say": "puh-TEE-nuh",
+    "note": "",
+    "themes": [
+     "home",
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "marquetry",
+    "pos": "noun",
+    "def": "Pictures or patterns made on furniture from thin pieces of coloured wood, shell or other materials.",
+    "ex": "A whole garden of birds and tulips was laid into the tabletop in marquetry.",
+    "say": "MAR-kih-tree",
+    "note": "From a French word for marking with patterns.",
+    "themes": [
+     "furniture",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "vitrine",
+    "pos": "noun",
+    "def": "A glass cabinet for showing precious things.",
+    "ex": "The tiny silver spoons lay in a vitrine.",
+    "say": "vih-TREEN",
+    "note": "From the French for a pane of glass.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chiffonier",
+    "pos": "noun",
+    "def": "A tall, narrow chest of drawers, often with a mirror on top.",
+    "ex": "She kept her scarves in the chiffonier.",
+    "say": "shif-uh-NEER",
+    "note": "From the French for a rag: at first it held scraps of cloth.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "escritoire",
+    "pos": "noun",
+    "def": "A small writing desk, often with a front that folds down and many little drawers.",
+    "ex": "The letters were hidden in a secret drawer of the escritoire.",
+    "say": "ess-krih-TWAR",
+    "note": "From the French for a place to write.",
+    "themes": [
+     "furniture",
+     "writing"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chaise longue",
+    "pos": "noun",
+    "def": "A long chair on which you can sit with your legs stretched out.",
+    "ex": "He lay on the chaise longue with a novel and a cold drink.",
+    "say": "shayz LONG",
+    "note": "From the French for long chair.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "settle",
+    "pos": "noun",
+    "def": "A long wooden bench with a high back, and often a box under the seat.",
+    "ex": "They drew the settle close to the fire to keep off the draught.",
+    "say": "SET-ul",
+    "note": "From the Old English word for a seat.",
+    "themes": [
+     "furniture",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cheval glass",
+    "pos": "noun",
+    "def": "A tall mirror that tilts in a frame and shows you from head to toe.",
+    "ex": "She turned in front of the cheval glass to see the back of her coat.",
+    "say": "shuh-VAL glass",
+    "note": "Cheval is French for horse, here meaning a stand, as in sawhorse.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "carboy",
+    "pos": "noun",
+    "def": "A very large glass or plastic bottle, often kept in a basket or a crate.",
+    "ex": "Dad makes apple cider in a carboy.",
+    "say": "KAR-boy",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 7
+   },
+   {
+    "w": "demijohn",
+    "pos": "noun",
+    "def": "A big glass bottle with a narrow neck, often in a basket.",
+    "ex": "A dusty green demijohn stood in the corner of the cellar.",
+    "say": "DEM-ee-jon",
+    "note": "Perhaps from the French Dame Jeanne, Lady Jane.",
+    "themes": [
+     "home"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whatnot",
+    "pos": "noun",
+    "def": "A light stand with open shelves, for small ornaments.",
+    "ex": "China dogs of every size stood on Great-Aunt Rose's whatnot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "furniture"
+    ],
+    "g": 5
+   }
+  ],
+  "treasure": [
+   {
+    "w": "froe",
+    "pos": "noun",
+    "def": "A tool with a long blade and an upright handle, for splitting thin boards off a block of wood.",
+    "ex": "Tap the froe with a mallet, twist it, and a shingle pops off.",
+    "say": "FROH",
+    "note": "Probably from an old word meaning turned away, because the blade is turned away from the handle.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wimble",
+    "pos": "noun",
+    "def": "An old hand tool for boring holes.",
+    "ex": "With every turn of the wimble, a little more sawdust fell on his boots.",
+    "say": "",
+    "note": "The word gimlet probably comes from the same root.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "beetle",
+    "pos": "noun",
+    "def": "A very heavy wooden hammer, for driving in wedges and pounding down paving stones.",
+    "ex": "It took both hands to lift the beetle.",
+    "say": "",
+    "note": "It has nothing to do with the insect. It is related to beat.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "helve",
+    "pos": "noun",
+    "def": "The handle of an axe or a hammer.",
+    "ex": "He carved a new helve from a piece of ash wood.",
+    "say": "HELV",
+    "note": "From an Old English word.",
+    "themes": [
+     "tools"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hod",
+    "pos": "noun",
+    "def": "A tray on a pole for carrying bricks on the shoulder.",
+    "ex": "She climbed the ladder with a dozen bricks in the hod.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "treenail",
+    "pos": "noun",
+    "def": "A wooden peg used instead of an iron nail, most of all in ships.",
+    "ex": "The old ship was held together by thousands of treenails.",
+    "say": "",
+    "note": "Sailors often said it, and some wrote it, trunnel.",
+    "themes": [
+     "tools",
+     "water"
+    ],
+    "g": 6
+   },
+   {
+    "w": "burin",
+    "pos": "noun",
+    "def": "A sharp steel tool for cutting lines into a metal plate from which pictures are printed.",
+    "ex": "One slip of the burin could spoil a month of work.",
+    "say": "BYOOR-in",
+    "note": "From French.",
+    "themes": [
+     "tools",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "loggerhead",
+    "pos": "noun",
+    "def": "A ball of iron on a long handle, heated in the fire and used to melt tar.",
+    "ex": "The shipbuilder lowered the red-hot loggerhead into the pot of tar.",
+    "say": "LOG-er-hed",
+    "note": "A stupid person and a big-headed turtle are called loggerheads too.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "jemmy",
+    "pos": "noun",
+    "def": "A short crowbar of the kind burglars use to force doors and windows.",
+    "ex": "The detective found scratches where a jemmy had been pushed under the window.",
+    "say": "JEM-ee",
+    "note": "In North America it is a jimmy.",
+    "themes": [
+     "tools",
+     "law"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jockteleg",
+    "pos": "noun",
+    "def": "An old Scots word for a big folding knife.",
+    "ex": "Grandfather cut the cheese with his jockteleg.",
+    "say": "JOK-tuh-leg",
+    "note": "Nobody is sure where the name comes from. The handles may have been shaped like a leg.",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "trammel",
+    "pos": "noun",
+    "def": "An iron hook that hangs over a fire and holds a pot higher or lower.",
+    "ex": "Move the kettle up a notch on the trammel before the soup burns.",
+    "say": "TRAM-ul",
+    "note": "",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "shaving horse",
+    "pos": "noun",
+    "def": "A bench on which you sit and hold a piece of wood tight with a clamp worked by your feet.",
+    "ex": "He sat astride the shaving horse and made one chair leg after another.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fettle",
+    "pos": "verb",
+    "def": "To put something in order, mend it or tidy it up.",
+    "ex": "Give me an hour to fettle the old bicycle, and it will run like new.",
+    "say": "FET-ul",
+    "note": "A northern English word. To be in fine fettle is to be fit and cheerful.",
+    "themes": [
+     "tools"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jugaad",
+    "pos": "noun",
+    "def": "A clever, cheap fix made from whatever is at hand.",
+    "ex": "Running the fan from an old bicycle wheel was pure jugaad.",
+    "say": "joo-GAHD",
+    "note": "From Hindi. The word is used all over South Asia.",
+    "themes": [
+     "tools",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bricolage",
+    "pos": "noun",
+    "def": "Making something new from whatever things happen to be lying around; also, the thing that is made.",
+    "ex": "Her robot was a bricolage of bottle caps, forks and a broken clock.",
+    "say": "bree-koh-LAHZH",
+    "note": "French for do-it-yourself work.",
+    "themes": [
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "kintsugi",
+    "pos": "noun",
+    "def": "The Japanese art of mending broken pots with lacquer (a hard, shiny varnish) and gold, so that the cracks shine.",
+    "ex": "After the kintsugi, the bowl was more beautiful than before it broke.",
+    "say": "kin-TSOO-gee",
+    "note": "From Japanese words for golden joinery.",
+    "themes": [
+     "art",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "japan",
+    "pos": "verb",
+    "def": "To cover wood or metal with a hard, shiny black varnish.",
+    "ex": "They used to japan tea trays and paint gold birds on them.",
+    "say": "juh-PAN",
+    "note": "European makers were copying the shiny lacquer of East Asia.",
+    "themes": [
+     "furniture",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ormolu",
+    "pos": "noun",
+    "def": "Golden metal used to decorate fine furniture and clocks.",
+    "ex": "Two ormolu lions held up the clock.",
+    "say": "OR-muh-loo",
+    "note": "From the French for ground gold.",
+    "themes": [
+     "furniture",
+     "art"
+    ],
+    "g": 8
+   },
+   {
+    "w": "posser",
+    "pos": "noun",
+    "def": "A stick with a cup or bell at the end, for plunging clothes up and down in a washtub.",
+    "ex": "Up and down went the posser until the water turned grey.",
+    "say": "POSS-er",
+    "note": "A northern English washday word.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "carpet beater",
+    "pos": "noun",
+    "def": "A flat paddle, often made of bent cane, for hitting the dust out of a rug.",
+    "ex": "One whack of the carpet beater, and she vanished in a cloud of dust.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sneck",
+    "pos": "noun",
+    "def": "A door latch in Scotland and the north of England.",
+    "ex": "Lift the sneck and come in out of the rain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spill",
+    "pos": "noun",
+    "def": "A thin strip of wood or twist of paper for carrying a flame from the fire to a candle or a lamp.",
+    "ex": "She lit a spill at the hearth and touched it to the wick.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lucifer",
+    "pos": "noun",
+    "def": "An early kind of match that was lit by rubbing it on something rough.",
+    "ex": "He struck a lucifer on the wall and lit the lamp.",
+    "say": "LOO-sih-fer",
+    "note": "From the Latin for bringing light.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vesta",
+    "pos": "noun",
+    "def": "A short match made of wax or wood.",
+    "ex": "She kept each vesta dry in a little silver case.",
+    "say": "VES-tuh",
+    "note": "Named after Vesta, the Roman goddess of the hearth (the fireplace).",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "locofoco",
+    "pos": "noun",
+    "def": "An old American match that could be struck on any surface.",
+    "ex": "One locofoco was enough to light all the candles.",
+    "say": "loh-koh-FOH-koh",
+    "note": "In the 1830s it also became the nickname of a political group in New York.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "douter",
+    "pos": "noun",
+    "def": "An old tool for putting out candles.",
+    "ex": "She squeezed the flame with the douter, and the room went black.",
+    "say": "DOW-ter",
+    "note": "From dout, an old word that means to put out.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "save-all",
+    "pos": "noun",
+    "def": "A little holder in a candlestick that lets a candle end burn right down.",
+    "ex": "With a save-all, the last bit of every candle gave light.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bobeche",
+    "pos": "noun",
+    "def": "A small ring or saucer around a candle that catches the dripping wax.",
+    "ex": "A glass bobeche kept the wax off the tablecloth.",
+    "say": "boh-BESH",
+    "note": "From French.",
+    "themes": [
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pricket",
+    "pos": "noun",
+    "def": "A spike on which a candle is stuck, or a candlestick with such a spike.",
+    "ex": "He pushed the fat candle down onto the pricket.",
+    "say": "PRIK-it",
+    "note": "A young deer whose antlers are single points is called a pricket too.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "girandole",
+    "pos": "noun",
+    "def": "A fancy candle holder with branches, often fixed to the wall with a mirror behind it.",
+    "ex": "The mirror of the girandole made six candles look like twelve.",
+    "say": "JIR-un-dohl",
+    "note": "From an Italian word for turning. It was first the name of a spinning firework.",
+    "themes": [
+     "light",
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "flambeau",
+    "pos": "noun",
+    "def": "A burning torch, most of all one carried in a parade.",
+    "ex": "Each rider in the night parade held up a flambeau.",
+    "say": "FLAM-boh",
+    "note": "From French. It goes back to the Latin word for flame.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Betty lamp",
+    "pos": "noun",
+    "def": "A small iron or brass lamp that burned fish oil or fat.",
+    "ex": "They mended the nets by the smelly light of a Betty lamp.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crusie",
+    "pos": "noun",
+    "def": "A simple iron lamp from Scotland that burned fish oil, often with a rush (a thin marsh plant) for a wick.",
+    "ex": "A crusie hung from a hook beside the fireplace.",
+    "say": "KROO-zee",
+    "note": "It is also spelled cruisie.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Argand lamp",
+    "pos": "noun",
+    "def": "An oil lamp with a round, hollow wick and a glass chimney, much brighter than the lamps before it.",
+    "ex": "By the Argand lamp two people could read at once.",
+    "say": "AR-gand",
+    "note": "Named after its inventor, Ami Argand of Geneva.",
+    "themes": [
+     "light",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "veilleuse",
+    "pos": "noun",
+    "def": "A small night light, often made as a stand that kept a teapot warm.",
+    "ex": "The veilleuse glowed by the bed, and the tea was still hot at midnight.",
+    "say": "vay-YUHZ",
+    "note": "From a French word for staying awake at night.",
+    "themes": [
+     "light",
+     "home"
+    ],
+    "g": 6
+   },
+   {
+    "w": "étagère",
+    "pos": "noun",
+    "def": "A stand with open shelves for showing ornaments.",
+    "ex": "His model ships filled every level of the étagère.",
+    "say": "ay-tah-ZHAIR",
+    "note": "From French. It is much like a whatnot.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "semainier",
+    "pos": "noun",
+    "def": "A tall, narrow chest with seven drawers, one for each day of the week.",
+    "ex": "On Friday she opened the fifth drawer of the semainier.",
+    "say": "suh-men-YAY",
+    "note": "From the French word for week, semaine.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "trumeau",
+    "pos": "noun",
+    "def": "A tall mirror made for the wall between two windows.",
+    "ex": "By day the trumeau made the narrow room look twice as wide.",
+    "say": "troo-MOH",
+    "note": "From French.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 8
+   },
+   {
+    "w": "davenport",
+    "pos": "noun",
+    "def": "A large sofa; also, a small old-fashioned writing desk with a sloping lid.",
+    "ex": "The whole hockey team tried to sit on the davenport.",
+    "say": "DAV-un-port",
+    "note": "Both are said to be named after people called Davenport: one ordered such a desk, and one made sofas.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 6
+   },
+   {
+    "w": "canterbury",
+    "pos": "noun",
+    "def": "A low stand with upright dividers for sheet music or magazines.",
+    "ex": "The piano pieces were kept in a canterbury beside the bench.",
+    "say": "KAN-ter-ber-ee",
+    "note": "Named after the English city.",
+    "themes": [
+     "furniture",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "faldstool",
+    "pos": "noun",
+    "def": "A folding stool, once carried along for a bishop (a church leader).",
+    "ex": "Two boys unfolded the faldstool in front of the altar.",
+    "say": "FAWLD-stool",
+    "note": "Fald is an old form of fold.",
+    "themes": [
+     "furniture",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "curule chair",
+    "pos": "noun",
+    "def": "A folding chair decorated with ivory, on which only the highest officials of ancient Rome could sit.",
+    "ex": "He took his place on the curule chair, and the crowd fell silent.",
+    "say": "KYOOR-ool",
+    "note": "From the Latin for a chariot.",
+    "themes": [
+     "furniture",
+     "history"
+    ],
+    "g": 8
+   },
+   {
+    "w": "fauteuil",
+    "pos": "noun",
+    "def": "A French armchair with a padded seat and back and open sides.",
+    "ex": "The queen's little dog slept on a gilded (covered in gold) fauteuil.",
+    "say": "foh-TUH-ee",
+    "note": "From French. It is related to faldstool.",
+    "themes": [
+     "furniture"
+    ],
+    "g": 7
+   },
+   {
+    "w": "prie-dieu",
+    "pos": "noun",
+    "def": "A small desk with a low, padded step, made for kneeling in prayer.",
+    "ex": "Her prayer book lay open on the prie-dieu.",
+    "say": "pree-DYUH",
+    "note": "French for pray God.",
+    "themes": [
+     "furniture",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "charpoy",
+    "pos": "noun",
+    "def": "A light bed from South Asia, with ropes woven across a wooden frame.",
+    "ex": "On hot nights they carried the charpoy up to the roof.",
+    "say": "CHAR-poy",
+    "note": "From Hindi and Urdu words for four feet.",
+    "themes": [
+     "furniture",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kotatsu",
+    "pos": "noun",
+    "def": "A low Japanese table with a heater underneath and a thick quilt around it.",
+    "ex": "We did our homework with our legs under the kotatsu.",
+    "say": "koh-TAHT-soo",
+    "note": "From Japanese.",
+    "themes": [
+     "furniture",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "jardinière",
+    "pos": "noun",
+    "def": "A pretty stand or pot for plants and flowers.",
+    "ex": "A fern spilled over the sides of the jardinière.",
+    "say": "jar-duh-NEER",
+    "note": "From the French for a woman who gardens.",
+    "themes": [
+     "home",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antimacassar",
+    "pos": "noun",
+    "def": "A small cloth laid over the back of a chair to keep hair oil off it.",
+    "ex": "Uncle Albert's head had left a mark on the antimacassar.",
+    "say": "an-tee-muh-KASS-er",
+    "note": "Macassar was an oil that people once put on their hair.",
+    "themes": [
+     "furniture",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bibelot",
+    "pos": "noun",
+    "def": "A small, pretty ornament with no use at all.",
+    "ex": "Every bibelot on the shelf had to be dusted by hand.",
+    "say": "BIB-loh",
+    "note": "From French.",
+    "themes": [
+     "home",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gimcrack",
+    "pos": "noun",
+    "def": "A showy little thing that is badly made and worth nothing.",
+    "ex": "The gimcrack he won at the fair broke before we got home.",
+    "say": "JIM-krak",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kist",
+    "pos": "noun",
+    "def": "A Scots word for a chest or a big wooden box.",
+    "ex": "The winter blankets were kept in the kist.",
+    "say": "",
+    "note": "It is the same word as chest.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pottle",
+    "pos": "noun",
+    "def": "A small container for fruit; earlier, a pot that held about two litres.",
+    "ex": "He bought a pottle of strawberries at the market.",
+    "say": "POT-ul",
+    "note": "From the Old French for a little pot.",
+    "themes": [
+     "home",
+     "measuring"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lavabo",
+    "pos": "noun",
+    "def": "A basin for washing the hands, often fixed to a wall with a water tank above it.",
+    "ex": "Guests rinsed their fingers at the lavabo by the door.",
+    "say": "luh-VAH-boh",
+    "note": "Latin for I will wash.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "aquamanile",
+    "pos": "noun",
+    "def": "A water jug shaped like an animal or a person, used for washing hands at the table.",
+    "ex": "Water poured from the mouth of a bronze lion: it was an aquamanile.",
+    "say": "ak-wuh-muh-NY-lee",
+    "note": "From the Latin words for water and hand.",
+    "themes": [
+     "home",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "situla",
+    "pos": "noun",
+    "def": "A bucket of the ancient world, often of bronze and covered with pictures.",
+    "ex": "Around the situla marched a row of tiny bronze soldiers.",
+    "say": "SIT-yuh-luh",
+    "note": "Latin for bucket.",
+    "themes": [
+     "history",
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "albarello",
+    "pos": "noun",
+    "def": "A painted jar with a narrow waist, in which medicines were kept.",
+    "ex": "The word on the albarello told the druggist what was inside.",
+    "say": "al-buh-REL-oh",
+    "note": "From Italian.",
+    "themes": [
+     "history",
+     "health"
+    ],
+    "g": 7
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary",
+  "Webster's Revised Unabridged Dictionary (1913), in the Collaborative International Dictionary of English",
+  "Wikipedia (betty lamp, kintsugi, kotatsu, davenport desk, canterbury, aquamanile, situla and others)",
+  "Dictionaries of the Scots Language (jockteleg)",
+  "Victoria and Albert Museum (veilleuse, crusie)"
+ ],
+ "notes": "Made 28 December 2026. Every word has a grade (g). No word is marked as not for the classroom. Rare words were checked in at least two sources; meanings, sentences and notes are our own. Kitchen tools, farm tools, sewing, weapons and buildings have their own collections and are mostly left out. Words that are also in other collections keep the same meaning and grade there and here."
+}

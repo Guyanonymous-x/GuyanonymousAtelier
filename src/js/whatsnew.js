@@ -12,7 +12,7 @@
       ['11.9', '2026-12-28', [
         ['tool', 'What’s new', 'This page: what is new in each version, with links that open it. It is in the menu at the top.', ''],
         ['tool', 'Hide and reorder the library', 'Hide templates, groups or whole sections that you do not need, put the menus in your own order, and bring things back one by one, by group or all at once.', '', 'arrange'],
-        ['sheet', 'Five new word collections', 'Verbs, describing words, tools and household things, talking and silence, and people and their pastimes. Each has a K to 12 version and a full version.', '1257-1261 1380-1384', 'section-allwords'],
+        ['sheet', 'Five new word collections', 'Verbs, describing words, tools and household things, talking and silence, and people and their pastimes. Each has a K to 12 version, a full version and a poster.', '1257-1261 1380-1384 1822-1826', 'section-allwords', 'section-collected'],
         ['better', 'Works on older iPads', 'The app stayed blank in Safari 15, which many older iPads have. That is mended. It has not been tried on such an iPad yet.', ''],
         ['better', 'French and Spanish read a second time', 'All the French and Spanish that was new in version 11.8 was read again line by line, and about 280 lines were corrected.', ''],
         ['better', 'School cards in many languages', 'In French and Spanish, some cards had the wrong language on their English side.', '976'],

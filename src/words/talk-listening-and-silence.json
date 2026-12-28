@@ -1,0 +1,2268 @@
+{
+ "id": "talk-listening-and-silence",
+ "title": "Talking, Listening and Silence",
+ "shelf": "C",
+ "inspiredBy": "Ideas for a few of the rare words came from lists of old and rare words; meanings, sentences and notes are our own.",
+ "intro": "Words for chats and secrets, jokes and quarrels, great speeches and good listeners, and for the quiet in between. They run from a whisper and a pinky promise to rare treasures such as persiflage, a kind of light teasing talk. Words to use instead of \"said\" have a collection of their own.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "talk",
+    "pos": "noun",
+    "def": "Words that people say to each other.",
+    "ex": "Dad and I had a good talk on the way home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "chat",
+    "pos": "noun",
+    "def": "A short, friendly talk.",
+    "ex": "Grandma stopped at the gate for a chat with our neighbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "voice",
+    "pos": "noun",
+    "def": "The sound you make when you talk or sing.",
+    "ex": "I knew it was Mom by her voice.",
+    "say": "VOYSS",
+    "note": "",
+    "themes": [
+     "talking",
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "whisper",
+    "pos": "noun",
+    "def": "Very soft talk that uses only your breath.",
+    "ex": "She told me the surprise in a whisper.",
+    "say": "WIS-per",
+    "note": "",
+    "themes": [
+     "talking",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hello",
+    "pos": "interjection",
+    "def": "What you say when you meet somebody.",
+    "ex": "Amir waved and called hello from his porch.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "goodbye",
+    "pos": "interjection",
+    "def": "What you say when you leave.",
+    "ex": "We said goodbye and got on the bus.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "quiet",
+    "pos": "adjective",
+    "def": "Making little or no sound.",
+    "ex": "The house was quiet while the baby slept.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "loud",
+    "pos": "adjective",
+    "def": "Making a big sound.",
+    "ex": "His laugh is so loud that the cat runs away.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "hush",
+    "pos": "noun",
+    "def": "A sudden quiet.",
+    "ex": "A hush fell when the lights went out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "sound"
+    ],
+    "g": 0
+   },
+   {
+    "w": "ear",
+    "pos": "noun",
+    "def": "The part of your head that you hear with.",
+    "ex": "Put the shell to your ear and listen.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "body"
+    ],
+    "g": 0
+   },
+   {
+    "w": "shy",
+    "pos": "adjective",
+    "def": "A little afraid to talk to new people.",
+    "ex": "Mei was shy on the first day, but she talks to everyone now.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "feelings"
+    ],
+    "g": 0
+   },
+   {
+    "w": "joke",
+    "pos": "noun",
+    "def": "Something you say to make people laugh.",
+    "ex": "Why did the cookie see the doctor? It felt crumby! That is my best joke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "knock-knock joke",
+    "pos": "noun",
+    "def": "A joke for two people in which one says \"Knock, knock\" and the other asks \"Who's there?\" first.",
+    "ex": "My little brother tells the same knock-knock joke every morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 0
+   },
+   {
+    "w": "promise",
+    "pos": "noun",
+    "def": "Words that say you will surely do something.",
+    "ex": "I made a promise to feed the fish, and I did.",
+    "say": "PROM-iss",
+    "note": "",
+    "themes": [
+     "promises"
+    ],
+    "g": 0
+   },
+   {
+    "w": "pinky promise",
+    "pos": "noun",
+    "def": "A promise you make by hooking your little finger around a friend's.",
+    "ex": "We made a pinky promise to sit together at lunch.",
+    "say": "",
+    "note": "It is also called a pinky swear.",
+    "themes": [
+     "promises"
+    ],
+    "g": 0
+   },
+   {
+    "w": "phone call",
+    "pos": "noun",
+    "def": "A talk with somebody on the telephone.",
+    "ex": "We had a phone call with Grandpa in Halifax.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 0
+   },
+   {
+    "w": "indoor voice",
+    "pos": "noun",
+    "def": "A soft way of talking that is right for inside.",
+    "ex": "Please use your indoor voice in the library.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "show-and-tell",
+    "pos": "noun",
+    "def": "A time to bring something from home and talk about it.",
+    "ex": "Ravi brought a snakeskin for show-and-tell.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "school"
+    ],
+    "g": 0
+   },
+   {
+    "w": "question",
+    "pos": "noun",
+    "def": "Words you say when you want to know something.",
+    "ex": "Put up your hand if you have a question.",
+    "say": "KWES-chun",
+    "note": "",
+    "themes": [
+     "talking",
+     "school"
+    ],
+    "g": 1
+   },
+   {
+    "w": "answer",
+    "pos": "noun",
+    "def": "What you say when somebody asks you something.",
+    "ex": "I asked three times before I got an answer.",
+    "say": "AN-sur",
+    "note": "",
+    "themes": [
+     "talking",
+     "school"
+    ],
+    "g": 1
+   },
+   {
+    "w": "news",
+    "pos": "noun",
+    "def": "Something new that people tell each other.",
+    "ex": "Aunt Rosa has good news: the puppies are born!",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 1
+   },
+   {
+    "w": "silence",
+    "pos": "noun",
+    "def": "No sound at all.",
+    "ex": "There was silence under the snow-covered trees.",
+    "say": "SY-lunss",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 1
+   },
+   {
+    "w": "listener",
+    "pos": "noun",
+    "def": "Somebody who pays attention to what others say.",
+    "ex": "A good listener waits until you have finished.",
+    "say": "LISS-un-er",
+    "note": "",
+    "themes": [
+     "listening"
+    ],
+    "g": 1
+   },
+   {
+    "w": "chatty",
+    "pos": "adjective",
+    "def": "Liking to talk a lot.",
+    "ex": "The bus driver is chatty in the morning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "chatterbox",
+    "pos": "noun",
+    "def": "Someone who talks and talks.",
+    "ex": "Lily is quiet at school but a chatterbox at home.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking",
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tattletale",
+    "pos": "noun",
+    "def": "A child who runs to a grown-up to tell on others about small things.",
+    "ex": "Nobody called her a tattletale when she got help for a hurt friend.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nosy",
+    "pos": "adjective",
+    "def": "Too interested in what other people are doing.",
+    "ex": "Our nosy neighbour asked what was in every bag.",
+    "say": "NOH-zee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "argument",
+    "pos": "noun",
+    "def": "Angry talk between people who do not agree.",
+    "ex": "The twins had an argument over the window seat.",
+    "say": "AR-gyoo-munt",
+    "note": "",
+    "themes": [
+     "arguments"
+    ],
+    "g": 1
+   },
+   {
+    "w": "apology",
+    "pos": "noun",
+    "def": "Words that say you are sorry.",
+    "ex": "Sam's apology made me feel better.",
+    "say": "uh-POL-uh-jee",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 1
+   },
+   {
+    "w": "storyteller",
+    "pos": "noun",
+    "def": "Somebody who tells stories to others.",
+    "ex": "The storyteller made the voices of a mouse and a bear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 1
+   },
+   {
+    "w": "broken telephone",
+    "pos": "noun",
+    "def": "A game in which a message is whispered from one person to the next until it comes out funny.",
+    "ex": "In broken telephone, \"blue shoes\" turned into \"glue stews\".",
+    "say": "",
+    "note": "This is the name used in Canada; in the United States the game is called telephone.",
+    "themes": [
+     "games",
+     "listening"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tin can telephone",
+    "pos": "noun",
+    "def": "A toy for talking, made of two cans and a tight string.",
+    "ex": "We talked from tree to tree on a tin can telephone.",
+    "say": "",
+    "note": "The string carries the shaking of your voice from one can to the other.",
+    "themes": [
+     "toys",
+     "listening"
+    ],
+    "g": 1
+   },
+   {
+    "w": "secret",
+    "pos": "noun",
+    "def": "Something that only a few people know.",
+    "ex": "The party is a secret, so do not tell Oma.",
+    "say": "SEE-krit",
+    "note": "",
+    "themes": [
+     "secrets"
+    ],
+    "g": 2
+   },
+   {
+    "w": "password",
+    "pos": "noun",
+    "def": "A secret word that lets you in.",
+    "ex": "The password to our fort was \"pancake\".",
+    "say": "",
+    "note": "",
+    "themes": [
+     "secrets"
+    ],
+    "g": 2
+   },
+   {
+    "w": "compliment",
+    "pos": "noun",
+    "def": "Kind words about a person or something they did.",
+    "ex": "He gave me a compliment about my drawing.",
+    "say": "KOM-pluh-munt",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 2
+   },
+   {
+    "w": "megaphone",
+    "pos": "noun",
+    "def": "A cone that you speak into to make your voice louder.",
+    "ex": "The coach shouted \"Row!\" through a megaphone.",
+    "say": "MEG-uh-fohn",
+    "note": "",
+    "themes": [
+     "machines"
+    ],
+    "g": 2
+   },
+   {
+    "w": "dad joke",
+    "pos": "noun",
+    "def": "A silly joke that makes everybody groan.",
+    "ex": "\"Hi, Hungry, I'm Dad\" is an old dad joke.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "conversation",
+    "pos": "noun",
+    "def": "A talk in which people take turns speaking and listening.",
+    "ex": "Our conversation went from hockey to whales.",
+    "say": "kon-ver-SAY-shun",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "discussion",
+    "pos": "noun",
+    "def": "A talk about one subject, to share ideas or decide something.",
+    "ex": "After a short discussion, we chose the red tent.",
+    "say": "dis-KUSH-un",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gossip",
+    "pos": "noun",
+    "def": "Talk about other people's private lives.",
+    "ex": "The story about the new teacher was only gossip.",
+    "say": "GOSS-ip",
+    "note": "In Old English a godsibb was a godparent. Later the word meant a close friend, and then a person who chatters.",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rumour",
+    "pos": "noun",
+    "def": "A story that goes from person to person, though nobody knows if it is true.",
+    "ex": "A rumour went around that school would close early.",
+    "say": "ROO-mer",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "blabbermouth",
+    "pos": "noun",
+    "def": "A person who cannot keep a secret.",
+    "ex": "Do not tell Theo about the gift; he is a blabbermouth.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "secrets"
+    ],
+    "g": 3
+   },
+   {
+    "w": "windbag",
+    "pos": "noun",
+    "def": "A person who talks too much and says little.",
+    "ex": "The windbag at the head table spoke for an hour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "busybody",
+    "pos": "noun",
+    "def": "Somebody who meddles (gets into other people's affairs).",
+    "ex": "A busybody told Mom how to park her own car.",
+    "say": "BIZ-ee-bod-ee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "eavesdropper",
+    "pos": "noun",
+    "def": "A person who secretly listens to other people talking.",
+    "ex": "The eavesdropper behind the curtain sneezed.",
+    "say": "EEVZ-drop-er",
+    "note": "At first it was somebody who stood under the eaves (the edge of the roof) of a house to listen.",
+    "themes": [
+     "people",
+     "listening"
+    ],
+    "g": 4
+   },
+   {
+    "w": "punchline",
+    "pos": "noun",
+    "def": "The last words of a joke, the part that makes you laugh.",
+    "ex": "Uncle Joe laughed so hard that he forgot the punchline.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "wisecrack",
+    "pos": "noun",
+    "def": "A quick, cheeky joke about what is going on.",
+    "ex": "Her wisecrack about the burnt toast made even the cook smile.",
+    "say": "WYZE-krak",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "comeback",
+    "pos": "noun",
+    "def": "A quick, clever answer to teasing.",
+    "ex": "I thought of a perfect comeback an hour too late.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "in-joke",
+    "pos": "noun",
+    "def": "A joke that only a small group understands.",
+    "ex": "\"Beware of the soup\" is an in-joke from our camping trip.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pep talk",
+    "pos": "noun",
+    "def": "A short talk that gives people courage before they do something.",
+    "ex": "The coach gave a pep talk before the final game.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "speeches"
+    ],
+    "g": 3
+   },
+   {
+    "w": "backchat",
+    "pos": "noun",
+    "def": "Rude answers to somebody in charge.",
+    "ex": "\"No backchat, please,\" said Nani, and I put on my boots.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "talkative",
+    "pos": "adjective",
+    "def": "Fond of talking.",
+    "ex": "The more talkative parrot lives at the pet shop.",
+    "say": "TAWK-uh-tiv",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "soft-spoken",
+    "pos": "adjective",
+    "def": "Having a gentle, quiet voice.",
+    "ex": "Our soft-spoken librarian never needs to shout.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "speechless",
+    "pos": "adjective",
+    "def": "So surprised that you cannot say a word.",
+    "ex": "The northern lights left us speechless.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "silence",
+     "feelings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tongue-tied",
+    "pos": "adjective",
+    "def": "Too shy or nervous to find words.",
+    "ex": "He was tongue-tied when he met the famous goalie.",
+    "say": "TUNG-tyed",
+    "note": "",
+    "themes": [
+     "silence",
+     "feelings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mum",
+    "pos": "adjective",
+    "def": "Not saying anything; keeping a secret.",
+    "ex": "Keep mum about the cake until six o'clock.",
+    "say": "",
+    "note": "The word copies the sound of closed lips, as mumble does.",
+    "themes": [
+     "silence",
+     "secrets"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hush-hush",
+    "pos": "adjective",
+    "def": "Very secret.",
+    "ex": "The plan for the class play was all hush-hush.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "secrets"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stillness",
+    "pos": "noun",
+    "def": "Calm, with no noise and nothing moving.",
+    "ex": "A loon called across the stillness of the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 3
+   },
+   {
+    "w": "soundproof",
+    "pos": "adjective",
+    "def": "Made so that no sound can get through.",
+    "ex": "My sister drums in a soundproof room, luckily.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sound",
+     "buildings"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moment of silence",
+    "pos": "noun",
+    "def": "A short time when people stand quietly to remember somebody.",
+    "ex": "On Remembrance Day we keep a moment of silence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lull",
+    "pos": "noun",
+    "def": "A short quiet time in the middle of noise or action.",
+    "ex": "During a lull in the storm we ran to the barn.",
+    "say": "LUL",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 4
+   },
+   {
+    "w": "earshot",
+    "pos": "noun",
+    "def": "The distance at which you can still hear something.",
+    "ex": "Stay within earshot so that you hear me call.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "listening"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sign language",
+    "pos": "noun",
+    "def": "A full language made with the hands, face and body instead of the voice.",
+    "ex": "Noor and her deaf cousin chat in sign language across the noisy gym.",
+    "say": "",
+    "note": "There are many sign languages, and each has its own words and grammar (rules for making sentences).",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "lip-reading",
+    "pos": "noun",
+    "def": "Understanding speech by watching a person's mouth move.",
+    "ex": "Face me when you speak, because I use lip-reading.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "listening"
+    ],
+    "g": 4
+   },
+   {
+    "w": "interpreter",
+    "pos": "noun",
+    "def": "A person who turns speech into another language, or into sign language, as people talk.",
+    "ex": "The interpreter stood beside the mayor and signed every word.",
+    "say": "in-TER-prih-ter",
+    "note": "",
+    "themes": [
+     "jobs"
+    ],
+    "g": 4
+   },
+   {
+    "w": "town crier",
+    "pos": "noun",
+    "def": "A person who walked the streets shouting out the news.",
+    "ex": "The town crier rang his bell and everyone came out to hear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "jobs",
+     "history"
+    ],
+    "g": 2
+   },
+   {
+    "w": "oyez",
+    "pos": "interjection",
+    "def": "An old call that means \"listen!\", shouted before important news is read out.",
+    "ex": "The clerk cried \"Oyez!\" three times, and the crowd went still.",
+    "say": "oh-YAY",
+    "note": "From an old French word for hear. It is usually called three times.",
+    "themes": [
+     "history",
+     "listening"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pledge",
+    "pos": "noun",
+    "def": "A serious promise, often made in front of others.",
+    "ex": "Our class made a pledge to pick up litter.",
+    "say": "PLEJ",
+    "note": "",
+    "themes": [
+     "promises"
+    ],
+    "g": 4
+   },
+   {
+    "w": "oath",
+    "pos": "noun",
+    "def": "A very serious promise to tell the truth or do your duty.",
+    "ex": "The new judge put up her hand and took an oath.",
+    "say": "OHTH",
+    "note": "",
+    "themes": [
+     "promises",
+     "law"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pact",
+    "pos": "noun",
+    "def": "An agreement in which each side promises something.",
+    "ex": "The sisters made a pact never to read each other's diaries.",
+    "say": "PAKT",
+    "note": "",
+    "themes": [
+     "promises"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tiff",
+    "pos": "noun",
+    "def": "A small quarrel that is soon over.",
+    "ex": "They had a tiff over the map, then shared a muffin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "arguments"
+    ],
+    "g": 4
+   },
+   {
+    "w": "squabble",
+    "pos": "noun",
+    "def": "A small, noisy quarrel about something that does not matter much.",
+    "ex": "A squabble broke out over the last cookie.",
+    "say": "SKWOB-ul",
+    "note": "",
+    "themes": [
+     "arguments"
+    ],
+    "g": 1
+   },
+   {
+    "w": "quarrelsome",
+    "pos": "adjective",
+    "def": "Always ready to argue.",
+    "ex": "Two quarrelsome geese would not share the pond.",
+    "say": "KWOR-ul-sum",
+    "note": "",
+    "themes": [
+     "arguments",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "speech",
+    "pos": "noun",
+    "def": "A talk given to many people.",
+    "ex": "The bride's brother gave a funny speech.",
+    "say": "SPEECH",
+    "note": "",
+    "themes": [
+     "speeches"
+    ],
+    "g": 4
+   },
+   {
+    "w": "debate",
+    "pos": "noun",
+    "def": "A talk with rules, in which two sides argue for and against an idea.",
+    "ex": "Our debate was about longer recess.",
+    "say": "dih-BAYT",
+    "note": "",
+    "themes": [
+     "speeches",
+     "arguments"
+    ],
+    "g": 5
+   },
+   {
+    "w": "small talk",
+    "pos": "noun",
+    "def": "Polite chat about easy things such as the weather.",
+    "ex": "We made small talk while we waited for the ferry.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "heart-to-heart",
+    "pos": "noun",
+    "def": "An honest talk about feelings.",
+    "ex": "After a heart-to-heart with his dad, Eli slept well.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "icebreaker",
+    "pos": "noun",
+    "def": "A game or question that helps strangers start to talk.",
+    "ex": "As an icebreaker, each of us named a favourite soup.",
+    "say": "",
+    "note": "It is also the name of a strong ship that breaks a path through ice.",
+    "themes": [
+     "talking"
+    ],
+    "g": 4
+   },
+   {
+    "w": "anecdote",
+    "pos": "noun",
+    "def": "A short, true story about something that happened.",
+    "ex": "She told an anecdote about a moose in the driveway.",
+    "say": "AN-ik-doht",
+    "note": "From a Greek word for things not published.",
+    "themes": [
+     "stories"
+    ],
+    "g": 4
+   },
+   {
+    "w": "heckler",
+    "pos": "noun",
+    "def": "Somebody who shouts at a speaker or performer to bother them.",
+    "ex": "The comedian answered the heckler with a joke.",
+    "say": "HEK-ler",
+    "note": "",
+    "themes": [
+     "people",
+     "speeches"
+    ],
+    "g": 5
+   },
+   {
+    "w": "soapbox",
+    "pos": "noun",
+    "def": "Something to stand on when giving a speech outdoors; also, a place to tell everyone your opinions.",
+    "ex": "He climbed on his soapbox again and talked about potholes.",
+    "say": "",
+    "note": "Speakers once stood on wooden boxes made for carrying soap.",
+    "themes": [
+     "speeches",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "whispering gallery",
+    "pos": "noun",
+    "def": "A round room or dome where a whisper on one side can be heard on the other.",
+    "ex": "In the whispering gallery I heard my friend from far across the room.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings",
+     "listening"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "spokesperson",
+    "pos": "noun",
+    "def": "A person who speaks for a group or a company.",
+    "ex": "A spokesperson for the zoo said that the panda was well.",
+    "say": "SPOHKS-per-sun",
+    "note": "",
+    "themes": [
+     "jobs",
+     "speeches"
+    ],
+    "g": 5
+   },
+   {
+    "w": "open secret",
+    "pos": "noun",
+    "def": "Something that is supposed to be secret but that everybody knows.",
+    "ex": "It was an open secret that the ghost was Mr. Tremblay.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "secrets"
+    ],
+    "g": 5
+   },
+   {
+    "w": "banter",
+    "pos": "noun",
+    "def": "Quick, friendly teasing back and forth.",
+    "ex": "The banter in the locker room stopped when the coach came in.",
+    "say": "BAN-ter",
+    "note": "",
+    "themes": [
+     "jokes",
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "silver-tongued",
+    "pos": "adjective",
+    "def": "Able to charm or persuade people by speaking well.",
+    "ex": "The silver-tongued seller had three buyers for one old bicycle.",
+    "say": "SIL-ver-tungd",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "outspoken",
+    "pos": "adjective",
+    "def": "Saying what you think, even if others do not like it.",
+    "ex": "She was outspoken about saving the old theatre.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "long-winded",
+    "pos": "adjective",
+    "def": "Taking far too many words to say something.",
+    "ex": "The long-winded guide was still at the front door at noon.",
+    "say": "long-WIN-did",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "taciturn",
+    "pos": "adjective",
+    "def": "Saying very little; quiet by habit.",
+    "ex": "The taciturn fisherman nodded, and that was his answer.",
+    "say": "TASS-ih-turn",
+    "note": "",
+    "themes": [
+     "silence",
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "garrulous",
+    "pos": "adjective",
+    "def": "Talking a great deal, often about small things.",
+    "ex": "A garrulous passenger told us about all nine of his cats.",
+    "say": "GAIR-uh-lus",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "loquacious",
+    "pos": "adjective",
+    "def": "Very fond of talking.",
+    "ex": "My loquacious aunt can fill a whole train ride.",
+    "say": "loh-KWAY-shus",
+    "note": "From the Latin loqui, to speak.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "eloquent",
+    "pos": "adjective",
+    "def": "Able to use words beautifully and make people care.",
+    "ex": "Her eloquent plea saved the wetland.",
+    "say": "EL-uh-kwunt",
+    "note": "",
+    "themes": [
+     "speeches"
+    ],
+    "g": 6
+   },
+   {
+    "w": "orator",
+    "pos": "noun",
+    "def": "A person who is good at making speeches.",
+    "ex": "The orator held the whole square silent for an hour.",
+    "say": "OR-uh-tur",
+    "note": "",
+    "themes": [
+     "speeches",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "elocution",
+    "pos": "noun",
+    "def": "The skill of speaking clearly in front of people.",
+    "ex": "In elocution class they said tongue twisters with a pencil between their teeth.",
+    "say": "el-uh-KYOO-shun",
+    "note": "",
+    "themes": [
+     "speeches"
+    ],
+    "g": 6
+   },
+   {
+    "w": "monotone",
+    "pos": "noun",
+    "def": "A voice that stays on one note, with no ups and downs.",
+    "ex": "The robot read the poem in a monotone.",
+    "say": "MON-uh-tohn",
+    "note": "",
+    "themes": [
+     "speeches"
+    ],
+    "g": 6
+   },
+   {
+    "w": "confidant",
+    "pos": "noun",
+    "def": "A person you trust with your secrets.",
+    "ex": "His older cousin was his confidant all through high school.",
+    "say": "KON-fih-dahnt",
+    "note": "A woman is sometimes called a confidante.",
+    "themes": [
+     "people",
+     "secrets"
+    ],
+    "g": 6
+   },
+   {
+    "w": "curt",
+    "pos": "adjective",
+    "def": "So short that it seems rude.",
+    "ex": "I got a curt \"No\" and a closed door.",
+    "say": "KURT",
+    "note": "From Latin curtus, cut short.",
+    "themes": [
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "laconic",
+    "pos": "adjective",
+    "def": "Using very few words.",
+    "ex": "The captain's laconic report was \"Lost. Found. Home.\"",
+    "say": "luh-KON-ik",
+    "note": "From Laconia, home of the ancient Spartans, who were known for short replies.",
+    "themes": [
+     "silence",
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cryptic",
+    "pos": "adjective",
+    "def": "Having a hidden or puzzling meaning.",
+    "ex": "The note said only one cryptic thing: \"Ask the clock.\"",
+    "say": "KRIP-tik",
+    "note": "From a Greek word for hidden.",
+    "themes": [
+     "secrets"
+    ],
+    "g": 6
+   },
+   {
+    "w": "droll",
+    "pos": "adjective",
+    "def": "Funny in a quiet, odd way.",
+    "ex": "Her droll remarks about the turnips made the whole table laugh.",
+    "say": "DROHL",
+    "note": "",
+    "themes": [
+     "jokes"
+    ],
+    "g": 6
+   },
+   {
+    "w": "deadpan",
+    "pos": "adjective",
+    "def": "Saying something funny with a serious face.",
+    "ex": "His deadpan answer fooled us for a whole minute.",
+    "say": "DED-pan",
+    "note": "Pan is an old slang word for face.",
+    "themes": [
+     "jokes"
+    ],
+    "g": 6
+   },
+   {
+    "w": "party line",
+    "pos": "noun",
+    "def": "One telephone line shared by several homes, so that neighbours could listen in.",
+    "ex": "On the farm's party line, everyone knew about the wedding before the bride's aunt did.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "history",
+     "listening"
+    ],
+    "g": 6
+   },
+   {
+    "w": "dead air",
+    "pos": "noun",
+    "def": "A silence on radio or television when somebody should be speaking.",
+    "ex": "The host lost his notes, and there were ten seconds of dead air.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hearsay",
+    "pos": "noun",
+    "def": "Something you heard from others and cannot prove.",
+    "ex": "The judge would not listen to hearsay.",
+    "say": "HEER-say",
+    "note": "",
+    "themes": [
+     "law",
+     "listening"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tirade",
+    "pos": "noun",
+    "def": "A long, angry speech.",
+    "ex": "His tirade about parking lasted longer than the drive.",
+    "say": "TY-rayd",
+    "note": "",
+    "themes": [
+     "speeches",
+     "arguments"
+    ],
+    "g": 7
+   },
+   {
+    "w": "soliloquy",
+    "pos": "noun",
+    "def": "A speech in which a character alone on stage tells us what he or she is thinking.",
+    "ex": "In her soliloquy the queen admits that she is afraid.",
+    "say": "suh-LIL-uh-kwee",
+    "note": "From Latin for alone and speak.",
+    "themes": [
+     "speeches",
+     "theatre"
+    ],
+    "g": 7
+   },
+   {
+    "w": "repartee",
+    "pos": "noun",
+    "def": "Fast, witty talk in which each answer tops the last.",
+    "ex": "The two hosts are known for their repartee.",
+    "say": "rep-ar-TEE",
+    "note": "From French repartir, to answer back.",
+    "themes": [
+     "jokes",
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "raconteur",
+    "pos": "noun",
+    "def": "A person who tells stories very well.",
+    "ex": "The old pilot was a raconteur who could make a flat tire exciting.",
+    "say": "rak-on-TUR",
+    "note": "From French.",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 7
+   },
+   {
+    "w": "eulogy",
+    "pos": "noun",
+    "def": "A speech that praises someone who has died.",
+    "ex": "His granddaughter's eulogy made people cry and laugh.",
+    "say": "YOO-luh-jee",
+    "note": "From Greek for speaking well.",
+    "themes": [
+     "speeches"
+    ],
+    "g": 7
+   },
+   {
+    "w": "reticent",
+    "pos": "adjective",
+    "def": "Not willing to say much about what you think or feel.",
+    "ex": "She was reticent about her medal until we asked twice.",
+    "say": "RET-ih-sunt",
+    "note": "From Latin for keeping silent.",
+    "themes": [
+     "silence",
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "succinct",
+    "pos": "adjective",
+    "def": "Said clearly in few words.",
+    "ex": "Keep your report succinct: one page will do.",
+    "say": "suk-SINKT",
+    "note": "",
+    "themes": [
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Hansard",
+    "pos": "noun",
+    "def": "The printed record of what is said in a parliament (the group of people elected to make laws).",
+    "ex": "You can look up the minister's exact words in Hansard.",
+    "say": "HAN-sard",
+    "note": "Named after Thomas Curson Hansard, a London printer. Canada and other Commonwealth countries use the name too.",
+    "themes": [
+     "government"
+    ],
+    "g": 7
+   },
+   {
+    "w": "interlocutor",
+    "pos": "noun",
+    "def": "A person who takes part in a conversation.",
+    "ex": "He looked past his interlocutor to the clock on the wall.",
+    "say": "in-ter-LOK-yuh-ter",
+    "note": "From Latin for speak between.",
+    "themes": [
+     "people",
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tacit",
+    "pos": "adjective",
+    "def": "Understood by everyone without being said.",
+    "ex": "We had a tacit agreement never to mention the broken vase.",
+    "say": "TASS-it",
+    "note": "From the Latin for silent.",
+    "themes": [
+     "silence"
+    ],
+    "g": 8
+   },
+   {
+    "w": "ineffable",
+    "pos": "adjective",
+    "def": "Too great or strange to be put into words.",
+    "ex": "She felt an ineffable joy as the plane rose over the mountains.",
+    "say": "in-EF-uh-bul",
+    "note": "",
+    "themes": [
+     "silence"
+    ],
+    "g": 8
+   },
+   {
+    "w": "prolix",
+    "pos": "adjective",
+    "def": "Long and tedious, with too many words.",
+    "ex": "The prolix instructions came to thirty pages for one shelf.",
+    "say": "PROH-liks",
+    "note": "From a Latin word for stretched out.",
+    "themes": [
+     "talking"
+    ],
+    "g": 8
+   },
+   {
+    "w": "polemic",
+    "pos": "noun",
+    "def": "A strong attack, in speech or writing, on an opinion or belief.",
+    "ex": "Her polemic against the new highway filled half the newspaper.",
+    "say": "puh-LEM-ik",
+    "note": "From the Greek for war.",
+    "themes": [
+     "arguments",
+     "speeches"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Chatham House Rule",
+    "pos": "noun",
+    "def": "A rule for meetings: you may repeat what was said, but not who said it.",
+    "ex": "The editors spoke freely under the Chatham House Rule.",
+    "say": "CHAT-um",
+    "note": "Named after a house in London, the home of an institute for world affairs.",
+    "themes": [
+     "secrets"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "bibble-babble",
+    "pos": "noun",
+    "def": "Silly talk that means nothing.",
+    "ex": "The baby's bibble-babble made us all laugh.",
+    "say": "BIB-ul BAB-ul",
+    "note": "Shakespeare used this word.",
+    "themes": [
+     "talking",
+     "old words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "prattlebox",
+    "pos": "noun",
+    "def": "An old word for a chatterbox.",
+    "ex": "That prattlebox talked through the whole puppet show.",
+    "say": "PRAT-ul-boks",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 2
+   },
+   {
+    "w": "whisht",
+    "pos": "interjection",
+    "def": "Be quiet! A word used in Scotland and Ireland.",
+    "ex": "\"Whisht!\" said Granny. \"I hear a fox.\"",
+    "say": "WISHT",
+    "note": "",
+    "themes": [
+     "silence",
+     "Scottish"
+    ],
+    "g": 2
+   },
+   {
+    "w": "clype",
+    "pos": "noun",
+    "def": "A Scottish word for a tattletale.",
+    "ex": "Nobody wanted to be the clype, so nobody said who ate the pie.",
+    "say": "KLYPE",
+    "note": "",
+    "themes": [
+     "people",
+     "Scottish"
+    ],
+    "g": 3
+   },
+   {
+    "w": "natter",
+    "pos": "noun",
+    "def": "A long chat about nothing special.",
+    "ex": "Mum and Mrs. Singh had a natter over the fence.",
+    "say": "NAT-er",
+    "note": "From the north of England.",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mardle",
+    "pos": "noun",
+    "def": "A friendly chat, in the English counties of Norfolk and Suffolk.",
+    "ex": "They leaned on the farm gate and had a mardle.",
+    "say": "MAR-dul",
+    "note": "",
+    "themes": [
+     "talking",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chinwag",
+    "pos": "noun",
+    "def": "A long, cheerful chat.",
+    "ex": "Come in for tea and a chinwag.",
+    "say": "CHIN-wag",
+    "note": "Your chin wags up and down when you talk.",
+    "themes": [
+     "talking"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coze",
+    "pos": "noun",
+    "def": "A cosy, friendly talk.",
+    "ex": "The cousins sat by the stove for a coze.",
+    "say": "KOHZ",
+    "note": "",
+    "themes": [
+     "talking",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "hist",
+    "pos": "interjection",
+    "def": "An old call for quiet, so that everyone can listen.",
+    "ex": "\"Hist! Someone is on the stairs.\"",
+    "say": "HIST",
+    "note": "",
+    "themes": [
+     "silence",
+     "listening",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "mim",
+    "pos": "adjective",
+    "def": "Quiet in a prim (very neat and proper) way.",
+    "ex": "She sat as mim as a mouse in her best dress.",
+    "say": "MIM",
+    "note": "",
+    "themes": [
+     "silence",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jokesmith",
+    "pos": "noun",
+    "def": "A person who makes up jokes.",
+    "ex": "The show needs a jokesmith who can write ten jokes a day.",
+    "say": "JOHK-smith",
+    "note": "A smith makes things, as a blacksmith does.",
+    "themes": [
+     "jokes",
+     "jobs"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jape",
+    "pos": "noun",
+    "def": "A joke or a playful trick.",
+    "ex": "Putting a hat on the snow fort was a harmless jape.",
+    "say": "JAYP",
+    "note": "",
+    "themes": [
+     "jokes",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wag",
+    "pos": "noun",
+    "def": "A person who is always making jokes.",
+    "ex": "Some wag had put sunglasses on the statue.",
+    "say": "WAG",
+    "note": "",
+    "themes": [
+     "jokes",
+     "people",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quidnunc",
+    "pos": "noun",
+    "def": "A person who always wants to know the latest gossip.",
+    "ex": "The village quidnunc met every bus to hear the news.",
+    "say": "KWID-nunk",
+    "note": "From Latin quid nunc, what now?",
+    "themes": [
+     "people",
+     "Latin"
+    ],
+    "g": 4
+   },
+   {
+    "w": "mumblenews",
+    "pos": "noun",
+    "def": "A person who carries tales about others.",
+    "ex": "A mumblenews had told the baker, and the baker told everyone.",
+    "say": "MUM-bul-nyooz",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tongue-pad",
+    "pos": "noun",
+    "def": "An old word for somebody who never stops talking.",
+    "ex": "The barber was a tongue-pad, but he cut hair well.",
+    "say": "TUNG-pad",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "agelast",
+    "pos": "noun",
+    "def": "A person who never laughs.",
+    "ex": "We tried our best joke on the agelast, and he only blinked.",
+    "say": "AJ-uh-last",
+    "note": "From a Greek word for not laughing.",
+    "themes": [
+     "jokes",
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "griot",
+    "pos": "noun",
+    "def": "In West Africa, a storyteller, singer and musician who keeps the history of a people in memory.",
+    "ex": "The griot sang the names of the family's ancestors.",
+    "say": "GREE-oh",
+    "note": "",
+    "themes": [
+     "people",
+     "stories",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "seanchaí",
+    "pos": "noun",
+    "def": "In Ireland, a storyteller who knows the old tales and histories by heart.",
+    "ex": "The seanchaí began, and nobody moved until the fire was low.",
+    "say": "SHAN-uh-kee",
+    "note": "An Irish word.",
+    "themes": [
+     "people",
+     "stories",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "adda",
+    "pos": "noun",
+    "def": "In Bengal (Bangladesh and part of India), a long, easy chat among friends.",
+    "ex": "Their adda at the tea stall lasted until dark.",
+    "say": "UD-dah",
+    "note": "From Bengali.",
+    "themes": [
+     "talking",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "craic",
+    "pos": "noun",
+    "def": "Fun and good talk with friends, in Ireland.",
+    "ex": "The music was fine, but the craic was better.",
+    "say": "KRAK",
+    "note": "",
+    "themes": [
+     "talking",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "furphy",
+    "pos": "noun",
+    "def": "In Australia, a rumour or tall story that is not true.",
+    "ex": "The tale of a crocodile in the pool was a furphy.",
+    "say": "FUR-fee",
+    "note": "From the name Furphy. The Furphy company made water carts, and soldiers in the First World War are said to have swapped rumours around them.",
+    "themes": [
+     "talking",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Philogelos",
+    "pos": "noun",
+    "def": "The oldest book of jokes that we still have, written in Greek in ancient times.",
+    "ex": "Some jokes in the Philogelos still get a laugh.",
+    "say": "fil-OJ-uh-loss",
+    "note": "The name means love of laughter.",
+    "themes": [
+     "jokes",
+     "history",
+     "books"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Joe Miller",
+    "pos": "noun",
+    "def": "A stale old joke that everyone has heard.",
+    "ex": "Grandpa told a Joe Miller, and we all said the ending with him.",
+    "say": "",
+    "note": "Named after an English actor. A popular joke book was given his name after he died.",
+    "themes": [
+     "jokes",
+     "names"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gelotology",
+    "pos": "noun",
+    "def": "The study of laughter.",
+    "ex": "In gelotology, being tickled can be part of your work.",
+    "say": "jel-uh-TOL-uh-jee",
+    "note": "From Greek gelos, laughter.",
+    "themes": [
+     "jokes",
+     "science"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fratch",
+    "pos": "noun",
+    "def": "A quarrel, in the north of England.",
+    "ex": "There was a fratch about whose turn it was to wash up.",
+    "say": "FRACH",
+    "note": "",
+    "themes": [
+     "arguments",
+     "old words"
+    ],
+    "g": 4
+   },
+   {
+    "w": "breedbate",
+    "pos": "noun",
+    "def": "A person who likes to start quarrels.",
+    "ex": "The breedbate told each brother what the other had said.",
+    "say": "BREED-bayt",
+    "note": "Bate is an old word for quarrelling. Shakespeare used breed-bate.",
+    "themes": [
+     "arguments",
+     "people",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "mumchance",
+    "pos": "adjective",
+    "def": "Silent, as if you had no tongue.",
+    "ex": "He stood mumchance while his mother waited for an answer.",
+    "say": "MUM-chanss",
+    "note": "It was also a card game, played in silence.",
+    "themes": [
+     "silence",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shtum",
+    "pos": "adjective",
+    "def": "Silent about something; saying nothing.",
+    "ex": "Stay shtum until the birthday girl comes in.",
+    "say": "SHTUUM",
+    "note": "From Yiddish.",
+    "themes": [
+     "silence",
+     "secrets"
+    ],
+    "g": 5
+   },
+   {
+    "w": "susurrus",
+    "pos": "noun",
+    "def": "A soft whispering or rustling sound.",
+    "ex": "A susurrus ran through the crowd as the curtain moved.",
+    "say": "soo-SUR-us",
+    "note": "From the Latin word for a whisper.",
+    "themes": [
+     "sound",
+     "Latin"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sialoquent",
+    "pos": "adjective",
+    "def": "Spraying spit when you speak.",
+    "ex": "Bring an umbrella if you sit near the sialoquent professor.",
+    "say": "sy-AL-uh-kwunt",
+    "note": "From a Greek word for spit.",
+    "themes": [
+     "talking"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pauciloquent",
+    "pos": "adjective",
+    "def": "Using few words.",
+    "ex": "The pauciloquent guard said \"Left\" and pointed.",
+    "say": "paw-SIL-uh-kwunt",
+    "note": "From Latin for few and speaking.",
+    "themes": [
+     "silence",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "breviloquence",
+    "pos": "noun",
+    "def": "The art of speaking briefly and to the point.",
+    "ex": "The crowd in the rain was glad of the mayor's breviloquence.",
+    "say": "breh-VIL-uh-kwenss",
+    "note": "From Latin for brief and speaking.",
+    "themes": [
+     "speeches",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "suaviloquence",
+    "pos": "noun",
+    "def": "A sweet and pleasant way of speaking.",
+    "ex": "Her suaviloquence calmed even the angriest customers.",
+    "say": "swah-VIL-uh-kwenss",
+    "note": "From Latin.",
+    "themes": [
+     "talking",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "veriloquent",
+    "pos": "adjective",
+    "def": "Speaking the truth.",
+    "ex": "Small children can be painfully veriloquent about your haircut.",
+    "say": "veh-RIL-uh-kwunt",
+    "note": "From Latin for true and speaking.",
+    "themes": [
+     "talking",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "oratiuncle",
+    "pos": "noun",
+    "def": "A tiny speech.",
+    "ex": "Her oratiuncle was four words long: \"Thank you. Let's eat.\"",
+    "say": "or-ay-shee-UNK-ul",
+    "note": "From a Latin word for a little speech.",
+    "themes": [
+     "speeches",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jobation",
+    "pos": "noun",
+    "def": "A long, boring scolding.",
+    "ex": "We sat through a jobation about muddy boots.",
+    "say": "joh-BAY-shun",
+    "note": "Perhaps from Job, the name of a man in the Bible.",
+    "themes": [
+     "speeches",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "galimatias",
+    "pos": "noun",
+    "def": "Mixed-up talk that makes no sense.",
+    "ex": "The translated menu was pure galimatias.",
+    "say": "gal-ih-MAY-shee-us",
+    "note": "From French.",
+    "themes": [
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "causeuse",
+    "pos": "noun",
+    "def": "A small sofa made for two people to sit and talk.",
+    "ex": "They sat on the causeuse and planned the whole summer.",
+    "say": "koh-ZUZ",
+    "note": "From French causer, to talk.",
+    "themes": [
+     "home",
+     "talking"
+    ],
+    "g": 6
+   },
+   {
+    "w": "earwig",
+    "pos": "noun",
+    "def": "An old word for a person who whispers in someone's ear to win favours; also, a small insect.",
+    "ex": "The king's earwig told him what he wanted to hear.",
+    "say": "EER-wig",
+    "note": "It was an old belief that the insect crept into people's ears.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 6
+   },
+   {
+    "w": "otacousticon",
+    "pos": "noun",
+    "def": "An old name for an ear trumpet, a horn held to the ear to hear better.",
+    "ex": "The old admiral lifted his otacousticon and asked me to begin again.",
+    "say": "oh-tuh-KOO-stih-kon",
+    "note": "From Greek words for ear and hearing.",
+    "themes": [
+     "listening",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "stentor",
+    "pos": "noun",
+    "def": "A person with a very loud voice.",
+    "ex": "We need a stentor to call the children in from the far field.",
+    "say": "STEN-tor",
+    "note": "In an old Greek poem, the Iliad, Stentor was a herald (a man who calls out messages) with a mighty voice.",
+    "themes": [
+     "people",
+     "myths"
+    ],
+    "g": 6
+   },
+   {
+    "w": "silentiary",
+    "pos": "noun",
+    "def": "An officer whose work was to keep silence at a royal court.",
+    "ex": "One look from the silentiary ended the giggling.",
+    "say": "sy-LEN-shee-air-ee",
+    "note": "The emperor's palace in Constantinople (now Istanbul) had officers with this title.",
+    "themes": [
+     "silence",
+     "jobs",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "locutory",
+    "pos": "noun",
+    "def": "A room in a monastery (a house where monks live) where talking was allowed.",
+    "ex": "The monks saved their news for the locutory.",
+    "say": "LOK-yuh-tor-ee",
+    "note": "From the Latin for speak.",
+    "themes": [
+     "buildings",
+     "talking"
+    ],
+    "g": 7
+   },
+   {
+    "w": "anechoic",
+    "pos": "adjective",
+    "def": "Without any echo.",
+    "ex": "In the anechoic room my own voice sounded strange.",
+    "say": "an-ek-OH-ik",
+    "note": "From Greek parts that mean not and echo.",
+    "themes": [
+     "silence",
+     "science"
+    ],
+    "g": 7
+   },
+   {
+    "w": "conticent",
+    "pos": "adjective",
+    "def": "Silent, said of people sitting together without a word.",
+    "ex": "The guests sat conticent around the cold soup.",
+    "say": "KON-tih-sunt",
+    "note": "From a Latin word for being silent.",
+    "themes": [
+     "silence",
+     "Latin"
+    ],
+    "g": 6
+   },
+   {
+    "w": "mussitation",
+    "pos": "noun",
+    "def": "Low mumbling, or moving the lips without a sound.",
+    "ex": "From his mussitation I guessed that he was counting.",
+    "say": "mus-ih-TAY-shun",
+    "note": "From Latin.",
+    "themes": [
+     "silence",
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "velitation",
+    "pos": "noun",
+    "def": "A small fight, often one in words.",
+    "ex": "Their velitation over commas was good practice for the real debate.",
+    "say": "vel-ih-TAY-shun",
+    "note": "From the Latin name for soldiers who carried light weapons.",
+    "themes": [
+     "arguments",
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "logomachy",
+    "pos": "noun",
+    "def": "A quarrel about words.",
+    "ex": "It was a logomachy over what \"soon\" means.",
+    "say": "loh-GOM-uh-kee",
+    "note": "From Greek for word and fight.",
+    "themes": [
+     "arguments"
+    ],
+    "g": 8
+   },
+   {
+    "w": "gasconade",
+    "pos": "noun",
+    "def": "Loud boasting.",
+    "ex": "His gasconade ended when the canoe tipped over.",
+    "say": "gas-kuh-NAYD",
+    "note": "From Gascony in France, whose people had a name for boasting in old stories.",
+    "themes": [
+     "speeches",
+     "names"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rodomontade",
+    "pos": "noun",
+    "def": "Vain, blustering boasts.",
+    "ex": "Under all the rodomontade was a nervous young man.",
+    "say": "rod-uh-mon-TAYD",
+    "note": "From Rodomonte, a boastful character in old Italian poems.",
+    "themes": [
+     "speeches",
+     "names"
+    ],
+    "g": 8
+   },
+   {
+    "w": "badinage",
+    "pos": "noun",
+    "def": "Light, playful joking between people.",
+    "ex": "The badinage at the card table never turned unkind.",
+    "say": "bad-ih-NAHZH",
+    "note": "From French badiner, to joke.",
+    "themes": [
+     "jokes",
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "persiflage",
+    "pos": "noun",
+    "def": "Light, teasing talk that takes nothing seriously.",
+    "ex": "Behind his persiflage he was truly worried.",
+    "say": "PUR-sih-flahzh",
+    "note": "From French; part of it comes from siffler, to whistle.",
+    "themes": [
+     "jokes",
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "confabulation",
+    "pos": "noun",
+    "def": "An easy, friendly conversation; also, in medicine, a false memory that a person truly believes.",
+    "ex": "After a short confabulation in the hallway, they agreed to share a cab.",
+    "say": "kun-fab-yuh-LAY-shun",
+    "note": "From Latin. Its short form is confab.",
+    "themes": [
+     "talking",
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "conversazione",
+    "pos": "noun",
+    "def": "An evening party for talk about art, books or science.",
+    "ex": "At the conversazione a botanist argued happily with a poet.",
+    "say": "kon-ver-sat-see-OH-nee",
+    "note": "Italian for conversation.",
+    "themes": [
+     "talking",
+     "parties"
+    ],
+    "g": 8
+   },
+   {
+    "w": "pourparler",
+    "pos": "noun",
+    "def": "An informal talk before the real negotiations (talks to reach an agreement) begin.",
+    "ex": "A quiet pourparler in the garden prepared the treaty.",
+    "say": "poor-par-LAY",
+    "note": "From French.",
+    "themes": [
+     "talking",
+     "government"
+    ],
+    "g": 9
+   },
+   {
+    "w": "obmutescence",
+    "pos": "noun",
+    "def": "Falling silent, or refusing to speak.",
+    "ex": "His obmutescence lasted until the lawyer arrived.",
+    "say": "ob-myoo-TES-unss",
+    "note": "From Latin for becoming mute.",
+    "themes": [
+     "silence",
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "tacenda",
+    "pos": "noun",
+    "def": "Things that are better left unsaid.",
+    "ex": "Her age and his singing were among the family's tacenda.",
+    "say": "tuh-SEN-duh",
+    "note": "From Latin for things to be kept silent.",
+    "themes": [
+     "silence",
+     "secrets",
+     "Latin"
+    ],
+    "g": 8
+   },
+   {
+    "w": "acousmatic",
+    "pos": "adjective",
+    "def": "Said of a sound whose source you cannot see.",
+    "ex": "An acousmatic voice spoke from somewhere behind the wall.",
+    "say": "ak-ooz-MAT-ik",
+    "note": "Some pupils of Pythagoras are said to have listened to him for years from behind a curtain.",
+    "themes": [
+     "listening",
+     "sound"
+    ],
+    "g": 9
+   },
+   {
+    "w": "parrhesia",
+    "pos": "noun",
+    "def": "Speaking the truth boldly, even when it is risky.",
+    "ex": "Telling the general that he was wrong was an act of parrhesia.",
+    "say": "puh-REE-zee-uh",
+    "note": "From Greek.",
+    "themes": [
+     "speeches"
+    ],
+    "g": 9
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (English)",
+  "Webster's Revised Unabridged Dictionary (1913), with the additions in GCIDE",
+  "The Century Dictionary and the American Heritage Dictionary (through Wordnik)",
+  "WordNet",
+  "Dictionary of the Scots Language (clype)",
+  "Wikipedia (fact checks: griot, seanchaí, adda, Philogelos, Hansard, Chatham House Rule, broken telephone, soapbox, anechoic chamber, silentiary, whispering gallery)",
+  "Visit Norfolk (mardle)"
+ ],
+ "notes": "New collection, 28 December 2026. Verbs used instead of \"said\" and figures of speech are left to their own collections. Every rare or old word was checked in at least two sources (Philogelos and seanchaí: Wikipedia only). No word needed the mark Probably Not for the Classroom."
+}

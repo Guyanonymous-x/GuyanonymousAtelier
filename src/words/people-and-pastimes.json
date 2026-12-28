@@ -1,0 +1,2327 @@
+{
+ "id": "people-and-pastimes",
+ "title": "People and Their Pastimes",
+ "shelf": "G",
+ "inspiredBy": "Our own idea; some of the rarer words were chosen after skimming a list of old and rare headwords. No outside definitions were used.",
+ "intro": "What do we call the person next door, the one who arrives last, or the one who rings church bells for fun? Here are words for what people are to each other, what they love and what they do with a free afternoon, from twins and picnics to campanologists and lepidopterists.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "twin",
+    "pos": "noun",
+    "def": "One of two children born to the same mother at the same time.",
+    "ex": "My twin was born ten minutes before me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "aunt",
+    "pos": "noun",
+    "def": "The sister of your mother or father, or somebody married to your uncle or aunt.",
+    "ex": "My aunt lets me stir the soup.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "parent",
+    "pos": "noun",
+    "def": "A mother, a father, or a grown-up who raises a child as their own.",
+    "ex": "Ask a parent to sign the form.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "grown-up",
+    "pos": "noun",
+    "def": "A person who is not a child any more.",
+    "ex": "Hold a grown-up by the hand when we cross the street.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "helper",
+    "pos": "noun",
+    "def": "Somebody who helps.",
+    "ex": "The helper of the day hands out the snacks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 0
+   },
+   {
+    "w": "playmate",
+    "pos": "noun",
+    "def": "A friend you play with.",
+    "ex": "Omar and his playmate built a fort out of cushions.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "singer",
+    "pos": "noun",
+    "def": "A person who sings.",
+    "ex": "The singer took a deep breath and began.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "music"
+    ],
+    "g": 0
+   },
+   {
+    "w": "runner",
+    "pos": "noun",
+    "def": "A person who runs, often in a race.",
+    "ex": "One runner stopped to tie her shoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sports"
+    ],
+    "g": 0
+   },
+   {
+    "w": "artist",
+    "pos": "noun",
+    "def": "A person who makes pictures, statues or other art.",
+    "ex": "The artist mixed blue and yellow to make green.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "art"
+    ],
+    "g": 0
+   },
+   {
+    "w": "gardener",
+    "pos": "noun",
+    "def": "A person who takes care of plants in a garden.",
+    "ex": "The gardener picked a ripe tomato for each of us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "plants"
+    ],
+    "g": 0
+   },
+   {
+    "w": "drawing",
+    "pos": "noun",
+    "def": "Making pictures with a pencil, a crayon or a pen; or a picture made that way.",
+    "ex": "Drawing is what I do on rainy days.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "colouring",
+    "pos": "noun",
+    "def": "Filling in a picture with crayons, pencils or markers.",
+    "ex": "Grandpa likes colouring as much as I do.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "baking",
+    "pos": "noun",
+    "def": "Making bread, cookies or cakes in the oven.",
+    "ex": "Saturday is our day for baking.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 0
+   },
+   {
+    "w": "camping",
+    "pos": "noun",
+    "def": "Sleeping outdoors in a tent or a cabin for fun.",
+    "ex": "On our first night of camping, we heard a loon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dress-up",
+    "pos": "noun",
+    "def": "A game of putting on costumes and grown-up clothes.",
+    "ex": "We played dress-up with Nana's old hats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 0
+   },
+   {
+    "w": "teenager",
+    "pos": "noun",
+    "def": "A person from 13 to 19 years old.",
+    "ex": "A teenager from next door teaches me guitar.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "babysitter",
+    "pos": "noun",
+    "def": "A person who looks after children while their parents are out.",
+    "ex": "Our babysitter knows eleven card tricks.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "grandchild",
+    "pos": "noun",
+    "def": "The son or daughter of your own son or daughter.",
+    "ex": "Mr. Singh has one grandchild and a pocket full of mints for her.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "niece",
+    "pos": "noun",
+    "def": "The daughter of your sister or brother.",
+    "ex": "My niece calls me Uncle Bear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "nephew",
+    "pos": "noun",
+    "def": "The son of your sister or brother.",
+    "ex": "Aunt Rosa took her nephew to the zoo.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "neighbour",
+    "pos": "noun",
+    "def": "A person who lives next door or close by.",
+    "ex": "Our neighbour shovelled the walk for us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "beginner",
+    "pos": "noun",
+    "def": "A person who is just starting to learn something.",
+    "ex": "Every skater was a beginner once.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 1
+   },
+   {
+    "w": "reader",
+    "pos": "noun",
+    "def": "A person who reads.",
+    "ex": "A keen reader can finish that book in a day.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "books"
+    ],
+    "g": 1
+   },
+   {
+    "w": "storyteller",
+    "pos": "noun",
+    "def": "A person who tells stories out loud.",
+    "ex": "The storyteller whispered, and we all leaned in.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hiker",
+    "pos": "noun",
+    "def": "A person who goes for long walks in the country.",
+    "ex": "The hiker filled her bottle at the spring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "fishing",
+    "pos": "noun",
+    "def": "Trying to catch fish with a line, a hook or a net.",
+    "ex": "Fishing is mostly sitting very still.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "knitting",
+    "pos": "noun",
+    "def": "Making cloth from wool with two long needles.",
+    "ex": "Dad's knitting has grown into a very long scarf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "textiles"
+    ],
+    "g": 1
+   },
+   {
+    "w": "gardening",
+    "pos": "noun",
+    "def": "Growing flowers and vegetables, and caring for them.",
+    "ex": "Gardening gives you dirty knees and fresh peas.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "plants"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stargazer",
+    "pos": "noun",
+    "def": "A person who loves to look at the stars.",
+    "ex": "The stargazer spread a blanket on the grass and looked up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "space"
+    ],
+    "g": 1
+   },
+   {
+    "w": "skipping stones",
+    "pos": "phrase",
+    "def": "Throwing flat stones so that they bounce across the water.",
+    "ex": "We spent the evening skipping stones on the lake.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "water"
+    ],
+    "g": 2
+   },
+   {
+    "w": "doodling",
+    "pos": "noun",
+    "def": "Drawing little pictures without thinking much about it.",
+    "ex": "Her doodling filled the edge of the page with cats.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 2
+   },
+   {
+    "w": "collecting",
+    "pos": "noun",
+    "def": "Finding and keeping many things of one kind because you like them.",
+    "ex": "Collecting buttons costs almost nothing.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "explorer",
+    "pos": "noun",
+    "def": "A person who goes to places they do not know, to find out what is there.",
+    "ex": "The young explorer drew a map of the back field.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "land"
+    ],
+    "g": 2
+   },
+   {
+    "w": "stranger",
+    "pos": "noun",
+    "def": "A person you do not know.",
+    "ex": "A stranger held the door for us.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   },
+   {
+    "w": "newcomer",
+    "pos": "noun",
+    "def": "A person who has just arrived in a place.",
+    "ex": "We showed the newcomer where to hang her coat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "pastime",
+    "pos": "noun",
+    "def": "Something you do for fun in your free time.",
+    "ex": "Her favourite pastime is building tiny houses for snails.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sibling",
+    "pos": "noun",
+    "def": "A brother or a sister.",
+    "ex": "Do you have a sibling, or are you an only child?",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "only child",
+    "pos": "noun",
+    "def": "A child with no brothers or sisters.",
+    "ex": "As an only child, Mei gets both windows in the car.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "triplet",
+    "pos": "noun",
+    "def": "One of three children born to the same mother at the same time.",
+    "ex": "Each triplet had a different colour of backpack.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "half-sister",
+    "pos": "noun",
+    "def": "A sister who shares one parent with you, not both.",
+    "ex": "My half-sister and I have the same dad and the same laugh.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "godparent",
+    "pos": "noun",
+    "def": "A person who promises, often when a baby is baptized (welcomed into a church), to help that child as it grows.",
+    "ex": "Her godparent sends her a book every spring.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "foster parent",
+    "pos": "noun",
+    "def": "A person who takes a child into their home and cares for them when their own family cannot.",
+    "ex": "Their foster parent kept a night light on in the hall.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "guardian",
+    "pos": "noun",
+    "def": "A person who has the job, by law, of looking after a child or another person.",
+    "ex": "A parent or guardian must sign the trip form.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "law"
+    ],
+    "g": 4
+   },
+   {
+    "w": "volunteer",
+    "pos": "noun",
+    "def": "A person who does work without pay because they want to help.",
+    "ex": "A volunteer reads to the shelter dogs on Sundays.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sidekick",
+    "pos": "noun",
+    "def": "A close friend and helper, often of a hero.",
+    "ex": "The detective is clever, but her sidekick finds all the clues.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 3
+   },
+   {
+    "w": "latecomer",
+    "pos": "noun",
+    "def": "A person who comes late.",
+    "ex": "The latecomer tiptoed to the last empty seat.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "daredevil",
+    "pos": "noun",
+    "def": "A person who enjoys doing dangerous things.",
+    "ex": "The daredevil rode her motorcycle through a ring of fire.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "daydreamer",
+    "pos": "noun",
+    "def": "A person whose thoughts often float away to nicer places.",
+    "ex": "The daydreamer by the window missed the question again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "passerby",
+    "pos": "noun",
+    "def": "A person who happens to be walking past. More than one are passersby.",
+    "ex": "A passerby picked up the mitten and hung it on the fence.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 3
+   },
+   {
+    "w": "homebody",
+    "pos": "noun",
+    "def": "A person who likes being at home best.",
+    "ex": "A homebody at heart, he chose soup and a puzzle over the party.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "home"
+    ],
+    "g": 4
+   },
+   {
+    "w": "couch potato",
+    "pos": "noun",
+    "def": "A person who sits and watches screens for hours.",
+    "ex": "On rainy Sundays I turn into a couch potato.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sayings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ancestor",
+    "pos": "noun",
+    "def": "A person in your family who lived long before you.",
+    "ex": "One ancestor of ours came here with a single suitcase.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "nomad",
+    "pos": "noun",
+    "def": "A person with no fixed home, who moves from place to place, often with a herd of animals.",
+    "ex": "The nomad packed the tent before the grass was gone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "backpacker",
+    "pos": "noun",
+    "def": "A person who travels with everything in a bag on their back.",
+    "ex": "The backpacker dried her socks on a hostel (a cheap place to sleep) window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "angler",
+    "pos": "noun",
+    "def": "A person who fishes with a rod and a line.",
+    "ex": "The angler let the little trout go.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "curler",
+    "pos": "noun",
+    "def": "A person who plays curling, the game of sliding heavy stones over ice.",
+    "ex": "The curler crouched low and let the stone go.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sports",
+     "Canada"
+    ],
+    "g": 3
+   },
+   {
+    "w": "musher",
+    "pos": "noun",
+    "def": "A person who drives a sled pulled by dogs.",
+    "ex": "The musher thanked every dog by name.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "winter",
+     "Canada"
+    ],
+    "g": 4
+   },
+   {
+    "w": "trick-or-treater",
+    "pos": "noun",
+    "def": "A child in costume who goes from door to door for candy at Halloween.",
+    "ex": "The last trick-or-treater was a very small dragon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "play"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tinkerer",
+    "pos": "noun",
+    "def": "A person who likes to take things apart and mend or change them.",
+    "ex": "The tinkerer made the old toaster play a tune.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "machines"
+    ],
+    "g": 4
+   },
+   {
+    "w": "origami",
+    "pos": "noun",
+    "def": "The art of folding paper into birds, boxes and other shapes.",
+    "ex": "With origami, one square of paper becomes a frog.",
+    "say": "or-ih-GAH-mee",
+    "note": "",
+    "themes": [
+     "art",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "pottery",
+    "pos": "noun",
+    "def": "Making bowls, cups and pots out of clay; or the things made.",
+    "ex": "In pottery class, my first bowl fell in on itself.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 3
+   },
+   {
+    "w": "juggling",
+    "pos": "noun",
+    "def": "Keeping several things in the air by throwing and catching them again and again.",
+    "ex": "Start juggling with scarves, because they fall slowly.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play",
+     "theatre"
+    ],
+    "g": 3
+   },
+   {
+    "w": "whittling",
+    "pos": "noun",
+    "def": "Carving a piece of wood with a small knife, bit by bit.",
+    "ex": "An hour of whittling turned the stick into a spoon.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "karaoke",
+    "pos": "noun",
+    "def": "Singing a well-known song into a microphone while a machine plays the music.",
+    "ex": "At karaoke night, even our principal sang.",
+    "say": "kair-ee-OH-kee",
+    "note": "",
+    "themes": [
+     "music",
+     "world"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cloud-gazing",
+    "pos": "noun",
+    "def": "Lying back and looking at the shapes in the clouds.",
+    "ex": "Cloud-gazing gave us two whales and a teapot.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather",
+     "play"
+    ],
+    "g": 2
+   },
+   {
+    "w": "people-watching",
+    "pos": "noun",
+    "def": "Sitting in a busy place and enjoying the sight of everyone going by.",
+    "ex": "A bench at the airport is perfect for people-watching.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "wild swimming",
+    "pos": "noun",
+    "def": "Swimming in lakes, rivers or the sea instead of a pool.",
+    "ex": "Wild swimming in May will wake anybody up.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "geocaching",
+    "pos": "noun",
+    "def": "A treasure hunt in which you use a phone or satellite signals to find small boxes that others have hidden.",
+    "ex": "We went geocaching and found a box inside a hollow log.",
+    "say": "JEE-oh-kash-ing",
+    "note": "",
+    "themes": [
+     "play",
+     "maps"
+    ],
+    "g": 4
+   },
+   {
+    "w": "orienteering",
+    "pos": "noun",
+    "def": "A sport of finding your way from point to point with a map and a compass, as fast as you can.",
+    "ex": "In orienteering, the fastest legs lose if they run the wrong way.",
+    "say": "or-ee-en-TEER-ing",
+    "note": "",
+    "themes": [
+     "sports",
+     "maps"
+    ],
+    "g": 4
+   },
+   {
+    "w": "gurning",
+    "pos": "noun",
+    "def": "Pulling the ugliest face you can, sometimes in a contest.",
+    "ex": "Grandpa took out his teeth and won at gurning.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "play"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hobbyist",
+    "pos": "noun",
+    "def": "A person who does something for fun and not as a job.",
+    "ex": "A hobbyist down the street builds radios in his shed.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hermit",
+    "pos": "noun",
+    "def": "A person who chooses to live alone, far from other people.",
+    "ex": "The hermit spoke more often to the crows than to people.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "globetrotter",
+    "pos": "noun",
+    "def": "A person who travels all over the world.",
+    "ex": "The globetrotter keeps a jar of coins from forty countries.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "storm chaser",
+    "pos": "noun",
+    "def": "A person who follows big storms to watch, study or film them.",
+    "ex": "The storm chaser parked at a safe distance and filmed the dark funnel.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spelunker",
+    "pos": "noun",
+    "def": "A person who explores caves for fun.",
+    "ex": "A careful spelunker carries three lights.",
+    "say": "spih-LUNG-ker",
+    "note": "From spelunk, an old word for a cave.",
+    "themes": [
+     "people",
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "detectorist",
+    "pos": "noun",
+    "def": "A person who looks for buried coins and other old things with a metal detector (a machine that beeps near metal).",
+    "ex": "The detectorist dug up nine bottle caps and one silver button.",
+    "say": "dih-TEK-tuh-rist",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 4
+   },
+   {
+    "w": "philatelist",
+    "pos": "noun",
+    "def": "A person who studies and collects postage stamps.",
+    "ex": "The philatelist lifted each stamp with tweezers.",
+    "say": "fih-LAT-uh-list",
+    "note": "From Greek words for loving and free of tax, because a stamp showed that the postage was paid.",
+    "themes": [
+     "people"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quilling",
+    "pos": "noun",
+    "def": "Rolling thin strips of paper into curls and gluing them down to make pictures.",
+    "ex": "Her quilling turned scraps of paper into a peacock.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "kirigami",
+    "pos": "noun",
+    "def": "Paper art like origami, but with cutting as well as folding.",
+    "ex": "One snip in the right place, and the kirigami castle stood up from the page.",
+    "say": "kir-ih-GAH-mee",
+    "note": "From Japanese words for cut and paper.",
+    "themes": [
+     "art",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "amigurumi",
+    "pos": "noun",
+    "def": "Small stuffed toys knitted or crocheted (made with yarn and a hook) in the Japanese style.",
+    "ex": "My cousin makes amigurumi: this week, an octopus in a hat.",
+    "say": "ah-mee-goo-ROO-mee",
+    "note": "From Japanese words for knitted and wrapped.",
+    "themes": [
+     "textiles",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "pysanka",
+    "pos": "noun",
+    "def": "A Ukrainian Easter egg decorated with fine patterns, using lines of wax and baths of dye. More than one are pysanky.",
+    "ex": "Baba drew a tiny star on the pysanka with hot wax.",
+    "say": "PIH-sahn-kah",
+    "note": "From the Ukrainian word for to write, because the pattern is written on the egg in wax. The town of Vegreville, Alberta, has a giant one, 9 metres long.",
+    "themes": [
+     "art",
+     "Canada",
+     "world"
+    ],
+    "g": 4
+   },
+   {
+    "w": "worm charming",
+    "pos": "noun",
+    "def": "Making worms come up out of the ground by shaking the soil, for bait or in a contest.",
+    "ex": "At the worm charming contest, Priya wiggled her fork in the grass and waited.",
+    "say": "",
+    "note": "The name plays on snake charming.",
+    "themes": [
+     "play",
+     "animals"
+    ],
+    "g": 4
+   },
+   {
+    "w": "bog snorkelling",
+    "pos": "noun",
+    "def": "A race through a muddy trench filled with water, wearing a mask, a snorkel and flippers.",
+    "ex": "After the bog snorkelling, nobody could tell who was who.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "extreme ironing",
+    "pos": "noun",
+    "def": "A joke sport of ironing clothes in wild places, such as on a mountain top.",
+    "ex": "He took up extreme ironing and pressed a shirt on a cliff.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports"
+    ],
+    "g": 4
+   },
+   {
+    "w": "hobby horsing",
+    "pos": "noun",
+    "def": "A sport of jumping and trotting over a course with a toy horse on a stick.",
+    "ex": "In hobby horsing, you do all the galloping yourself.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sports",
+     "toys"
+    ],
+    "g": 4
+   },
+   {
+    "w": "logrolling",
+    "pos": "noun",
+    "def": "A contest in which two people stand on a floating log and spin it with their feet until one falls in.",
+    "ex": "Her uncle won at logrolling in dry socks.",
+    "say": "",
+    "note": "It is also called birling.",
+    "themes": [
+     "sports",
+     "water"
+    ],
+    "g": 4
+   },
+   {
+    "w": "leaf peeper",
+    "pos": "noun",
+    "def": "A person who travels to see the coloured leaves of fall.",
+    "ex": "One leaf peeper stopped the car at every red maple.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "plants"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "jack of all trades",
+    "pos": "noun",
+    "def": "A person who can do many different kinds of work.",
+    "ex": "Our caretaker is a jack of all trades: she fixes taps, doors and bicycles.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dab hand",
+    "pos": "noun",
+    "def": "A person who is very good at something. It is mostly a British saying.",
+    "ex": "He is a dab hand at pancakes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sayings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "acquaintance",
+    "pos": "noun",
+    "def": "A person you know a little, but who is not a close friend.",
+    "ex": "An acquaintance from the pool waved at us in the shop.",
+    "say": "uh-KWAYN-tunss",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "descendant",
+    "pos": "noun",
+    "def": "A child, grandchild, great-grandchild and so on of someone who lived earlier.",
+    "ex": "She is a descendant of a famous sea captain.",
+    "say": "dih-SEN-dunt",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "underdog",
+    "pos": "noun",
+    "def": "The person or team that everybody expects to lose.",
+    "ex": "I always cheer for the underdog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "novice",
+    "pos": "noun",
+    "def": "A person who is new to a job or a skill.",
+    "ex": "As a novice, I put the tent up inside out.",
+    "say": "NOV-iss",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "prodigy",
+    "pos": "noun",
+    "def": "A child with an amazing talent.",
+    "ex": "The piano prodigy needed a cushion to reach the keys.",
+    "say": "PROD-uh-jee",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pilgrim",
+    "pos": "noun",
+    "def": "A person who makes a long journey to a holy place.",
+    "ex": "Each pilgrim carried a stick and a small bag.",
+    "say": "PIL-grim",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wayfarer",
+    "pos": "noun",
+    "def": "A traveller, most often one who goes on foot.",
+    "ex": "The inn had a warm corner for any tired wayfarer.",
+    "say": "WAY-fair-er",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gadabout",
+    "pos": "noun",
+    "def": "A person who is always going here and there in search of fun.",
+    "ex": "My great-aunt is a gadabout and never home before supper.",
+    "say": "GAD-uh-bowt",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "latchkey kid",
+    "pos": "noun",
+    "def": "A child who has a key and comes home from school to an empty house because the adults are at work.",
+    "ex": "As a latchkey kid, Leo learned to make a very good grilled cheese.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "home"
+    ],
+    "g": 5
+   },
+   {
+    "w": "reenactor",
+    "pos": "noun",
+    "def": "A person who dresses up and acts out events from history, often outdoors with other people.",
+    "ex": "The reenactor cooked stew over a fire and would not say what a phone was.",
+    "say": "ree-en-AK-ter",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vexillologist",
+    "pos": "noun",
+    "def": "A person who studies flags.",
+    "ex": "The vexillologist knew why some flags have a star and others a leaf.",
+    "say": "vek-sih-LOL-uh-jist",
+    "note": "",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lepidopterist",
+    "pos": "noun",
+    "def": "A person who studies butterflies and moths.",
+    "ex": "The lepidopterist held still, and a moth walked up her sleeve.",
+    "say": "lep-ih-DOP-ter-ist",
+    "note": "",
+    "themes": [
+     "people",
+     "insects"
+    ],
+    "g": 5
+   },
+   {
+    "w": "toxophilite",
+    "pos": "noun",
+    "def": "A person who loves archery (shooting with a bow and arrows).",
+    "ex": "Every Sunday, the toxophilite set up her target behind the barn.",
+    "say": "tok-SOF-uh-lyt",
+    "note": "From Greek words for bow and loving.",
+    "themes": [
+     "people",
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "campanologist",
+    "pos": "noun",
+    "def": "A person who rings bells or studies them.",
+    "ex": "The campanologist climbed ninety steps to reach the bells.",
+    "say": "kam-puh-NOL-uh-jist",
+    "note": "From the Latin word for bell.",
+    "themes": [
+     "people",
+     "music"
+    ],
+    "g": 5
+   },
+   {
+    "w": "change ringing",
+    "pos": "noun",
+    "def": "Ringing a set of big bells in one order after another, following a plan and not a tune.",
+    "ex": "Change ringing takes strong arms and good counting.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "music",
+     "math"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Munro-bagger",
+    "pos": "noun",
+    "def": "A person who tries to climb every Munro (a mountain in Scotland over 3,000 feet, or 914 metres).",
+    "ex": "The Munro-bagger has done 40 and has 242 to go.",
+    "say": "mun-ROH BAG-er",
+    "note": "A Scottish mountain club keeps the list, which has had 282 Munros on it.",
+    "themes": [
+     "people",
+     "land",
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "coasteering",
+    "pos": "noun",
+    "def": "Travelling along a rocky shore by climbing, jumping and swimming, with no boat.",
+    "ex": "You need a helmet and a guide for coasteering.",
+    "say": "kohst-EER-ing",
+    "note": "A blend of coast and mountaineering.",
+    "themes": [
+     "sports",
+     "water"
+    ],
+    "g": 5
+   },
+   {
+    "w": "plogging",
+    "pos": "noun",
+    "def": "Jogging and picking up litter as you go.",
+    "ex": "Our plogging club filled six bags on Saturday.",
+    "say": "PLOG-ing",
+    "note": "From Swedish, about 2016: a blend of the words for pick up and jogging.",
+    "themes": [
+     "sports",
+     "blend"
+    ],
+    "g": 5
+   },
+   {
+    "w": "parkour",
+    "pos": "noun",
+    "def": "The sport of running, climbing and jumping over walls, rails and anything else in the way.",
+    "ex": "In parkour, you learn to land softly before you learn to jump far.",
+    "say": "par-KOOR",
+    "note": "From a French word for course or route.",
+    "themes": [
+     "sports"
+    ],
+    "g": 5
+   },
+   {
+    "w": "yarn bombing",
+    "pos": "noun",
+    "def": "Covering benches, trees or statues with knitting, as a cheerful kind of street art.",
+    "ex": "After the yarn bombing, the old statue had striped mittens.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art",
+     "textiles"
+    ],
+    "g": 5
+   },
+   {
+    "w": "kintsugi",
+    "pos": "noun",
+    "def": "The Japanese art of mending broken dishes with lacquer (a hard, shiny varnish) and gold, so that the cracks show and shine.",
+    "ex": "With kintsugi, the broken bowl became the best one on the shelf.",
+    "say": "kin-TSOO-gee",
+    "note": "From Japanese words for gold and joining.",
+    "themes": [
+     "art",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "hanami",
+    "pos": "noun",
+    "def": "The Japanese custom of going out to enjoy the spring blossoms, above all those of cherry trees.",
+    "ex": "They spread a blanket under the pink branches for hanami.",
+    "say": "hah-NAH-mee",
+    "note": "From Japanese words for flower and viewing.",
+    "themes": [
+     "plants",
+     "world"
+    ],
+    "g": 5
+   },
+   {
+    "w": "passeggiata",
+    "pos": "noun",
+    "def": "A slow walk through town in the evening, for the pleasure of seeing and being seen, as people do in Italy.",
+    "ex": "After supper the whole street came out for the passeggiata.",
+    "say": "pah-sayd-JAH-tah",
+    "note": "An Italian word.",
+    "themes": [
+     "world",
+     "place"
+    ],
+    "g": 5
+   },
+   {
+    "w": "genealogist",
+    "pos": "noun",
+    "def": "A person who traces the history of families.",
+    "ex": "The genealogist found my great-grandmother's name on a ship's list.",
+    "say": "jee-nee-AL-uh-jist",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "virtuoso",
+    "pos": "noun",
+    "def": "A person with dazzling skill, most often in music.",
+    "ex": "The fiddle virtuoso played so fast that her bow was a blur.",
+    "say": "vur-choo-OH-soh",
+    "note": "",
+    "themes": [
+     "people",
+     "music"
+    ],
+    "g": 6
+   },
+   {
+    "w": "wallflower",
+    "pos": "noun",
+    "def": "A shy person who stays at the side at a dance or party.",
+    "ex": "He began the evening as a wallflower and ended it in the conga line.",
+    "say": "",
+    "note": "It is also the name of a sweet-smelling garden flower that grows on old walls.",
+    "themes": [
+     "people",
+     "plants"
+    ],
+    "g": 6
+   },
+   {
+    "w": "contemporary",
+    "pos": "noun",
+    "def": "A person who lived or lives at the same time as another.",
+    "ex": "Shakespeare was a contemporary of Queen Elizabeth the First.",
+    "say": "kun-TEM-puh-rair-ee",
+    "note": "",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "protégé",
+    "pos": "noun",
+    "def": "A person who is helped and guided by someone older or more experienced.",
+    "ex": "The old baker gave his protégé the secret of the crust.",
+    "say": "PROH-tuh-zhay",
+    "note": "From the French word for protected.",
+    "themes": [
+     "people",
+     "French"
+    ],
+    "g": 6
+   },
+   {
+    "w": "third culture kid",
+    "pos": "noun",
+    "def": "A young person who grows up in a different culture from that of their parents, often because the family moves for work.",
+    "ex": "A third culture kid may find \"Where are you from?\" a very long question.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 6
+   },
+   {
+    "w": "polymath",
+    "pos": "noun",
+    "def": "A person who knows a great deal about many different subjects.",
+    "ex": "A true polymath, she could mend a clock, read Greek and name every moss.",
+    "say": "POL-ee-math",
+    "note": "From Greek for having learned much.",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "raconteur",
+    "pos": "noun",
+    "def": "A person who tells stories well, with wit.",
+    "ex": "Grandpa is a raconteur, and his fish grows with every telling.",
+    "say": "rak-on-TUR",
+    "note": "From French.",
+    "themes": [
+     "people",
+     "stories",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "gourmand",
+    "pos": "noun",
+    "def": "A person who loves good food, and often a lot of it.",
+    "ex": "The gourmand looked over the pie table and asked for a bigger plate.",
+    "say": "goor-MAHND",
+    "note": "From an Old French word for a glutton (someone who eats too much).",
+    "themes": [
+     "people",
+     "food",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "factotum",
+    "pos": "noun",
+    "def": "A person who is employed to do all kinds of jobs.",
+    "ex": "As the theatre's factotum, he sold tickets, swept floors and fed the cat.",
+    "say": "fak-TOH-tum",
+    "note": "From Latin words for do and everything.",
+    "themes": [
+     "people",
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "neophyte",
+    "pos": "noun",
+    "def": "A person who is new to a skill, a subject or a belief.",
+    "ex": "A neophyte at chess, she still won her first game.",
+    "say": "NEE-uh-fyt",
+    "note": "From Greek for newly planted.",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "compatriot",
+    "pos": "noun",
+    "def": "A person from the same country as you.",
+    "ex": "Far from home, he was glad to hear a compatriot on the train.",
+    "say": "kum-PAY-tree-ut",
+    "note": "",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "expatriate",
+    "pos": "noun",
+    "def": "A person who lives outside their own country, often for work.",
+    "ex": "The expatriate missed ketchup chips more than anything.",
+    "say": "eks-PAY-tree-ut",
+    "note": "From Latin words for out of and fatherland.",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 7
+   },
+   {
+    "w": "habitué",
+    "pos": "noun",
+    "def": "A person who goes to the same place again and again.",
+    "ex": "A habitué of the corner café, she never needs to order.",
+    "say": "huh-BICH-oo-ay",
+    "note": "From French.",
+    "themes": [
+     "people",
+     "place",
+     "French"
+    ],
+    "g": 7
+   },
+   {
+    "w": "chaperone",
+    "pos": "noun",
+    "def": "An older person who goes along to look after young people at an event.",
+    "ex": "The chaperone counted heads before the bus left.",
+    "say": "SHAP-uh-rohn",
+    "note": "",
+    "themes": [
+     "people"
+    ],
+    "g": 7
+   },
+   {
+    "w": "empty nester",
+    "pos": "noun",
+    "def": "A parent whose children have grown up and moved out.",
+    "ex": "The new empty nester turned the spare bedroom into a pottery studio.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "people",
+     "home"
+    ],
+    "g": 7
+   },
+   {
+    "w": "kinkeeper",
+    "pos": "noun",
+    "def": "The person in a family who keeps everyone in touch and remembers the birthdays.",
+    "ex": "Aunt Lucille is our kinkeeper, and her calendar is full of cakes.",
+    "say": "KIN-kee-per",
+    "note": "",
+    "themes": [
+     "people",
+     "home"
+    ],
+    "g": 7
+   },
+   {
+    "w": "bon vivant",
+    "pos": "noun",
+    "def": "A person who enjoys good food, good company and the pleasant side of life.",
+    "ex": "The old bon vivant never ate lunch in less than two hours.",
+    "say": "bon vee-VAHN",
+    "note": "French for a person who lives well.",
+    "themes": [
+     "people",
+     "food",
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "flâneur",
+    "pos": "noun",
+    "def": "A person who strolls about a city with no errand, looking at everything.",
+    "ex": "The flâneur spent the whole afternoon on three streets.",
+    "say": "flah-NUR",
+    "note": "From French.",
+    "themes": [
+     "people",
+     "place",
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "doyenne",
+    "pos": "noun",
+    "def": "The most senior and respected woman in a group or field. A man is a doyen.",
+    "ex": "The doyenne of Canadian weavers opened the show.",
+    "say": "doy-EN",
+    "note": "From French; doyen comes from the same Latin word as dean.",
+    "themes": [
+     "people",
+     "French"
+    ],
+    "g": 8
+   },
+   {
+    "w": "crony",
+    "pos": "noun",
+    "def": "A close old friend; in politics, a friend who gets favours they have not earned.",
+    "ex": "The mayor gave the job to a crony, and the town was furious.",
+    "say": "KROH-nee",
+    "note": "It began in the 1600s as slang at Cambridge University.",
+    "themes": [
+     "people",
+     "government"
+    ],
+    "g": 8
+   },
+   {
+    "w": "peripatetic",
+    "pos": "adjective",
+    "def": "Always travelling about, or done while walking about.",
+    "ex": "Her peripatetic childhood took her through nine towns.",
+    "say": "pair-ih-puh-TET-ik",
+    "note": "From Greek for walking about.",
+    "themes": [
+     "people",
+     "place"
+    ],
+    "g": 8
+   },
+   {
+    "w": "cosmopolite",
+    "pos": "noun",
+    "def": "A person who feels at home anywhere in the world.",
+    "ex": "A born cosmopolite, he could make friends at any bus stop on earth.",
+    "say": "koz-MOP-uh-lyt",
+    "note": "From Greek for citizen of the world.",
+    "themes": [
+     "people",
+     "world"
+    ],
+    "g": 8
+   },
+   {
+    "w": "scion",
+    "pos": "noun",
+    "def": "A child or later member of a rich or famous family.",
+    "ex": "The scion of the hotel family began by making beds.",
+    "say": "SY-un",
+    "note": "A scion is also a twig that a gardener joins to another plant.",
+    "themes": [
+     "people",
+     "plants"
+    ],
+    "g": 8
+   },
+   {
+    "w": "conversazione",
+    "pos": "noun",
+    "def": "An evening party for talking about art, books or science.",
+    "ex": "At the conversazione, a poet and a geologist argued happily about sand.",
+    "say": "kon-ver-saht-see-OH-nay",
+    "note": "An Italian word for conversation.",
+    "themes": [
+     "talking",
+     "parties"
+    ],
+    "g": 8
+   },
+   {
+    "w": "dilettante",
+    "pos": "noun",
+    "def": "A person who plays at an art or a subject without going deep.",
+    "ex": "The dilettante owned eleven guitars and knew two chords.",
+    "say": "DIL-uh-tahnt",
+    "note": "From the Italian word for delight.",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "iconoclast",
+    "pos": "noun",
+    "def": "A person who attacks beliefs and customs that others hold dear. The first iconoclasts broke holy pictures.",
+    "ex": "The young architect was an iconoclast who saw no need for corners.",
+    "say": "eye-KON-uh-klast",
+    "note": "From Greek for image breaker.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "misanthrope",
+    "pos": "noun",
+    "def": "A person who dislikes or distrusts people in general.",
+    "ex": "The misanthrope moved to an island and complained about the seagulls.",
+    "say": "MISS-un-throhp",
+    "note": "From Greek words for hate and human being.",
+    "themes": [
+     "people"
+    ],
+    "g": 9
+   },
+   {
+    "w": "émigré",
+    "pos": "noun",
+    "def": "A person who has left their own country, often for political reasons.",
+    "ex": "The émigré published in Toronto the poems that were banned at home.",
+    "say": "EM-ih-gray",
+    "note": "The first émigrés were people who fled the French Revolution.",
+    "themes": [
+     "people",
+     "history",
+     "French"
+    ],
+    "g": 9
+   }
+  ],
+  "treasure": [
+   {
+    "w": "eme",
+    "pos": "noun",
+    "def": "A very old word for an uncle.",
+    "ex": "\"Good morrow, eme,\" said the boy to his mother's brother.",
+    "say": "EEM",
+    "note": "From Old English.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "belsire",
+    "pos": "noun",
+    "def": "A lost word for a grandfather.",
+    "ex": "Her belsire had a white beard down to his belt.",
+    "say": "BEL-syr",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "coz",
+    "pos": "noun",
+    "def": "An old short word for cousin, used when speaking to one.",
+    "ex": "\"Come in, sweet coz, and dry your boots!\"",
+    "say": "KUZ",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 3
+   },
+   {
+    "w": "gemel",
+    "pos": "noun",
+    "def": "An old word for a twin.",
+    "ex": "One gemel had a freckle on her nose, and that was the only way to tell.",
+    "say": "JEM-ul",
+    "note": "From the Latin word for twin.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "stripling",
+    "pos": "noun",
+    "def": "A youth who is no longer a child but not yet a man.",
+    "ex": "The stripling had grown out of his boots again.",
+    "say": "STRIP-ling",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "homeling",
+    "pos": "noun",
+    "def": "A forgotten word for a person who belongs to a place because they were born there.",
+    "ex": "Any homeling can tell you which bridge floods in spring.",
+    "say": "HOHM-ling",
+    "note": "",
+    "themes": [
+     "people",
+     "place",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fossick",
+    "pos": "verb",
+    "def": "To rummage or search about for something. The word is used in Australia, New Zealand and Britain.",
+    "ex": "We like to fossick in the shed for useful bits of wire.",
+    "say": "FOSS-ik",
+    "note": "Miners used it for picking over old diggings for gold.",
+    "themes": [
+     "play",
+     "rocks"
+    ],
+    "g": 4
+   },
+   {
+    "w": "guddle",
+    "pos": "verb",
+    "def": "To catch fish with your bare hands by feeling under stones and banks. A Scottish word.",
+    "ex": "My granny could guddle a trout before breakfast.",
+    "say": "GUD-ul",
+    "note": "",
+    "themes": [
+     "nature",
+     "water"
+    ],
+    "g": 3
+   },
+   {
+    "w": "nephelococcygia",
+    "pos": "noun",
+    "def": "Finding shapes in the clouds.",
+    "ex": "An hour of nephelococcygia gave us a camel, a boot and half a piano.",
+    "say": "nef-uh-loh-kok-SIJ-ee-uh",
+    "note": "From Cloud Cuckoo Land, the city that the birds build in the sky in an old Greek play by Aristophanes.",
+    "themes": [
+     "weather",
+     "play"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ucalegon",
+    "pos": "noun",
+    "def": "A neighbour whose house is on fire.",
+    "ex": "Grab the hose: we have a ucalegon!",
+    "say": "yoo-KAL-ih-gon",
+    "note": "Ucalegon was an elder of Troy whose house burned when the city fell. The name is said to mean \"doesn't worry\".",
+    "themes": [
+     "people",
+     "stories"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ergophile",
+    "pos": "noun",
+    "def": "A person who loves to work.",
+    "ex": "An ergophile to the bone, she raked the leaves twice.",
+    "say": "UR-guh-fyl",
+    "note": "From Greek words for work and loving.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ophiophilist",
+    "pos": "noun",
+    "def": "A person who loves snakes.",
+    "ex": "The ophiophilist has a corn snake named Noodle.",
+    "say": "oh-fee-OF-uh-list",
+    "note": "From Greek words for snake and loving.",
+    "themes": [
+     "people",
+     "animals"
+    ],
+    "g": 5
+   },
+   {
+    "w": "arenophile",
+    "pos": "noun",
+    "def": "A person who collects sand.",
+    "ex": "The arenophile has a jar from every beach she ever walked on.",
+    "say": "uh-REE-nuh-fyl",
+    "note": "From the Latin word for sand and the Greek word for loving.",
+    "themes": [
+     "people",
+     "rocks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "deltiologist",
+    "pos": "noun",
+    "def": "A person who collects postcards.",
+    "ex": "A deltiologist loves the picture, the stamp and the \"Wish you were here\".",
+    "say": "del-tee-OL-uh-jist",
+    "note": "From a Greek word for a small writing tablet.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "copoclephilist",
+    "pos": "noun",
+    "def": "A person who collects key rings.",
+    "ex": "You can hear the copoclephilist coming: she jingles.",
+    "say": "koh-poh-KLEF-uh-list",
+    "note": "Said to be made from Greek words for handle, key and loving.",
+    "themes": [
+     "people"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tyrosemiophile",
+    "pos": "noun",
+    "def": "A person who collects cheese labels.",
+    "ex": "The tyrosemiophile ate the cheese only to get at the lid.",
+    "say": "ty-roh-SEE-mee-uh-fyl",
+    "note": "",
+    "themes": [
+     "people",
+     "food"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ferroequinologist",
+    "pos": "noun",
+    "def": "A joking name for a person who loves and studies trains.",
+    "ex": "Our ferroequinologist can tell an engine by its whistle.",
+    "say": "fair-oh-ek-wih-NOL-uh-jist",
+    "note": "From Latin for iron and horse, because trains were once called iron horses.",
+    "themes": [
+     "people",
+     "machines"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lampadedromy",
+    "pos": "noun",
+    "def": "A race in ancient Greece in which the runners carried burning torches.",
+    "ex": "The flames of the lampadedromy lit up the dark road.",
+    "say": "lam-puh-DED-ruh-mee",
+    "note": "From Greek.",
+    "themes": [
+     "sports",
+     "history"
+    ],
+    "g": 5
+   },
+   {
+    "w": "wondermonger",
+    "pos": "noun",
+    "def": "A person who deals in marvels and amazing tales.",
+    "ex": "The wondermonger had a tooth from a dragon and a feather from the moon.",
+    "say": "WUN-der-mung-ger",
+    "note": "",
+    "themes": [
+     "people",
+     "stories",
+     "old words"
+    ],
+    "g": 5
+   },
+   {
+    "w": "jubilarian",
+    "pos": "noun",
+    "def": "A person who celebrates a jubilee (a big anniversary, often the fiftieth).",
+    "ex": "The jubilarian had taught piano for fifty years and still winced at wrong notes.",
+    "say": "joo-bih-LAIR-ee-un",
+    "note": "",
+    "themes": [
+     "people",
+     "parties"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sloyd",
+    "pos": "noun",
+    "def": "A way of teaching in which children learn by making useful things by hand, mostly out of wood.",
+    "ex": "In sloyd class, everyone carved a butter knife.",
+    "say": "SLOYD",
+    "note": "From the Swedish word for handicraft. It began in Finland in 1865.",
+    "themes": [
+     "art",
+     "tools",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "pogonotrophy",
+    "pos": "noun",
+    "def": "The growing and grooming of a beard.",
+    "ex": "After a winter of pogonotrophy, his scarf was no longer needed.",
+    "say": "poh-guh-NOT-ruh-fee",
+    "note": "From Greek.",
+    "themes": [
+     "people",
+     "body"
+    ],
+    "g": 6
+   },
+   {
+    "w": "paysagist",
+    "pos": "noun",
+    "def": "A painter of landscapes (pictures of the countryside).",
+    "ex": "The paysagist waited three days for the right clouds.",
+    "say": "PAY-zuh-jist",
+    "note": "From French.",
+    "themes": [
+     "people",
+     "art",
+     "French"
+    ],
+    "g": 6
+   },
+   {
+    "w": "whiffler",
+    "pos": "noun",
+    "def": "A person who walked in front of a parade to clear the way.",
+    "ex": "The whiffler blew his horn, and the crowd stepped back.",
+    "say": "WIF-ler",
+    "note": "It could also mean a person who keeps changing their mind.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "solitudinarian",
+    "pos": "noun",
+    "def": "A person who lives alone and likes it that way.",
+    "ex": "The solitudinarian set one cup on the table and smiled.",
+    "say": "sol-ih-too-dih-NAIR-ee-un",
+    "note": "From the Latin word for solitude.",
+    "themes": [
+     "people"
+    ],
+    "g": 6
+   },
+   {
+    "w": "villeggiatura",
+    "pos": "noun",
+    "def": "A holiday in the country, often a long one in summer.",
+    "ex": "The family left the hot city for a villeggiatura among the olive trees.",
+    "say": "vih-lej-uh-TOOR-uh",
+    "note": "An Italian word.",
+    "themes": [
+     "world",
+     "place"
+    ],
+    "g": 6
+   },
+   {
+    "w": "sciamachy",
+    "pos": "noun",
+    "def": "A fight with a shadow, or with an enemy who is not there.",
+    "ex": "Arguing with the weather forecast is pure sciamachy.",
+    "say": "sy-AM-uh-kee",
+    "note": "From Greek words for shadow and battle.",
+    "themes": [
+     "sports",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cousin-german",
+    "pos": "noun",
+    "def": "An old name for a first cousin, the child of your aunt or uncle.",
+    "ex": "He left the farm to his cousin-german.",
+    "say": "KUZ-un JUR-mun",
+    "note": "This german has nothing to do with Germany: it means closely related.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "cicerone",
+    "pos": "noun",
+    "def": "A guide who shows visitors around old places and explains them.",
+    "ex": "Our cicerone knew a story for every broken column.",
+    "say": "sis-uh-ROH-nee",
+    "note": "From the name of Cicero, a famous Roman speaker, as a joke about how much guides talk.",
+    "themes": [
+     "people",
+     "history"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rusticate",
+    "pos": "verb",
+    "def": "To go and live in the country for a while.",
+    "ex": "They rusticate every August in a cabin with no signal.",
+    "say": "RUSS-tih-kayt",
+    "note": "From Latin. In some old universities it also means to send a student away for a time.",
+    "themes": [
+     "place",
+     "Latin"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nomenclator",
+    "pos": "noun",
+    "def": "In ancient Rome, a servant or enslaved person who walked beside an important man and whispered the names of the people they met.",
+    "ex": "At big parties I could use a nomenclator.",
+    "say": "NOH-mun-klay-ter",
+    "note": "From Latin words for name and call.",
+    "themes": [
+     "people",
+     "history",
+     "names"
+    ],
+    "g": 7
+   },
+   {
+    "w": "philalethist",
+    "pos": "noun",
+    "def": "A lover of truth.",
+    "ex": "A philalethist should not be asked about your new haircut.",
+    "say": "fih-luh-LEE-thist",
+    "note": "From Greek words for loving and truth.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "philocalist",
+    "pos": "noun",
+    "def": "A lover of beauty.",
+    "ex": "The philocalist stopped to admire the frost on a trash can.",
+    "say": "fih-LOK-uh-list",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 7
+   },
+   {
+    "w": "amphitryon",
+    "pos": "noun",
+    "def": "A host who gives a fine dinner.",
+    "ex": "Our amphitryon had cooked for two days and ate almost nothing.",
+    "say": "am-FIT-ree-un",
+    "note": "From a character in a comedy by the French writer Molière, who gives a great dinner.",
+    "themes": [
+     "people",
+     "food",
+     "stories"
+    ],
+    "g": 8
+   },
+   {
+    "w": "doryphore",
+    "pos": "noun",
+    "def": "A person who loves to point out other people's tiny mistakes.",
+    "ex": "A doryphore wrote to the paper about one missing comma.",
+    "say": "DOR-ih-for",
+    "note": "From the French name of the Colorado beetle, a pest that eats potato plants. The British writer Harold Nicolson gave it this meaning in 1952.",
+    "themes": [
+     "people",
+     "French",
+     "insects"
+    ],
+    "g": 8
+   },
+   {
+    "w": "polyhistor",
+    "pos": "noun",
+    "def": "A great scholar who has learned about many different fields.",
+    "ex": "The polyhistor wrote on whales, music and Roman drains.",
+    "say": "pol-ee-HISS-ter",
+    "note": "From Greek for very learned.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "witticaster",
+    "pos": "noun",
+    "def": "A person who tries to be witty and is not.",
+    "ex": "The witticaster laughed alone at his own pun.",
+    "say": "WIT-ih-kass-ter",
+    "note": "",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 8
+   },
+   {
+    "w": "sciolist",
+    "pos": "noun",
+    "def": "A person who knows a little about many things and pretends to know a lot.",
+    "ex": "The sciolist had read the first page of every great book.",
+    "say": "SY-uh-list",
+    "note": "From Latin.",
+    "themes": [
+     "people",
+     "old words"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Maecenas",
+    "pos": "noun",
+    "def": "A rich and generous supporter of artists and writers.",
+    "ex": "The little theatre was saved by a Maecenas who loved puppets.",
+    "say": "my-SEE-nuss",
+    "note": "From the name of Gaius Maecenas, a Roman who helped the poets Horace and Virgil.",
+    "themes": [
+     "people",
+     "history",
+     "art"
+    ],
+    "g": 9
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (English entries)",
+  "Webster's Revised Unabridged Dictionary (1913) and GCIDE",
+  "The Century Dictionary and the American Heritage Dictionary (read at Wordnik)",
+  "Merriam-Webster, Dictionary.com, Wordsmith and World Wide Words (single words: detectorist, doryphore)",
+  "Mental Floss, 20 obscure words that describe collectors (check of collector names)",
+  "Wikipedia (sports, crafts and hobbies: names, places and dates)"
+ ],
+ "notes": "New collection, 28 December 2026. Every word has a grade (g) by meaning. No word is marked adult. Old jobs, character traits, government and games have collections of their own and are mostly left out here. Words also in other collections (neighbour, gardener, stargazer, orienteering, philatelist, polymath, dilettante, toxophilite) have the same meaning and grade there."
+}

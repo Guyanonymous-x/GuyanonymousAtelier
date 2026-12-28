@@ -1,0 +1,2125 @@
+{
+ "id": "describing-words",
+ "title": "Describing Words Worth Knowing",
+ "shelf": "H",
+ "inspiredBy": "Phrontistery word list (headwords only, for ideas; its definitions were not read)",
+ "intro": "The right describing word makes a picture in one stroke: a floppy hat, a ramshackle shed, a pristine page. Here are exact words for things and places, old and new, neat and messy, from small everyday ones to splendid old treasures such as sempiternal and tatterdemalion.",
+ "tiers": {
+  "starter": [
+   {
+    "w": "new",
+    "pos": "adjective",
+    "def": "Just made or just bought; not used before.",
+    "ex": "My new boots still squeak.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "old",
+    "pos": "adjective",
+    "def": "Made or born a long time ago.",
+    "ex": "This old teddy bear was my grandpa's.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "clean",
+    "pos": "adjective",
+    "def": "With no dirt on it.",
+    "ex": "Put the clean plates on the shelf.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "dirty",
+    "pos": "adjective",
+    "def": "With mud, dust or stains on it.",
+    "ex": "Take off your dirty socks, please.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "tidy",
+    "pos": "adjective",
+    "def": "With everything put away in its place.",
+    "ex": "The bookshelf is tidy again.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 0
+   },
+   {
+    "w": "broken",
+    "pos": "adjective",
+    "def": "In pieces, or not working any more.",
+    "ex": "We glued the broken cup.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "muddy",
+    "pos": "adjective",
+    "def": "Covered with wet dirt.",
+    "ex": "The dog left muddy paw prints on the floor.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 0
+   },
+   {
+    "w": "floppy",
+    "pos": "adjective",
+    "def": "Soft and hanging down, not able to stand up by itself.",
+    "ex": "The puppy has long, floppy ears.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 0
+   },
+   {
+    "w": "wobbly",
+    "pos": "adjective",
+    "def": "Shaking from side to side.",
+    "ex": "My wobbly tooth is ready to fall out.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 0
+   },
+   {
+    "w": "upside-down",
+    "pos": "adjective",
+    "def": "With the top part at the bottom.",
+    "ex": "A bat takes an upside-down nap.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 0
+   },
+   {
+    "w": "torn",
+    "pos": "adjective",
+    "def": "Pulled apart, with a rip in it.",
+    "ex": "Dad sewed up my torn sleeve.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 1
+   },
+   {
+    "w": "bent",
+    "pos": "adjective",
+    "def": "Not straight any more.",
+    "ex": "A bent spoon lay in the sandbox.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "squashed",
+    "pos": "adjective",
+    "def": "Pressed until it is flat.",
+    "ex": "I found a squashed banana in my backpack.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 1
+   },
+   {
+    "w": "lumpy",
+    "pos": "adjective",
+    "def": "Full of bumps and lumps.",
+    "ex": "The old pillow is lumpy.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "dusty",
+    "pos": "adjective",
+    "def": "Covered with dust, the soft grey powder that settles on things.",
+    "ex": "I wrote my name on the dusty window.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "rusty",
+    "pos": "adjective",
+    "def": "Covered with rust, the flaky orange stuff that grows on wet iron.",
+    "ex": "The rusty gate would not open.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "tools"
+    ],
+    "g": 1
+   },
+   {
+    "w": "tangled",
+    "pos": "adjective",
+    "def": "Twisted together in knots.",
+    "ex": "It took an hour to sort out the tangled kite string.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "leaky",
+    "pos": "adjective",
+    "def": "With a hole or crack that lets water out.",
+    "ex": "Put a bucket under the leaky pipe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "crumpled",
+    "pos": "adjective",
+    "def": "Squeezed into folds and creases.",
+    "ex": "She smoothed out the crumpled map.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cracked",
+    "pos": "adjective",
+    "def": "With thin broken lines in it, but still in one piece.",
+    "ex": "The cracked mug is for pencils now.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "loose",
+    "pos": "adjective",
+    "def": "Not held firmly in place.",
+    "ex": "A loose button fell off my coat.",
+    "say": "LOOSS",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "tight",
+    "pos": "adjective",
+    "def": "Fitting very closely, or pulled very firmly.",
+    "ex": "These skates are too tight for me.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 1
+   },
+   {
+    "w": "stiff",
+    "pos": "adjective",
+    "def": "Hard to bend.",
+    "ex": "My frozen mitts were as stiff as boards.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 1
+   },
+   {
+    "w": "cosy",
+    "pos": "adjective",
+    "def": "Warm, soft and nice to be in.",
+    "ex": "We made a cosy den from blankets.",
+    "say": "KOH-zee",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 1
+   },
+   {
+    "w": "mossy",
+    "pos": "adjective",
+    "def": "Covered with moss, a tiny, soft green plant.",
+    "ex": "The frog sat on a mossy stone.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 1
+   },
+   {
+    "w": "homemade",
+    "pos": "adjective",
+    "def": "Made at home, not in a factory.",
+    "ex": "We brought homemade soup to our neighbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "food"
+    ],
+    "g": 1
+   },
+   {
+    "w": "hollow",
+    "pos": "adjective",
+    "def": "Empty on the inside.",
+    "ex": "An owl sleeps in the hollow tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 2
+   },
+   {
+    "w": "spotless",
+    "pos": "adjective",
+    "def": "So clean that you cannot find one spot.",
+    "ex": "After the big wash, the van was spotless.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "handmade",
+    "pos": "adjective",
+    "def": "Made by a person's hands, not by a machine.",
+    "ex": "Every handmade bowl is a little different.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 2
+   },
+   {
+    "w": "worn-out",
+    "pos": "adjective",
+    "def": "Used so much that it is no good any more.",
+    "ex": "My worn-out runners have holes in the toes.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 2
+   },
+   {
+    "w": "creaky",
+    "pos": "adjective",
+    "def": "Making long squeaking noises when it moves.",
+    "ex": "The third step is creaky, so tiptoe.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 2
+   },
+   {
+    "w": "lopsided",
+    "pos": "adjective",
+    "def": "Higher or bigger on one side than the other.",
+    "ex": "We laughed at our lopsided snowman.",
+    "say": "LOP-sy-did",
+    "note": "",
+    "themes": [],
+    "g": 2
+   },
+   {
+    "w": "shadowy",
+    "pos": "adjective",
+    "def": "Full of shadows, so that you cannot see well.",
+    "ex": "Something moved in the shadowy corner.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 2
+   },
+   {
+    "w": "moonlit",
+    "pos": "adjective",
+    "def": "Lit up by the moon.",
+    "ex": "We went for a walk on the moonlit snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 2
+   }
+  ],
+  "stretch": [
+   {
+    "w": "shabby",
+    "pos": "adjective",
+    "def": "Looking old and worn, because nobody has taken care of it.",
+    "ex": "The shabby armchair is the cat's favourite.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "tattered",
+    "pos": "adjective",
+    "def": "Torn into hanging strips.",
+    "ex": "A tattered flag flapped over the fort.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "frayed",
+    "pos": "adjective",
+    "def": "Worn so that loose threads stick out at the edge.",
+    "ex": "Swap that frayed rope before you climb.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "jumbled",
+    "pos": "adjective",
+    "def": "Mixed up in no order at all.",
+    "ex": "Jumbled puzzle pieces covered the table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cluttered",
+    "pos": "adjective",
+    "def": "Crowded with too many things.",
+    "ex": "There was no room to write on the cluttered desk.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 3
+   },
+   {
+    "w": "fragile",
+    "pos": "adjective",
+    "def": "Easy to break.",
+    "ex": "The box of glass birds was marked \"fragile\".",
+    "say": "FRA-jile",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "flimsy",
+    "pos": "adjective",
+    "def": "Thin, weak and easy to tear or break.",
+    "ex": "The flimsy tent blew down in the first wind.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 3
+   },
+   {
+    "w": "sturdy",
+    "pos": "adjective",
+    "def": "Strong and well made.",
+    "ex": "We need a sturdy ladder for the apple tree.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 3
+   },
+   {
+    "w": "overgrown",
+    "pos": "adjective",
+    "def": "Covered with plants that nobody has cut back.",
+    "ex": "An overgrown path led to the old mill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 3
+   },
+   {
+    "w": "scarce",
+    "pos": "adjective",
+    "def": "Hard to find, because there is so little of it.",
+    "ex": "Berries were scarce after the dry summer.",
+    "say": "SKAIRSS",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 3
+   },
+   {
+    "w": "moth-eaten",
+    "pos": "adjective",
+    "def": "With small holes made by the young of moths; also, old and worn.",
+    "ex": "The wool hat was too moth-eaten to wear.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "battered",
+    "pos": "adjective",
+    "def": "Bumped and dented from long, hard use.",
+    "ex": "Her battered suitcase has been to nine countries.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "dog-eared",
+    "pos": "adjective",
+    "def": "With the corners of the pages folded or bent down.",
+    "ex": "You can tell this dog-eared book is loved.",
+    "say": "",
+    "note": "The folded corner looks like the ear of a dog.",
+    "themes": [
+     "books"
+    ],
+    "g": 3
+   },
+   {
+    "w": "shipshape",
+    "pos": "adjective",
+    "def": "Neat, with everything in its proper place.",
+    "ex": "The crew kept the little cabin shipshape.",
+    "say": "",
+    "note": "Sailors had to keep their small quarters in good order.",
+    "themes": [
+     "order and mess",
+     "sea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "spick-and-span",
+    "pos": "adjective",
+    "def": "Fresh, neat and perfectly clean.",
+    "ex": "By noon the kitchen was spick-and-span.",
+    "say": "",
+    "note": "From an old saying, \"spick and span new\": as new as a fresh nail and a fresh chip of wood.",
+    "themes": [
+     "order and mess",
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "delicate",
+    "pos": "adjective",
+    "def": "Fine, thin and easily hurt.",
+    "ex": "Do not touch the delicate wings of the butterfly.",
+    "say": "DEL-ih-kut",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "mismatched",
+    "pos": "adjective",
+    "def": "Not belonging together.",
+    "ex": "I wore mismatched socks on purpose.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 3
+   },
+   {
+    "w": "chock-full",
+    "pos": "adjective",
+    "def": "So full that nothing more will fit.",
+    "ex": "The library van was chock-full of books.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "how much",
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "watertight",
+    "pos": "adjective",
+    "def": "Closed so well that no water can get in or out.",
+    "ex": "Keep your matches in a watertight tin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "sea"
+    ],
+    "g": 3
+   },
+   {
+    "w": "askew",
+    "pos": "adjective",
+    "def": "Not straight; turned to one side.",
+    "ex": "The painting hung askew after the door slammed.",
+    "say": "uh-SKYOO",
+    "note": "",
+    "themes": [],
+    "g": 3
+   },
+   {
+    "w": "ajar",
+    "pos": "adjective",
+    "def": "Of a door, open just a little.",
+    "ex": "Leave the door ajar so that the cat can come in.",
+    "say": "uh-JAR",
+    "note": "",
+    "themes": [
+     "home"
+    ],
+    "g": 3
+   },
+   {
+    "w": "galore",
+    "pos": "adjective",
+    "def": "In great numbers. It comes after its word.",
+    "ex": "At the fair there were games galore.",
+    "say": "guh-LOR",
+    "note": "From Irish or Scottish Gaelic words that mean \"enough\" or \"plenty\".",
+    "themes": [
+     "how much",
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "threadbare",
+    "pos": "adjective",
+    "def": "Worn so thin that the bare threads show.",
+    "ex": "You could see the floor through the threadbare rug.",
+    "say": "THRED-bair",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 4
+   },
+   {
+    "w": "brittle",
+    "pos": "adjective",
+    "def": "Hard, but quick to snap.",
+    "ex": "The brittle twigs cracked under our boots.",
+    "say": "",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "rugged",
+    "pos": "adjective",
+    "def": "Rough, rocky and uneven.",
+    "ex": "Waves crash on the rugged coast of Newfoundland.",
+    "say": "RUG-id",
+    "note": "",
+    "themes": [
+     "land"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dingy",
+    "pos": "adjective",
+    "def": "Dark, dull and rather dirty.",
+    "ex": "A coat of yellow paint cheered up the dingy hall.",
+    "say": "DIN-jee",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 4
+   },
+   {
+    "w": "makeshift",
+    "pos": "adjective",
+    "def": "Made quickly from what is at hand, to do for now.",
+    "ex": "A log and a plank became our makeshift bench.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sparse",
+    "pos": "adjective",
+    "def": "Few and spread far apart.",
+    "ex": "Trees grow sparse as you travel north.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 4
+   },
+   {
+    "w": "dense",
+    "pos": "adjective",
+    "def": "Packed very closely together.",
+    "ex": "We could not see through the dense fog.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ample",
+    "pos": "adjective",
+    "def": "More than enough.",
+    "ex": "There is ample room for ten at this table.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 4
+   },
+   {
+    "w": "abundant",
+    "pos": "adjective",
+    "def": "There in large amounts.",
+    "ex": "Salmon were once abundant in this stream.",
+    "say": "uh-BUN-dunt",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 4
+   },
+   {
+    "w": "windswept",
+    "pos": "adjective",
+    "def": "Open to strong winds.",
+    "ex": "Only grass grows on the windswept hill.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 4
+   },
+   {
+    "w": "tumbledown",
+    "pos": "adjective",
+    "def": "Of a building, so old and broken that it is falling to bits.",
+    "ex": "Swallows nest in the tumbledown cabin.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ornate",
+    "pos": "adjective",
+    "def": "Covered with a lot of fancy decoration.",
+    "ex": "An ornate gold frame hung around a very small picture.",
+    "say": "or-NAYT",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 4
+   },
+   {
+    "w": "intact",
+    "pos": "adjective",
+    "def": "Whole, with no part broken or missing.",
+    "ex": "They dug up a clay pot that was still intact.",
+    "say": "in-TAKT",
+    "note": "",
+    "themes": [],
+    "g": 4
+   },
+   {
+    "w": "gnarled",
+    "pos": "adjective",
+    "def": "Twisted, knobbly and rough with age.",
+    "ex": "We sat under a gnarled old oak.",
+    "say": "NARLD",
+    "note": "",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "secluded",
+    "pos": "adjective",
+    "def": "Quiet, private and away from other people.",
+    "ex": "They had lunch at a secluded beach.",
+    "say": "sih-KLOO-did",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 4
+   },
+   {
+    "w": "newfangled",
+    "pos": "adjective",
+    "def": "Very new, and a bit too clever, in the opinion of the person who says so.",
+    "ex": "Great-Aunt Rose does not trust that newfangled kettle.",
+    "say": "NYOO-FANG-guld",
+    "note": "",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 4
+   }
+  ],
+  "expert": [
+   {
+    "w": "ramshackle",
+    "pos": "adjective",
+    "def": "Badly built or badly kept, and looking ready to fall down.",
+    "ex": "They keep their hens in a ramshackle shed.",
+    "say": "RAM-shak-ul",
+    "note": "From an older word for ransacked (searched and left in a mess).",
+    "themes": [
+     "buildings",
+     "fun to say"
+    ],
+    "g": 5
+   },
+   {
+    "w": "pristine",
+    "pos": "adjective",
+    "def": "As fresh and clean as when it was new; not spoiled.",
+    "ex": "Nobody had stepped on the pristine snow.",
+    "say": "PRIS-teen",
+    "note": "From Latin for \"earliest\" or \"original\".",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "dilapidated",
+    "pos": "adjective",
+    "def": "In very bad condition, because nobody has looked after it.",
+    "ex": "Neighbours joined in to repair the dilapidated rink.",
+    "say": "dih-LAP-ih-day-tid",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "immaculate",
+    "pos": "adjective",
+    "def": "Perfectly clean, without one mark.",
+    "ex": "The nurse wore an immaculate white jacket.",
+    "say": "ih-MAK-yuh-lut",
+    "note": "From Latin for \"without a spot\".",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "unkempt",
+    "pos": "adjective",
+    "def": "Not combed, or not cared for.",
+    "ex": "An unkempt garden can be full of bees.",
+    "say": "un-KEMPT",
+    "note": "It first meant \"not combed\"; kempt is the old form of combed.",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "dishevelled",
+    "pos": "adjective",
+    "def": "With hair or clothes in a mess.",
+    "ex": "He came in from the wind, pink and dishevelled.",
+    "say": "dih-SHEV-uld",
+    "note": "From an old French word about hair that has come undone.",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "haphazard",
+    "pos": "adjective",
+    "def": "Done by chance, with no plan.",
+    "ex": "Books stood in haphazard piles on the stairs.",
+    "say": "hap-HAZ-urd",
+    "note": "Hap is an old word for luck or chance.",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "motley",
+    "pos": "adjective",
+    "def": "Made up of many different sorts that do not seem to go together.",
+    "ex": "A motley crowd of pets waited at the vet's.",
+    "say": "MOT-lee",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "intricate",
+    "pos": "adjective",
+    "def": "With many small parts or details that fit together.",
+    "ex": "She cut an intricate snowflake out of paper.",
+    "say": "IN-trih-kut",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 5
+   },
+   {
+    "w": "gaudy",
+    "pos": "adjective",
+    "def": "Too bright and showy to be beautiful.",
+    "ex": "A gaudy plastic crown sat on the shelf.",
+    "say": "GAW-dee",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sprawling",
+    "pos": "adjective",
+    "def": "Spreading out in many directions, without much of a plan.",
+    "ex": "From the hill you can see the whole sprawling city.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 5
+   },
+   {
+    "w": "weather-beaten",
+    "pos": "adjective",
+    "def": "Worn and roughened by years in wind and rain.",
+    "ex": "A weather-beaten sign still points to the harbour.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "bleak",
+    "pos": "adjective",
+    "def": "Cold, bare and without shelter.",
+    "ex": "No one lives on that bleak island in winter.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 5
+   },
+   {
+    "w": "miscellaneous",
+    "pos": "adjective",
+    "def": "Of many kinds, put together in one group.",
+    "ex": "Put the odd buttons in the miscellaneous jar.",
+    "say": "mis-uh-LAY-nee-us",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 5
+   },
+   {
+    "w": "unwieldy",
+    "pos": "adjective",
+    "def": "Hard to carry or move, because of its size or shape.",
+    "ex": "It took four of us to get the unwieldy sofa upstairs.",
+    "say": "un-WEEL-dee",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "indelible",
+    "pos": "adjective",
+    "def": "Impossible to wash off or rub out.",
+    "ex": "Do not write on the desk with indelible ink.",
+    "say": "in-DEL-ih-bul",
+    "note": "",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "bedraggled",
+    "pos": "adjective",
+    "def": "Wet, limp and dirty.",
+    "ex": "A bedraggled kitten turned up in the rain.",
+    "say": "bih-DRAG-uld",
+    "note": "",
+    "themes": [
+     "weather"
+    ],
+    "g": 5
+   },
+   {
+    "w": "primeval",
+    "pos": "adjective",
+    "def": "Belonging to the earliest ages of the world.",
+    "ex": "Giant ferns grew in the primeval swamps.",
+    "say": "pry-MEE-vul",
+    "note": "Longfellow's poem Evangeline, about the Acadians, opens with \"the forest primeval\".",
+    "themes": [
+     "nature"
+    ],
+    "g": 5
+   },
+   {
+    "w": "foxed",
+    "pos": "adjective",
+    "def": "Of old paper, marked with yellowish brown spots.",
+    "ex": "The map is foxed, but you can still read it.",
+    "say": "FOKST",
+    "note": "",
+    "themes": [
+     "books"
+    ],
+    "g": 5
+   },
+   {
+    "w": "clapped-out",
+    "pos": "adjective",
+    "def": "Worn out from long use and hardly working.",
+    "ex": "Their clapped-out van made it as far as Moose Jaw.",
+    "say": "",
+    "note": "British slang, used mostly of cars and machines.",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 5
+   },
+   {
+    "w": "crazed",
+    "pos": "adjective",
+    "def": "Of a glazed pot (one with a glassy coat), covered with a net of tiny cracks.",
+    "ex": "Grandmother's crazed teapot does not leak.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lavish",
+    "pos": "adjective",
+    "def": "Very rich or generous, sometimes too much so.",
+    "ex": "They served a lavish wedding feast for three hundred guests.",
+    "say": "LAV-ish",
+    "note": "From an old French word for a downpour of rain.",
+    "themes": [
+     "how much"
+    ],
+    "g": 6
+   },
+   {
+    "w": "decrepit",
+    "pos": "adjective",
+    "def": "Worn out and weak with age.",
+    "ex": "The decrepit lift stopped between two floors.",
+    "say": "dih-KREP-it",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "derelict",
+    "pos": "adjective",
+    "def": "Left empty by its owner and falling into ruin.",
+    "ex": "Artists turned the derelict factory into studios.",
+    "say": "DAIR-uh-likt",
+    "note": "",
+    "themes": [
+     "buildings"
+    ],
+    "g": 6
+   },
+   {
+    "w": "rudimentary",
+    "pos": "adjective",
+    "def": "Very simple, with only the most basic parts.",
+    "ex": "The campers built a rudimentary stove from three stones.",
+    "say": "roo-dih-MEN-tuh-ree",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 6
+   },
+   {
+    "w": "nondescript",
+    "pos": "adjective",
+    "def": "With nothing special about it that you could describe.",
+    "ex": "Behind the nondescript door was a wonderful bakery.",
+    "say": "non-dih-SKRIPT",
+    "note": "It first meant \"not yet described\", said of plants and animals new to science.",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "stark",
+    "pos": "adjective",
+    "def": "Very plain and bare, with nothing to soften it.",
+    "ex": "One black tree stood stark against the snow.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "resplendent",
+    "pos": "adjective",
+    "def": "Shining and splendid to look at.",
+    "ex": "The dancers were resplendent in red and gold.",
+    "say": "rih-SPLEN-dunt",
+    "note": "",
+    "themes": [
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "copious",
+    "pos": "adjective",
+    "def": "Large in amount.",
+    "ex": "She took copious notes at the lecture.",
+    "say": "KOH-pee-us",
+    "note": "From Latin copia, plenty.",
+    "themes": [
+     "how much"
+    ],
+    "g": 6
+   },
+   {
+    "w": "cumbersome",
+    "pos": "adjective",
+    "def": "Heavy, awkward and slow to use.",
+    "ex": "Early mobile phones were cumbersome things.",
+    "say": "KUM-bur-sum",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "bespoke",
+    "pos": "adjective",
+    "def": "Made specially for one customer.",
+    "ex": "The tailor sews bespoke suits.",
+    "say": "bih-SPOHK",
+    "note": "A customer would \"bespeak\", or order, a thing before it was made.",
+    "themes": [
+     "made"
+    ],
+    "g": 6
+   },
+   {
+    "w": "impervious",
+    "pos": "adjective",
+    "def": "Not letting anything pass through.",
+    "ex": "Clay forms a layer that is impervious to water.",
+    "say": "im-PUR-vee-us",
+    "note": "",
+    "themes": [],
+    "g": 6
+   },
+   {
+    "w": "ubiquitous",
+    "pos": "adjective",
+    "def": "Seeming to be everywhere at once.",
+    "ex": "Pigeons are ubiquitous in big cities.",
+    "say": "yoo-BIK-wih-tus",
+    "note": "From Latin ubique, everywhere.",
+    "themes": [
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "labyrinthine",
+    "pos": "adjective",
+    "def": "Like a maze, full of turns where you can get lost.",
+    "ex": "We lost our way in the labyrinthine streets of the old town.",
+    "say": "lab-uh-RIN-thin",
+    "note": "A labyrinth is a maze.",
+    "themes": [
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "obsolete",
+    "pos": "adjective",
+    "def": "No longer used, because something newer has taken its place.",
+    "ex": "The museum has a room of obsolete telephones.",
+    "say": "OB-suh-leet",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "venerable",
+    "pos": "adjective",
+    "def": "Old and deserving great respect.",
+    "ex": "The village meets under a venerable cedar.",
+    "say": "VEN-ur-uh-bul",
+    "note": "",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "slipshod",
+    "pos": "adjective",
+    "def": "Done in a careless, hurried way.",
+    "ex": "One look at the crooked shelf showed slipshod work.",
+    "say": "SLIP-shod",
+    "note": "It first meant wearing slippers or loose shoes.",
+    "themes": [
+     "made"
+    ],
+    "g": 6
+   },
+   {
+    "w": "jury-rigged",
+    "pos": "adjective",
+    "def": "Repaired for the moment with whatever is at hand.",
+    "ex": "A jury-rigged sail brought the boat home.",
+    "say": "",
+    "note": "At sea, a jury mast is one put up for a time in place of a broken mast.",
+    "themes": [
+     "made",
+     "sea"
+    ],
+    "g": 6
+   },
+   {
+    "w": "diaphanous",
+    "pos": "adjective",
+    "def": "So fine and thin that light shines through.",
+    "ex": "The dragonfly folded its diaphanous wings.",
+    "say": "dy-AF-uh-nus",
+    "note": "From Greek for \"to show through\".",
+    "themes": [
+     "clothes",
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "incandescent",
+    "pos": "adjective",
+    "def": "Glowing because it is very hot.",
+    "ex": "The blacksmith lifted the incandescent iron out of the fire.",
+    "say": "in-kan-DESS-unt",
+    "note": "From Latin for \"to become white\" or \"to glow\".",
+    "themes": [
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "austere",
+    "pos": "adjective",
+    "def": "Very plain and strict, without comfort or decoration.",
+    "ex": "A bed and a chair were all he had in the austere room.",
+    "say": "aw-STEER",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 7
+   },
+   {
+    "w": "squalid",
+    "pos": "adjective",
+    "def": "Dirty and unpleasant, from neglect or great poverty.",
+    "ex": "Reporters wrote about the squalid housing near the mills.",
+    "say": "SKWOL-id",
+    "note": "",
+    "themes": [
+     "places"
+    ],
+    "g": 7
+   },
+   {
+    "w": "superfluous",
+    "pos": "adjective",
+    "def": "More than is needed.",
+    "ex": "Cross out every superfluous word in your essay.",
+    "say": "soo-PUR-floo-us",
+    "note": "",
+    "themes": [
+     "how much"
+    ],
+    "g": 7
+   },
+   {
+    "w": "utilitarian",
+    "pos": "adjective",
+    "def": "Made to be useful, not to be beautiful.",
+    "ex": "The utilitarian grey cupboard holds a lot.",
+    "say": "yoo-til-ih-TAIR-ee-un",
+    "note": "",
+    "themes": [
+     "made"
+    ],
+    "g": 7
+   },
+   {
+    "w": "tortuous",
+    "pos": "adjective",
+    "def": "Full of twists and turns.",
+    "ex": "A tortuous road climbs over the mountain pass.",
+    "say": "TOR-choo-us",
+    "note": "From Latin for \"twisting\".",
+    "themes": [
+     "places"
+    ],
+    "g": 7
+   },
+   {
+    "w": "disparate",
+    "pos": "adjective",
+    "def": "So different that they are hard to put together.",
+    "ex": "The quilt joins disparate scraps into one design.",
+    "say": "DISS-puh-rut",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 7
+   },
+   {
+    "w": "nebulous",
+    "pos": "adjective",
+    "def": "Not clear; as hard to pin down as a cloud.",
+    "ex": "Their plan was still nebulous, so nobody could say what it would cost.",
+    "say": "NEB-yuh-lus",
+    "note": "From Latin nebula, mist or cloud.",
+    "themes": [],
+    "g": 7
+   },
+   {
+    "w": "nascent",
+    "pos": "adjective",
+    "def": "Just coming into being.",
+    "ex": "The nascent town had one street and a well.",
+    "say": "NAY-sunt",
+    "note": "From Latin for \"being born\".",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "vestigial",
+    "pos": "adjective",
+    "def": "Left over from something that was once bigger or useful.",
+    "ex": "A whale has small vestigial hip bones.",
+    "say": "ves-TIJ-ee-ul",
+    "note": "From the same Latin root as vestige, a trace.",
+    "themes": [
+     "nature"
+    ],
+    "g": 7
+   },
+   {
+    "w": "baroque",
+    "pos": "adjective",
+    "def": "Full of curves and rich decoration, as in the grand style of Europe in the 1600s.",
+    "ex": "Gold angels crowd the ceiling of the baroque church.",
+    "say": "buh-ROHK",
+    "note": "Through French from Portuguese barroco, a pearl with an uneven shape.",
+    "themes": [
+     "art"
+    ],
+    "g": 7
+   },
+   {
+    "w": "superannuated",
+    "pos": "adjective",
+    "def": "Too old to be of use, or retired because of age.",
+    "ex": "A superannuated fire engine leads the parade.",
+    "say": "soo-pur-AN-yoo-ay-tid",
+    "note": "From Latin super, over, and annus, year.",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "inchoate",
+    "pos": "adjective",
+    "def": "Only just begun, and not yet properly formed.",
+    "ex": "An inchoate idea for a song kept her awake.",
+    "say": "in-KOH-ut",
+    "note": "From Latin for \"begun\".",
+    "themes": [
+     "time"
+    ],
+    "g": 8
+   },
+   {
+    "w": "desultory",
+    "pos": "adjective",
+    "def": "Jumping from one thing to another, with no plan or purpose.",
+    "ex": "After a desultory search he gave up and made tea.",
+    "say": "DESS-ul-tor-ee",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 8
+   },
+   {
+    "w": "moribund",
+    "pos": "adjective",
+    "def": "Close to its end; dying.",
+    "ex": "Volunteers saved the moribund village newspaper.",
+    "say": "MOR-ih-bund",
+    "note": "From Latin for \"dying\".",
+    "themes": [
+     "time"
+    ],
+    "g": 8
+   }
+  ],
+  "treasure": [
+   {
+    "w": "sempiternal",
+    "pos": "adjective",
+    "def": "Going on for ever, without end.",
+    "ex": "The poet praised the sempiternal sea.",
+    "say": "sem-pih-TUR-nul",
+    "note": "From Latin semper, always, and aeternus, eternal.",
+    "themes": [
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "tatterdemalion",
+    "pos": "adjective",
+    "def": "Ragged and full of tears.",
+    "ex": "Our tatterdemalion kite still flies.",
+    "say": "tat-ur-dih-MAY-lee-un",
+    "note": "The first part is tatter; nobody is sure about the rest.",
+    "themes": [
+     "clothes",
+     "fun to say"
+    ],
+    "g": 3
+   },
+   {
+    "w": "cloud-capped",
+    "pos": "adjective",
+    "def": "With its top in the clouds.",
+    "ex": "A raven circled the cloud-capped mountain.",
+    "say": "",
+    "note": "",
+    "themes": [
+     "land",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "rorulent",
+    "pos": "adjective",
+    "def": "Covered with dew (the small drops that lie on the grass in the morning).",
+    "ex": "Spider webs hung rorulent and shining at sunrise.",
+    "say": "ROR-uh-lunt",
+    "note": "From Latin ros, dew.",
+    "themes": [
+     "nature",
+     "weather"
+    ],
+    "g": 3
+   },
+   {
+    "w": "kenspeckle",
+    "pos": "adjective",
+    "def": "Easy to notice and to recognize.",
+    "ex": "With its pink door, ours is a kenspeckle house.",
+    "say": "KEN-spek-ul",
+    "note": "Used in Scotland and the north of England.",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 4
+   },
+   {
+    "w": "agley",
+    "pos": "adjective",
+    "def": "Gone wrong; not straight.",
+    "ex": "Rain sent our picnic plans agley.",
+    "say": "uh-GLAY",
+    "note": "A Scots word, best known from a poem by Robert Burns.",
+    "themes": [
+     "fun to say"
+    ],
+    "g": 4
+   },
+   {
+    "w": "umbrageous",
+    "pos": "adjective",
+    "def": "Giving shade.",
+    "ex": "Our class read under an umbrageous maple.",
+    "say": "um-BRAY-jus",
+    "note": "",
+    "themes": [
+     "nature",
+     "light"
+    ],
+    "g": 4
+   },
+   {
+    "w": "friable",
+    "pos": "adjective",
+    "def": "Easy to crumble into small bits.",
+    "ex": "Carrots grow well in friable soil.",
+    "say": "FRY-uh-bul",
+    "note": "From Latin for \"to crumble\".",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "sabulous",
+    "pos": "adjective",
+    "def": "Sandy or gritty.",
+    "ex": "After the beach, even our sandwiches were sabulous.",
+    "say": "SAB-yuh-lus",
+    "note": "From Latin sabulum, sand.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "papyraceous",
+    "pos": "adjective",
+    "def": "Thin and dry, like paper.",
+    "ex": "Wasps build papyraceous walls around their nest.",
+    "say": "pap-ih-RAY-shus",
+    "note": "From papyrus, the reed that Egyptians used to make something to write on.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ligneous",
+    "pos": "adjective",
+    "def": "Made of wood, or like wood.",
+    "ex": "Old lavender grows a ligneous stem.",
+    "say": "LIG-nee-us",
+    "note": "From Latin lignum, wood.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "lanuginose",
+    "pos": "adjective",
+    "def": "Covered with fine, soft hair; downy.",
+    "ex": "Stroke the lanuginose leaf: it feels like a mouse's ear.",
+    "say": "luh-NOO-jih-nohss",
+    "note": "From Latin lana, wool.",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "cernuous",
+    "pos": "adjective",
+    "def": "Of a flower, hanging its head.",
+    "ex": "Snowdrops are small, white and cernuous.",
+    "say": "SUR-nyoo-us",
+    "note": "From Latin for \"with the face turned to the earth\".",
+    "themes": [
+     "nature"
+    ],
+    "g": 4
+   },
+   {
+    "w": "spumescent",
+    "pos": "adjective",
+    "def": "Covered with foam, or turning into foam.",
+    "ex": "The spumescent waves broke over the pier.",
+    "say": "spyoo-MESS-unt",
+    "note": "From Latin spuma, foam.",
+    "themes": [
+     "sea"
+    ],
+    "g": 4
+   },
+   {
+    "w": "rubiginous",
+    "pos": "adjective",
+    "def": "Rusty, or the colour of rust.",
+    "ex": "A rubiginous anchor lies in front of the museum.",
+    "say": "roo-BIJ-ih-nus",
+    "note": "From Latin rubigo, rust.",
+    "themes": [
+     "tools"
+    ],
+    "g": 4
+   },
+   {
+    "w": "druxy",
+    "pos": "adjective",
+    "def": "Of wood, with soft, rotten streaks inside.",
+    "ex": "The carpenter tapped the plank and called it druxy.",
+    "say": "DRUK-see",
+    "note": "An old country word in England.",
+    "themes": [
+     "nature",
+     "fun to say"
+    ],
+    "g": 4
+   },
+   {
+    "w": "ticky-tacky",
+    "pos": "adjective",
+    "def": "Cheaply made, of poor material.",
+    "ex": "One hard rain ruined the ticky-tacky playhouse.",
+    "say": "TIK-ee TAK-ee",
+    "note": "Made known by the song Little Boxes, which Malvina Reynolds wrote in 1962.",
+    "themes": [
+     "buildings",
+     "fun to say"
+    ],
+    "g": 4
+   },
+   {
+    "w": "quisquilious",
+    "pos": "adjective",
+    "def": "Made up of odds and ends and rubbish.",
+    "ex": "Under my bed lies a quisquilious heap.",
+    "say": "kwis-KWIL-ee-us",
+    "note": "From Latin quisquiliae, scraps and rubbish.",
+    "themes": [
+     "order and mess",
+     "fun to say"
+    ],
+    "g": 5
+   },
+   {
+    "w": "shambolic",
+    "pos": "adjective",
+    "def": "Very badly organized; in complete disorder.",
+    "ex": "Our shambolic play had three kings and no script.",
+    "say": "sham-BOL-ik",
+    "note": "A British word from the 1900s, probably made from shambles.",
+    "themes": [
+     "order and mess",
+     "fun to say"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fuliginous",
+    "pos": "adjective",
+    "def": "Sooty, or as dark as soot (the black powder that smoke leaves behind).",
+    "ex": "The chimney sweep climbed out, fuliginous and grinning.",
+    "say": "fyoo-LIJ-ih-nus",
+    "note": "From Latin fuligo, soot.",
+    "themes": [
+     "light"
+    ],
+    "g": 5
+   },
+   {
+    "w": "rutilant",
+    "pos": "adjective",
+    "def": "Glowing with a red or golden light.",
+    "ex": "The whole bay turned rutilant at sunset.",
+    "say": "ROO-tih-lunt",
+    "note": "From Latin for \"to redden\".",
+    "themes": [
+     "light"
+    ],
+    "g": 5
+   },
+   {
+    "w": "refulgent",
+    "pos": "adjective",
+    "def": "Shining very brightly.",
+    "ex": "The refulgent sun made us squint.",
+    "say": "rih-FUL-junt",
+    "note": "From Latin for \"to shine back\".",
+    "themes": [
+     "light"
+    ],
+    "g": 5
+   },
+   {
+    "w": "caliginous",
+    "pos": "adjective",
+    "def": "Dark, dim and misty.",
+    "ex": "A lantern swung in the caliginous tunnel.",
+    "say": "kuh-LIJ-ih-nus",
+    "note": "From Latin caligo, mist or darkness.",
+    "themes": [
+     "light"
+    ],
+    "g": 5
+   },
+   {
+    "w": "immarcescible",
+    "pos": "adjective",
+    "def": "Never fading.",
+    "ex": "In the tale, the queen wears a crown of immarcescible roses.",
+    "say": "im-ar-SESS-ih-bul",
+    "note": "From Latin for \"unfading\".",
+    "themes": [
+     "nature",
+     "time"
+    ],
+    "g": 5
+   },
+   {
+    "w": "adamantine",
+    "pos": "adjective",
+    "def": "As hard as diamond; impossible to break.",
+    "ex": "The hero could not cut the adamantine chain.",
+    "say": "ad-uh-MAN-tin",
+    "note": "Adamant is an old name for a stone thought to be the hardest of all.",
+    "themes": [],
+    "g": 5
+   },
+   {
+    "w": "marmoreal",
+    "pos": "adjective",
+    "def": "Like marble: smooth, white and cold.",
+    "ex": "The frozen lake had a marmoreal gleam.",
+    "say": "mar-MOR-ee-ul",
+    "note": "From Latin marmor, marble.",
+    "themes": [
+     "art"
+    ],
+    "g": 5
+   },
+   {
+    "w": "hypaethral",
+    "pos": "adjective",
+    "def": "Open to the sky, with no roof.",
+    "ex": "Swallows fly in and out of the hypaethral temple.",
+    "say": "hy-PEE-thrul",
+    "note": "From Greek for \"under\" and \"clear sky\".",
+    "themes": [
+     "buildings"
+    ],
+    "g": 5
+   },
+   {
+    "w": "ruderal",
+    "pos": "adjective",
+    "def": "Growing on waste ground or among rubble (broken stone and brick).",
+    "ex": "Dandelions and other ruderal plants filled the empty lot.",
+    "say": "ROO-dur-ul",
+    "note": "From Latin rudus, rubble.",
+    "themes": [
+     "nature"
+    ],
+    "g": 5
+   },
+   {
+    "w": "lacustrine",
+    "pos": "adjective",
+    "def": "Living in or belonging to a lake.",
+    "ex": "Loons live a lacustrine life all summer, then fly to the sea.",
+    "say": "luh-KUS-trin",
+    "note": "From Latin lacus, lake.",
+    "themes": [
+     "nature",
+     "land"
+    ],
+    "g": 5
+   },
+   {
+    "w": "riparian",
+    "pos": "adjective",
+    "def": "On or belonging to the bank of a river.",
+    "ex": "Willows and other riparian trees hold the soil in place.",
+    "say": "ry-PAIR-ee-un",
+    "note": "From Latin ripa, river bank.",
+    "themes": [
+     "nature",
+     "land"
+    ],
+    "g": 5
+   },
+   {
+    "w": "vitreous",
+    "pos": "adjective",
+    "def": "Like glass.",
+    "ex": "Quartz has a vitreous shine.",
+    "say": "VIT-ree-us",
+    "note": "From Latin vitrum, glass.",
+    "themes": [
+     "rocks"
+    ],
+    "g": 5
+   },
+   {
+    "w": "fictile",
+    "pos": "adjective",
+    "def": "Made of clay by a potter, or soft enough to be shaped.",
+    "ex": "The museum shows fictile cups from ancient Rome.",
+    "say": "FIK-tul",
+    "note": "From Latin for \"to shape\", the root of fiction too.",
+    "themes": [
+     "made"
+    ],
+    "g": 5
+   },
+   {
+    "w": "sere",
+    "pos": "adjective",
+    "def": "Dry and withered.",
+    "ex": "The sere grass rustled in October.",
+    "say": "SEER",
+    "note": "Poets like this very old word; sear, to scorch, belongs to the same family.",
+    "themes": [
+     "nature"
+    ],
+    "g": 5
+   },
+   {
+    "w": "imbricate",
+    "pos": "adjective",
+    "def": "Overlapping like the tiles on a roof.",
+    "ex": "A pine cone has imbricate scales.",
+    "say": "IM-brih-kut",
+    "note": "From the Latin word for \"tiled\".",
+    "themes": [
+     "pattern"
+    ],
+    "g": 5
+   },
+   {
+    "w": "Augean",
+    "pos": "adjective",
+    "def": "So filthy or messy that cleaning it seems impossible.",
+    "ex": "Emptying the garage was an Augean job.",
+    "say": "aw-JEE-un",
+    "note": "In Greek myth, the stables of King Augeas were not cleaned for years, until Hercules did it.",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Cimmerian",
+    "pos": "adjective",
+    "def": "Extremely dark.",
+    "ex": "We felt our way through the Cimmerian cellar.",
+    "say": "sih-MEER-ee-un",
+    "note": "In old stories the Cimmerians were a people who lived in endless darkness.",
+    "themes": [
+     "light"
+    ],
+    "g": 6
+   },
+   {
+    "w": "farraginous",
+    "pos": "adjective",
+    "def": "Mixed together from all sorts of things.",
+    "ex": "His farraginous collection has keys, teeth, tickets and a trumpet.",
+    "say": "fuh-RAJ-ih-nus",
+    "note": "A farrago is a confused mixture.",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 6
+   },
+   {
+    "w": "serried",
+    "pos": "adjective",
+    "def": "Standing close together in rows.",
+    "ex": "Serried ranks of corn covered the field.",
+    "say": "SAIR-eed",
+    "note": "",
+    "themes": [
+     "order and mess"
+    ],
+    "g": 6
+   },
+   {
+    "w": "antediluvian",
+    "pos": "adjective",
+    "def": "So old or old-fashioned that it is funny.",
+    "ex": "My uncle still uses an antediluvian computer.",
+    "say": "an-tee-dih-LOO-vee-un",
+    "note": "It means \"before the flood\", the great flood in the story of Noah.",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "fugacious",
+    "pos": "adjective",
+    "def": "Lasting only a very short time.",
+    "ex": "Poppies are fugacious; the petals drop in a day.",
+    "say": "fyoo-GAY-shus",
+    "note": "From Latin for \"to flee\".",
+    "themes": [
+     "time"
+    ],
+    "g": 6
+   },
+   {
+    "w": "anfractuous",
+    "pos": "adjective",
+    "def": "Full of windings and turnings.",
+    "ex": "An anfractuous goat path leads down to the sea.",
+    "say": "an-FRAK-choo-us",
+    "note": "From Latin anfractus, a bend.",
+    "themes": [
+     "places"
+    ],
+    "g": 6
+   },
+   {
+    "w": "quaquaversal",
+    "pos": "adjective",
+    "def": "Sloping or pointing away from the middle in every direction.",
+    "ex": "Her quaquaversal hair stuck out like a dandelion clock.",
+    "say": "kway-kwuh-VUR-sul",
+    "note": "From Latin for \"turned every which way\"; scientists use it of domes of rock.",
+    "themes": [
+     "rocks",
+     "fun to say"
+    ],
+    "g": 6
+   },
+   {
+    "w": "bedizened",
+    "pos": "adjective",
+    "def": "Dressed or decorated in far too showy a way.",
+    "ex": "The parade horse was bedizened with bells and purple plumes.",
+    "say": "bih-DY-zund",
+    "note": "",
+    "themes": [
+     "clothes"
+    ],
+    "g": 6
+   },
+   {
+    "w": "chryselephantine",
+    "pos": "adjective",
+    "def": "Made of gold and ivory (the hard white stuff of elephant tusks).",
+    "ex": "Ancient Greek temples held chryselephantine statues.",
+    "say": "kriss-el-ih-FAN-tin",
+    "note": "From the Greek words for \"gold\" and \"of ivory\".",
+    "themes": [
+     "art",
+     "history"
+    ],
+    "g": 6
+   },
+   {
+    "w": "daedal",
+    "pos": "adjective",
+    "def": "Made with great skill and cleverness.",
+    "ex": "We marvelled at the daedal clockwork bird.",
+    "say": "DEE-dul",
+    "note": "Related to Daedalus, the clever craftsman of Greek myth.",
+    "themes": [
+     "made",
+     "art"
+    ],
+    "g": 6
+   },
+   {
+    "w": "Ogygian",
+    "pos": "adjective",
+    "def": "Older than anyone can say; from the dimmest past.",
+    "ex": "They found Ogygian tools deep in the cave.",
+    "say": "oh-JIJ-ee-un",
+    "note": "From Ogyges, a king in the oldest Greek legends.",
+    "themes": [
+     "time"
+    ],
+    "g": 7
+   },
+   {
+    "w": "Churrigueresque",
+    "pos": "adjective",
+    "def": "Decorated to the very limit, as on some Spanish churches of the 1700s.",
+    "ex": "Not a hand's breadth of the Churrigueresque doorway is plain.",
+    "say": "chur-ee-guh-RESK",
+    "note": "Named after the Spanish architect José Benito de Churriguera.",
+    "themes": [
+     "art",
+     "fun to say"
+    ],
+    "g": 7
+   },
+   {
+    "w": "rebarbative",
+    "pos": "adjective",
+    "def": "So unpleasant that it puts people off.",
+    "ex": "A rebarbative concrete wall hides a lovely garden.",
+    "say": "rih-BAR-buh-tiv",
+    "note": "From French, and in the end from Latin barba, beard: to stand beard to beard with someone.",
+    "themes": [],
+    "g": 8
+   },
+   {
+    "w": "tralatitious",
+    "pos": "adjective",
+    "def": "Handed down from one person to the next, often without being checked.",
+    "ex": "The mistake is tralatitious: each writer copied it from the last.",
+    "say": "tral-uh-TISH-us",
+    "note": "",
+    "themes": [
+     "books",
+     "time"
+    ],
+    "g": 9
+   },
+   {
+    "w": "Procrustean",
+    "pos": "adjective",
+    "def": "Forcing everyone or everything to fit one rule, whatever the harm.",
+    "ex": "One Procrustean timetable for every pupil helps nobody.",
+    "say": "proh-KRUSS-tee-un",
+    "note": "In Greek myth, the robber Procrustes made travellers fit his bed by force.",
+    "themes": [
+     "history"
+    ],
+    "g": 9
+   },
+   {
+    "w": "feculent",
+    "pos": "adjective",
+    "def": "Foul with waste or dirt.",
+    "ex": "Engineers built new sewers to drain the feculent river.",
+    "say": "FEK-yuh-lunt",
+    "note": "From a Latin word for \"full of dregs\".",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   },
+   {
+    "w": "stercoraceous",
+    "pos": "adjective",
+    "def": "Made of dung, or like it.",
+    "ex": "The beetle rolls its stercoraceous ball across the sand.",
+    "say": "stur-kuh-RAY-shus",
+    "note": "From Latin stercus, dung.",
+    "themes": [],
+    "g": 12,
+    "adult": true
+   }
+  ]
+ },
+ "sources": [
+  "Wiktionary (English entries)",
+  "Webster's Revised Unabridged Dictionary (1913), in the Collaborative International Dictionary of English",
+  "WordNet (Princeton University)",
+  "Wikipedia (Augeas, Cimmerians, Procrustes, Ruderal species, Churrigueresque, Chryselephantine sculpture, Foxing, Little Boxes)"
+ ],
+ "notes": "Made 28 December 2026. Feelings, character, colours, shapes and the five senses have collections of their own and are mostly left out here. Lopsided is also in shapes, and tatterdemalion (as a noun) in clothing-and-hats and lost-words: same meaning and grade, fresh sentences. Rare words and the origins given were looked up. Unasinous was left out: only one source."
+}
