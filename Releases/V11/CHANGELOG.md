@@ -50,6 +50,9 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 - A debate in class (1790 to 1793) and a classroom escape room (1794, 1795).
 - A story for each letter of the alphabet (1820, 1821).
 
+## New: larger posters
+- "Enlarge the page" now goes to 300 % and 400 %. With "Print on" set to tiles, any sheet prints over many pages with marks to line them up.
+
 ## New: forms, words and finding things
 - "Find me something to do", at the top of the library.
 - Make your own form (1669), and one form for each student of a class.

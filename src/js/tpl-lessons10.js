@@ -71,7 +71,7 @@
           const px = (x - X) / 2, py = (y - Y) / 2, l = (px * px) / (rx * rx) + (py * py) / (ry * ry); if (l > 1) { rx *= Math.sqrt(l); ry *= Math.sqrt(l); }
           const m = rx * rx * py * py + ry * ry * px * px, f = (large === sweep ? -1 : 1) * Math.sqrt(Math.max(0, (rx * rx * ry * ry - m) / m)), cx = f * rx * py / ry, cy = -f * ry * px / rx, mx = (x + X) / 2 + cx, my = (y + Y) / 2 + cy;
           const a0 = Math.atan2((y - my) / ry, (x - mx) / rx); let a1 = Math.atan2((Y - my) / ry, (X - mx) / rx); if (sweep && a1 < a0) a1 += 2 * Math.PI; if (!sweep && a1 > a0) a1 -= 2 * Math.PI;
-          for (let j = 1; j <= 14; j++) { const t = a0 + (a1 - a0) * j / 14; put(mx + rx * Math.cos(t), my + ry * Math.sin(t)); } x = X; y = Y; };
+          const many = Math.max(14, Math.ceil(Math.abs(a1 - a0) / (Math.PI / 45))); for (let j = 1; j <= many; j++) { const t = a0 + (a1 - a0) * j / many; put(mx + rx * Math.cos(t), my + ry * Math.sin(t)); } x = X; y = Y; };
         (d.match(/[a-zA-Z][^a-zA-Z]*/g) || []).forEach(q => {
           const n = (q.slice(1).match(/-?(?:\d+\.?\d*|\.\d+)/g) || []).map(Number), rel = q[0] === q[0].toLowerCase(), k0 = q[0].toUpperCase(), size = PATH_N[k0];
           if (k0 === 'Z') { cur.push(cur[0].slice()); x = sx; y = sy; was = 'Z'; return; }

@@ -60,7 +60,7 @@
       pBool('pgForms', 'PDF to fill in on screen', false),
       pInt('copies', 'Pages in the PDF', 1, 1, 100),
       pSel('least', 'Smallest text (on every sheet)', '0', [['0', 'As designed'], ['8', '8 points, where there is room'], ['10', '10 points, where there is room'], ['12', '12 points, where there is room']]),
-      pSel('pgEnlarge', 'Enlarge the page', '1', [['1', 'No: true size'], ['1.294', '129 %, Letter to Tabloid'], ['1.414', '141 %, A4 to A3'], ['2', '200 %, for a poster in tiles']]),
+      pSel('pgEnlarge', 'Enlarge the page', '1', [['1', 'No: true size'], ['1.294', '129 %, Letter to Tabloid'], ['1.414', '141 %, A4 to A3'], ['2', '200 %, for a poster in tiles'], ['3', '300 %, for a large poster in tiles'], ['4', '400 %, for a very large poster in tiles']]),
       pSel('tile', 'Print on', 'same', [['same', 'One sheet of this size'], ['A4', 'Tiles of A4'], ['Letter', 'Tiles of Letter']]),
       pLen('overlap', 'Tile overlap', 10, 0, 40)
     ];
