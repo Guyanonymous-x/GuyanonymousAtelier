@@ -628,3 +628,5 @@
     .inside-label { font-size: 13px; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
     body.hc .inside-card { background: #000; border-color: #ffd76a; color: #fff; }
     body.hc .tpl-in { color: #fff; }
+    .tpl-item .tpl-top span:first-child { white-space: nowrap; }
+    .tpl-item .tpl-kind { text-align: right; }

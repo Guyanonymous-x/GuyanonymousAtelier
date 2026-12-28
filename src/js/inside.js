@@ -22,11 +22,13 @@
     // what else a choice needs to show: { page: the page that shows it, set: other settings }
     const INSIDE_MORE = { 920: { page: 2 }, 1047: { page: 1 }, 1026: { page: 2 }, 1154: { page: 1 }, 925: { page: 3 }, 950: { page: 1 }, 498: { page: 1 }, 1760: { set: () => ({ stFrom: 'shape' }) },
       335: { set: () => ({ cwSource: 'list' }) }, 1033: { set: value => ({ which: String(value) }) },
+      // one flag by itself is as large as the page
+      ...Object.fromEntries([1765, 1766, 1767, 1768, 1769].map(number => [number, { set: value => (value === 'all' ? {} : { each: '1' }) }])),
       // a passage belongs to a level: the passages of a level follow each other, and the level itself picks its first one
       1005: { set: (value, tpl) => { const p = tpl.params.find(one => one.k === 'level'); let best = null; p.options.forEach(([level]) => { const first = +(p.fills(level, templateDefaults(tpl)).passage ?? templateDefaults(tpl).passage); if (first <= +value && (!best || first > best.first)) best = { first, level }; }); return { level: best.level }; } } };
     const insideSets = (tpl, p, value, P) => Object.assign({}, p.fills ? p.fills(value, P) : null, INSIDE_MORE[tpl.n] && INSIDE_MORE[tpl.n].set ? INSIDE_MORE[tpl.n].set(value, tpl) : null), insidePage = tpl => (INSIDE_MORE[tpl.n] || {}).page || 0;
     // choices that are not a design of their own: all of them, none, my own
-    const NOT_ONE = /^(all\b(?! about)|none\b|no picture|my own|any\b|random\b|custom\b|a mix(ture)?\b|one of each|mixed\b|write my own|blank\b|the rules typed|surprise|use the size|a different one|everything|a row of each)/i;
+    const NOT_ONE = /^(all\b(?! about)|none\b|no picture|my own|any\b|random\b|custom\b|a mix(ture)?\b|one of each|mixed$|write my own|blank:|the rules typed|surprise$|use the size|a different one|everything|a row of each)/i;
     const insideOf = it => {
       if (it.bundle || it.type !== 'sheet') return null;
       const found = INSIDE.get(it.copyOf ? it.copyOf.key : it.key), p = found && it.src.params.find(one => one.k === found[0]);
@@ -53,7 +55,7 @@
       const inside = insideOf(it), pages = (thumbOf(it) || [])[1];
       if (inside) return libEl('div', 'tpl-in' + ' more', TX(NOUNS[inside.noun], inside.count));
       if (pages) return libEl('div', 'tpl-in', pages === 1 ? TX('1 page') : TX('{1} pages', pages));
-      return libEl('div', 'tpl-in', it.type === 'gen' || it.type === 'lissajous' ? 'Make your own' : 'Step by step');
+      return libEl('div', 'tpl-in', it.src.steps ? TX('{1} steps', it.src.steps.length) : 'Make your own');
     }
 
     /* ---------- the page with what is inside a card ---------- */
