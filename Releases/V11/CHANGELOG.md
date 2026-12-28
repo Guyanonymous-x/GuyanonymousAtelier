@@ -1,4 +1,6 @@
-# Guy's Atelier v11.7: changes (in work, not published)
+# v11.7
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
 ## New: big word posters
 - 139 new sheets of posters to hang up, with large lettering, characters and colours of their own. They are in Words, under "Word posters", and in School. The words are in English.
@@ -28,6 +30,16 @@
 ## Better
 - One overused word on each sheet. The long lists for "said" and "walked", and for "big", "small", "good", "nice" and "went", are now seven lists: "More Words for “Said”" (1306, in school 1183), “Walked” (1375, 1252), “Big” (1330, 1207), “Small” (1376, 1253), “Good” (1377, 1254), “Nice” (1378, 1255) and “Went” (1379, 1256). No word is lost. Each list and its poster now show each other.
 - In Words, the posters come first now, in a group of their own: describing words, feelings, doing words, talking and joining, and English idioms. They are still in School too.
+
+## Corrected
+- Childhelp (United States): to write by text, send the word GO (sheets 1149 and 1162).
+- The note on clocks in Canada says that some regions, not only towns, keep the time of the next province.
+
+## Good to know, and not checked
+- The rules on names, pronouns and SOGI 123, the help lines and the clock rules were read again at their sources on 27 December 2026. A few sites did not let us in, and the rules for the United States and the United Kingdom were only searched, not read again.
+- On some drawings and grids, such as number squares and crosswords, there is nothing to type in: print those.
+- Nobody from outside has read the new pages yet. Corrections are welcome.
+- Tried in Edge, Chrome and Firefox. Not tried in Safari or on a real phone.
 
 # v11.6
 

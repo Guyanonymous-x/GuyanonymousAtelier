@@ -3,10 +3,10 @@
     // cell of a table, an empty box, a little square to tick. So every sheet can have them, and none has to list its own.
     // Returns [{ x, y, w, h, kind: 'line' | 'box' | 'tick', name, by: the text it is named after }] in mm.
     function formFields(ops, W, H) {
-      const across = [], down = [], other = [], ticks = [], words = [], r2 = v => Math.round(v * 20) / 20;
+      const across = [], down = [], other = [], ticks = [], words = [], dotted = [], r2 = v => Math.round(v * 20) / 20;
       const seg = (a, b, dashed) => {
         const dx = Math.abs(a[0] - b[0]), dy = Math.abs(a[1] - b[1]); if (dx < 0.05 && dy < 0.05) return;
-        if (dy < 0.05) { if (!dashed) across.push([Math.min(a[0], b[0]), Math.max(a[0], b[0]), a[1]]); } else if (dx < 0.05) { if (!dashed) down.push([Math.min(a[1], b[1]), Math.max(a[1], b[1]), a[0]]); } else other.push([a[0], a[1], b[0], b[1]]);
+        if (dy < 0.05) { if (dashed) dotted.push([Math.min(a[0], b[0]), Math.max(a[0], b[0]), a[1]]); else across.push([Math.min(a[0], b[0]), Math.max(a[0], b[0]), a[1]]); } else if (dx < 0.05) { if (!dashed) down.push([Math.min(a[1], b[1]), Math.max(a[1], b[1]), a[0]]); } else other.push([a[0], a[1], b[0], b[1]]);
       };
       for (const op of ops) {
         if (op.t === 'text') {
@@ -36,7 +36,8 @@
       const add = f => { if (f.x < 0 || f.y < 0 || f.x + f.w > W || f.y + f.h > H) return; if (VT.some(v => v[2] > f.x + 1 && v[2] < f.x + f.w - 1 && v[0] < f.y + f.h - 1 && v[1] > f.y + 1)) return; if (taken.some(t => t.x < f.x + f.w - 0.3 && t.x + t.w > f.x + 0.3 && t.y < f.y + f.h - 0.3 && t.y + t.h > f.y + 0.3)) return; taken.push(f); const after = f.kind === 'tick' ? words.filter(t => /\p{L}/u.test(t.s) && t.x0 > f.x + f.w - 0.5 && t.x0 < f.x + f.w + 8 && t.y0 < f.y + f.h && t.y1 > f.y).sort((a, b) => a.x0 - b.x0)[0] : null, by = after || label(f.x, f.y, f.w, f.h); f.name = by ? by.s.replace(/\s*[:：]\s*$/, '') : ''; f.by = by && by.op; out.push(f); };
       ticks.forEach(t => { if (!words.some(w => hits(w, t.x + 0.3, t.y + 0.3, t.x + t.w - 0.3, t.y + t.h - 0.3)) && clear(t.x + 0.3, t.y + 0.3, t.x + t.w - 0.3, t.y + t.h - 0.3) && !taken.some(o => Math.abs(o.x - t.x) < 1 && Math.abs(o.y - t.y) < 1)) add(Object.assign({ kind: 'tick' }, t)); });
       for (const [x0, x1, y] of HZ) {
-        if (x1 - x0 < 12 || y < 8 || y > H - 3) continue;
+          if (x1 - x0 < 12 || y < 8 || y > H - 3) continue;
+          const same = h => Math.abs(h[0] - x0) < 0.3 && Math.abs(h[1] - x1) < 0.3; if (dotted.some(d => same(d) && d[2] > y + 1.5 && d[2] < y + 12 && HZ.some(h => same(h) && Math.abs(h[2] - 2 * d[2] + y) < 0.3) && !HZ.some(h => same(h) && h[2] > y + 0.3 && h[2] < d[2]))) continue; // the top line of handwriting guides: top, dotted middle, base
         const cut = [x0].concat(VT.filter(v => v[2] > x0 + 0.5 && v[2] < x1 - 0.5 && v[0] < y - 1.5 && v[1] >= y - 0.3).map(v => v[2]), [x1]).sort((a, b) => a - b);
         for (let i = 1; i < cut.length; i++) {
           const a = cut[i - 1], b = cut[i], mid = (a + b) / 2; if (b - a < 12) continue;
@@ -54,7 +55,8 @@
             if (y - top < 6 || !clear(a + 1, top + 0.5, b - 1, y - 1)) continue;
             add({ kind: 'box', x: a + 1, y: top, w: b - a - 2, h: y - top - 0.8 });
           } else {
-            const high = Math.min(tall - 0.8, boxed ? 14 : 7), top = y - high; let left = a + 0.4; const right = b - 0.4;
+            let high = Math.min(tall - 0.8, boxed ? 14 : 7), top = y - high, left = a + 0.4; const right = b - 0.4;
+            if (!boxed && b - a > 30 && HZ.some(h => h[2] > y + 4.5 && h[2] < y + 12 && Math.abs(h[0] - x0) < 0.5 && Math.abs(h[1] - x1) < 0.5)) { const low = Math.max(0, ...words.filter(t => hits(t, a, top + 0.8, b, y - 0.4)).map(t => t.y1)); if (low > top && low < y - 4.6 && words.every(t => !hits(t, a, top + 0.8, b, y - 0.4) || t.x0 > a - 0.6)) { top = low + 0.1; high = y - top; } } // the first of some writing lines, close under a small hint
             const said = words.filter(t => /\p{L}/u.test(t.s) && hits(t, a, lid && boxed ? lid[2] : top + 0.8, b, y - 0.4));
             if (said.length && !boxed) continue; // words with a line under them: a heading
             if (said.length && !said.every(t => /[:：]\s*$/.test(t.s) || (lid && t.y1 < y - 4.5 && y - t.y1 > tall * 0.5 && said.length < 7))) continue; // a cell that already says something

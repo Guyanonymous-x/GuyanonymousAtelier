@@ -12,7 +12,7 @@
       // sheets of these groups that are drawn on, traced, coloured or cut out
       const LESS = numbers('69 74-76 337 357 358 374 915 917 920 927 935 937 939 940 942 948 950 951 956 964 966 970 981 984 985 989 996 998 1000-1003 1009 1016 1097 1098');
       // sheets of pictures, tables and instructions: only a line after its label, or lines to write on, are blanks there
-      const QUIET = numbers('435 912 924 975 976 308 320 322 333 335 407 436 438 456 457 461-463 471 480 483 490 492-497 878-902 914 918 928 929 933 945 946 949 952 954 957 960 961 965 967 969 980 982 983 988 994 995 997 1004 1006 1007 1012-1014 1018 1023 1026 1030 1031 1034-1047');
+      const QUIET = numbers('435 958 912 924 975 976 308 320 322 333 335 407 436 438 456 457 461-463 471 480 483 490 492-497 878-902 914 918 928 929 933 945 946 949 952 954 957 960 961 965 967 969 980 982 983 988 994 995 997 1004 1006 1007 1012-1014 1018 1023 1026 1030 1031 1034-1047');
       const INK = '#1a3373', FACE = 'sw-page', TICKED = 'M', key = (at, name, nth) => REF11.blankOf('spot', at, name, nth);
       // i18n-skip-end
       let own = null; const flows = () => own || (own = new Set(REF11.made.filter(one => one.web).map(one => one.id))); // these have a web page of their own (sheet-web.js)
