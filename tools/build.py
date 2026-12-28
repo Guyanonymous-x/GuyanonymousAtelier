@@ -221,10 +221,13 @@ def main():
             order += sorted(name for name in os.listdir(os.path.join(SRC, 'js')) if name.startswith(item[1:]) and name.endswith('.js'))
         else:
             order.append(item)
+    without = [arg[10:].split(',') for arg in sys.argv if arg.startswith('--without=')]  # --without=trips,pets: new sections that another helper is still writing
     for item in order:
+        if without and isinstance(item, str) and item.startswith('mod-new-') and item[8:-3] in without[0]:
+            continue
         if alone and isinstance(item, str) and item.startswith('mod-ref-') and item in sheets and item[8:-3] not in alone[0]:
             continue
-        if isinstance(item, str) and item.startswith(('mod-ref-', 'mod-punct-')) and not os.path.exists(os.path.join(SRC, 'js', item)):
+        if isinstance(item, str) and item.startswith(('mod-ref-', 'mod-punct-', 'mod-new-', 'mod-songs')) and not os.path.exists(os.path.join(SRC, 'js', item)):
             print('not there yet:', item) if '--say' in sys.argv else None
             continue
         if isinstance(item, tuple):
