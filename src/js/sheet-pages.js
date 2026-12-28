@@ -13,6 +13,7 @@
       const LESS = numbers('69 74-76 337 357 358 374 915 917 920 927 935 937 939 940 942 948 950 951 956 964 966 970 981 984 985 989 996 998 1000-1003 1009 1016 1097 1098');
       // sheets of pictures, tables and instructions: only a line after its label, or lines to write on, are blanks there
       const QUIET = numbers('435 958 912 924 975 976 308 320 322 333 335 407 436 438 456 457 461-463 471 480 483 490 492-497 878-902 914 918 928 929 933 945 946 949 952 954 957 960 961 965 967 969 980 982 983 988 994 995 997 1004 1006 1007 1012-1014 1018 1023 1026 1030 1031 1034-1047');
+      const MOST = 20000; // letters in one answer
       const INK = '#1a3373', FACE = 'sw-page', TICKED = 'M', key = (at, name, nth) => REF11.blankOf('spot', at, name, nth);
       // i18n-skip-end
       let own = null; const flows = () => own || (own = new Set(REF11.made.filter(one => one.web).map(one => one.id))); // these have a web page of their own (sheet-web.js)
@@ -20,10 +21,10 @@
       const wideOf = (text, size) => KIT.tw(text, size, false);
 
       /* ----- the blanks of one page ----- */
-      const kept = new Map();
+      const kept = new Map(); let busy = false; // busy: the form itself is being drawn, so that its blanks can be found
       function blanksOf(tpl, P, at) {
         const name = [tpl.id, at, I18N.cur, I18N.menu, JSON.stringify(P)].join('|'); if (kept.has(name)) return kept.get(name);
-        const rec = new VectorRecorder(), [W, H] = pageDims(P); drawPaperPage(rec, tpl, P, at, { bare: true });
+        const rec = new VectorRecorder(), [W, H] = pageDims(P), was = busy; busy = true; try { drawPaperPage(rec, tpl, P, at, { bare: true }); } finally { busy = was; }
         const quiet = QUIET.has(tpl.n), found = formFields(rec.ops, W, H).filter(one => !quiet || one.kind === 'tick' || (one.kind === 'line' && !one.own)), many = new Map(), blanks = [], used = new Set();
         // lines one under the other to write on are one blank: the words run on from line to line
         const beside = one => found.some(two => two !== one && two.kind === 'line' && !two.own && Math.abs(two.y + two.h - one.y - one.h) < 0.6 && !(one.walled && two.walled)), next = one => found.find(two => two.kind === 'line' && !two.own && !two.led && !used.has(two) && !beside(two) && Math.abs(two.x - one.x) < 0.5 && Math.abs(two.w - one.w) < 0.8 && two.y + two.h - one.y - one.h > 4 && two.y + two.h - one.y - one.h < 12.5);
@@ -48,24 +49,57 @@
           }); return rows;
         });
       }
-      const LEAD = 1.25, LEAST = 1.8, first = blank => (blank.kind === 'box' ? 3.9 : Math.max(2.4, Math.min(4.2, (blank.step || blank.h) * 0.64)));
+      const LEAD = 1.25, LEAST = 2.2, first = blank => (blank.kind === 'box' ? 3.9 : Math.max(2.4, Math.min(4.2, (blank.step || blank.h) * 0.64)));
       function fit(blank, text) {
         const big = first(blank);
-        for (let size = big; size > LEAST; size *= 0.95) {
+        for (let size = big, least = Math.min(LEAST, big * 0.85); size > least; size *= 0.95) {
           if (blank.kind === 'line') { if (wideOf(text, size) <= blank.w - 0.8) return { size, rows: [text] }; continue; }
           const rows = wrap(text, blank.w - 0.8, size); if (blank.kind === 'lines' ? rows.length <= blank.rows : rows.length * size * LEAD <= blank.h) return { size, rows };
           if (blank.kind === 'lines' && size < big * 0.72) return null;
         }
         return null;
       }
+      /* ----- V11.8: an answer that is too long for its blank: the form shows how it begins, and the whole of it is on a page at the end ----- */
+      const plainOf = P => (+P.pgEnlarge > 1 ? Object.assign({}, P, { pgEnlarge: '1' }) : P), NONE = { list: [], pages: [] }; let known = null;
+      // the answers that are too long, numbered in the order of the form, and the rows of their pages
+      function longOf(tpl, P) {
+        const mine = REF11.typed[tpl.id]; if (busy || !mine || !has(tpl)) return NONE; const names = Object.keys(mine).filter(name => name.startsWith('spot|') && typeof mine[name] === 'string'); if (!names.length) return NONE;
+        P = plainOf(P); const name = [tpl.id, I18N.cur, I18N.menu, JSON.stringify(P), JSON.stringify(mine)].join('|'); if (known && known.name === name) return known;
+        const many = formCount(tpl, P), list = [], at = [...new Set(names.map(one => +one.split('|')[1]))].filter(one => one < many).sort((one, two) => one - two);
+        at.forEach(page => blanksOf(tpl, P, page).blanks.forEach(blank => { const text = mine[blank.key]; if (blank.kind !== 'tick' && text && !fit(blank, String(text))) list.push({ nth: list.length + 1, at: page, blank, text: String(text) }); }));
+        const [W, H] = pageDims(P), side = Math.max(12, Math.min(25, +P.ml || 0)), room = { x: side, y: Math.max(12, Math.min(25, +P.mt || 0)), w: W - side * 2, low: H - Math.max(14, Math.min(25, +P.mb || 0)) }, pages = []; let rows = null, y = 0;
+        const turn = () => { rows = []; pages.push(rows); y = room.y + 6; }, add = (text, size, more) => { rows.push(Object.assign({ text, size, y }, more)); y += size * 1.42; };
+        if (list.length) { turn(); add(null, 5.4, { title: true }); y += 3; }
+        list.forEach(one => {
+          const size = 3.9, answer = wrap(one.text.trim(), room.w, size), head = wrap(`(${one.nth}) ` + clean(one.blank.name || TX('Blank')) + ' · ' + TX('page {1}', one.at + 1), room.w, 3.7);
+          if (y + (head.length + Math.min(2, answer.length)) * 5.6 > room.low) turn(); one.on = many + pages.length; head.forEach(row => add(row, 3.7, { bold: true })); y += 0.6;
+          answer.forEach(row => { if (y > room.low) turn(); add(row, size, { typed: true }); }); y += 4;
+        });
+        return (known = { name, list, pages, room });
+      }
+      const more = (tpl, P) => longOf(tpl, P).pages.length;
+      function drawMore(c, tpl, P, at, opts) {
+        const { pages, room } = longOf(tpl, P), many = pages.length && formCount(tpl, P); if (!many || at < many || at >= many + pages.length) return false;
+        const big = +P.pgEnlarge || 1, g = makePen(c, (opts && opts.k || 1) * big, P, !!(opts && opts.screen)), [W, H] = pageDims(plainOf(P)); c.save(); if (big !== 1) c.scale(big, big);
+        if (opts && opts.screen || P.fillPaper) g.layer('Paper colour', () => g.fillRect(0, 0, W, H, P.paper, 1));
+        g.layer('Typed words', () => pages[at - many].forEach(row => g.text(row.title ? TX('Long answers') + ' · ' + ((P.title && String(P.title).trim()) || TX(tpl.name)) : row.text, room.x, row.y, { size: row.title ? Math.min(row.size, room.w / Math.max(1, wideOf(TX('Long answers') + ' · ' + ((P.title && String(P.title).trim()) || TX(tpl.name)), 1)) * 0.92) : row.size, bold: row.title || row.bold, c: row.typed ? INK : P.textCol, free: true })));
+        if (P.footer) g.layer('Footer', () => g.text(TX('page {1} of {2}', at + 1, many + pages.length), W / 2, H - 6, { size: 2.4, align: 'center', base: 'middle', c: P.textCol, free: true }));
+        c.restore(); return true;
+      }
+      // how a long answer begins, in the size and the rows that its blank has room for, and where the whole of it stands
+      function start(blank, one) {
+        const big = first(blank), size = blank.kind === 'lines' ? big * 0.85 : Math.max(Math.min(LEAST, big * 0.85), big * 0.8), wide = blank.w - 0.8, full = TX('… more on page {1} ({2})', one.on, one.nth), mark = !one.nth ? '…' : wideOf(full, size) < wide * 0.6 ? full : `… (${one.nth})`;
+        const many = blank.kind === 'line' ? 1 : blank.kind === 'lines' ? blank.rows : Math.max(1, Math.floor(blank.h / (size * LEAD))), rows = wrap(one.text, wide, size).slice(0, many), last = rows.length - 1;
+        let end = rows[last].trimEnd(); while (end && wideOf(end + ' ' + mark, size) > wide) end = / /.test(end) ? end.replace(/ +[^ ]*$/, '') : end.slice(0, -1); rows[last] = (end ? end + ' ' : '') + mark; return { size, rows };
+      }
       const lowOf = (blank, size) => (blank.own ? blank.y + blank.h / 2 + size * 0.35 : blank.y + blank.h - 0.9); // where the words stand
       function drawTyped(c, tpl, P, at, opts) {
         const mine = REF11.typed[tpl.id]; if (!mine || !has(tpl) || !Object.keys(mine).some(name => name.startsWith('spot|' + at + '|'))) return;
-        const g = makePen(c, opts && opts.k || 1, P, false);
+        const g = makePen(c, opts && opts.k || 1, P, false), longs = longOf(tpl, P).list;
         g.layer('Typed words', () => blanksOf(tpl, P, at).blanks.forEach(blank => {
           const now = mine[blank.key], { x, y, w, h } = blank; if (!now) return;
           if (blank.kind === 'tick') { g.lines([[x + w * 0.2, y + h * 0.52, x + w * 0.42, y + h * 0.78], [x + w * 0.42, y + h * 0.78, x + w * 0.82, y + h * 0.2]], { c: INK, w: Math.max(0.4, w * 0.11), abs: true }); return; }
-          const set = fit(blank, String(now)); if (!set) return;
+          const long = longs.find(one => one.blank.key === blank.key), set = long ? start(blank, long) : fit(blank, String(now)) || start(blank, { text: String(now) });
           set.rows.forEach((row, nth) => g.text(row, x + 0.4, blank.kind === 'line' ? lowOf(blank, set.size) : blank.kind === 'lines' ? y + (nth + 1) * blank.step - 0.9 : y + (nth + 0.5) * set.size * LEAD + set.size * 0.35, { size: set.size, c: INK, free: true }));
         }));
       }
@@ -91,18 +125,18 @@
       const place = (el, page, x, y, w, h, size) => { Object.assign(el.style, { left: x / page.W * 100 + '%', top: y / page.H * 100 + '%', width: w / page.W * 100 + '%', height: h / page.H * 100 + '%' }); if (size) el.style.fontSize = size / page.W * 100 + 'cqw'; };
       function field(tpl, page, blank) {
         const mine = REF11.typed[tpl.id] || {}, el = document.createElement(blank.kind === 'lines' || blank.kind === 'box' ? 'textarea' : 'input'), save = value => { REF11.type(tpl.id, blank.key, value); FOLDER.touch(); };
-        el.autocomplete = 'off'; el.spellcheck = false; el.setAttribute('autocorrect', 'off'); el.setAttribute('writingsuggestions', 'false'); el.setAttribute('aria-label', clean(blank.name || TX('Blank'))); el.className = 'sw-spot';
+        el.autocomplete = 'off'; el.spellcheck = false; el.setAttribute('autocorrect', 'off'); el.setAttribute('writingsuggestions', 'false'); el.setAttribute('aria-label', clean(blank.name || TX('Blank'))); el.className = 'sw-spot'; if (blank.kind !== 'tick') el.maxLength = MOST;
         if (blank.kind === 'tick') { el.type = 'checkbox'; el.checked = !!mine[blank.key]; place(el, page, blank.x, blank.y, blank.w, blank.h, blank.h); el.addEventListener('change', () => save(el.checked)); return el; }
         if (el.tagName === 'INPUT') el.type = 'text'; el.value = mine[blank.key] || '';
         const show = () => {
-          const size = (fit(blank, el.value) || { size: first(blank) }).size;
+          const set = fit(blank, el.value), size = set ? set.size : first(blank) * 0.8; el.classList.toggle('sw-long', !set); el.title = set ? '' : TX('This answer is longer than its space. All of it is on an extra page at the end.');
           if (blank.kind === 'line') place(el, page, blank.x, lowOf(blank, size) - size * 0.35 - blank.h / 2, blank.w, blank.h, size);
           else if (blank.kind === 'lines') { place(el, page, blank.x, blank.y + blank.step / 2 - 0.9 - size * 0.35, blank.w, blank.h, size); el.style.lineHeight = blank.step / page.W * 100 + 'cqw'; }
           else { place(el, page, blank.x, blank.y, blank.w, blank.h, size); el.style.lineHeight = LEAD; }
         };
         el.addEventListener('input', () => {
-          if (!fit(blank, el.value)) { let text = el.value; while (text && !fit(blank, text)) text = text.slice(0, -1); el.value = text; showToast('There is no more room in this space on the page.'); }
-          show(); save(el.value.trim() ? el.value : '');
+          const was = el.classList.contains('sw-long'); show(); if (!was && el.classList.contains('sw-long')) showToast('This answer is longer than its space. All of it is on an extra page at the end.');
+          save(el.value.trim() ? el.value : ''); if (was || el.classList.contains('sw-long') || now.last.length) endPages();
         });
         show(); return el;
       }
@@ -113,20 +147,30 @@
         page.blanks.forEach(blank => box.append(field(tpl, page, blank)));
       }
       function build(tpl, P, warn) {
-        const many = pageCount(tpl, P), [W, H] = pageDims(P), boxes = [], out = []; if (now) now.watch.disconnect(); let warned = false;
+        const many = formCount(tpl, P), [W, H] = pageDims(P), boxes = [], out = []; if (now) now.watch.disconnect(); let warned = false;
         const watch = new IntersectionObserver(seen => seen.forEach(one => { if (one.isIntersecting && !one.target.page) ready(one.target); }), { root: document.getElementById('sheet-web'), rootMargin: '1200px 0px' });
         const ready = box => { if (box.page) return; try { fill(box, tpl, P, box.at); } catch (fault) { console.error(fault); } if (!warned && box.page && box.page.blanks.length) { warned = true; box.before(warn()); } };
         for (let at = 0; at < many; at++) { const box = document.createElement('div'); box.className = FACE; box.at = at; box.style.aspectRatio = W + ' / ' + H; box.setAttribute('role', 'group'); box.setAttribute('aria-label', TX('page {1} of {2}', at + 1, many)); boxes.push(box); out.push(box); }
-        now = { tpl, P, boxes, watch }; const holder = document.createElement('div'); holder.className = 'sw-pages'; holder.append(...out); boxes.slice(0, 2).forEach(ready); boxes.slice(2).forEach(box => watch.observe(box)); return [holder];
+        const holder = document.createElement('div'); holder.className = 'sw-pages'; holder.append(...out); now = { tpl, P, boxes, watch, holder, last: [], timer: 0 }; endPages(true); boxes.slice(0, 2).forEach(ready); boxes.slice(2).forEach(box => watch.observe(box)); return [holder];
+      }
+      // the pages with the long answers, after the form; drawn again a moment after the last letter
+      function endPages(at) {
+        clearTimeout(now.timer); const here = now; if (at !== true) { now.timer = setTimeout(() => { if (now === here) endPages(true); }, 250); return; }
+        const { tpl, P, holder } = now, many = formCount(tpl, P), all = pageCount(tpl, P), before = now.last.length; now.last.forEach(box => box.remove());
+        now.last = Array.from({ length: all - many }, (_, nth) => {
+          const rec = new VectorRecorder(), [W, H] = pageDims(P), box = document.createElement('div'); drawPaperPage(rec, tpl, P, many + nth, {}); box.className = FACE + ' sw-more'; box.style.aspectRatio = W + ' / ' + H; box.setAttribute('role', 'group'); box.setAttribute('aria-label', TX('page {1} of {2}', many + nth + 1, all));
+          box.page = { ops: rec.ops, links: [], W, H, blanks: [] }; box.sheetTexts = rec.ops.filter(op => op.t === 'text'); box.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">${opsToSVGBody(rec.ops, 'wm' + nth).replace(/[\u2060\u200b]/g, '')}</svg>`; holder.append(box); return box;
+        });
+        if (before !== now.last.length) updateHUD();
       }
       const typedOf = () => REF11.typed[now.tpl.id] || {};
       const allText = () => now.boxes.map((box, at) => { const page = blanksOf(now.tpl, now.P, at); return plainText(page.ops, page, typedOf()); }).join('\n\n');
       // the words that are marked on the pages, put together as they stand there
       function marked() {
         const chosen = window.getSelection(); if (!now || !chosen || chosen.isCollapsed) return '';
-        return now.boxes.filter(box => box.page && chosen.containsNode(box, true)).map(box => { const texts = box.sheetTexts, on = [...box.querySelectorAll('svg text')].map((el, at) => (chosen.containsNode(el, true) ? texts[at] : null)).filter(Boolean); return on.length === 1 && chosen.anchorNode === chosen.focusNode ? clean(chosen.toString()) : plainText(on, box.page, typedOf()); }).filter(Boolean).join('\n\n');
+        return now.boxes.concat(now.last).filter(box => box.page && chosen.containsNode(box, true)).map(box => { const texts = box.sheetTexts, on = [...box.querySelectorAll('svg text')].map((el, at) => (chosen.containsNode(el, true) ? texts[at] : null)).filter(Boolean); return on.length === 1 && chosen.anchorNode === chosen.focusNode ? clean(chosen.toString()) : plainText(on, box.page, typedOf()); }).filter(Boolean).join('\n\n');
       }
-      return { has, build, drawTyped, allText, marked, blanksOf, fit, plainText };
+      return { has, build, drawTyped, more, drawMore, allText, marked, blanksOf, fit, plainText };
     })();
 
     /* ----- the bar above a web page: copy, save, open, PDF, and the page as it is drawn ----- */

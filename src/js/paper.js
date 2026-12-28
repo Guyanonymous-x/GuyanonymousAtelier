@@ -98,7 +98,8 @@
       return P.orient === 'landscape' ? [b, a] : [a, b];
     }
     const ownPages = (tpl, P) => (tpl.pages ? Math.max(1, Math.round(tpl.pages(P))) : 1) + (tpl.examples && P.pgExample && P.pgExample !== 'none' ? 1 : 0); // V10: the example is a page of its own
-    function pageCount(tpl, P) {
+    function pageCount(tpl, P) { return formCount(tpl, P) + SHEET_PAGES.more(tpl, P); } // V11.8: and the pages with the answers that are too long for the form
+    function formCount(tpl, P) {
       if (+P.pgEnlarge > 1) P = Object.assign({}, P, { pgEnlarge: '1' }); // the same pages, only larger
       const own = ownPages(tpl, P);
       return Math.max(1, Math.min(400, own * Math.max(1, Math.round(P.copies || 1))));
@@ -420,7 +421,7 @@
       // English: the words of text the user typed on this page keep their spelling (only the app's own words are respelled)
       const typed = () => (tpl.params || []).filter(p => p.type === 'text' && typeof P[p.k] === 'string' && P[p.k] && P[p.k] !== p.def).map(p => P[p.k]);
       const go = () => (I18N.cur === 'en' ? I18N.typedWords(typed(), run) : run());
-      const all = () => { const told = go(); if (!(opts && opts.bare)) SHEET_PAGES.drawTyped(c, tpl, P, pageIdx || 0, opts); return told; }; // V11.7: what was typed in the blanks of this page
+      const all = () => { if (!(opts && opts.bare) && SHEET_PAGES.drawMore(c, tpl, P, pageIdx || 0, opts)) return ''; const told = go(); if (!(opts && opts.bare)) SHEET_PAGES.drawTyped(c, tpl, P, pageIdx || 0, opts); return told; }; // V11.7: what was typed in the blanks of this page
       return lang ? I18N.withLang(lang, all) : all();
     }
     function drawPaperPageIn(c, tpl, P, pageIdx, opts) {

@@ -1,3 +1,15 @@
+# v11.8
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## New: long answers on forms
+- On the forms that you fill in on screen, an answer may now be as long as you like. When it does not fit its space, the form shows how it begins and says where the rest is, and the whole answer is on an extra page at the end, with the name of its question.
+- The extra page is made by itself, on screen, in print and in the PDF, and goes away again when the answer is short.
+- Small writing stays larger than before: at least about 6 points in most spaces.
+
+## Good to know, and not checked
+- Tried in Edge, Chrome and Firefox. Not tried in Safari.
+
 # v11.7
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
