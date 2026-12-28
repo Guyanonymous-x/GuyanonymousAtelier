@@ -10,13 +10,16 @@
      */
     const NEWS = [
       ['11.10', '2026-12-28', [
-        ['section', 'Weird and wonderful words', 'The odd, old and funny words in one place, under Words and under School: exclamations and insults, words that are fun to say, lost words, odd names, fears and crazes. Each list has its poster beside it. In the search, “weird”, “funny” or “rare” finds them too.', '', 'section-weird'],
+        ['section', 'Ten menus, sorted by what you want to do', 'The library is sorted by what you want to do: Teach a subject, Run a classroom, Words and posters, Draw and colour, Make and craft, Patterns and geometry, Games and puzzles, Blank paper, Home and life, and Look it up. The sheets keep their numbers, and your favourites and links still work.', '', 'library'],
+        ['better', 'A picture on every card', 'In the library, every sheet, pattern, lesson and maker shows a small picture of its page, so you can see which graph paper or poster it is before you open it.', '1-10'],
+        ['tool', 'See what is inside', 'A card says how many designs, maps, masks, passages or pages it holds. Tap it to see them all as small pictures, and tap one to open it. Each word subject is now one card, with its school list, full list and poster inside.', '76 966 388 403 420 935 1005 1766'],
+        ['section', 'Weird and wonderful words', 'The odd, old and funny words in one place, under Words and posters: exclamations and insults, words that are fun to say, lost words, odd names, fears and crazes. Each list has its poster beside it. In the search, “weird”, “funny” or “rare” finds them too.', '', 'section-weird'],
         ['sheet', 'One subject on each list', 'Five lists that held two subjects are now ten, each with its own name and poster: Old Exclamations, Polite Insults, Tiny Amounts, Noise and Fuss, Name Words, Fans of Things, -ology and -vore, Animal Adjectives, Blended Words, and Words from Places.', '1187 1188 1211 1215 1218 1262-1266 1827-1831'],
       ]],
       ['11.9', '2026-12-28', [
         ['tool', 'What’s new', 'This page: what is new in each version, with links that open it. It is in the menu at the top.', ''],
         ['tool', 'Hide and reorder the library', 'Hide templates, groups or whole sections that you do not need, put the menus in your own order, and bring things back one by one, by group or all at once.', '', 'arrange'],
-        ['sheet', 'Five new word collections', 'Verbs, describing words, tools and household things, talking and silence, and people and their pastimes. Each has a K to 12 version, a full version and a poster.', '1257-1261 1380-1384 1822-1826', 'section-allwords', 'section-collected'],
+        ['sheet', 'Five new word collections', 'Verbs, describing words, tools and household things, talking and silence, and people and their pastimes. Each has a K to 12 version, a full version and a poster.', '1257-1261 1380-1384 1822-1826', 'section-wordlists', 'section-wordlists'],
         ['better', 'Word posters with meanings', 'Choose “A brief meaning under each word” to put a short definition under every large word: all on one page in small print, or in larger print on more pages. Without it, the posters are as before.', '1500-1538 1564-1568 1570-1610 1612-1639 1641-1644 1646 1648 1822-1826'],
         ['better', 'Word posters fill larger paper', 'On taller paper, such as 11 × 17 inches or A3, the word posters now use the whole sheet, so their words and meanings are larger. Choose the paper under “Page & margins”.', ''],
         ['better', 'Works on older iPads', 'The app stayed blank in Safari 15, which many older iPads have. That is mended. It has not been tried on such an iPad yet.', ''],
@@ -26,13 +29,13 @@
       ]],
       ['11.8', '2026-12-28', [
         ['section', 'Politeness and unspoken rules', 'With examples, sentences to practise, the reasons, questions to think about, and how to set a table.', '1770-1779', 'section-manners'],
-        ['section', 'New to Canada', 'The first weeks, documents, everyday words, phone calls, health care, school, money and winter.', '1740-1747', 'section-arriving'],
-        ['section', 'On your own', 'Viewing a home, moving, bills, a lease and cleaning.', '1730-1737', 'section-living'],
+        ['section', 'New to Canada', 'The first weeks, documents, everyday words, phone calls, health care, school, money and winter.', '1740-1747', 'section-newstart'],
+        ['section', 'On your own', 'Viewing a home, moving, bills, a lease and cleaning.', '1730-1737', 'section-newstart'],
         ['section', 'Pets', 'Care, a daily chart, a record for the vet, notes for a sitter, costs and a lost pet poster.', '1720-1726', 'section-pets'],
         ['section', 'For older adults, in large print', 'A memory book, word searches, sayings to finish, medicines and appointments, a day plan and a phone list.', '1750-1757', 'section-older'],
-        ['section', 'Trips and camping', 'Packing lists, a trip planner, campfires, games for the car, scavenger hunts and a journal.', '1700-1707', 'section-trips'],
-        ['section', 'Parties', 'A planner, guest list, flags with your own words, games, seating, favours to fold, a treasure hunt, and how much food to buy.', '1710-1717', 'section-parties'],
-        ['section', 'Cooking', 'Science in the kitchen, with recipes.', '1682-1689', 'section-cooking'],
+        ['section', 'Trips and camping', 'Packing lists, a trip planner, campfires, games for the car, scavenger hunts and a journal.', '1700-1707', 'section-events'],
+        ['section', 'Parties', 'A planner, guest list, flags with your own words, games, seating, favours to fold, a treasure hunt, and how much food to buy.', '1710-1717', 'section-events'],
+        ['section', 'Cooking', 'Science in the kitchen, with recipes.', '1682-1689', 'section-food'],
         ['sheet', 'Flags to print', 'The world, the United States, Canada, Mexico, and pride flags. One on a page or many, in colour or as a blackline master.', '1765-1769'],
         ['sheet', 'A photo becomes something to make', 'A colouring page, colouring by number, a pixel picture, crosshatching, dots, a silhouette, cross-stitch or a mosaic. And a stencil maker.', '1760 1761'],
         ['sheet', 'Bingo with a hopper on screen', 'It spins and draws a ball at random. Print up to 100 different cards, with numbers, letters or your own words.', '1762'],
@@ -51,8 +54,8 @@
         ['tool', 'On a phone, and without internet', 'A slimmer view on a phone, and the app can be kept on the device.', '', 'store'],
       ]],
       ['11.7', '2026-12-27', [
-        ['section', 'Big word posters', '139 sheets of posters: 100 ways to say an overused word, everyday phrases, lists from A to Z, and one for most word collections.', '1500-1538 1540-1542 1545-1550 1555-1568 1570-1610 1612-1639 1641-1648', 'section-wordposters', 'section-collected'],
-        ['section', 'Word parts, step by step', 'Nine lessons on prefixes, suffixes and roots, from Kindergarten to grade 12, and a poster for each.', '1650-1658 1660-1668', 'section-wordparts'],
+        ['section', 'Big word posters', '139 sheets of posters: 100 ways to say an overused word, everyday phrases, lists from A to Z, and one for most word collections.', '1500-1538 1540-1542 1545-1550 1555-1568 1570-1610 1612-1639 1641-1648', 'section-sayit', 'section-wordlists'],
+        ['section', 'Word parts, step by step', 'Nine lessons on prefixes, suffixes and roots, from Kindergarten to grade 12, and a poster for each.', '1650-1658 1660-1668', 'section-spelling'],
         ['tool', 'Sheets that you fill in on screen', 'About 350 forms, checklists and planners open as a page you can type in. Save the filled-in form and open it again later.', ''],
         ['tool', 'Find words by a word part', 'The dictionary shows all the words with one part, such as -graph or geo-.', '1177 1300'],
         ['better', 'One overused word on each sheet', 'The long lists for said, walked, big, small, good, nice and went are seven lists now.', '1306 1375 1330 1376-1379 1183 1252 1207 1253-1256'],
@@ -60,12 +63,12 @@
         ['better', 'Help lines put right', 'How to write to Childhelp by text in the United States.', '1149 1162'],
       ]],
       ['11.6', '2026-12-27', [
-        ['section', 'Words, a shelf of its own', 'A dictionary of lost, old and less used words, and 74 word collections, in a full version for everyone.', '1300-1374', 'section-allwords'],
-        ['section', 'Words, K to 12', 'The same collections for school, sorted by grade, with practice pages.', '1177-1247', 'section-words'],
-        ['sheet', 'Say what you really mean', 'Posters for tired words and phrases, with clearer words to use instead.', '1430-1468', 'section-saywell'],
+        ['section', 'Words, a shelf of its own', 'A dictionary of lost, old and less used words, and 74 word collections, in a full version for everyone.', '1300-1374', 'section-wordlists'],
+        ['section', 'Words, K to 12', 'The same collections for school, sorted by grade, with practice pages.', '1177-1247', 'section-wordlists'],
+        ['sheet', 'Say what you really mean', 'Posters for tired words and phrases, with clearer words to use instead.', '1430-1468', 'section-sayit'],
         ['sheet', 'English idioms', 'Twelve posters with 192 sayings, what they mean and how they began.', '1480-1491'],
         ['sheet', 'Punctuation, from the period to marks that nobody uses any more', 'Lessons and practice pages with answers.', '1165-1176'],
-        ['tool', 'Mix word lists', 'For any word puzzle, tick collections and letters of the dictionary in any mix.', '', 'section-wordplay'],
+        ['tool', 'Mix word lists', 'For any word puzzle, tick collections and letters of the dictionary in any mix.', '', 'section-dictionary'],
         ['better', 'Output types that cannot work are grey', 'And they say why.', ''],
       ]],
       ['11.5', '2026-12-26', [
@@ -81,7 +84,7 @@
         ['sheet', 'Supporting LGBTQ+ students', 'Five sheets for teachers.', '1159-1163'],
       ]],
       ['11.2', '2026-12-26', [
-        ['better', 'French and Spanish braille', 'The braille and tactile sheets, the braille files and the 3D prints can be in French or Spanish braille.', '', 'section-braille'],
+        ['better', 'French and Spanish braille', 'The braille and tactile sheets, the braille files and the 3D prints can be in French or Spanish braille.', '', 'section-languages'],
       ]],
       ['11.1', '2026-12-26', [
         ['tool', '3D printing', 'Almost any drawing, and 76 sheets, as a file for a 3D printer.', '', 'make'],
@@ -97,7 +100,7 @@
         ['tool', 'Help with every setting', 'Undo and redo, earlier versions, Surprise me, variations, and points on the drawing to drag.', ''],
       ]],
       ['10.1', '2026-12-23', [
-        ['section', 'Reference', '49 pages to look things up: health and safety, children and school, writing, home, rights and money, nature and the sky.', '1109-1138 1140-1158', 'section-reference'],
+        ['section', 'Reference', '49 pages to look things up: health and safety, children and school, writing, home, rights and money, nature and the sky.', '1109-1138 1140-1158', 'section-safety'],
         ['better', 'Maps', 'Every capital is named, the names of lakes and rivers fit, and Newfoundland is all on the page.', '388-392 396 405'],
         ['better', 'Help lines and conversion tables', '', '1032 1035 1040'],
       ]],

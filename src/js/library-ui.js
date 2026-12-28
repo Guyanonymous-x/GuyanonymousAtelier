@@ -4,8 +4,8 @@
      * wide, over the drawing table: the shelves and sections to pick from, or the chosen place with a line about each item.
      */
     const LIB_UI = { open: false, tags: false, spread: new Set(), opened: false, sig: '', key: null };   // spread: the groups and sections that are unfolded; all start folded
-    const SHELF_ICONS = { school: '🎒', art: '🎨', patterns: '✴️', words: '📖', paper: '📐' };
-    const FIGURE_GROUP = 'Figure Studio: heads, bodies, hands and feet';
+    const SHELF_ICONS = { teach: '🍎', room: '🏫', words: '💬', draw: '✏️', make: '✂️', patterns: '✴️', games: '🎲', paper: '📐', home: '🏠', look: '🔎' };
+    const FIGURE_GROUP = 'People: heads, bodies and hands';
 
     const libEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; if (tag === 'button') e.type = 'button'; return e; };
     // a name and how many items it has: "Maths & science" 46
@@ -65,7 +65,7 @@
 
     /* ---------- choosing a place ---------- */
     function libGo(place) {
-      Object.assign(state.lib, { shelf: '', section: '', group: '', q: '' }, place || {});
+      Object.assign(state.lib, { shelf: '', section: '', group: '', inside: '', q: '' }, place || {});
       const L = state.lib;
       if (L.group && !L.section) L.section = LIB.groups.find(g => g.name === L.group).section.id;
       if (L.section) L.shelf = LIB.sections.find(s => s.id === L.section).shelf.id;
@@ -97,16 +97,17 @@
       const row = libEl('div', 'tpl-row'), b = libEl('button', 'tpl-item' + (wide ? ' wide' : ''));
       b.dataset.key = it.key;
       const top = libEl('div', 'tpl-top');
-      top.append(libEl('span', '', libNumber(it)), libEl('span', 'tpl-kind', kindName(it.kind)));
-      const name = libEl('div', 'tpl-name', libName(it));
+      top.append(libEl('span', '', libNumber(it)), libEl('span', 'tpl-kind', it.bundle ? '' : kindName(it.kind)));
+      const name = libEl('div', 'tpl-name', cardName(it));
       if (it.src.lang) name.dataset.notr = '';   // (a sheet made for one language keeps its name in that language)
-      b.append(top, name);
-      if (wide && libDesc(it)) b.appendChild(libEl('div', 'tpl-desc', libDesc(it)));
-      if (where) { const w = libEl('div', 'tpl-where'); w.append(libEl('span', '', it.section.name), document.createTextNode(' › '), libEl('span', '', it.group.name)); b.appendChild(w); }
+      const words = libEl('div', 'tpl-words'); words.append(top, name); b.append(thumbBox(it), words);
+      if (wide && libDesc(it)) words.appendChild(libEl('div', 'tpl-desc', libDesc(it)));
+      words.appendChild(holdsLine(it));
+      if (where) { const w = libEl('div', 'tpl-where'); w.append(libEl('span', '', it.section.name), document.createTextNode(' › '), libEl('span', '', it.group.name)); words.appendChild(w); }
       const found = where && libFoundList(it);
-      if (found) { const w = libEl('div', 'tpl-where', TX('Word list: {1}', found[1])); w.dataset.notr = ''; b.appendChild(w); }
+      if (found) { const w = libEl('div', 'tpl-where', TX('Word list: {1}', found[1])); w.dataset.notr = ''; words.appendChild(w); }
       b.title = libDesc(it);
-      b.addEventListener('click', () => openFound(it));
+      b.addEventListener('click', () => (!found && (it.bundle || insideOf(it)) ? openInside(it) : openFound(it)));
       row.appendChild(b);
       if (it.type === 'sheet') row.appendChild(favStar(it.src));   // V8: the favourite star beside each card
       return row;
@@ -147,13 +148,15 @@
     function libCrumb(host) {
       const L = state.lib;
       if (libQuery().q || !L.shelf) return;
+      const deep = host.id === 'lib-page' && insideNow();
       const bar = libEl('nav', 'lib-crumb'); bar.setAttribute('aria-label', 'Where you are in the library');
       const step = (label, place) => { const b = libEl('button', 'lib-crumb-btn', label); b.addEventListener('click', () => libGo(place)); bar.append(b, libEl('span', 'lib-crumb-sep', '›')); };
       step('Library', {});
       const sh = LIB.shelves.find(s => s.id === L.shelf), sec = LIB.sections.find(s => s.id === L.section);
       if (sec) step(sh.name, { shelf: sh.id });
       if (sec && L.group) step(sec.name, { section: sec.id });
-      bar.appendChild(libEl('span', 'lib-crumb-here', L.group || (sec || sh).name));
+      if (deep) step(L.group, { group: L.group });
+      bar.appendChild(libEl('span', 'lib-crumb-here', deep ? cardName(deep) : L.group || (sec || sh).name));
       host.appendChild(bar);
     }
     function libAlso(host, g) {
@@ -207,7 +210,7 @@
       const page = document.getElementById('lib-page'); if (!page || !LIB_UI.open) return;
       page.innerHTML = '';
       const head = libEl('div', 'lib-page-head'), titles = libEl('div', '');
-      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search, or choose tags. The search finds everything from anywhere.'));
+      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Choose what you want to do, or search by word or number. A picture shows each page, and a card says how much is inside.'));
       const seek = libEl('button', 'brass-btn lib-back lib-seek', 'Search'); seek.addEventListener('click', () => { document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); });
       titles.append(seek); ARRANGE.headButton(titles); head.appendChild(titles);
       if (LIB_UI.opened) {
@@ -219,7 +222,7 @@
       if (!libList() && !state.lib.shelf) page.appendChild(FIND_ME.box());
       libCrumb(page);
       const box = libEl('div', libList() ? 'lib-results' : 'lib-shelves' + (state.lib.shelf ? ' one' : ''));
-      if (libList()) libCards(box, true); else libPlaces(box, true);
+      const deep = insideNow(); if (deep) { box.className = ''; box.append(insideBox(deep)); } else if (libList()) libCards(box, true); else libPlaces(box, true);
       page.appendChild(box); ARRANGE.foot(page);
     }
 
@@ -300,15 +303,6 @@
     }
     function openShelf(id) { if (!doorShelves().some(s => s.id === id)) return; LIB_UI.open = true; document.getElementById('lib-page')?.classList.remove('hidden'); libGo({ shelf: id }); }
     function openLibrary() { state.lib.tags = doorTags(); LIB_UI.open = true; document.getElementById('lib-page')?.classList.remove('hidden'); libGo({}); }
-    // V10: Figure Studio is a group of the Art & craft shelf (key 5 opens it): with the sheet that was open there or its first
-    function openFigureStudio() {
-      const g = LIB.groups.find(x => x.name === FIGURE_GROUP);
-      if (!libCount(g.items)) return;
-      state.lib.tags = [];
-      const cur = libCurrent(), it = cur && cur.group === g ? cur : LIB.byKey.get(LIB_UI.figure) || g.items[0];
-      openLibItem(it.key);
-      libGo({ group: FIGURE_GROUP });
-    }
     function wireLibrary() {
       const on = (id, ev, fn) => document.getElementById(id)?.addEventListener(ev, fn);
       let wait = 0;

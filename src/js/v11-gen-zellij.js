@@ -386,7 +386,7 @@
     const zjAid = P => P.aid && P.cut === 'free' && state.generators.stepIndex >= 4;
 
     defGen({
-      id: ZJ_ID, group: 'Pattern generators', lib: 'Star patterns on tilings', name: 'Zellij Composer', subtitle: 'Lay cut tiles round a star, ring by ring: every tile fits exactly',
+      id: ZJ_ID, group: 'Pattern generators', lib: 'Star patterns', name: 'Zellij Composer', subtitle: 'Lay cut tiles round a star, ring by ring: every tile fits exactly',
       blurb: 'Choose the star in the middle, then lay tiles round it. Only tiles that fit exactly in the edge are offered, and all their turned and mirrored copies are laid with them. Tap beside the edge to choose a place, tap the pale tile to lay it, and tap the tiles laid last to try another shape there.',
       params: [
         gS('star', 'Star in the middle', '8', [['8', '8 points (khatam)'], ['8s', '8 points, sharp'], ['16b', '16 points, blunt'], ['16', '16 points'], ['16s', '16 points, sharp'], ['24b', '24 points, blunt'], ['24', '24 points'], ['24s', '24 points, sharp'], ['12', '12 points'], ['12b', '12 points, blunt'], ['10', '10 points'], ['6', '6 points']], { tip: 'The first tile. Its points decide which angles there are, and so which tiles fit round it. Tiles that do not fit another star fall away.' }),

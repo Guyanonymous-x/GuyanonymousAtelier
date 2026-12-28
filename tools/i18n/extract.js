@@ -8,7 +8,7 @@ const fs = require('fs'), path = require('path');
 const { lexStrings } = require('./lex.js');
 const ROOT = process.env.ATELIER_ROOT || path.resolve(__dirname, '..', '..');
 const SRC = path.join(ROOT, 'src');
-const NOT_TEXT_FILES = new Set(['mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'vendor-d3geo.js', 'wordlists.js', 'i18n.js']);
+const NOT_TEXT_FILES = new Set(['mapdata.js', 'mapdata-water.js', 'mapdata-extra.js', 'mapdata-names.js', 'vendor-d3geo.js', 'wordlists.js', 'i18n.js', 'thumbs.js']);
 
 function jsFiles() {
   const py = fs.readFileSync(path.join(ROOT, 'tools', 'build.py'), 'utf8');

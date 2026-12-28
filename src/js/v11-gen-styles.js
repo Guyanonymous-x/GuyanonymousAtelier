@@ -550,7 +550,7 @@
       /* =========================== CURVED STRAPWORK (idea 30) =========================== */
       const curvedStd = Object.assign({ tiling: '3.12.12', motif: 'rosette', angle: 48, bend: -45, edge: 13, band: 0, petal: 80, star: 45, lw: 1.4 }, SETS[2][1]);
       defGen({
-        id: 'curved-strapwork', group: GRP, lib: 'Star patterns on tilings', name: 'Curved Strapwork', subtitle: 'Star patterns drawn with arcs, loops and soft corners',
+        id: 'curved-strapwork', group: GRP, lib: 'Star patterns', name: 'Curved Strapwork', subtitle: 'Star patterns drawn with arcs, loops and soft corners',
         blurb: 'A star pattern on a tiling, with arcs instead of straight lines. Two lines leave the middle of every tile edge at the contact angle. Both tiles use the same angle, so every line runs on smoothly into the next tile.',
         params: settings(curvedStd, full => [gP('Ready designs', [
           { label: 'Leaves', set: full({}) },
@@ -608,7 +608,7 @@
       const made = REGIONS.map(([id, name, tip, list]) => [name, tip, list.map(([label, set, colours], i) => ({ label, set: Object.assign({ bend: 0, ends: 'sharp', lw: 1, design: id + (i + 1) }, inks(colours), set) }))]);
       REGIONS.forEach(([id, , tip]) => { CST.NOTES[id] = tip; });
       defGen({
-        id: 'regional-styles', group: GRP, lib: 'Star patterns on tilings', name: 'Regional Styles', subtitle: 'Moroccan, Andalusian, Persian, Mamluk, Ottoman and Mughal manners',
+        id: 'regional-styles', group: GRP, lib: 'Star patterns', name: 'Regional Styles', subtitle: 'Moroccan, Andalusian, Persian, Mamluk, Ottoman and Mughal manners',
         blurb: 'Choose a design in the manner of a region, then change anything you like. The designs are our own and copy no building. Many of these patterns and crafts were shared between regions, so none belongs to one region alone.',
         params: settings(made[0][2][0].set, full => made.map(([name, tip, list]) => gP(name, list.map(o => ({ label: o.label, set: full(o.set) })), { tip })), [coloursRow], ['shape', 'border'], ['bend', 'ends', 'points']),
         steps, summary: P => { const r = REGIONS.find(o => o[0] === String(P.design).slice(0, 2)); return r ? r[1] : nameOf(P); },

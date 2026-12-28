@@ -236,7 +236,7 @@
     const jlFlat = P => !(P.bars === 'turned' && JL_NETS[P.net].turned);
 
     defGen({
-      id: 'lattice-screen', group: 'Pattern generators', lib: 'Star patterns on tilings', name: 'Lattice Screens', subtitle: 'Mashrabiya and jali: a screen of bars that stays in one piece',
+      id: 'lattice-screen', group: 'Pattern generators', lib: 'Star patterns', name: 'Lattice Screens', subtitle: 'Mashrabiya and jali: a screen of bars that stays in one piece',
       blurb: 'A mashrabiya is a window screen of turned wood, a jali a pierced screen of stone. Here every bar holds on to the others: the screen is checked by calculation, and parts that would fall out are tied with struts. Cut it from wood, card, acrylic or paper.',
       params: [
         gS('net', 'Pattern of the bars', 'khatam', Object.keys(JL_NETS).map(k => [k, JL_NETS[k].name]), { tip: 'The lines that the bars follow. The last two use the tiling under Advanced.' }),

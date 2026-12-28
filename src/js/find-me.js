@@ -9,14 +9,13 @@
       // i18n-skip-start
       const pick = { grade: 'any', topic: 'any', time: 'any', sort: 'any' }; let shown = [], gone = new Set(), near = false, open = false;
       const topicOf = it => {
-        const place = it.section.name, group = it.group.name; if (/^Music/.test(place)) return 'music'; if (/^Games/.test(place) || /^(Word puzzles$|Word games)/.test(group)) return 'games'; if (/getting along/.test(group)) return 'feelings';
-        if (/^Math/.test(place)) return 'maths'; if (/^Reading/.test(place)) return 'language'; if (/^(Word|Dictionary|Posters)/.test(place)) return 'words'; if (/^Maps/.test(place)) return 'geography'; if (/^Drawing/.test(place)) return 'drawing'; if (/^Colouring/.test(place)) return 'colouring'; if (/^Crafts/.test(place)) return 'crafts';
-        return it.section.shelf === 'patterns' || it.shelf === 'patterns' || /^(Pattern|Islamic|Sacred|Harmonics)/.test(place) ? 'patterns' : '';
+        const menu = it.shelf.id, place = it.section.id; if (menu === 'words') return 'words'; if (menu === 'games') return 'games'; if (menu === 'patterns') return 'patterns'; if (menu === 'make') return 'crafts';
+        return { math: 'maths', science: 'maths', letters: 'language', spelling: 'language', reading: 'language', writing: 'language', languages: 'language', maps: 'geography', feelings: 'feelings', music: 'music', learndraw: 'drawing', sketch: 'drawing', lettering: 'drawing', colouring: 'colouring', illusions: 'colouring' }[place] || '';
       };
-      const SLOW = /^(Learn a craft|Sewing|Weaving|Knitting|Quilt|Solids|Mosaic|Figure Studio|Perspective|Illusions and moving|Plays|Novels|Board, dice)/, QUICK = /^(Mazes|Alphabet|Punctuation|Illusions to look|Spelling|Word puzzles|Pictures, boards|Marking|Number and|Measuring|Cut-out)/;
+      const SLOW = /^(Step-by-step lessons|Sewing|Weaving|Knitting|Solids|Design sheets|People: heads|Perspective|To build|Plays|Stories, comics|Board, dice)/, QUICK = /^(Mazes|Alphabet|Punctuation|To look at|Spelling|Word puzzles|Picture cards|Marking|Numbers and|Measuring|Counters)/;
       const timesOf = it => { const group = it.group.name, kind = it.kind; if (SLOW.test(group)) return ['long', 'middle']; if (QUICK.test(group)) return ['short', 'middle']; return { step: ['middle', 'long'], maker: ['middle', 'long'], picture: ['middle', 'long'], make: ['middle', 'long'], game: ['short', 'middle'], work: ['short', 'middle'], chart: ['short'] }[kind] || ['middle']; };
       const fitsSort = (it, sort) => { const kind = it.kind; return { any: kind !== 'chart', paper: kind === 'work', make: kind === 'make' || it.tags.has('use:cut'), colour: it.tags.has('use:colour') || kind === 'picture', play: kind === 'game', draw: kind === 'step', wall: kind === 'chart' }[sort]; };
-      const ADULT = /not for the classroom/, IDLE = new Set(['blank', 'form', 'guide']);
+      const ADULT = /not school/, IDLE = new Set(['blank', 'form', 'guide']);
       // everything that can be suggested for these answers; relax leaves the time out, then the sort
       function found(relax) {
         const seen = new Set(); return LIB.items.filter(it => {

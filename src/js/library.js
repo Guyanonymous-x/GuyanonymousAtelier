@@ -6,261 +6,272 @@
      * The self-test (--only=library) fails when an item has no home, has two homes, or is named here and does not exist.
      * The French and Spanish copies of a sheet follow their English one and are not written here.
      */
-    // shelf: [id, name, its sections: [id, name, its groups: [name, usual kind, items]]]
-    // Dave, 28 December 2026: "collect the weird word lists and collections and look at ways to make them as easy to find". The odd, old and funny words have a section of their own under Words, and a
-    // group of their own under School: the list and the poster of each subject side by side. They are second places (+): each sheet keeps its home
+    // menu: [id, name, its sections: [id, name, its topics: [name, usual kind, items]]]; where a topic holds two kinds, its items are [kind, items] pairs
+    // Dave, 28 December 2026: "It needs to be better sorted based on uses and needs", "We need it more consistent": ten menus by what someone wants to do, always the same
+    // levels, one home for each template, short names. Their choice: layout A of three. A place with + is a shortcut: the sheet keeps its home
     // i18n-skip-start
-    const WEIRD_IDS = {
-      insults: 'old-exclamations-and-polite-insults polite-insults canadian-insults',
-      funny: 'nonsense-and-fun-to-say noisy-fuss sound-words blended-words very-long-words',
-      lost: 'lost-words words-that-changed-meaning old-jobs verbs-worth-saving describing-words',
-      names: 'things-you-didnt-know-had-names tiny-amounts-and-hullabaloo collective-nouns-animals animal-adjectives nym-and-phile fans-and-philes eponyms words-from-places people-and-pastimes',
-      fears: 'phobias manias-and-cravings telling-the-future ology-vore-animal-adjectives words-for-killing mythical-creatures'
-    };
-    const weirdOf = (ids, ...kinds) => { const numbers = new Map(REF11.made.map(one => [one.id, one.n])); return ids.split(' ').flatMap(id => kinds.map(kind => numbers.get(kind + id))).filter(Boolean).map(number => '+' + number).join(' '); };
-    // the words by which people look for them, in the three languages of the app
-    const WEIRD_ALSO = 'weird strange odd rare unusual funny silly bizarre curious obscure étrange bizarre insolite rare drôle curieux raro extraño curioso insólito divertido gracioso';
-    const isWeird = grp => grp.section.id === 'weird' || /^Weird /.test(grp.name);
+    // the subjects of the word collections: the school list, the full list and the poster of each become one card (see BUNDLES below)
+    const HOME_ONLY = new Set(['words-full-drink-and-revelry', 'words-full-canadian-insults', 'words-full-marriage-and-betrothal', 'words-full-words-for-killing'].map(id => String((REF11.made.find(one => one.id === id) || {}).n)));
+    const wordItems = (name, keep) => (REF11.items(name) || '').split(' ').filter(number => number && HOME_ONLY.has(number) === keep).join(' ');
+    const subjects = shelf => (shelf === 'Home' ? [['guide', ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'].map(one => wordItems('full' + one, true)).join(' ')], ['chart', REF11.items('postersHome')]]
+      : [['guide', REF11.items('words' + shelf)], ['guide', wordItems('full' + shelf, false)], ['chart', REF11.items('posters' + shelf)]]);
     // i18n-skip-end
-    const WEIRD = [
-      ['Old exclamations and polite insults', WEIRD_IDS.insults],
-      ['Funny words and words that are fun to say', WEIRD_IDS.funny],
-      ['Lost, old and changed words', WEIRD_IDS.lost],
-      ['Odd names for things, animals and people', WEIRD_IDS.names],
-      ['Fears, crazes, fortune-telling and strange creatures', WEIRD_IDS.fears]
-    ];
     const LIBRARY = [
-      ['school', 'School', [
-        ['maths', 'Maths & science', [
-          ['Number and calculation', 'work', '36 163 195 196 197 269 325 328 380 381 382 383 384 433 434 490 491 492 493 968 1010 1033'],
-          ['Fractions, algebra and graphs', 'work', '198 199 201 202 203 204 427 432 435 438 460'],
-          ['Geometry and angles', 'work', '38 386 426 429 431 436 437 411 464 948 972 1004'],
-          ['Measuring, time and money', 'work', '200 385 397 407 408 409 410 412 417 418 430 480 481 482 918 969 1011 1019'],
-          ['Cut-out counters, blocks and spinners', 'make', '413 425 428'],
-          ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
-          ['Coding and computers', 'work', '921 925 960 965 980 999'],
-          ['Science experiments, step by step', 'work', REF11.items('science')],
-          ['Posters: science and math', 'chart', REF11.items('sciPosters')],
-          ['A classroom escape room', 'game', REF11.items('escape')],
-        ].filter(([, , items]) => items)],
-        ['reading', 'Reading, writing & languages', [
-          ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
+      ['teach', 'Teach a subject', [
+        ['letters', 'Letters and handwriting', [
+          ['Printing and cursive', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
           ['Alphabet and desk strips', 'chart', '324 326 904 308'],
+        ]],
+        ['spelling', 'Spelling and grammar', [
           ['Spelling and word work', 'work', '+1670 +1671 160 162 313 314 315 316 317 318 319 320 321 322 323 335 336 337 338 339 406 498 919'],
-          ['Writing: planning and editing', 'work', '182 211 342 343 344 348 349 350 351 353 376 441 442 445 1018 1028 1029'],
-          ['Punctuation, step by step', 'work', REF11.items('punct')],
-          ['Reading', 'work', '136 334 345 374 443 444 497 946 979 991 992 994 1005'],
-          ['Novels, scripts, comics and poetry', 'form', '66 67 68 69 70 71 72 73 74 75 76 220 221 222 223'],
+          ['Punctuation', 'work', REF11.items('punct')],
+          ['Word parts: lessons', 'work', REF11.items('wordParts') + ' +1131'],
+          ['Word parts: posters', 'chart', REF11.items('partPosters')],
+        ]],
+        ['reading', 'Reading', [
+          ['Reading skills and passages', 'work', '136 334 345 374 443 444 497 946 979 991 992 994 1005'],
+          ['Picture cards and new learners', 'make', '933 947 967 976 984'],
+        ]],
+        ['writing', 'Writing and speaking', [
+          ['Plan and edit writing', 'work', '182 211 342 343 344 348 349 350 351 353 376 441 442 445 1018 1028 1029'],
+          ['Stories, comics and poems', 'form', '66 67 68 69 70 71 72 73 74 75 76 220 221 222 223'],
           ['Plays and acting', 'make', '924 957 966 989 990'],
-          ['Other languages', 'work', '454 494 495 496 1015 1020'],
-          ['Pictures, boards and new learners', 'make', '933 947 967 976 984'],
+          ['Class debates', 'work', REF11.items('debate')],
         ]],
-        // Dave, 27 December 2026: lessons on prefixes and suffixes "by grade level"
-        ['wordparts', 'Word parts, step by step: prefixes, suffixes and roots', [
-          ['Lessons, Kindergarten to grade 12', 'work', REF11.items('wordParts')],
-          ['Posters of the word parts', 'chart', REF11.items('partPosters')],
-          ['All the common parts on one sheet', 'chart', '+1131'],
+        ['math', 'Math', [
+          ['Numbers and calculation', 'work', '36 163 195 196 197 269 325 328 380 381 382 383 384 433 434 490 491 492 493 968 1010 1033'],
+          ['Fractions, algebra and graphs', 'work', '198 199 201 202 203 204 427 432 435 438 460'],
+          ['Shapes and angles', 'work', '38 386 426 429 431 436 437 411 464 948 972 1004'],
+          ['Measuring, time and money', 'work', '200 385 397 407 408 409 410 412 417 418 430 480 481 482 918 969 1011 1019'],
+          ['Counters, blocks and spinners', 'make', '413 425 428'],
         ]],
-        ['words', 'Words, K to 12: collections and dictionary', [
-          ['A dictionary, A to Z (K to 12)', 'guide', REF11.items('wordsDictionary')],
-          ['Weird and wonderful words (K to 12)', 'guide', weirdOf(WEIRD.map(one => one[1]).join(' ').replace('canadian-insults ', ''), 'words-', 'poster-')],
-          ['Lost and old words (K to 12)', 'guide', REF11.items('wordsE')],
-          ['Word play and wonder (K to 12)', 'guide', REF11.items('wordsD')],
-          ['Places (K to 12)', 'guide', REF11.items('wordsA')],
-          ['Things and kinds (K to 12)', 'guide', REF11.items('wordsB')],
-          ['A writer’s toolbox (K to 12)', 'guide', REF11.items('wordsC')],
-          ['Building words from Greek and Latin (K to 12)', 'guide', REF11.items('wordsF')],
-          ['Subjects and ideas (K to 12)', 'guide', REF11.items('wordsG')],
-          ['Canada and winter (K to 12)', 'guide', REF11.items('wordsH')],
-          ['Patterns and drawing (K to 12)', 'guide', REF11.items('wordsI')],
-        ].filter(([, , items]) => items)],
-        // Dave, 27 December 2026: posters and lessons that help students say what they really mean
-        ['saywell', 'Posters: say what you mean, and English idioms', [
-          ['Many ways to say one word', 'chart', REF11.items('ways')],
-          ['Many overused words on one poster', 'chart', REF11.items('quilts')],
-          ['Everyday phrases', 'chart', REF11.items('phrases')],
-          ['Word lists from A to Z', 'chart', REF11.items('letters')],
-          ['A story for each letter', 'work', REF11.items('letterStories')],
-          ['The word collections', 'chart', [...'ABCDEFGHI'].map(shelf => REF11.items('posters' + shelf)).filter(Boolean).join(' ')],
-          ['English idioms: what they mean and where they come from', 'chart', REF11.items('idioms')],
-          ['Describing words', 'chart', REF11.items('sayD')],
-          ['Feelings', 'chart', REF11.items('sayF')],
-          ['Doing words', 'chart', REF11.items('sayV')],
-          ['Talking and joining', 'chart', REF11.items('sayP')],
+        ['science', 'Science and technology', [
+          ['Lab and field sheets', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
+          ['Experiments', 'work', REF11.items('science')],
+          ['Nature and sky', 'chart', REF11.items('nature')],
+          ['Coding and computers', 'work', '921 925 960 965 980 999'],
+          ['Science and math posters', 'chart', REF11.items('sciPosters')],
         ]],
-        ['maps', 'Maps, history & the world', [
-          ['Maps to print and label', 'chart', '388 389 390 391 392 393 395 396 404 405'],
-          ['Map making and projections', 'blank', '123 255 256 257 299 394 934 975'],
+        ['maps', 'Maps, history and government', [
+          ['Maps', 'chart', '388 389 390 391 392 393 395 396 404 405'],
+          ['Map making', 'blank', '123 255 256 257 299 394 934 975'],
+          ['Flags', 'chart', REF11.items('worldFlags')],
           ['History and families', 'work', '125 126 254 354 355 473 1014'],
           ['Government and news', 'work', '931 977 1021'],
         ]],
-        ['classroom', 'Classroom', [
-          ['Attendance, lists and records', 'form', '300 301 302 303 304 305 306 307 309 310 311 312 329'],
-          ['Labels, jobs, charts and rewards', 'form', '330 331 332 333 371 372 449 450 451 440 401 912 913 926 930 940 941'],
-          ['Lesson plans and timetables', 'form', '261 365 366 400 1025 +1764'],
-          ['Letters and forms for home', 'form', '1669 368 369 370 377 903'],
+        ['languages', 'Languages and braille', [
+          ['Other languages', 'work', '454 494 495 496 1015 1020'],
+          ['Braille', 'work', '164 165 166 167 168 169 170 171 172 179 180 273 275 949'],
+          ['Sheets to feel', 'work', '173 174 175 176 177 178 274 1016'],
+        ]],
+        ['feelings', 'Health and feelings', [
           ['Health and getting along', 'work', '906 907 908 909 910 911 914 927 944 954 961 974 987 988 1007 1024 1032'],
-          ['Organizers and study skills', 'work', '340 341 346 347 357 358 367 447 448 452 453 455 905'],
-          ['Marking and feedback', 'form', '359 360 361 362 363 364 373 446'],
-        ]],
-        ['reference', 'Reference: good to have at hand', [
-          ['Health conditions and support', 'guide', '1034 1035 1036 1037 1038 1039'],
-          ['LGBTQ+ students: support and safety', 'guide', REF11.items('identity') + ' ' + REF11.items('prideFlags')],
-          ['Units, formulas and methods', 'chart', '1040 1041 1042 1043'],
-          ['Games and team building', 'guide', '1044 1045 1046'],
           ['Behaviour and life skills', 'guide', '1047 1048'],
-          ['First aid, health and safety', 'guide', REF11.items('health')],
-          ['Children, teaching and meetings', 'guide', REF11.items('children')],
-          ['Language and letters', 'chart', REF11.items('language')],
-          ['Home and repairs', 'guide', REF11.items('home')],
-          ['Rights, money and the world', 'guide', REF11.items('world')],
-          ['Flags to print and colour', 'chart', REF11.items('worldFlags')],
-          ['Nature and sky', 'chart', REF11.items('nature')],
-        ]],
-      ]],
-      ['art', 'Art & craft', [
-        ['drawing', 'Drawing, perspective & lettering', [
-          ['Figure Studio: heads, bodies, hands and feet', 'guide', '282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 17 21'],
-          ['Perspective: lessons and grids', 'blank', 'L.one-point L.two-point L.three-point L.inclined-planes L.perspective-ellipses L.sightline-grid 11 187 188'],
-          ['Colour, composition and sketch sheets', 'blank', '13 14 15 16 20 22 23 24 186 190 191 193 932 1003'],
-          ['Art lessons and projects', 'work', '922 923 937 939 943 964 998 1000 1009 1012 1013'],
-          ['Design and layout', 'blank', '18 19 194 419 915 942'],
-          ['Calligraphy and scripts', 'blank', '56 57 58 59 60 61 62 63 214 215 216 217 218 219 970'],
-        ]],
-        ['colouring', 'Colouring, illusions & optical toys', [
-          ['Colouring for children', 'picture', '730 731 732 733 734 735 736 737 738 739 740 741 742 743 744'],
-          ['Colouring for teens and adults', 'picture', '745 746 747 748 749 750 751 752 753 754 755 756 757'],
-          ['Illusions to look at', 'picture', 'G.opart 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 813 956'],
-          ['Illusions and moving toys to build', 'make', '804 805 806 807 808 809 810 811 812 814 815 816 817'],
-        ]],
-        ['crafts', 'Crafts', [
-          ['Learn a craft', 'guide', '878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902'],
-          ['Knitting, crochet and stitching charts', 'blank', '88 89 91 96 97 230 232 233 234 609 610 611 707 962'],
-          ['Sewing and quilting', 'blank', 'G.quilt 92 93 231 1001 1002'],
-          ['Weaving', 'blank', '95 153 154 155 238 239 240 241 607'],
-          ['Beading and bracelets', 'blank', '90 145 146 147 148 149 150 151 152 236 237'],
-          ['Mosaic and stained glass', 'blank', '98 100 101 102 103 104 105 106 107 108 243'],
-          ['Paper craft, boxes and envelopes', 'make', '1760 1761 99 280 281 420 708 709 711 950 951 981'],
-        ]],
-      ]],
-      ['patterns', 'Patterns', [
-        ['patlib', 'Pattern library', [
-          ['Cloth', 'maker', '600 601 602 603 604 605 606 608 612 613 614'],
-          ['Animals and nature', 'maker', '615 616 617 618 619 620 621 622 623 624 625 626 627 628 629 630'],
-          ['Around the world', 'maker', 'G.kolam 631 632 633 634 635 636 637 638 639 640 641 642 643 644 645 646 647 648 649 650'],
-          ['Buildings, floors and design styles', 'maker', '651 652 653 654 655 656 657 658 659 660 661 662 663 664 665 666 667'],
-          ['Maths and fractals', 'maker', 'G.lsystems G.apollonian 680 681 682 683 684 685 686 687 689 690 691 692 693 694 695 696 698 699 700 701 702 704 705'],
-          ['Borders and frames', 'maker', 'G.borders 109 242'],
-        ]],
-        ['islamic', 'Islamic patterns & tilings', [
-          ['Rosettes, by number of points', 'maker', 'P.islamic-rosette-12 P.islamic-rosette-18 P.islamic-rosette-24 P.islamic-rosette-8 P.islamic-rosette-16 P.islamic-rosette-7 P.islamic-rosette-9 P.islamic-rosette-10 P.islamic-rosette-11 P.islamic-rosette-14 P.islamic-rosette-20 P.islamic-rosette-36'],
-          ['Star patterns on tilings', 'maker', 'P.islamic-periodic-6.6.6 P.islamic-periodic-3.3.3.3.3.3 P.islamic-periodic-3.6.3.6 P.islamic-periodic-3.6.3.6-dual P.islamic-periodic-3.4.6.4 P.islamic-periodic-3.4.6.4-dual P.islamic-periodic-3.12.12 P.islamic-periodic-3.12.12-dual P.islamic-periodic-4.6.12 P.islamic-periodic-4.6.12-dual P.islamic-periodic-3.3.3.3.6 P.islamic-periodic-3.3.3.3.6-dual P.islamic-periodic-4.4.4.4 P.islamic-periodic-4.8.8 P.islamic-periodic-4.8.8-dual P.islamic-periodic-3.3.4.3.4 P.islamic-periodic-3.3.4.3.4-dual P.islamic-periodic-3.3.3.4.4 P.islamic-periodic-3.3.3.4.4-dual P.khatam P.sixteen-divisions G.hankin 65 244'],
-          ['Girih, Penrose and other tilings that never repeat', 'maker', 'P.islamic-penrose-P3 P.islamic-penrose-P2 P.islamic-ammann-beenker P.islamic-twelvefold P.islamic-sevenfold P.islamic-girih-tiles P.islamic-spectre P.islamic-hat G.penrose-girih G.aperiodic 185 712 713 714 715 716 717 718 719 720 721'],
-          ['Tilings and symmetry', 'maker', 'G.truchet-tiles G.wallpaper G.escher G.kaleido-studio 184 688 697'],
-        ]],
-        ['sacred', 'Sacred & classical geometry', [
-          ['Circles, seeds and yantras', 'blank', 'P.vesica-seed P.egg-of-life P.flower-of-life P.metatrons-cube P.sri-yantra P.torus-vortex P.tree-of-life P.sacred-enneagram P.taiji-bagua 114 115 116 118'],
-          ['Proportion and polygons', 'blank', 'P.golden-spiral P.silver-ratio-sacred-cut P.squaring-the-circle P.star-polygons P.polygon-constructions P.root-rectangles P.compass-rose P.vitruvian-modulor'],
-          ['Solids: plates, nets and domes', 'make', 'P.platonic-tetrahedron P.platonic-cube-octa P.platonic-dodecahedron P.platonic-icosahedron P.archimedean-solids P.kepler-solids 276 277 278 398 298'],
-          ['Mandalas', 'blank', '110 111 112 113 119 245 246'],
-          ['Knots, Gothic and labyrinths', 'blank', 'P.gothic-arches P.classical-labyrinth P.knots-trinities G.celtic-knots G.torus-knots 64 247'],
-        ]],
-        ['harmonics', 'Harmonics & curves', [
-          ['Lissajous and drawing machines', 'maker', 'G.lissajous G.lissajous-table G.lissajous-3d G.harmonograph G.pintograph G.guilloche G.planet-dance 249'],
-          ['Sound and waves', 'maker', 'P.monochord G.chladni-lab G.ripple-tank G.harmonic-series'],
-          ['Roses, spirals and curves', 'maker', 'G.rose-trochoid G.maurer-star G.superformula G.farris-wheels G.spirals G.phyllo-lab G.times-table G.string-art G.attractors 117 703 706'],
-        ]],
-      ]],
-      ['words', 'Words', [
-        // Dave, 27 December 2026: "v1430 to v1445 look great and should be in the Words area too": the posters are the first group there
-        ['wordposters', 'Word posters', [
-          ['Posters: many ways to say one word', 'chart', REF11.items('ways').replace(/\d+/g, '+$&')],
-          ['Posters: many overused words together', 'chart', REF11.items('quilts').replace(/\d+/g, '+$&')],
-          ['Posters: everyday phrases', 'chart', REF11.items('phrases').replace(/\d+/g, '+$&')],
-          ['Posters: word lists from A to Z', 'chart', REF11.items('letters').replace(/\d+/g, '+$&')],
-          ['Posters: describing words', 'chart', REF11.items('sayD').replace(/\d+/g, '+$&')],
-          ['Posters: feelings', 'chart', REF11.items('sayF').replace(/\d+/g, '+$&')],
-          ['Posters: doing words', 'chart', REF11.items('sayV').replace(/\d+/g, '+$&')],
-          ['Posters: talking and joining', 'chart', REF11.items('sayP').replace(/\d+/g, '+$&')],
-          ['Posters: English idioms', 'chart', REF11.items('idioms').replace(/\d+/g, '+$&')],
-        ]],
-        ['weird', 'Weird and wonderful words', WEIRD.map(([name, ids]) => [name, 'guide', weirdOf(ids, 'words-full-', 'poster-')])],
-        ['collected', 'Posters of the word collections', [
-          ['Posters: places', 'chart', (REF11.items('postersA') || '').replace(/\d+/g, '+$&')],
-          ['Posters: things and kinds', 'chart', (REF11.items('postersB') || '').replace(/\d+/g, '+$&')],
-          ['Posters: a writer’s toolbox', 'chart', (REF11.items('postersC') || '').replace(/\d+/g, '+$&')],
-          ['Posters: word play and wonder', 'chart', (REF11.items('postersD') || '').replace(/\d+/g, '+$&')],
-          ['Posters: lost and old words', 'chart', (REF11.items('postersE') || '').replace(/\d+/g, '+$&')],
-          ['Posters: words from Greek and Latin', 'chart', (REF11.items('postersF') || '').replace(/\d+/g, '+$&')],
-          ['Posters: subjects and ideas', 'chart', (REF11.items('postersG') || '').replace(/\d+/g, '+$&')],
-          ['Posters: Canada and winter', 'chart', (REF11.items('postersH') || '').replace(/\d+/g, '+$&')],
-          ['Posters: patterns and drawing', 'chart', (REF11.items('postersI') || '').replace(/\d+/g, '+$&')],
-          ['Posters for home, not for the classroom', 'chart', REF11.items('postersHome')],
-        ].filter(([, , items]) => items)],
-        ['partsofwords', 'Word parts: prefixes, suffixes and roots', [
-          ['Word part lessons, by grade', 'work', REF11.items('wordParts').replace(/\d+/g, '+$&')],
-          ['Posters: word parts', 'chart', REF11.items('partPosters').replace(/\d+/g, '+$&')],
-        ]],
-        ['allwords', 'Dictionary and word collections', [
-          ['A dictionary, A to Z', 'guide', REF11.items('fullDictionary')],
-          ['Lost and old words', 'guide', REF11.items('fullE')],
-          ['Word play and wonder', 'guide', REF11.items('fullD')],
-          ['Places', 'guide', REF11.items('fullA')],
-          ['Things and kinds', 'guide', REF11.items('fullB')],
-          ['A writer’s toolbox', 'guide', REF11.items('fullC')],
-          ['Building words from Greek and Latin', 'guide', REF11.items('fullF')],
-          ['Subjects and ideas', 'guide', REF11.items('fullG')],
-          ['Canada and winter', 'guide', REF11.items('fullH')],
-          ['Patterns and drawing', 'guide', REF11.items('fullI')],
-        ].filter(([, , items]) => items)],
-        // Dave, 27 December 2026: "add the word related puzzles and games and makers to that section too"
-        ['wordplay', 'Word puzzles, games and makers', [
-          ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142'],
-          ['Word games to play', 'game', '1671 +1762 +320 +339 +263 +267 +916'],
-          ['Word cards and word makers', 'make', '1670 +337 +336 +984 +319 +322 +160 +498 +940'],
-          ['Stories, rhymes and poems to make', 'work', '+406 +994 +70'],
-        ]],
-      ]],
-      ['paper', 'Paper & everyday', [
-        ['graph', 'Graph, grid & lined paper', [
-          ['Square, dot and coordinate', 'blank', '1 2 3 4 5 6 7 183'],
-          ['Isometric, hexagon, triangle and circle', 'blank', '8 9 10 12 189 710'],
-          ['Lined and note paper', 'blank', '46 47 48 49 50 52 53 54 55 181 212 213'],
-          ['Technical and scientific graph paper', 'blank', '25 26 27 28 29 30 31 32 33 41 42 43 44 45'],
         ]],
         ['music', 'Music', [
           ['Staff, tab and chord paper', 'blank', '77 78 79 80 81 82 83 84 85 86 87 224 225 226 228'],
-          ['Charts, rhythm and practice', 'chart', '227 229 472 945 958 973 978 983 995 997'],
-          ['A debate in class', 'work', REF11.items('debate')],
-          ['Songs to play', 'work', TEMPLATES.filter(one => one.id === 'songs').map(one => one.n).join(' ')],
-        ].filter(([, , items]) => items)],
-        ['home', 'Home & planning', [
-          ['Calendars, goals and lists', 'form', '1764 127 128 129 130 131 132 133 134 135 260 262 917'],
-          ['Food and fitness', 'form', '137 259 465 466 467 929 935 953 986 996 1026'],
-          ['Work and careers', 'work', '928 936 959 971 982 993 1022 1023'],
-          ['House and garden', 'form', '120 121 122 250 251 252 253 955'],
-        ]],
-        ...[
-          ['cooking', 'Cooking', [['Cooking, step by step', 'guide', 'cooking']]],
-          ['trips', 'Trips and camping', [['Planning a trip', 'form', 'trips'], ['Games and hunts for the way', 'game', 'tripGames']]],
-          ['parties', 'Parties', [['Planning a party', 'form', 'parties'], ['Party games and things to make', 'make', 'partyMake']]],
-          ['pets', 'Pets', [['Looking after a pet', 'guide', 'pets'], ['Pet records and notes', 'form', 'petForms']]],
-          ['living', 'On your own', [['A first home of your own', 'guide', 'own'], ['Moving, bills and records', 'form', 'ownForms']]],
-          ['arriving', 'New to Canada', [['How everyday things work', 'guide', 'canada'], ['Forms and words to practise', 'work', 'canadaWork']]],
-          ['manners', 'Politeness and unspoken rules', [['Being polite, and why', 'guide', 'manners'], ['Practice and thinking about others', 'work', 'mannersWork']]],
-          ['older', 'For older adults', [['Large-print puzzles and pastimes', 'game', 'olderPlay'], ['About me, memories and daily life', 'form', 'older']]],
-        ].map(([id, name, groups]) => [id, name, groups.map(([group, kind, items]) => [group, kind, REF11.items(items)]).filter(([, , items]) => items)]).filter(([, , groups]) => groups.length),
-        ['games', 'Games & puzzles', [
-          ['Board, dice and pencil games', 'game', '1762 138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
-          ['Puzzles', 'game', '142 143 403 510 511 916 985 1027'],
-          ['Mazes', 'game', 'G.mazes 144 387'],
-        ]],
-        ['braille', 'Braille', [
-          ['Reading and writing braille', 'work', '164 165 166 167 168 169 170 171 172 179 180 273 275 949'],
-          ['Tactile sheets', 'work', '173 174 175 176 177 178 274 1016'],
+          ['Notes, rhythm and practice', 'chart', '227 229 472 945 958 973 978 983 995 997'],
+          ['Songs', 'work', TEMPLATES.filter(one => one.id === 'songs').map(one => one.n).join(' ')],
         ]],
       ]],
-    ];
+      ['room', 'Run a classroom', [
+        ['plan', 'Plan', [
+          ['Lesson plans and timetables', 'form', '261 365 366 400 1025 +1764'],
+        ]],
+        ['setup', 'Set up the room', [
+          ['Labels, jobs, charts and awards', 'form', '330 331 332 333 371 372 449 450 451 440 401 912 913 926 930 940 941'],
+        ]],
+        ['everyday', 'Every day', [
+          ['Attendance, lists and records', 'form', '300 301 302 303 304 305 306 307 309 310 311 312 329'],
+          ['Organizers and study skills', 'work', '340 341 346 347 357 358 367 447 448 452 453 455 905'],
+          ['Games and team building', 'guide', '1044 1045 1046'],
+          ['Escape room', 'game', REF11.items('escape')],
+        ]],
+        ['marking', 'Mark and report', [
+          ['Marking and feedback', 'form', '359 360 361 362 363 364 373 446'],
+          ['Children, teaching and meetings', 'guide', REF11.items('children')],
+        ]],
+        ['families', 'Write home', [
+          ['Letters and forms', 'form', '1669 368 369 370 377 903'],
+        ]],
+        ['support', 'Support a student', [
+          ['Health conditions', 'guide', '1034 1035 1036 1037 1038 1039'],
+          ['LGBTQ+ students', 'guide', REF11.items('identity') + ' ' + REF11.items('prideFlags')],
+        ]],
+      ]],
+      ['words', 'Words and posters', [
+        ['sayit', 'Other ways to say it', [
+          ['100 ways to say…', 'chart', REF11.items('ways')],
+          ['Instead of… describing words', 'chart', REF11.items('sayD')],
+          ['Instead of… feelings', 'chart', REF11.items('sayF')],
+          ['Instead of… doing words', 'chart', REF11.items('sayV')],
+          ['Instead of… talking and joining', 'chart', REF11.items('sayP')],
+          ['Many tired words on one poster', 'chart', REF11.items('quilts')],
+        ]],
+        ['phrases', 'Phrases, idioms and A to Z', [
+          ['Everyday phrases', 'chart', REF11.items('phrases')],
+          ['English idioms', 'chart', REF11.items('idioms')],
+          ['Words from A to Z', 'chart', [['chart', REF11.items('letters')], ['work', REF11.items('letterStories')]]],
+        ]],
+        ['wordlists', 'Word lists by subject', [
+          ['Places', 'guide', subjects('A')],
+          ['Things and kinds', 'guide', subjects('B')],
+          ['Subjects and ideas', 'guide', subjects('G')],
+          ['Words for writers', 'guide', subjects('C')],
+          ['Canada and winter', 'guide', subjects('H')],
+          ['Patterns and drawing', 'guide', subjects('I')],
+          ['For home, not school', 'guide', subjects('Home')],
+        ]],
+        ['weird', 'Weird and wonderful words', [
+          ['Lost and old words, insults', 'guide', subjects('E')],
+          ['Word play and wonder', 'guide', subjects('D')],
+          ['Words from Greek and Latin', 'guide', subjects('F')],
+        ]],
+        ['dictionary', 'Dictionary and word makers', [
+          ['Dictionary', 'guide', `${REF11.items('wordsDictionary')} ${REF11.items('fullDictionary')}`],
+          ['Make your own', 'make', '1670 1671 +337 +336 +984 +319 +322 +160 +498 +940'],
+          ['Word puzzles and games', 'game', '+315 +335 +316 +318 +317 +1027 +999 +142 +1762 +320 +339 +263 +267 +916 +406 +994 +70'],
+        ]],
+      ]],
+      ['draw', 'Draw and colour', [
+        ['learndraw', 'Learn to draw', [
+          ['People: heads, bodies and hands', 'guide', '282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 17 21'],
+          ['Perspective', 'blank', 'L.one-point L.two-point L.three-point L.inclined-planes L.perspective-ellipses L.sightline-grid 11 187 188'],
+          ['Art lessons and projects', 'work', '922 923 937 939 943 964 998 1000 1009 1012 1013'],
+        ]],
+        ['sketch', 'Colour, sketching and design', [
+          ['Colour and sketch sheets', 'blank', '13 14 15 16 20 22 23 24 186 190 191 193 932 1003'],
+          ['Design and layout', 'blank', '18 19 194 419 915 942'],
+        ]],
+        ['lettering', 'Lettering', [
+          ['Calligraphy and scripts', 'blank', '56 57 58 59 60 61 62 63 214 215 216 217 218 219 970'],
+        ]],
+        ['colouring', 'Colouring pages', [
+          ['For children', 'picture', '730 731 732 733 734 735 736 737 738 739 740 741 742 743 744'],
+          ['For teens and adults', 'picture', '745 746 747 748 749 750 751 752 753 754 755 756 757'],
+        ]],
+        ['illusions', 'Illusions', [
+          ['To look at', 'picture', 'G.opart 760 761 762 763 764 765 766 767 768 769 770 771 772 773 774 775 776 777 778 779 780 781 782 783 784 785 786 787 788 789 790 791 792 793 794 795 796 797 798 799 800 801 802 803 813 956'],
+          ['To build', 'make', '804 805 806 807 808 809 810 811 812 814 815 816 817'],
+        ]],
+      ]],
+      ['make', 'Make and craft', [
+        ['crafts', 'Learn a craft', [
+          ['Step-by-step lessons', 'guide', '878 879 880 881 882 883 884 885 886 887 888 889 890 891 892 893 894 895 896 897 898 899 900 901 902'],
+        ]],
+        ['papercraft', 'Paper', [
+          ['Boxes, cards and envelopes', 'make', '1760 1761 99 280 281 420 708 709 711 950 951 981'],
+        ]],
+        ['yarn', 'Yarn, thread and cloth', [
+          ['Knitting, crochet and stitching', 'blank', '88 89 91 96 97 230 232 233 234 609 610 611 707 962'],
+          ['Sewing and quilting', 'blank', 'G.quilt 92 93 231 1001 1002'],
+          ['Weaving', 'blank', '95 153 154 155 238 239 240 241 607'],
+        ]],
+        ['beads', 'Beads and bracelets', [
+          ['Charts and planners', 'blank', '90 145 146 147 148 149 150 151 152 236 237'],
+        ]],
+        ['mosaic', 'Mosaic and stained glass', [
+          ['Design sheets', 'blank', '98 100 101 102 103 104 105 106 107 108 243'],
+        ]],
+      ]],
+      ['patterns', 'Patterns and geometry', [
+        ['patlib', 'Pattern library', [
+          ['Borders and frames', 'maker', 'G.borders 109 242'],
+          ['Cloth', 'maker', '600 601 602 603 604 605 606 608 612 613 614'],
+          ['Animals and nature', 'maker', '615 616 617 618 619 620 621 622 623 624 625 626 627 628 629 630'],
+          ['Around the world', 'maker', 'G.kolam 631 632 633 634 635 636 637 638 639 640 641 642 643 644 645 646 647 648 649 650'],
+          ['Buildings and design styles', 'maker', '651 652 653 654 655 656 657 658 659 660 661 662 663 664 665 666 667'],
+          ['Math and fractals', 'maker', 'G.lsystems G.apollonian 680 681 682 683 684 685 686 687 689 690 691 692 693 694 695 696 698 699 700 701 702 704 705'],
+        ]],
+        ['islamic', 'Islamic patterns and tilings', [
+          ['Rosettes', 'maker', 'P.islamic-rosette-12 P.islamic-rosette-18 P.islamic-rosette-24 P.islamic-rosette-8 P.islamic-rosette-16 P.islamic-rosette-7 P.islamic-rosette-9 P.islamic-rosette-10 P.islamic-rosette-11 P.islamic-rosette-14 P.islamic-rosette-20 P.islamic-rosette-36'],
+          ['Star patterns', 'maker', 'P.islamic-periodic-6.6.6 P.islamic-periodic-3.3.3.3.3.3 P.islamic-periodic-3.6.3.6 P.islamic-periodic-3.6.3.6-dual P.islamic-periodic-3.4.6.4 P.islamic-periodic-3.4.6.4-dual P.islamic-periodic-3.12.12 P.islamic-periodic-3.12.12-dual P.islamic-periodic-4.6.12 P.islamic-periodic-4.6.12-dual P.islamic-periodic-3.3.3.3.6 P.islamic-periodic-3.3.3.3.6-dual P.islamic-periodic-4.4.4.4 P.islamic-periodic-4.8.8 P.islamic-periodic-4.8.8-dual P.islamic-periodic-3.3.4.3.4 P.islamic-periodic-3.3.4.3.4-dual P.islamic-periodic-3.3.3.4.4 P.islamic-periodic-3.3.3.4.4-dual P.khatam P.sixteen-divisions G.hankin 65 244'],
+          ['Girih and Penrose', 'maker', 'P.islamic-penrose-P3 P.islamic-penrose-P2 P.islamic-ammann-beenker P.islamic-twelvefold P.islamic-sevenfold P.islamic-girih-tiles P.islamic-spectre P.islamic-hat G.penrose-girih G.aperiodic 185 712 713 714 715 716 717 718 719 720 721'],
+          ['Tilings and symmetry', 'maker', 'G.truchet-tiles G.wallpaper G.escher G.kaleido-studio 184 688 697'],
+        ]],
+        ['sacred', 'Sacred and classical geometry', [
+          ['Circles, seeds and yantras', 'blank', 'P.vesica-seed P.egg-of-life P.flower-of-life P.metatrons-cube P.sri-yantra P.torus-vortex P.tree-of-life P.sacred-enneagram P.taiji-bagua 114 115 116 118'],
+          ['Proportion and polygons', 'blank', 'P.golden-spiral P.silver-ratio-sacred-cut P.squaring-the-circle P.star-polygons P.polygon-constructions P.root-rectangles P.compass-rose P.vitruvian-modulor'],
+          ['Solids and domes', 'make', 'P.platonic-tetrahedron P.platonic-cube-octa P.platonic-dodecahedron P.platonic-icosahedron P.archimedean-solids P.kepler-solids 276 277 278 398 298'],
+          ['Mandalas', 'blank', '110 111 112 113 119 245 246'],
+          ['Knots, Gothic and labyrinths', 'blank', 'P.gothic-arches P.classical-labyrinth P.knots-trinities G.celtic-knots G.torus-knots 64 247'],
+        ]],
+        ['harmonics', 'Curves and sound', [
+          ['Drawing machines', 'maker', 'G.lissajous G.lissajous-table G.lissajous-3d G.harmonograph G.pintograph G.guilloche G.planet-dance 249'],
+          ['Roses and spirals', 'maker', 'G.rose-trochoid G.maurer-star G.superformula G.farris-wheels G.spirals G.phyllo-lab G.times-table G.string-art G.attractors 117 703 706'],
+          ['Sound and waves', 'maker', 'P.monochord G.chladni-lab G.ripple-tank G.harmonic-series'],
+        ]],
+      ]],
+      ['games', 'Games and puzzles', [
+        ['play', 'Games', [
+          ['Board, dice and pencil games', 'game', '1762 138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
+          ['Car and bus games', 'game', REF11.items('tripGames')],
+        ]],
+        ['puzzles', 'Puzzles', [
+          ['Number, logic and picture puzzles', 'game', '142 143 403 510 511 916 985 1027'],
+          ['Mazes', 'game', 'G.mazes 144 387'],
+          ['Large-print puzzles', 'game', REF11.items('olderPlay')],
+          ['Word puzzles', 'game', '+315 +335 +316 +318 +317 +999'],
+        ]],
+      ]],
+      ['paper', 'Blank paper', [
+        ['graph', 'Graph and grid paper', [
+          ['Square, dot and coordinate', 'blank', '1 2 3 4 5 6 7 183'],
+          ['Isometric, hexagon and circle', 'blank', '8 9 10 12 189 710'],
+          ['Technical and scientific', 'blank', '25 26 27 28 29 30 31 32 33 41 42 43 44 45'],
+        ]],
+        ['lined', 'Lined paper', [
+          ['Lined and note paper', 'blank', '46 47 48 49 50 52 53 54 55 181 212 213'],
+          ['Music paper', 'blank', '+77 +78 +79 +81 +83 +84 +85 +86 +226'],
+        ]],
+      ]],
+      ['home', 'Home and life', [
+        ['planning', 'Plan and organize', [
+          ['Calendars, goals and lists', 'form', '1764 127 128 129 130 131 132 133 134 135 260 262 917'],
+          ['Work, money and careers', 'work', '928 936 959 971 982 993 1022 1023'],
+        ]],
+        ['food', 'Food and fitness', [
+          ['Cooking lessons', 'guide', REF11.items('cooking')],
+          ['Meals and fitness', 'form', '137 259 465 466 467 929 935 953 986 996 1026'],
+        ]],
+        ['house', 'House and garden', [
+          ['House and garden sheets', 'form', '120 121 122 250 251 252 253 955'],
+          ['Repairs and housekeeping', 'guide', REF11.items('home')],
+        ]],
+        ['events', 'Trips and parties', [
+          ['Plan a trip', 'form', REF11.items('trips')],
+          ['Plan a party', 'form', REF11.items('parties')],
+          ['Party games and favours', 'make', REF11.items('partyMake')],
+        ]],
+        ['pets', 'Pets', [
+          ['Care and cost', 'guide', REF11.items('pets')],
+          ['Records and notes', 'form', REF11.items('petForms')],
+        ]],
+        ['newstart', 'A new start', [
+          ['Renting a first home', 'guide', REF11.items('own')],
+          ['Moving and bills', 'form', REF11.items('ownForms')],
+          ['New to Canada', 'guide', [['guide', REF11.items('canada')], ['work', REF11.items('canadaWork')]]],
+        ]],
+        ['manners', 'Manners', [
+          ['Politeness and unspoken rules', 'guide', [['guide', REF11.items('manners')], ['work', REF11.items('mannersWork')]]],
+        ]],
+        ['older', 'Older adults', [
+          ['Memories and daily life', 'form', REF11.items('older')],
+        ]],
+      ]],
+      ['look', 'Look it up', [
+        ['safety', 'Health and safety', [
+          ['First aid and health', 'guide', REF11.items('health')],
+        ]],
+        ['facts', 'Numbers and language', [
+          ['Units, formulas and methods', 'chart', '1040 1041 1042 1043'],
+          ['Language and letters', 'chart', REF11.items('language')],
+        ]],
+        ['rights', 'Rights and the world', [
+          ['Rights, money and the world', 'guide', REF11.items('world')],
+        ]],
+      ]],
+    ].map(([id, name, sections]) => [id, name, sections.map(([part, title, topics]) => [part, title, topics.filter(([, , items]) => items && items.length)])]);
     // the kinds: every item has exactly one. Plates and lessons are 'step', generators are 'maker', a sheet is its group's usual kind unless it is named below
     const KIND_OF = {
       chart: '37 157 159 164 165 170 196 204 257 273 299 327 394 401 407 438 440 441 442 461 462 463 480 493 494 495 496 497 914 933 960 1018',
@@ -291,43 +302,43 @@
     // groups that suit each other: each is named under the other as "See also"
     const SEE_ALSO = [
       ['Mazes', 'Knots, Gothic and labyrinths'],
-      ['Solids: plates, nets and domes', 'Geometry and angles'],
-      ['Solids: plates, nets and domes', 'Paper craft, boxes and envelopes'],
-      ['Calligraphy and scripts', 'Handwriting and tracing'],
+      ['Solids and domes', 'Shapes and angles'],
+      ['Solids and domes', 'Boxes, cards and envelopes'],
+      ['Calligraphy and scripts', 'Printing and cursive'],
       ['Cloth', 'Weaving'],
-      ['Cloth', 'Knitting, crochet and stitching charts'],
-      ['Learn a craft', 'Knitting, crochet and stitching charts'],
-      ['Learn a craft', 'Beading and bracelets'],
-      ['Learn a craft', 'Weaving'],
-      ['Learn a craft', 'Paper craft, boxes and envelopes'],
-      ['Learn a craft', 'Sewing and quilting'],
-      ['Mosaic and stained glass', 'Buildings, floors and design styles'],
-      ['Mosaic and stained glass', 'Borders and frames'],
+      ['Cloth', 'Knitting, crochet and stitching'],
+      ['Step-by-step lessons', 'Knitting, crochet and stitching'],
+      ['Step-by-step lessons', 'Charts and planners'],
+      ['Step-by-step lessons', 'Weaving'],
+      ['Step-by-step lessons', 'Boxes, cards and envelopes'],
+      ['Step-by-step lessons', 'Sewing and quilting'],
+      ['Design sheets', 'Buildings and design styles'],
+      ['Design sheets', 'Borders and frames'],
       ['Mandalas', 'Circles, seeds and yantras'],
-      ['Mandalas', 'Colouring for teens and adults'],
-      ['Maths and fractals', 'Roses, spirals and curves'],
-      ['Maths and fractals', 'Tilings and symmetry'],
-      ['Sound and waves', 'Charts, rhythm and practice'],
-      ['Rosettes, by number of points', 'Star patterns on tilings'],
-      ['Girih, Penrose and other tilings that never repeat', 'Tilings and symmetry'],
-      ['Map making and projections', 'Maps to print and label'],
+      ['Mandalas', 'For teens and adults'],
+      ['Math and fractals', 'Roses and spirals'],
+      ['Math and fractals', 'Tilings and symmetry'],
+      ['Sound and waves', 'Notes, rhythm and practice'],
+      ['Rosettes', 'Star patterns'],
+      ['Girih and Penrose', 'Tilings and symmetry'],
+      ['Map making', 'Maps'],
       ['Fractions, algebra and graphs', 'Square, dot and coordinate'],
-      ['Geometry and angles', 'Isometric, hexagon, triangle and circle'],
-      ['Science and technology', 'Technical and scientific graph paper'],
-      ['Handwriting and tracing', 'Lined and note paper'],
-      ['Writing: planning and editing', 'Novels, scripts, comics and poetry'],
+      ['Shapes and angles', 'Isometric, hexagon and circle'],
+      ['Lab and field sheets', 'Technical and scientific'],
+      ['Printing and cursive', 'Lined and note paper'],
+      ['Plan and edit writing', 'Stories, comics and poems'],
       ['Organizers and study skills', 'Calendars, goals and lists'],
-      ['Spelling and word work', 'Puzzles'],
-      ['Cut-out counters, blocks and spinners', 'Board, dice and pencil games'],
-      ['Colouring for children', 'Animals and nature'],
-      ['Figure Studio: heads, bodies, hands and feet', 'Proportion and polygons'],
-      ['Perspective: lessons and grids', 'Colour, composition and sketch sheets'],
+      ['Spelling and word work', 'Number, logic and picture puzzles'],
+      ['Counters, blocks and spinners', 'Board, dice and pencil games'],
+      ['For children', 'Animals and nature'],
+      ['People: heads, bodies and hands', 'Proportion and polygons'],
+      ['Perspective', 'Colour and sketch sheets'],
       ['Design and layout', 'Borders and frames'],
-      ['Lissajous and drawing machines', 'Roses, spirals and curves'],
-      ['House and garden', 'Square, dot and coordinate'],
-      ['Alphabet and desk strips', 'Labels, jobs, charts and rewards'],
-      ['Reading and writing braille', 'Tactile sheets'],
-      ['Illusions to look at', 'Illusions and moving toys to build'],
+      ['Drawing machines', 'Roses and spirals'],
+      ['House and garden sheets', 'Square, dot and coordinate'],
+      ['Alphabet and desk strips', 'Labels, jobs, charts and awards'],
+      ['Braille', 'Sheets to feel'],
+      ['To look at', 'To build'],
       ['Lesson plans and timetables', 'Calendars, goals and lists'],
       ['Health and getting along', 'Board, dice and pencil games'],
     ];
@@ -336,6 +347,10 @@
     Object.values(MERGED_SHEETS).forEach(m => { const t = TEMPLATES.find(x => x.id === m.to); RETIRED[m.n] = String(t.n); (OLD_NAMES[t.n] = OLD_NAMES[t.n] || []).push(m.name); });
     Object.values(MERGED_GENS).forEach(m => { (OLD_NAMES['G.' + m.to] = OLD_NAMES['G.' + m.to] || []).push(m.name, m.code); });
 
+    // the words by which people look for the weird and wonderful words, in the three languages of the app
+    // i18n-skip-start
+    const WEIRD_ALSO = 'weird strange odd rare unusual funny silly bizarre curious obscure étrange bizarre insolite rare drôle curieux raro extraño curioso insólito divertido gracioso';
+    // i18n-skip-end
     // the kinds and the other tags, in the order the Tags panel shows them
     const KINDS = [['step', 'Step-by-step drawing'], ['maker', 'Pattern maker'], ['blank', 'Blank paper'], ['work', 'Worksheet'], ['chart', 'Chart or poster'],
       ['form', 'Planner or form'], ['picture', 'Picture'], ['make', 'Something to make'], ['guide', 'How-to guide'], ['game', 'Game or puzzle']];
@@ -392,7 +407,8 @@
           grps.forEach(([gname, usual, keys]) => {
             const grp = { name: gname, section, items: [], also: [] };
             if (!KINDS.some(x => x[0] === usual)) problems.push(`the group ${gname} has no usual kind`);
-            keys.split(' ').filter(Boolean).concat(GENERATORS_LIST.filter(g => GX[g.id] && GX[g.id].lib === gname).map(g => 'G.' + g.id)).forEach(key => add(key, grp, usual));
+            (Array.isArray(keys) ? keys : [[usual, keys]]).forEach(([kind, some]) => (some || '').split(' ').filter(Boolean).forEach(key => add(key, grp, kind)));
+            GENERATORS_LIST.filter(g => GX[g.id] && GX[g.id].lib === gname).forEach(g => add('G.' + g.id, grp, usual));
             section.groups.push(grp); section.items.push(...grp.items); groups.push(grp);
           });
           shelf.sections.push(section); sections.push(section);
@@ -404,6 +420,14 @@
         const it = byKey.get(key); if (!it) { problems.push(`${key} has a second place but no home`); return; }
         if (it.places.includes(grp)) { problems.push(`${key} is twice in ${grp.name}`); return; }
         it.places.push(grp); items.filter(one => one === it || one.copyOf === it).forEach(one => { grp.items.push(one); if (!grp.section.items.includes(one)) grp.section.items.push(one); });
+      });
+      // one card for each subject of the word collections: its school list leads, the full list and the poster are inside it (it.lead names the card, it.bundle what the card holds)
+      const madeKey = new Map(REF11.made.map(one => [one.id, String(one.n)]));
+      madeKey.forEach((number, id) => {
+        const subject = /^words-full-(.+)$/.exec(id); if (!subject) return;
+        const inside = ['words-', 'words-full-', 'poster-'].map(kind => byKey.get(madeKey.get(kind + subject[1]))).filter(Boolean); if (inside.length < 2) return;
+        inside[0].bundle = inside; inside.slice(1).forEach(it => { it.lead = inside[0]; });
+        if (new Set(inside.map(it => it.group)).size > 1) problems.push(`the card of ${id} holds sheets of two topics`);
       });
       SEE_ALSO.forEach(([a, b]) => {
         const x = groups.find(g => g.name === a), y = groups.find(g => g.name === b);
@@ -424,6 +448,9 @@
 
     // an item's name and short description, in English (the page translates what it shows)
     const libName = it => it.src.name || it.src.title;
+    // the name on a card: a subject of the word collections is named without "(K to 12)", as its card holds the full list too
+    const cardName = it => (it.bundle ? libName(it.bundle.find(one => one.src.id.startsWith('words-full-'))) : libName(it));
+    const cardsOf = items => [...new Set(items.map(it => it.lead || it))];
     const libDesc = it => (it.type === 'sheet' ? it.src.desc : it.src.subtitle) || '';
     // one style of number for everything: No. 26, Plate 12, Lesson 3, Generator 14
     function libNumber(it) {
@@ -447,7 +474,7 @@
 
     /* ---------- what the list shows ---------- */
     // shelf, section, group: the place chosen ('' for none); q: the search; tags: the tags on, such as 'kind:work'
-    state.lib = { shelf: '', section: '', group: '', q: '', tags: [] };
+    state.lib = { shelf: '', section: '', group: '', inside: '', q: '', tags: [] };
 
     // two tags of the same group mean either; tags of different groups mean both. skip leaves out one group (for the counts)
     function tagsOk(it, skip) {
@@ -470,7 +497,7 @@
         const parts = [libName(it), libDesc(it), it.group.name, it.section.name, kindName(it.kind)];
         if (it.type === 'sheet') parts.push(it.src.cat, it.src.id);
         parts.push(...(OLD_NAMES[it.key] || []));
-        const weird = it.places.some(isWeird); if (weird) parts.push(WEIRD_ALSO, 'Weird and wonderful words', ...it.places.map(grp => grp.name));
+        if (it.section.id === 'weird') parts.push(WEIRD_ALSO);
         if (it.type === 'plate') parts.push(`plate ${it.src.plate} ${it.src.defaultFold}-fold`);
         TAG_GROUPS.slice(2).forEach(([g, , list]) => list.forEach(([id, name]) => { if (it.tags.has(g + ':' + id)) parts.push(name); }));
         h = { name: libFold(libName(it) + ' ' + TX(libName(it))), all: libFold(parts.concat(parts.map(p => TX(p)), [libNumber(it)]).join(' ')) };
@@ -530,10 +557,10 @@
       if (Q.q) {
         const hit = [];
         LIB.items.forEach((it, i) => { if (!ARRANGE.seen(it) || !tagsOk(it) || !(anyLang || libLangOk(it))) return; const s = libScore(it, Q); if (s) hit.push([it, s + (inDoor(it) ? 10 : 0), i]); });
-        return hit.sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]);
+        const found = hit.sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]); return Q.num == null ? cardsOf(found) : found;
       }
       if (!L.section && !L.group && !L.tags.length) return null;
-      return ARRANGE.sort(LIB.items.filter(it => libPlaceOk(it) && inDoor(it) && tagsOk(it) && (anyLang || libLangOk(it))), libPlace);
+      return ARRANGE.sort(cardsOf(LIB.items.filter(it => libPlaceOk(it) && inDoor(it) && tagsOk(it) && (anyLang || libLangOk(it)))), libPlace);
     }
     // how many items each tag would show, with the other groups' tags, the place and the search as they are
     function libTagCounts() {
@@ -541,9 +568,9 @@
       const pool = LIB.items.filter(it => libLangOk(it) && (Q.q ? ARRANGE.seen(it) && libScore(it, Q) : libPlaceOk(it) && inDoor(it)));
       TAG_GROUPS.forEach(([g, , list]) => {
         const ok = pool.filter(it => tagsOk(it, g));
-        list.forEach(([id]) => { counts[g + ':' + id] = ok.reduce((n, it) => n + (it.tags.has(g + ':' + id) ? 1 : 0), 0); });
+        list.forEach(([id]) => { counts[g + ':' + id] = cardsOf(ok.filter(it => it.tags.has(g + ':' + id))).length; });
       });
       return counts;
     }
     // how many of these items the list would show: behind the door, in the languages chosen
-    const libCount = items => items.reduce((n, it) => n + (ARRANGE.shown(it) && inDoor(it) && libLangOk(it) ? 1 : 0), 0);
+    const libCount = items => items.reduce((n, it) => n + (!it.lead && ARRANGE.shown(it) && inDoor(it) && libLangOk(it) ? 1 : 0), 0);

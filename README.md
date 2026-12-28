@@ -8,7 +8,8 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 ## What's inside
 
-- **One library:** every sheet, plate, lesson and pattern generator has one place on one of five shelves: **School**, **Words**, **Art & craft**, **Patterns**, and **Paper & everyday**. The shelves hold 21 sections. One search box looks through all of it, by word or by number.
+- **One library:** every sheet, plate, lesson and pattern generator has its place in one of ten menus, sorted by what you want to do: **Teach a subject**, **Run a classroom**, **Words and posters**, **Draw and colour**, **Make and craft**, **Patterns and geometry**, **Games and puzzles**, **Blank paper**, **Home and life**, and **Look it up**. One search box looks through all of it, by word or by number.
+- **Pictures (new in v11.10):** every card shows a small picture of its page and says how many pages or designs it holds. A card with several designs, such as 26 comic layouts, opens on small pictures of them.
 - **Tags:** narrow the list by kind (worksheet, blank paper, something to make), by grade (K–3, 4–6, 7–9, 10–12), by use (to colour, to cut out, has answers) or by season and theme. Each tag shows how many items it has, and one button clears them all.
 - **See also:** each group links to related groups elsewhere in the library.
 - **Four doors:** **I teach**, **I make art**, **Paper, Templates, and more**, and **Everything**. A door shows the part of the library that suits you; the search still looks through everything.
@@ -94,6 +95,6 @@ python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 
 The build joins `src/` into one HTML file and runs the self-test in `tools/test.js` (needs Node.js). To run one part of the test, add `--only=library`, `v41`, `i18n`, `paper`, `gen` or `plates`; `--only=paper --range=1-60` draws only those sheets.
 
-The library is one table, `src/js/library.js`: the shelves, sections and groups with the items in them, the kind of each item, its tags, and the See also links. A new sheet, plate, lesson or generator needs a line there, and the self-test fails if an item has no place or no kind. `src/js/upgrade.js` turns the names and settings of sheets that were merged into others into the new ones, so old links and files keep working.
+The library is one table, `src/js/library.js`: the menus, sections and topics with the items in them, the kind of each item, its tags, and the See also links. A new sheet, plate, lesson or generator needs a line there, and the self-test fails if an item has no place, no kind or no picture. The small pictures are in `src/thumbs`; `node tools/make-thumbs.js <page> --missing` draws the ones that are not there yet, and without `--missing` it draws them all again. `src/js/upgrade.js` turns the names and settings of sheets that were merged into others into the new ones, so old links and files keep working.
 
 Translations are in `src/i18n/fr.json` and `src/i18n/es.json`, keyed by the English text. `node tools/i18n/extract.js` lists every piece of text the app shows, and `node tools/test.js <built file> --only=i18n` checks that each one has its French and Spanish, draws every template and plate in both languages, and reports any text still in English or too long for its place.

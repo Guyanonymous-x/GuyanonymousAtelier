@@ -133,6 +133,7 @@ JS_ORDER = [
     'screen.js', 'notes.js',
     'class-forms.js',  # V11.8: a form once for each student
     'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
+    'thumbs.js', 'inside.js',  # V11.10: the small pictures of src/thumbs (see thumbs_data) and what is inside a card
     'library-ui.js', 'find-me.js',  # V11.8: find me something to do
     'whatsnew.js',  # V11.9: what is new in each version, with links
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
@@ -171,6 +172,21 @@ def i18n_data():
                         for k, v in json.load(f).items():
                             data.setdefault(lang, {}).setdefault(k, v)
     return '    const I18N_DATA = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n'
+
+
+def thumbs_data():
+    """The small pictures of the library's cards, src/thumbs/<key>.webp (tools/make-thumbs.js), each with the number of pages of its sheet."""
+    import base64
+    import json
+    folder = os.path.join(SRC, 'thumbs')
+    with io.open(os.path.join(folder, 'pages.json'), encoding='utf-8') as f:
+        pages = json.load(f)
+    data = {}
+    for name in sorted(os.listdir(folder)):
+        if name.endswith('.webp'):
+            with open(os.path.join(folder, name), 'rb') as f:
+                data[name[:-5]] = [base64.b64encode(f.read()).decode('ascii'), pages.get(name[:-5], 0)]
+    return "    const THUMBS = " + json.dumps(data, separators=(',', ':')) + ";\n"
 
 
 def main():
@@ -249,6 +265,8 @@ def main():
         if isinstance(item, tuple):
             pre, name, post = item
             js.append(pre + read('js', name) + post)
+        elif item == 'thumbs.js':
+            js.append(thumbs_data())
         elif item == 'i18n.js':
             js.append(i18n_data() + read('js', item))
         else:

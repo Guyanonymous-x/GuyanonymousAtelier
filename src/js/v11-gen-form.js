@@ -53,7 +53,7 @@
     }
 
     defGen({
-      id: 'star-drift', group: 'Pattern generators', lib: 'Star patterns on tilings', name: 'Star Pattern with a Changing Angle', subtitle: 'The contact angle grows across the page, and the lines still meet',
+      id: 'star-drift', group: 'Pattern generators', lib: 'Star patterns', name: 'Star Pattern with a Changing Angle', subtitle: 'The contact angle grows across the page, and the lines still meet',
       blurb: 'In Hankin’s method two lines cross in the middle of every tile edge, at the contact angle. Here that angle is different from edge to edge: blunt stars on one side slowly become sharp ones on the other. Both tiles at an edge use the same angle, so the lines go straight on; only where two of them would run side by side do they bend a little, to meet.',
       params: [
         gS('tiling', 'Tiling', '4.8.8', Object.keys(ISLAMIC.TILINGS).map(name => [name, ISLAMIC.TILINGS[name].name || name]), { tip: 'The polygons under the pattern. Every polygon gets a star with as many points as it has sides.' }),

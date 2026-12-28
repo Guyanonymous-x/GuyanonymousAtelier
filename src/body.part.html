@@ -26,7 +26,7 @@
 
     <!-- V8: the door in force (the button brings back the home page with the four doors) and the Favourites menu -->
     <div class="top-tools">
-      <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the shelves, your favourites, and the buttons for saving, making and the language">
+      <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the menus, your favourites, and the buttons for saving, making and the language">
         <span aria-hidden="true">🛠</span> <span>Menu</span>
       </button>
       <button id="news-btn" type="button" class="brass-btn door-btn" title="What is new in each version, with links that open it">
@@ -59,22 +59,37 @@
       </button>
     </div>
 
-    <!-- V10: THE FOUR SHELVES OF THE LIBRARY -->
+    <!-- V10: THE MENUS OF THE LIBRARY (ten since v11.10, Dave: sorted "based on uses and needs") -->
     <div class="shelf-row flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
-      <button data-shelf="school" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Maths, reading, languages, maps, history and the classroom (key 1)">
-        <span aria-hidden="true">🎒</span> <span>School</span>
+      <button data-shelf="teach" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Reading, writing, math, science, maps, languages, health and music (key 1)">
+        <span aria-hidden="true">🍎</span> <span>Teach a subject</span>
       </button>
-      <button data-shelf="art" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Figure Studio, drawing, perspective, lettering, colouring, illusions and crafts (key 2)">
-        <span aria-hidden="true">🎨</span> <span>Art &amp; craft</span>
+      <button data-shelf="room" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Plans, labels, attendance, marking, letters home and support (key 2)">
+        <span aria-hidden="true">🏫</span> <span>Run a classroom</span>
       </button>
-      <button data-shelf="patterns" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="The pattern library, Islamic patterns, sacred geometry, harmonics and curves (key 3)">
-        <span aria-hidden="true">✴️</span> <span>Patterns</span>
+      <button data-shelf="words" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Other ways to say it, idioms, word lists, a dictionary and word posters (key 3)">
+        <span aria-hidden="true">💬</span> <span>Words and posters</span>
       </button>
-      <button data-shelf="words" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="A dictionary of lost, old and less used words, word collections, word puzzles and games (key 6)">
-        <span aria-hidden="true">📖</span> <span>Words</span>
+      <button data-shelf="draw" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Drawing lessons, sketch sheets, lettering, colouring pages and illusions (key 4)">
+        <span aria-hidden="true">✏️</span> <span>Draw and colour</span>
       </button>
-      <button data-shelf="paper" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph and lined paper, music, planning, games and braille (key 4)">
-        <span aria-hidden="true">📐</span> <span>Paper &amp; everyday</span>
+      <button data-shelf="make" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Paper, yarn, sewing, beads, mosaic and stained glass (key 5)">
+        <span aria-hidden="true">✂️</span> <span>Make and craft</span>
+      </button>
+      <button data-shelf="patterns" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="The pattern library, Islamic patterns, sacred geometry and curves (key 6)">
+        <span aria-hidden="true">✴️</span> <span>Patterns and geometry</span>
+      </button>
+      <button data-shelf="games" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Board and pencil games, puzzles and mazes (key 7)">
+        <span aria-hidden="true">🎲</span> <span>Games and puzzles</span>
+      </button>
+      <button data-shelf="paper" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Graph, grid and lined paper (key 8)">
+        <span aria-hidden="true">📐</span> <span>Blank paper</span>
+      </button>
+      <button data-shelf="home" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Plans, food, house, trips, parties, pets, a new start and manners (key 9)">
+        <span aria-hidden="true">🏠</span> <span>Home and life</span>
+      </button>
+      <button data-shelf="look" class="brass-btn px-2 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="First aid, units, language and rights (key 0)">
+        <span aria-hidden="true">🔎</span> <span>Look it up</span>
       </button>
     </div>
 
@@ -129,7 +144,7 @@
     <!-- LEFT SIDEBAR: THE LIBRARY (library-ui.js) -->
     <aside id="catalog-sidebar" class="wood-panel border-r w-72 shrink-0 flex flex-col z-20 absolute lg:static inset-y-0 left-0 transform -translate-x-full lg:translate-x-0 transition-transform duration-200 pointer-events-auto">
       <div class="p-3 border-b border-amber-500/25 flex items-center justify-between">
-        <button id="lib-home-btn" type="button" class="lib-home-btn font-display" title="Open the whole library: every shelf and section">Library</button>
+        <button id="lib-home-btn" type="button" class="lib-home-btn font-display" title="Open the whole library: every menu and section">Library</button>
         <span id="catalog-count-badge" class="font-mono-tech text-[11px] text-amber-200/60"></span>
       </div>
       <div id="lib-filter" class="lib-filter">

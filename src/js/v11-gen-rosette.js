@@ -18,7 +18,7 @@
      * ============================================================================
      */
     {
-      const RO_LIB = 'Rosettes, by number of points', MIX_LIB = 'Star patterns on tilings', PAT = 'Pattern generators';
+      const RO_LIB = 'Rosettes', MIX_LIB = 'Star patterns', PAT = 'Pattern generators';
       const T = (...all) => I18N.T(...all);
       const BLUE = '#1f4e8c', RED = '#9c2f1e';
       // numbers of points up to 32 that can be divided exactly with compass and ruler (Gauss and Wantzel: 2^k times different ones of 3, 5, 17)

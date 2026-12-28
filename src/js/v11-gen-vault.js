@@ -465,7 +465,7 @@
       const own = i => gR('h' + i, ['Height of tier 1, the lowest (%, 0 = as above)', 'Height of tier 2 (%, 0 = as above)', 'Height of tier 3 (%, 0 = as above)', 'Height of tier 4 (%, 0 = as above)', 'Height of tier 5 (%, 0 = as above)', 'Height of tier 6 (%, 0 = as above)'][i - 1], 0, 0, 300, 5, Object.assign(share('Gives this tier its own height, as a part of the side of a square. At 0 it follows the general height.'), { on: P => P.tiers >= i }));
 
       defGen({
-        id: ID, group: 'Pattern generators', lib: 'Solids: plates, nets and domes', name: 'Muqarnas Planner', subtitle: 'A honeycomb vault: plan, view in space, and numbered pieces to fold from card',
+        id: ID, group: 'Pattern generators', lib: 'Solids and domes', name: 'Muqarnas Planner', subtitle: 'A honeycomb vault: plan, view in space, and numbered pieces to fold from card',
         blurb: 'A muqarnas is a vault made of small niches in tiers, each tier standing a little further in than the one below. Choose a plan, look at the vault from any side, and print the pieces. The pieces are a simplified kind for flat card: upright walls, flat roofs and strips between them, not the carved curves of the real ones. The plans were made for this tool by the rules of squares and rhombi; they are not copies of a building. For large sheets use Make…, tab Fold it.',
         params: [
           gS('plan', 'Plan of the vault', 'star', PLAN_OPTS, { tip: 'The first six use squares and 45° rhombi. Two use 30° and 60° rhombi with squares, one uses 36° and 72° rhombi.' }),

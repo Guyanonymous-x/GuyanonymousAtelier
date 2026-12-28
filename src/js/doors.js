@@ -5,13 +5,14 @@
      * Search always looks through every item, the ones behind this door first.
      */
     const DOOR_KEY = 'atelier-door';
+    const HOME_WORDS = 'For home, not school';   // the topic of word lists that are not for a classroom
     const DOORS = [
-      { id: 'teach', icon: '🍎', name: 'I teach', desc: 'Worksheets, classroom tools and forms, by subject and grade', first: ['school'], grades: true,
-        has: it => it.shelf.id === 'school' || it.tags.has('use:class') },
-      { id: 'art', icon: '🎨', name: 'I make art', desc: 'Drawing, colouring, crafts, patterns and sacred geometry', first: ['art', 'patterns'],
-        has: it => it.shelf.id === 'art' || it.shelf.id === 'patterns' },
-      { id: 'paper', icon: '📄', name: 'Paper, Templates, and more', desc: 'Graph and lined paper, music paper, planners, maps, braille and more', first: ['paper'],
-        has: it => it.shelf.id === 'paper' || it.section.id === 'maps' || (it.type === 'sheet' && (it.kind === 'blank' || it.kind === 'form')) },
+      { id: 'teach', icon: '🍎', name: 'I teach', desc: 'Worksheets, classroom tools and forms, by subject and grade', first: ['teach', 'room'], grades: true,
+        has: it => ['teach', 'room', 'look'].includes(it.shelf.id) || (it.shelf.id === 'words' && it.group.name !== HOME_WORDS) || it.tags.has('use:class') },
+      { id: 'art', icon: '🎨', name: 'I make art', desc: 'Drawing, colouring, crafts, patterns and sacred geometry', first: ['draw', 'make', 'patterns'],
+        has: it => ['draw', 'make', 'patterns'].includes(it.shelf.id) },
+      { id: 'paper', icon: '📄', name: 'Paper, Templates, and more', desc: 'Graph and lined paper, music paper, planners, maps, braille and more', first: ['paper', 'home', 'games'],
+        has: it => ['paper', 'home', 'games'].includes(it.shelf.id) || ['maps', 'music'].includes(it.section.id) || /^(Braille|Sheets to feel|Escape room)$/.test(it.group.name) || (it.type === 'sheet' && (it.kind === 'blank' || it.kind === 'form')) },
       { id: 'words', icon: '📖', name: 'Words', desc: 'A dictionary of lost, old and less used words, word collections, word puzzles and games', first: ['words'],
         has: it => it.places.some(g => g.section.shelf.id === 'words') },
       { id: 'all', icon: '✦', name: 'Everything', desc: 'Every tool and every template in the atelier', first: [], has: () => true }

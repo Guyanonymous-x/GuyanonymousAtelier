@@ -136,13 +136,13 @@ if (!only || only === 'library') {
   need('second notice', /id="notice-forget" type="checkbox" checked/.test(second) && run('STORE_FORGET'), 'forgetting when the app closes is no longer the standard');
   const count = run(`({ items: LIB.items.length, all: TEMPLATES.length + PATTERNS.length + PERSPECTIVE_LESSONS.length + GENERATORS_LIST.length + 1, shelves: LIB.shelves.length, sections: LIB.sections.length, groups: LIB.groups.length })`);
   need('items', count.items === count.all, `${count.items} items listed, ${count.all} exist`);
-  need('shelves', count.shelves === 5 && count.sections === 26 + run(`['cooking', 'trips', 'parties', 'pets', 'own', 'canada', 'older', 'manners'].filter(group => REF11.items(group)).length`), `${count.shelves} shelves and ${count.sections} sections`);
+  need('shelves', count.shelves === 10 && count.sections === 50, `${count.shelves} shelves and ${count.sections} sections`);
   const faults = run(`(() => {
     const out = [], kinds = KINDS.map(k => k[0]);
     LIB.items.forEach(it => {
       if (!kinds.includes(it.kind)) out.push(it.key + ' has no kind');
       if ([...it.tags].filter(t => t.startsWith('kind:')).length !== 1) out.push(it.key + ' does not have one kind');
-      if (it.type === 'sheet' && it.shelf.id === 'school' && it.section.id !== 'reference' && ![...it.tags].some(t => t.startsWith('grade:') && t !== 'grade:any')) out.push(it.key + ' is on the School shelf without a grade');
+      if (it.type === 'sheet' && it.shelf.id === "teach" && !/^(Braille|Sheets to feel|Staff, tab and chord paper|Notes, rhythm and practice)$/.test(it.group.name) && ![...it.tags].some(t => t.startsWith('grade:') && t !== 'grade:any')) out.push(it.key + ' is under Teach a subject without a grade');
       if (!DOORS.some(d => d.id !== 'all' && d.has(it))) out.push(it.key + ' is behind no door but Everything');
     });
     return out;
@@ -244,15 +244,20 @@ if (!only || only === 'library') {
     const maths = LIB.sections[0], group = maths.groups[0], next = maths.groups[1], all = libCount(LIB.items), first = keys({ section: maths.id }), one = keys({ group: next.name })[0], number = LIB.byKey.get(one).n;
     ARRANGE.hide(['g:' + group.name], true); ok('a hidden group is still listed', !keys({ section: maths.id }).some(key => LIB.byKey.get(key).places.every(home => home === group))); ok('the count of a section with a hidden group', libCount(ARRANGE.itemsOf(maths)) === keys({ section: maths.id }).length);
     ARRANGE.hide(['i:' + one], true); ok('a hidden sheet is still listed', !keys({ group: next.name }).includes(one)); if (number) ok('a hidden sheet is still found', !keys({ q: String(number) }).includes(one));
-    ARRANGE.hide(['h:art'], true); ok('a hidden shelf is still there', !doorShelves().some(shelf => shelf.id === 'art'));
+    ARRANGE.hide(['h:draw'], true); ok('a hidden shelf is still there', !doorShelves().some(shelf => shelf.id === "draw"));
     const kept = JSON.parse(JSON.stringify(ARRANGE.now())); ARRANGE.take(null); ok('showing everything again', libCount(LIB.items) === all && keys({ section: maths.id }).join() === first.join());
-    ARRANGE.take(kept); ok('what was kept comes back', ARRANGE.now().hidden.length === 3 && !doorShelves().some(shelf => shelf.id === 'art')); ARRANGE.take(null);
+    ARRANGE.take(kept); ok('what was kept comes back', ARRANGE.now().hidden.length === 3 && !doorShelves().some(shelf => shelf.id === "draw")); ARRANGE.take(null);
     ARRANGE.move(maths, next, 'top'); ok('a group moved to the top', LIB.byKey.get(keys({ section: maths.id })[0]).places.includes(next)); ok('moving loses nothing', keys({ section: maths.id }).sort().join() === first.slice().sort().join());
     ARRANGE.move(maths, next, 1); ok('moved back is the first order', !Object.keys(ARRANGE.now().order).length && keys({ section: maths.id }).join() === first.join());
     ARRANGE.take({ hidden: ['i:gone'], order: { 'h:school': ['s:gone', 's:maps'] } }); ok('an order from another version', ARRANGE.list(LIB.shelves[0]).length === LIB.shelves[0].sections.length && libCount(LIB.items) === all); ARRANGE.take({ hidden: 3, order: { a: 4 } }); ok('a damaged one', libCount(LIB.items) === all);
     ARRANGE.take(null); Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); return out;
   })()`);
   need('arrange', !arranged.length, arranged.join('; '));
+  // V11.10: every card has its picture and says what it holds; every setting named in INSIDE is there, with a noun, and its choices can be opened
+  const cards = run(`(() => { const out = []; LIB.items.forEach(it => { if (!thumbOf(it)) out.push('no picture: ' + it.key + ' (node tools/make-thumbs.js <page> --missing)'); });
+    [...INSIDE].forEach(([number, [key, noun]]) => { const it = LIB.byKey.get(number), found = it && insideOf(it); if (!found) out.push('nothing inside ' + number + ' ' + key); else if (found.count < 2) out.push('fewer than two inside ' + number); if (!NOUNS[noun]) out.push('no noun ' + noun); });
+    LIB.items.filter(it => it.bundle).forEach(it => it.bundle.forEach(one => { try { partName(one); } catch (fault) { out.push('no name for ' + one.key + ' inside ' + it.key); } })); return out; })()`);
+  need('cards', !cards.length, cards.slice(0, 12).join('; '));
   console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages; ${topics.topics} word list topics found in ${topics.sheets} sheets`);
 }
 

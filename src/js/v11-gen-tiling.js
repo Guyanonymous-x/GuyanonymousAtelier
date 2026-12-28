@@ -469,7 +469,7 @@
     }
 
     defGen({
-      id: 'build-tiling', group: 'Pattern generators', lib: 'Star patterns on tilings', name: 'Build Your Own Tiling', subtitle: 'Lay polygons side by side, find how they repeat, and make a star pattern of them',
+      id: 'build-tiling', group: 'Pattern generators', lib: 'Star patterns', name: 'Build Your Own Tiling', subtitle: 'Lay polygons side by side, find how they repeat, and make a star pattern of them',
       blurb: 'Click beside a side of the drawing to lay a piece there. The numbers show the angle that is still open at each corner. When the pieces repeat, they fill the page and become an Islamic star pattern by Hankin’s method.',
       params: [
         gP('Start from a set', TIL_STARTS.map(o => ({ label: o.label, title: o.title, get set() { tilKeep(); return Object.assign({}, TIL_START, o.set); } })), { tip: 'Ready pieces to begin with. Add, take away and change what you like. Undo brings your own pieces back.' }),

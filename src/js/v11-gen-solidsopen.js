@@ -27,7 +27,7 @@
     const sldLongest = poly => Math.max(...poly.F.flatMap(f => f.map((v, k) => SLD.len(SLD.sub(poly.V[v], poly.V[f[(k + 1) % f.length]])))));
 
     defGen({
-      id: 'solids', group: 'Pattern generators', lib: 'Solids: plates, nets and domes', name: 'Solids that Open', subtitle: 'Platonic and Archimedean solids to turn, cut, nest and unfold',
+      id: 'solids', group: 'Pattern generators', lib: 'Solids and domes', name: 'Solids that Open', subtitle: 'Platonic and Archimedean solids to turn, cut, nest and unfold',
       blurb: 'The five Platonic and the thirteen Archimedean solids. Drag the drawing to turn the solid. Open it until it lies flat, cut its corners until it has become another solid, or put one solid inside another. For a net in its true size, over one or more pages, choose Make… and then Paper model.',
       params: [
         gS('solid', 'Solid', 'dodeca', Object.keys(SLD.NAMES).map(k => [k, SLD.NAMES[k]]), { tip: 'The first five are the Platonic solids: all faces are the same. The others, the Archimedean solids, mix two or three kinds of faces.' }),

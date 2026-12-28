@@ -316,7 +316,7 @@
       }
 
       defGen({
-        id: ID, group: 'Pattern generators', lib: 'Solids: plates, nets and domes', name: 'Dome Patterns & Sections', subtitle: 'A star or ring pattern on a dome, divided into flat sections to cut out and join',
+        id: ID, group: 'Pattern generators', lib: 'Solids and domes', name: 'Dome Patterns & Sections', subtitle: 'A star or ring pattern on a dome, divided into flat sections to cut out and join',
         blurb: 'A pattern laid on a dome, whose repeats become smaller towards the top at exactly the rate at which the dome becomes narrower. The dome is divided into equal sections. See it from the side, from below, or as the flat section to print, cut out and glue. A round dome can never be laid quite flat: the line under the drawing says how large the error is, and more sections make it smaller. For large sheets use Make…, tab Fold it.',
         params: [
           gS('shape', 'Shape of the dome', 'pointed', SHAPES, { tip: 'The curve of the dome, from the base to the top.' }),

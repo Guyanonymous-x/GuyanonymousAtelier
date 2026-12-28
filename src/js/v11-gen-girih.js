@@ -508,7 +508,7 @@
     }, true);
 
     defGen({
-      id: 'girih-table', group: 'Pattern generators', lib: 'Girih, Penrose and other tilings that never repeat', name: 'Girih Tile Table', subtitle: 'Lay the five girih tiles edge to edge: the strapwork draws itself',
+      id: 'girih-table', group: 'Pattern generators', lib: 'Girih and Penrose', name: 'Girih Tile Table', subtitle: 'Lay the five girih tiles edge to edge: the strapwork draws itself',
       blurb: 'Girih is Persian for knot: patterns of stars and straight lines. These five tiles have edges of one length and angles that are multiples of 36°. Two lines cross in the middle of every edge at 54°, so they always run on into the next tile. Drag tiles from the tray on the drawing; tap an open edge, then a tile in the tray, to put it there. The Topkapı scroll, a scroll of patterns from the late 15th or the 16th century, shows tiles like these drawn lightly under its patterns.',
       params: [
         gD('tiles', GIRIH_PATCH.ring10), gD('at', girihFitted(GIRIH.read(GIRIH_PATCH.ring10)).at),
@@ -574,7 +574,7 @@
       });
     }
     defGen({
-      id: 'girih-two', group: 'Pattern generators', lib: 'Girih, Penrose and other tilings that never repeat', name: 'Girih on Two Levels', subtitle: 'Large girih tiles filled exactly with small ones: a pattern inside a pattern',
+      id: 'girih-two', group: 'Pattern generators', lib: 'Girih and Penrose', name: 'Girih on Two Levels', subtitle: 'Large girih tiles filled exactly with small ones: a pattern inside a pattern',
       blurb: 'Each large girih tile is filled with small ones of the same five shapes. A small decagon lies on every corner of a large tile, and the small tiles along an edge are mirrored across it, so neighbours always fit. The large lines cross each other in the middle of a small tile or of a small edge. The Darb-i Imam shrine in Isfahan, begun in 1453, is a well-known building with patterns on two levels. Some of its tiles may be from a later time. The divisions here were worked out by computer for this program and are not copied from a building. Three of the four cannot fill a bow tie, so a patch with bow ties always gets the fourth.',
       params: [
         gD('own', ''),

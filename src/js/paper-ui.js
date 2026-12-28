@@ -474,8 +474,7 @@
       ['Space', 'Animate or pause the steps'],
       ['Page Up / Page Down', 'Previous / next page of a sheet'],
       ['+ / − / 0', 'Zoom in, zoom out, fit (plates and sheets); the mouse wheel zooms too'],
-      ['1 – 4', 'The shelves of the library: School, Art & craft, Patterns, Paper & everyday'],
-      ['5', 'Figure Studio: heads, bodies, hands and feet'],
+      ['1 – 9', 'The first nine menus of the library, from Teach a subject to Home and life'],
       ['/', 'Search the library'],
       ['Ctrl+Z / Ctrl+Y', 'Undo / redo (template settings or practice strokes)'],
       ['Ctrl+S / Ctrl+O', 'Save settings / open settings'],
@@ -548,9 +547,7 @@
         case '+': case '=': if (state.mode === 'paper') paperZoomAt(1.25); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(1.25); break;
         case '-': case '_': if (state.mode === 'paper') paperZoomAt(0.8); else if (state.mode === 'guided' || state.mode === 'practice') plateZoomAt(0.8); break;
         case '0': if (state.mode === 'paper') paperFit(); else if (state.mode === 'guided' || state.mode === 'practice') fitPlate(false); break;
-        case '1': case '2': case '3': case '4': openShelf(['school', 'art', 'patterns', 'paper'][+e.key - 1]); break;
-        case '5': openFigureStudio(); break;
-        case '6': openShelf('words'); break;
+        case '1': case '2': case '3': case '4': case '5': case '6': case '7': case '8': case '9': openShelf(LIB.shelves[+e.key - 1].id); break;
         case '/': e.preventDefault(); document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); break;
         case '?': showAccessPanel(); break;
         default: break;
