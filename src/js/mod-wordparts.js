@@ -41,7 +41,7 @@
 
         // the poster: every part on a card, lit up in the words that hold it
         REF11.make(number + 10, 'parts-poster-' + id, `${title} (Poster)`, 'A poster with the word parts of one lesson: each part, what it means, and words where it stands out in colour. In colour, or black and white to colour in.',
-          Object.assign({ group: 'partPosters', grades }, about), [['poster', 'The poster']], [pSel('look', 'Look', 'colour', [['colour', 'In colour'], ['plain', 'Black and white, to colour in']])],
+          Object.assign({ group: 'partPosters', grades, tall: 'poster' }, about), [['poster', 'The poster']], [pSel('look', 'Look', 'colour', [['colour', 'In colour'], ['plain', 'Black and white, to colour in']])],
           (K, get) => {
             const kit = { say: (words, ...rest) => K.say(own(words), ...rest), wideOf: (words, ...rest) => K.wideOf(own(words), ...rest) };
             return { poster: ['', ['draw', 224, () => WORDART.drawn(get('look') === 'plain', () => WORDART.wordparts(kit, lines, hero, parts, WORDART.TONES.words[at % 6]))]] };

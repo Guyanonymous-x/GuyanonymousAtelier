@@ -138,14 +138,14 @@
         const panel = params.map(p => (p.type === 'sel' ? `<label><select id="${p.at}">${p.options.map(o => [].concat(o)).map(o => `<option value="${quoted(o[0])}"${o[0] === p.def ? ' selected' : ''}></option>`).join('')}</select></label>`
           : p.type === 'bool' ? `<label class="tick"><input type="checkbox" id="${p.at}"${p.def ? ' checked' : ''}></label>` : p.multi ? `<label><textarea id="${p.at}">${quoted(p.def).replace(/</g, '&lt;')}</textarea></label>` : `<label><input type="${p.type === 'num' ? 'number' : 'text'}" id="${p.at}" value="${quoted(p.def)}"></label>`)).join('');
         // i18n-skip-end
-        MODEL10.make(n, id, name, 'Teaching', summary, params, {}, panel, K => {
+        MODEL10.make(n, id, name, 'Teaching', summary, params, about.tall ? { tall: about.tall } : {}, panel, K => {
           const { Page, say, find, TX, LEFT, WIDE, fitSize } = K;
           const get = k => { const p = params.find(q => q.k === k), v = find('r-' + k); return p.type === 'bool' ? v.checked : p.type === 'num' ? +v.value : v.value; };
           function draw() {
             const size = SIZES[get('printSize')], all = content(K, get), pages = [];
             parts.forEach(([key]) => {
               if (parts.length > 1 && !get(key) || !all[key]) return;
-              const [title, ...blocks] = all[key], list = fitted(K, blocks, size, typed[id] || {}); let page = new Page(title, { name: false }), y = 33, first = true; pages.push(page);
+              const [title, ...blocks] = all[key], list = fitted(K, blocks, size, typed[id] || {}); let page = new Page(title, { name: false }), y = 33, first = true; pages.push(page); const from = pages.length - 1;
               const turn = heads => { page = new Page('', { name: false }); pages.push(page); const s = /[?!]$/.test(title) ? TX('{1} (continued)', K.inLang(title)) : TX('{1}, continued', K.inLang(title)); page.add(say(s, LEFT, 22, fitSize(s, 5, WIDE), 700)); y = 27; first = true; if (heads) { page.add(heads.draw(y)); y += heads.tall; } };
               list.forEach((p, i) => {
                 if (p.turn) { if (!first) turn(); return; }
@@ -154,6 +154,7 @@
                 if (y + need > LOW && !first) turn(p.heads);
                 page.add(p.draw(y)); y += p.tall; first = false;
               });
+              if (about.tall && ` ${about.tall} `.includes(` ${key} `)) pages.slice(from).forEach(one => { one.more = WORDART.more(); });   // these parts fill taller paper
             });
             const none = pages.length ? '' : TX('Choose at least one part.'); if (none) { const page = new Page('', { name: false }); page.add(say(none, LEFT, 40, 6, 700)); pages.push(page); }   // never an empty page
             find('pages').innerHTML = pages.map((p, i) => p.html(i + 1)).join(''); find('state').textContent = none;

@@ -7,7 +7,8 @@
      */
     // i18n-skip-start: the posters are English in every language of the app
     const WORDART = (() => {
-      const LEFT = 20, RIGHT = 201, WIDE = 181, MID = 110.5, TOP = 9, LOW = 262, DARK = '#1c2340';
+      const LEFT = 20, RIGHT = 201, WIDE = 181, MID = 110.5, TOP = 9, DARK = '#1c2340';
+      let LOW = 262; const stretch = more => { LOW = 262 + more; }, more = () => LOW - 262;   // taller paper than Letter: MODEL10 says how much, while it draws
       const num = value => +(+value).toFixed(2);
       let mono = false, line = 0.4;   // black and white: every coloured shape is white with a dark line, to colour in
       const paint = (fill, edge, thick) => (!mono ? `fill="${fill}"${edge ? ` stroke="${edge}" stroke-width="${thick}" stroke-linecap="round" stroke-linejoin="round"` : ''}` : fill === 'none' || fill === DARK ? `fill="${fill}"${edge ? ` stroke="${DARK}" stroke-width="${thick}" stroke-linecap="round" stroke-linejoin="round"` : ''}` : `fill="#fff" stroke="${DARK}" stroke-width="${line}" stroke-linejoin="round"`);
@@ -172,10 +173,10 @@
         const wide = Math.min(...lines.map(one => fit(one, 46, 104, 0))) < 32, middle = wide ? LEFT + 41 + 68 : MID + 6;
         out += place(LEFT + (wide ? 19 : 21), TOP + 26, (HEROES[HERO[id]] || HEROES.star)(), wide ? 1.04 : 1.2, -6) + (wide ? '' : place(RIGHT - 13, TOP + 12, star('#ffc933'), 0.55, 14) + place(RIGHT - 15, TOP + 42, star('#fff'), 0.32, -10) + place(RIGHT - 8, TOP + 31, spark('#fff'), 0.7));
         out += letters('Other ways to say', middle, TOP + 12.5, 10.4, DARK, { anchor: 'middle' }) + stacked(lines, middle, TOP + 36.5, wide ? 132 : 104, 40, tone.word, { anchor: 'middle', track: 0, hop: 1.6, cut: wide ? 3 : 4.2, shade: DARK }).body;
-        const top = TOP + 61, gap = 3.4, across = (WIDE - 10 - gap * 2) / 3, tall = 29.4;
+        const top = TOP + 61, gap = 3.4, across = (WIDE - 10 - gap * 2) / 3, tall = 29.4 + more() / 5, larger = Math.min(1.25, Math.sqrt(tall / 29.4));
         cards.slice(0, 15).forEach(([swap, means, sentence], at) => {
           const x = LEFT + 5 + at % 3 * (across + gap), y = top + Math.floor(at / 3) * (tall + 2.4), ink = tone.inks[(at + Math.floor(at / 3)) % tone.inks.length];
-          let size3 = 4.3, first, second; do { size3 -= 0.1; first = text(K, means, 4, 12.9, across - 7, size3 * 0.84, { ink: '#4a5270', lead: 1.16 }); second = text(K, sentence, 4, 12.9 + first.tall + size3 * 0.55, across - 7, size3, { weight: 600, lead: 1.16 }); } while (size3 > 3 && 12.9 + first.tall + second.tall + size3 * 0.55 - size3 * 0.7 > tall - 1);
+          let size3 = 4.3 * larger, first, second; do { size3 -= 0.1; first = text(K, means, 4, 12.9, across - 7, size3 * 0.84, { ink: '#4a5270', lead: 1.16 }); second = text(K, sentence, 4, 12.9 + first.tall + size3 * 0.55, across - 7, size3, { weight: 600, lead: 1.16 }); } while (size3 > 3 && 12.9 + first.tall + second.tall + size3 * 0.55 - size3 * 0.7 > tall - 1);
           out += place(x, y, rect(0.9, 1.1, across, tall, DARK, 3.4) + rect(0, 0, across, tall, '#fff', 3.4, DARK, 0.5) + letters(swap, 4, 8.2, fit(swap, 7.6, across - 8), ink) + first.body + second.body, 1, [-0.9, 0.5, 0.9, 0.7, -0.6][at % 5]);
         });
         const y = LOW - 34; out += place(LEFT + 17, LOW - 18.6, PEOPLE[tone.pair[0]](), 0.84) + place(RIGHT - 17, LOW - 18.6, PEOPLE[tone.pair[1]](), 0.84);
@@ -307,9 +308,9 @@
           if (o.small) [9, 8, 7, 6, 5.5, 5].forEach(points => { const size = points * POINT; measure(size); let low = size * 1.9, high = 15, one = lay(size, high); if (one.many > 1) { one = lay(size, low); for (let turn = 0; turn < 6 && one.many === 1; turn++) { const half = (low + high) / 2, next = lay(size, half); if (next.many === 1) { low = half; one = next; } else high = half; } } tries.push(one); });
           else for (let size = 5.2; size > 2.95; size -= 0.15) { measure(size); const one = lay(size, size * 2.05); tries.push(one); if (one.many === 1) break; }
         });
-        // on one page: the words within a tenth of the largest that can be, then the largest meanings; on more pages: print of 6 points or more, as few pages as that allows
+        // on one page: the words nearly as large as they can be, then the largest meanings that leaves room for; on more pages: print of 6 points or more, as few pages as that allows
         const alone = o.small ? tries.filter(one => one.many === 1) : []; if (o.small && !alone.length && (tall > 42 || style !== 3) && list.length < 101) return defined(K, title, hero, rows, tone, tall > 42 ? style : 3, most, { small: true, tall: 42 });   // a lower title, then no cards
-        const top1 = Math.max(0, ...alone.map(one => one.mean)), near = alone.filter(one => one.mean > top1 * 0.9), ready = near.length ? near : o.small ? tries.filter(one => one.size > 5.9 * POINT) : tries;
+        const top1 = Math.max(0, ...alone.map(one => one.mean)), near = alone.filter(one => one.mean > top1 * (style === 3 ? 0.76 : 0.86)), ready = near.length ? near : o.small ? tries.filter(one => one.size > 5.9 * POINT) : tries;
         const { columns, wide, width, size, pad, cards, many } = ready.reduce((best, one) => (one.many < best.many || (one.many === best.many && (one.size > best.size + 0.01 || (Math.abs(one.size - best.size) < 0.01 && one.mean > best.mean))) ? one : best)), gap = gapOf(size), sum = cards.reduce((all, one) => all + one.high + gap, 0), pages = [];
         let limit = Math.min(room, sum / many / columns), stacks = flow(cards, limit, gap); while (stacks.length > many * columns && limit < room) { limit = Math.min(room, limit + 1); stacks = flow(cards, limit, gap); }
         const form = style !== 3 && size < 2.7 ? 1 : style, fill = form === 1 || form === 3 ? DARK : '#fff';   // small print is dark on white, never white on a colour
@@ -393,6 +394,6 @@
       };
       // black and white is a way to draw, not a set of colours: WORDART.drawn(true, () => WORDART.hundred(…))
       const drawn = (plain, work) => { mono = plain; try { return work(); } finally { mono = false; } };
-      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, defined, brief, meanings, wordparts, drawn, byLetter, TONES, HERO };
+      return { stretch, more, hundred, friendly, phrases, quilt, alphabet, glossary, collection, defined, brief, meanings, wordparts, drawn, byLetter, TONES, HERO };
     })();
     // i18n-skip-end

@@ -156,7 +156,7 @@
         space(tall, label) { this.body += box(this.left, this.y - 3, this.right - this.left, tall) + (label ? say(label, this.left + 3, this.y + 2.5, 4, 400, 'start', NOTE) : ''); this.y += tall + 5; return this; }
         rows(many, step) { step = step || 9; this.y += step - 5; this.body += lines(this.left, this.y, this.right - this.left, many, step); this.y += (many - 1) * step + 7; return this; }
         rule() { this.body += line(LEFT, this.y - 2, RIGHT, this.y - 2, 0.35); this.y += 6; return this; }
-        html(n) { return `<section class="page"><svg viewBox="0 0 ${PW} ${PH}">${this.body}${n ? say(n, PW / 2, PH - 8, 3.8, 400, 'middle', NOTE) : ''}</svg></section>`; }
+        html(n) { const tall = +(PH + (this.more || 0)).toFixed(2); return `<section class="page"><svg viewBox="0 0 ${PW} ${tall}">${this.body}${n ? say(n, PW / 2, tall - 8, 3.8, 400, 'middle', NOTE) : ''}</svg></section>`; }   // more: a poster that fills taller paper
       }
       function table(page, heads, rowsOf, shares, tall, size) {
         tall = tall || 9; size = size || 4.4; const total = shares.reduce((t, v) => t + v, 0), wide = page.right - page.left, at = [page.left]; shares.forEach(v => at.push(at[at.length - 1] + wide * v / total));
@@ -198,11 +198,16 @@
           M.params.forEach((p, i) => { const n = L.nodes[i]; if (n && !p.seed && p.type !== 'photo') put(n, p.type === 'text' && P[p.k] === p.def ? I18N.asTyped(p.def) : P[p.k]); });
         } finally { L.hold = false; }
       }
+      // V11.9: a poster (REF11 about.tall) uses the whole of taller paper, such as 11 x 17 inches: how much higher than Letter its page is, at the width of Letter. Nothing when a header, a footer or a ruler takes its place
+      function moreOf(P) {
+        if (!P.page || P.header && P.header !== 'none' || P.footer || P.ruler) return 0;
+        const [wide, high] = pageDims(P).slice().sort((one, two) => one - two), more = high / (Math.abs(wide - 215.9) <= 6.5 ? 1 : wide / 215.9) - 279.4; return more < 6 ? 0 : Math.min(130, +more.toFixed(1));
+      }
       function run1(M, P) { // every page of the model with these settings: [{ w, h, body }], and what its panel says
-        const L = wake(M), key = JSON.stringify(M.params.map(p => (p.type === 'text' && P[p.k] === p.def ? I18N.asTyped(p.def) : P[p.k]))); if (L.last && L.lastKey === key) return L.last;
+        const L = wake(M), key = JSON.stringify(M.params.map(p => (p.type === 'text' && P[p.k] === p.def ? I18N.asTyped(p.def) : P[p.k])).concat(M.tall ? moreOf(P) : [])); if (L.last && L.lastKey === key) return L.last;
         setAll(M, L, P); const seed = M.params.find(p => p.seed); if (seed && L.api.seed) L.api.seed(Math.max(1, Math.round(+P[seed.k] || 1)));
         // each run starts from the same live panel, so a page never depends on what was shown before it
-        const st = L.root.all.find(n => n.at.id === 'state'), host = L.root.all.find(n => n.at.id === 'pages'); st.textContent = ''; host.innerHTML = ''; L.api.draw();
+        const st = L.root.all.find(n => n.at.id === 'state'), host = L.root.all.find(n => n.at.id === 'pages'); st.textContent = ''; host.innerHTML = ''; if (M.tall) WORDART.stretch(moreOf(P)); try { L.api.draw(); } finally { if (M.tall) WORDART.stretch(0); }
         const pages = [...host.innerHTML.matchAll(/<svg([^>]*)>([\s\S]*?)<\/svg>/g)].map(m => { const v = /viewBox="([^"]*)"/.exec(m[1])[1].split(' ').map(Number); return { w: v[2], h: v[3], body: I18N.cur === 'en' || M.english ? m[2] : SK.fit(m[2], v[2], v[3]) }; });
         L.lastKey = key; return (L.last = { pages, says: st.textContent.replace(/\u2060/g, '') });
       }
@@ -217,7 +222,7 @@
       }
       // i18n-skip-end
       function make(n, id, name, cat, desc, params, extra, panel, code) {
-        const M = MODELS[id] = { id, panel, code, params, english: extra.lang === 'en' }, first = params.filter(p => p.moves);
+        const M = MODELS[id] = { id, panel, code, params, english: extra.lang === 'en', tall: extra.tall }, first = params.filter(p => p.moves);
         // a choice that changes other controls (a list of topics for each grade, a ready set) does the same to the settings here
         first.forEach(p => {
           p.rebuild = true; p.fills = (v, P) => {

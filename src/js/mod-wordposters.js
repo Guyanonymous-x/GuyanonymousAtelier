@@ -6,7 +6,7 @@
     (() => {
       const { en } = PUNCT, own = words => (I18N.cur === 'en' ? words : en(words)), ownKit = K => ({ say: (words, ...rest) => K.say(own(words), ...rest), wideOf: (words, ...rest) => K.wideOf(own(words), ...rest) });
       const UP_TO = [['all', 'All grades'], ['2', 'Kindergarten to grade 2'], ['4', 'Up to grade 4'], ['6', 'Up to grade 6'], ['8', 'Up to grade 8']], UNDER = [['no', 'No'], ['small', 'Yes, on one page, in small print'], ['large', 'Yes, in larger print, on more pages']], LOOK = [['colour', 'In colour'], ['plain', 'Black and white, to colour in']];
-      const about = { tags: 'class', grades: 'K3 46 79 1012' }, T = WORDART.TONES, saywell = Object.fromEntries(SAYWELL.map(row => [row[1], row]));
+      const about = { tags: 'class', grades: 'K3 46 79 1012', tall: 'ways fifteen quilt poster means' }, T = WORDART.TONES, saywell = Object.fromEntries(SAYWELL.map(row => [row[1], row]));
       const page = work => ['draw', 224, work], pages = (title, list) => [title, ...list.flatMap((work, at) => (at ? [['page'], page(work)] : [page(work)]))];
       const everyWord = id => (BIGWORDS[id][4] ? BIGWORDS[id][0] : [...saywell[id][7].flatMap(([, words]) => words), ...BIGWORDS[id][0]]), look = () => pSel('look', 'Look', 'colour', LOOK), under = () => pSel('under', 'A brief meaning under each word', 'no', UNDER), tagsOn = () => pBool('tags', 'Grade beside each word', true);
       // i18n-skip-start
