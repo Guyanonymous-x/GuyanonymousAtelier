@@ -19,7 +19,7 @@
       // i18n-skip-end
       REF11.make(1123, 'ref-parent-meetings', 'Questions for parent-teacher meetings',
         'How to get ready for a short meeting with the teacher, questions to ask about learning, habits, friends and extra help, what to tell the teacher, what to do afterwards, tips for teachers, and a page for notes.',
-        { group: 'children', tags: 'family', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'children', tags: 'family', grades: 'K3 46 79 1012' },
         [['before', 'Getting ready'], ['questions', 'Questions to ask'], ['during', 'During the meeting'], ['after', 'After the meeting'], ['teachers', 'For teachers: meetings that work for every family'], ['notes', 'A page for notes']],
         [pSel('country', 'Plans and words used in', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

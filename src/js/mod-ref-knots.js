@@ -95,7 +95,7 @@
 
       REF11.make(1142, 'ref-knots', 'Knots and what each is for',
         'Eight everyday knots: which one to use for which job, how to tie it, and what can go wrong.',
-        { group: 'home', tags: 'class', grades: '46 79 1012' },
+        { web: 'drawn', group: 'home', tags: 'class', grades: '46 79 1012' },
         [['words', 'Rope words and safety'], ['stop', 'Stopper and binding knots'], ['loops', 'A loop that does not slip'], ['hitches', 'Hitches, and joining two ropes'], ['jobs', 'Which knot for which job'], ['practice', 'Practice record']],
         [],
         (K) => {

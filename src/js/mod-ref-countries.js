@@ -232,7 +232,7 @@ O~Vanuatu~~~Port Vila~Port-Vila~~VUV~11`;
       const NAMES = { N: 'North America', S: 'South America', E: 'Europe', A: 'Africa', I: 'Asia', O: 'Oceania' };
       REF11.make(1154, 'ref-countries', 'Countries, capitals, money and time zones',
         'The 195 countries by continent, each with its capital, its currency and its time; a map of time zones, the clocks of Canada, and what time it is in other cities.',
-        { group: 'world', tags: 'class', grades: '46 79 1012' },
+        { web: 'drawn', group: 'world', tags: 'class', grades: '46 79 1012' },
         [['start', 'The world and how to read the tables'], ['lands', 'The tables of countries'], ['zones', 'Time zones'], ['practice', 'Practice', false]],
         [pSel('region', 'Countries of', 'all', [['all', 'The whole world'], ['N', 'North America'], ['S', 'South America'], ['E', 'Europe'], ['A', 'Africa'], ['I', 'Asia'], ['O', 'Oceania']]),
           pSel('from', 'Compare with the time in', 'ottawa', [['vancouver', 'Vancouver'], ['calgary', 'Calgary'], ['winnipeg', 'Winnipeg'], ['ottawa', 'Ottawa, Toronto and Montréal'], ['halifax', 'Halifax'], ['johns', 'St. John’s']])],

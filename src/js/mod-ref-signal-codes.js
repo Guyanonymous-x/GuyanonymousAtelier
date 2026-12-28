@@ -85,7 +85,7 @@
 
       REF11.make(1134, 'ref-signal-codes', 'Signal codes: phonetic alphabet, Morse, flags and semaphore',
         'Four ways to send a message letter by letter, each with its chart and how to use it. Practice pages can be switched on.',
-        { group: 'language', tags: 'class', grades: '46 79 1012' },
+        { web: 'drawn', group: 'language', tags: 'class', grades: '46 79 1012' },
         [['chart', 'One chart with all four codes'], ['words', 'Phonetic alphabet and radio words'], ['morse', 'Morse code'], ['flags', 'Signal flags'], ['wave', 'Semaphore'], ['practice', 'Practice pages with answers', false]],
         [pSel('look', 'Flags', 'colour', [['colour', 'In colour'], ['numbers', 'With numbers, to colour in']]), pSel('view', 'Semaphore figures', 'front', [['front', 'Facing you, to read a message'], ['back', 'From behind, to copy the arms']])],
         (K, get) => {

@@ -1,7 +1,7 @@
     // V10.1, reference sheet 7 of 50: medicine and food or drink that do not mix. Every page here was opened on 2026-12-22: nhs.uk medicine pages (levothyroxine, doxycycline, ciprofloxacin, warfarin, simvastatin, atorvastatin, felodipine, amlodipine, lithium, digoxin, tamsulosin, cetirizine, codeine, ibuprofen, paracetamol, ferrous sulfate, alendronic acid how and when to take it, ramipril common questions, metronidazole common questions), fda.gov (Grapefruit juice and some drugs don't mix), en.wikipedia.org (Grapefruit–drug interactions), mayoclinic.org (Monoamine oxidase inhibitors, opened in Chrome), medlineplus.gov (warfarin). canada.ca (Health Canada: The effects of grapefruit and its juice on certain drugs; Using medications safely), both opened in Chrome.
     REF11.make(1115, 'ref-medicine-food', 'Medicine and food or drink that do not mix',
       'Well-known clashes between medicines and grapefruit, alcohol, milk, tea and coffee, leafy greens, salt substitutes and aged foods, when to take a medicine, questions for the pharmacist and a medicine card to fill in.',
-      { group: 'health', tags: 'home', grades: '79 1012' },
+      { web: 'drawn', group: 'health', tags: 'home', grades: '79 1012' },
       [['foods', 'Foods and drinks to watch'], ['alcohol', 'Alcohol and medicines'], ['timing', 'Empty stomach, with food, or apart'], ['ask', 'Questions for the pharmacist'], ['card', 'My medicine card', false]],
       [],
       () => {

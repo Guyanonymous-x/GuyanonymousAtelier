@@ -420,7 +420,8 @@
       // English: the words of text the user typed on this page keep their spelling (only the app's own words are respelled)
       const typed = () => (tpl.params || []).filter(p => p.type === 'text' && typeof P[p.k] === 'string' && P[p.k] && P[p.k] !== p.def).map(p => P[p.k]);
       const go = () => (I18N.cur === 'en' ? I18N.typedWords(typed(), run) : run());
-      return lang ? I18N.withLang(lang, go) : go();
+      const all = () => { const told = go(); if (!(opts && opts.bare)) SHEET_PAGES.drawTyped(c, tpl, P, pageIdx || 0, opts); return told; }; // V11.7: what was typed in the blanks of this page
+      return lang ? I18N.withLang(lang, all) : all();
     }
     function drawPaperPageIn(c, tpl, P, pageIdx, opts) {
       opts = opts || {};

@@ -12,7 +12,7 @@
       // i18n-skip-end
       REF11.make(1128, 'ref-warning-signs', 'Signs that a child may need help, and who to tell',
         'For teachers, caregivers and parents: signs of abuse and neglect, sadness and thoughts of suicide, bullying, and trouble seeing or hearing; what to do when a child tells you; who to call; and a page for notes.',
-        { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
         [['notice', 'Noticing signs'], ['who', 'Who to tell, and our numbers'], ['harm', 'Signs of abuse and neglect'], ['tells', 'When a child tells you, and the law'], ['mind', 'Sadness and thoughts of suicide'], ['more', 'Bullying, seeing and hearing'], ['notes', 'A page for notes and the report']],
         [pSel('country', 'Help lines and reporting laws of', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

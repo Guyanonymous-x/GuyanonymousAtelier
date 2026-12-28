@@ -18,7 +18,7 @@
       // i18n-skip-end
       REF11.make(1152, 'ref-scams', 'Scams and false information: how to spot them',
         'Warning signs, the most common scams, a fake message taken apart, what to do after a scam, how to check news and pictures, practice with answers.',
-        { group: 'world', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'world', tags: 'class', grades: 'K3 46 79 1012' },
         [['signs', 'Six warning signs and what to do'], ['kinds', 'The most common scams'], ['message', 'A fake message, taken apart'], ['address', 'How to read a web address', false], ['after', 'If it has already happened'], ['news', 'False news and pictures'], ['bent', 'How facts and pictures get bent', false], ['log', 'Checking sheet for a story', false], ['young', 'For younger children', false], ['practice', 'Practice: real, scam or check first?', false], ['answers', 'Answers to the practice', false], ['card', 'Card to keep by the phone']],
         [pSel('country', 'Help and rules for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

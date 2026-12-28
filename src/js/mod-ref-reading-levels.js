@@ -16,7 +16,7 @@
     })();
     REF11.make(1120, 'ref-reading-levels', 'Reading levels compared',
       'School levels, letters and numbers side by side, what each one measures, and how to choose a book without them.',
-      { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
       [['compare', 'The levels side by side'], ['systems', 'What each system means'], ['limits', 'What a level can and cannot tell'], ['choose', 'Choosing a book'], ['speed', 'How many words in a minute'], ['french', 'Reading in a new language'], ['record', 'Record page to fill in']],
       [],
       () => {

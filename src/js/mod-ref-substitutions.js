@@ -1,7 +1,7 @@
     // V10.1, reference sheet 33 of 50: cooking substitutions. Every page here was opened on 2026-12-22. Amounts compared in: extension.colostate.edu (Ingredient Substitutions), ndsu.edu (FN198), extension.missouri.edu (MP564), extension.illinois.edu (Recipe Substitutions; Egg substitutes when baking), food.unl.edu, extension.usu.edu, saskhealthauthority.ca (Ingredient Substitutions, PDF), becel.ca (Common Baking Swaps). Eggs also: brunswick.ces.ncsu.edu, dane.extension.wisc.edu (PDF), en.wikipedia.org/wiki/Aquafaba. What ingredients do, cream: opentextbc.ca (Understanding Ingredients for the Canadian Baker). Yeast: redstaryeast.com. Salt: mortonsalt.com, kingarthurbaking.com (weight chart). Pans: almanac.com, kingarthurbaking.com (alternative pan sizes; glass, metal or stoneware); the multipliers are worked out from the areas. Safety: recalls-rappels.canada.ca (honey), nchfp.uga.edu (canning, pickling, salsa), foodallergycanada.ca (milk, egg, tree nuts), celiac.org (sources of gluten).
     REF11.make(1141, 'ref-substitutions', 'Cooking substitutions: what to use instead',
       'Swaps for baking, dairy, eggs, seasonings and pans, with amounts, what changes in the food, and when a swap is not safe.',
-      { group: 'home', tags: 'home class', grades: '46 79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home class', grades: '46 79 1012' },
       [['start', 'Before you swap'], ['baking', 'Flour, sugar and what makes dough rise'], ['dairy', 'Milk, cream and fats'], ['eggs', 'Baking without eggs'], ['flavour', 'Seasonings, sauces and thickeners'], ['diets', 'Allergies and special diets'], ['pans', 'Another pan'], ['practice', 'Practice and my own swaps']],
       [],
       () => {

@@ -1,7 +1,7 @@
     // V10.1, reference sheet 27 of 50 (1135): proofreading marks. Pages opened and their pictures of the marks compared on 2026-12-22: en.wikipedia.org (List of proofreader's marks); espanol.libretexts.org (8.8, Marcas de edición en papel, Kennesaw State University: the marks in the line and in the margin); scribendi.com (Decoding traditional proofreading marks); grammarist.com (29 proofreading marks and symbols). French marks: vitrinelinguistique.oqlf.gouv.qc.ca (Signes utilisés en révision linguistique et en correction d'épreuves). Spanish marks: style-guide.europa.eu/es (6.3, Signos de corrección).
     REF11.make(1135, 'ref-proof-marks', 'Proofreading marks',
       'The marks that show how to fix a text on paper: what each one means and how it looks in a sentence, the short forms for the margin, the marks used in French and Spanish, practice with answers, and a card to cut out.',
-      { group: 'language', tags: 'words', grades: '46 79 1012' },
+      { web: 'drawn', group: 'language', tags: 'words', grades: '46 79 1012' },
       [['how', 'How the marks work'], ['first', 'The twelve marks to learn first'], ['more', 'More marks'], ['margin', 'Short forms for the margin'], ['compare', 'The marks in French and Spanish'], ['practice', 'Practice texts'], ['answers', 'Answers to the practice'], ['card', 'Cards to cut out'], ['both', 'Practice in French and in Spanish', false]],
       [pSel('pen', 'Ink for the marks', 'black', [['black', 'Black (prints on any printer)'], ['red', 'Red, as editors do']])],
       (K, get) => {

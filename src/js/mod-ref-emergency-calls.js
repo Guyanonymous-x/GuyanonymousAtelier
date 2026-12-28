@@ -1,7 +1,7 @@
     // V10.1, reference sheet 2 of 50: what to say in an emergency call. Every page here was opened on 2026-12-22: ecomm911.ca (tips, How 9-1-1 Works, parents' guide), crtc.gc.ca/eng/phone/911/can.htm and textwith911.ca (Text with 9-1-1), fcc.gov (text to 911 in the US), bchydro.com and fortisbc.com (power line, gas), 988.ca, infopoison.ca, poison.org, and for other countries digital-strategy.ec.europa.eu (112), gov.uk (999), infrastructure.gov.au (000), gob.mx (911).
     REF11.make(1110, 'ref-emergency-calls', 'Emergencies: what to say when you call',
       'The questions a 911 operator asks, an example call, practice for children, and a card to keep by the phone.',
-      { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
       [['call', 'Making the call'], ['who', 'Which number to call'], ['practice', 'Practice calls for children'], ['card', 'Card for the phone or the fridge']],
       [pSel('country', 'Phone numbers for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

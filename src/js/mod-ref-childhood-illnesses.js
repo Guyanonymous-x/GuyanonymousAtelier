@@ -1,7 +1,7 @@
     // V10.1, reference sheet 4 of 50: childhood illnesses. Every page here was opened on 2026-12-22: caringforkids.cps.ca (Canadian Paediatric Society: common infections, colds, influenza, strep throat, chickenpox, measles, mumps, whooping cough, fifth disease, hand foot and mouth disease, impetigo, pinkeye, head lice, pinworms, ringworm, scabies, dehydration and diarrhea, fever and temperature taking), healthlinkbc.ca (measles, whooping cough, norovirus, head lice, impetigo), nhs.uk (is my child too ill for school, impetigo, scarlet fever), naitreetgrandir.com (whooping cough: back after 5 days of antibiotics, or 3 weeks without).
     REF11.make(1112, 'ref-childhood-illnesses', 'Childhood illnesses: signs, how they spread, when to stay home',
       'Common childhood infections with their signs and how they spread, when a child stays home and comes back, when to call a doctor, a page for the class and a note for the school.',
-      { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
       [['signs', 'Signs and how they spread'], ['home', 'When to stay home'], ['doctor', 'When to call a doctor'], ['class', 'Stop the spread: a page for the class'], ['note', 'Note to the school or child care', false]],
       [pSel('country', 'Advice for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

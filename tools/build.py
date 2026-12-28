@@ -126,7 +126,7 @@ JS_ORDER = [
     'doors.js',
     'favs.js', 'packs.js',  # V10: a folder of favourites as one PDF, and ready packs
     'screen.js', 'notes.js',
-    'paper-ui.js', 'sheet-web.js',
+    'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
     'library-ui.js',
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
     'folder.js',  # V11.5: saving by itself to a folder the person chooses, page by page or section by section
@@ -186,7 +186,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v11.6: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v11.7: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

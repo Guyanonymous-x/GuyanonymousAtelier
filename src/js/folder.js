@@ -59,7 +59,7 @@
         const id = data && data.page; if (!tplOf(id) || !data.vals) return false;
         const whole = { state: { paper: { id, vals: { [id]: data.vals } } } }; upgradeSettings(whole); const vals = whole.state.paper.vals;
         if (data.lists) remapListsInVals(vals, data.lists);
-        state.paper.vals[id] = vals[id] || {}; REF11.typed[id] = {}; Object.entries(data.typed || {}).forEach(([key, value]) => REF11.type(id, key, value)); last.set(pageFile(id), ''); return true;
+        state.paper.vals[id] = vals[id] || {}; REF11.typed[id] = {}; Object.entries(data.typed || {}).forEach(([key, value]) => { if (value === true || typeof value === 'string') REF11.type(id, key, value); }); last.set(pageFile(id), ''); return true;
       }
       function takeKind(data) {
         const id = data && data.kind; if (!KINDS[id] || !data.data) return false;
@@ -162,5 +162,5 @@
         return [...new Set([...Object.keys(state.paper.vals), ...Object.keys(REF11.typed)])].some(id => tplOf(id) && words(id) && !(dir && (isPicked(id) || picks.kinds.has('settings') && !Object.values(REF11.typed[id] || {}).some(Boolean))));
       }
       window.addEventListener('beforeunload', ev => { if (!leaving && loose()) { ev.preventDefault(); ev.returnValue = ''; } });
-      return { touch, takesFiles, saveFile, pageRow, kindTick, showWindow, showNotice, loose, leave() { leaving = true; }, picks, open, pageData };
+      return { touch, takesFiles, saveFile, pageRow, kindTick, showWindow, showNotice, loose, leave() { leaving = true; }, picks, open, pageData, takePage };
     })();

@@ -413,7 +413,7 @@
       if (/\.(pdf|svg|ai)$/i.test(f.name)) { setupFromFile(f, true).finally(() => { e.target.value = ''; }); return; }
       const rd = new FileReader();
       rd.onload = () => {
-        try { const data = JSON.parse(rd.result); if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); openTyped(data.typed); applySettings(data); libReveal(); showToast(`Opened ${f.name}.`); }
+        try { const data = JSON.parse(rd.result); if (data && data.page && data.vals && SHEET_BAR.openForm(data)) { showToast(`Opened ${f.name}.`); e.target.value = ''; return; } if (data && data.lists && data.state && data.state.paper) remapListsInVals(data.state.paper.vals, data.lists); openTyped(data.typed); applySettings(data); libReveal(); showToast(`Opened ${f.name}.`); }
         catch (err) { console.error(err); showToast('Could not open that file: ' + err.message); }
         e.target.value = '';
       };

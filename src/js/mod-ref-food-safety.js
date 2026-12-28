@@ -56,7 +56,7 @@
     // i18n-skip-end
     REF11.make(1140, 'ref-food-safety', 'Food: how long it keeps and how hot to cook it',
       'Safe cooking temperatures, times for the fridge, the freezer and the cupboard, dates on packages, leftovers, thawing, a tidy fridge, and what to keep or throw out.',
-      { group: 'home', tags: 'home', grades: '46 79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home', grades: '46 79 1012' },
       [['heat', 'Safe cooking temperatures'], ['times', 'Fridge and freezer times'], ['shelf', 'Cupboard, cans and dates on packages'], ['left', 'Leftovers and thawing'], ['place', 'Where things go, and clean hands'], ['doubt', 'Keep it or throw it out'], ['ill', 'People at risk and food poisoning']],
       [pSel('country', 'Advice and units for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

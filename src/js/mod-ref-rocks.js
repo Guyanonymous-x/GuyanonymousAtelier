@@ -57,7 +57,7 @@
     // i18n-skip-end
     REF11.make(1156, 'ref-rocks', 'Rocks, minerals and the hardness scale',
       'The three kinds of rock and how they form, twelve common rocks with drawings of what they look like, the Mohs hardness scale with tests you can do with a fingernail, a coin, glass and a steel nail, and how to collect rocks within the rules.',
-      { group: 'nature', tags: 'science', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'nature', tags: 'science', grades: 'K3 46 79 1012' },
       [['kinds', 'Three kinds of rock'], ['rocks', 'Twelve common rocks'], ['minerals', 'Minerals and the hardness scale'], ['collect', 'Collecting rocks'], ['log', 'Rock collector’s log', false]],
       [pSel('country', 'Park rules for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

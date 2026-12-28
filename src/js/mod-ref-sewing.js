@@ -72,7 +72,7 @@
 
     REF11.make(1147, 'ref-sewing', 'Sewing: stitches, needles and fabrics',
       'Hand stitches with drawings, buttons and hems, hand and machine needles, fabrics and grain, machine basics, and a sewing kit list.',
-      { group: 'home', tags: 'home class', grades: '46 79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home class', grades: '46 79 1012' },
       [['hand', 'Hand stitches'], ['button', 'Buttons and hems'], ['needles', 'Needles'], ['fabric', 'Fabrics and grain'], ['machine', 'Sewing machine basics'], ['kit', 'Sewing kit and safety']],
       [],
       (K) => {

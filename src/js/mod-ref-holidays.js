@@ -47,7 +47,7 @@
 
     REF11.make(1153, 'ref-holidays', 'Holidays and holy days through the year',
       'Public holidays in Canada or the United States and how their dates are set, faith and cultural holidays described from each tradition’s own sources, why some dates move each year, planning school and work around them, and a classroom page.',
-      { group: 'world', tags: 'world class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'world', tags: 'world class', grades: 'K3 46 79 1012' },
       [['public', 'Public holidays'], ['faiths', 'Faith and cultural holidays'], ['planning', 'Planning around holidays'], ['class', 'Classroom page: holidays in my family']],
       [pSel('country', 'Public holidays of', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

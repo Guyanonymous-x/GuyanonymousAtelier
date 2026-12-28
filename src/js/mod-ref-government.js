@@ -20,7 +20,7 @@
       // i18n-skip-end
       REF11.make(1150, 'ref-government', 'How government works: who to contact for what',
         'Which government looks after what, where to start with a problem, the people who represent you, how a law is made, voting, and a letter that gets an answer.',
-        { group: 'world', tags: 'class', grades: '46 79 1012' },
+        { web: 'drawn', group: 'world', tags: 'class', grades: '46 79 1012' },
         [['levels', 'Which government does what'], ['contact', 'Who to contact for what'], ['people', 'The people who speak for you'], ['law', 'How a bill becomes a law'], ['vote', 'Voting, step by step', false], ['write', 'Writing to an elected person'], ['stuck', 'When the answer does not help']],
         [pSel('country', 'Government of', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

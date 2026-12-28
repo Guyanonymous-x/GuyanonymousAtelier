@@ -120,7 +120,7 @@
 
     REF11.make(1143, 'ref-tools', 'Hand tools, screws, nails and drill bits',
       'Sixteen hand tools and what each is for, reading a tape measure, screw heads and sizes, nails, drill bits, what holds in a wall, and safe use, with drawings.',
-      { group: 'home', tags: 'home class', grades: '46 79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home class', grades: '46 79 1012' },
       [['tools', 'Hand tools'], ['screws', 'Screws'], ['sizes', 'Measuring, and screw sizes'], ['nails', 'Nails'], ['bits', 'Drill bits and drilling'], ['walls', 'Hanging things on a wall'], ['doing', 'Driving nails and drilling holes'], ['safe', 'Safe use and care'], ['quiz', 'Name the tool (practice page)', false]],
       [],
       (K) => {

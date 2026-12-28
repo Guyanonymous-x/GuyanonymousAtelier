@@ -1,10 +1,10 @@
-# Guy's Atelier v11.6
+# Guy's Atelier v11.7
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.6 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.7 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -21,6 +21,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Pattern generators:** 62 generators and harmonic labs, including the Lissajous Lab, harmonograph, guilloché, Chladni plates, phyllotaxis, kaleidoscope, mazes, wallpaper groups, fractals and aperiodic tilings. They include your own motifs and Escher tiles, girih tiles, zellij, rosettes, arabesques, panels, arches, rose windows, Celtic knots, labyrinths, domes, muqarnas, mandalas and square Kufic writing.
 - **Effects for any drawing:** colours and palettes, click to colour, textures, bands that go over and under, layers, mixing two designs, bending, changing across the page, filling a shape, and a proportion overlay.
 - **Make real things:** a repeat tile without a seam, large prints over several pages, stained glass, laser cutting, quilt, cross-stitch and mosaic patterns, paper models, and a labyrinth to lay out on the ground.
+- **Sheets to fill in on screen (new in v11.7):** about 350 forms, checklists and planners that look on screen just as they print, with blanks to type in. Copy the words, save what you typed in a file of your own, print it or keep it as a PDF.
+- **Big word posters (new in v11.7, in English):** 139 sheets, such as "100 Ways to Say Nice", everyday phrases, lists from A to Z and a poster for each of 77 word collections, in colour or to colour in.
+- **Word parts (new in v11.7, in English):** nine lessons on prefixes, suffixes and Greek and Latin roots, from kindergarten to grade 12, each with a poster.
 - **Words (new in v11.6, in English):** a dictionary of lost, old and less used words and 79 word collections, about 12,200 different words, each with its meaning, a sentence, how to say it and a grade. There is a full version for everyone and a K to 12 version for school, and any mix of them can fill the word puzzles.
 - **Posters about words (new in v11.6, in English):** 39 on saying what you really mean, and twelve with 192 idioms, each with a picture and its meaning.
 - **Punctuation (new in v11.6):** twelve sets that together cover kindergarten to grade 12, from the period to marks that nobody uses any more, with practice pages and answers.

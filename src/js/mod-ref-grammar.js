@@ -1,7 +1,7 @@
     // V10.1, reference sheet 21 of 50: punctuation and grammar at a glance. Every page here was opened on 2026-12-22: our-languages.canada.ca Writing Tips Plus (quotation marks, commas with coordinate elements, semicolon, colon, run-on sentences), owl.purdue.edu (commas, commas and semicolons, apostrophe, quotation marks, hyphen, capitals, clauses, fragments, run-ons, subject-verb agreement, verb tenses, parts of speech), dictionary.cambridge.org (punctuation, word classes, order of adjectives, comparison, irregular verbs, present perfect continuous), en.wikipedia.org (English grammar, English plurals, Semicolon, Colon, Ellipsis, Hyphen), for French vitrinelinguistique.oqlf.gouv.qc.ca (spaces 22039, punctuation 23323, peoples and languages 21361) and fr.wikipedia.org (capital letters, word classes), for Spanish rae.es (DPD: interrogación, comillas, coma, mayúsculas, raya) and fundeu.es (days and months). The English examples are taught, so they stay English in every language.
     REF11.make(1129, 'ref-grammar', 'Punctuation and grammar at a glance',
       'Every punctuation mark with its job, the parts of speech, word forms and tenses, how sentences are built and repaired, English next to French and Spanish, and practice with answers.',
-      { group: 'language', tags: 'class', grades: '46 79 1012' },
+      { web: 'drawn', group: 'language', tags: 'class', grades: '46 79 1012' },
       [['marks', 'Punctuation marks'], ['commas', 'Commas and apostrophes'], ['words', 'Parts of speech'], ['forms', 'Word forms and tenses'], ['build', 'Building and repairing sentences'], ['three', 'English, French and Spanish'], ['practice', 'Practice page'], ['answers', 'Practice answers']],
       [],
       K => {

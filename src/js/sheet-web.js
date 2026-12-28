@@ -1,6 +1,7 @@
     // V11.4: a sheet shown as a normal web page (Dave, 2026-12-26: "Unless you're printing it, it should just be a normal webpage in that panel").
     // The words come from the same blocks as the printed sheet (REF11), so the two cannot differ. On paper and in the PDF the sheet is drawn as before.
     let sheetWebKey = '';
+    const BEFORE_TYPING = '**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder or a file. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.';
     function sheetWebOf(tpl) { return state.mode === 'paper' ? REF11.made.find(sheet => sheet.id === tpl.id && sheet.web) : null; }
     function sheetWebBuild(sheet, P) {
       const scope = '|' + sheet.id, { blankOf } = REF11, mine = REF11.typed[sheet.id] || {}; let blanks = 0;
@@ -32,7 +33,14 @@
         if (voice) voice.forEach(([word, marks]) => { const over = make('span', [], 'sw-over'), both = make('span', [over, make('span', [document.createTextNode(word)])], 'sw-word'); over.innerHTML = marks.join(''); el.append(both, ' '); });
         else { el.style.fontSize = tall / 4.2 + 'em'; if (svg) el.innerHTML = svg; else el.textContent = text; } return el;
       };
-      const lines = (cell, address) => [].concat(cell).filter(text => text && (text.web || typeof text === 'string')).map(text => (text.web ? drawn(text.web) : make('div', address ? link(words(text, true), address) : words(text))));
+      // a drawing of the printed sheet, made with the same code: its frame in mm, then as wide as there is room. Its words are in the page's language already and can be copied
+      // i18n-skip-start
+      const picture = (paint, wide, tall, name) => {
+        const el = make('div', [], name || 'sw-pic'); el.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 ${+(wide + 4).toFixed(1)} ${+(tall + 4).toFixed(1)}" style="max-width:${(wide * 0.36).toFixed(1)}em">${paint(20, 20, wide, tall).replace(/ data-link="[^"]*"/g, '')}</svg>`;
+        el.querySelectorAll('text').forEach(one => I18N.mark(one.textContent)); return el;
+      };
+      // i18n-skip-end
+      const lines = (cell, address, wide) => [].concat(cell).filter(text => text && (text.web || text.pic || typeof text === 'string')).map(text => (text.pic ? picture(text.pic, wide || 40, text.tall) : text.web ? drawn(text.web) : make('div', address ? link(words(text, true), address) : words(text))));
       // the dictionary: a box to find a word in, and the letters (mod-wordbook.js)
       const find = look => {
         const box = make('input'), out = make('div'), tellOut = make('p', [], 'sw-small'); box.type = 'search'; quiet(box); let timer = 0; tellOut.setAttribute('aria-live', 'polite');
@@ -57,13 +65,16 @@
         table: (heads, shares, rows, more) => {
           const total = shares.reduce((sum, one) => sum + one, 0), o = more || {}, table = make('table', make('colgroup', shares.map(one => { const col = make('col'); col.style.width = one / total * 100 + '%'; return col; })));
           if (heads) table.append(make('thead', make('tr', heads.map(head => make('th', words(head))))));
-          table.append(make('tbody', rows.map((row, at) => make('tr', row.map((cell, spot) => make('td', REF11.toWrite(rows, spot) ? blank(blankOf('cell', row[0], spot), 2, [tell(String(row[0])), heads && tell(heads[spot])].filter(Boolean).join(' ').replace(/\*\*/g, '')) : lines(cell, o.links && o.linkAt.includes(spot) ? o.links[at] : ''), o.bold !== false && !spot ? 'sw-first' : ''))))));
+          table.append(make('tbody', rows.map((row, at) => make('tr', row.map((cell, spot) => make('td', REF11.toWrite(rows, spot) ? blank(blankOf('cell', row[0], spot), 2, [tell(String(row[0])), heads && tell(heads[spot])].filter(Boolean).join(' ').replace(/\*\*/g, '')) : lines(cell, o.links && o.linkAt.includes(spot) ? o.links[at] : '', 181 * shares[spot] / total - 3.8), o.bold !== false && !spot ? 'sw-first' : ''))))));
           // on a phone each row becomes a small card, and each cell says which column it is from (atelier.css)
           if (heads) { const names = [...table.querySelectorAll('th')].map(one => one.textContent); [...table.tBodies[0].rows].forEach(row => [...row.children].forEach((cell, spot) => { if (names[spot] && !cell.classList.contains('sw-first')) cell.dataset.head = names[spot]; })); }
           return table;
         },
         // cards that are all the same (to cut out) are shown once
-        cards: (columns, list) => make('div', list.filter((card, at) => list.findIndex(other => String(other) === String(card)) === at).map(([title, body]) => make('div', [make('h3', words(title)), ...lines(body)], CARD)), CARDS),
+        cards: (columns, list) => make('div', list.filter((card, at) => list.findIndex(other => String(other) === String(card)) === at).map(([title, body, pic]) => make('div', [...(pic ? [picture(pic.pic, (181 - 4 * (columns - 1)) / columns - 6, pic.tall)] : []), make('h3', words(title)), ...lines(body)], CARD)), CARDS),
+        // pictures with a name, and one drawing as wide as the page
+        pics: (columns, high, list) => make('div', list.map(([pic, name, more]) => make('div', [picture(pic, (181 - 4 * (columns - 1)) / columns, high), make('h3', words(name)), ...lines(more || [])], CARD)), CARDS),
+        draw: (tall, paint) => picture(paint, 181, tall, 'sw-pic sw-wide'),
         fields: (columns, list) => make('div', list.map(label => make('label', [make('span', words(label)), blank(blankOf('field', label), 1)])), BLANKS),
         lines: (many, label) => make('div', make('label', [label ? make('span', words(label)) : '', blank(blankOf('lines', label || many), many, label ? '' : tell('Lines to write on'))]), BLANKS)
       };
@@ -73,23 +84,28 @@
         const pencil = sheet.group === 'punct' && blocks.some(([kind, text]) => kind === 'p' && /^(Go over the|Draw the|Add the missing|Write these small signs)/.test(text)) ? [make('p', words('**Print this page:** the drawing and tracing on it is done with a pencil, on paper.'), 'sw-small')] : [];
         const before = blanks, shown = blocks.filter(block => kinds[block[0]]).map(([kind, ...rest]) => kinds[kind](...rest));
         // what happens to typed words, said before the first blank
-        return [make(at || !named ? 'h2' : 'h1', words(title)), ...pencil, ...(!before && blanks ? [make('div', make('div', words('**Before you type here:** what you type is gone when you close the app, unless you choose to save this page to a folder or a file. A PDF or a printout keeps it too. Your browser or computer may keep traces that the app cannot control. On a shared computer, leave out names and private details. What you type is your own choice and responsibility.')), WARN)] : []), ...shown];
+        return [make(at || !named ? 'h2' : 'h1', words(title)), ...pencil, ...(!before && blanks ? [make('div', make('div', words(BEFORE_TYPING)), WARN + ' sw-typing')] : []), ...shown];
       }));
     }
     function sheetWebSync() {
       if (!wrapper) return;
-      const tpl = state.mode === 'paper' ? currentTemplate() : null, sheet = tpl && sheetWebOf(tpl); let page = document.getElementById('sheet-web');
+      const tpl = state.mode === 'paper' ? currentTemplate() : null, own = tpl && sheetWebOf(tpl), any = own || (SHEET_PAGES.has(tpl) ? { id: tpl.id, pages: true } : null), sheet = any && !SHEET_BAR.drawn.has(tpl.id) ? any : null; let page = document.getElementById('sheet-web');
       document.body.classList.toggle('web-sheet', !!sheet);   // the box with the title and the notes for the drawn page are put away
+      SHEET_BAR.back(any && tpl);
       if (!sheet) { if (page) page.hidden = true; sheetWebKey = ''; return; }
       if (!page) {
         page = document.createElement('div'); page.id = 'sheet-web'; page.tabIndex = 0; page.dataset.notr = ''; // its text is translated here: the reader of the whole screen would take 911 for the Spanish of "Operator"
          page.append(document.createElement('article')); wrapper.appendChild(page);
+        page.addEventListener('copy', e => { if (!page.classList.contains('sw-paged') || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return; const text = SHEET_PAGES.marked(); if (text) { e.clipboardData.setData('text/plain', text); e.preventDefault(); } });
         // keys that scroll, copy or select belong to this page, not to the drawing under it
         page.addEventListener('keydown', e => { if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName) && !((e.ctrlKey || e.metaKey) && /^[ps]$/i.test(e.key)) || /^(Arrow|Page|Home|End| |Enter)/.test(e.key) || ((e.ctrlKey || e.metaKey) && /^[ac]$/i.test(e.key))) e.stopPropagation(); });
       }
       const P = getPaperParams(tpl), key = [sheet.id, I18N.menu, I18N.cur, JSON.stringify(P)].join('|');
-      page.hidden = false; page.style.fontSize = 16 * Math.max(0.6, Math.min(3, state.paper.zoom)) + 'px';
+      page.hidden = false; page.style.setProperty('--zoom', Math.max(0.3, Math.min(6, state.paper.zoom))); page.style.fontSize = 16 * Math.max(0.6, Math.min(3, state.paper.zoom)) + 'px';
       if (key === sheetWebKey) return;
       if (sheetWebKey.split('|')[0] !== sheet.id) page.scrollTop = 0; sheetWebKey = key;
-      page.firstChild.replaceChildren(...I18N.withNumbers(MODEL10.numbers, () => sheetWebBuild(sheet, P))); // numbers as on the printed sheet (section 303.1)
+      const article = page.querySelector('article'); page.classList.toggle('sw-paged', !!sheet.pages);
+      if (sheet.pages) article.replaceChildren(...SHEET_PAGES.build(tpl, P, () => { const note = document.createElement('div'), [, head, rest] = TX(BEFORE_TYPING).split('**'), bold = document.createElement('b'); note.className = 'sw-note sw-warn sw-typing'; bold.textContent = head; note.append(bold, rest); return note; }));
+      else article.replaceChildren(...I18N.withNumbers(MODEL10.numbers, () => sheetWebBuild(sheet, P))); // numbers as on the printed sheet (section 303.1)
+      page.querySelector('.sw-bar')?.remove(); page.prepend(SHEET_BAR.build(tpl, article, !!sheet.pages, !!article.querySelector('.sw-spot, .sw-typing')));
     }

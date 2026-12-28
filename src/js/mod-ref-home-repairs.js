@@ -71,7 +71,7 @@
 
     REF11.make(1144, 'ref-home-repairs', 'Simple home repairs',
       'Shutting off water, power and gas; toilets, drains and taps; holes in walls; doors and screens; breakers and outlets; and when to call somebody.',
-      { group: 'home', tags: 'home', grades: '79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home', grades: '79 1012' },
       [['start', 'Before you start'], ['water', 'Toilets, drains and taps'], ['walls', 'Walls, doors and screens'], ['power', 'Breakers and outlets'], ['record', 'Tools and repair record', false]],
       [pSel('country', 'Safety rules for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

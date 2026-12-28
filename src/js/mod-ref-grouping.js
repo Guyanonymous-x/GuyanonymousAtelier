@@ -1,7 +1,7 @@
     // V10.1, reference sheet 18 of 50: ways to group students quickly. Every page here was opened on 2026-12-22: citl.indiana.edu (Group Work: size, selection, roles), uwaterloo.ca Centre for Teaching Excellence (Implementing Group Work in the Classroom; Types of Small Groups), poorvucenter.yale.edu (Group Work: group agreement, roles), jigsaw.org (Jigsaw in 10 easy steps), serc.carleton.edu (Jigsaw steps), learn.k20center.ou.edu/strategy/124 (Appointment Clocks), readingrockets.org (Think-Pair-Share), cultofpedagogy.com (speaking and listening techniques), teachingenglishwithoxford.oup.com (25 ways of grouping students). The class-size table and the card scheme are worked out here, not taken from a source.
     REF11.make(1126, 'ref-grouping', 'Ways to group students quickly',
       'Quick ways to make pairs and groups, how big a group should be, ways for groups to talk, role cards, an appointment clock and grouping cards to cut out.',
-      { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
       [['quick', 'Quick ways to make groups'], ['size', 'Group size and planning'], ['talk', 'Ways for groups to talk and work'], ['roles', 'Role cards for groups of four'], ['clock', 'Appointment clock'], ['cards', 'Grouping cards to cut out']],
       [],
       (K) => {

@@ -16,6 +16,15 @@
 - A poster for each lesson, with the word part lit up in every word (1660 to 1668), in colour or to colour in.
 - The dictionary can now show all the words with one word part, such as *-graph* or *geo-*. Look-alikes were taken out by hand. You can also type *-graph* or *tele-* in the box.
 
+## New: sheets that you fill in on screen
+- About 350 forms, checklists, planners and organizers now open on screen as a page you can type in. The page looks exactly as it prints, with a blank to type in on every line, box and tick box. What you type prints with the page and goes into the PDF.
+- The 50 information sheets in the Reference group (1109 to 1158) are now normal web pages on screen: large text, easy to read on a phone, with their drawings. In print they look as they did.
+- You can select and copy the words of all these sheets, or press "Copy all the text".
+- "Save my filled-in form" puts what you typed in one small file on your own computer, and "Open a saved form" brings it back. Nothing is sent anywhere.
+- "Save as PDF, to keep or print" and "Show the drawn page" stand next to them.
+- Sheets for drawing, tracing, cutting and patterns stay as they are.
+- In a PDF to fill in on screen, the blanks are placed better: fewer blanks where nothing is to be written, and lines that belong together are one blank.
+
 ## Better
 - One overused word on each sheet. The long lists for "said" and "walked", and for "big", "small", "good", "nice" and "went", are now seven lists: "More Words for “Said”" (1306, in school 1183), “Walked” (1375, 1252), “Big” (1330, 1207), “Small” (1376, 1253), “Good” (1377, 1254), “Nice” (1378, 1255) and “Went” (1379, 1256). No word is lost. Each list and its poster now show each other.
 - In Words, the posters come first now, in a group of their own: describing words, feelings, doing words, talking and joining, and English idioms. They are still in School too.

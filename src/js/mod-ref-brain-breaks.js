@@ -36,7 +36,7 @@
       // i18n-skip-end
       REF11.make(1127, 'ref-brain-breaks', 'Brain breaks and calming methods',
         'Short breaks that wake a class up or calm it down: when to use them, moving and seated breaks, breathing, senses and muscles, a calm corner with a calm-down plan, and cards to cut out.',
-        { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
         [['how', 'When and how to take a break'], ['tips', 'Making breaks work, with a class list'], ['move', 'Moving breaks'], ['seated', 'Quiet and seated breaks'], ['breathe', 'Calm breathing'], ['body', 'Calming with the senses and the muscles'], ['corner', 'A calm corner and a calm-down plan'], ['cards', 'Calm choice cards to cut out']],
         [pSel('country', 'Help lines for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

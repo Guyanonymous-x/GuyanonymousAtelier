@@ -19,7 +19,7 @@
     // i18n-skip-end
     REF11.make(1118, 'ref-emergency-kit', 'Home emergency kit and power cuts',
       'What to pack for three days or more, a bag for leaving fast, what to do when the power goes out, which food to keep, and a family plan to fill in.',
-      { group: 'health', tags: 'home', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'health', tags: 'home', grades: 'K3 46 79 1012' },
       [['kit', 'Home emergency kit'], ['bag', 'Grab-and-go bag and car kit'], ['outage', 'When the power goes out'], ['food', 'Food after a power cut'], ['plan', 'Family plan to fill in'], ['check', 'Checking the kit', false], ['kids', 'Page for children', false]],
       [pSel('country', 'Advice and units for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

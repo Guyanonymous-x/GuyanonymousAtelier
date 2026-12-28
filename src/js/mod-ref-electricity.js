@@ -70,7 +70,7 @@
 
     REF11.make(1148, 'ref-electricity', 'Batteries, plugs and safe use of electricity',
       'Battery sizes drawn at real size, button batteries and small children, plugs, outlets and power bars, plugs in other countries, safety at home and outside, first aid for an electric shock, and a classroom page.',
-      { group: 'home', tags: 'home class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'home', tags: 'home class', grades: 'K3 46 79 1012' },
       [['batteries', 'Batteries'], ['button', 'Button batteries and small children'], ['plugs', 'Plugs, outlets and power bars'], ['safety', 'Safety at home and outside'], ['shock', 'If someone gets an electric shock'], ['class', 'Classroom page: safe or not safe?']],
       [pSel('country', 'Help lines for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

@@ -128,7 +128,7 @@
       }
 
       function make(n, id, name, summary, about, parts, settings, content) {
-        made.push(Object.assign({ n, id }, about, about.web ? { web: P => { const all = content({}, key => P[key]); return parts.filter(([key]) => (parts.length < 2 || P[key]) && all[key]).map(([key]) => all[key]); } } : {})); // web: shown as a web page (sheet-web.js); its content may not use K
+        made.push(Object.assign({ n, id }, about, about.web ? { web: P => { const all = about.web === 'drawn' ? MODEL10.wake(MODEL10.MODELS[id]).api.web(P) : content({}, key => P[key]); return parts.filter(([key]) => (parts.length < 2 || P[key]) && all[key]).map(([key]) => all[key]); } } : {})); // web: shown as a web page (sheet-web.js); its content may not use K. web: 'drawn' has drawings made with K, and they are put on the web page too
         const params = [Object.assign(pSel('printSize', 'Print size', 'normal', [['small', 'Small (fewer pages)'], ['normal', 'Normal'], ['large', 'Large']]), { at: 'r-printSize' })]
           .concat((settings || []).map(p => Object.assign(p, { at: 'r-' + p.k })), parts.length < 2 ? [] : parts.map(([key, label, on]) => Object.assign(pBool(key, label, on !== false), { at: 'r-' + key }))); // one part only: nothing to choose
         // i18n-skip-start
@@ -156,7 +156,7 @@
             const none = pages.length ? '' : TX('Choose at least one part.'); if (none) { const page = new Page('', { name: false }); page.add(say(none, LEFT, 40, 6, 700)); pages.push(page); }   // never an empty page
             find('pages').innerHTML = pages.map((p, i) => p.html(i + 1)).join(''); find('state').textContent = none;
           }
-          return { draw };
+          return { draw, web: P => content(K, key => P[key]) };
         });
       }
       return { make, items, tagged, grades, made, typed, type, blankOf, toWrite };

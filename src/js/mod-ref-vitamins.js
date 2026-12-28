@@ -1,7 +1,7 @@
     // V10.1, reference sheet 6 of 50: vitamins and minerals, what they do and where to find them. Every page here was opened on 2026-12-22: nhs.uk (Vitamins and minerals: vitamin A, B vitamins and folic acid, vitamin C, vitamin D, vitamin E, vitamin K, calcium, iodine, iron, and Others: magnesium, phosphorus, potassium, selenium, zinc, beta-carotene), en.wikipedia.org/wiki/Vitamin (13 vitamins, 4 fat-soluble and 9 water-soluble) and en.wikipedia.org/wiki/Vitamin_D (400 IU a day for breastfed babies), dietitians.ca and unlockfood.ca (Dietitians of Canada). Not confirmed today, so left out: iron and vitamin C eaten together, iron pill poisoning.
     REF11.make(1114, 'ref-vitamins', 'Vitamins and minerals: what they do and where to find them',
       'The vitamins and the main minerals, what each one does in the body, the foods that have the most of it, and a matching game for children.',
-      { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
       [['vitamins', 'Vitamins'], ['minerals', 'Minerals'], ['foods', 'Good foods at a glance'], ['game', 'Matching game for children'], ['care', 'Supplements: be careful']],
       [],
       (K, get) => {

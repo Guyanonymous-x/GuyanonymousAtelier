@@ -59,7 +59,7 @@
     // i18n-skip-end
     REF11.make(1155, 'ref-clouds', 'Clouds',
       'The ten main clouds drawn and described, the three levels of the sky, fog, contrails and other clouds, what clouds tell about the weather, staying safe from lightning, and a cloud watch log.',
-      { group: 'nature', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'nature', tags: 'class', grades: 'K3 46 79 1012' },
       [['clouds', 'The ten main clouds'], ['levels', 'Clouds by height'], ['more', 'Other clouds and sky signs'], ['weather', 'Clouds and the weather'], ['log', 'Cloud watch log']],
       [],
       (K) => {

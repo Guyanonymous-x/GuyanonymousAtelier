@@ -67,7 +67,7 @@
 
       REF11.make(1133, 'ref-first-signs', 'First signs in ASL and LSQ',
         'Thirty useful signs with drawings: 18 in American Sign Language and 12 in Quebec Sign Language, with hand shapes and practice.',
-        { group: 'language', tags: 'class', grades: 'K3 46 79' },
+        { web: 'drawn', group: 'language', tags: 'class', grades: 'K3 46 79' },
         [['start', 'Before you start, and the hand shapes'], ['asl', 'Signs in ASL'], ['lsq', 'Signs in LSQ'], ['quiz', 'Which sign is it? (with answers)'], ['learn', 'How to practise and where to go on']],
         [pSel('from', 'Signs in the practice pages', 'asl', [['asl', 'ASL (American Sign Language)'], ['lsq', 'LSQ (Quebec Sign Language)']])],
         (K, get) => {

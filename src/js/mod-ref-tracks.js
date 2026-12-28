@@ -196,7 +196,7 @@
     // i18n-skip-end
     REF11.make(1157, 'ref-tracks', 'Animal tracks, birds and trees',
       'What to look for outdoors in Canada and the United States: tracks of 21 mammals and 9 birds with their sizes, birds you can name by a few marks, leaves, needles and cones of common trees, and a page for your own notes.',
-      { group: 'nature', tags: 'science', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'nature', tags: 'science', grades: 'K3 46 79 1012' },
       [['read', 'How to read a track'], ['mammals', 'Tracks of mammals'], ['birdtracks', 'Tracks of birds'], ['birds', 'Birds and their marks'], ['leaves', 'Trees with broad leaves'], ['needles', 'Trees with needles and cones'], ['notes', 'Page for your own notes'], ['life', 'Life-size tracks to lay beside a print', false]],
       [pSel('unit', 'Sizes', 'cm', [['cm', 'Centimetres'], ['inch', 'Inches']])],
       (K, get) => {

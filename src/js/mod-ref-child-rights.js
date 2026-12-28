@@ -26,7 +26,7 @@
     // i18n-skip-end
     REF11.make(1149, 'ref-child-rights', 'Rights of children and students',
       'The rights in the United Nations Convention on the Rights of the Child in plain words, rights and responsibilities at school, the law in Canada and the United States, where to get help, and a class activity.',
-      { group: 'world', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'world', tags: 'class', grades: 'K3 46 79 1012' },
       [['rights', 'The rights every child has'], ['list', 'Every article in short'], ['school', 'Rights and responsibilities at school'], ['law', 'Children and the law'], ['help', 'When a right is not respected'], ['activity', 'Class activity']],
       [pSel('country', 'Laws and help lines for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

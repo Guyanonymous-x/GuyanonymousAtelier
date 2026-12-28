@@ -1,7 +1,7 @@
     // V10.1, reference sheet 30 of 50: citing sources in MLA, APA and Chicago. Every page here was opened on 2026-12-22: owl.purdue.edu, MLA 9th edition (MLA Formatting and Style Guide with the core elements, Works Cited Page: Basic Format, In-Text Citations: The Basics, Works Cited: Electronic Sources, Books, Periodicals); owl.purdue.edu, APA 7th edition (General Format, Reference List: Basic Rules, Author/Authors, Electronic Sources, Books, Articles in Periodicals, In-Text Citations: The Basics, Author/Authors); owl.purdue.edu, Chicago 18th edition (General Format, Books, Periodicals, Web Sources); libguides.tru.ca/chicago (Thompson Rivers University, Chicago 18th edition, shortened notes); library.ulethbridge.ca/chicagostyle; style.mla.org (Works Cited: A Quick Guide, core elements and containers); chicagomanualofstyle.org (Citation Quick Guide: notes and bibliography, author-date). The sources cited on the sheet are made up for practice; example.org is an address kept for examples.
     REF11.make(1138, 'ref-citing', 'Citing sources: MLA, APA and Chicago',
       'Why and when to cite, how MLA, APA and Chicago write a book, an article and a web page, the list of sources at the end, a card for taking notes, and practice with answers.',
-      { group: 'language', tags: 'class', grades: '79 1012' },
+      { web: 'drawn', group: 'language', tags: 'class', grades: '79 1012' },
       [['why', 'Why, when and which style'], ['mla', 'MLA style'], ['apa', 'APA style'], ['chicago', 'Chicago style'], ['side', 'One source in three styles', false], ['list', 'The list at the end of the paper'], ['card', 'Source card for taking notes', false], ['practice', 'Practice page', false], ['answers', 'Practice answers', false]],
       [],
       (K, get) => {

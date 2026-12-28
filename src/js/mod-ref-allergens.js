@@ -1,7 +1,7 @@
     // V10.1, reference sheet 3 of 50: the main food allergens and their other names on labels. Every page here was opened on 2026-12-22: canada.ca (Health Canada, Food allergies and intolerances, and its pages on each priority allergen: soy, fish, milk, eggs, peanuts, mustard, sulphites, tree nuts, sesame seeds, wheat and triticale, crustaceans and molluscs; Food allergen labelling), inspection.canada.ca (CFIA, Before you shop: food allergies and allergen labelling), fda.gov (Food allergies, the nine major food allergens and the FASTER Act), foodallergycanada.ca (Treating reactions), en.wikipedia.org/wiki/Food_allergy.
     REF11.make(1111, 'ref-allergens', 'Allergies: the main food allergens and their other names on labels',
       'The priority food allergens, the other names they hide behind on ingredient lists, how to read a label, the signs of a reaction and what to do, and a card for a child’s allergies.',
-      { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
       [['list', 'The main allergens'], ['names', 'Other names on labels'], ['label', 'Reading a label'], ['reaction', 'Signs of a reaction and what to do'], ['friends', 'Being a good friend (for children)'], ['card', 'Allergy card for a child', false]],
       [pSel('country', 'Labelling rules of', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

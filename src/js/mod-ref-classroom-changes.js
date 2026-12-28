@@ -1,7 +1,7 @@
     // V10.1, reference sheet 14 of 50 (1122): classroom changes that help, by need. Every page here was opened on 2026-12-22: ontario.ca (Special education); understood.org (Common accommodations and modifications in school; Classroom accommodations for ADHD, dyslexia, dysgraphia, dyscalculia and anxiety); kidshealth.org factsheets for schools (ADHD, autism, anxiety disorders, hearing loss, visual impairments); colorincolorado.org (ELL strategies and best practices). Not opened: the special education pages of provinces other than Ontario, so the sheet only says that names differ and to ask the school.
     REF11.make(1122, 'ref-classroom-changes', 'Classroom changes that help, by need',
       'Accommodations and modifications in plain words, the five kinds of change, and ideas for reading, writing, math, attention, worry, autism, hearing, sight and learning English, with a page to track what works.',
-      { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
       [['basics', 'Changing how or changing what'], ['kinds', 'Five kinds of change'], ['learning', 'Reading, writing and math'], ['attention', 'Attention, worry and autism'], ['senses', 'Hearing, sight, a new language and tools'], ['track', 'Try it and write it down']],
       [pSel('country', 'Plans and words used in', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

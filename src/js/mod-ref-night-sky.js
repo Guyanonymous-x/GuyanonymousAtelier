@@ -135,7 +135,7 @@
       // i18n-skip-end
       REF11.make(1158, 'ref-night-sky', 'The night sky: star patterns, the Moon and the planets',
         'Four maps of the sky, nine star patterns drawn from real star positions, how to find north, the phases of the Moon, the planets, meteor showers and eclipses to wait for, and a page for your own notes.',
-        { group: 'nature', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'nature', tags: 'class', grades: 'K3 46 79 1012' },
         [['start', 'Looking up: how to begin'], ['north', 'Finding north'], ['maps', 'The sky in four seasons'], ['patterns', 'Nine star patterns'], ['moon', 'The Moon'], ['planets', 'The planets'], ['events', 'Meteor showers and eclipses'], ['log', 'My sky notes']],
         [pBool('joined', 'Draw the lines of the star patterns', true)],
         (K, get) => {

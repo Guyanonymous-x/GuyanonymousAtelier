@@ -68,7 +68,7 @@
     // i18n-skip-end
     REF11.make(1145, 'ref-car-basics', 'Car basics and warning lights',
       'What the lights on the dashboard mean, checks you can do yourself, a flat tire, a dead battery, trouble on the road, and a page for your own car.',
-      { group: 'home', grades: '1012' },
+      { web: 'drawn', group: 'home', grades: '1012' },
       [['lights', 'Warning lights'], ['checks', 'Checks you can do yourself'], ['flat', 'A flat tire'], ['boost', 'A dead battery'], ['trouble', 'Trouble on the road'], ['winter', 'Winter and the car kit'], ['mine', 'My car and its repairs, to fill in', false]],
       [pSel('country', 'Rules and phone numbers for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
       (K, get) => {

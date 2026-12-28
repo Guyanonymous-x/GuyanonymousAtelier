@@ -1,7 +1,7 @@
     // V10.1, reference sheet 16 of 50: report card comment bank. Every page here was opened on 2026-12-22: edu.gov.on.ca (Growing Success: assessment, evaluation and reporting in Ontario schools, 2010, PDF: the six learning skills and work habits with their sample behaviours, the E, G, S, N symbols, comments on strengths and next steps, descriptive feedback). Wikipedia's Report card page refused (429); other provinces' and states' rules were not opened, so the sheet tells teachers to follow their own board or district. The comments themselves are new writing.
     REF11.make(1124, 'ref-report-comments', 'Report card comment bank',
       'How to write a report card comment, then ready comments on strengths and next steps for the six learning skills and for each subject, a word ladder from “consistently” to “with support”, and ways families can help at home.',
-      { group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
+      { web: 'drawn', group: 'children', tags: 'class', grades: 'K3 46 79 1012' },
       [['how', 'Writing a good comment'], ['skills', 'Learning skills and work habits'], ['subjects', 'Comments by subject'], ['home', 'Ways to help at home'], ['draft', 'Comment planner', false]],
       [],
       () => {

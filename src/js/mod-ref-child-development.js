@@ -18,7 +18,7 @@
       // i18n-skip-end
       REF11.make(1119, 'ref-child-development', 'Child development by age',
         'What most children can do from 2 months to 17 years, how much sleep and movement they need, ideas for playing together, and when to ask for help.',
-        { group: 'children', tags: 'class', grades: '79 1012' },
+        { web: 'drawn', group: 'children', tags: 'class', grades: '79 1012' },
         [['look', 'First movements in pictures'], ['baby', 'The first 18 months'], ['early', '2 to 5 years'], ['school', '6 to 11 years'], ['teen', '12 to 17 years'], ['care', 'Sleep, movement and teeth'], ['play', 'Playing and helping'], ['help', 'When to ask for help'], ['notes', 'My notes about a child', false]],
         [pSel('form', 'Show the skills as', 'table', [['table', 'Rows in a table'], ['ticks', 'Lists to tick']]), pSel('country', 'Who to ask in', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

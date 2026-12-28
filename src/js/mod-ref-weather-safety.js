@@ -40,7 +40,7 @@
       // i18n-skip-end
       REF11.make(1117, 'ref-weather-safety', 'Heat, cold, sun and air: when to stay inside',
         'How hot, cold, sunny, smoky or stormy is too much? Official tables, warning signs, what to do, a page for children and a weather chart for recess.',
-        { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
         [['glance', 'Go out or stay in?'], ['hot', 'Hot weather'], ['cold', 'Cold weather'], ['body', 'Too hot or too cold: signs and help'], ['sun', 'Strong sunshine'], ['air', 'Smoke and dirty air'], ['storm', 'Thunder and lightning'], ['kids', 'Page for children', false], ['chart', 'Recess rules and weather chart']],
         [pSel('country', 'Units and advice for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

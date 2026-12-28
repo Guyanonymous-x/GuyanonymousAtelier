@@ -28,7 +28,7 @@
       // i18n-skip-end
       REF11.make(1109, 'ref-first-aid', 'First aid at a glance',
         'What to do first in an emergency, CPR, choking, allergies, bleeding, burns, strokes, seizures, heat and cold, with pictures, a practice page for children and a card for the first aid kit.',
-        { group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
+        { web: 'drawn', group: 'health', tags: 'class', grades: 'K3 46 79 1012' },
         [['first', 'First steps in any emergency'], ['heart', 'CPR and heart attack'], ['choke', 'Choking'], ['allergy', 'Allergies, stings and poisons'], ['hurt', 'Bleeding, nosebleeds and burns'], ['ill', 'Stroke, seizures, head and bone injuries'], ['weather', 'Fainting, heat and cold'], ['kids', 'Practice for children', false], ['card', 'Card for the first aid kit']],
         [pSel('country', 'Phone numbers and doses for', 'canada', [['canada', 'Canada'], ['states', 'United States']])],
         (K, get) => {

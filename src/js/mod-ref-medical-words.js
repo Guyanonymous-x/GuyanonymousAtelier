@@ -1,7 +1,7 @@
     // V10.1, reference sheet 5 of 50: medical words and short forms in plain language. Pages opened on 2026-12-22: medlineplus.gov (word parts, appendix A; abbreviations, appendix B; acute, chronic, types of health care providers, COPD, GERD, stroke, MRI, CT scan, ECG, EEG, DNR orders, atrial fibrillation, RSV, paralysis, leukemia, neuralgia, tonsillitis, ostomy, tracheostomy, rhinoplasty, pulmonary fibrosis; the lab tests A1C, CBC, GFR, TSH, ESR, CRP, PT/INR, cholesterol, how to understand your lab results; the Spanish pages for the Spanish short forms), cancer.gov (dictionary: 70 words, English and Spanish), nhs.uk (abbreviations in medical records, heart failure, MRI scan, DNACPR), ismpcanada.ca (Do Not Use list 2025, and its bulletin), canada.ca (drug identification number), nia.nih.gov (what to tell and to ask the doctor), Wikipedia (medical roots; prescription abbreviations; abbreviations H and P; generic drug; progressive disease; fracture; syncope; triage; midwife; psychiatrist; geriatrics; the French list of medical abbreviations; the Spanish pages on heart attack and heart rate).
     REF11.make(1113, 'ref-medical-words', 'Medical words in plain language',
       'What doctors’ words and short forms mean, how long words are built, and a page of questions to take to a visit.',
-      { group: 'health', grades: '79 1012' },
+      { web: 'drawn', group: 'health', grades: '79 1012' },
       [['said', 'What the words mean'], ['parts', 'How medical words are built'], ['chart', 'Short forms in a health record'], ['dose', 'Short forms on a prescription'], ['tests', 'Tests and results'], ['who', 'Who does what'], ['visit', 'My visit: a page to fill in']],
       [],
       K => {
