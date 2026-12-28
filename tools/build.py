@@ -129,7 +129,7 @@ JS_ORDER = [
     'screen.js', 'notes.js',
     'class-forms.js',  # V11.8: a form once for each student
     'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
-    'library-ui.js',
+    'library-ui.js', 'find-me.js',  # V11.8: find me something to do
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
     'folder.js',  # V11.5: saving by itself to a folder the person chooses, page by page or section by section
     'install.js',  # V11.8: keep the app on the device, for use without internet

@@ -215,6 +215,7 @@
         b.addEventListener('click', hideLibPage); head.appendChild(b);
       }
       page.appendChild(head);
+      if (!libList() && !state.lib.shelf) page.appendChild(FIND_ME.box());
       libCrumb(page);
       const box = libEl('div', libList() ? 'lib-results' : 'lib-shelves' + (state.lib.shelf ? ' one' : ''));
       if (libList()) libCards(box, true); else libPlaces(box, true);

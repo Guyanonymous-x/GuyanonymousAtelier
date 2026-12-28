@@ -507,6 +507,9 @@
     /* on a phone: the settings open over the page */
     .ctl-side-open, .ctl-side-shut { display: none; flex: none; }
     .lib-seek { display: none; }
+    .find-me { margin: 0 0 14px; padding: 8px 14px; border: 1px solid rgba(212, 172, 92, 0.4); border-radius: 12px; background: rgba(46, 30, 20, 0.7); } .find-me > summary { cursor: pointer; font: 600 17px 'Cinzel', Georgia, serif; color: #f2c96a; min-height: 30px; }
+    .find-me-ask { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; margin: 8px 0; } .find-me-ask label { display: flex; flex-direction: column; gap: 3px; flex: 1 1 11rem; font-size: 14px; } .find-me-ask .pp-select { font-size: 14px; min-height: 36px; } .find-me-go { min-height: 38px; padding: 6px 16px; border-radius: 8px; font-size: 14px; } .find-me-note { font-size: 14px; color: rgba(243, 228, 195, 0.8); margin: 4px 0; }
+    body.hc .find-me { background: #000; border-color: #ffd76a; }
     body.phone { height: 100dvh; }   /* the part of the screen that the browser's own bar leaves free */
     body.phone .ctl-side { display: none; }
     body.phone .ctl-side-open { display: inline-block; }
