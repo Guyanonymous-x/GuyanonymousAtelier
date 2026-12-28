@@ -275,7 +275,7 @@ O~Vanuatu~~~Port Vila~Port-Vila~~VUV~11`;
               ['table', ['Where', 'In winter', 'In summer'], [11, 3, 3], [
                 ['British Columbia and Yukon', '−7', '−7'], ['Alberta, Saskatchewan and Northwest Territories', '−6', '−6'], ['Manitoba and northwestern Ontario', '−5', '−5'], ['Nunavut', own(hours('-7,-5', lang())), own(hours('-6,-4', lang()))],
                 ['Ontario and Quebec', '−5', '−4'], ['New Brunswick, Nova Scotia, Prince Edward Island and Labrador', '−4', '−3'], ['Newfoundland', '−3:30', '−2:30']], { shade: true, size: 0.76 }],
-              ['small', 'British Columbia, Alberta, the Northwest Territories and Manitoba stopped changing their clocks in 2026. A few towns keep the time of the next province.'],
+              ['small', 'British Columbia, Alberta, the Northwest Territories and Manitoba stopped changing their clocks in 2026. A few towns and regions keep the time of the next province.'],
               ['h', TX('When it is noon in {1}', cityName(from))],
               ['table', ['City', 'In January', 'In July', 'City', 'In January', 'In July'], [34, 28, 28, 34, 28, 28], pairs.map(pair => pair.flatMap(key => [`**${cityName(key)}**`].concat(noon(from, key)))), { shade: true, bold: false, size: 0.76 }],
               ['small', '(+1) means the next day. To find the difference yourself, take the hours of the other city and subtract yours: from −5 to +9 is 14 hours.']],

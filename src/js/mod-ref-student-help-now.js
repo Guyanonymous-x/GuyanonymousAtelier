@@ -75,7 +75,7 @@
               ['Crisis Text Line', ['Text **HOME to 741741**', 'Spanish: text **AYUDA to 741741**', 'Day and night'], 'For everybody, about anything. Good when a voice could be overheard.'],
               ['Trans Lifeline', ['**1-877-565-8860**, Spanish: press 2', 'Monday to Friday, 1 to 9 p.m. Eastern'], 'Trans people answer. They do not call the police without asking you, with few exceptions. Closed on many holidays.'],
               ['LGBT National Youth Talkline', ['**1-800-246-7743**', 'Monday to Friday 2 to 11 p.m., Saturday noon to 5 p.m. Eastern'], 'Someone to talk to, no emergency service. It does not call 911 for you.'],
-              ['Childhelp National Child Abuse Hotline', ['**1-800-422-4453**, call or text', 'Day and night'], 'Advice about abuse, in many languages. It takes no official reports: its page has the number for each state.'],
+              ['Childhelp National Child Abuse Hotline', ['**1-800-422-4453**, call, or text GO', 'Day and night'], 'Advice about abuse, in many languages. It takes no official reports: its page has the number for each state.'],
               ['StrongHearts Native Helpline', ['**1-844-762-8483**', 'Day and night'], 'For Native Americans and Alaska Natives who face violence at home or in a relationship.'],
             ], { shade: true }],
             checked,

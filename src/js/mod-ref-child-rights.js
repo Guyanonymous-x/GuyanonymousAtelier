@@ -163,7 +163,7 @@
               ['Suicide crisis helpline', '**988**, call or text', 'Thoughts of suicide, or worry about somebody else, 24 hours a day.'],
               ['Police, fire, ambulance', '**911**', 'Danger right now.'],
             ] : [
-              ['Childhelp National Child Abuse Hotline', ['**1-800-422-4453**', 'Call, text or chat'], 'Children and adults worried about abuse. It gives support and explains how to report; it is not itself the place to report.'],
+              ['Childhelp National Child Abuse Hotline', ['**1-800-422-4453**', 'Call, text GO, or chat'], 'Children and adults worried about abuse. It gives support and explains how to report; it is not itself the place to report.'],
               ['988 Suicide and Crisis Lifeline', '**988**, call, text or chat', 'Thoughts of suicide or a crisis. Text and chat are also offered in Spanish.'],
               ['Police, fire, ambulance', '**911**', 'Danger right now.'],
             ], { bold: true }],
