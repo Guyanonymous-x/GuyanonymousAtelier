@@ -236,7 +236,7 @@
           const o = look(s, l, 0);
           if (!o.hit && track && /[A-Za-z]{2}/.test(s) && !isKnown(s)) track.add(s);
           r = o.s;
-          if (mm.size > 120000) { mm.clear(); outs[l].clear(); } // more than one run through the whole library
+          if (mm.size > 30000) { mm.clear(); outs[l].clear(); }
           mm.set(s, r);
           if (!ownNumbers) outs[l].add(r);
         }

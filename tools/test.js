@@ -267,7 +267,7 @@ if (!only || only === 'i18n') {
     const fold = s => ' ' + String(s).toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim() + ' ', cut = s => fold(String(s).replace(/[−$]*\\d[\\d\\u00a0.,]*/g, ' ')), t = I18N.table(l), own = [], english = [], asis = ['πab', 'mv', 'kx', 'ρgV', 'Maple Falls']; // formulas and a made-up town
     for (const k in t) { own.push(cut(t[k])); if (t[k] !== k) english.push(cut(k)); }
     const there = own.join('|'), here = english.join('|');
-    return misses.filter(s => { if (/§\\{|\\^/.test(s) || asis.includes(s)) return false; return s.split(/[.:;] /).some(one => { const f = cut(one); return !there.includes(f) || (here.includes(f) && f.trim().includes(' ')); }); });
+    return misses.filter(s => { if (/\\p{L}\\u2060/u.test(s)) return false; /* words marked to stay English (PUNCT.en) */ if (/§\\{|\\^/.test(s) || asis.includes(s)) return false; return s.split(/[.:;] /).some(one => { const f = cut(one); return !there.includes(f) || (here.includes(f) && f.trim().includes(' ')); }); });
   };
   globalThis.__i18nPlates = function () {
     const out = [];
