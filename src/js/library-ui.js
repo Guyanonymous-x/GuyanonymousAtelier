@@ -118,8 +118,8 @@
         const box = libEl('section', 'lib-shelf');
         const h = libEl('h3', 'lib-shelf-name'); const ic = libEl('span', '', SHELF_ICONS[s.id]); ic.setAttribute('aria-hidden', 'true'); h.append(ic, libEl('span', '', s.name));
         box.appendChild(h);
-        s.sections.forEach(sec => {
-          const n = libCount(sec.items); if (!n) return;
+        ARRANGE.list(s).forEach(sec => {
+          const n = libCount(ARRANGE.itemsOf(sec)); if (!n) return;
           const part = libEl('div', 'lib-sec');
           const b = libNameCount(libEl('button', 'lib-sec-btn'), sec.name, n);
           b.addEventListener('click', () => libGo({ section: sec.id }));
@@ -131,7 +131,7 @@
             row.append(f, b); part.appendChild(row);
             if (!out) { box.appendChild(part); return; }
             const ul = libEl('div', 'lib-groups');
-            sec.groups.forEach(g => {
+            ARRANGE.list(sec).forEach(g => {
               const k = libCount(g.items); if (!k) return;
               const gb = libNameCount(libEl('button', 'lib-group-btn'), g.name, k);
               gb.addEventListener('click', () => libGo({ group: g.name }));
@@ -157,7 +157,7 @@
       host.appendChild(bar);
     }
     function libAlso(host, g) {
-      const also = g.also.filter(x => libCount(x.items)); if (!also.length) return;
+      const also = g.also.filter(x => ARRANGE.placeOn(x) && libCount(x.items)); if (!also.length) return;
       const p = libEl('div', 'lib-also'); p.appendChild(libEl('span', 'lib-also-label', 'See also'));
       also.forEach(x => { const b = libEl('button', 'lib-also-btn', x.name); b.addEventListener('click', () => libGo({ group: x.name })); p.appendChild(b); });
       host.appendChild(p);
@@ -194,6 +194,7 @@
         if (mine.length) put(mine);
         if (rest.length) { host.appendChild(libEl('h3', 'lib-sec-head', 'Behind the other doors')); put(rest); }
       } else libGroupsOf(host, list, wide);
+      if (q) ARRANGE.searchNote(host, state.lib.q);
       // V8: a search also tells how many sheets it found in the languages that are switched off
       if (q || state.lib.tags.length) {
         const more = libList(true).length - list.length;
@@ -208,7 +209,7 @@
       const head = libEl('div', 'lib-page-head'), titles = libEl('div', '');
       titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search, or choose tags. The search finds everything from anywhere.'));
       const seek = libEl('button', 'brass-btn lib-back lib-seek', 'Search'); seek.addEventListener('click', () => { document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); });
-      titles.append(seek); head.appendChild(titles);
+      titles.append(seek); ARRANGE.headButton(titles); head.appendChild(titles);
       if (LIB_UI.opened) {
         const it = libCurrent(), b = libEl('button', 'brass-btn lib-back'); b.title = 'Close the library and go back to the page on screen';
         b.append(libEl('span', '', 'Back to the page'), document.createTextNode(' '), libEl('span', 'lib-back-name', it ? libNumber(it) : ''));
@@ -219,7 +220,7 @@
       libCrumb(page);
       const box = libEl('div', libList() ? 'lib-results' : 'lib-shelves' + (state.lib.shelf ? ' one' : ''));
       if (libList()) libCards(box, true); else libPlaces(box, true);
-      page.appendChild(box);
+      page.appendChild(box); ARRANGE.foot(page);
     }
 
     /* ---------- the list at the left ---------- */
@@ -229,7 +230,7 @@
       const now = libCurrentKey();
       if (LIB_UI.key !== null && now !== LIB_UI.key && LIB_UI.opened) libSpread(libCurrent());
       LIB_UI.key = now;
-      const sig = JSON.stringify([state.lib, door().id, teachLangs(), I18N.menu, LIB_UI.open, LIB_UI.opened && LIB_UI.open && libCurrentKey(), FAVS.map(f => f.ref)]);
+      const sig = JSON.stringify([state.lib, door().id, teachLangs(), I18N.menu, ARRANGE.rev, ARRANGE.peek, LIB_UI.open, LIB_UI.opened && LIB_UI.open && libCurrentKey(), FAVS.map(f => f.ref)]);
       if (sig !== LIB_UI.sig) {
         LIB_UI.sig = sig;
         const list = libList();
@@ -256,7 +257,7 @@
         opt(sel, '', 'All sections');
         doorShelves().forEach(sh => {
           const og = document.createElement('optgroup'); og.label = sh.name;
-          sh.sections.forEach(x => { const n = libCount(x.items); if (n) opt(og, x.id, `${x.name} (${n})`); });
+          ARRANGE.list(sh).forEach(x => { const n = libCount(ARRANGE.itemsOf(x)); if (n) opt(og, x.id, `${x.name} (${n})`); });
           sel.appendChild(og);
         });
         sel.value = L.q ? '' : L.section;   // a search looks through every section

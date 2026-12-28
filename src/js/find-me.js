@@ -20,7 +20,7 @@
       // everything that can be suggested for these answers; relax leaves the time out, then the sort
       function found(relax) {
         const seen = new Set(); return LIB.items.filter(it => {
-          if (IDLE.has(it.kind) || ADULT.test(it.group.name) || !libLangOk(it)) return false; if (pick.grade !== 'any' && !it.tags.has('grade:' + pick.grade) && !it.tags.has('grade:any') && (it.type === 'sheet' || pick.grade === 'K3')) return false; // the drawing plates and pattern makers have no grade: from grade 4
+          if (!ARRANGE.shown(it) || IDLE.has(it.kind) || ADULT.test(it.group.name) || !libLangOk(it)) return false; if (pick.grade !== 'any' && !it.tags.has('grade:' + pick.grade) && !it.tags.has('grade:any') && (it.type === 'sheet' || pick.grade === 'K3')) return false; // the drawing plates and pattern makers have no grade: from grade 4
           if (pick.topic !== 'any' && topicOf(it) !== pick.topic) return false;
           if (relax < 2 && !fitsSort(it, pick.sort)) return false; if (relax < 1 && pick.time !== 'any' && !timesOf(it).includes(pick.time)) return false; if (seen.has(it.src)) return false; seen.add(it.src); return true;
         });

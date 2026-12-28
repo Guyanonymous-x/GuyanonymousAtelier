@@ -236,6 +236,23 @@ if (!only || only === 'library') {
     return out;
   })()`);
   need('merged', !lost.length, lost.slice(0, 20).join('; '));
+  // V11.9: What's new names only sheets and places that exist, and begins with this version; hiding and reordering the library, and putting it back
+  const news = run(`(() => { const out = WHATS_NEW.faults(); if (NEWS[0][0] !== APP_VERSION) out.push('What is new begins with ' + NEWS[0][0]); NEWS.forEach((one, at) => { if (at && NEWS[at - 1][1] < one[1]) out.push(one[0] + ' is newer than the one above it'); }); return out; })()`);
+  need('news', !news.length, news.slice(0, 20).join('; '));
+  const arranged = run(`(() => {
+    const out = [], ok = (name, fine) => { if (!fine) out.push(name); }, keys = place => { Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }, place); return libList().map(it => it.key); };
+    const maths = LIB.sections[0], group = maths.groups[0], next = maths.groups[1], all = libCount(LIB.items), first = keys({ section: maths.id }), one = keys({ group: next.name })[0], number = LIB.byKey.get(one).n;
+    ARRANGE.hide(['g:' + group.name], true); ok('a hidden group is still listed', !keys({ section: maths.id }).some(key => LIB.byKey.get(key).places.every(home => home === group))); ok('the count of a section with a hidden group', libCount(ARRANGE.itemsOf(maths)) === keys({ section: maths.id }).length);
+    ARRANGE.hide(['i:' + one], true); ok('a hidden sheet is still listed', !keys({ group: next.name }).includes(one)); if (number) ok('a hidden sheet is still found', !keys({ q: String(number) }).includes(one));
+    ARRANGE.hide(['h:art'], true); ok('a hidden shelf is still there', !doorShelves().some(shelf => shelf.id === 'art'));
+    const kept = JSON.parse(JSON.stringify(ARRANGE.now())); ARRANGE.take(null); ok('showing everything again', libCount(LIB.items) === all && keys({ section: maths.id }).join() === first.join());
+    ARRANGE.take(kept); ok('what was kept comes back', ARRANGE.now().hidden.length === 3 && !doorShelves().some(shelf => shelf.id === 'art')); ARRANGE.take(null);
+    ARRANGE.move(maths, next, 'top'); ok('a group moved to the top', LIB.byKey.get(keys({ section: maths.id })[0]).places.includes(next)); ok('moving loses nothing', keys({ section: maths.id }).sort().join() === first.slice().sort().join());
+    ARRANGE.move(maths, next, 1); ok('moved back is the first order', !Object.keys(ARRANGE.now().order).length && keys({ section: maths.id }).join() === first.join());
+    ARRANGE.take({ hidden: ['i:gone'], order: { 'h:school': ['s:gone', 's:maps'] } }); ok('an order from another version', ARRANGE.list(LIB.shelves[0]).length === LIB.shelves[0].sections.length && libCount(LIB.items) === all); ARRANGE.take({ hidden: 3, order: { a: 4 } }); ok('a damaged one', libCount(LIB.items) === all);
+    ARRANGE.take(null); Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); return out;
+  })()`);
+  need('arrange', !arranged.length, arranged.join('; '));
   console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages; ${topics.topics} word list topics found in ${topics.sheets} sheets`);
 }
 

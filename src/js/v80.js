@@ -155,6 +155,8 @@
       buildLangChips();
       startNotes();
       startStoreWindow();
+      WHATS_NEW.start();
+      ARRANGE.start();
       wireLibrary();
       wireFavourites();
       document.getElementById('screen-btn')?.addEventListener('click', openSecondScreen);

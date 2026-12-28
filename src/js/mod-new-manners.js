@@ -769,7 +769,7 @@
           ...MANNERS.think([
             'Which message made you happy? What did it say?',
             'Everybody has read your message, and nobody answers. What goes through your mind? What might be going on with them?',
-            'How would you like to be told that a picture of you should come down, or stay?',
+            'How would you like to be asked whether a picture of you may stay up or should come down?',
             'When would you rather talk to a person than write? When is it the other way round?',
             'What is a good time in the evening to put the phone away? What would help you?',
           ])],
@@ -1023,7 +1023,7 @@
             ['fields', 1, ['This week I will try:']],
             ['table', ['Day', 'What I did or saw', 'What happened then', 'How it was for me'], [2.4, 5, 4.4, 3.6], [['Monday', '', '', ''], ['Tuesday', '', '', ''], ['Wednesday', '', '', ''], ['Thursday', '', '', ''], ['Friday', '', '', ''], ['Saturday', '', '', ''], ['Sunday', '', '', '']], { high: 17 }],
             ['lines', 2, 'Somebody was kind to me this week. This is what they did:'],
-            ['lines', 2, 'I keep this, and I leave that out:'],
+            ['lines', 2, 'What I keep, and what I leave out:'],
           ],
           lead: ['For teachers, parents and group leaders',
             ['h', 'Before you begin'],

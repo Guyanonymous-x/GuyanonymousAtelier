@@ -432,9 +432,9 @@
       return Object.keys(by).every(g => by[g].some(tag => it.tags.has(tag)));
     }
     const libLangOk = it => it.type !== 'sheet' || langOk(it.src);
-    const libPlaceOk = it => { const L = state.lib; return !(L.group || L.section || L.shelf) || !!libPlace(it); };
+    const libPlaceOk = it => { const L = state.lib; return ARRANGE.shown(it) && (!(L.group || L.section || L.shelf) || !!libPlace(it)); };
     // the group an item is shown under in the place chosen: its home, or its second place
-    function libPlace(it) { const L = state.lib; return it.places.find(g => (L.group ? g.name === L.group : L.section ? g.section.id === L.section : !L.shelf || g.section.shelf.id === L.shelf)); }
+    function libPlace(it) { const L = state.lib; return it.places.find(g => ARRANGE.placeOn(g) && (L.group ? g.name === L.group : L.section ? g.section.id === L.section : !L.shelf || g.section.shelf.id === L.shelf)); }
 
     // the text a search looks in: the English and, in French or Spanish, the translation as well; made when first needed
     const libHays = new Map();
@@ -497,16 +497,16 @@
       const Q = libQuery(), L = state.lib;
       if (Q.q) {
         const hit = [];
-        LIB.items.forEach((it, i) => { if (!tagsOk(it) || !(anyLang || libLangOk(it))) return; const s = libScore(it, Q); if (s) hit.push([it, s + (inDoor(it) ? 10 : 0), i]); });
+        LIB.items.forEach((it, i) => { if (!ARRANGE.seen(it) || !tagsOk(it) || !(anyLang || libLangOk(it))) return; const s = libScore(it, Q); if (s) hit.push([it, s + (inDoor(it) ? 10 : 0), i]); });
         return hit.sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]);
       }
       if (!L.section && !L.group && !L.tags.length) return null;
-      return LIB.items.filter(it => libPlaceOk(it) && inDoor(it) && tagsOk(it) && (anyLang || libLangOk(it)));
+      return ARRANGE.sort(LIB.items.filter(it => libPlaceOk(it) && inDoor(it) && tagsOk(it) && (anyLang || libLangOk(it))), libPlace);
     }
     // how many items each tag would show, with the other groups' tags, the place and the search as they are
     function libTagCounts() {
       const Q = libQuery(), counts = {};
-      const pool = LIB.items.filter(it => libLangOk(it) && (Q.q ? libScore(it, Q) : libPlaceOk(it) && inDoor(it)));
+      const pool = LIB.items.filter(it => libLangOk(it) && (Q.q ? ARRANGE.seen(it) && libScore(it, Q) : libPlaceOk(it) && inDoor(it)));
       TAG_GROUPS.forEach(([g, , list]) => {
         const ok = pool.filter(it => tagsOk(it, g));
         list.forEach(([id]) => { counts[g + ':' + id] = ok.reduce((n, it) => n + (it.tags.has(g + ':' + id) ? 1 : 0), 0); });
@@ -514,4 +514,4 @@
       return counts;
     }
     // how many of these items the list would show: behind the door, in the languages chosen
-    const libCount = items => items.reduce((n, it) => n + (inDoor(it) && libLangOk(it) ? 1 : 0), 0);
+    const libCount = items => items.reduce((n, it) => n + (ARRANGE.shown(it) && inDoor(it) && libLangOk(it) ? 1 : 0), 0);

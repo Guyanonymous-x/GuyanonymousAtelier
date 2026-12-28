@@ -268,11 +268,11 @@
         }));
 
       REF11.make(1686, 'cooking-pancakes', 'Pancakes',
-        'About twelve thick pancakes, with a picture for each step, when to flip them, a swap without eggs or milk, and how to freeze the rest.',
+        'Eight to ten thick pancakes, with a picture for each step, when to flip them, a swap without eggs or milk, and how to freeze the rest.',
         about(), RECIPE, [],
         () => ({
           recipe: ['Pancakes',
-            ['p', '**Makes:** about 12 small pancakes, for 4 people. **Time:** 30 minutes. **Heat:** stove, medium. Children cook this with an adult.'],
+            ['p', '**Makes:** 8 to 10 pancakes, for 4 people. **Time:** 30 minutes. **Heat:** stove, medium. Children cook this with an adult.'],
             WHAT, ['dots', ['375 mL (1 1/2 cups) of flour', '15 mL (1 tablespoon) of baking powder', '15 mL (1 tablespoon) of sugar', '2 mL (1/2 teaspoon) of salt', '300 mL (1 1/4 cups) of milk', '1 large egg', '30 mL (2 tablespoons) of oil', 'A little oil for the pan'], 2],
             ['table', ALLERGY, [3, 5, 7], [['Wheat', 'the flour', 'A gluten-free flour mix for baking.'], ['Milk', 'the milk', 'A plain plant drink.'], ['Eggs', 'the egg', 'Ground flax, see “Without egg or milk”.']], { shade: true }],
             ['p', '**Tools:** a large bowl, a jug, a whisk, a spoon, a frying pan, a thin spatula, a 1/4 cup measure.'],

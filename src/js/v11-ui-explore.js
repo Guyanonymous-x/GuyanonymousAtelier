@@ -411,6 +411,7 @@
       const now = libCurrent(), good = it => /^(plate|gen|lissajous)$/.test(it.type) && it !== now;
       let pool = where === 'group' && now ? now.group.items.filter(good) : [];
       if (!pool.length && where === 'group' && now) pool = now.section.items.filter(good);
+      if (!pool.length) pool = LIB.items.filter(it => good(it) && ARRANGE.shown(it));
       if (!pool.length) pool = LIB.items.filter(good);
       const it = pool[Math.floor(rnd() * pool.length) % pool.length];
       if (it.type === 'plate') {

@@ -24,10 +24,10 @@
     function door() { return DOORS.find(d => d.id === (DOOR || 'all')); }
     function inDoor(it, d) { return (d || door()).has(it); }
     // how many items are behind a door (a sheet in three languages counts once)
-    function doorCount(d) { return LIB.items.filter(it => !it.copyOf && inDoor(it, d)).length; }
+    function doorCount(d) { return LIB.items.filter(it => !it.copyOf && ARRANGE.shown(it) && inDoor(it, d)).length; }
     // the shelves behind the door, its own first
     function doorShelves() {
-      const d = door(), has = LIB.shelves.filter(s => s.sections.some(x => libCount(x.items)));
+      const d = door(), has = ARRANGE.list().filter(s => ARRANGE.list(s).some(x => libCount(ARRANGE.itemsOf(x))));
       return has.filter(s => d.first.includes(s.id)).concat(has.filter(s => !d.first.includes(s.id)));
     }
     // V8 (Dave): the language sheets (handwriting, spelling, word games...) come in English, French and Spanish; the language

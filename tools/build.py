@@ -127,13 +127,14 @@ JS_ORDER = [
     'grades.js',  # after every module that makes sheets
     'mod-my-words.js', 'practise.js',  # V11.8: your own word collection, and practice on screen
     'mod-own-pictures.js',  # V11.8: stencil maker (1760) and a photo to make (1761)
-    'library.js',  # V10: the one list: every item's home, kind and tags
+    'library.js', 'arrange.js',  # V10: the one list: every item's home, kind and tags
     'doors.js',
     'favs.js', 'packs.js',  # V10: a folder of favourites as one PDF, and ready packs
     'screen.js', 'notes.js',
     'class-forms.js',  # V11.8: a form once for each student
     'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
     'library-ui.js', 'find-me.js',  # V11.8: find me something to do
+    'whatsnew.js',  # V11.9: what is new in each version, with links
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
     'folder.js',  # V11.5: saving by itself to a folder the person chooses, page by page or section by section
     'install.js',  # V11.8: keep the app on the device, for use without internet
@@ -181,6 +182,11 @@ def main():
             seen['/'.join(name)] = sorted(set(re.findall(pattern, f.read()))) or ['none found']
     if len({tuple(found) for found in seen.values()}) > 1 or any(len(found) > 1 for found in seen.values()):
         sys.exit('The version numbers do not agree: ' + ', '.join('%s %s' % (name, ' and '.join(found)) for name, found in seen.items()))
+    # What's new begins with the version that is being built
+    with io.open(os.path.join(ROOT, 'src', 'js', 'whatsnew.js'), encoding='utf-8') as news:
+        first = re.search(r"NEWS = \[\s*\['([\d.]+)'", news.read()).group(1)
+    if [first] != seen['src/js/core.js']:
+        sys.exit("What's new (src/js/whatsnew.js) begins with v%s, the app is v%s" % (first, seen['src/js/core.js'][0]))
     # Commands that an older iPad (Safari 15, as in many schools) cannot read: a look back in a pattern even leaves the whole app blank
     too_new = re.compile(r"\(\?<[=!]|\.to(?:Sorted|Reversed|Spliced)\(|\bstructuredClone\(|\b(?:Object|Map)\.groupBy\(|\.(?:values|keys|entries)\(\)\.(?:map|filter|some|every|find|toArray|flatMap|reduce|forEach)\(")
     for folder, _, names in os.walk(os.path.join(ROOT, 'src', 'js')):
@@ -202,7 +208,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v11.8: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v11.9: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

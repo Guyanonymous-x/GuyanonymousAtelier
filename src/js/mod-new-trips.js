@@ -107,7 +107,7 @@
             ['h', 'To wash'], ['ticks', [...WASH, 'Sunscreen', 'Insect repellent'], 2],
             ['h', 'Health'], ['ticks', [...HEALTH, 'A copy of each prescription', 'Health insurance papers', 'Something against motion sickness, if you need it'], 2],
             ['h', 'Papers and phone'], ['ticks', [...PAPERS, 'Passports, and a visa if the country asks for one', 'Copies of the papers, kept in another bag', 'Plug adapter for the country'], 2],
-            ['note', 'On a plane or a bus, keep medicines, papers, chargers and one set of clothes in the bag that stays with you. A suitcase can arrive late.'],
+            ['note', 'On a plane or a bus, keep medicines, papers, chargers, power banks and one set of clothes in the bag that stays with you. A suitcase can arrive late, and power banks and spare batteries are not allowed in it on a plane.'],
           ],
           winter: ['Packing list: a winter trip',
             ['p', 'Dress in layers that you can add or take off. Next to the skin wear wool or a sports fabric. Cotton stays wet and makes you cold.'],
@@ -130,7 +130,7 @@
             ['small', 'A baby sleeps safest on the back, on a firm, flat bed with nothing else in it: no pillow, no loose blanket, no soft toys. A car seat is for the car, not for the night.'],
             ['h', 'To get around'],
             ['ticks', ['Car seat, fastened as its booklet says', 'Stroller with a rain cover', 'Baby carrier', 'Sun hat and light clothes with long sleeves', 'Mosquito net for the stroller', 'Warm blanket for outdoors'], 2],
-            ['small', 'Keep a baby under six months in the shade and under a net. Ask a doctor or pharmacist before you use sunscreen or insect repellent at that age.'],
+            ['small', 'Keep a baby under six months in the shade and under a net. Use no insect repellent at that age, and ask a doctor or pharmacist before you use sunscreen.'],
             ['h', 'Health'],
             ['ticks', ['Health card and vaccination record', 'Thermometer', 'Medicines that your doctor or pharmacist advised', 'Phone number of a clinic near the place where you stay'], 2],
             ['warn', 'Never leave a baby or a child alone in a car, not even for a minute. It gets too hot very fast.'],
@@ -196,7 +196,7 @@
           numbers: ['Important numbers',
             ['p', 'Give one copy to somebody at home. Put one in each bag: a phone can be lost or empty.'],
             ['table', ['When', 'Number to call'], [7, 7], [
-              ['Danger to life, fire or crime, in Canada and the United States', '**911**'],
+              ['Danger to life, fire or crime, in Canada and the United States (Nunavut has local numbers: look them up)', '**911**'],
               ['Danger to life, fire or crime, in the European Union', '**112**'],
               ['Poison, in Canada', '**1-844-764-7669**. In Quebec: **1-800-463-5060**'],
               ['A Canadian in serious trouble abroad: the emergency centre in Ottawa, day and night', '**+1 613-996-8885**, sos@international.gc.ca, travel.gc.ca'],
@@ -299,9 +299,9 @@
             ['h', 'Water to drink'],
             ['p', 'Water from a lake or a stream can make you ill, even when it is clear. Bring water, use the tap of the campground, or treat it:'],
             ['table', ['Way', 'How', 'Good to know'], [3, 6, 6], [
-              ['Boil', 'Bring it to a full boil for one minute. Above 2,000 m (6,500 feet): two minutes.', 'The surest way. Costs fuel. Let it cool with a lid on.'],
+              ['Boil', 'Bring it to a full boil for one minute. Above 2,000 m (6,500 feet): three minutes.', 'The surest way. Costs fuel. Let it cool with a lid on.'],
               ['Filter', 'Pump or squeeze it through, as the maker says.', 'Fast. Many filters do not stop viruses. Do not let the filter freeze.'],
-              ['Tablets or drops', 'Read the label for how much and how long to wait.', 'Light to carry. Cloudy water must be filtered first. Cold water needs more time.'],
+              ['Tablets or drops', 'Read the label for how much and how long to wait.', 'Light to carry. Cloudy water must be filtered first. Cold water needs more time. Some parasites survive: filter the water too, or boil it.'],
             ], { shade: true }],
           ],
           food: ['Food away from animals',
@@ -316,7 +316,7 @@
             ['steps', ['Scrape the plates into the garbage bag.', 'Wash in a basin with a few drops of soap, never in the lake or under the drinking tap.', 'Pour the water into the campground drain. Where there is none, strain it and scatter it at least 60 metres from any lake or stream and from the tents.']],
             ['h', 'What a bear can smell'],
             ['ticks', ['Food and drinks, also closed cans', 'Garbage and empty bottles', 'The cooler, even when it is empty', 'Stove, pots and dishcloths', 'Pet food and bowls', 'Toothpaste, soap, sunscreen, lip balm, gum', 'Clothes that you wore while you cooked'], 2],
-            ['small', 'If you meet a bear: stop, stay calm, do not run. Speak in a low voice, pick up small children, and back away slowly. Read the advice of the park for the animals that live there before you leave.'],
+            ['small', 'If you meet a bear: stop, stay calm, do not run. Speak in a low voice, pick up small children, and back away slowly. Before you leave, read the advice of the park for its animals. Where bears live, carry bear spray within reach and learn how to use it, if the park allows it.'],
           ],
         };
       });

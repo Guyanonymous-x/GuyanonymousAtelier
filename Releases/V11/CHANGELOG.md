@@ -1,3 +1,24 @@
+# v11.9
+
+Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
+
+## New: What's new
+- A button at the top, and one on the library page, shows what each version brought, from this one back to version 7, the newest first: new sections, new templates, new features, and what was updated or put right. Every name is a link that opens the sheet, the pattern maker or the place in the app.
+
+## New: hide and reorder the library
+- The button "Hide or reorder" on the library page hides a template, a group, a section or a whole shelf, and puts all of them in the order you like. The menus, the counts and the search follow.
+- Everything hidden is in one list. Bring it back one by one, by group, or all at once. Nothing is deleted: a hidden page still opens from your favourites, a link or What's new, and a search says how many hidden pages match.
+- Tick "Remember this on this device" to keep it. Without the tick, the library is as before when you close the app.
+
+## New: five word collections, in English
+- Verbs Worth Saving, Describing Words Worth Knowing, Tools and Things Around the House, Talking, Listening and Silence, and People and Their Pastimes. Each has a K to 12 version (1257 to 1261) and a full version (1380 to 1384).
+
+## Put right
+- **Older iPads:** the app stayed blank in Safari 15. The commands that it could not read are gone, and the build now refuses them. It has not been tried on such an iPad yet.
+- **French and Spanish:** everything that was new in v11.8 was read a second time, line by line, and about 280 lines were corrected.
+- **Facts:** a rent increase in Quebec (1735), emergency numbers in Nunavut (1701), smoke and carbon monoxide alarms (1730, 1731), safe drinking water, bear spray and insect repellent for babies (1702), power banks on a plane (1700), goldfish, and cannabis and pets (1720).
+- **School cards in many languages (976):** in the French and Spanish app, some cards had the wrong language on their English side.
+
 # v11.8
 
 Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.

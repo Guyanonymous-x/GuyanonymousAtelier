@@ -114,7 +114,7 @@
         fish: ['Looking after fish',
           ['p', 'Fish need only minutes of your day, but the tank has to be ready weeks before they come. Goldfish live 10 to 15 years or longer, a betta two to five.'],
           ['pics', 4, 25, [
-            [PETS.tank, 'Tank with a filter', 'At least 50 litres for goldfish. A bowl is too small.'],
+            [PETS.tank, 'Tank with a filter', 'About 60 litres for each goldfish. A bowl is too small.'],
             [PETS.drops, 'Water conditioner', 'It takes the chlorine out of tap water. Chlorine harms fish.'],
             [PETS.test, 'Water test', 'It shows ammonia and nitrite, two poisons that you cannot see.'],
             [PETS.siphon, 'Bucket and hose', 'Only for the tank. Soap never goes near them.'],
@@ -171,7 +171,7 @@
             ['Xylitol, a sweetener in gum, candy and some baked goods', 'Dogs above all'],
             ['Macadamia nuts', 'Dogs'],
             ['Avocado', 'Birds and rabbits'],
-            ['Alcohol and raw bread dough', 'All pets'],
+            ['Alcohol, raw bread dough, cannabis and food with cannabis', 'All pets'],
             ['Lilies', 'Cats'],
             ['Painkillers for people, such as acetaminophen and ibuprofen', 'All pets. One tablet can kill a cat'],
             ['Antifreeze, paint thinner, rat and slug poison', 'All pets'],

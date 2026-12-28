@@ -12,12 +12,12 @@
     let STORE_FORGET = STORE_CHOICE !== '0';
     // Language, large text and high contrast say nothing private (Dave: "should be optional, they're not a privacy risk"). They have their own
     // box, and neither box changes the other (Dave, 27 December 2026: "independently control"): these three follow only STORE_EASY, all the rest only STORE_FORGET
-    const STORE_EASY_KEY = 'atelier-keep-easy', STORE_EASY_KEYS = ['atelier-lang', 'atelier-a11y-hc', 'atelier-a11y-big'], storeIsEasy = k => STORE_EASY_KEYS.includes(k);
+    const STORE_EASY_KEY = 'atelier-keep-easy', STORE_ARRANGE_KEY = 'atelier-arrange-kept', STORE_EASY_KEYS = ['atelier-lang', 'atelier-a11y-hc', 'atelier-a11y-big'], storeIsEasy = k => STORE_EASY_KEYS.includes(k);
     let STORE_EASY = (() => { try { return !REAL_STORE || REAL_STORE.getItem(STORE_EASY_KEY) !== '0'; } catch (e) { return true; } })();
     // the atelier's own keys in a store (the two switches left out)
     function storeKeys(st) {
       const out = [];
-      try { for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && k.indexOf('atelier-') === 0 && k !== STORE_FORGET_KEY && k !== STORE_EASY_KEY) out.push(k); } } catch (e) { /* blocked */ }
+      try { for (let i = 0; i < st.length; i++) { const k = st.key(i); if (k && k.indexOf('atelier-') === 0 && k !== STORE_FORGET_KEY && k !== STORE_EASY_KEY && k !== STORE_ARRANGE_KEY) out.push(k); } } catch (e) { /* blocked */ }
       return out;
     }
     function storeNames(st) { const out = []; try { for (let i = 0; i < st.length; i++) out.push(st.key(i)); } catch (e) { /* blocked */ } return out; }
@@ -70,7 +70,7 @@
       { id: 'lists', name: 'Class and word lists', desc: 'The lists you typed: they can hold students’ names', keys: k => k === 'atelier-lists-v1' },
       { id: 'favs', name: 'Favourites', desc: 'Your favourite templates, plates, lessons and generators, and their folders', keys: k => k === 'atelier-favourites' },
       { id: 'notes', name: 'Notes', desc: 'The notes written and drawn on templates, and the notes saved under a name', keys: k => k === 'atelier-notes' || k === 'atelier-notes-saved' },
-      { id: 'choices', name: 'Choices', desc: 'Your door, the grade and language chips, the menu language, large text, high contrast and where the notes toolbar sits', keys: k => /^atelier-(door|grades|teach-langs|lang|a11y-|notes-ui)/.test(k) }
+      { id: 'choices', name: 'Choices', desc: 'Your door, the grade and language chips, the menu language, large text, high contrast, where the notes toolbar sits, and what you hid or moved in the library', keys: k => /^atelier-(arrange|door|grades|teach-langs|lang|a11y-|notes-ui)/.test(k) }
     ];
     function storeStores() { return [STORE_SHIMMED ? window.localStorage : REAL_STORE].filter(Boolean); }
     function storeSize(kind) {
@@ -79,7 +79,8 @@
       return n;
     }
     function storeSizeText(n) { return n ? (n < 1024 ? `${n} B` : (n < 1048576 ? `${I18N.num(Math.round(n / 102.4) / 10)} KB` : `${I18N.num(Math.round(n / 104857.6) / 10)} MB`)) : TX('nothing'); }
-    function storeClear(test) { storeStores().forEach(st => storeKeys(st).filter(test).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } })); }
+    // (how the library is arranged has a box of its own, in arrange.js: it goes with the choices)
+    function storeClear(test) { try { if (REAL_STORE && test('atelier-arrange')) REAL_STORE.removeItem(STORE_ARRANGE_KEY); } catch (e) { /* blocked */ } storeStores().forEach(st => storeKeys(st).filter(test).forEach(k => { try { st.removeItem(k); } catch (e) { /* ignore */ } })); }
     // starts the atelier afresh after a clear, so nothing still in memory is written back
     function storeRestart() { STORE_CHANGED = false; if (FOLDER) FOLDER.leave(); location.reload(); }
     function storeSetEasy(on) {

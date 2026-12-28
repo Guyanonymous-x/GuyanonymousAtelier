@@ -82,7 +82,7 @@
             ['cards', 3, [
               ['For a gift', ['Dear Auntie Mina,', 'Thank you for the paint box. I have already used up half of the green on a dragon. It hangs in our kitchen, and you must come and see it.', 'Love, Theo']],
               ['For coming', ['Dear Sami,', 'It was good that you were there on Saturday. Nobody else could have saved the lantern from the rain. See you at practice on Tuesday.', 'Your friend, Ines']],
-              ['For helping', ['Dear Mr. Okafor,', 'Thank you for lending us your tables and for carrying them back in the dark. There is a piece of cake in the box. Please keep the tin.', 'Lena and family']],
+              ['For helping', ['Dear Mr. Okafor,', 'Thank you for lending us your tables and for carrying them back in the dark. There is a piece of cake in the tin. Please keep the tin.', 'Lena and family']],
             ]],
             ['h', 'My note'],
             ['fields', 1, ['Dear:']],
