@@ -130,6 +130,7 @@ JS_ORDER = [
     'library-ui.js',
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
     'folder.js',  # V11.5: saving by itself to a folder the person chooses, page by page or section by section
+    'install.js',  # V11.8: keep the app on the device, for use without internet
     'notice.js',  # V10: the notice to accept at each opening
     'loop.js',
     'ui.js',

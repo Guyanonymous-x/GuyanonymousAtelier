@@ -114,6 +114,7 @@
         <option value="fr" data-notr>Français (Québec)</option>
         <option value="es" data-notr>Español (Latinoamérica)</option>
       </select>
+      <button id="btn-install" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech hidden" title="Keep the app on this device, and use it without internet">Install</button>
       <button id="btn-access" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Keyboard shortcuts, high contrast and larger text">Aa</button>
       <input id="open-settings-file" type="file" accept=".json,.pdf,.svg,application/json,application/pdf,image/svg+xml" class="hidden" />
     </div>
@@ -702,6 +703,7 @@
     <label class="store-forget"><input id="store-forget" type="checkbox"> <span><b>Forget everything when I close the app</b><br><span id="store-forget-state" class="store-forget-state"></span></span></label>
     <label class="store-forget"><input id="store-easy" type="checkbox"> <span><b>Always remember my language, larger text and high contrast</b><br><span id="store-easy-state" class="store-forget-state"></span></span></label>
     <p class="door-home-note">Switched on, what you type is only in the computer’s memory while the app is open. Files, PDFs and printouts that you make are not forgotten.</p>
+    <div id="store-install" class="store-folder"></div>
     <div id="store-folder" class="store-folder"></div>
     <div class="store-foot"><button id="store-clear-all" type="button" class="brass-btn store-clear-all">Clear everything</button></div>
   </div>

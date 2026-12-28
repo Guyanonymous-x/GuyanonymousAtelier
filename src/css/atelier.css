@@ -287,7 +287,7 @@
     .notice-old { margin-top: 10px; font-size: 15px; }
     .notice-card.hidden, .notice-card .hidden { display: none; }
     .store-folder { margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(212, 172, 92, 0.35); font-size: 13px; }
-    .store-folder b { color: #f2c96a; }
+    .store-folder b { color: #f2c96a; } .install-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; } .install-row button { min-height: 36px; }
     .folder-tick { display: flex; gap: 8px; align-items: flex-start; margin-top: 6px; font-size: 12px; cursor: pointer; }
     .folder-tick input { margin-top: 2px; flex: none; }
     .folder-line { font-size: 12px; line-height: 1.4; margin: 6px 0; color: rgba(243, 228, 195, 0.8); }

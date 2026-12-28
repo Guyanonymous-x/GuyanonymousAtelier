@@ -124,6 +124,7 @@
       const b = document.getElementById('store-btn');
       if (b) { b.classList.toggle('active', !STORE_FORGET); b.title = TX(STORE_FORGET ? 'What the app keeps, saving to a folder, and clearing' : 'This browser saves what you type automatically. Click to see it, clear it or stop it.'); }
       if (FOLDER) FOLDER.showWindow();
+      INSTALL.show();
     }
     function openStoreWindow() {
       const box = document.getElementById('store-home'); if (!box) return;
