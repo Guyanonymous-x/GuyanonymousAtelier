@@ -28,6 +28,28 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 ## New: a secret gift exchange
 - Type the names, and everybody draws a person to give a gift to (1763). Nobody gets their own name, and you say who should not draw each other. The slips to fold name only a number, so that the organizer does not read who has whom. On screen, each person can look at their own name.
 
+## New: flags to print
+- Flags of the world (1766): all 195 countries and 54 territories and other places. Flags of the United States (1767), of Canada with its provinces and territories (1768), and of Mexico with its states (1769).
+- One flag as large as the page, or 2, 8, 15 or 32 on a page, with the names, without them, or as a quiz with answers. In colour, or as a blackline master to colour in.
+- The world, United States and Canada flags can also fill the shape of the place. On its own page, a flag or shape is turned so that it is as large as the paper allows.
+- Pride flags (1765): 29 flags about who people are, in colour or as blackline masters, with a line about each.
+
+## New: a schedule maker
+- For staff or students (1764): type the people, the days and the rules, and it makes a fair schedule. You can change it by hand, and it tells you when a rule is broken.
+
+## New: sections for everyday life
+- Politeness and unspoken rules (1770 to 1779), with examples, sentences to practise, the reasons, questions to think about, and how to set a table.
+- New to Canada (1740 to 1747): the first weeks, documents, everyday words, phone calls, health care, school, money, and winter.
+- Living on your own (1730 to 1737): viewing a home, moving, bills, a lease, cleaning.
+- Pets (1720 to 1726): care, a daily chart, a record for the vet, notes for a sitter, costs, a lost pet poster.
+- For older adults, in large print (1750 to 1757): about me, a memory book, word searches, sayings to finish, medicines and appointments, a day plan, a phone list.
+
+## New: science, cooking and more for the classroom
+- Science at home (1672 to 1681) and science in the kitchen, with recipes (1682 to 1689).
+- Sixteen posters on science and math (1800 to 1815), in colour or to colour in.
+- A debate in class (1790 to 1793) and a classroom escape room (1794, 1795).
+- A story for each letter of the alphabet (1820, 1821).
+
 ## New: forms, words and finding things
 - "Find me something to do", at the top of the library.
 - Make your own form (1669), and one form for each student of a class.
@@ -37,6 +59,7 @@ Release file: `Guyanonymous_Atelier_v11.html`. It is one file and works offline.
 
 ## Good to know, and not checked
 - Tried in Edge, Chrome and Firefox. Not tried in Safari.
+- Rules, prices and addresses in the sections on Canada, homes and pets were read in December 2026. They change: check them on the official page.
 - The song player was measured and not listened to. The boxes to fold for a party (1715) were checked by calculation and have not been cut and folded yet.
 - A photo with clear shapes and good light gives the best drawing. Fine leaves and petals can turn into a tangle of lines: choose fewer lines.
 
