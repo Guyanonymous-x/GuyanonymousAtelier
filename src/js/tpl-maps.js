@@ -1292,6 +1292,7 @@
         } while (!last);
         return out.subarray(0, n);
       }
+      MAPDATA.inflate = inflate; // the flags of the world are packed the same way (mod-world-flags.js)
       /** The night-light grid, unpacked once: one byte a cell, 0 (dark) to lv (brightest), rows from lat0 southward. */
       function nightGrid() {
         if (_cache.night !== undefined) return _cache.night;

@@ -18,6 +18,7 @@
           ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
           ['Coding and computers', 'work', '921 925 960 965 980 999'],
           ['Science experiments, step by step', 'work', REF11.items('science')],
+          ['Posters: science and math', 'chart', REF11.items('sciPosters')],
           ['A classroom escape room', 'game', REF11.items('escape')],
         ].filter(([, , items]) => items)],
         ['reading', 'Reading, writing & languages', [
@@ -56,6 +57,7 @@
           ['Many overused words on one poster', 'chart', REF11.items('quilts')],
           ['Everyday phrases', 'chart', REF11.items('phrases')],
           ['Word lists from A to Z', 'chart', REF11.items('letters')],
+          ['A story for each letter', 'work', REF11.items('letterStories')],
           ['The word collections', 'chart', [...'ABCDEFGHI'].map(shelf => REF11.items('posters' + shelf)).filter(Boolean).join(' ')],
           ['English idioms: what they mean and where they come from', 'chart', REF11.items('idioms')],
           ['Describing words', 'chart', REF11.items('sayD')],
@@ -89,6 +91,7 @@
           ['Language and letters', 'chart', REF11.items('language')],
           ['Home and repairs', 'guide', REF11.items('home')],
           ['Rights, money and the world', 'guide', REF11.items('world')],
+          ['Flags to print and colour', 'chart', REF11.items('worldFlags')],
           ['Nature and sky', 'chart', REF11.items('nature')],
         ]],
       ]],
@@ -220,6 +223,7 @@
           ['pets', 'Pets', [['Looking after a pet', 'guide', 'pets'], ['Pet records and notes', 'form', 'petForms']]],
           ['living', 'On your own', [['A first home of your own', 'guide', 'own'], ['Moving, bills and records', 'form', 'ownForms']]],
           ['arriving', 'New to Canada', [['How everyday things work', 'guide', 'canada'], ['Forms and words to practise', 'work', 'canadaWork']]],
+          ['manners', 'Politeness and unspoken rules', [['Being polite, and why', 'guide', 'manners'], ['Practice and thinking about others', 'work', 'mannersWork']]],
           ['older', 'For older adults', [['Large-print puzzles and pastimes', 'game', 'olderPlay'], ['About me, memories and daily life', 'form', 'older']]],
         ].map(([id, name, groups]) => [id, name, groups.map(([group, kind, items]) => [group, kind, REF11.items(items)]).filter(([, , items]) => items)]).filter(([, , groups]) => groups.length),
         ['games', 'Games & puzzles', [

@@ -55,7 +55,7 @@
       const FORMS = { 1: [1, 1], 2: [1, 2], 8: [2, 4], 15: [3, 5], 32: [4, 8] }, HIGH = 222;
       // i18n-skip-end
       REF11.make(1765, 'pride-flags', 'Pride flags to print', 'Print pride flags, one on a whole page or many on a page to cut out: 30 flags, or one of them again and again. With or without their names and what they stand for.',
-        { group: 'prideFlags', tags: 'class cut', grades: '79 1012', web: 'drawn' }, [['flags', 'The flags']],
+        { group: 'prideFlags', tags: 'class', grades: '79 1012', web: 'drawn' }, [['flags', 'The flags']],
         [pSel('which', 'Which flag', 'all', [['all', 'All of them'], ...FLAGS.map(([id, name]) => [id, name])]), pSel('each', 'Flags on a page', '8', [['1', 'One, as large as the page'], ['2', '2'], ['8', '8'], ['15', '15'], ['32', '32']]), pBool('named', 'Name below the flag', true), pBool('means', 'What it stands for', true)],
         (K, get) => {
           const each = +get('each') || 8, [across, down] = FORMS[each] || FORMS[8], one = FLAGS.find(([id]) => id === get('which')), list = one ? Array.from({ length: each }, () => one) : FLAGS, named = get('named'), means = named && get('means') && each < 15, size = each < 3 ? 6 : each < 9 ? 4.6 : each < 16 ? 3.8 : 2.8, foot = named ? size * (means ? 2.7 : 1.5) : 0, tall = HIGH / down, pages = [];
