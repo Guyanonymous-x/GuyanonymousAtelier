@@ -281,6 +281,43 @@
         });
         return out;
       }
+      // the brief meaning: the first sentence (not cut after "St." and the like); a long one goes without its brackets
+      function brief(means) {
+        const cut = [...means.matchAll(/[.!?][”’)]*(?= )/g)].find(found => !/(^|[ (])(St|Mr|Mrs|Ms|Dr|vs|No|c|e\.g|i\.e)$/.test(means.slice(0, found.index)) && !/^ [a-z]/.test(means.slice(found.index + found[0].length))), first = cut ? means.slice(0, cut.index + cut[0].length) : means;
+        return first.length > 90 ? first.replace(/ \([^()]*\)/g, '') : first;
+      }
+      // the same poster with a brief meaning under each large word: cards as high as their text needs, on as few pages as readable text allows; gives one drawing for each page
+      function defined(K, title, hero, rows, tone, style, most) {
+        const inks = bright(tone), tall = 52, top = TOP + tall + 6, room = LOW - 4 - top, gap = 2.2, list = [...rows].sort((one, two) => byLetter(one[0], two[0])), tries = [];
+        const flow = (some, limit) => { const out = []; let used = limit; some.forEach(one => { if (!out.length || used + one.high > limit + 0.01) { out.push([]); used = 0; } out[out.length - 1].push(one); used += one.high + gap; }); return out; };
+        const fill = style === 1 ? DARK : '#fff', told = (means, x, y, width, size) => text(K, means, x, y, width, size, { ink: fill, weight: 600, lead: 1.16, anchor: 'middle' });
+        [2, 3].filter(columns => columns <= (most || 3)).forEach(columns => {
+          const wide = (WIDE - 10 - (columns - 1) * 3.4) / columns, width = wide - (style === 2 ? 10 : 6);
+          for (let size = 5.2; size > 2.95; size -= 0.15) {
+            const big = size * 2.05, cards = list.map(([word, , means]) => {
+              const whole = fit(word, big, width), parts = whole < big * 0.62 ? halves(word) : null, half = parts && Math.min(big * 0.8, ...parts.map(part => fit(part, big, width))), lines = parts && half > whole * 1.15 ? parts : [word], letter = lines.length > 1 ? half : whole;
+              return { lines, letter, means: brief(means), high: 1.5 + lines.length * letter * 1.02 + size * 0.25 + told(brief(means), 0, 0, width, size).tall + 1.3 };
+            });
+            tries.push({ columns, wide, width, size, cards, many: Math.ceil(flow(cards, room).length / columns) });
+          }
+        });
+        const { columns, wide, width, size, cards, many } = tries.reduce((best, one) => (one.many < best.many || (one.many === best.many && one.size > best.size + 0.01) ? one : best)), sum = cards.reduce((all, one) => all + one.high + gap, 0), pages = [];
+        let limit = Math.min(room, sum / many / columns), stacks = flow(cards, limit); while (stacks.length > many * columns && limit < room) { limit = Math.min(room, limit + 1); stacks = flow(cards, limit); }
+        for (let from = 0; from < stacks.length; from += columns) {
+          let out = rect(LEFT, TOP, WIDE, LOW - TOP, tone.paper, 4) + heading(title, hero, tone, tall);
+          stacks.slice(from, from + columns).forEach((some, column) => {
+            const spare = some.length > 1 ? Math.min(6, (room - some.reduce((all, one) => all + one.high, 0)) / (some.length - 1)) : gap; let y = top;
+            some.forEach(({ lines, letter, means, high }, at) => {
+              const x = LEFT + 5 + column * (wide + 3.4), middle = x + wide / 2, ink = inks[(at + column * 3) % inks.length];
+              out += style === 1 ? rect(x + 0.8, y + 0.9, wide, high, ink, 3) + rect(x, y, wide, high, '#fff', 3, ink, 0.7) : style === 2 ? shape(`M${num(x)} ${num(y)}H${num(x + wide)}l-2.6 ${num(high / 2)}l2.6 ${num(high / 2)}H${num(x)}l2.6 ${num(-high / 2)}Z`, ink) : rect(x, y, wide, high, ink, Math.min(5, high / 2));
+              lines.forEach((one, turn) => { out += letters(one, middle, y + 1.5 + turn * letter * 1.02 + letter * 0.8, letter, mono ? DARK : style === 1 ? ink : '#fff', { anchor: 'middle' }); });
+              out += told(means, middle, y + 1.5 + lines.length * letter * 1.02 + size * 1.05, width, size).body; y += high + spare;
+            });
+          });
+          pages.push(out);
+        }
+        return pages;
+      }
       // the same words with what they mean, on ribbons as high as their text needs; gives one drawing for each page
       function meanings(K, title, hero, rows, tone) {
         const inks = bright(tone), tall = 34, top = TOP + tall + 6, room = LOW - 4 - top, wide = (WIDE - 14) / 2, width = wide - 21, gap = 2.4, pages = [];
@@ -345,6 +382,6 @@
       };
       // black and white is a way to draw, not a set of colours: WORDART.drawn(true, () => WORDART.hundred(…))
       const drawn = (plain, work) => { mono = plain; try { return work(); } finally { mono = false; } };
-      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, meanings, wordparts, drawn, byLetter, TONES, HERO };
+      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, defined, brief, meanings, wordparts, drawn, byLetter, TONES, HERO };
     })();
     // i18n-skip-end

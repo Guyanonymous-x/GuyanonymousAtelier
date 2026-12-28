@@ -150,14 +150,14 @@
         REF11.make(at < 79 ? 1570 + at : 1743 + at, 'poster-' + id,   // (1649 to 1668 are the word parts)
           `${title} (Poster)`, adult ? 'A poster with words of this collection, large and colourful, and pages that say what they mean. It is meant for home, not for the classroom. In colour, or black and white to colour in.' : 'A poster with words of this collection, large and colourful, and pages that say what they mean. Choose how many words, for which grades, and other words with another number. In colour, or black and white to colour in.',
           Object.assign({ group: adult ? 'postersHome' : 'posters' + shelf }, about, adult ? { tags: '', grades: '1012' } : {}), [['poster', 'The poster'], ['means', 'What the words mean']],
-          [pSel('many', 'How many words', '40', MANY), pSel('grade', 'Words for', 'all', UP_TO), pNum('version', 'Other words (another number)', 1, 1, 99, 1), look()],
+          [pSel('many', 'How many words', '40', MANY), pSel('grade', 'Words for', 'all', UP_TO), pNum('version', 'Other words (another number)', 1, 1, 99, 1), pBool('under', 'A brief meaning under each word (about 20 words to a page)', false), look()],
           (K, get) => {
             const to = get('grade') === 'all' ? 12 : +get('grade'), ready = list.filter(row => row[6] <= to), short = get('many') === 'all' || id === 'very-long-words' ? ready : ready.filter(row => row[0].split(/[ -]/).every(part => part.length < 15)), fit = short.length ? short : ready, most = get('many') === 'all' ? fit.length : Math.min(+get('many'), fit.length), kit = ownKit(K), plain = get('look') === 'plain', names = [first, second];
             if (!fit.length) return { poster: ['', ['note', TX('The words of this collection start at grade {1}. Choose a higher grade.', Math.min(...list.map(row => row[6])))]] };
             // from easy to hard in even steps, so that a poster has some of each
             const steps = fit.length / most, words = Array.from({ length: most }, (_, turn) => fit[(Math.floor(turn * steps) + get('version') - 1) % fit.length]), some = [...new Set(words)];
             return {
-              poster: pages('', [() => WORDART.drawn(plain, () => WORDART.collection(kit, names, hero, some.map(row => row[0]), tone, at % 3, id === 'very-long-words' && some.length < 60 || some.length <= 20 ? 2 : id === 'dinosaurs' && some.length < 60 ? 3 : 5))]),
+              poster: get('under') ? pages('', WORDART.drawn(plain, () => WORDART.defined(kit, names, hero, some.map(row => [row[0], row[6], row[3]]), tone, at % 3, id === 'very-long-words' ? 2 : 3)).map(body => () => body)) : pages('', [() => WORDART.drawn(plain, () => WORDART.collection(kit, names, hero, some.map(row => row[0]), tone, at % 3, id === 'very-long-words' && some.length < 60 || some.length <= 20 ? 2 : id === 'dinosaurs' && some.length < 60 ? 3 : 5))]),
               means: get('means') && pages('', WORDART.drawn(plain, () => WORDART.meanings(kit, names, hero, some.map(row => [row[0], row[6], row[3]]), tone)).map(body => () => body))
             };
           });
