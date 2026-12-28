@@ -10,7 +10,7 @@
      * Blocks:
      *   ['p', words] ['small', words] ['h', words] ['note', words] ['warn', words] ['gap', mm] ['page'] ['rule']
      *   ['dots', [words, …], columns] ['steps', [words, …]] ['ticks', [words, …], columns]
-     *   ['table', [heading, …] or null, [share, …], [[cell, …], …], { bold, shade, size, links: [address of each row], linkAt: [columns that are links on the web page] }]
+     *   ['table', [heading, …] or null, [share, …], [[cell, …], …], { bold, shade, size, high: least height of a row on paper in mm (to write in), links: [address of each row], linkAt: [columns that are links on the web page] }]
      *   ['cards', columns, [[title, words or [words, …], picture?], …]]
      *   ['pics', columns, height, [[picture, name, words?], …]]
      *   ['fields', columns, [label, …]]  ['lines', how many, label?]  ['draw', height, picture]
@@ -70,7 +70,7 @@
           else if (kind === 'table') {
             const heads = one, shares = two, rows = three, o = four || {}, z = o.size ? size * o.size : size, total = shares.reduce((t, v) => t + v, 0), at = [LEFT]; shares.forEach(v => at.push(at[at.length - 1] + WIDE * v / total));
             const rowOf = (cells, head, shade, address) => {
-              const parts = cells.map((c, i) => stack(c, at[i] + 1.9, at[i + 1] - at[i] - 3.8, { size: z, weight: head || (o.bold !== false && !i) ? 700 : 400 })), tall = Math.max(...parts.map(p => p.tall)) + z * 0.72;
+              const parts = cells.map((c, i) => stack(c, at[i] + 1.9, at[i + 1] - at[i] - 3.8, { size: z, weight: head || (o.bold !== false && !i) ? 700 : 400 })), tall = Math.max(!head && o.high || 0, Math.max(...parts.map(p => p.tall)) + z * 0.72);
               return { tall, draw: y => (head || shade ? `<rect x="${num(LEFT)}" y="${num(y)}" width="${num(WIDE)}" height="${num(tall)}" fill="${head ? PALE : '#f7f8fb'}"/>` : '') + parts.map(p => p.draw(y + z * 0.3)).join('') + linkArea(address, LEFT, y, WIDE, tall) + at.map(x => line(x, y, x, y + tall, 0.3)).join('') + line(LEFT, y, RIGHT, y, 0.3) + line(LEFT, y + tall, RIGHT, y + tall, 0.3) };
             };
             const top = heads ? rowOf(heads, true) : null; if (top) add(top.tall, top.draw, { keep: true });

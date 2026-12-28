@@ -9,6 +9,13 @@
 - A poster for 77 of the word collections (1570 to 1648), from the kitchen and the hockey rink to space and dinosaurs: 20, 40, 80 or all of the words, large and colourful, for the grades you choose, and pages that say what they mean. Another number gives other words. The posters about drinks and parties, Canadian insults, and weddings are only in Words, not in School.
 - Every one of them can also be printed in black and white, with large open letters and pictures to colour in.
 
+## New: word parts, step by step
+- Nine lessons on the pieces that words are made of: prefixes, suffixes, and Greek and Latin roots, from Kindergarten to grade 12 (1650 to 1658). They are in School and in Words. The lessons are in English.
+- 98 word parts, each with what it means, where it comes from and four words it opens up: *tele-* is far and *-scope* is look, so a telescope looks far. Up to grade 4, the order follows the Ontario Language Foundations Continuum. After that the grades are our own guide.
+- Each lesson has new words to work out like a detective, pieces to cut out and join, look-alikes (an uncle has no un- in it, and a dragon has no angles), a practice page and answers. On screen a lesson is a normal web page that you can type in.
+- A poster for each lesson, with the word part lit up in every word (1660 to 1668), in colour or to colour in.
+- The dictionary can now show all the words with one word part, such as *-graph* or *geo-*. Look-alikes were taken out by hand. You can also type *-graph* or *tele-* in the box.
+
 ## Better
 - One overused word on each sheet. The long lists for "said" and "walked", and for "big", "small", "good", "nice" and "went", are now seven lists: "More Words for “Said”" (1306, in school 1183), “Walked” (1375, 1252), “Big” (1330, 1207), “Small” (1376, 1253), “Good” (1377, 1254), “Nice” (1378, 1255) and “Went” (1379, 1256). No word is lost. Each list and its poster now show each other.
 - In Words, the posters come first now, in a group of their own: describing words, feelings, doing words, talking and joining, and English idioms. They are still in School too.

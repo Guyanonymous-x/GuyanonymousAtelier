@@ -249,7 +249,7 @@
       // ---- a word collection: the words of one subject, large and colourful, under a title with a picture ----
       const bright = tone => ['#c8371f', '#0b7a75', '#7a3fa0', '#b85500', '#0c5f9e', '#2f7a34', '#b0316f'].filter(one => one !== tone.ground);
       function heading(title, hero, tone, tall) {
-        const big = tall > 40, room = big ? 114 : 140, most = big ? 24.5 : 10.6;
+        const big = tall > 40, room = big ? 114 : 140, most = big ? Math.min(24.5, tall * 0.41) : 10.6;
         let out = shape(`M${LEFT} ${TOP + tall - 5}V${TOP + 4}q0 -4 4 -4H${RIGHT - 4}q4 0 4 4V${TOP + tall - 9}Q${MID + 40} ${TOP + tall + 9} ${MID} ${TOP + tall - 3}T${LEFT} ${TOP + tall - 5}Z`, tone.ground);
         if (big) out += disc(RIGHT - 28, TOP + tall / 2 - 2, 23.4, '#fff') + (mono ? '' : disc(RIGHT - 28, TOP + tall / 2 - 2, 20.6, tone.sky)) + disc(RIGHT - 5.4, TOP + 6.4, 1.8, tone.pop) + disc(RIGHT - 50, TOP + 5.6, 1.3, tone.pop) + place(RIGHT - 28, TOP + tall / 2 - 2, (HEROES[hero] || HEROES.star)(), 1.28, 4);
         else out += disc(RIGHT - 15, TOP + tall / 2 - 1.6, 11, '#fff') + place(RIGHT - 15, TOP + tall / 2 - 1.6, (HEROES[hero] || HEROES.star)(), 0.62, 4);
@@ -304,6 +304,30 @@
         return pages;
       }
       // the colours: six sets for the posters of single words, taken in turn
+      // the parts of words: a card for each part, with its meaning and words in which the part is lit up
+      function wordparts(K, title, hero, parts, tone) {
+        const inks = bright(tone), tall = 48, top = TOP + tall + 6, columns = parts.length > 7 ? 2 : 1, rows = Math.ceil(parts.length / columns), gap = 2.8, high = (LOW - 4 - top - gap * (rows - 1)) / rows, wide = (WIDE - 10 - (columns - 1) * 3.4) / columns;
+        let out = rect(LEFT, TOP, WIDE, LOW - TOP, tone.paper, 4) + heading(title, hero, tone, tall);
+        parts.forEach(([part, means, , , family], at) => {
+          const alone = columns === 2 && at === parts.length - 1 && parts.length % 2, across = alone ? WIDE - 10 : wide, x = LEFT + 5 + (at % columns) * (wide + 3.4), y = top + Math.floor(at / columns) * (high + gap), ink = inks[at % inks.length], side = columns === 1 ? 50 : 31, forms = WORDPART_FORMS(part), broad = columns === 1 || alone;
+          // the part itself, on its own colour
+          out += rect(x, y, across, high, '#fff', 3, ink, 0.8) + shape(`M${num(x + 3)} ${num(y)}H${num(x + side)}V${num(y + high)}H${num(x + 3)}a3 3 0 0 1 -3 -3V${num(y + 3)}a3 3 0 0 1 3 -3Z`, ink);
+          const names = part.includes(', ') ? part.split(', ') : part === 'word + word' ? ['word', '+ word'] : [part], down = names.length > 2 ? 2 : 1, stacks = Math.ceil(names.length / down), size = Math.min(columns === 1 ? 15 : 11.5, (high - 4) / stacks * 0.82, ...names.map(one => fit(one, 20, (side - 5) / down - (down - 1) * 1.5)));
+          names.forEach((one, spot) => { out += letters(one, x + side * ((spot % down) + 0.5) / down, y + high / 2 + size * 0.34 + (Math.floor(spot / down) - (stacks - 1) / 2) * size * 1.12, size, mono ? DARK : '#fff', { anchor: 'middle' }); });
+          // what it means, and the words
+          const left = x + side + 3.4, room = across - side - 6.4, sayAt = size => text(K, means, left, y + 1.6 + size, room, size, { weight: 700, lead: 1.12, ink: DARK });
+          let saying = Math.min(5.6, high * 0.2), told = sayAt(saying); while (told.rows > (high > 28 ? 2 : 1) && saying > (high > 28 ? 3.3 : 3.9)) { saying -= 0.1; told = sayAt(saying); }
+          const shown = family.slice(0, broad ? 4 : 3), beside = broad ? 2 : 1, lots = Math.ceil(shown.length / beside), from = y + 2.4 + told.tall, step = (y + high - 1.6 - from) / lots, cell = room / beside, letter = Math.min(8.6, step * 0.86, ...shown.map(([word]) => fit(word, 12, cell - 2)));
+          out += told.body;
+          shown.forEach(([word], spot) => {
+            const low = word.toLowerCase(), form = forms.find(one => low.includes(one)) || '', place = part.startsWith('-') ? low.lastIndexOf(form) : low.indexOf(form); let here = left + (spot % beside) * cell; const base = from + (Math.floor(spot / beside) + 0.5) * step + letter * 0.34;
+            [[word.slice(0, place), DARK], [word.slice(place, place + form.length), ink], [word.slice(place + form.length), DARK]].forEach(([piece, fill], turn) => {
+              if (!piece) return; const full = wideOf(piece, letter); out += letters(piece, here, base, letter, mono ? DARK : fill); if (turn === 1) out += shape(`M${num(here)} ${num(base + letter * 0.2)}h${num(full)}`, 'none', ink, 0.7); here += full;
+            });
+          });
+        });
+        return out;
+      }
       const inks = ['#c8371f', '#0b7a75', '#7a3fa0', '#a65a00', '#1f7a3d'];
       const WORDTONES = [
         { ground: '#e2452d', deep: '#8f1f12', pop: '#ffd23f', paper: '#fff7ea', sky: '#9fdcf0', hill: '#5fb562', word: '#d13a23', pair: [2, 1], inks },
@@ -321,6 +345,6 @@
       };
       // black and white is a way to draw, not a set of colours: WORDART.drawn(true, () => WORDART.hundred(…))
       const drawn = (plain, work) => { mono = plain; try { return work(); } finally { mono = false; } };
-      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, meanings, drawn, byLetter, TONES, HERO };
+      return { hundred, friendly, phrases, quilt, alphabet, glossary, collection, meanings, wordparts, drawn, byLetter, TONES, HERO };
     })();
     // i18n-skip-end

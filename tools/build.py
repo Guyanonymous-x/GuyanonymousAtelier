@@ -110,7 +110,7 @@ JS_ORDER = [
     'mod-ref-tracks.js', 'mod-ref-night-sky.js',
     'mod-ref-identity-told.js', 'mod-ref-safe-classroom.js', 'mod-ref-no-approval.js', 'mod-ref-student-help-now.js', 'mod-ref-identity-links.js', 'mod-ref-sogi-links.js',  # V11.3: student identity
     'mod-punct-marks.js', 'mod-punct-ends.js', 'mod-punct-commas.js', 'mod-punct-oxford.js', 'mod-punct-apostrophe.js', 'mod-punct-quotes.js', 'mod-punct-colons.js', 'mod-punct-dashes.js', 'mod-punct-brackets.js', 'mod-punct-voice.js', 'mod-punct-rare.js', 'mod-punct-gone.js', 'mod-punct-modern.js',
-    'mod-wordbook.js', 'saywell.js', 'mod-saywell.js', 'idioms.js', 'mod-idioms.js', 'lettering.js', 'wordposters.js', 'bigwords.js', 'mod-wordposters.js',  # words: collections and dictionary  # punctuation, step by step
+    'wordparts.js', 'mod-wordbook.js', 'saywell.js', 'mod-saywell.js', 'idioms.js', 'mod-idioms.js', 'lettering.js', 'wordposters.js', 'bigwords.js', 'mod-wordposters.js', 'mod-wordparts.js',  # words: collections and dictionary  # punctuation, step by step
     'export.js',
     'make.js',  # V11: the drawing as lines, faces and offsets in mm, for everything that is made from it
     'make-ui.js', 'make-tile.js',  # V11: the dialog Make real things and its tabs

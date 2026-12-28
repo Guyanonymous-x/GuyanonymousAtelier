@@ -30,6 +30,12 @@
           ['Other languages', 'work', '454 494 495 496 1015 1020'],
           ['Pictures, boards and new learners', 'make', '933 947 967 976 984'],
         ]],
+        // Dave, 27 December 2026: lessons on prefixes and suffixes "by grade level"
+        ['wordparts', 'Word parts, step by step: prefixes, suffixes and roots', [
+          ['Lessons, Kindergarten to grade 12', 'work', REF11.items('wordParts')],
+          ['Posters of the word parts', 'chart', REF11.items('partPosters')],
+          ['All the common parts on one sheet', 'chart', '+1131'],
+        ]],
         ['words', 'Words, K to 12: collections and dictionary', [
           ['A dictionary, A to Z (K to 12)', 'guide', REF11.items('wordsDictionary')],
           ['Lost and old words (K to 12)', 'guide', REF11.items('wordsE')],
@@ -162,6 +168,10 @@
           ['Posters: patterns and drawing', 'chart', (REF11.items('postersI') || '').replace(/\d+/g, '+$&')],
           ['Posters for home, not for the classroom', 'chart', REF11.items('postersHome')],
         ].filter(([, , items]) => items)],
+        ['partsofwords', 'Word parts: prefixes, suffixes and roots', [
+          ['Word part lessons, by grade', 'work', REF11.items('wordParts').replace(/\d+/g, '+$&')],
+          ['Posters: word parts', 'chart', REF11.items('partPosters').replace(/\d+/g, '+$&')],
+        ]],
         ['allwords', 'Dictionary and word collections', [
           ['A dictionary, A to Z', 'guide', REF11.items('fullDictionary')],
           ['Lost and old words', 'guide', REF11.items('fullE')],
