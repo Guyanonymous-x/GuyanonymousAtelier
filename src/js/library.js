@@ -17,7 +17,8 @@
           ['Cut-out counters, blocks and spinners', 'make', '413 425 428'],
           ['Science and technology', 'work', '34 35 37 39 40 205 206 207 208 209 210 352 356 375 461 462 463 468 469 470 471 938 952 963 1006 1008 1030'],
           ['Coding and computers', 'work', '921 925 960 965 980 999'],
-        ]],
+          ['Science experiments, step by step', 'work', REF11.items('science')],
+        ].filter(([, , items]) => items)],
         ['reading', 'Reading, writing & languages', [
           ['Handwriting and tracing', 'work', '51 156 157 158 159 161 268 270 271 272 327 920'],
           ['Alphabet and desk strips', 'chart', '324 326 904 308'],
@@ -202,13 +203,23 @@
         ['music', 'Music', [
           ['Staff, tab and chord paper', 'blank', '77 78 79 80 81 82 83 84 85 86 87 224 225 226 228'],
           ['Charts, rhythm and practice', 'chart', '227 229 472 945 958 973 978 983 995 997'],
-        ]],
+          ['Songs to play', 'work', TEMPLATES.filter(one => one.id === 'songs').map(one => one.n).join(' ')],
+        ].filter(([, , items]) => items)],
         ['home', 'Home & planning', [
           ['Calendars, goals and lists', 'form', '127 128 129 130 131 132 133 134 135 260 262 917'],
           ['Food and fitness', 'form', '137 259 465 466 467 929 935 953 986 996 1026'],
           ['Work and careers', 'work', '928 936 959 971 982 993 1022 1023'],
           ['House and garden', 'form', '120 121 122 250 251 252 253 955'],
         ]],
+        ...[
+          ['cooking', 'Cooking', [['Cooking, step by step', 'guide', 'cooking']]],
+          ['trips', 'Trips and camping', [['Planning a trip', 'form', 'trips'], ['Games and hunts for the way', 'game', 'tripGames']]],
+          ['parties', 'Parties', [['Planning a party', 'form', 'parties'], ['Party games and things to make', 'make', 'partyMake']]],
+          ['pets', 'Pets', [['Looking after a pet', 'guide', 'pets'], ['Pet records and notes', 'form', 'petForms']]],
+          ['living', 'On your own', [['A first home of your own', 'guide', 'own'], ['Moving, bills and records', 'form', 'ownForms']]],
+          ['arriving', 'New to Canada', [['How everyday things work', 'guide', 'canada'], ['Forms and words to practise', 'work', 'canadaWork']]],
+          ['older', 'For older adults', [['Large-print puzzles and pastimes', 'game', 'olderPlay'], ['About me, memories and daily life', 'form', 'older']]],
+        ].map(([id, name, groups]) => [id, name, groups.map(([group, kind, items]) => [group, kind, REF11.items(items)]).filter(([, , items]) => items)]).filter(([, , groups]) => groups.length),
         ['games', 'Games & puzzles', [
           ['Board, dice and pencil games', 'game', '138 139 140 141 263 264 265 267 279 258 124 1017 1031'],
           ['Puzzles', 'game', '142 143 403 510 511 916 985 1027'],
