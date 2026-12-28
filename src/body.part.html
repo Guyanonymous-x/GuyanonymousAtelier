@@ -1,12 +1,12 @@
 <body class="h-screen w-screen flex flex-col overflow-hidden">
 
   <!-- TOP BRASS HEADER BAR -->
-  <header class="wood-panel border-b px-4 py-2 flex flex-wrap items-center justify-between gap-2 relative z-30 shrink-0 pointer-events-auto">
+  <header id="top-bar" class="wood-panel border-b px-4 py-2 flex flex-wrap items-center justify-between gap-2 relative z-30 shrink-0 pointer-events-auto">
     <div class="flex items-center gap-3">
       <button id="toggle-catalog-btn" class="lg:hidden brass-btn px-2.5 py-1.5 rounded text-xs font-mono-tech" title="Show or hide the library list">
         ☰ Library
       </button>
-      <div class="w-8 h-8 rounded-full border border-amber-400/60 flex items-center justify-center bg-amber-950/60 shadow-inner">
+      <div class="app-mark w-8 h-8 rounded-full border border-amber-400/60 flex items-center justify-center bg-amber-950/60 shadow-inner">
         <svg class="w-5 h-5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
           <circle cx="12" cy="12" r="9"/>
           <polygon points="12,3 19.8,16.5 4.2,16.5"/>
@@ -14,7 +14,7 @@
           <circle cx="12" cy="12" r="2.2"/>
         </svg>
       </div>
-      <div>
+      <div class="app-name">
         <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
           GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v11.8</span>
         </h1>
@@ -26,8 +26,8 @@
 
     <!-- V8: the door in force (the button brings back the home page with the four doors) and the Favourites menu -->
     <div class="top-tools">
-      <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the buttons for saving, colouring, making and undoing, and the language">
-        <span aria-hidden="true">🛠</span> <span>Tools</span>
+      <button id="tools-btn" type="button" class="brass-btn door-btn" aria-expanded="false" aria-controls="tool-row" title="Show or hide the shelves, your favourites, and the buttons for saving, making and the language">
+        <span aria-hidden="true">🛠</span> <span>Menu</span>
       </button>
       <button id="store-btn" type="button" class="brass-btn door-btn" title="What the app keeps, saving to a folder, and clearing">
         <span aria-hidden="true">🗄</span> <span>Stored here</span>
@@ -57,7 +57,7 @@
     </div>
 
     <!-- V10: THE FOUR SHELVES OF THE LIBRARY -->
-    <div class="flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
+    <div class="shelf-row flex flex-wrap items-center gap-1 bg-stone-950/70 p-1 rounded-lg border border-amber-500/30">
       <button data-shelf="school" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech flex items-center gap-1" title="Maths, reading, languages, maps, history and the classroom (key 1)">
         <span aria-hidden="true">🎒</span> <span>School</span>
       </button>
@@ -154,7 +154,7 @@
 
       <!-- TOP FLOATING HUD: BRASS CALIPER RATIO, METRIC SCALE & SUB-MODE TOOLBAR -->
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2 px-1 z-10">
-        <div class="wood-panel border rounded-lg px-3 py-1.5 flex flex-wrap items-center gap-3 text-xs font-mono-tech">
+        <div class="hud-info wood-panel border rounded-lg px-3 py-1.5 flex flex-wrap items-center gap-3 text-xs font-mono-tech">
           <div class="flex items-center gap-1.5">
             <span id="hud-l1" class="text-amber-400">Scale:</span>
             <span id="hud-radius" class="text-amber-100 font-semibold">45.0 mm (4.5 cm)</span>

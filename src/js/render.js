@@ -192,7 +192,7 @@
         setText('hud-angle', `${state.perspective.tiltDeg.toFixed(1)}°`);
         setText('hud-ratio', lesson.ratioText);
         setText('hud-symmetry', lesson.tag);
-        setText('step-badge', `${lesson.tag} • STEP ${state.perspective.stepIndex + 1} OF ${lesson.steps.length}`);
+        setText('step-badge', TX('{1} • STEP {2} OF {3}', TX(lesson.tag), state.perspective.stepIndex + 1, lesson.steps.length));
         setText('step-title', step.title);
         setText('step-desc', step.desc);
         if (fbEl) fbEl.classList.add('hidden');
@@ -241,7 +241,7 @@
         setText('hud-ratio', pat.ratioText);
       }
       setText('hud-symmetry', `${activeFold}-Fold`);
-      setText('step-badge', `PLATE ${pat.plate} • STEP ${state.currentStep + 1} OF ${steps.length}`);
+      setText('step-badge', TX('PLATE {1} • STEP {2} OF {3}', pat.plate, state.currentStep + 1, steps.length));
       setText('step-title', step.title);
       setText('step-desc', step.desc);
       setText('nfold-val', String(activeFold));

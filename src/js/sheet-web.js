@@ -102,10 +102,13 @@
       }
       const P = getPaperParams(tpl), key = [sheet.id, I18N.menu, I18N.cur, JSON.stringify(P)].join('|');
       page.hidden = false; page.style.setProperty('--zoom', Math.max(0.3, Math.min(6, state.paper.zoom))); page.style.fontSize = 16 * Math.max(0.6, Math.min(3, state.paper.zoom)) + 'px';
-      if (key === sheetWebKey) return;
+      if (key === sheetWebKey) { SHEET_DRAW.paint(); return; }
       if (sheetWebKey.split('|')[0] !== sheet.id) page.scrollTop = 0; sheetWebKey = key;
       const article = page.querySelector('article'); page.classList.toggle('sw-paged', !!sheet.pages);
       if (sheet.pages) article.replaceChildren(...SHEET_PAGES.build(tpl, P, () => { const note = document.createElement('div'), [, head, rest] = TX(BEFORE_TYPING).split('**'), bold = document.createElement('b'); note.className = 'sw-note sw-warn sw-typing'; bold.textContent = head; note.append(bold, rest); return note; }));
       else article.replaceChildren(...I18N.withNumbers(MODEL10.numbers, () => sheetWebBuild(sheet, P))); // numbers as on the printed sheet (section 303.1)
+      // on a phone the note about typing begins with its first lines, and a button opens the rest
+      if (onPhone()) article.querySelectorAll('.sw-typing').forEach(note => { const text = document.createElement('div'), more = document.createElement('button'); text.className = 'sw-brief'; text.append(...note.childNodes); more.type = 'button'; more.className = 'sw-jump'; more.textContent = TX('Read all of it'); more.addEventListener('click', () => { text.classList.remove('sw-brief'); more.remove(); }); note.append(text, more); });
       page.querySelector('.sw-bar')?.remove(); page.prepend(SHEET_BAR.build(tpl, article, !!sheet.pages, !!article.querySelector('.sw-spot, .sw-typing')));
+      if (sheet.pages) SHEET_DRAW.start(page, tpl, article); else SHEET_DRAW.stop(page);
     }

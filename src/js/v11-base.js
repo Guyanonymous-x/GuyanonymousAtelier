@@ -182,16 +182,33 @@
       });
     }
     function v11Mode() {
+      if (document.body && document.body.classList) document.body.classList.toggle('on-sheet', state.mode === 'paper');
       FX.buttons.forEach(def => { const b = document.getElementById(def.id); if (b) b.classList.toggle('hidden', !(def.modes || FX.modes).includes(state.mode)); });
       const box = document.getElementById('fx-panel'); if (box) box.classList.toggle('hidden', !FX.modes.includes(state.mode));
       if (canvas && canvas.style) canvas.style.touchAction = '';
     }
-    // On a phone the row of tools opens with "Tools", and shuts again when a tool is chosen (undo and redo leave it open)
-    function v11ToolRow() {
-      const open = document.getElementById('tools-btn'), row = document.getElementById('tool-row');
-      if (!open || !row || !document.body || !document.body.classList) return;
-      const show = on => { document.body.classList.toggle('tools-open', on); open.setAttribute('aria-expanded', String(on)); open.classList.toggle('active', on); };
-      open.addEventListener('click', () => show(!document.body.classList.contains('tools-open')));
-      row.addEventListener('click', e => { const b = e.target && e.target.closest && e.target.closest('button'); if (b && b.id !== 'btn-xpl-undo' && b.id !== 'btn-xpl-redo') show(false); });
+    // V11.8: on a phone, upright or on its side, the top is one row: Library, Settings and Menu. The menu opens over the page and shuts again when something in it is chosen.
+    const onPhone = () => !!(document.body && document.body.classList && document.body.classList.contains('phone'));
+    function v11Phone() {
+      if (!document.body || !document.body.classList || !window.matchMedia) return;
+      // i18n-skip-start
+      const small = window.matchMedia('(max-width: 767.98px), (max-width: 1100px) and (max-height: 480px)');
+      // i18n-skip-end
+      const set = () => document.body.classList.toggle('phone', small.matches);
+      set(); if (small.addEventListener) small.addEventListener('change', () => { set(); setTimeout(() => window.dispatchEvent(new Event('resize')), 60); });
     }
-    function v11Start() { v11Buttons(); v11ToolRow(); fxPanel(); toolsPointer(); v11Mode(); }
+    function v11ToolRow() {
+      const open = document.getElementById('tools-btn'), bar = document.getElementById('top-bar');
+      if (!open || !bar || !document.body || !document.body.classList) return;
+      const isOpen = () => document.body.classList.contains('tools-open'), show = on => { document.body.classList.toggle('tools-open', on); open.setAttribute('aria-expanded', String(on)); open.classList.toggle('active', on); };
+      const favOpen = () => { const menu = document.getElementById('fav-menu'); return !!menu && !menu.classList.contains('hidden'); };
+      open.addEventListener('click', () => show(!isOpen()));
+      bar.addEventListener('click', event => {
+        const button = event.target && event.target.closest && event.target.closest('button'); if (!button || button === open || button.id === 'btn-xpl-undo' || button.id === 'btn-xpl-redo') return;
+        setTimeout(() => { if (!favOpen()) show(false); }, 0);
+      });
+      document.getElementById('lang-select')?.addEventListener('change', () => show(false));
+      document.addEventListener('keydown', event => { if (event.key === 'Escape' && isOpen() && onPhone() && !favOpen()) { show(false); open.focus(); } });
+      document.addEventListener('pointerdown', event => { if (isOpen() && onPhone() && !bar.contains(event.target)) show(false); });
+    }
+    function v11Start() { v11Phone(); v11Buttons(); v11ToolRow(); fxPanel(); toolsPointer(); v11Mode(); }

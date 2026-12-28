@@ -23,10 +23,14 @@ module.exports = ({ run, need, print }) => {
       const [W, H] = pageDims(P); for (let page = count; page < now; page++) paperRecordPage(tpl, P, page).rec.ops.forEach(op => { if (op.t === 'text' && (op.y > H - 4 || op.x + pdfTextWidth(op.str) * op.size / 1000 > W - 4)) out.long.push(name + ': off the page'); });
       delete REF11.typed[tpl.id]; if (pageCount(tpl, P) !== count || texts(tpl, P, at).length !== form) out.long.push(name + ': not gone again');
     }
+    // V11.8: what is drawn on a form is saved with it, comes back with it, and prints
+    { const tpl = all.find(one => one.n === 356), P = getPaperParams(tpl), count = () => paperRecordPage(tpl, P, 0).rec.ops.length, bare = count(), line = { 0: [{ t: 'pen', c: '#111111', w: 0.8, pts: [[20, 20], [60, 25], [90, 22]] }] };
+      putNotes(tpl.id, line); const inPrint = count() > bare, data = JSON.parse(JSON.stringify(FOLDER.pageData(tpl.id) || {})); putNotes(tpl.id, {}); const gone = count() === bare; FOLDER.takePage(data); out.drawn = inPrint && gone && !!data.drawn && count() > bare; putNotes(tpl.id, {}); delete REF11.typed[tpl.id]; }
     const tpl = all.find(one => one.n === 368), P = getPaperParams(tpl), page = SHEET_PAGES.blanksOf(tpl, P, 0); out.names = page.blanks.map(one => one.name).join('|'); out.text = SHEET_PAGES.plainText(page.ops, page, { [page.blanks.find(one => /name/.test(one.name)).key]: 'Maya', [page.blanks.find(one => one.kind === 'tick').key]: true }); return JSON.stringify(out);
   })()`));
   need('forms shown as they print: their blanks', got.faults.length === 0 && got.blanks > 500, got.faults.slice(0, 8).join('; '));
   need('an answer that is too long goes on to a page at the end', got.long.length === 0, [...new Set(got.long)].slice(0, 8).join('; '));
+  need('a drawing on a form is saved, comes back and prints', got.drawn);
   need('a blank is named after the words before it', /Student’s name/.test(got.names) && /Date/.test(got.names), got.names);
   need('the copied text holds what was typed', /Student’s name: Maya/.test(got.text) && /take part\. \[x\]/.test(got.text), got.text.slice(0, 500));
   print(`Forms as web pages: ${got.all} sheets, ${got.sheets} looked at, ${got.blanks} blanks typed in, drawn and emptied`);

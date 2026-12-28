@@ -206,8 +206,9 @@
       const page = document.getElementById('lib-page'); if (!page || !LIB_UI.open) return;
       page.innerHTML = '';
       const head = libEl('div', 'lib-page-head'), titles = libEl('div', '');
-      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search at the left, or choose tags. The search finds everything from anywhere.'));
-      head.appendChild(titles);
+      titles.append(libEl('h2', '', 'The library'), libEl('p', '', 'Pick a shelf, a section or a group, search, or choose tags. The search finds everything from anywhere.'));
+      const seek = libEl('button', 'brass-btn lib-back lib-seek', 'Search'); seek.addEventListener('click', () => { document.getElementById('catalog-sidebar')?.classList.remove('-translate-x-full'); document.getElementById('lib-search')?.focus(); });
+      titles.append(seek); head.appendChild(titles);
       if (LIB_UI.opened) {
         const it = libCurrent(), b = libEl('button', 'brass-btn lib-back'); b.title = 'Close the library and go back to the page on screen';
         b.append(libEl('span', '', 'Back to the page'), document.createTextNode(' '), libEl('span', 'lib-back-name', it ? libNumber(it) : ''));

@@ -173,6 +173,42 @@
       return { has, build, drawTyped, more, drawMore, allText, marked, blanksOf, fit, plainText };
     })();
 
+    /* ----- V11.8: draw and sign on a form, with a finger, a pen or the mouse. The drawing is the page's own notes (notes.js), so it prints and goes into the PDF. ----- */
+    const SHEET_DRAW = (() => {
+      let host = null, tpl = null, boxes = [], turn = -1; const isOn = () => !!host && host.classList.contains('sw-draw');
+      const TOOLS = [['pen', '✎', 'Pen'], ['hl', '▬', 'Highlighter'], ['line', '╱', 'Line'], ['eraser', '⌫', 'Eraser']], SIZES = [['0', 'S', 'Thin'], ['1', 'M', 'Medium'], ['2', 'L', 'Thick']];
+      // one canvas for each page that has a drawing, or for every page while drawing
+      function paint(all) {
+        if (!host || !tpl) return; if (!all && turn === NOTES_TURN && boxes.every(box => !box.ink || box.ink.wide === box.clientWidth)) return; turn = NOTES_TURN; const [W] = pageDims(getPaperParams(tpl));
+        boxes.forEach(box => {
+          const items = NOTE_UI.show ? pageNotes(tpl.id, box.at) || [] : [], wide = box.clientWidth; if (!wide || !box.ink && !items.length && !isOn()) return;
+          if (!box.ink) { const layer = document.createElement('canvas'); layer.className = 'sw-ink'; layer.setAttribute('aria-hidden', 'true'); box.append(layer); box.ink = { layer, wide: 0 }; attachNotes(layer, () => ({ k: box.clientWidth / W, ox: 0, oy: 0 }), document, { id: tpl.id, page: box.at }); }
+          if (box.lastChild !== box.ink.layer) box.append(box.ink.layer); // the page itself was put in after its drawing
+          const dots = Math.min(3, window.devicePixelRatio || 1, 3200 / wide), layer = box.ink.layer; if (box.ink.wide !== wide) { layer.width = Math.round(wide * dots); layer.height = Math.round(box.clientHeight * dots); box.ink.wide = wide; }
+          const pen = layer.getContext('2d'); pen.setTransform(1, 0, 0, 1, 0, 0); pen.clearRect(0, 0, layer.width, layer.height); pen.scale(layer.width / W, layer.width / W); drawNoteItems(pen, items);
+        });
+      }
+      function tools() {
+        const bar = document.createElement('div'); bar.className = 'sw-pens'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', TX('Draw or sign'));
+        const make = (words, name, act, on) => { const go = document.createElement('button'); go.type = 'button'; go.className = 'sw-pen'; go.textContent = words; go.title = TX(name); go.setAttribute('aria-label', TX(name)); if (on !== undefined) go.setAttribute('aria-pressed', String(on)); go.addEventListener('click', () => { act(); show(); }); return go; };
+        const group = list => { const one = document.createElement('span'); one.className = 'sw-pen-group'; one.append(...list); return one; };
+        bar.append(group(TOOLS.map(([id, icon, name]) => make(icon, name, () => { NOTE_UI.tool = id; }, NOTE_UI.tool === id))),
+          group(NOTE_COLOURS.map(([hex, name], at) => { const go = make('', name, () => { NOTE_UI.colour = at; if (NOTE_UI.tool === 'eraser') NOTE_UI.tool = 'pen'; }, NOTE_UI.colour === at); go.style.background = hex; go.classList.add('sw-ink-dot'); return go; })),
+          group(SIZES.map(([at, words, name]) => make(words, name, () => { NOTE_UI.size = +at; }, NOTE_UI.size === +at))),
+          group([make('↶', 'Undo', notesUndo), make('↷', 'Redo', notesRedo), make('🗑', 'Clear all the drawing', () => { if (!hasNotes(tpl.id)) return; notesBefore(tpl.id, null); NOTES[tpl.id] = {}; notesChanged(); showToast('The drawing is gone. Undo brings it back.'); })]));
+        const tip = document.createElement('span'); tip.className = 'sw-pen-tip'; tip.textContent = TX('Use two fingers to move the page.'); bar.append(tip); return bar;
+      }
+      function show() {
+        if (!host) return; host.querySelector('.sw-pens')?.remove(); const go = host.querySelector('.sw-draw-go'); if (go) { go.setAttribute('aria-pressed', String(isOn())); go.textContent = TX(isOn() ? 'Done drawing' : 'Draw or sign'); }
+        if (isOn()) host.querySelector('.sw-bar').append(tools()); syncNotesBars();
+      }
+      function set(on) { host.classList.toggle('sw-draw', on); NOTE_UI.open = on; if (on) { NOTE_UI.show = true; if (!TOOLS.some(([id]) => id === NOTE_UI.tool)) NOTE_UI.tool = 'pen'; } show(); paint(true); }
+      const button = make => { const go = make('Draw or sign', () => set(!isOn())); go.classList.add('sw-draw-go'); go.setAttribute('aria-pressed', 'false'); return go; };
+      function start(page, sheet, article) { const was = host === page && tpl === sheet && isOn(); host = page; tpl = sheet; boxes = [...article.querySelectorAll('.sw-page:not(.sw-more)')]; host.classList.toggle('sw-draw', was); if (was) show(); paint(true); }
+      function stop(page) { page.classList.remove('sw-draw'); host = tpl = null; boxes = []; }
+      return { start, stop, paint, button, set, isOn };
+    })();
+
     /* ----- the bar above a web page: copy, save, open, PDF, and the page as it is drawn ----- */
     const SHEET_BAR = (() => {
       const drawn = new Set(); // sheets that the person wants to see as they are drawn, in this visit
@@ -202,7 +238,7 @@
       }
       function build(tpl, article, pages, blanks) {
         const bar = document.createElement('div'); bar.className = 'sw-bar'; bar.setAttribute('role', 'toolbar');
-        bar.append(make('Copy all the text', () => copy(pages ? SHEET_PAGES.allText() : webText(article))), ...(blanks ? [make('Save my filled-in form', () => saveForm(tpl)), make('Open a saved form', ask)] : []), make('Save as PDF, to keep or print', () => paperExportPDF('pdf')), make('Show the drawn page', () => { drawn.add(tpl.id); requestRedraw(); }));
+        bar.append(make('Copy all the text', () => copy(pages ? SHEET_PAGES.allText() : webText(article))), ...(blanks ? [make('Save my filled-in form', () => saveForm(tpl)), make('Open a saved form', ask)] : []), ...(pages ? [SHEET_DRAW.button(make)] : []), make('Save as PDF, to keep or print', () => paperExportPDF('pdf')), make('Show the drawn page', () => { drawn.add(tpl.id); requestRedraw(); }));
         return bar;
       }
       // on the drawn page: one button that leads back to the web page

@@ -75,7 +75,8 @@
         if (!Object.keys(NOTES[id]).length) delete NOTES[id];
       }
     }
-    function notesRedraw() { requestRedraw(); if (typeof screenDirty === 'function') screenDirty(); }
+    let NOTES_TURN = 0; // counts the changes, so that the forms on screen know when to draw their notes again
+    function notesRedraw() { NOTES_TURN++; requestRedraw(); if (typeof screenDirty === 'function') screenDirty(); }
     function notesChanged() { tidyNotes(); saveNotes(); notesRedraw(); syncNotesBars(); }
 
     /* ---------------- undo: each change keeps what was there before ---------------- */
@@ -275,17 +276,20 @@
 
     /* ---------------- the pointer: drawing on a canvas that shows the page ---------------- */
     // view() gives { k, ox, oy } of the page on that canvas, in CSS pixels from its top-left corner
-    function attachNotes(cv, view, doc) {
+    // form (V11.8): the canvas lies on one page of a form in the web view; { id, page } of that page. There a second finger moves the page, so the stroke of the first is taken back.
+    function attachNotes(cv, view, doc, form) {
       let act = null;
       const pagePt = e => { const r = cv.getBoundingClientRect(), v = view(); return v ? [(e.clientX - r.left - v.ox) / v.k, (e.clientY - r.top - v.oy) / v.k] : null; };
+      const takeBack = () => { if (!act) return; act = null; const was = noteUndo.pop(); if (was) noteRestore(was); notesChanged(); };
       const drawing = () => state.mode === 'paper' && NOTE_UI.open && NOTE_UI.tool !== 'move' && !NOTE_UI.space;
       cv.addEventListener('pointerdown', e => {
         if (!drawing() || e.button !== 0) return;
+        if (form && !e.isPrimary) { takeBack(); return; }
         const pt = pagePt(e); if (!pt) return;
         e.stopImmediatePropagation(); e.preventDefault();
         if (NOTE_UI.editing) { commitNoteText(); return; }
         try { cv.setPointerCapture(e.pointerId); } catch (err) { /* not a live pointer */ }
-        const k = curNoteKey(), tool = NOTE_UI.tool, col = NOTE_COLOURS[NOTE_UI.colour][0], sz = NOTE_UI.size;
+        const k = form || curNoteKey(), tool = NOTE_UI.tool, col = NOTE_COLOURS[NOTE_UI.colour][0], sz = NOTE_UI.size;
         if (tool === 'text') {
           const hit = textAt(pageNotes(k.id, k.page), pt[0], pt[1]);
           act = { tool, k, start: pt, hit, sx: e.clientX, sy: e.clientY, moved: false };
@@ -335,6 +339,7 @@
       }, true);
       const end = e => {
         if (!act) return;
+        if (form && e.type === 'pointercancel') { takeBack(); return; }
         e.stopImmediatePropagation();
         const a = act; act = null;
         if (a.tool === 'text') {

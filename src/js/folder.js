@@ -35,7 +35,8 @@
       // what a page has that is the person's own: settings that differ from the standard ones, and words in its blanks
       function pageData(id) {
         const tpl = tplOf(id), vals = state.paper.vals[id] || {}, usual = templateDefaults(tpl), typed = REF11.typed[id] || {}, own = Object.keys(vals).some(key => key in usual && JSON.stringify(vals[key]) !== JSON.stringify(usual[key]));
-        return own || Object.keys(typed).length ? { app: APP, page: id, vals, typed, lists: listsInVals({ [id]: vals }) } : null;
+        const drawn = hasNotes(id) && SHEET_PAGES.has(tpl) ? NOTES[id] : {}; // V11.8: what was drawn on a form goes with what was typed
+        return own || Object.keys(typed).length || Object.keys(drawn).length ? { app: APP, page: id, vals, typed, drawn, lists: listsInVals({ [id]: vals }) } : null;
       }
       function kindData(id) { const data = {}; storeKeys(localStorage).filter(keysOf(id)).forEach(key => { data[key] = localStorage.getItem(key); }); return Object.keys(data).length ? { app: APP, kind: id, data } : null; }
       const wanted = () => new Set([...picks.pages, ...(picks.sections.size ? [...new Set([...Object.keys(state.paper.vals), ...Object.keys(REF11.typed)])].filter(id => tplOf(id) && isPicked(id)) : [])]);
@@ -59,7 +60,7 @@
         const id = data && data.page; if (!tplOf(id) || !data.vals) return false;
         const whole = { state: { paper: { id, vals: { [id]: data.vals } } } }; upgradeSettings(whole); const vals = whole.state.paper.vals;
         if (data.lists) remapListsInVals(vals, data.lists);
-        state.paper.vals[id] = vals[id] || {}; REF11.typed[id] = {}; Object.entries(data.typed || {}).forEach(([key, value]) => { if (value === true || typeof value === 'string') REF11.type(id, key, value); }); last.set(pageFile(id), ''); return true;
+        state.paper.vals[id] = vals[id] || {}; REF11.typed[id] = {}; Object.entries(data.typed || {}).forEach(([key, value]) => { if (value === true || typeof value === 'string') REF11.type(id, key, value); }); if (data.drawn && JSON.stringify(cleanNotePages(data.drawn)) !== JSON.stringify(NOTES[id] || {})) putNotes(id, data.drawn); last.set(pageFile(id), ''); return true;
       }
       function takeKind(data) {
         const id = data && data.kind; if (!KINDS[id] || !data.data) return false;
