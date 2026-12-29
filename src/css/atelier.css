@@ -564,6 +564,9 @@
     /* V12.1: the Output button, its short menu and its window */
     .out-wrap { position: relative; flex: none; }
     .out-btn { display: inline-flex; align-items: center; gap: 8px; padding: 7px 18px; border-radius: 999px; border: 1px solid #8fdcb4; background: linear-gradient(180deg, #2f7d5b 0%, #1b5440 100%); color: #fff; font: 700 15px 'Segoe UI', system-ui, sans-serif; letter-spacing: 0.02em; cursor: pointer; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); white-space: nowrap; }
+    /* V12.2: a newer version is online */
+    .update-btn { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 5px 14px; border-radius: 6px; border: 1px solid #ffe9a8; background: linear-gradient(180deg, #f3c74f 0%, #cf9524 100%); color: #2a1a08; font: 700 13px 'Segoe UI', system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
+    .update-btn.hidden { display: none; } .update-btn:hover, .update-btn:focus-visible { background: #ffdc73; } .update-btn:disabled { cursor: progress; opacity: 0.8; }
     .out-btn:hover, .out-btn:focus-visible { background: linear-gradient(180deg, #3b9870 0%, #236a50 100%); border-color: #d2f5e2; }
     .out-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 65; width: 15rem; max-height: 75vh; overflow-y: auto; padding: 8px; border-radius: 12px; border: 1px solid #8fdcb4; background: #15271f; color: #eaf7f0; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65); }
     .out-menu.hidden { display: none; }
@@ -591,6 +594,7 @@
     .out-row.out-main { background: linear-gradient(180deg, #2f7d5b 0%, #1b5440 100%); border-color: #8fdcb4; color: #fff; padding: 11px 14px; } .out-row.out-main strong { font-size: 18px; } .out-row.out-main span { color: rgba(255, 255, 255, 0.92); }
     .out-row.out-main:hover { background: linear-gradient(180deg, #3b9870 0%, #236a50 100%); }
     .out-not { font-size: 13px; margin-top: 4px; } .out-not summary { cursor: pointer; padding: 4px 0; } .out-not p { margin: 4px 0 4px 14px; opacity: 0.85; }
+    body.hc .update-btn { background: #ffe600 !important; border-color: #fff !important; color: #000 !important; }
     body.hc .out-btn, body.hc .out-menu, body.hc .out-row.out-main { background: #000 !important; border-color: #ffd76a !important; color: #fff !important; }
     @media (max-width: 767px) { .out-win { grid-template-columns: minmax(0, 1fr); } .out-view { position: static; } .out-view canvas { max-height: 32vh; width: auto !important; } }
 
@@ -634,6 +638,8 @@
     body.phone.tools-open #top-bar :is(.shelf-row, #tool-row, .top-tools) :is(button, select) { min-height: 38px; }
     body.phone .fav-menu { position: fixed; top: 56px; left: 8px; right: 8px; width: auto; max-height: calc(100dvh - 70px); }
     body.phone .hud-info, body.phone.on-sheet .phone-bar, body.phone:has(.lib-page:not(.hidden)) .phone-bar, body.phone #tool-row > :is(span, .tool-gap) { display: none; }
+    body.phone .top-tools > #update-btn:not(.hidden) { display: flex; order: 9; flex: 1 0 100%; min-height: 40px; } body.phone .top-tools > #update-btn.hidden { display: none; }
+    body.phone.tools-open:has(#update-btn:not(.hidden)) { padding-top: 97px; }
     body.phone .app-mark { display: none; } body.phone .out-wrap { order: 2; margin-left: auto; } body.phone .out-btn { min-height: 40px; padding: 4px 2.8vw; font-size: clamp(12px, 3.5vw, 14px); } body.phone .out-btn svg { display: none; }
     .phone-bar { flex-wrap: wrap; } body.phone .phone-bar { padding: 4px 8px; gap: 6px; }
     body.phone #step-badge { white-space: nowrap; } body.phone #step-guide-card { padding: 6px 10px; bottom: 6px; left: 6px; right: 6px; gap: 4px; }

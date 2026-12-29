@@ -1,3 +1,13 @@
+# v12.2
+
+Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.
+
+## New: Update now
+- When the website has a newer version than the one on your screen, a yellow "Update now" button appears at the top. One press brings the new version and opens your page again, with its settings.
+- It also works for a copy that you keep on your device. Before, that copy stayed old until you opened "Stored here".
+- If something you typed, drew or collected is not saved yet, the app asks first.
+- To know this, the app reads the front page of its own website a few seconds after it opens, and at most once an hour when you come back to it. Nothing about you or your work is sent. A copy that you open as a file never asks.
+
 # v12.1
 
 Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.

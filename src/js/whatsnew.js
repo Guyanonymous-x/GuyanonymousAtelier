@@ -9,6 +9,9 @@
      *   places: store, favourites, make, library, find, screen, or section-<id of a section of the library>
      */
     const NEWS = [
+      ['12.2', '2026-12-28', [
+        ['tool', 'Update now', 'When a newer version of the app is online, a yellow “Update now” button appears at the top. One press brings the new version, also when you keep the app on your device, and opens your page again. If something is not saved yet, it asks first.', '', 'store'],
+      ]],
       ['12.1', '2026-12-28', [
         ['tool', 'One Output button', 'Printing, saving, sharing and making are behind one green button. Point at it to see what works with the page that is open. Click it for a window with a picture of the page and a line about each choice. It stays open until you close it.', '', 'output'],
         ['better', 'Print all the pages, or only one', 'Print… sends the pages straight to your printer, sharp and at true size. In the window you can choose all the pages or only the one you see, for printing and for the PDF. The keys Ctrl+P open it.', ''],

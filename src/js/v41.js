@@ -172,6 +172,7 @@
       if (typeof fitPlate === 'function' && (state.mode === 'guided' || state.mode === 'practice')) fitPlate(true);
       updateHUD();
       LIB_UI.linked = true;
+      if (o.door && !DOOR && DOORS.some(one => one.id === o.door)) { DOOR = o.door; try { localStorage.setItem(DOOR_KEY, DOOR); } catch (e) { /* ignore */ } }   // V12.2: after "Update now" (install.js); a shared link has no door
       libReveal();
       try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* file:// may refuse */ }
       showToast('Opened the settings from the link.');

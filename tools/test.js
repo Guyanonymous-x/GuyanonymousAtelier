@@ -261,6 +261,10 @@ if (!only || only === 'library') {
   // V12.1: every choice of the Output window has its button in the short menu, and every page and drawing can be laid out for the printer
   const outs = run(`(() => { const out = [], body = ${JSON.stringify(fs.readFileSync(require('path').join(__dirname, '..', 'src', 'body.part.html'), 'utf8'))}; OUTPUTS.LIST.forEach(row => { if (!body.includes('id="' + row[0] + '"')) out.push('no button: ' + row[0]); }); Object.keys(OUTPUTS.WHY).forEach(id => { if (!OUTPUTS.LIST.some(row => row[0] === id)) out.push('not in the window: ' + id); }); return out; })()`);
   need('outputs', !outs.length, outs.join('; '));
+  // V12.2: "Update now" reads the version and the file from the front page of the website, and knows which of two versions is newer
+  const front = run(`(() => { const out = [], got = INSTALL.readFront(${JSON.stringify(fs.readFileSync(require('path').join(__dirname, '..', 'index.html'), 'utf8'))}); if (!got || got.version !== APP_VERSION || !/^Releases.V[0-9]+.Guyanonymous_Atelier_v[0-9]+[.]html$/.test(got.file)) out.push('index.html cannot be read: ' + JSON.stringify(got));
+    [['12.2', '12.1', true], ['12.10', '12.9', true], ['13.0', '12.10', true], ['12.2', '12.2', false], ['12.1', '12.2', false], ['12', '12.0', false], ['9.9', '12.0', false]].forEach(([one, two, want]) => { if (INSTALL.newer(one, two) !== want) out.push(one + ' against ' + two); }); if (INSTALL.readFront('<title>Not found</title>')) out.push('a wrong page is taken for the front page'); return out; })()`);
+  need('update', !front.length, front.join('; '));
   console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages; ${topics.topics} word list topics found in ${topics.sheets} sheets`);
 }
 
