@@ -87,7 +87,7 @@ module.exports = ({ run, need, near, print }) => {
     show(id, { tiling: 'x16', bend: -37, ends: 'loop', round: 61, band: 1.3, cStar: 'plum', shape: 'arch', border: 'checks', design: 'pe2', turn: 11.5 });
     const back = run(`(() => { const was = JSON.stringify(gxParams('${id}')), link = '#a=' + shareLink().split('#a=')[1]; state.generators.ext['${id}'] = ctlDefaults(GX['${id}'].params); openLinkSettings(link); return [was, JSON.stringify(gxParams('${id}')), state.generators.activeId]; })()`);
     need(id + ': a link brings everything back', JSON.stringify(Object.entries(JSON.parse(back[0])).sort()) === JSON.stringify(Object.entries(JSON.parse(back[1])).sort()) && back[2] === id, back[1].slice(0, 200));
-    need(id + ' stands with the star patterns', run(`libList(true).concat().length >= 0 && LIB.byKey.get('G.${id}').group.name`) === 'Star patterns on tilings');
+    need(id + ' stands with the star patterns', run(`libList(true).concat().length >= 0 && LIB.byKey.get('G.${id}').group.name`) === 'Star patterns');
   }
   print(`styles: ${tilings.length} tilings, ${joints} places where a line passes an edge, ${rows.reduce((n, r) => n + r[2].length, 0)} regional designs; slowest drawing ${slow[0]} ms (${slow[1]})`);
 };

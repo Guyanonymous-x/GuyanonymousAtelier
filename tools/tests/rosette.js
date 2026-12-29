@@ -143,7 +143,7 @@ module.exports = ({ run, need, near, print }) => {
     open(id, set);
     const back = run(`(() => { const link = '#a=' + shareLink().split('#a=')[1]; state.generators.ext['${id}'] = ctlDefaults(GX['${id}'].params); openLinkSettings(link); return gxParams('${id}'); })()`);
     need(`link ${id}`, Object.keys(set).every(k => back[k] === set[k]), JSON.stringify(back));
-    need(`library ${id}`, run(`(() => { state.lib.q = GX['${id}'].name; const it = libList(true).find(x => x.key === 'G.${id}'); state.lib.q = ''; return it && it.group.name; })()`) === (id === 'rosette' ? 'Rosettes, by number of points' : 'Star patterns on tilings'));
+    need(`library ${id}`, run(`(() => { state.lib.q = GX['${id}'].name; const it = libList(true).find(x => x.key === 'G.${id}'); state.lib.q = ''; return it && it.group.name; })()`) === (id === 'rosette' ? 'Rosettes' : 'Star patterns'));
     need(`tips ${id}`, run(`GX['${id}'].params.every(p => p.tip && p.tip.length <= 190)`));
   }
   run("state.generators.ext.rosette = ctlDefaults(GX.rosette.params); state.generators.ext['mixed-stars'] = ctlDefaults(GX['mixed-stars'].params); state.mode = 'guided';");
