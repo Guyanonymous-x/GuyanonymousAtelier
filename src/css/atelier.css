@@ -606,7 +606,7 @@
     body.phone .lib-page-head { flex-wrap: wrap; gap: 8px; }
     #sheet-web .sw-brief { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-    /* V11.10: a small picture on every card, and the page with what is inside a card */
+    /* V12.0: a small picture on every card, and the page with what is inside a card */
     .tpl-item, .tpl-item.wide { display: flex; flex-direction: row; align-items: flex-start; gap: 10px; }
     .tpl-words { flex: 1; min-width: 0; }
     .tpl-pic { flex: none; display: flex; justify-content: center; }

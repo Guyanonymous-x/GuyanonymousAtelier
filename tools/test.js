@@ -253,7 +253,7 @@ if (!only || only === 'library') {
     ARRANGE.take(null); Object.assign(state.lib, { shelf: '', section: '', group: '', q: '', tags: [] }); return out;
   })()`);
   need('arrange', !arranged.length, arranged.join('; '));
-  // V11.10: every card has its picture and says what it holds; every setting named in INSIDE is there, with a noun, and its choices can be opened
+  // V12.0: every card has its picture and says what it holds; every setting named in INSIDE is there, with a noun, and its choices can be opened
   const cards = run(`(() => { const out = []; LIB.items.forEach(it => { if (!thumbOf(it)) out.push('no picture: ' + it.key + ' (node tools/make-thumbs.js <page> --missing)'); });
     [...INSIDE].forEach(([number, [key, noun]]) => { const it = LIB.byKey.get(number), found = it && insideOf(it); if (!found) out.push('nothing inside ' + number + ' ' + key); else if (found.count < 2) out.push('fewer than two inside ' + number); if (!NOUNS[noun]) out.push('no noun ' + noun); });
     LIB.items.filter(it => it.bundle).forEach(it => it.bundle.forEach(one => { try { partName(one); } catch (fault) { out.push('no name for ' + one.key + ' inside ' + it.key); } })); return out; })()`);

@@ -1,5 +1,5 @@
     /**
-     * V11.10: what is on a card and what is inside it (Dave, 28 December 2026: "Also add a thumbnail of each template to the menus", "I find that for many of the
+     * V12.0: what is on a card and what is inside it (Dave, 28 December 2026: "Also add a thumbnail of each template to the menus", "I find that for many of the
      * templates, I've no idea that there are 1 or are 50 different templates contained within"). Every card has a small picture of its page (THUMBS, drawn by
      * tools/make-thumbs.js, put in by the build: key → [the picture, pages]) and says how many pages or designs it holds. A card with several designs opens on small
      * pictures of them; those are drawn here, one at a time, only for what is in sight.

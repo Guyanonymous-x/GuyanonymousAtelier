@@ -5,7 +5,7 @@
      */
     const INSTALL = (() => {
       // i18n-skip-start
-      const spot = /^(https:|http:)$/.test(location.protocol) && location.pathname.indexOf('/Releases/V11/') >= 0, home = spot ? new URL('../../', location.href).href.split(/[?#]/)[0] : '', file = spot ? location.origin + location.pathname : '', STORE = 'guys-atelier-app';
+      const spot = /^(https:|http:)$/.test(location.protocol) && location.pathname.indexOf('/Releases/V12/') >= 0, home = spot ? new URL('../../', location.href).href.split(/[?#]/)[0] : '', file = spot ? location.origin + location.pathname : '', STORE = 'guys-atelier-app';
       const can = spot && 'serviceWorker' in navigator && 'caches' in window && window.isSecureContext;
       // i18n-skip-end
       let offer = null, busy = false, news = false, said = '';
@@ -27,7 +27,8 @@
         if (busy) return; busy = true; said = 'Fetching the app. Leave this open until it is done.'; show();
         try {
           const got = await fetch(file, { cache: 'reload' }); if (!got.ok) throw new Error('HTTP ' + got.status); const store = await caches.open(STORE); await store.put(file, got);
-          for (const name of [CARD, 'icon-192.png', 'icon-512.png']) { const one = await fetch(home + name); if (one.ok) await store.put(home + name, one); }
+          for (const old of await store.keys()) if (old.url !== file && old.url.indexOf('/Releases/') >= 0) await store.delete(old);
+          for (const name of [CARD, 'icon-192.png', 'icon-512.png']) { const one = await fetch(home + name, { cache: 'reload' }); if (one.ok) await store.put(home + name, one); }
           await navigator.serviceWorker.register(home + 'sw.js', { scope: home }); await navigator.serviceWorker.ready;
           said = news ? 'The newest version is here now. Close the app and open it again.' : 'Done. The app now opens without internet on this device.'; news = false;
         } catch (fault) { console.error(fault); said = 'That did not work. Check your internet and the free space on your device, then try again.'; }

@@ -9,7 +9,7 @@
      *   places: store, favourites, make, library, find, screen, or section-<id of a section of the library>
      */
     const NEWS = [
-      ['11.10', '2026-12-28', [
+      ['12.0', '2026-12-28', [
         ['section', 'Ten menus, sorted by what you want to do', 'The library is sorted by what you want to do: Teach a subject, Run a classroom, Words and posters, Draw and colour, Make and craft, Patterns and geometry, Games and puzzles, Blank paper, Home and life, and Look it up. The sheets keep their numbers, and your favourites and links still work.', '', 'library'],
         ['better', 'A picture on every card', 'In the library, every sheet, pattern, lesson and maker shows a small picture of its page, so you can see which graph paper or poster it is before you open it.', '1-10'],
         ['tool', 'See what is inside', 'A card says how many designs, maps, masks, passages or pages it holds. Tap it to see them all as small pictures, and tap one to open it. Each word subject is now one card, with its school list, full list and poster inside.', '76 966 388 403 420 935 1005 1766'],

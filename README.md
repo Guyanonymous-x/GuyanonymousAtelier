@@ -1,15 +1,15 @@
-# Guy's Atelier v11.10
+# Guy's Atelier v12.0
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v11.html` from the [v11.10 release](../../releases/latest) (or `Releases/V11/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v12.html` from the [v12.0 release](../../releases/latest) (or `Releases/V12/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
 - **One library:** every sheet, plate, lesson and pattern generator has its place in one of ten menus, sorted by what you want to do: **Teach a subject**, **Run a classroom**, **Words and posters**, **Draw and colour**, **Make and craft**, **Patterns and geometry**, **Games and puzzles**, **Blank paper**, **Home and life**, and **Look it up**. One search box looks through all of it, by word or by number.
-- **Pictures (new in v11.10):** every card shows a small picture of its page and says how many pages or designs it holds. A card with several designs, such as 26 comic layouts, opens on small pictures of them.
+- **Pictures (new in v12.0):** every card shows a small picture of its page and says how many pages or designs it holds. A card with several designs, such as 26 comic layouts, opens on small pictures of them.
 - **Tags:** narrow the list by kind (worksheet, blank paper, something to make), by grade (K–3, 4–6, 7–9, 10–12), by use (to colour, to cut out, has answers) or by season and theme. Each tag shows how many items it has, and one button clears them all.
 - **See also:** each group links to related groups elsewhere in the library.
 - **Four doors:** **I teach**, **I make art**, **Paper, Templates, and more**, and **Everything**. A door shows the part of the library that suits you; the search still looks through everything.
@@ -62,9 +62,9 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
 
-Links, favourites, settings files and notes made in versions 9 and 10 open in version 11.
+Links, favourites, settings files and notes made in versions 9 to 11 open in version 12.
 
-What changed in this version: [`Releases/V11/CHANGELOG.md`](Releases/V11/CHANGELOG.md).
+What changed in this version: [`Releases/V12/CHANGELOG.md`](Releases/V12/CHANGELOG.md).
 
 ## Licence
 
@@ -89,7 +89,7 @@ Guy's Atelier is free for personal use and for a teacher's own class. Schools, s
 ## Building from source
 
 ```
-python tools/build.py          # release build: Releases/V11/Guyanonymous_Atelier_v11.html (offline)
+python tools/build.py          # release build: Releases/V12/Guyanonymous_Atelier_v12.html (offline)
 python tools/build.py --dev    # development build (loads Tailwind from its CDN)
 ```
 

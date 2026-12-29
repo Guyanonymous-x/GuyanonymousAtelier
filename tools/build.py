@@ -11,7 +11,7 @@ import os
 import re
 import sys
 
-VERSION = '11'
+VERSION = '12'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 
@@ -133,7 +133,7 @@ JS_ORDER = [
     'screen.js', 'notes.js',
     'class-forms.js',  # V11.8: a form once for each student
     'paper-ui.js', 'sheet-pages.js', 'sheet-web.js',  # sheets shown as web pages
-    'thumbs.js', 'inside.js',  # V11.10: the small pictures of src/thumbs (see thumbs_data) and what is inside a card
+    'thumbs.js', 'inside.js',  # V12.0: the small pictures of src/thumbs (see thumbs_data) and what is inside a card
     'library-ui.js', 'find-me.js',  # V11.8: find me something to do
     'whatsnew.js',  # V11.9: what is new in each version, with links
     'outputs.js',  # the bar of output types: grey what cannot work with the page that is open
@@ -224,7 +224,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v11.10: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v12.0: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:
