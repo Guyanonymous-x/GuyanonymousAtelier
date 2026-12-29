@@ -187,7 +187,7 @@
           ['Rosettes', 'maker', 'P.islamic-rosette-12 P.islamic-rosette-18 P.islamic-rosette-24 P.islamic-rosette-8 P.islamic-rosette-16 P.islamic-rosette-7 P.islamic-rosette-9 P.islamic-rosette-10 P.islamic-rosette-11 P.islamic-rosette-14 P.islamic-rosette-20 P.islamic-rosette-36'],
           ['Star patterns', 'maker', 'P.islamic-periodic-6.6.6 P.islamic-periodic-3.3.3.3.3.3 P.islamic-periodic-3.6.3.6 P.islamic-periodic-3.6.3.6-dual P.islamic-periodic-3.4.6.4 P.islamic-periodic-3.4.6.4-dual P.islamic-periodic-3.12.12 P.islamic-periodic-3.12.12-dual P.islamic-periodic-4.6.12 P.islamic-periodic-4.6.12-dual P.islamic-periodic-3.3.3.3.6 P.islamic-periodic-3.3.3.3.6-dual P.islamic-periodic-4.4.4.4 P.islamic-periodic-4.8.8 P.islamic-periodic-4.8.8-dual P.islamic-periodic-3.3.4.3.4 P.islamic-periodic-3.3.4.3.4-dual P.islamic-periodic-3.3.3.4.4 P.islamic-periodic-3.3.3.4.4-dual P.khatam P.sixteen-divisions G.hankin 65 244'],
           ['Girih and Penrose', 'maker', 'P.islamic-penrose-P3 P.islamic-penrose-P2 P.islamic-ammann-beenker P.islamic-twelvefold P.islamic-sevenfold P.islamic-girih-tiles P.islamic-spectre P.islamic-hat G.penrose-girih G.aperiodic 185 712 713 714 715 716 717 718 719 720 721'],
-          ['Tilings and symmetry', 'maker', 'G.truchet-tiles G.wallpaper G.escher G.kaleido-studio 184 688 697'],
+          ['Tilings and symmetry', 'maker', 'G.truchet-tiles G.wallpaper G.escher G.kaleido-studio 184 688 697 1840'],
         ]],
         ['sacred', 'Sacred and classical geometry', [
           ['Circles, seeds and yantras', 'blank', 'P.vesica-seed P.egg-of-life P.flower-of-life P.metatrons-cube P.sri-yantra P.torus-vortex P.tree-of-life P.sacred-enneagram P.taiji-bagua 114 115 116 118'],

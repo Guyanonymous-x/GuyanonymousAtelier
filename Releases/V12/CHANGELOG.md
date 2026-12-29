@@ -1,3 +1,12 @@
+# v12.3
+
+Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.
+
+## New: Repeating line patterns (sheet 1840)
+- Nineteen repeating patterns in black lines: honeycomb, kites, tumbling cubes, Cairo tiling, star patterns of six, eight and twelve points, flowers, fish scales, an ogee net and waves.
+- Each pattern fills one page of the paper you choose, such as letter. Choose thin to very thick lines, with or without the name under it.
+- In Patterns and geometry, under Islamic patterns and tilings. The card shows all nineteen as small pictures.
+
 # v12.2
 
 Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.

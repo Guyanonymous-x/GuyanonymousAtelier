@@ -9,6 +9,9 @@
      *   places: store, favourites, make, library, find, screen, or section-<id of a section of the library>
      */
     const NEWS = [
+      ['12.3', '2026-12-29', [
+        ['sheet', 'Repeating line patterns', 'Nineteen repeating patterns in black lines, from honeycomb and Cairo tiling to star patterns, flowers, fish scales and waves. Each fills one page.', '1840', 'section-islamic'],
+      ]],
       ['12.2', '2026-12-28', [
         ['tool', 'Update now', 'When a newer version of the app is online, a yellow “Update now” button appears at the top. One press brings the new version, also when you keep the app on your device, and opens your page again. If something is not saved yet, it asks first.', '', 'store'],
       ]],

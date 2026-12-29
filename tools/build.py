@@ -127,6 +127,7 @@ JS_ORDER = [
     'grades.js',  # after every module that makes sheets
     'mod-my-words.js', 'practise.js',  # V11.8: your own word collection, and practice on screen
     'mod-own-pictures.js',  # V11.8: stencil maker (1760) and a photo to make (1761)
+    'glasspat.js', 'mod-glass-patterns.js',  # V12.3: stained glass patterns, ready to cut (1840); glasspat.js is made by tools/make-glass-patterns.py
     'library.js', 'arrange.js',  # V10: the one list: every item's home, kind and tags
     'doors.js',
     'favs.js', 'packs.js',  # V10: a folder of favourites as one PDF, and ready packs
@@ -224,7 +225,7 @@ def main():
         '<head>',
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
-        '  <title>Guy&#8217;s Atelier v12.2: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
+        '  <title>Guy&#8217;s Atelier v12.3: sacred geometry, patterns, perspective, harmonics and printable templates</title>',
     ]
     # Guy's Atelier's own licence travels inside the one-file app, since the licence asks that it go with every copy
     with io.open(os.path.join(ROOT, 'LICENSE.md'), encoding='utf-8') as f:

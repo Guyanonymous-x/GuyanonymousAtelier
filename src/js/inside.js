@@ -18,7 +18,7 @@
       63:drill:kinds 750:lvKind:pictures 701:clShape:shapes 693:frC:designs 1154:region:lists 1705:place:lists 1721:animal:kinds 1726:animal:kinds 406:form:kinds 498:sbList1:wordlists
       160:list:wordlists 161:list:wordlists 162:list:wordlists 313:list:wordlists 314:list:wordlists 315:list:wordlists 316:list:wordlists 317:list:wordlists 318:list:wordlists 319:list:wordlists 320:list:wordlists
       321:list:wordlists 322:list:wordlists 323:list:wordlists 335:list:wordlists 336:list:wordlists 337:list:wordlists 338:list:wordlists 339:list:wordlists 166:list:wordlists 167:list:wordlists 168:list:wordlists
-      169:list:wordlists 171:list:wordlists 177:list:wordlists 1671:list:wordlists`.split(/\s+/).map(row => { const [number, key, noun] = row.split(':'); return [number, [key, noun]]; }));
+      169:list:wordlists 171:list:wordlists 177:list:wordlists 1671:list:wordlists 1840:gpPat:designs`.split(/\s+/).map(row => { const [number, key, noun] = row.split(':'); return [number, [key, noun]]; }));
     // what else a choice needs to show: { page: the page that shows it, set: other settings }
     const INSIDE_MORE = { 920: { page: 2 }, 1047: { page: 1 }, 1026: { page: 2 }, 1154: { page: 1 }, 925: { page: 3 }, 950: { page: 1 }, 498: { page: 1 }, 1760: { set: () => ({ stFrom: 'shape' }) },
       335: { set: () => ({ cwSource: 'list' }) }, 1033: { set: value => ({ which: String(value) }) },

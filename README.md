@@ -1,10 +1,10 @@
-# Guy's Atelier v12.2
+# Guy's Atelier v12.3
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v12.html` from the [v12.2 release](../../releases/latest) (or `Releases/V12/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v12.html` from the [v12.3 release](../../releases/latest) (or `Releases/V12/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -17,6 +17,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 - **Notes on templates:** write, draw, highlight, add lines, arrows, rectangles and ellipses, and rub out, on a layer of their own over any paper template. The notes move and zoom with the page, show on the second screen (you can draw there too), and can go into saved PDF, PNG, SVG and DXF copies. Save notes under a name or to a file and load them back later. The notes toolbar can be dragged anywhere and has a small version.
 - **What's new (new in v11.9):** what each version brought, back to version 7, with links that open each page.
 - **Hide or reorder (new in v11.9):** hide the templates, groups and sections you do not need, put the menus in your own order, and bring anything back one by one, by group or all at once.
+- **Repeating line patterns (new in v12.3):** nineteen repeating patterns in black lines, each filling one page: honeycomb, Cairo tiling, star patterns, flowers, fish scales, waves and more. In Patterns and geometry, under Islamic patterns and tilings.
 - **Update now (new in v12.2):** a yellow button at the top when the website has a newer version. One press brings it and opens your page again.
 - **Stored here:** see what the app holds, clear it, choose a folder to save to, or switch off "Forget everything when I close the app" on a computer that nobody else uses.
 - **Second screen:** open the sheet, plate or puzzle in a window of its own, with nothing else in it, to put on a projector. It follows the main window live, and puzzles can be played in it.
