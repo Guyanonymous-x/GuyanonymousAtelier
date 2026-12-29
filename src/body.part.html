@@ -16,7 +16,7 @@
       </div>
       <div class="app-name">
         <h1 class="font-display text-sm sm:text-lg tracking-wider text-amber-200 leading-tight">
-          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v12.0</span>
+          GUY&#8217;S ATELIER <span class="text-amber-200/60 text-xs font-mono-tech tracking-normal">v12.1</span>
         </h1>
         <p class="text-xs text-amber-100/70 hidden sm:block">
           One library of things to draw, print and make: school, art and craft, patterns, words, and paper for every day
@@ -93,38 +93,35 @@
       </button>
     </div>
 
-    <!-- SVG & PDF EXPORT ACTIONS -->
-    <div id="tool-row" class="flex flex-wrap items-center gap-1.5">
-      <button id="btn-export-svg" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Vector SVG">
-        Save SVG
+    <!-- V12.1: OUTPUT. Pointing at the button shows what works with the open page; a click opens the window (outputs.js) -->
+    <div id="out-wrap" class="out-wrap">
+      <button id="out-btn" type="button" class="out-btn" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3"/><path d="M7 14h10v7H7z"/></svg>
+        <span id="out-word" data-notr>Output</span>
       </button>
-      <button id="btn-export-pattern-pdf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Pattern Sheet PDF">
-        Pattern PDF
-      </button>
-      <button id="btn-export-lesson-pdf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Step-by-Step Lesson PDF">
-        Lesson PDF
-      </button>
-      <button id="btn-export-ai" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download Adobe Illustrator (.ai, PDF-compatible) vector file">
-        Save AI
-      </button>
-      <button id="btn-export-dxf" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download a DXF drawing (millimetres, with layers) for CAD, laser cutters and cutting machines">
-        DXF
-      </button>
-      <button id="btn-export-png" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download a 300 dpi PNG image">
-        PNG
-      </button>
-      <button id="btn-worksheet" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech hidden xl:flex items-center gap-1 border-amber-300/60" title="Download a practice sheet PDF: the construction in light grey to trace over">
-        <span>📄</span> Print Sheet
-      </button>
-      <button id="btn-step-sheets" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download the lesson as a workbook: numbered step diagrams with their instructions, six to a page">Step sheets</button>
-      <button id="btn-colouring" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Download colouring-book pages: the pattern lines only, A4 or US Letter">Colouring</button>
-      <button id="btn-make" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Make real things from this drawing, such as a tile that repeats without a seam">Make…</button>
-      <button id="btn-share" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="A link and QR code that open these exact settings">Share link</button>
-      <button id="btn-braille" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Save braille files: print PDF, BRF and PEF for embossers, or tactile graphics for swell paper">Braille files</button>
-      <span class="text-amber-500/40">|</span>
+      <div id="out-menu" class="out-menu hidden" role="group" aria-label="Print, save or share">
+        <p id="out-name" class="out-name" data-notr></p>
+        <button id="btn-print" type="button">Print…</button>
+        <button id="btn-export-pattern-pdf" type="button">Save PDF</button>
+        <button id="btn-export-png" type="button">Save PNG</button>
+        <button id="btn-export-svg" type="button">Save SVG</button>
+        <button id="btn-export-ai" type="button">Save AI</button>
+        <button id="btn-export-dxf" type="button">Save DXF</button>
+        <button id="btn-export-lesson-pdf" type="button">Lesson PDF</button>
+        <button id="btn-worksheet" type="button">Tracing sheet</button>
+        <button id="btn-step-sheets" type="button">Step sheets</button>
+        <button id="btn-colouring" type="button">Colouring pages</button>
+        <button id="btn-make" type="button">Make…</button>
+        <button id="btn-braille" type="button">Braille files</button>
+        <button id="btn-share" type="button">Share link</button>
+        <p class="out-tip">Click the button for a window that stays open.</p>
+      </div>
+    </div>
+    <div id="tool-row" class="flex flex-wrap items-center gap-1">
+      <div id="draw-tools" hidden></div>
+      <div class="tool-gap"></div>
       <button id="btn-save-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Save every setting to an .atelier.json file (Ctrl+S)">Save settings</button>
       <button id="btn-open-settings" class="brass-btn px-2.5 py-1 rounded text-xs font-mono-tech" title="Open an .atelier.json settings file, or a PDF or SVG page saved from this app to reopen it with its lists (Ctrl+O)">Open</button>
-      <span class="text-amber-500/40">|</span>
       <select id="lang-select" class="bg-stone-950 border border-amber-500/40 rounded px-2 py-1 text-xs font-mono-tech text-amber-100" aria-label="Language" title="Language of the app and the templates">
         <option value="en" data-notr>English (Canada)</option>
         <option value="en-US" data-notr>English (US)</option>

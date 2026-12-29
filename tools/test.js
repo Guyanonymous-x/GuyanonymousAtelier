@@ -258,6 +258,9 @@ if (!only || only === 'library') {
     [...INSIDE].forEach(([number, [key, noun]]) => { const it = LIB.byKey.get(number), found = it && insideOf(it); if (!found) out.push('nothing inside ' + number + ' ' + key); else if (found.count < 2) out.push('fewer than two inside ' + number); if (!NOUNS[noun]) out.push('no noun ' + noun); });
     LIB.items.filter(it => it.bundle).forEach(it => it.bundle.forEach(one => { try { partName(one); } catch (fault) { out.push('no name for ' + one.key + ' inside ' + it.key); } })); return out; })()`);
   need('cards', !cards.length, cards.slice(0, 12).join('; '));
+  // V12.1: every choice of the Output window has its button in the short menu, and every page and drawing can be laid out for the printer
+  const outs = run(`(() => { const out = [], body = ${JSON.stringify(fs.readFileSync(require('path').join(__dirname, '..', 'src', 'body.part.html'), 'utf8'))}; OUTPUTS.LIST.forEach(row => { if (!body.includes('id="' + row[0] + '"')) out.push('no button: ' + row[0]); }); Object.keys(OUTPUTS.WHY).forEach(id => { if (!OUTPUTS.LIST.some(row => row[0] === id)) out.push('not in the window: ' + id); }); return out; })()`);
+  need('outputs', !outs.length, outs.join('; '));
   console.log(`library: ${count.items} items in ${count.shelves} shelves, ${count.sections} sections and ${count.groups} groups, each opened; 6 merged ones opened from links, files, favourites and pages; ${topics.topics} word list topics found in ${topics.sheets} sheets`);
 }
 

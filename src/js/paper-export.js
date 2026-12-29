@@ -104,12 +104,12 @@
       showToast(`Saved SVG at true size (${+p.W.toFixed(1)} × ${+p.H.toFixed(1)} mm), with layers.`);
     }
 
-    async function paperExportPDF(ext) {
+    async function paperExportPDF(ext, one) {
       const tpl = currentTemplate(), P = getPaperParams(tpl), meta = paperExportMeta(tpl, P);
-      const pages = paperPageList(tpl, P, true, true);
+      const pages = paperPageList(tpl, P, !one, true);
       const { blob, count } = await pagesToPDFBlob(pages, meta);
       triggerBlobDownload(ext === 'ai' ? new Blob([blob], { type: 'application/postscript' }) : blob, `${meta.slug}.${ext || 'pdf'}`);
-      const tiled = TILE_SHEETS[P.tile] && count > pageCount(tpl, P);
+      const tiled = TILE_SHEETS[P.tile] && count > (one ? 1 : pageCount(tpl, P));
       showToast(`${ext === 'ai' ? 'Saved .ai (PDF-compatible)' : 'Saved PDF'}: ${count} page${count > 1 ? 's' : ''}${tiled ? ` tiled onto ${P.tile}` : ''}, true size, layers on.`);
       if (P.pgForms) { const n = pages.reduce((a, p) => a + (p.fields || []).length, 0); showToast(n ? TX('Saved a PDF to fill in on screen, with {1} blanks to type in or tick.', n) : TX('Saved the PDF. There was nothing on this sheet to fill in on screen.')); }
     }

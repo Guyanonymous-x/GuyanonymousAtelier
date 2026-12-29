@@ -477,6 +477,7 @@
       ['1 – 9', 'The first nine menus of the library, from Teach a subject to Home and life'],
       ['/', 'Search the library'],
       ['Ctrl+Z / Ctrl+Y', 'Undo / redo (template settings or practice strokes)'],
+      ['Ctrl+P', 'Print, save or share'],
       ['Ctrl+S / Ctrl+O', 'Save settings / open settings'],
       ['?', 'This help']
     ];
@@ -525,6 +526,7 @@
         const k = e.key.toLowerCase();
         if (k === 's') { e.preventDefault(); saveSettingsFile(); return; }
         if (k === 'o') { e.preventDefault(); document.getElementById('open-settings-file')?.click(); return; }
+        if (k === 'p' && !e.shiftKey) { e.preventDefault(); if (!document.querySelector('[data-dialog], .modal-back')) OUTPUTS.open(); return; }
         if (typing) return;
         if (k === 'z' || k === 'y') {
           const redo = k === 'y' || e.shiftKey;

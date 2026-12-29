@@ -620,23 +620,6 @@
       state.sandboxMode = e.target.checked;
     });
 
-    document.getElementById('btn-worksheet')?.addEventListener('click', () => {
-      const ctxMeta = getActiveExportContext();
-      const printArea = document.getElementById('print-area');
-      if (!printArea) return;
-      printArea.innerHTML = `
-        <div style="padding:24px;font-family:Georgia,serif;color:#1b120b;">
-          <h1 style="font-size:20px;margin-bottom:6px;">${escapeXML(ctxMeta.title)}</h1>
-          <p style="font-size:12px;margin-bottom:12px;">${escapeXML(ctxMeta.subtitle)} • ${escapeXML(ctxMeta.paramsSummary)}</p>
-          <img src="${canvas.toDataURL('image/png')}" style="max-width:100%;max-height:420px;border:1px solid #8b6c42;margin-bottom:14px;" />
-          <div>${ctxMeta.allSteps.map(s => `<p style="font-size:12px;margin:4px 0;"><strong>${escapeXML(s.title)}:</strong> ${escapeXML(s.desc)}</p>`).join('')}</div>
-        </div>
-      `;
-      printArea.classList.remove('hidden');
-      window.print();
-      setTimeout(() => { printArea.classList.add('hidden'); }, 400);
-    });
-
     function getMMCoords(clientX, clientY) {
       if (!canvas || !wrapper) return { x: 0, y: 0 };
       const rect = wrapper.getBoundingClientRect();

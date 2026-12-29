@@ -9,6 +9,11 @@
      *   places: store, favourites, make, library, find, screen, or section-<id of a section of the library>
      */
     const NEWS = [
+      ['12.1', '2026-12-28', [
+        ['tool', 'One Output button', 'Printing, saving, sharing and making are behind one green button. Point at it to see what works with the page that is open. Click it for a window with a picture of the page and a line about each choice. It stays open until you close it.', '', 'output'],
+        ['better', 'Print all the pages, or only one', 'Print… sends the pages straight to your printer, sharp and at true size. In the window you can choose all the pages or only the one you see, for printing and for the PDF. The keys Ctrl+P open it.', ''],
+        ['better', 'A calmer top', 'The buttons for drawing, settings and language are quieter, so the menus stand out.', ''],
+      ]],
       ['12.0', '2026-12-28', [
         ['section', 'Ten menus, sorted by what you want to do', 'The library is sorted by what you want to do: Teach a subject, Run a classroom, Words and posters, Draw and colour, Make and craft, Patterns and geometry, Games and puzzles, Blank paper, Home and life, and Look it up. The sheets keep their numbers, and your favourites and links still work.', '', 'library'],
         ['better', 'A picture on every card', 'In the library, every sheet, pattern, lesson and maker shows a small picture of its page, so you can see which graph paper or poster it is before you open it.', '1-10'],
@@ -154,7 +159,7 @@
       // '1700-1702 1764 G.panel' as items of the library
       const itemsOf = where => where.split(' ').filter(Boolean).flatMap(part => { const [from, to] = part.split('-').map(Number); return part[1] === '.' ? [part] : Array.from({ length: (to || from) - from + 1 }, (_, at) => String(from + at)); });
       const places = {
-        store: ['Stored here', () => openStoreWindow()], favourites: ['Favourites', () => setTimeout(() => document.getElementById('fav-btn').click(), 0)], make: ['Make…', () => openMakeDialog()], screen: ['Second screen', () => document.getElementById('screen-btn').click()],
+        store: ['Stored here', () => openStoreWindow()], favourites: ['Favourites', () => setTimeout(() => document.getElementById('fav-btn').click(), 0)], make: ['Make…', () => openMakeDialog()], output: ['Output', () => setTimeout(() => OUTPUTS.open(), 0)], screen: ['Second screen', () => document.getElementById('screen-btn').click()],
         library: ['Library', () => openLibrary()], arrange: ['Hide or reorder', () => { openLibrary(); ARRANGE.open(); }], find: ['Find me something to do', () => { openLibrary(); setTimeout(() => { const box = document.querySelector('#lib-page .find-me'); if (box) { box.open = true; box.scrollIntoView({ block: 'center' }); } }, 60); }],
       };
       const placeOf = name => { if (!name.startsWith('section-')) return places[name]; const section = LIB.sections.find(one => one.id === name.slice(8)); return section && [section.name, () => { openLibrary(); libGo({ shelf: section.shelf.id, section: section.id }); }]; };

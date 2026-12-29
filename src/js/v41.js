@@ -180,8 +180,9 @@
 
     /* ---------------- small modal dialogs ---------------- */
     // wide (optional): the width of a larger dialog in rem
-    function atelierDialog(title, build, wide) {
-      const back = document.createElement('div');
+    function atelierDialog(title, build, wide, more) {
+      more = more || {};   // name; stay: a click beside it does not close it; after: once it is closed; first: what gets the focus
+      const back = document.createElement('div'); back.dataset.dialog = more.name || '';
       back.className = 'fixed inset-0 z-50 flex items-center justify-center pointer-events-auto';
       back.style.background = 'rgba(0,0,0,0.6)';
       const box = document.createElement('div');
@@ -195,13 +196,13 @@
       box.appendChild(h);
       const body = document.createElement('div'); body.className = 'space-y-3 text-sm';
       box.appendChild(body); back.appendChild(box); document.body.appendChild(back);
-      const close = () => { back.remove(); document.removeEventListener('keydown', onKey, true); };
-      const onKey = e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+      const close = () => { back.remove(); document.removeEventListener('keydown', onKey, true); if (more.after) more.after(); };
+      const onKey = e => { if (e.key === 'Escape' && [...document.querySelectorAll('[data-dialog]')].pop() === back) { e.stopPropagation(); close(); } };
       document.addEventListener('keydown', onKey, true);
       h.querySelector('button').addEventListener('click', close);
-      back.addEventListener('click', e => { if (e.target === back) close(); });
+      back.addEventListener('click', e => { if (e.target === back && !more.stay) close(); });
       build(body, close);
-      const first = box.querySelector('select, input, button:not([aria-label="Close"])'); if (first) first.focus();
+      const first = more.first ? box.querySelector(more.first) : box.querySelector('select, input, button:not([aria-label="Close"])'); if (first) first.focus();
       return close;
     }
     const PAPERS = { a4: { w: 210, h: 297, name: 'A4' }, letter: { w: 215.9, h: 279.4, name: 'US Letter' } };

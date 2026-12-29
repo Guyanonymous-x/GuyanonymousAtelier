@@ -1,10 +1,10 @@
-# Guy's Atelier v12.0
+# Guy's Atelier v12.1
 
 Sacred geometry, Islamic patterns, perspective and harmonics, plus printable templates for drawing people, the classroom, handwriting, maths, maps, music, crafts and braille.
 
 **Use it online:** https://guyanonymous-x.github.io/GuyanonymousAtelier/
 
-**Download:** get `Guyanonymous_Atelier_v12.html` from the [v12.0 release](../../releases/latest) (or `Releases/V12/`) and open it in a web browser. It is one file and works offline.
+**Download:** get `Guyanonymous_Atelier_v12.html` from the [v12.1 release](../../releases/latest) (or `Releases/V12/`) and open it in a web browser. It is one file and works offline.
 
 ## What's inside
 
@@ -60,7 +60,7 @@ Sacred geometry, Islamic patterns, perspective and harmonics, plus printable tem
 
 **Before you use a page:** the app opens with a notice to accept. The pages were prepared with care, but experts have not checked them, and fluent speakers have not checked the French and Spanish. Read each page first, above all those on health and safety.
 
-Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG.
+Everything exports as SVG, PDF, Adobe Illustrator (.ai, PDF-compatible), DXF or PNG. Printing, saving, sharing and making are behind one button, **Output** (new in v12.1): point at it for the choices that suit the open page, or click it (or press Ctrl+P) for a window with a picture of the page and every choice explained.
 
 Links, favourites, settings files and notes made in versions 9 to 11 open in version 12.
 

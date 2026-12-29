@@ -1,3 +1,20 @@
+# v12.1
+
+Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.
+
+## New: one Output button
+- The row of output buttons at the top is gone. One green button, Output, takes its place. Point at it to see what works with the page that is open, and choose from there.
+- Click the button for a window over the page, like a print window: a picture of the page, then Print, Save PDF, the other files, what can be made with it, and the link to share, each with a line that says what it is for. What does not suit the page is in a list of its own, with the reason. The window stays open until you close it. On a phone, a tap opens it.
+- Ctrl+P opens it too.
+
+## New: printing
+- "Print…" sends the pages straight to your printer, as sharp lines and at true size.
+- For printing and for the PDF, choose all the pages or only the one you see.
+
+## Updated and put right
+- The tracing sheet of a drawing (before: "Print Sheet") saved its PDF and also opened the print window with a small picture. Now it saves the PDF only.
+- The buttons for drawing, the settings and the language are quieter, so the menus stand out.
+
 # v12.0
 
 Release file: `Guyanonymous_Atelier_v12.html`. It is one file and works offline.

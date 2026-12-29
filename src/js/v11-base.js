@@ -171,7 +171,7 @@
     /* ---------------- buttons, and what follows a change of mode ---------------- */
     function toolButton(def) { FX.buttons.push(def); return def; }
     function v11Buttons() {
-      let after = document.getElementById('btn-make');
+      let after = document.getElementById('draw-tools');
       if (!after || !after.parentNode) return;
       // undoing first, then changing, then knowing more
       const order = ['btn-xpl-undo', 'btn-xpl-redo', 'btn-xpl-history', 'btn-xpl-surprise', 'btn-xpl-variations', 'btn-handles', 'btn-colour', 'btn-exact', 'btn-history', 'btn-gridfind'], rank = def => (order.indexOf(def.id) + 1 || 99);
